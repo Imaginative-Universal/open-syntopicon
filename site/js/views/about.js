@@ -33,6 +33,8 @@ const OTHER = [
   ['copernicus', [ia('nicolaicopernici00cope_1'), 'Latin, 1543']],
   ['sor-juana', [ia('famayobrasposthu00juan'), 'Spanish, 1700']],
 ];
+// Books read in full and compared with their entries.
+const CHECKED = ['daodejing', 'medea', 'clouds', 'plato-apology', 'gita', 'romans', 'machiavelli', 'hamlet', 'descartes-discourse', 'rousseau-inequality', 'kant-groundwork', 'douglass', 'manifesto'];
 const copies = (rows) => h('ul', rows.map(([id, ...rest]) => {
   const w = db.work.get(id), links = rest.filter(Array.isArray), remark = rest.find((r) => typeof r === 'string');
   return h('li', h('a', { href: `#work-${id}` }, w.title), ', ', links.map(([url, label], i) => [i ? ', ' : '', outLink({ url, label })]), remark ? ` (${remark})` : '', '.');
@@ -74,8 +76,11 @@ export function mount(root) {
       h('p', 'The quickest way to judge the index is to open the page of a book you know well and see whether you agree with the positions it gives.'))),
 
       h('section', h('h2', 'What has been checked against the texts'), h('div',
-      h('p', 'In December 2026 Claude read three books in full, in English translation, and compared their entries with what they say: Kant’s ', h('a', { href: '#work-kant-groundwork' }, 'Groundwork'), ', Aristophanes’ ', h('a', { href: '#work-clouds' }, 'Clouds'), ' and ', h('a', { href: '#work-manifesto' }, 'The Communist Manifesto'), '. Of their 33 entries, 29 were judged fully supported, four partly right and none wrong. The four, State and Duty in Kant, Custom in Clouds, and Technology in the Manifesto, have since been corrected. The reading also found ideas these books treat that had no entry, among them will in Kant and justice in Clouds. Claude has added 17 entries for them, written from passages noted in the reading. These have not had a second check.'),
-      h('p', `The entries for the other ${n(indexed - 3)} books were written from memory and have not been checked. Where no free text of a book can be found, its entries will stay that way.`))),
+      h('p', 'In December 2026 Claude read 13 books, in free English texts, and compared their entries with what they say. The texts were complete except Rousseau’s, which lacks his preface and notes.'),
+      h('ul', CHECKED.map((id) => { const w = db.work.get(id); return h('li', h('a', { href: `#work-${id}` }, w.title), `, ${w.author}`); })),
+      h('p', 'Of the 153 entries those books had, 142 were judged supported, ten partly right and none wrong. One could not be settled. The ten have been corrected. The reading also turned up ideas these books treat that had no entry, and 96 were added from the passages noted. Those additions have not had a second check. No person has checked any of this.'),
+      h('p', 'Most of these comparisons were made against notes taken during the reading, so a small error in an entry could have been missed. One sentence on animals in the Rousseau entries rests on the missing preface and is from memory. Most of the section and line numbers, and the links between books, still come from memory.'),
+      h('p', `The entries for the other ${n(indexed - CHECKED.length)} books were written from memory and have not been checked. Where no free text of a book can be found, its entries will stay that way.`))),
 
       h('section', h('h2', 'Free copies of the older books'), h('div',
       h('p', `Project Gutenberg has an English text of ${n(db.works.filter((w) => w.gutenberg).length)} of the books here. These are free copies of others, found in December 2026. They are listed so that you can read them; the entries were not written from them. Some are scans with errors in the machine-read text.`),

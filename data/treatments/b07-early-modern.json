@@ -338,8 +338,8 @@
         {
           "idea": "justice",
           "weight": 3,
-          "stance": "Private revenge destroys the avenger and the innocent.",
-          "note": "A ghost demands blood for blood, and the prince must be judge and executioner where the king is the criminal. Each delay and each stroke kills the wrong people. By the end two families and the royal line are extinct.",
+          "stance": "Earthly justice fails, and revenge catches guilty and innocent alike.",
+          "note": "Claudius admits that crime can buy out the law on earth, but not above. Hamlet must judge and punish a king. Polonius and Ophelia die along the way. Dying, Laertes says that he and the king are justly killed by their own treachery.",
           "strands": [
             "retribution"
           ],
@@ -389,8 +389,8 @@
         {
           "idea": "duty",
           "weight": 2,
-          "stance": "A father's command binds, yet conscience hesitates.",
-          "note": "The ghost's command binds a son to avenge his father. Hamlet swears to wipe all else from memory, yet doubts the ghost, spares the king at prayer and berates himself as a tardy son.",
+          "stance": "A father's murder binds the son to avenge him.",
+          "note": "The Ghost commands revenge and Hamlet accepts, cursing the task. He doubts the Ghost and delays. He spares the king at prayer only so that revenge will damn him. By the last act he calls the killing perfect conscience.",
           "strands": [
             "filial",
             "conflict"
@@ -486,6 +486,105 @@
           ],
           "terms": [],
           "loci": "1.2; 2.2; 3.2",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "The best man is not passion's slave.",
+          "note": "Claudius calls Hamlet's long grief unmanly. Hamlet marvels that a player weeps for a fiction while he, with real cause, does nothing. He praises Horatio for blending passion and judgment, and charges that his mother's reason serves her desire.",
+          "strands": [
+            "trained",
+            "disturbance"
+          ],
+          "terms": [],
+          "loci": "1.2; 2.2; 3.2; 3.4",
+          "links": []
+        },
+        {
+          "idea": "sin",
+          "weight": 2,
+          "stance": "No pardon comes while the sinner keeps the gains.",
+          "note": "Claudius tries to pray but sees that he cannot be forgiven while he keeps the crown and queen. The Ghost laments dying without sacrament or reckoning. Hamlet urges his mother to confess, repent and avoid what is to come.",
+          "strands": [
+            "repentance"
+          ],
+          "terms": [],
+          "loci": "1.5; 3.3; 3.4",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Honor drives men to fight, even over a straw.",
+          "note": "Fortinbras risks an army for a worthless patch of ground, and Hamlet feels reproached, though he calls the prize a fantasy of fame. Laertes holds back reconciliation on terms of honor. Dying, Hamlet asks Horatio to clear his wounded name.",
+          "strands": [
+            "glory",
+            "vanity"
+          ],
+          "terms": [],
+          "loci": "4.4; 5.2",
+          "links": []
+        },
+        {
+          "idea": "world",
+          "weight": 1,
+          "stance": "To the grieving Hamlet, the world is stale and rank.",
+          "note": "In his first soliloquy Hamlet finds the world weary, flat and unprofitable, an unweeded garden held by rank things. He later tells Rosencrantz and Guildenstern that the goodly earth seems a sterile promontory and the majestic sky pestilent.",
+          "strands": [
+            "fallen"
+          ],
+          "terms": [],
+          "loci": "1.2; 2.2",
+          "links": []
+        },
+        {
+          "idea": "memory",
+          "weight": 2,
+          "stance": "The dead ask to be remembered, but the living forget.",
+          "note": "Hamlet vows to wipe his memory of all books and records so that the Ghost's command alone remains. He jokes bitterly that a great man must build churches to be remembered half a year. Dying, he asks Horatio to tell his story.",
+          "strands": [
+            "collective"
+          ],
+          "terms": [],
+          "loci": "1.5; 3.2; 5.2",
+          "links": []
+        },
+        {
+          "idea": "habit",
+          "weight": 1,
+          "stance": "Habit hardens us to evil or trains us in good.",
+          "note": "Hamlet fears that custom has hardened his mother's heart against feeling. He then tells her that abstinence grows easier with each repetition, since use can almost change nature. In the graveyard, custom lets the gravedigger sing at his work.",
+          "strands": [
+            "virtue",
+            "deadening"
+          ],
+          "terms": [],
+          "loci": "3.4; 5.1",
+          "links": []
+        },
+        {
+          "idea": "ritual",
+          "weight": 1,
+          "stance": "The dead are owed their rites, and withholding wrongs them.",
+          "note": "Laertes protests that Polonius was buried without noble rite or ceremony. At Ophelia's grave the priest refuses full service because her death was doubtful, and Laertes calls him churlish. The gravediggers complain that rank buys Christian burial.",
+          "strands": [
+            "burial"
+          ],
+          "terms": [],
+          "loci": "4.5; 5.1",
+          "links": []
+        },
+        {
+          "idea": "chance",
+          "weight": 1,
+          "stance": "Plots misfire and fall on those who made them.",
+          "note": "The First Player's speech denounces Fortune as a strumpet for Priam's fall. The Player King says our thoughts are ours but not their ends. Horatio sums up the deaths as accidental judgments, casual slaughters and mistaken purposes.",
+          "strands": [
+            "fortune"
+          ],
+          "terms": [],
+          "loci": "2.2; 3.2; 5.2",
           "links": []
         }
       ]
@@ -1649,6 +1748,110 @@
           ],
           "terms": [],
           "loci": "Part I",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Whatever we conceive very clearly and distinctly is true.",
+          "note": "Descartes takes clear and distinct conception as the general rule of truth. He admits that it is hard to tell what is distinctly conceived. The rule itself is certain only because God exists and is a perfect being.",
+          "strands": [
+            "divine"
+          ],
+          "terms": [],
+          "loci": "Part IV; Part VI",
+          "links": []
+        },
+        {
+          "idea": "self",
+          "weight": 2,
+          "stance": "The I that doubts everything must itself exist.",
+          "note": "Descartes supposes that nothing the senses present is real. He then sees that he, who thinks this, must be something. The thinking I survives universal doubt, and he takes its existence as the first principle of his philosophy.",
+          "strands": [
+            "cogito"
+          ],
+          "terms": [],
+          "loci": "Part IV",
+          "links": []
+        },
+        {
+          "idea": "mind",
+          "weight": 2,
+          "stance": "Reason is a universal instrument no machine can match.",
+          "note": "Descartes imagines machines made to resemble human bodies. Each of their organs needs a particular arrangement for each action, while reason serves on every occasion. No machine could practically have enough organs to act in all the ways reason lets us act.",
+          "strands": [
+            "separable",
+            "machine"
+          ],
+          "terms": [],
+          "loci": "Part IV; Part V",
+          "links": []
+        },
+        {
+          "idea": "logic",
+          "weight": 2,
+          "stance": "Syllogisms communicate what is known; they do not discover.",
+          "note": "Descartes examines the logic he studied and finds its syllogisms useful mainly for communicating what we already know. They do not serve to investigate the unknown. He replaces its many precepts with four rules of method.",
+          "strands": [
+            "new-method"
+          ],
+          "terms": [],
+          "loci": "Part II",
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "rejects",
+              "note": "The syllogism explains what is already known and is replaced by a method for finding out."
+            }
+          ]
+        },
+        {
+          "idea": "will",
+          "weight": 1,
+          "stance": "Only our thoughts are wholly in our power.",
+          "note": "The third maxim of the provisional morality holds that nothing but our thoughts is absolutely ours to command. After our best efforts, whatever external things still fail us should be treated as impossible. The will seeks only what the understanding presents as possible.",
+          "strands": [
+            "assent"
+          ],
+          "terms": [],
+          "loci": "Part III",
+          "links": []
+        },
+        {
+          "idea": "medicine",
+          "weight": 2,
+          "stance": "Knowledge of nature should yield surer rules of medicine.",
+          "note": "Descartes ranks health as the first good. Because the mind depends on bodily organs, he expects medicine to make men wiser. He supports the circulation of the blood with ligatures and venous valves, and resolves to devote his life to such knowledge.",
+          "strands": [
+            "experiment"
+          ],
+          "terms": [],
+          "loci": "Part V; Part VI",
+          "links": []
+        },
+        {
+          "idea": "progress",
+          "weight": 2,
+          "stance": "Knowledge advances when inquirers build on earlier work.",
+          "note": "Descartes wants inquirers to share experiments, so that each begins where the last left off and many lives are joined. Disciples who cling to an ancient authority cannot do this. He compares them to ivy that never rises above its tree.",
+          "strands": [
+            "knowledge"
+          ],
+          "terms": [],
+          "loci": "Part II; Part VI",
+          "links": []
+        },
+        {
+          "idea": "hypothesis",
+          "weight": 2,
+          "stance": "Supposed causes explain effects, and experience of effects confirms them.",
+          "note": "Descartes describes a new world formed from chaotic matter under God's laws. Later he says effects can be deduced from his principles in several ways, so experiments must decide. He denies circularity: causes explain effects, and known effects prove the causes.",
+          "strands": [
+            "suppose",
+            "test"
+          ],
+          "terms": [],
+          "loci": "Part V; Part VI",
           "links": []
         }
       ]

@@ -985,14 +985,123 @@
         {
           "idea": "animal",
           "weight": 1,
-          "stance": "Sentient beasts share in natural right.",
-          "note": "Every animal has ideas, and man differs from the beast here only in degree. Because animals feel, they have a claim not to be needlessly mistreated. A long note asks whether the orangutans described by travelers might be savage men.",
+          "stance": "Beasts follow instinct. Man chooses and can improve himself.",
+          "note": "Nature alone directs the beast, an ingenious machine, while man takes part as a free agent and can improve himself. In ideas they differ only in degree. Because animals feel, they have a claim not to be needlessly mistreated.",
           "strands": [
             "continuity",
             "kinship"
           ],
           "terms": [],
           "loci": "Preface; Part I; Note X",
+          "links": []
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "Dependence, not nature, makes men slaves.",
+          "note": "Multiplied wants make rich and poor depend on each other, so even the master is in some sense a slave. The sacrifices of free and savage peoples show man's natural disposition to liberty. The submission of the enslaved proves nothing against it.",
+          "strands": [
+            "natural-right"
+          ],
+          "terms": [],
+          "loci": "Part II",
+          "links": [
+            {
+              "to": "locke-treatise",
+              "type": "develops",
+              "note": "Liberty as a natural right becomes the measure of how far society has gone wrong."
+            }
+          ]
+        },
+        {
+          "idea": "government",
+          "weight": 2,
+          "stance": "Peoples took chiefs to protect their liberty, not lose it.",
+          "note": "Rousseau rejects conquest and paternal authority as sources of political right. Conqueror and conquered remain at war until the chief is freely chosen. Monarchy, aristocracy and democracy arose from the different degrees of inequality among those who founded each state.",
+          "strands": [
+            "consent",
+            "forms"
+          ],
+          "terms": [],
+          "loci": "Part II",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "The first laws bound the weak and strengthened the rich.",
+          "note": "The first laws destroyed natural liberty and turned usurpation into an irrevocable right for the benefit of a few. Rousseau had already asked in Part I whether the disorders that laws are meant to restrain arose together with the laws themselves.",
+          "strands": [
+            "instrument"
+          ],
+          "terms": [],
+          "loci": "Part I; Part II",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "The craving for esteem breeds rivalry, vice and some virtue.",
+          "note": "Once the best singer, dancer or the handsomest is noticed, public esteem acquires a value. Vanity, contempt, envy and shame follow. In later society the fury to distinguish oneself allows no rest and produces both the best and the worst in men.",
+          "strands": [
+            "vanity"
+          ],
+          "terms": [],
+          "loci": "Part II",
+          "links": []
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "The savage was happier than the restless citizen.",
+          "note": "The savage has a peaceful heart, a healthy body and no thought beyond present existence. The middle stage of early society was the happiest epoch. The civilized citizen toils without rest, and the rich enjoy their advantages only because others lack them.",
+          "strands": [
+            "elusive"
+          ],
+          "terms": [],
+          "loci": "Part I; Part II",
+          "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 2,
+          "stance": "War springs from property and states, not from natural man.",
+          "note": "Against Hobbes, Rousseau holds that solitary man needed no one and wished no one harm. War began when the claims of the strongest and the first occupier clashed. Wars between political bodies then killed more in one action than the state of nature had.",
+          "strands": [
+            "social"
+          ],
+          "terms": [],
+          "loci": "Part I; Part II",
+          "links": [
+            {
+              "to": "hobbes",
+              "type": "rejects",
+              "note": "War is not the natural condition. It begins with property and spreads with states."
+            }
+          ]
+        },
+        {
+          "idea": "technology",
+          "weight": 1,
+          "stance": "Tools weakened men, and iron and corn ruined mankind.",
+          "note": "The savage keeps strength and agility that civilized people have lost by relying on tools and machines. In Part II metallurgy and agriculture produce the great revolution. For the philosopher, iron and corn civilized men and ruined the human race.",
+          "strands": [
+            "weakens"
+          ],
+          "terms": [],
+          "loci": "Part I; Part II",
+          "links": []
+        },
+        {
+          "idea": "being",
+          "weight": 1,
+          "stance": "Society made being and appearing two different things.",
+          "note": "Once rank depended on property, talents and esteem, men had to seem what they were not. Rousseau says that to be and to appear became very different things. Pomp and knavery sprang from the distinction, and social life was reduced to appearances.",
+          "strands": [
+            "appearance"
+          ],
+          "terms": [],
+          "loci": "Part II",
           "links": []
         }
       ]
@@ -5808,6 +5917,11 @@
       "idea": "emotion",
       "id": "not-ground",
       "label": "Feeling cannot be the ground of morals"
+    },
+    {
+      "idea": "war",
+      "id": "social",
+      "label": "War begins with society, not nature"
     }
   ]
 }

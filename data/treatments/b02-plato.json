@@ -216,6 +216,103 @@
               "note": "Homer's joyless house of shades becomes a place for endless conversation with the heroes."
             }
           ]
+        },
+        {
+          "idea": "life-death",
+          "weight": 2,
+          "stance": "To fear death is to pretend to know the unknown.",
+          "note": "Socrates says no one knows whether death may be the greatest good. After the sentence he notes that his divine sign never opposed him during the trial. He infers that those who think death an evil are mistaken.",
+          "strands": [
+            "unknown"
+          ],
+          "terms": [],
+          "loci": "29a-b; 40a-41d; 42a",
+          "links": []
+        },
+        {
+          "idea": "duty",
+          "weight": 2,
+          "stance": "Weigh only whether an act is right, never the danger.",
+          "note": "Socrates says a good man asks only whether he acts rightly. He must keep the post the god gave him, as he kept his post in war. He cannot buy safety with silence, because silence would disobey the god.",
+          "strands": [
+            "divine",
+            "station"
+          ],
+          "terms": [],
+          "loci": "28b-30b; 37e-38a",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "No evil can happen to a good man.",
+          "note": "Socrates tells the court that Meletus and Anytus cannot injure him, since a bad man may not harm a better. Killing unjustly is a greater evil than dying. He repeats to the friendly jurors that the gods do not neglect a good man.",
+          "strands": [
+            "unharmed"
+          ],
+          "terms": [],
+          "loci": "30c-d; 41c-d",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Stand with the law even against the assembly.",
+          "note": "Socrates makes his defense in obedience to the law. He recalls that he alone opposed the illegal collective trial of the generals, at personal risk. He reminds the judges that their oath binds them to the laws.",
+          "strands": [
+            "rule-of-law"
+          ],
+          "terms": [],
+          "loci": "19a; 32a-c; 35c",
+          "links": []
+        },
+        {
+          "idea": "rhetoric",
+          "weight": 2,
+          "stance": "The only true eloquence is speaking the truth.",
+          "note": "Socrates opens by disclaiming ornamented speech. He admits to eloquence only if the word means the force of truth. He later refuses to win acquittal by appeals to pity, and would rather die than speak in that manner.",
+          "strands": [
+            "true"
+          ],
+          "terms": [],
+          "loci": "17a-18a; 34b-35d; 38d-e",
+          "links": []
+        },
+        {
+          "idea": "punishment",
+          "weight": 1,
+          "stance": "Unwilling wrongs call for instruction, not punishment.",
+          "note": "Socrates tells Meletus that no one knowingly corrupts neighbors who could then harm him. An unintended wrong deserves private warning and advice. He later warns his condemners that killing critics will not end reproach, and that they should improve themselves.",
+          "strands": [
+            "cure"
+          ],
+          "terms": [],
+          "loci": "25c-26a; 39c-d",
+          "links": []
+        },
+        {
+          "idea": "democracy",
+          "weight": 2,
+          "stance": "Whoever openly opposes the multitude's injustice will perish.",
+          "note": "Socrates explains why he kept to private life. No one who honestly fights the lawless deeds of a multitude survives for long. His example is the assembly's illegal trial of the generals, which he alone opposed.",
+          "strands": [
+            "mob"
+          ],
+          "terms": [],
+          "loci": "31c-32c",
+          "links": []
+        },
+        {
+          "idea": "poetry",
+          "weight": 1,
+          "stance": "Poets compose by inspiration, not by wisdom.",
+          "note": "Testing the oracle, Socrates turns to the poets. He finds that they do not understand the fine things they say. He compares them to diviners and soothsayers, who also speak by inspiration and not from wisdom.",
+          "strands": [
+            "inspired"
+          ],
+          "terms": [],
+          "loci": "22a-c",
+          "links": []
         }
       ]
     },
@@ -2565,6 +2662,16 @@
       "idea": "space",
       "id": "receptacle",
       "label": "A receptacle in which things come to be"
+    },
+    {
+      "idea": "life-death",
+      "id": "unknown",
+      "label": "No one knows what death is"
+    },
+    {
+      "idea": "good",
+      "id": "unharmed",
+      "label": "The good person cannot be harmed"
     }
   ]
 }

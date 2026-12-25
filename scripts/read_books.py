@@ -57,7 +57,7 @@ def split(text):
 
 
 def plain(s):
-    s = unicodedata.normalize('NFKD', re.sub(r'\[\d+\] ', '', s)).lower()
+    s = unicodedata.normalize('NFKD', re.sub(r'\[\d+\] |\b\d+:\d+(:\d+)?\b', '', s)).lower()
     return re.sub(r'[^a-z0-9]+', '', s)
 
 
@@ -180,8 +180,9 @@ def main():
     edit_sys = ('You edit an index of ideas in great books. Its entries were first written from memory. A reader has since gone through the book '
         'and noted passages with quotations. Judge each present entry strictly and fairly against those notes: supported, partly, wrong, or '
         'unsettled when the notes do not show it either way. The notes are a selection, so silence alone is not an error. Say what is wrong in one '
-        'sentence, or null. For an entry that is partly right or wrong, give a corrected stance and note, else null.\n\nThen list ideas the book '
-        'treats substantially that have no entry, and draft one for each. A stance is at most 10 plain words, the book\'s own claim. A note is 25 to '
+        'sentence, or null. For an entry that is partly right or wrong, give a corrected stance and note, else null.\n\nThen list the ideas '
+        'most central to the book that have no entry, eight at most and fewer if fewer deserve it, and draft one for each. Leave out any that would '
+        'mostly repeat a present entry. A stance is at most 10 plain words, the book\'s own claim. A note is 25 to '
         '45 words: what is said or shown, naming the passage, example or character. Short declarative sentences, no praise, no metaphors, no em '
         'dashes, no quotation longer than a few words. Use only what the notes support. positions are 1 to 3 position ids from that idea\'s list, '
         'or empty if none fits. where names the places in the book.\n\nThe ideas and their positions:\n' + listing)

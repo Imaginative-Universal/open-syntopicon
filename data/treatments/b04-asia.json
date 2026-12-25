@@ -840,6 +840,110 @@
      ],
      "loci": "ch. 39; ch. 42",
      "links": []
+    },
+    {
+     "idea": "knowledge",
+     "weight": 2,
+     "stance": "The farther one goes out, the less one knows.",
+     "note": "The Way of Heaven is seen without looking out of the window. To know and think one does not know is highest. False conceit of knowledge is a disease. The ancient adepts kept the people simple, since much knowledge makes them hard to govern.",
+     "strands": [
+      "ignorance"
+     ],
+     "terms": [],
+     "loci": "ch. 47; ch. 65; ch. 71",
+     "links": []
+    },
+    {
+     "idea": "law",
+     "weight": 2,
+     "stance": "The more laws are displayed, the more thieves appear.",
+     "note": "Chapter 57 argues that multiplying prohibitions makes the people poorer and that displaying legislation increases robbers. A sage is cited for the alternative. He does nothing on purpose and keeps still, and the people transform and correct themselves.",
+     "strands": [
+      "multiply"
+     ],
+     "terms": [],
+     "loci": "ch. 57",
+     "links": []
+    },
+    {
+     "idea": "temperance",
+     "weight": 2,
+     "stance": "For ruling people and serving heaven, nothing equals moderation.",
+     "note": "Chapter 59 says moderation restores one's original state, stores up the Way's virtue and fits one to rule. Chapter 67 names economy among three prized things and makes it the source of liberality. Chapter 46 says contentment alone gives lasting sufficiency.",
+     "strands": [
+      "nothing-excess"
+     ],
+     "terms": [],
+     "loci": "ch. 46; ch. 59; ch. 67",
+     "links": []
+    },
+    {
+     "idea": "technology",
+     "weight": 1,
+     "stance": "Let people have tools and boats but not use them.",
+     "note": "In the small state of chapter 80, labor-multiplying abilities go unused. Boats and carriages stand idle, and weapons are not employed. The people return to knotted cords in place of writing and are content with their simple life.",
+     "strands": [
+      "simplicity"
+     ],
+     "terms": [],
+     "loci": "ch. 80",
+     "links": []
+    },
+    {
+     "idea": "ritual",
+     "weight": 2,
+     "stance": "Ritual is thinned-out good faith and the start of disorder.",
+     "note": "Chapter 38 treats ceremonial propriety as a weakened form of loyalty and good faith. It marks where disorder begins. Chapter 18 makes a related claim: benevolence and righteousness came into vogue only when the great Way ceased to be observed.",
+     "strands": [
+      "empty"
+     ],
+     "terms": [
+      "li-ritual"
+     ],
+     "loci": "ch. 18; ch. 38",
+     "links": [
+      {
+       "to": "analects",
+       "type": "rejects",
+       "note": "Ritual, which orders persons for Confucius, is a sign that good faith has thinned."
+      }
+     ]
+    },
+    {
+     "idea": "progress",
+     "weight": 2,
+     "stance": "Praised morality appears only after the Way is lost.",
+     "note": "Chapter 18 says benevolence and righteousness came into vogue when the great Way was no longer observed. Praised virtues and cleverness are thus signs of decline. Chapter 19 says giving up sageness and wisdom would benefit the people a hundredfold.",
+     "strands": [
+      "decline"
+     ],
+     "terms": [],
+     "loci": "ch. 18; ch. 19; ch. 38",
+     "links": []
+    },
+    {
+     "idea": "change",
+     "weight": 2,
+     "stance": "All things flourish and then return to their root.",
+     "note": "Chapter 16 watches all things go through their activity and then return to their original state. This return to the root is stillness, and it is their unchanging rule. Chapter 58 adds that misery and happiness turn into each other without a knowable end.",
+     "strands": [
+      "return"
+     ],
+     "terms": [],
+     "loci": "ch. 16; ch. 58",
+     "links": []
+    },
+    {
+     "idea": "self",
+     "weight": 1,
+     "stance": "Knowing and overcoming oneself ranks above knowing and overcoming others.",
+     "note": "Chapter 33 ranks self-knowledge above knowledge of other men, and self-mastery above mastery of others. Chapter 13 traces liability to great calamity to having a body that one calls oneself. Chapter 22 says the sage shines because he avoids self-display.",
+     "strands": [
+      "know"
+     ],
+     "terms": [],
+     "loci": "ch. 13; ch. 22; ch. 33",
+     "links": []
     }
    ]
   },
@@ -2451,6 +2555,123 @@
       "kala"
      ],
      "loci": "8.17-19; 11.26-32",
+     "links": []
+    },
+    {
+     "idea": "immortality",
+     "weight": 2,
+     "stance": "The spirit outlasts the body and is born again.",
+     "note": "Krishna tells Arjuna the spirit was never born and changes bodies like worn clothes. The quality dominant at death shapes the next birth. One who fails in yoga is reborn in a good home and resumes the striving.",
+     "strands": [
+      "rebirth",
+      "soul"
+     ],
+     "terms": [],
+     "loci": "Chapters II, VI, XIV, XVIII",
+     "links": [
+      {
+       "to": "upanishads",
+       "type": "develops",
+       "note": "The undying self and its rebirths become a reason for a warrior to act."
+      }
+     ]
+    },
+    {
+     "idea": "self",
+     "weight": 2,
+     "stance": "The self is its own friend or its own foe.",
+     "note": "Krishna says a person must raise the self by the soul, since an unruled self becomes an enemy. The fool, cheated by self, thinks he is the doer. In truth, actions arise from the qualities of nature.",
+     "strands": [
+      "true-self",
+      "divided"
+     ],
+     "terms": [
+      "atman"
+     ],
+     "loci": "Chapters III, VI, XIII",
+     "links": []
+    },
+    {
+     "idea": "religion",
+     "weight": 2,
+     "stance": "Refuge in the Lord surpasses scripture and rites.",
+     "note": "Krishna rejects those who extol the letter of the Vedas for heaven and power. He grants faith even to worshippers of lesser gods, though their reward passes. Finally he tells Arjuna to let go of rites and take refuge in him alone.",
+     "strands": [
+      "inner",
+      "tolerance"
+     ],
+     "terms": [],
+     "loci": "Chapters II, VII, XVII, XVIII",
+     "links": []
+    },
+    {
+     "idea": "pleasure",
+     "weight": 2,
+     "stance": "Sense pleasures end in grief; the spirit's pleasure lasts.",
+     "note": "Krishna says the joys of sense begin, end and breed grief. He ranks pleasures by quality. The best is bitter at first and then sweet, sense pleasure turns bitter, and the lowest is sloth. The sage takes joy and grief alike.",
+     "strands": [
+      "ranked",
+      "suspect"
+     ],
+     "terms": [],
+     "loci": "Chapters V, XIV, XVIII",
+     "links": []
+    },
+    {
+     "idea": "mind",
+     "weight": 2,
+     "stance": "The wavering mind can be stilled by practice.",
+     "note": "Krishna compares the yogi's mind, shut off from the senses, to a lamp sheltered from wind. Arjuna doubts that the heart can be tamed. Krishna admits it is hard and wavering, but says habitual self-command can restrain it.",
+     "strands": [
+      "empty"
+     ],
+     "terms": [],
+     "loci": "Chapter VI",
+     "links": []
+    },
+    {
+     "idea": "labor",
+     "weight": 2,
+     "stance": "One's allotted work, done as worship, leads to perfection.",
+     "note": "Krishna says the work of the four orders follows the qualities inborn in each. Whoever does his allotted work with diligence and contentment, as worship of the Source of all, reaches perfection. Work without desire for results does not bind.",
+     "strands": [
+      "calling"
+     ],
+     "terms": [],
+     "loci": "Chapter XVIII",
+     "links": []
+    },
+    {
+     "idea": "one-many",
+     "weight": 2,
+     "stance": "The many beings issue from One and return to it.",
+     "note": "In sacrifice the offering, the fire and the eater are all Brahm. Separate living things come from One and blend into it again. Yet Krishna says things exist in him as air moves in space, while he remains apart.",
+     "strands": [
+      "monism",
+      "emanation"
+     ],
+     "terms": [
+      "brahman"
+     ],
+     "loci": "Chapters IV, IX, XIII, XVIII",
+     "links": [
+      {
+       "to": "upanishads",
+       "type": "develops",
+       "note": "The one Brahman behind all things is now also Krishna, a personal Lord."
+      }
+     ]
+    },
+    {
+     "idea": "beauty",
+     "weight": 1,
+     "stance": "The divine form is splendid and terrifying at once.",
+     "note": "Granted divine sight, Arjuna sees Krishna's cosmic form. He adores and quakes at its splendour. He is glad to have seen the marvel, but fear mingles with joy, and he asks for the gentle human shape again.",
+     "strands": [
+      "sublime"
+     ],
+     "terms": [],
+     "loci": "Chapter XI",
      "links": []
     }
    ]
@@ -4665,6 +4886,16 @@
    "idea": "government",
    "id": "non-action",
    "label": "Ruling by not interfering"
+  },
+  {
+   "idea": "law",
+   "id": "multiply",
+   "label": "More laws make more crime"
+  },
+  {
+   "idea": "change",
+   "id": "return",
+   "label": "Things return to their source"
   }
  ]
 }
