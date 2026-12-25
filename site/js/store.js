@@ -19,7 +19,12 @@ export async function load() {
   db.works.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
   for (const w of db.works) db.work.set(w.id, w);
   for (const i of db.ideas) { db.idea.set(i.id, i); i.strand = new Map(i.strands.map((x) => [x.id, x])); }
-  for (const t of db.lexicon) { db.term.set(t.id, t); t.key = fold(`${t.term} ${t.translit} ${t.id.replace(/-/g, ' ')} ${t.gloss}`); }
+  for (const t of db.lexicon) { db.term.set(t.id, t);
+    const name = t.id.replace(/-/g, ' ');
+    // Greek upsilon is written y or u: thymos, thumos.
+    const other = t.lang === 'grc' ? name.replace(/y/g, 'u') : '';
+    t.key = fold(`${t.term} ${t.translit} ${name} ${other} ${t.gloss}`);
+  }
   for (const c of db.canons) db.canon.set(c.id, c);
   for (const l of db.langs) db.lang.set(l.id, l.name);
   for (const a of db.arcs) db.arc.set(a.idea, a);
