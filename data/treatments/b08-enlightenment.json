@@ -42,8 +42,8 @@
         {
           "idea": "sin",
           "weight": 2,
-          "stance": "Pride is the vice a Yahoo can least afford.",
-          "note": "The last chapter names the target. Gulliver can tolerate a lawyer, a pickpocket or a fool, but loses all patience when a lump of deformity and disease is smitten with pride. His own contempt for mankind is the same vice.",
+          "stance": "Pride is absurd in a creature as wretched as man.",
+          "note": "In the last chapter Gulliver says he can bear every human vice and folly as natural, except pride in a lump of deformity and disease. The Houyhnhnms, governed by reason, take no pride in their good qualities.",
           "strands": [
             "pride"
           ],
@@ -126,8 +126,8 @@
         {
           "idea": "poetry",
           "weight": 3,
-          "stance": "Satire changes the scale until the reader sees himself.",
-          "note": "A plain seaman's report, with maps and measurements, makes the familiar strange by shrinking it, enlarging it and handing it to horses. The narrator never sees the joke, so the reader must judge both Europe and Gulliver.",
+          "stance": "A change of scale makes human grandeur look ridiculous.",
+          "note": "Tiny Lilliputians and giant Brobdingnagians make European titles, parties and finery look absurd. Gulliver often reports this with a straight face, as when he praises England to the king. At other times he is openly ironic, as on soldiers and colonies.",
           "strands": [
             "comic"
           ],
@@ -170,6 +170,105 @@
           ],
           "terms": [],
           "loci": "III.7-8",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 3,
+          "stance": "True reason convinces at once and leaves nothing to dispute.",
+          "note": "Among the Houyhnhnms reason is immediate conviction, unclouded by passion or interest. They affirm or deny only what is certain. Their decrees merely exhort, since no rational creature can disobey reason. Human argument on both sides of a question puzzles them.",
+          "strands": [
+            "immediate"
+          ],
+          "terms": [],
+          "loci": "IV.5; IV.7-8; IV.10",
+          "links": []
+        },
+        {
+          "idea": "relation",
+          "weight": 3,
+          "stance": "Nothing is great or little except by comparison.",
+          "note": "Gulliver, a giant in Lilliput, becomes tiny in Brobdingnag and agrees with the philosophers that size is comparative. A giant nurse's skin disgusts him, yet a Lilliputian once found his own face shocking up close. Among giants he avoids his reflection.",
+          "strands": [
+            "comparative"
+          ],
+          "terms": [],
+          "loci": "II.1; II.3; II.5; II.8",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Titles and distinctions reward agility, servility and infamy, not merit.",
+          "note": "Lilliputian courtiers win coloured silks by leaping over and creeping under a stick. The King of Brobdingnag mocks titles among creatures so small. On Glubbdubdrib the dead confess that they gained greatness and wealth through incest and by prostituting wives and daughters.",
+          "strands": [
+            "vanity"
+          ],
+          "terms": [],
+          "loci": "I.3; II.3; II.5; III.8",
+          "links": []
+        },
+        {
+          "idea": "tyranny",
+          "weight": 2,
+          "stance": "Despots rule by terror, but subjects can resist them.",
+          "note": "Lilliputians dread praise of their emperor's mercy because it signals cruel punishment. Laputa's king hovers over rebellious towns to cut off their sun, yet his subjects know how far to resist. Caesar's ghost admits that Brutus's killing of him surpassed his own deeds.",
+          "strands": [
+            "fear",
+            "techniques",
+            "resist"
+          ],
+          "terms": [],
+          "loci": "I.7; III.3; III.6-7",
+          "links": []
+        },
+        {
+          "idea": "custom",
+          "weight": 2,
+          "stance": "Customs are often arbitrary, yet men die for them.",
+          "note": "A royal edict on breaking eggs, issued after a child cut his finger, leads eleven thousand to die rather than comply. Gulliver, used to giants, finds English finery laughable. Munodi's inherited methods prosper while his neighbours scorn him for keeping them.",
+          "strands": [
+            "relativity",
+            "tradition"
+          ],
+          "terms": [],
+          "loci": "I.4; I.6; II.3; III.4",
+          "links": []
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Discipline and good example should form both sexes early.",
+          "note": "Lilliput distrusts parents and raises most children in public nurseries, teaching honour, justice and courage through plain living. The Houyhnhnms train both sexes in temperance, industry, exercise and cleanliness. Gulliver's master thinks it monstrous to educate females differently from males.",
+          "strands": [
+            "habituation"
+          ],
+          "terms": [],
+          "loci": "I.6; IV.8",
+          "links": []
+        },
+        {
+          "idea": "history",
+          "weight": 2,
+          "stance": "Modern history is falsified by writers who sell their praise.",
+          "note": "On Glubbdubdrib Gulliver questions the dead and learns that venal writers credited cowards with exploits and fools with wise counsel. Great events had contemptible causes. The King of Brobdingnag had already judged England's last century a heap of conspiracies, rebellions and murders.",
+          "strands": [
+            "critique"
+          ],
+          "terms": [],
+          "loci": "II.6; III.7-8",
+          "links": []
+        },
+        {
+          "idea": "alienation",
+          "weight": 2,
+          "stance": "Admiring perfect reason makes human company unbearable.",
+          "note": "After leaving the Houyhnhnms, Gulliver would rather live alone on an island than return to human society. The speech of the sailors who find him sounds monstrous. At home he will not let his family touch his bread, and he prefers the company of horses.",
+          "strands": [
+            "society"
+          ],
+          "terms": [],
+          "loci": "IV.10-12",
           "links": []
         }
       ]
@@ -1677,6 +1776,107 @@
               "note": "The Discourse's fall into society is retold as a possible ennoblement."
             }
           ]
+        },
+        {
+          "idea": "monarchy",
+          "weight": 2,
+          "stance": "Monarchy is the most vigorous government and serves private will.",
+          "note": "No government has more force, and in none does the particular will hold more sway. Kings gain by a weak people. Courts raise petty intriguers, while the public seldom chooses badly. Machiavelli's Prince is read as a book for republicans.",
+          "strands": [
+            "fall"
+          ],
+          "terms": [],
+          "loci": "III.6",
+          "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 2,
+          "stance": "War is a relation between states, not between men.",
+          "note": "Individuals are enemies only by accident, as soldiers. Once they lay down their arms they become merely men again, and no one may kill them. Conquest therefore gives no right to enslave. It leaves master and slave still at war.",
+          "strands": [
+            "social",
+            "just"
+          ],
+          "terms": [],
+          "loci": "I.4",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Justice among men needs conventions, laws and equal rights.",
+          "note": "Rousseau sets out to join justice with utility. He grants a universal justice from God and reason, but finds it ineffective among men without laws. Equal rights rest on self-preference, since each person voting for all also decides for himself.",
+          "strands": [
+            "contract",
+            "fairness"
+          ],
+          "terms": [],
+          "loci": "I, opening; II.4; II.6",
+          "links": []
+        },
+        {
+          "idea": "aristocracy",
+          "weight": 2,
+          "stance": "Elective aristocracy is best, and hereditary aristocracy is worst.",
+          "note": "Rousseau names three sorts of aristocracy: natural, elective and hereditary. It is best that the wisest govern the many, if they govern for the people's profit. He warns that their corporate interest can weaken the direction given by the general will.",
+          "strands": [
+            "rule-of-best",
+            "natural",
+            "birth"
+          ],
+          "terms": [],
+          "loci": "III.5; III.10, note",
+          "links": []
+        },
+        {
+          "idea": "wealth",
+          "weight": 2,
+          "stance": "The community turns possession into property and keeps superior right.",
+          "note": "First occupancy holds only for unclaimed land, limited to need and worked by labour. Each owner's right stays subordinate to the community's right over all. The social state benefits men only when all have something and none has too much.",
+          "strands": [
+            "property",
+            "inequality"
+          ],
+          "terms": [],
+          "loci": "I.9; II.11",
+          "links": []
+        },
+        {
+          "idea": "tyranny",
+          "weight": 2,
+          "stance": "The tyrant usurps royal authority; the despot usurps sovereignty.",
+          "note": "The tyrant seizes power against the laws but governs by them. The despot sets himself above the laws. Usurpers use public terror to pass destructive laws. When government usurps sovereignty, the compact is broken and citizens are forced, but not bound, to obey.",
+          "strands": [
+            "techniques"
+          ],
+          "terms": [],
+          "loci": "II.10; III.8; III.10",
+          "links": []
+        },
+        {
+          "idea": "opinion",
+          "weight": 1,
+          "stance": "Public opinion judges morals, and the censor only declares it.",
+          "note": "As law declares the general will, the censorship declares the public judgment. The censor applies that judgment to particular cases and cannot overrule it. Honour takes its law from opinion. Censorship may preserve morality but can never restore it once lost.",
+          "strands": [
+            "public"
+          ],
+          "terms": [],
+          "loci": "IV.7",
+          "links": []
+        },
+        {
+          "idea": "punishment",
+          "weight": 1,
+          "stance": "The state may execute only those too dangerous to spare.",
+          "note": "The malefactor breaks the social treaty and is put to death less as a citizen than as an enemy. Yet no one may be killed merely as an example if he can safely live. Frequent punishments are a sign of weak government.",
+          "strands": [
+            "deterrence"
+          ],
+          "terms": [],
+          "loci": "II.5",
+          "links": []
         }
       ]
     },
@@ -3385,8 +3585,8 @@
         {
           "idea": "revolution",
           "weight": 3,
-          "stance": "To demolish a constitution on theory is ruin.",
-          "note": "The Revolution of 1688 was made to preserve ancient laws and liberties, not to found a right of cashiering kings. France levelled everything to rebuild on speculation. The outcome foreseen is confiscation, paper money, a mutinous army and at last a popular general as master.",
+          "stance": "Reform should preserve the state; revolution is a last resort.",
+          "note": "The Revolution of 1688 preserved ancient laws and gave no right to cashier kings. France destroyed what it could have reformed. Burke condemns the confiscation and paper money already imposed, and predicts that a popular general will become master of the republic.",
           "strands": [
             "conservative"
           ],
@@ -3554,6 +3754,107 @@
           "terms": [],
           "loci": "",
           "links": []
+        },
+        {
+          "idea": "constitution",
+          "weight": 3,
+          "stance": "A good constitution is inherited, mixed and balanced.",
+          "note": "Britain keeps church, monarchy, aristocracy and democracy, each in its existing measure. Opposed interests check one another and force compromise. Old establishments grew from necessity and experience, and theories were drawn from them later. The National Assembly has no external control.",
+          "strands": [
+            "mixed",
+            "separation"
+          ],
+          "terms": [],
+          "loci": "passages on the old French orders",
+          "links": []
+        },
+        {
+          "idea": "wealth",
+          "weight": 2,
+          "stance": "Property must be secure, and it is by nature unequal.",
+          "note": "Great estates form a rampart around lesser holdings. The seizure of Church lands therefore endangers every owner. The assignats, paper money secured on those lands, infect landed property with speculation. Burke holds that no state ever enriched itself by confiscating from its citizens.",
+          "strands": [
+            "property",
+            "capital"
+          ],
+          "terms": [],
+          "loci": "passages on representation of property, Church confiscation and the assignats",
+          "links": []
+        },
+        {
+          "idea": "change",
+          "weight": 2,
+          "stance": "A state must be able to change to survive.",
+          "note": "Conservation requires correction, so only the damaged part should be renewed through the parts still sound. Rage pulls down in half an hour what foresight builds in a century. Burke would alter only to preserve, repairing in the style of the old building.",
+          "strands": [
+            "development"
+          ],
+          "terms": [],
+          "loci": "discussion of the Restoration and 1688; passages on reform; conclusion",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "All have equal rights, but not to equal things.",
+          "note": "Men have real rights to justice and the fruits of their industry. The citizen's claim to property comes before that of the state's creditor. Burke therefore condemns robbing the clergy to pay the public debt. Justice is itself the standing policy of civil society.",
+          "strands": [
+            "due"
+          ],
+          "terms": [],
+          "loci": "passages on the real rights of men and on Church confiscation",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Human will is subject to an eternal, immutable law.",
+          "note": "Each state's contract is a clause in the primeval contract of eternal society. Jurisprudence is the collected reason of ages, and prescription belongs to natural law. Burke wants judges independent of the supreme power, as in the old parlements, not sworn to the Assembly's changing orders.",
+          "strands": [
+            "natural",
+            "rule-of-law"
+          ],
+          "terms": [],
+          "loci": "passages on the social contract, prescription and the French judiciary",
+          "links": []
+        },
+        {
+          "idea": "power",
+          "weight": 2,
+          "stance": "Power is a trust and must be restrained.",
+          "note": "Liberty, when men act in bodies, is power, so its use must be watched. Even sovereign will is morally bound by permanent reason. The National Assembly has no fundamental law or usage to restrain it. Sudden supremacy intoxicates the obscure lawyers who fill it.",
+          "strands": [
+            "legitimate",
+            "checked",
+            "corrupts"
+          ],
+          "terms": [],
+          "loci": "opening on French liberty; discussion of 1688; passages on the National Assembly",
+          "links": []
+        },
+        {
+          "idea": "tyranny",
+          "weight": 2,
+          "stance": "Destroying old restraints opens the way to despotism.",
+          "note": "The Assembly seizes the property of whole classes unheard and untried, under the name of the rights of men. Once fealty is destroyed, kings rule by preventive murder and confiscation. With the orders abolished, a restored monarchy could be the most arbitrary power yet seen.",
+          "strands": [
+            "techniques"
+          ],
+          "terms": [],
+          "loci": "passages on the end of chivalry, Church confiscation and the abolition of orders",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Natural feelings instruct reason and support public order.",
+          "note": "Pity and terror at the fall of the French royal family teach moral lessons. Burke says a theatre audience would reject the excuses made for such crimes. Theorists of rights harden the heart. Laws need public affections, and a country must be lovely to be loved.",
+          "strands": [
+            "moral-sentiment"
+          ],
+          "terms": [],
+          "loci": "passages on 6 October 1789, the theatre and Dr. Price's sermon",
+          "links": []
         }
       ]
     },
@@ -3564,8 +3865,8 @@
         {
           "idea": "gender",
           "weight": 3,
-          "stance": "Women are made weak by education, not by nature.",
-          "note": "A false system of education treats women as females rather than as human creatures and trains them only to please. Rousseau's Sophie, Dr Gregory's advice and Milton's Eve are examined in turn. What passes for woman's nature is the effect of confinement, flattery and dependence.",
+          "stance": "Education, far more than nature, makes women weak.",
+          "note": "Wollstonecraft grants men greater natural bodily strength. She argues that false education, confinement and flattery increase women's weakness and create their supposed sexual character. Against Rousseau she explains girls' love of dress by habit. Soldiers, similarly taught, show similar faults.",
           "strands": [
             "made",
             "equal-capacity"
@@ -3738,6 +4039,108 @@
           "terms": [],
           "loci": "ch. 3",
           "links": []
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "Virtue cannot grow without independence.",
+          "note": "The dedication calls independence the basis of every virtue. Chapter 2 calls liberty the mother of virtue. Independence means earning one's own subsistence. Answering Rousseau, Wollstonecraft wants women to have power over themselves, not over men.",
+          "strands": [
+            "emancipation",
+            "autonomy"
+          ],
+          "terms": [],
+          "loci": "Dedication; ch. 2; ch. 4; ch. 5; ch. 9; ch. 12",
+          "links": []
+        },
+        {
+          "idea": "duty",
+          "weight": 2,
+          "stance": "Duties bind only through reason and bring rights with them.",
+          "note": "A woman's first duty is to herself as a rational creature. Her next is as a citizen, which includes motherhood. Parents who neglect their duties forfeit their rights. If women have no rights, they can owe no duties.",
+          "strands": [
+            "station",
+            "conscience",
+            "filial"
+          ],
+          "terms": [],
+          "loci": "Dedication; ch. 2; ch. 9; ch. 11; ch. 13",
+          "links": []
+        },
+        {
+          "idea": "power",
+          "weight": 2,
+          "stance": "Unreasoned power corrupts both its holders and its subjects.",
+          "note": "Absolute power degrades whoever holds it. Kings, husbands and parents demand blind obedience and fear the scrutiny of reason. Women denied rights gain an illicit sway through beauty and weakness. Wollstonecraft compares it to the power of despots.",
+          "strands": [
+            "corrupts"
+          ],
+          "terms": [],
+          "loci": "ch. 1; ch. 2; ch. 3; ch. 10; ch. 12; ch. 13",
+          "links": []
+        },
+        {
+          "idea": "slavery",
+          "weight": 2,
+          "stance": "Women's civil subjection is slavery and degrades both sexes.",
+          "note": "Wollstonecraft calls women slaves in a political and civil sense. Fordyce's submissive wife is a domestic drudge. Girls' blind obedience to parents prepares them for the slavery of marriage. Dependence breeds cunning and debases master and dependent alike.",
+          "strands": [
+            "women"
+          ],
+          "terms": [],
+          "loci": "Dedication; ch. 5; ch. 11; ch. 12",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "True religion is reasoned love of a just God.",
+          "note": "Worship should rest on God's wisdom and goodness, not on blind submission to power. Wollstonecraft condemns compulsory school and college worship as empty ceremony. She calls eternal damnation blasphemous. Religion improves morals only when it is founded on reason.",
+          "strands": [
+            "reason",
+            "inner"
+          ],
+          "terms": [],
+          "loci": "ch. 3; ch. 5; ch. 12; ch. 13",
+          "links": []
+        },
+        {
+          "idea": "immortality",
+          "weight": 2,
+          "stance": "An immortal soul must improve its understanding, in either sex.",
+          "note": "Wollstonecraft grounds immortality on the perfectibility of human reason. This life is an education for another. If woman has an immortal soul, she too must improve her understanding. Were we mortal, cautious prudence and present pleasure would be the wiser course.",
+          "strands": [
+            "soul"
+          ],
+          "terms": [],
+          "loci": "ch. 2; ch. 4; ch. 5",
+          "links": []
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "Modesty and chastity bind men as much as women.",
+          "note": "Chapter 7 describes modesty as purity of mind in cultivated people, not ignorance or coyness. Appetite is natural to both sexes and must be governed by reason. Chapter 8 names want of chastity in men as the grand cause of female weakness and depravity.",
+          "strands": [
+            "self-mastery",
+            "excess"
+          ],
+          "terms": [],
+          "loci": "ch. 5; ch. 7; ch. 8; ch. 13",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Guarding reputation is not the same as being virtuous.",
+          "note": "Women are taught to protect their reputation for chastity rather than chastity itself. A fallen woman cannot regain respect, while men keep theirs. Wollstonecraft rejects the honour in Richardson's Clarissa that can be lost without consent. God's view is the true standard.",
+          "strands": [
+            "vanity",
+            "true"
+          ],
+          "terms": [],
+          "loci": "ch. 4; ch. 8",
+          "links": []
         }
       ]
     },
@@ -3795,7 +4198,7 @@
           "idea": "revolution",
           "weight": 3,
           "stance": "The dawn of liberty ended in terror and conquest.",
-          "note": "To be alive in that dawn was bliss, with human nature seeming born again. Then came the September massacres, the Terror and Britain's war on France, which the poet could not support. When the Republic turned conqueror he yielded up moral questions in despair.",
+          "note": "To be alive in that dawn was bliss. Britain's war on France shook the poet's moral nature, and foreign war helped drive France into terror. France then turned to conquest. He sought certainty in abstract reason, and only that search ended in despair.",
           "strands": [
             "betrayed"
           ],
@@ -3825,7 +4228,7 @@
           "idea": "education",
           "weight": 2,
           "stance": "A child learns best left free among natural things.",
-          "note": "Skating, nutting and wandering taught more than lessons, and Cambridge left little mark. The modern model child, stuffed with knowledge and watched at every step, is a dwarf man with no room to forget himself. Children need old tales and their own liberty.",
+          "note": "Boyish sports in nature school the poet through danger and desire. The model child of modern instruction is an unnatural growth, and the trainer is to blame. Cambridge breeds unworthy rivalry, yet as a midway world it matures him by degrees.",
           "strands": [
             "nature"
           ],
@@ -3917,6 +4320,105 @@
               "note": "The Elements appears by name as the stone to be saved from the deluge."
             }
           ]
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Human beings are born of dust yet deserve reverence.",
+          "note": "Shepherds seen among the mountains teach the young poet to revere the human form, though they share common vices. Man is kindred to the worm yet crown of visible nature. London's misery does not overthrow this trust. The mind surpasses the earth in beauty.",
+          "strands": [
+            "wretched-great",
+            "good-by-nature"
+          ],
+          "terms": [],
+          "loci": "1850 text: Books III, VIII, XIV",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "Love begins with the mother and must rise to God.",
+          "note": "The infant's love for its mother spreads to a flower and binds the child to nature. Later the poet's love of natural things gains human tenderness. The closing book says human passion is pitiable unless a higher, adoring love hallows it.",
+          "strands": [
+            "charity"
+          ],
+          "terms": [],
+          "loci": "1850 text: Books II, IV, IX, XIII, XIV",
+          "links": []
+        },
+        {
+          "idea": "equality",
+          "weight": 2,
+          "stance": "Nature does not bar the many from human worth.",
+          "note": "The poet asks why millions may not be what one person is. He looks for worth among rural labourers and talks with wanderers on lonely roads. He finds real feeling and sense there, and blames human injustice for much that weighs people down.",
+          "strands": [
+            "natural"
+          ],
+          "terms": [],
+          "loci": "1850 text: Book XIII; also Book IX",
+          "links": []
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "Liberty is innocent of the crimes done in her name.",
+          "note": "The young poet hails liberty in France and hates absolute rule and arbitrary imprisonment. The Terror kills under liberty's name, yet he holds her innocent. The northern shepherd shows another freedom, a life of hope and hazard in his own work.",
+          "strands": [
+            "emancipation"
+          ],
+          "terms": [],
+          "loci": "1850 text: Books VI, VIII, IX, X",
+          "links": []
+        },
+        {
+          "idea": "wisdom",
+          "weight": 2,
+          "stance": "Genuine knowledge joins head and heart and brings peace.",
+          "note": "After his moral crisis, the poet's sister keeps him in touch with his true self. Nature, helped by human love, leads him back to counsels between head and heart. From these grows a peaceful knowledge that formal proof had not given him.",
+          "strands": [
+            "practical"
+          ],
+          "terms": [],
+          "loci": "1850 text: Book XI",
+          "links": []
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "Happiness is found in this common world or nowhere.",
+          "note": "Revolutionary hope stirs the poet because it concerns the world of all of us, not Utopia or a secluded island. He also finds calm happiness walking round his home lake. The last book places the highest bliss in awareness of one's divine origin.",
+          "strands": [
+            "contemplation",
+            "beatitude"
+          ],
+          "terms": [],
+          "loci": "1850 text: Books IV, XI, XIV",
+          "links": []
+        },
+        {
+          "idea": "custom",
+          "weight": 2,
+          "stance": "Custom binds society but can deaden the soul.",
+          "note": "The poet admires Burke for defending social ties endeared by custom against upstart theory. Yet he remembers the early Revolution as a time when custom gave way to romance. The last book warns that use and custom bow down the soul.",
+          "strands": [
+            "tradition",
+            "critique"
+          ],
+          "terms": [],
+          "loci": "1850 text: Books VII, XI, XIV",
+          "links": []
+        },
+        {
+          "idea": "citizen",
+          "weight": 2,
+          "stance": "Conscience can set a person against his own country.",
+          "note": "When Britain goes to war with revolutionary France, the poet suffers the first shock to his moral nature. He had been rooted in patriotism and is torn from it. The war sours his affections and opens the way to false conclusions.",
+          "strands": [
+            "dissent"
+          ],
+          "terms": [],
+          "loci": "1850 text: Books X, XI",
+          "links": []
         }
       ]
     },
@@ -4708,7 +5210,7 @@
           "idea": "aristocracy",
           "weight": 2,
           "stance": "Rank without good sense earns no deference.",
-          "note": "Lady Catherine de Bourgh forbids the match as a pollution of Pemberley. Elizabeth answers that Darcy is a gentleman and she a gentleman's daughter: so far they are equal. Her uncle Gardiner, who lives by trade, is the best-bred man in the book.",
+          "note": "Lady Catherine tells Elizabeth to stay in the sphere of her birth. Elizabeth answers that Darcy is a gentleman and she a gentleman's daughter, so they are equal. Mr Gardiner lives by trade, yet his intelligence and manners make Elizabeth proud at Pemberley.",
           "strands": [
             "critique"
           ],
@@ -4719,13 +5221,89 @@
         {
           "idea": "custom",
           "weight": 2,
-          "stance": "Manners are where character shows and is judged.",
-          "note": "Elizabeth tells Darcy that his proposal would have pained her more to refuse had he behaved in a more gentlemanlike manner. The phrase tortures him for months. Balls, calls and dinners are the whole field of action, and civility is the test applied there.",
+          "stance": "Civility matters morally, but manners can misrepresent character.",
+          "note": "Elizabeth tells Darcy he has not behaved in a gentlemanlike manner. Mrs Annesley shows true breeding by easing an awkward visit. Yet Wickham's pleasing manner passes for virtue, and Georgiana's shyness is taken for pride.",
           "strands": [
             "ritual"
           ],
           "terms": [],
           "loci": "ch. 18; ch. 34; ch. 58",
+          "links": []
+        },
+        {
+          "idea": "judgment",
+          "weight": 3,
+          "stance": "Judging people fairly requires evidence, patience and distrust of vanity.",
+          "note": "Jane excuses everyone, while Elizabeth trusts her own quick wit. Darcy's letter makes Elizabeth weigh rival accounts and reverse her verdict. At Pemberley the housekeeper's long acquaintance with Darcy counts for more than local rumour.",
+          "strands": [
+            "practical",
+            "suspend"
+          ],
+          "terms": [],
+          "loci": "ch. 4; ch. 17-18; ch. 36; ch. 40; ch. 43-44",
+          "links": []
+        },
+        {
+          "idea": "virtue",
+          "weight": 2,
+          "stance": "Goodness lies in conduct, not in a pleasing appearance.",
+          "note": "Elizabeth credits Wickham with every virtue because of his countenance, voice and manner. She later recalls no good act of his. Darcy seems merely proud, but his housekeeper praises his treatment of tenants, servants and sister.",
+          "strands": [
+            "hypocrisy"
+          ],
+          "terms": [],
+          "loci": "ch. 16; ch. 36; ch. 40; ch. 43; ch. 58",
+          "links": []
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Indulgence without correction spoils both principles and temper.",
+          "note": "Elizabeth warns her father that Lydia must be checked before her character is fixed. He does nothing, and Lydia elopes. Darcy says his parents taught him good principles but left his temper uncorrected. Kitty improves once removed from Lydia's example.",
+          "strands": [
+            "corruption",
+            "habituation"
+          ],
+          "terms": [],
+          "loci": "ch. 37; ch. 41; ch. 46-47; ch. 58; ch. 61",
+          "links": []
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "Married happiness depends on character and choice, not mere chance.",
+          "note": "Charlotte calls happiness in marriage entirely a matter of chance. Elizabeth expects Jane and Bingley to be happy because of Jane's understanding and disposition and their shared feeling. She tells Lady Catherine she will judge her own happiness for herself.",
+          "strands": [
+            "fortune",
+            "pursuit"
+          ],
+          "terms": [],
+          "loci": "ch. 6; ch. 55; ch. 56; ch. 60",
+          "links": []
+        },
+        {
+          "idea": "prudence",
+          "weight": 2,
+          "stance": "Prudence in marriage is hard to separate from selfish calculation.",
+          "note": "Charlotte accepts Mr Collins for security, and Jane calls the match prudent. Elizabeth replies that selfishness is not prudence. When Wickham pursues an heiress, she asks her aunt where discretion ends and avarice begins.",
+          "strands": [
+            "self-interest"
+          ],
+          "terms": [],
+          "loci": "ch. 6; ch. 22; ch. 24; ch. 26-27",
+          "links": []
+        },
+        {
+          "idea": "duty",
+          "weight": 2,
+          "stance": "People must answer for harm their neglect or silence allows.",
+          "note": "Mr Bennet admits that Lydia's disaster is his own doing. Darcy calls it his duty to remedy the harm his reserve about Wickham permitted. Elizabeth, however, denies that duty requires her to refuse Darcy to please his family.",
+          "strands": [
+            "station",
+            "conscience"
+          ],
+          "terms": [],
+          "loci": "ch. 42; ch. 46; ch. 48; ch. 50; ch. 52; ch. 56",
           "links": []
         }
       ]
@@ -4860,7 +5438,7 @@
           "idea": "experience",
           "weight": 2,
           "stance": "A mind forms itself from sensation, watching and books.",
-          "note": "The creature narrates his mind from confused sensations to distinct ideas, the discovery of fire, and speech learned by watching a cottage family through a chink. He reads Plutarch, Milton and Werther. History and society teach him only that he has no place in them.",
+          "note": "The creature's mind moves from confused sensations to distinct ideas. He learns fire by trial and speech by watching the cottagers. Plutarch, Milton and Werter stir love of virtue, ecstasy and dejection. What he learns also shows him he is an outcast.",
           "strands": [
             "source"
           ],
@@ -4873,6 +5451,107 @@
               "note": "A mind that begins empty and builds its ideas from sensation is narrated from its first hours."
             }
           ]
+        },
+        {
+          "idea": "family",
+          "weight": 3,
+          "stance": "Parental care and household affection shape a being's happiness.",
+          "note": "Victor says his parents held his happiness or misery in their hands. The creature watches the De Laceys' mutual love and respect. He then recalls that no father watched his infancy and no mother blessed him, and cannot say what he is.",
+          "strands": [
+            "love",
+            "household"
+          ],
+          "terms": [],
+          "loci": "ch. 1; ch. 4; ch. 12-13; ch. 18; ch. 22",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "Without a sympathetic companion, a person remains incomplete and suffers.",
+          "note": "Walton longs for a friend whose eyes would reply to his. Victor answers that we are half made up without a better friend, and credits Clerval with reviving him. The creature asks for a mate who shares his defects and will not refuse him.",
+          "strands": [
+            "friendship"
+          ],
+          "terms": [],
+          "loci": "Letters 2 and 4; ch. 6; ch. 16; Walton's continuation, August 26th",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Grand scenery consoles the troubled mind but cannot cure it.",
+          "note": "The lake, the storm and the Alps lift Victor after William's death, though his grief remains. Spring revives gentleness in the creature. After the cottagers reject him, the stars seem to mock him. Later he uses the northern ice to torment Victor.",
+          "strands": [
+            "sublime",
+            "indifferent"
+          ],
+          "terms": [],
+          "loci": "ch. 5; ch. 7; ch. 9-10; ch. 12; ch. 16; ch. 24",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Courts and society condemn the innocent and excuse themselves.",
+          "note": "Justine is condemned for a murder she did not commit. Safie's father is sentenced for his religion and wealth. The creature demands justice from his maker, and at the end asks why he alone is criminal when all humankind sinned against him.",
+          "strands": [
+            "denied",
+            "due"
+          ],
+          "terms": [],
+          "loci": "ch. 8; ch. 14; ch. 16-17; Walton's journal, September 12th",
+          "links": []
+        },
+        {
+          "idea": "punishment",
+          "weight": 2,
+          "stance": "Remorse punishes the guilty more than any sentence.",
+          "note": "At Justine's trial Victor says her tortures did not equal his, since innocence sustained her. No court accuses him, yet guilt becomes a hell he carries. Over Victor's body the creature says his own remorse will sting until death.",
+          "strands": [
+            "inner"
+          ],
+          "terms": [],
+          "loci": "ch. 8-9; ch. 22; Walton's journal, September 12th",
+          "links": []
+        },
+        {
+          "idea": "fate",
+          "weight": 2,
+          "stance": "Victor believes an unalterable destiny decreed his ruin.",
+          "note": "Victor tells Walton that nothing can alter his destiny. Looking back on his youth, he says immutable laws decreed his destruction. In prison he feels kept alive to fulfil a horrible fate. He later calls his pursuit a task enjoined by heaven.",
+          "strands": [
+            "decree"
+          ],
+          "terms": [],
+          "loci": "Letter 4; ch. 2; ch. 7; ch. 21; ch. 24",
+          "links": []
+        },
+        {
+          "idea": "life-death",
+          "weight": 2,
+          "stance": "Life's cause is sought in death, and death becomes rest.",
+          "note": "Victor studies anatomy and decay to find the principle of life, then animates lifeless matter. After his losses he marvels that life clings where it is most hated. The creature, torn by remorse, asks where he can find rest but in death.",
+          "strands": [
+            "mechanism"
+          ],
+          "terms": [],
+          "loci": "ch. 4; ch. 20-21; ch. 23; Walton's journal, September 12th",
+          "links": []
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Speech conveys feeling and offers the outcast hope of fellowship.",
+          "note": "The creature's first sounds are inarticulate and frighten him. He finds that the cottagers share experience and feelings through articulate sounds, and he studies to master their language. He hopes that speech will make them overlook his deformity.",
+          "strands": [
+            "signs",
+            "power",
+            "origin"
+          ],
+          "terms": [],
+          "loci": "ch. 11-12",
+          "links": []
         }
       ]
     },
@@ -5302,6 +5981,95 @@
           ],
           "terms": [],
           "loci": "I.3",
+          "links": []
+        },
+        {
+          "idea": "will",
+          "weight": 3,
+          "stance": "War ends only when the enemy's will is subdued.",
+          "note": "Resistance is the product of available means and strength of will. Destroying armies and occupying land do not suffice while the enemy's will holds. The commander's own will must overcome friction and carry exhausted troops, though it wears the army down.",
+          "strands": [
+            "contest"
+          ],
+          "terms": [],
+          "loci": "I.1 §5; I.2; I.3; I.7; III.1; III.7",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 3,
+          "stance": "War always involves passion, and lost morale decides combats.",
+          "note": "Combat kindles hostile feeling even where none existed. Fear multiplies false reports. Loss of confidence and cohesion decides a combat more than physical loss. In strong minds a feeling of human dignity balances passion without destroying it.",
+          "strands": [
+            "trained",
+            "disturbance"
+          ],
+          "terms": [],
+          "loci": "I.1 §3; I.3; I.6; II.2 §17; IV.4; IV.10",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "Knowledge of war must become a personal power to act.",
+          "note": "Theory is analytical study, and it succeeds when objective knowledge turns into subjective skill. The commander must assimilate what he knows into his mind and life. Knowing alone does not suffice, because truth is a weak motive and feeling gives the stronger impulse.",
+          "strands": [
+            "power"
+          ],
+          "terms": [],
+          "loci": "I.3; II.2 §27, §46",
+          "links": []
+        },
+        {
+          "idea": "experience",
+          "weight": 2,
+          "stance": "The theory of war must stay close to experience.",
+          "note": "The effects of weapons, above all their moral effects, can be learned only from experience. A sound theorist resembles a swimming master who teaches on land movements needed in water. Those who never plunged in teach only the obvious.",
+          "strands": [
+            "source",
+            "practical",
+            "lived"
+          ],
+          "terms": [],
+          "loci": "Author's Introduction; I.7; II.2 §37; II.5-6; III.1",
+          "links": []
+        },
+        {
+          "idea": "habit",
+          "weight": 2,
+          "stance": "Habituation to war is what eases its friction.",
+          "note": "Habit strengthens the body in exertion, the mind in danger and the judgment against first impressions. Drill gives troops readiness and firmness. Yet a habitual method can outlive its circumstances, as the Prussian oblique order did disastrously in 1806.",
+          "strands": [
+            "practice",
+            "deadening"
+          ],
+          "terms": [],
+          "loci": "I.8; II.4; III.12",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 2,
+          "stance": "Pure deduction about war yields extremes unfit for reality.",
+          "note": "Reasoning from the bare concept of war drives every effort to an extreme, which is only a play of ideas. Real belligerents act on probabilities. Criticism still has to reason, testing each means against higher ends and tracing its claims to simple truths.",
+          "strands": [
+            "limits",
+            "practical"
+          ],
+          "terms": [],
+          "loci": "I.1 §6, §10; II.5",
+          "links": []
+        },
+        {
+          "idea": "temperance",
+          "weight": 1,
+          "stance": "Moderation belongs to the commander, not to war's concept.",
+          "note": "To put a principle of moderation into the philosophy of war would be an absurdity, since limits come from outside social conditions. The commander still needs self-command under violent excitement. Frederick kept to a limited object despite vanity, glory and vengeance.",
+          "strands": [
+            "self-mastery"
+          ],
+          "terms": [],
+          "loci": "I.1 §3; I.3; III.1",
           "links": []
         }
       ]
@@ -6370,6 +7138,26 @@
       "idea": "sin",
       "id": "guilt",
       "label": "The weight of guilt"
+    },
+    {
+      "idea": "reasoning",
+      "id": "immediate",
+      "label": "Reason as immediate conviction"
+    },
+    {
+      "idea": "relation",
+      "id": "comparative",
+      "label": "Great and small only by comparison"
+    },
+    {
+      "idea": "slavery",
+      "id": "women",
+      "label": "Women's subjection as slavery"
+    },
+    {
+      "idea": "will",
+      "id": "contest",
+      "label": "A contest of wills"
     }
   ]
 }

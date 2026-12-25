@@ -58,7 +58,7 @@ def split(text):
 
 def plain(s):
     s = unicodedata.normalize('NFKD', re.sub(r'\[\d+\] |\b\d+:\d+(:\d+)?\b', '', s)).lower()
-    return re.sub(r'[^a-z0-9]+', '', s)
+    return re.sub(r'[^a-z]+', '', re.sub(r'\[[a-z]\]', '', s))
 
 
 def quoted(quote, book):

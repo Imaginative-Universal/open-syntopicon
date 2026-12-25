@@ -1500,6 +1500,54 @@
      "terms": [],
      "loci": "7A4; 7A20",
      "links": []
+    },
+    {
+     "idea": "wealth",
+     "weight": 3,
+     "stance": "People need a secure livelihood before they can practice virtue.",
+     "note": "Mencius tells King Xuan to regulate the people's livelihood so they can serve their parents. People struggling to escape death have no leisure for propriety and rightness. Only the educated keep a fixed heart without secure means.",
+     "strands": [
+      "external"
+     ],
+     "terms": [],
+     "loci": "1A3; 1A7",
+     "links": []
+    },
+    {
+     "idea": "pleasure",
+     "weight": 2,
+     "stance": "A ruler enjoys his pleasures only by sharing them.",
+     "note": "Mencius speaks to King Hui about parks and animals. King Wen shared his pleasures with his people, and so could enjoy them. The tyrant Jie had a tower, pond, birds and animals, but his people wished him dead.",
+     "strands": [
+      "shared"
+     ],
+     "terms": [],
+     "loci": "1A2",
+     "links": []
+    },
+    {
+     "idea": "punishment",
+     "weight": 2,
+     "stance": "Punishing crimes that want has caused is entrapment.",
+     "note": "Mencius tells King Xuan that ordinary people without a secure livelihood lose their moral bearings and fall into crime. To punish them afterward is to entrap them. He also advises King Hui to use punishments and fines sparingly.",
+     "strands": [
+      "want"
+     ],
+     "terms": [],
+     "loci": "1A5; 1A7",
+     "links": []
+    },
+    {
+     "idea": "will",
+     "weight": 2,
+     "stance": "The king does not act, though he is able.",
+     "note": "King Xuan pitied an ox but does not extend that kindness to his people. Mencius says he fails to become a true king because he does not act, not because he cannot. He urges the king to weigh his own mind.",
+     "strands": [
+      "choice"
+     ],
+     "terms": [],
+     "loci": "1A7",
+     "links": []
     }
    ]
   },
@@ -1671,8 +1719,8 @@
     {
      "idea": "self",
      "weight": 2,
-     "stance": "The utmost person has no self.",
-     "note": "Ziqi of the South Wall sits like dead wood and says 'I have lost myself'. He then describes the wind blowing through ten thousand hollows, each sounding its own note with no one doing the blowing. The body's hundred joints likewise have no evident ruler.",
+     "stance": "Forget the self and become one with the whole.",
+     "note": "Ziqi thinks some power moves the body and its moods, but he finds no proof of it. Yan Hui discards body and reasoning and becomes one with the infinite. A person who roams empty through life, like an empty boat, meets no injury.",
      "strands": [
       "no-self"
      ],
@@ -1750,6 +1798,104 @@
       "jixin"
      ],
      "loci": "ch. 12",
+     "links": []
+    },
+    {
+     "idea": "fate",
+     "weight": 2,
+     "stance": "Accept calmly what cannot be avoided.",
+     "note": "Confucius tells the Duke of She that resignation to the inevitable is the height of virtue. The mutilated Shentu Jia accepts his destiny. Life, death, fortune and reputation alternate like day and night, and should not disturb the soul.",
+     "strands": [
+      "accept",
+      "decree"
+     ],
+     "terms": [],
+     "loci": "ch. 4; ch. 5; ch. 6; ch. 20",
+     "links": []
+    },
+    {
+     "idea": "progress",
+     "weight": 2,
+     "stance": "Sages and their reforms ruined an original simplicity.",
+     "note": "People once lived at one with the animals, without moral distinctions. Then sages brought ceremonies, learning and government, and people began to compete for gain. Gengsang Chu blames Yao and Shun. Robber Zhi recounts the same fall into violence and oppression.",
+     "strands": [
+      "decline",
+      "corrupts"
+     ],
+     "terms": [],
+     "loci": "ch. 9; ch. 14; ch. 16; ch. 23; ch. 29",
+     "links": []
+    },
+    {
+     "idea": "emotion",
+     "weight": 2,
+     "stance": "Do not let joy and sorrow disturb you within.",
+     "note": "Zhuangzi tells Huizi that a man without passions is one whom good and evil do not disturb inwardly. Laozi says the perfect man sees creation as one. The old fisherman still values real grief and anger, which move others without display.",
+     "strands": [
+      "disturbance"
+     ],
+     "terms": [],
+     "loci": "ch. 5; ch. 15; ch. 21; ch. 31",
+     "links": []
+    },
+    {
+     "idea": "happiness",
+     "weight": 2,
+     "stance": "Perfect happiness is inaction, not wealth or rank.",
+     "note": "The chapter on perfect happiness rejects wealth, rank and comfort and finds true pleasure in inaction, which the world calls pain. Confucius praises Yan Hui for refusing office. Those who attained the Way were equally happy in success and failure.",
+     "strands": [
+      "release"
+     ],
+     "terms": [],
+     "loci": "ch. 16; ch. 18; ch. 28; ch. 29",
+     "links": []
+    },
+    {
+     "idea": "emptiness",
+     "weight": 2,
+     "stance": "What is useless survives, and makes the useful possible.",
+     "note": "A great useless tree is safe from the axe. Zhuangzi tells Huizi that the ground beyond one's footsoles gives the trodden ground its use. Yet a goose that cannot cackle is killed, so uselessness alone is not enough.",
+     "strands": [
+      "useful"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 20; ch. 26",
+     "links": []
+    },
+    {
+     "idea": "ritual",
+     "weight": 2,
+     "stance": "Ceremony is a human invention; sincerity is what matters.",
+     "note": "Confucius concedes that those who see all things as one stand beyond mourning rites, though he remains bound by them. The old fisherman tells him that real grief matters and the form does not. The last chapter, however, defends ranked mourning against Mozi.",
+     "strands": [
+      "empty"
+     ],
+     "terms": [],
+     "loci": "ch. 6; ch. 21; ch. 22; ch. 31; ch. 33",
+     "links": []
+    },
+    {
+     "idea": "honor",
+     "weight": 2,
+     "stance": "Reputation is only a shadow and costs people their lives.",
+     "note": "Xu You declines Yao's throne because reputation is the shadow of reality. Confucius warns Yan Hui that the struggle for fame makes men crush each other. Robber Zhi scorns celebrated martyrs who threw away their natural lives for a name.",
+     "strands": [
+      "vanity"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 4; ch. 20; ch. 29",
+     "links": []
+    },
+    {
+     "idea": "dialectic",
+     "weight": 2,
+     "stance": "Winning an argument does not show who is right.",
+     "note": "Changwuzi asks whether beating someone in debate makes the winner right, and finds no arbiter who could decide. The last chapter says the dialecticians won with words but convinced no hearts. It judges that Huizi's inquiries never arrived at the Way.",
+     "strands": [
+      "futile"
+     ],
+     "terms": [],
+     "loci": "ch. 2; ch. 5; ch. 17; ch. 33",
      "links": []
     }
    ]
@@ -3735,8 +3881,8 @@
     {
      "idea": "love",
      "weight": 3,
-     "stance": "Each love is a substitute for one already lost.",
-     "note": "Genji loses his mother, loves his stepmother Fujitsubo because she resembles her, then raises the child Murasaki because she resembles Fujitsubo. Longing passes from likeness to likeness and is never satisfied. In the last chapters Kaoru repeats the pattern with the Uji sisters and Ukifune.",
+     "stance": "The deepest loves follow the likeness of someone lost.",
+     "note": "Genji loves his stepmother Fujitsubo, who resembles his dead mother, then raises the child Murasaki, who resembles Fujitsubo. Other loves, such as his passion for Yūgao, begin differently. In the last chapters Kaoru repeats the pattern with the Uji sisters and Ukifune.",
      "strands": [
       "illusion",
       "madness"
@@ -3748,8 +3894,8 @@
     {
      "idea": "beauty",
      "weight": 3,
-     "stance": "Things are most beautiful as they pass.",
-     "note": "Sensitivity to the pathos of things is the measure of a person here. Genji dancing Waves of the Blue Sea under falling autumn leaves moves the court to tears. Cherry blossoms, autumn dusk and well-chosen paper for a poem carry more than any stated moral.",
+     "stance": "Great beauty overpowers people of every rank.",
+     "note": "Genji dances the Blue Waves amid wind and falling leaves. The Emperor weeps, and the watchers feel a rapture close to fear. Kōkiden says spitefully that a god will fetch him away. At a later procession, peasant boys stand transfigured with wonder.",
      "strands": [
       "transient"
      ],
@@ -3869,8 +4015,8 @@
     {
      "idea": "aristocracy",
      "weight": 2,
-     "stance": "Rank is everything, and taste is how rank shows.",
-     "note": "Genji, an emperor's son, is made a commoner for want of backing. He falls into exile at Suma and climbs to a retired emperor's rank. Worth is read in handwriting, incense blending and the layering of robes. Provincial governors are looked down on.",
+     "stance": "Rank limits every life, but grace does not follow birth.",
+     "note": "Genji, an emperor's son, is made a commoner for want of backing. Utsusemi, a provincial governor's wife, thinks rank forbids any lasting bond with him. Yet Genji finds her more graceful than the high-born Hitachi princess, and concludes that birth explains little.",
      "strands": [
       "birth"
      ],
@@ -3878,6 +4024,95 @@
       "miyabi"
      ],
      "loci": "ch. 1; ch. 12-13; ch. 32-33",
+     "links": []
+    },
+    {
+     "idea": "education",
+     "weight": 3,
+     "stance": "A man may raise a girl to fit his ideal.",
+     "note": "Genji carries off the child Murasaki and teaches her handwriting, poetry and music. He wants to mould her unformed tastes to his own. The narrator warns that a young man as sole teacher may make a girl forward. Marriage later estranges her.",
+     "strands": [
+      "molded"
+     ],
+     "terms": [],
+     "loci": "ch. 5; ch. 7-9",
+     "links": []
+    },
+    {
+     "idea": "desire",
+     "weight": 2,
+     "stance": "Desire feeds on what is withheld and fades when satisfied.",
+     "note": "Utsusemi's refusal keeps Genji plotting, while his passion for Rokujō fades once she is won. He pursues the Hitachi princess largely from rivalry with Tō no Chūjō. The narrator says the unexplored attracts, and that Genji loves most those who encourage him least.",
+     "strands": [
+      "lack",
+      "mimetic",
+      "restless"
+     ],
+     "terms": [],
+     "loci": "ch. 1-4; ch. 6; ch. 9",
+     "links": []
+    },
+    {
+     "idea": "honor",
+     "weight": 2,
+     "stance": "Fear of gossip governs conduct more than conscience does.",
+     "note": "After Yūgao's sudden death, Genji dreads the mockery of gutter boys. Fujitsubo fears that her shame will outlive her. Rokujō is recognized when her carriage is pushed aside, and the public insult begins her torment. Genji often resolves to reform to save his name.",
+     "strands": [
+      "shame"
+     ],
+     "terms": [],
+     "loci": "ch. 2; ch. 4-5; ch. 7; ch. 9",
+     "links": []
+    },
+    {
+     "idea": "sin",
+     "weight": 2,
+     "stance": "Hidden wrong torments the guilty but seldom stops them.",
+     "note": "Fujitsubo remembers her affair with Genji as wicked, yet she meets him again and bears his child. Guilt spoils her delight in his dance. Genji dreads retribution when a priest speaks of the life to come, but desire soon distracts him.",
+     "strands": [
+      "guilt"
+     ],
+     "terms": [],
+     "loci": "ch. 4-5; ch. 7",
+     "links": []
+    },
+    {
+     "idea": "family",
+     "weight": 2,
+     "stance": "Marriage joins houses but often leaves husband and wife strangers.",
+     "note": "The Emperor and the Minister of the Left arrange Genji's marriage to Aoi to give him powerful backing. The couple stay estranged for years. His tenderness wakes only when she is near death. Uma no Kami says a husband needs an intimate companion.",
+     "strands": [
+      "marriage"
+     ],
+     "terms": [],
+     "loci": "ch. 1-2; ch. 5; ch. 9",
+     "links": []
+    },
+    {
+     "idea": "art",
+     "weight": 2,
+     "stance": "True skill shows in balance and ordinary things, not display.",
+     "note": "On the rainy night Uma no Kami compares judging women with judging crafts. He prefers useful things in traditional shapes to fashionable toys. He ranks truthful pictures of ordinary scenes above fantastic ones, and balanced penmanship above flourishes. Hearts, he says, need the same distrust of show.",
+     "strands": [
+      "techne",
+      "imitation",
+      "useful-fine"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": []
+    },
+    {
+     "idea": "ritual",
+     "weight": 2,
+     "stance": "Rites give private bonds and losses a recognized form.",
+     "note": "Genji's initiation makes him a man and binds two houses. Ceremonial cakes turn his private act with Murasaki into a betrothal, which relieves her nurse. After Yūgao dies, he commits her to Amida in a written prayer at a memorial service.",
+     "strands": [
+      "order",
+      "burial"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 4; ch. 9",
      "links": []
     }
    ]
@@ -5366,6 +5601,26 @@
    "idea": "art",
    "id": "moral",
    "label": "Art shapes character"
+  },
+  {
+   "idea": "pleasure",
+   "id": "shared",
+   "label": "Pleasure is best when shared"
+  },
+  {
+   "idea": "punishment",
+   "id": "want",
+   "label": "Punishing crimes that want has caused"
+  },
+  {
+   "idea": "dialectic",
+   "id": "futile",
+   "label": "Argument cannot settle who is right"
+  },
+  {
+   "idea": "education",
+   "id": "molded",
+   "label": "Raised to fit another's ideal"
   }
  ]
 }

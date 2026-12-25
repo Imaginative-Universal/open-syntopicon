@@ -1719,6 +1719,104 @@
           "terms": [],
           "loci": "II.11-20",
           "links": []
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Badly formed words force the understanding and breed empty disputes.",
+          "note": "The Idols of the Market arise from words. Some words name things that do not exist. Others name real things by confused, hasty abstraction. Definitions cannot cure this, since they consist of words. Inquiry must return to particular instances.",
+          "strands": [
+            "abuse",
+            "signs"
+          ],
+          "terms": [],
+          "loci": "I.14; I.43; I.59-60",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Truth and utility coincide, and works are pledges of truth.",
+          "note": "Bacon says the rule most useful in practice is most correct in theory. Effects matter more as pledges of truth than as benefits. Yet he ranks the contemplation of things as they are above the usefulness of discoveries.",
+          "strands": [
+            "pragmatic"
+          ],
+          "terms": [],
+          "loci": "I.73; I.124; I.129; II.4",
+          "links": []
+        },
+        {
+          "idea": "mind",
+          "weight": 2,
+          "stance": "The mind left to itself distorts nature and needs help.",
+          "note": "Bacon compares the mind to an uneven mirror that gives its own properties to objects. Will and passion color it. It favors confirming cases and leaps to affirmations. It must be cleared of received notions and guided by method.",
+          "strands": [
+            "distorts"
+          ],
+          "terms": [],
+          "loci": "Preface; I.41; I.46; I.49; I.97; II.15; II.32",
+          "links": []
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "Human art can imitate nature's works and then surpass them.",
+          "note": "Bacon rejects the doctrine that art cannot transform natural bodies. It mistakes the weakness of an art for a limit in nature. Moderated fire may equal the sun's effects. Man's power grows when nature's works are imitated, perfected and varied.",
+          "strands": [
+            "completes"
+          ],
+          "terms": [],
+          "loci": "I.75; I.88; II.29; II.35; II.50",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "Natural philosophy supports faith but must not mix with it.",
+          "note": "Bacon calls natural philosophy the surest remedy against superstition after the Word of God. Nature shows God's power, as scripture shows his will. But building philosophy on scripture yields fantastic philosophy and heresy. Faith should receive only what belongs to faith.",
+          "strands": [
+            "superstition"
+          ],
+          "terms": [],
+          "loci": "I.46; I.65; I.89",
+          "links": []
+        },
+        {
+          "idea": "sin",
+          "weight": 2,
+          "stance": "The Fall's losses can be partly repaired in this life.",
+          "note": "The book closes with the Fall. Man lost both his innocence and his empire over creation. Religion and faith partly recover the first. Arts and sciences partly recover the second. Creation still yields bread to labor, not to disputes or magic.",
+          "strands": [
+            "original"
+          ],
+          "terms": [],
+          "loci": "II.52",
+          "links": []
+        },
+        {
+          "idea": "matter",
+          "weight": 2,
+          "stance": "The total quantity of matter is constant and never destroyed.",
+          "note": "Bacon holds that nothing comes from nothing or returns to nothing. No fire, weight or length of time annihilates any portion of matter. He rejects atoms with their assumed void and unchanging matter. Tangible bodies also contain an invisible spirit.",
+          "strands": [
+            "conserved"
+          ],
+          "terms": [],
+          "loci": "I.66; II.8; II.40; II.48; II.50",
+          "links": []
+        },
+        {
+          "idea": "astronomy",
+          "weight": 2,
+          "stance": "Heaven and earth must be studied through common motions.",
+          "note": "Bacon calls perfect celestial circles a fiction of the mind. He asks whether revolution is shared by air and water. He treats the earth's daily rotation as open and suspects some planetary motions are devices for calculation. He praises Galileo's telescope cautiously.",
+          "strands": [
+            "celestial-terrestrial",
+            "saving"
+          ],
+          "terms": [],
+          "loci": "I.45; II.5; II.35-36; II.39; II.46; II.48",
+          "links": []
         }
       ]
     },
@@ -1839,6 +1937,103 @@
           ],
           "terms": [],
           "loci": "ch. 8",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 3,
+          "stance": "Nature does nothing in vain and outranks every ancient authority.",
+          "note": "Nature gives a heart only where one is needed. She adds a right ventricle to send blood through the lungs. Against defenders of Galen, Harvey answers that nothing is older or of higher authority than nature.",
+          "strands": [
+            "order",
+            "norm"
+          ],
+          "terms": [],
+          "loci": "ch. 6-8; ch. 17; Second Disquisition to Riolan; Letters I and IV",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 3,
+          "stance": "Knowledge of nature begins in the senses, not in authority.",
+          "note": "Harvey tells Riolan that every definite idea originates in the senses. Those without anatomical experience cannot judge its conclusions. A fact may be accepted while its cause is unknown, so ignorance of the purpose of circulation is no objection to it.",
+          "strands": [
+            "senses"
+          ],
+          "terms": [],
+          "loci": "First and Second Disquisitions to Riolan; Letter IV",
+          "links": []
+        },
+        {
+          "idea": "science",
+          "weight": 2,
+          "stance": "Experiment has higher authority than deduction from probable causes.",
+          "note": "Harvey says he establishes his propositions by sense and experiment, not from probable principles. He faults Galen and Vesalius for prescribing a tube experiment without reporting a trial. He tells Slegel of a witnessed experiment on the blood's passage through the lungs.",
+          "strands": [
+            "experimental"
+          ],
+          "terms": [],
+          "loci": "Second Disquisition to Riolan; Letter II",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 2,
+          "stance": "Reason must agree with sense, which decides last.",
+          "note": "Harvey refutes the breathing arteries by drawing out consequences that observation contradicts. He derives the circulation as necessary from argument and visible demonstration together. Following Aristotle, he trusts the senses over reason once things have been thoroughly examined.",
+          "strands": [
+            "demonstration"
+          ],
+          "terms": [],
+          "loci": "Introduction; ch. 9; ch. 12; ch. 14; Second Disquisition to Riolan",
+          "links": []
+        },
+        {
+          "idea": "mechanics",
+          "weight": 2,
+          "stance": "Arteries swell because the heart forces blood into them.",
+          "note": "Arteries fill like leather bottles, not like bellows. Harvey compares the pulse to water driven by a forcing-pump. The auricles and ventricles move in succession like linked wheels in a machine, so quickly that they seem to move together.",
+          "strands": [
+            "body"
+          ],
+          "terms": [],
+          "loci": "Introduction; ch. 5; ch. 17; Second Disquisition to Riolan",
+          "links": []
+        },
+        {
+          "idea": "soul",
+          "weight": 2,
+          "stance": "Vital spirits are the blood's own power, not separate substances.",
+          "note": "Harvey denies that an aerial spirit exists apart from the blood. Blood and spirit are one thing, like wine and its spirit. He says physicians who cannot find a cause invoke spirits, as the unlearned invoke God.",
+          "strands": [
+            "material"
+          ],
+          "terms": [],
+          "loci": "Second Disquisition to Riolan",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 1,
+          "stance": "Passions reach the heart and alter the body.",
+          "note": "Pain, pleasure, hope and fear agitate the heart, change the pulse and can breed disease. Fear checks a patient's bleeding, and recovered courage restores it. One man who concealed his hatred and spite developed a fatal disease of the heart.",
+          "strands": [
+            "bodily"
+          ],
+          "terms": [],
+          "loci": "ch. 12; ch. 15; Second Disquisition to Riolan",
+          "links": []
+        },
+        {
+          "idea": "monarchy",
+          "weight": 1,
+          "stance": "The king is the heart of his kingdom.",
+          "note": "The dedication to King Charles calls the king the heart of the republic and the source of its power. Chapter 17 reverses the comparison. There the heart rules the body like a prince who holds the highest authority.",
+          "strands": [
+            "body-politic"
+          ],
+          "terms": [],
+          "loci": "Dedication to King Charles; ch. 17",
           "links": []
         }
       ]
@@ -3040,7 +3235,7 @@
           "idea": "will",
           "weight": 3,
           "stance": "Sufficient to have stood, though free to fall.",
-          "note": "The Father says that reason also is choice and that obedience without freedom would give no proof of love. Raphael warns Adam that his standing lies in himself. Adam tells Eve that God left the will free, within her power to be deceived.",
+          "note": "The Father says he made man able to stand, and that only chosen obedience has worth. Raphael warns Adam that standing or falling rests with him. Adam tells Eve that the will is free in obeying reason, but reason may be deceived.",
           "strands": [
             "free"
           ],
@@ -3243,6 +3438,108 @@
           "terms": [],
           "loci": "PL 1.242-263; 4.18-113",
           "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 3,
+          "stance": "Justice must be satisfied, but mercy may pay its price.",
+          "note": "The Father says man must die or justice must, unless another willingly pays death for death. The Son offers himself, and later judges the pair by tempering justice with mercy. Adam questions endless woe, then concedes that God may justly punish him.",
+          "strands": [
+            "mercy",
+            "divine"
+          ],
+          "terms": [],
+          "loci": "PL Books 3, 10 and 12",
+          "links": []
+        },
+        {
+          "idea": "government",
+          "weight": 2,
+          "stance": "Rule belongs to the Creator and to the worthiest.",
+          "note": "God appoints the Son head of the angels. Satan objects that equals in freedom cannot be ruled by a monarch. Abdiel answers that creatures cannot dispute their Maker's right, and that God and nature bid obedience to a worthier ruler.",
+          "strands": [
+            "divine",
+            "by-virtue"
+          ],
+          "terms": [],
+          "loci": "PL Books 3, 5 and 6",
+          "links": []
+        },
+        {
+          "idea": "life-death",
+          "weight": 2,
+          "stance": "Death enters through sin and becomes a mercy.",
+          "note": "Death is born of Satan and Sin at Hell's gates. After the fall Adam longs to die, yet rejects suicide. God calls death a final remedy, since immortality would prolong woe. Michael counsels Adam neither to love nor hate life, but live well.",
+          "strands": [
+            "mortality"
+          ],
+          "terms": [],
+          "loci": "PL Books 2, 10, 11 and 12",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "True worship is inward; no power may force conscience.",
+          "note": "The Paradise of Fools receives pilgrims, friars and relics as empty works. Michael teaches that no place is holy without devotion, and that justification comes by faith. He condemns clergy who use secular power to force spiritual laws on consciences.",
+          "strands": [
+            "inner",
+            "faith-alone",
+            "tolerance"
+          ],
+          "terms": [],
+          "loci": "PL Books 3, 11 and 12",
+          "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 2,
+          "stance": "War settles nothing, and conquest is wrongly called glory.",
+          "note": "Moloch urges open war, while Satan prefers fraud. The war in Heaven grows to artillery and ruinous disorder, and God says war has done all it can. Michael later calls conquerors destroyers and plagues of men, though the world honors their slaughter.",
+          "strands": [
+            "folly",
+            "tragedy"
+          ],
+          "terms": [],
+          "loci": "PL Books 1, 2, 6 and 11",
+          "links": []
+        },
+        {
+          "idea": "tyranny",
+          "weight": 2,
+          "stance": "Passion's inward rule brings on outward tyrants, without excusing them.",
+          "note": "Michael describes an ambitious man who rejects fraternal equality and usurps dominion over his brethren. Adam replies that God gave no man lordship over men. Michael explains that when passions overthrow reason, God justly permits violent lords, but the tyrant remains guilty.",
+          "strands": [
+            "soul",
+            "hybris"
+          ],
+          "terms": [],
+          "loci": "PL Book 12; tyrant's plea in Book 4",
+          "links": []
+        },
+        {
+          "idea": "world",
+          "weight": 2,
+          "stance": "God made an ordered world out of Chaos.",
+          "note": "Satan crosses Chaos, where unformed elements war and Chance governs. Uriel recalls order springing from disorder at God's word. Raphael tells how the Son took golden compasses, set bounds to the universe and separated its matter according to kind.",
+          "strands": [
+            "ordered"
+          ],
+          "terms": [],
+          "loci": "PL Books 2, 3 and 7",
+          "links": []
+        },
+        {
+          "idea": "matter",
+          "weight": 2,
+          "stance": "All things are one first matter in graded forms.",
+          "note": "Raphael, sharing a meal with Adam, teaches that all things proceed from God and are made of one first matter with various forms and degrees. Body can be refined upward into spirit. Angels themselves eat, turning corporeal food into incorporeal substance.",
+          "strands": [
+            "graded"
+          ],
+          "terms": [],
+          "loci": "PL Book 5, Raphael's talk with Adam",
+          "links": []
         }
       ]
     },
@@ -3301,8 +3598,8 @@
         {
           "idea": "reasoning",
           "weight": 3,
-          "stance": "The heart has reasons that reason does not know.",
-          "note": "We know truth not only by reason but by the heart, which feels first principles such as space, time and number. Reason must build on them and cannot prove them. The intuitive mind sees at a glance what the geometer derives in order.",
+          "stance": "The heart knows first principles that reason cannot prove.",
+          "note": "The heart feels first principles such as space, time and number. Reason can neither prove nor overturn them. Matters of intuition must be seen at one glance. Mathematicians who treat them by definitions and axioms make themselves ridiculous.",
           "strands": [
             "heart",
             "limits"
@@ -3486,8 +3783,8 @@
         {
           "idea": "science",
           "weight": 2,
-          "stance": "Natural science cannot console or save.",
-          "note": "Knowledge of outward things will not console him for ignorance of morality in time of affliction. Descartes is called useless and uncertain. It is true that nature works by figure and motion, but to build the machine is not worth an hour's trouble.",
+          "stance": "Natural science cannot console us or replace knowledge of man.",
+          "note": "Physical science will not console him for ignorance of morality in affliction. Pascal grants that nature works by figure and motion. He calls it ridiculous to specify these and compose the machine. Abstract sciences led him away from man's own condition.",
           "strands": [
             "limits"
           ],
@@ -3512,6 +3809,108 @@
           ],
           "terms": [],
           "loci": "L165/B210; L434/B199; L166/B183",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "True religion explains and heals both greatness and wretchedness.",
+          "note": "Pascal tests religions by whether they explain man's greatness and wretchedness. Christianity teaches a fall and a Redeemer, and so answers both pride and despair. Reason and custom prepare belief, but only inspiration gives saving faith. Force plants terror, not religion.",
+          "strands": [
+            "inner",
+            "tolerance"
+          ],
+          "terms": [],
+          "loci": "B185, B245, B430, B435, B556",
+          "links": []
+        },
+        {
+          "idea": "sign",
+          "weight": 2,
+          "stance": "Scripture is a cipher whose hidden meaning is charity.",
+          "note": "Pascal reads the Old Testament as a cipher with a double meaning. Its contradictions show that a spiritual sense lies under the carnal one. Joseph prefigures Christ. Whatever does not lead expressly to charity is a figure.",
+          "strands": [
+            "scripture",
+            "allegory"
+          ],
+          "terms": [],
+          "loci": "Section X, B642, B670, B677; B570; B767",
+          "links": []
+        },
+        {
+          "idea": "prophecy",
+          "weight": 2,
+          "stance": "Fulfilled prophecy is the strongest proof of Jesus Christ.",
+          "note": "For four thousand years a succession of men foretold one event. The conversion of the Gentiles fulfilled it at the time announced. The Jews kept the prophetic books yet rejected Christ, which makes them unsuspected witnesses. Fulfilled prophecy is a lasting miracle.",
+          "strands": [
+            "fulfilled"
+          ],
+          "terms": [],
+          "loci": "Section XI, B705 to B733; B570; B761; B837",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "Only an infinite God can fill human desire.",
+          "note": "Men seek the chase and not the quarry, and possession never satisfies them. Pascal reads this unfilled longing as the trace of a lost happiness. The infinite abyss can be filled only by an infinite and immutable object, God himself.",
+          "strands": [
+            "for-god",
+            "restless",
+            "lack"
+          ],
+          "terms": [],
+          "loci": "B135, B139, B425, B437",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Truth is veiled, and only its lovers know it.",
+          "note": "Truth wanders unknown among men, covered by a veil. Self-love hates it, and princes seldom hear it. Truth without charity becomes an idol. Against the Jesuits and Rome's censure, Pascal says that the saints were never silent.",
+          "strands": [
+            "parrhesia",
+            "divine"
+          ],
+          "terms": [],
+          "loci": "B100, B582, B843, B864, B920",
+          "links": []
+        },
+        {
+          "idea": "opposition",
+          "weight": 2,
+          "stance": "Opposite truths must be held together; error excludes one.",
+          "note": "Sceptics, Stoics and atheists each start from a true principle. Their conclusions fail because the opposite principles are also true. Heresy likewise keeps one truth of faith and denies another. Scripture's contraries are reconciled in Christ, who has two natures.",
+          "strands": [
+            "complement",
+            "dialectical"
+          ],
+          "terms": [],
+          "loci": "B394, B684, B765, B862",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "The craving for esteem shows both baseness and excellence.",
+          "note": "Soldiers, cooks and porters all want admirers, and so do philosophers who write against glory. Pascal includes himself. We neglect our real being to adorn an imaginary one in other minds. Yet this craving also shows how highly we value human reason.",
+          "strands": [
+            "vanity"
+          ],
+          "terms": [],
+          "loci": "B147, B150, B404",
+          "links": []
+        },
+        {
+          "idea": "immortality",
+          "weight": 2,
+          "stance": "Whether the soul is immortal must govern how we live.",
+          "note": "Pascal calls indifference to the soul's immortality monstrous, since all conduct depends on the answer. Philosophers wrongly built ethics apart from it. The doubter has a duty to seek. Resurrection, he argues, is no harder to believe than birth.",
+          "strands": [
+            "resurrection"
+          ],
+          "terms": [],
+          "loci": "B194, B219, B222",
           "links": []
         }
       ]
@@ -3861,6 +4260,106 @@
               "note": "Philosophy as the practice of dying is turned around."
             }
           ]
+        },
+        {
+          "idea": "being",
+          "weight": 2,
+          "stance": "Substance exists in itself and is conceived through itself.",
+          "note": "Part I defines substance as what is in itself and conceived through itself. Modes exist in something else. In God essence and existence are the same. The essence of things God produces does not involve existence, so they depend on him to continue.",
+          "strands": [
+            "substance",
+            "essence-existence"
+          ],
+          "terms": [],
+          "loci": "Ethics ID3; IP20; IP24; IIP7S",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Nature is everywhere the same and contains no flaw.",
+          "note": "Active nature is God as free cause. Passive nature is the modes that follow from him. The Preface to Part III says nothing in nature is a defect, human vice included. Order and confusion exist only in relation to our imagination.",
+          "strands": [
+            "order"
+          ],
+          "terms": [],
+          "loci": "Ethics IP29S; I Appendix; III Preface",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "Love is pleasure joined to the idea of its cause.",
+          "note": "Love is pleasure with the idea of an external cause. The wish for union is only a property of it. Returned hatred grows, but love can destroy it. Whoever loves God cannot strive to be loved by God in return.",
+          "strands": [
+            "devotion"
+          ],
+          "terms": [],
+          "loci": "Ethics IIIP13S; IIIP43; III Def. of the Affects 6; IVP46S; VP19",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Man is a part of nature, not an exception.",
+          "note": "Spinoza rejects the view of man as a kingdom within a kingdom. Man is a mode, outmatched by external causes and always subject to passions. Yet people guided by reason agree in nature, and nothing is more useful to man than such people.",
+          "strands": [
+            "animal",
+            "rational",
+            "political"
+          ],
+          "terms": [],
+          "loci": "Ethics IIP10C; III Preface; IVP4C; IVP18S; IVP35C1",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "True religion follows from knowing God, not from fear.",
+          "note": "The Appendix to Part I traces superstition to projecting human purposes onto nature. Part IV defines religion as what we desire and do through knowing God. Part V criticizes the multitude, who bear piety as a burden from fear of punishment after death.",
+          "strands": [
+            "superstition",
+            "reason"
+          ],
+          "terms": [],
+          "loci": "Ethics I Appendix; IVP37S1; IVP63S; VP41S",
+          "links": []
+        },
+        {
+          "idea": "pleasure",
+          "weight": 2,
+          "stance": "Pleasure is in itself good, and pain in itself bad.",
+          "note": "Pleasure is the passage to greater perfection, not perfection itself. Localized pleasure can be excessive, and some pain can check it. Against gloomy superstition, the wise man enjoys food, beauty, music and theatre in moderation.",
+          "strands": [
+            "perfection"
+          ],
+          "terms": [],
+          "loci": "Ethics IIIP11S; III Def. of the Affects 2-3; IVP41; IVP45S; IV Appendix 31",
+          "links": []
+        },
+        {
+          "idea": "matter",
+          "weight": 2,
+          "stance": "Extension is an attribute of God.",
+          "note": "Spinoza argues against those who think matter is created and unworthy of God. Extended substance is one of God's infinite attributes and is indivisible as substance. Part II repeats that God is an extended thing as well as a thinking one.",
+          "strands": [
+            "extension"
+          ],
+          "terms": [],
+          "loci": "Ethics IP15S; IIP2",
+          "links": []
+        },
+        {
+          "idea": "universal",
+          "weight": 2,
+          "stance": "General notions are confused images that vary between people.",
+          "note": "Notions such as man or horse are composite images shaped by each person's bodily history. Will and intellect as faculties are only general terms abstracted from particular volitions and ideas. People wrongly treat such types as models that nature aims at.",
+          "strands": [
+            "names"
+          ],
+          "terms": [],
+          "loci": "Ethics IIP40S1; IIP48S; IV Preface",
+          "links": []
         }
       ]
     },
@@ -6030,6 +6529,36 @@
       "idea": "man",
       "id": "limits",
       "label": "Human limits and their overstepping"
+    },
+    {
+      "idea": "mind",
+      "id": "distorts",
+      "label": "The mind distorts what it receives"
+    },
+    {
+      "idea": "matter",
+      "id": "conserved",
+      "label": "Matter is neither created nor destroyed"
+    },
+    {
+      "idea": "mechanics",
+      "id": "body",
+      "label": "The body as a mechanism"
+    },
+    {
+      "idea": "monarchy",
+      "id": "body-politic",
+      "label": "The king as heart of the body politic"
+    },
+    {
+      "idea": "matter",
+      "id": "graded",
+      "label": "One matter rising by degrees to spirit"
+    },
+    {
+      "idea": "pleasure",
+      "id": "perfection",
+      "label": "Pleasure as a passage to greater perfection"
     }
   ]
 }

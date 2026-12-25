@@ -201,8 +201,8 @@
         {
           "idea": "emotion",
           "weight": 3,
-          "stance": "Wrath, sweeter than honey, destroys friend and foe alike.",
-          "note": "The poem's first word is wrath. Achilles' anger sends many Achaeans to Hades and, after Patroclus falls, turns on Hector and his corpse. He himself curses the anger that swells in the breast like smoke. It ends only when he pities Priam.",
+          "stance": "Anger is sweet, but it ruins friend and foe alike.",
+          "note": "Achilles' anger at Agamemnon brings countless deaths on his own side. He curses anger as sweet and like smoke, and renounces that quarrel after Patroclus dies. His rage turns on Hector and his corpse. He pities Priam, yet warns it could still break out.",
           "strands": [
             "tragic"
           ],
@@ -217,7 +217,7 @@
           "idea": "war",
           "weight": 3,
           "stance": "War wins glory and devours the young of both sides.",
-          "note": "Battle is where men win glory, and it is hateful and tearful. Each man killed is named and given a home and parents. Trojans are mourned like Greeks. Hector parts from wife and son. Achilles' shield sets a city at peace beside one at war.",
+          "note": "Battle brings glory, and it is hateful and bloody. Many of the fallen are given parents or a bride. Both armies mourn and burn their dead. Hector foresees his wife in bondage. Achilles' shield sets a city at peace beside one at war.",
           "strands": [
             "glory",
             "tragedy"
@@ -244,8 +244,8 @@
         {
           "idea": "god",
           "weight": 2,
-          "stance": "The gods take sides, deceive, and never truly suffer.",
-          "note": "The Olympians fight for their favorites, bargain over cities and trick mortals. Athena lures Hector to his death. Their quarrel in Book 1 ends in laughter and a feast, the human quarrel in funerals. Deathless and ageless, they make mortal seriousness visible by contrast.",
+          "stance": "The gods take sides, deceive and suffer, but never die.",
+          "note": "The Olympians fight for their favorites, and Athena tricks Hector to his death. Diomedes wounds Ares, and Dione says gods suffer much from men and each other. Their quarrel in Book 1 ends in a feast. Apollo reminds Achilles that death cannot touch a god.",
           "strands": [
             "many-gods"
           ],
@@ -360,6 +360,96 @@
           ],
           "loci": "1.1-7; 2.484-493; 3.125-128; 9.186-191; 18.478-608",
           "links": []
+        },
+        {
+          "idea": "ritual",
+          "weight": 2,
+          "stance": "Sacrifice binds no god, but the dead are owed rites.",
+          "note": "Zeus takes Agamemnon's offering and refuses his prayer. Both armies halt to burn their dead. Patroclus' ghost asks for prompt burial. Achilles denies Hector funeral rites, until the gods send the body home. The poem closes with Hector's pyre, urn and barrow.",
+          "strands": [
+            "burial",
+            "sacrifice"
+          ],
+          "terms": [],
+          "loci": "Books 2, 7, 22, 23 and 24",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Each is owed his share, and wrongs demand repayment.",
+          "note": "Achilles charges that Agamemnon keeps most of the spoil others win. Agamemnon expects Zeus to punish Trojan oath-breaking. Achilles takes blood for Patroclus and refuses any covenant with Hector. On the shield, elders compete to judge a killing's blood-price fairly.",
+          "strands": [
+            "due",
+            "retribution",
+            "divine"
+          ],
+          "terms": [],
+          "loci": "Books 1, 4, 9, 18, 21 and 22",
+          "links": []
+        },
+        {
+          "idea": "family",
+          "weight": 2,
+          "stance": "A warrior's death ruins parents, wife and child.",
+          "note": "Andromache tells Hector he is her father, mother, brother and husband. After his death she foresees their son stripped of standing and protection. Slain youths never repay their parents for rearing them. Priam moves Achilles by asking him to think of his own father.",
+          "strands": [
+            "love",
+            "filial"
+          ],
+          "terms": [],
+          "loci": "Books 4, 6, 17, 22 and 24",
+          "links": []
+        },
+        {
+          "idea": "monarchy",
+          "weight": 2,
+          "stance": "One king rules by Zeus's grant, yet must heed counsel.",
+          "note": "Odysseus strikes a common soldier and says there must be one king. Agamemnon's sceptre came down from Zeus. Nestor says it obliges him to uphold right and hear wiser advice. Diomedes tells him Zeus gave him rank but not valour.",
+          "strands": [
+            "divine-right"
+          ],
+          "terms": [],
+          "loci": "Books 1, 2 and 9",
+          "links": []
+        },
+        {
+          "idea": "prudence",
+          "weight": 2,
+          "stance": "Good counsel saves men, and warriors who scorn it perish.",
+          "note": "Polydamas advises leaving the horses at the trench, and Hector agrees. Asius refuses and dies. After Achilles returns, Polydamas urges retreat, but the Trojans applaud Hector's ruinous plan. Nestor teaches that skill and timing can beat superior strength and speed.",
+          "strands": [
+            "folly",
+            "timing",
+            "cunning"
+          ],
+          "terms": [],
+          "loci": "Books 12, 18 and 23",
+          "links": []
+        },
+        {
+          "idea": "duty",
+          "weight": 2,
+          "stance": "Leaders owe their people hard fighting, whatever their private grievance.",
+          "note": "Sarpedon fights though nothing of his own is at stake. Odysseus rebukes Agamemnon for counselling flight. Nestor condemns Achilles for leaving comrades to fall without pity. Hector dismisses a bird omen, saying the one true omen is to fight for one's country.",
+          "strands": [
+            "station"
+          ],
+          "terms": [],
+          "loci": "Books 5, 11, 12, 13 and 14",
+          "links": []
+        },
+        {
+          "idea": "recognition",
+          "weight": 2,
+          "stance": "Guest, host and suppliant have claims that can cross enmity.",
+          "note": "Diomedes learns that Glaucus is an ancestral guest-friend, and they exchange gifts instead of blows. Lycaon pleads that he once ate Achilles' bread, but Achilles kills him. Priam and Achilles share a meal and look at each other with admiration.",
+          "strands": [
+            "guest"
+          ],
+          "terms": [],
+          "loci": "Books 6, 21 and 24",
+          "links": []
         }
       ]
     },
@@ -414,8 +504,8 @@
         {
           "idea": "recognition",
           "weight": 2,
-          "stance": "Identity is proved by signs only intimates can read.",
-          "note": "Odysseus comes home disguised and is known by degrees. The dog Argos knows him at once. The nurse finds the boar's scar, his father hears the orchard trees counted, and Penelope tests him with the secret of the bed. Each scene turns on a token.",
+          "stance": "Identity is best proved by signs and memories intimates share.",
+          "note": "Argos knows his disguised master without any token. Telemachus first fears a god's deception, then accepts his father's word. The scar convinces Euryclea and the herdsmen. Laertes is shown the scar and the orchard trees. Penelope yields only to the secret of the bed.",
           "strands": [
             "scene"
           ],
@@ -426,8 +516,8 @@
         {
           "idea": "honor",
           "weight": 2,
-          "stance": "Fame is won by surviving, returning and telling the tale.",
-          "note": "Odysseus names himself to the Phaeacians as a man whose fame for wiles reaches heaven. He hears his own deeds at Troy sung by Demodocus and weeps. His glory is the homecoming itself. Penelope's loyalty is promised a song made by the gods.",
+          "stance": "Fame outlasts death, but vanishing unknown brings none.",
+          "note": "Telemachus says a death at Troy would have left him his father's renown. Odysseus, facing drowning, wishes he had died there. Orestes wins fame by avenging Agamemnon. Achilles' name survives his death in battle, and Penelope's constancy earns undying song.",
           "strands": [
             "glory"
           ],
@@ -521,6 +611,108 @@
               "note": "The front-rank valor of Hector and Achilles becomes patient self-command in disguise."
             }
           ]
+        },
+        {
+          "idea": "god",
+          "weight": 3,
+          "stance": "Gods steer human lives, yet mortals cause much ruin themselves.",
+          "note": "Zeus says men blame the gods for their own folly, citing Aegisthus. Poseidon torments Odysseus and Athena protects him, often in disguise. She also goads the suitors to insolence. Euryclea and Philoetius complain that Zeus shows good men no mercy.",
+          "strands": [
+            "many-gods",
+            "theodicy",
+            "hidden"
+          ],
+          "terms": [],
+          "loci": "Books 1, 5, 13, 16-20, 24",
+          "links": []
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "Those who cannot restrain themselves do not get home.",
+          "note": "Teiresias makes the homecoming depend on leaving the Sun's cattle alone. The starving crew eat them and die. Elpenor blames his death partly on drunkenness. Odysseus holds the men silent in the wooden horse and hides his tears before Penelope.",
+          "strands": [
+            "self-mastery",
+            "excess"
+          ],
+          "terms": [],
+          "loci": "Books 4, 11, 12, 17, 19, 20",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "Longing for home competes with hunger, greed and forgetful pleasure.",
+          "note": "Odysseus weeps by the sea though he shares Calypso's bed. The lotus makes his men stop wanting home. Greed makes them open the sack of Aeolus within sight of Ithaca. He says repeatedly that the hungry belly overrides grief and shame.",
+          "strands": [
+            "home"
+          ],
+          "terms": [],
+          "loci": "Books 1, 5, 7, 9, 10, 12, 15, 17",
+          "links": []
+        },
+        {
+          "idea": "fate",
+          "weight": 2,
+          "stance": "Heaven sets some ends, while others depend on human conduct.",
+          "note": "Zeus decrees that Odysseus will return. Athena says even gods cannot save a man at his appointed hour, and she dooms Amphinomus despite his unease. Yet Circe makes the crew's destruction depend on whether they harm the Sun's herds.",
+          "strands": [
+            "decree"
+          ],
+          "terms": [],
+          "loci": "Books 3, 4, 5, 12, 18",
+          "links": []
+        },
+        {
+          "idea": "prophecy",
+          "weight": 2,
+          "stance": "True warnings are given, and the foolish ignore them.",
+          "note": "Halitherses reads the eagles as the suitors' doom, and Eurymachus scoffs. Theoclymenus sees blood on the walls, and the suitors laugh. Polyphemus and Alcinous recognize old prophecies coming true. Teiresias foretells Odysseus' trials and a gentle death in old age.",
+          "strands": [
+            "oracle",
+            "ignored",
+            "fulfilled"
+          ],
+          "terms": [],
+          "loci": "Books 2, 9, 11, 13, 17, 20, 23, 24",
+          "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 2,
+          "stance": "Even victors remember war as loss, and feuds must end.",
+          "note": "Nestor and Menelaus recall Troy with grief for the dead. Odysseus weeps at the song of its fall like a widow dragged into slavery. He also sacks a town without apology. At the end Zeus and Athena stop the fighting in Ithaca.",
+          "strands": [
+            "tragedy"
+          ],
+          "terms": [],
+          "loci": "Books 3, 4, 8, 9, 14, 24",
+          "links": []
+        },
+        {
+          "idea": "gender",
+          "weight": 2,
+          "stance": "Men claim command, yet women's judgment and loyalty decide much.",
+          "note": "Telemachus twice sends Penelope back to her loom, claiming speech and the bow for men. Arete settles men's disputes. Calypso protests that gods begrudge goddesses their mortal lovers. Agamemnon's ghost says Clytemnestra shames all women, but he praises Penelope.",
+          "strands": [
+            "hierarchy",
+            "transgressive"
+          ],
+          "terms": [],
+          "loci": "Books 1, 5, 7, 11, 21, 24",
+          "links": []
+        },
+        {
+          "idea": "slavery",
+          "weight": 2,
+          "stance": "Misfortune can enslave anyone, and slaves are judged by loyalty.",
+          "note": "Eumaeus was a king's son, kidnapped and sold as a child. He says Zeus takes half a man's goodness when he is enslaved. Odysseus promises loyal herdsmen wives and houses. The women who slept with the suitors are put to a degrading death.",
+          "strands": [
+            "conventional"
+          ],
+          "terms": [],
+          "loci": "Books 1, 14, 15, 17, 21, 22",
+          "links": []
         }
       ]
     },
@@ -4093,6 +4285,11 @@
       "idea": "pleasure",
       "id": "gift",
       "label": "Pleasure as a gift of the gods"
+    },
+    {
+      "idea": "desire",
+      "id": "home",
+      "label": "Longing for home"
     }
   ]
 }
