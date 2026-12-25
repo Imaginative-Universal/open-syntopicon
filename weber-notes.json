@@ -1,0 +1,2813 @@
+{
+ "parts": 16,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "notes": [
+  {
+   "idea": "science",
+   "where": "Author's Introduction, [3]",
+   "quote": "Only in the West does science exist at a stage of development which we recognize today as valid.",
+   "stance": "Weber holds that valid science, with mathematical foundation, rational proof and experiment, developed fully only in the West, though acute empirical knowledge existed elsewhere.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Author's Introduction, [5]",
+   "quote": "But rational harmonious music, both counterpoint and harmony, formation of the tone material on the basis of three triads with the harmonic third",
+   "stance": "Weber argues that other peoples had equal or finer musical sensibility, but that rationally systematized music, like rationalized architecture and painting, is peculiar to the Occident.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Author's Introduction, [7]",
+   "quote": "the State itself, in the sense of a political association with a rational, written constitution, rationally ordained law, and an administration bound to rational rules",
+   "stance": "Weber holds that the state, defined by rational constitution, law and administration by trained officials, is known in this combination only in the West.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Author's Introduction, [8]",
+   "quote": "Unlimited greed for gain is not in the least identical with capitalism, and is still less its spirit.",
+   "stance": "Weber argues that the universal craving for money is not capitalism, which is the pursuit of ever renewed profit through continuous rational enterprise.",
+   "position": "capital",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Author's Introduction, [8]",
+   "quote": "Capitalism may even be identical with the restraint, or at least a rational tempering, of this irrational impulse.",
+   "stance": "Weber suggests that capitalism may restrain or rationally temper the irrational impulse to acquire rather than give it free rein.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Author's Introduction, [9]",
+   "quote": "We will define a capitalistic economic action as one which rests on the expectation of profit by the utilization of opportunities for exchange",
+   "stance": "Weber stipulates a definition of capitalistic action as peaceful pursuit of profit through exchange, calculated in terms of capital, and excludes acquisition by force.",
+   "position": "nominal",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Author's Introduction, [13]",
+   "quote": "a very different form of capitalism which has appeared nowhere else: the rational capitalistic organization of (formally) free labour.",
+   "stance": "Weber holds that what sets modern Western capitalism apart is the rational organization of formally free labour, on which its other peculiarities depend.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Author's Introduction, [16]",
+   "quote": "The modern conflict of the large-scale industrial entrepreneur and free-wage labourers was entirely lacking. And thus there could be no such problems as those of socialism.",
+   "stance": "Weber argues that class struggles have existed everywhere, but the modern conflict of entrepreneur and wage labourer, and so socialism's problems, arose only in the West.",
+   "position": "class",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Author's Introduction, [18]",
+   "quote": "the technical utilization of scientific knowledge, so important for the living conditions of the mass of people, was certainly encouraged by economic considerations",
+   "stance": "Weber holds that capitalism depends on calculable technique grounded in science, and that economic interests in turn spurred the technical use of science, though they did not originate it.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Author's Introduction, [19]",
+   "quote": "modern rational capitalism has need, not only of the technical means of production, but of a calculable legal system and of administration",
+   "stance": "Weber argues that rational capitalism requires calculable law and administration by formal rules, which capitalist interests helped to advance but did not create.",
+   "position": "rule-of-law",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Author's Introduction, [20]",
+   "quote": "what is rational from one point of view may well be irrational from another. Hence rationalizations of the most varied character have existed",
+   "stance": "Weber holds that rationalization is relative to ultimate values and ends, so the task is to explain the particular direction of Western rationalism.",
+   "position": "instrumental",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Author's Introduction, [20]",
+   "quote": "Every such attempt at explanation must, recognizing the fundamental importance of the economic factor, above all take account of the economic conditions.",
+   "stance": "Weber holds that causation runs both ways: economic conditions matter fundamentally, but religious and ethical dispositions also determine whether rational economic conduct develops.",
+   "position": "overdetermined",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Author's Introduction, [23]",
+   "quote": "The question of the relative value of the cultures which are compared here will not receive a single word.",
+   "stance": "Weber deliberately withholds judgments of value about the cultures he compares, leaving such expression to prophets and artists.",
+   "position": "suspend",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "I. Religious Affiliation and Social Stratification, [28]",
+   "quote": "business leaders and owners of capital, as well as the higher grades of skilled labour, and even more the higher technically and commercially trained personnel",
+   "stance": "Weber observes that the leading strata of modern capitalist enterprise are overwhelmingly Protestant, and asks why economically advanced districts welcomed a religious revolution.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "I. Religious Affiliation and Social Stratification, [29]",
+   "quote": "the Reformation meant not the elimination of the Church’s control over everyday life, but rather the substitution of a new form of control",
+   "stance": "Weber argues that the Reformation, especially Calvinism, did not free individuals from church control but imposed a far more penetrating and burdensome discipline, which rising middle classes defended.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "I. Religious Affiliation and Social Stratification, [30]",
+   "quote": "Catholics prefer the sort of training which the humanistic Gymnasium affords.",
+   "stance": "Weber notes that Catholics favour humanistic over technical and commercial schooling, which inherited wealth cannot explain and which helps account for their scarcity in capitalist enterprise.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part I, para 32",
+   "quote": "the principal explanation of this difference must be sought in the permanent intrinsic character of their religious beliefs",
+   "stance": "Weber argues that the differing economic conduct of Protestants and Catholics stems mainly from their beliefs, not just their temporary political situations.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Part I, para 34",
+   "quote": "the supposed conflict between otherworldliness, asceticism, and ecclesiastical piety on the one side, and participation in capitalistic acquisition on the other",
+   "stance": "Weber suggests that otherworldly ascetic piety and capitalist acquisition, usually thought opposed, may in fact be intimately related.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Part I, para 37",
+   "quote": "The old Protestantism of Luther, Calvin, Knox, Voet, had precious little to do with what today is called progress.",
+   "stance": "Weber denies that early Protestantism favoured modern progress or enjoyment of life, so any link to capitalism must lie in its purely religious traits.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Part II, The Spirit of Capitalism, para 43",
+   "quote": "Thus the final and definitive concept cannot stand at the beginning of the investigation, but must come at the end.",
+   "stance": "Weber holds that a historical concept cannot be defined by genus and difference but must be assembled gradually from historical particulars.",
+   "position": "limits",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Part II, para 57",
+   "quote": "the idea of a duty of the individual toward the increase of his capital, which is assumed as an end in itself",
+   "stance": "Weber reads Franklin's maxims as a true ethic, in which failing to increase capital is neglect of duty rather than mere folly.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part II, para 59",
+   "quote": "those virtues, like all others, are only in so far virtues as they are actually useful to the individual",
+   "stance": "Weber finds Franklin's virtues utilitarian, so that their mere appearance would suffice, though he denies that this amounts to simple hypocrisy.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Part II, para 60",
+   "quote": "the summum bonum of this ethic, the earning of more and more money, combined with the strict avoidance of all spontaneous enjoyment of life",
+   "stance": "Weber argues that the capitalist ethic makes acquisition life's ultimate end, detached from need or enjoyment, which is irrational from a naive standpoint.",
+   "position": "capital",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Part II, para 60",
+   "quote": "from the point of view of the happiness of, or utility to, the single individual, it appears entirely transcendental and absolutely irrational",
+   "stance": "Weber observes that the capitalist spirit pursues gain as an end wholly apart from the individual's happiness or pleasure.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Part II, para 61",
+   "quote": "this peculiar idea, so familiar to us today, but in reality so little a matter of course, of one’s duty in a calling",
+   "stance": "Weber holds that the historically unusual idea of duty in one's calling is the foundation of capitalist culture's social ethic.",
+   "position": "calling",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Part II, para 62",
+   "quote": "The capitalistic economy of the present day is an immense cosmos into which the individual is born",
+   "stance": "Weber holds that modern capitalism is an unalterable order that forces individuals to obey its rules or be eliminated, whatever they believe.",
+   "position": "compulsion",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Part II, para 63",
+   "quote": "one can easily see the limits of the concept of selection as a means of historical explanation",
+   "stance": "Weber argues that economic survival of the fittest cannot explain the origin of the way of life that it later selects.",
+   "position": "social",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Part II, para 63",
+   "quote": "In this case the causal relation is certainly the reverse of that suggested by the materialistic standpoint.",
+   "stance": "Against naive historical materialism, Weber argues that in New England the spirit of capitalism, religiously rooted, preceded the capitalist order.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Part II, para 65",
+   "quote": "Hence the difference does not lie in the degree of development of any impulse to make money.",
+   "stance": "Weber holds that greed is as old as humanity, and that unbridled acquisitiveness is not what distinguishes the modern capitalist spirit.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Part II, para 67",
+   "quote": "that type of attitude and reaction to new situations which we may designate as traditionalism",
+   "stance": "Weber identifies traditionalism, the attachment to accustomed ways, as the chief opponent the capitalist ethic had to overcome.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part II, para 68",
+   "quote": "A man does not “by nature” wish to earn more and more money, but simply to live as he is accustomed to live",
+   "stance": "Weber denies that endless money-making is natural to human beings, who by habit seek only what their customary life requires.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Part II, para 70",
+   "quote": "Labour must, on the contrary, be performed as if it were an absolute end in itself, a calling.",
+   "stance": "Weber argues that skilled capitalist work requires treating labour as an end in itself, which neither low nor high wages can produce.",
+   "position": "calling",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Part II, para 70",
+   "quote": "It cannot be evoked by low wages or high ones alone, but can only be the product of a long and arduous process of education.",
+   "stance": "Weber holds that the attitude of work as a calling is not natural and must be formed through long education.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter II, paragraph 71",
+   "quote": "Increases of piece-rates are without avail against the stone wall of habit.",
+   "stance": "Weber holds that traditional ways of working resist even financial incentives, so capitalism must first overcome inherited habit.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter II, paragraph 71",
+   "quote": "the chances of overcoming traditionalism are greatest on account of the religious upbringing.",
+   "stance": "Weber argues that a Pietist upbringing fosters concentration, duty and thrift, which favour treating labour as a calling.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter II, paragraph 73",
+   "quote": "we provisionally use the expression spirit of (modern) capitalism64 to describe that attitude which seeks profit rationally and systematically",
+   "stance": "Weber defines the spirit of capitalism as an attitude of systematic profit-seeking, distinct from though akin to the capitalist form of enterprise.",
+   "position": "capital",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter II, paragraph 78",
+   "quote": "greatly increased the rigour of his supervision of their work, and thus turned them from peasants into labourers.",
+   "stance": "Weber shows the new entrepreneur ending leisurely traditional business by disciplining peasant weavers into labourers and competing hard.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter II, paragraph 79",
+   "quote": "is not in the first instance a question of the origin of the capital sums which were available for capitalistic uses",
+   "stance": "Weber holds that modern capitalism expanded chiefly because of a new spirit, which creates its own capital, not because of money supply.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Chapter II, paragraph 79",
+   "quote": "it is only by virtue of very definite and highly developed ethical qualities that it has been possible for him to command",
+   "stance": "Weber argues that the innovating entrepreneur needed strong ethical qualities, unlike those suited to traditionalism, to win trust and endure.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Chapter II, paragraph 81",
+   "quote": "so irrational about this sort of life, where a man exists for the sake of his business, instead of the reverse.",
+   "stance": "Weber observes that living for one's business is irrational from the standpoint of personal happiness.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Chapter II, paragraph 82",
+   "quote": "He avoids ostentation and unnecessary expenditure, as well as conscious enjoyment of his power",
+   "stance": "Weber describes the ideal type of capitalist entrepreneur as marked by an ascetic tendency that takes nothing from wealth but the sense of a job well done.",
+   "position": "ascetic",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter II, paragraph 84",
+   "quote": "In fact, it no longer needs the support of any religious forces",
+   "stance": "Weber holds that established capitalism now sustains itself by adaptation, though religion may once have helped it break medieval restraints.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter II, paragraph 84",
+   "quote": "the feeling was never quite overcome, that activity directed to acquisition for its own sake was at bottom a pudendum",
+   "stance": "Weber reports that Catholic doctrine at best tolerated acquisition for its own sake and never gave it positive ethical worth.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter II, paragraph 86",
+   "quote": "To speak here of a reflection of material conditions in the ideal superstructure would be patent nonsense.",
+   "stance": "Weber rejects the materialist account, since the capitalist ethic flourished in backwoods Pennsylvania and not in highly capitalist Florence; ideas must explain it.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Chapter II, paragraph 88",
+   "quote": "rationalize life from fundamentally different basic points of view and in very different directions. Rationalism is an historical concept",
+   "stance": "Weber denies that capitalism's spirit follows from a single growth of rationalism, since life can be rationalized in many divergent directions.",
+   "position": "instrumental",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Chapter III, paragraph 92",
+   "quote": "in its modern meaning the word comes from the Bible translations, through the spirit of the translator, not that of the original.",
+   "stance": "Weber traces the modern sense of the calling to Protestant Bible translation, above all Luther's, rather than to the scriptural original or national character.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter III, paragraph 93",
+   "quote": "the valuation of the fulfilment of duty in worldly affairs as the highest form which the moral activity of the individual could assume.",
+   "stance": "Weber identifies as the Reformation's novelty that fulfilling one's worldly station became the highest moral duty and the only way to please God.",
+   "position": "station",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter III, paragraph 94",
+   "quote": "labour in a calling appears to him as the outward expression of brotherly love.",
+   "stance": "Weber reports that Luther rejected monastic withdrawal and held every legitimate calling of equal worth before God.",
+   "position": "calling",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter III, paragraph 95",
+   "quote": "Luther’s numerous statements against usury or interest in any form reveal a conception of the nature of capitalistic acquisition",
+   "stance": "Weber holds that Luther cannot be claimed for the spirit of capitalism, his views on interest being more backward than late Scholasticism's.",
+   "position": "usury",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter III, paragraph 96",
+   "quote": "the moral emphasis on and the religious sanction of, organized worldly labour in a calling was mightily increased.",
+   "stance": "Weber limits the Reformation's direct effect to a stronger religious sanction of worldly work, whose further development depended on the various Protestant churches.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter III, paragraph 96",
+   "quote": "there was nothing to do but remain in the station and in the worldly occupation in which the call of the Lord had found him",
+   "stance": "Weber argues that early Christians, awaiting the Lord's coming, treated worldly work with indifference or traditionalism, which Luther's reading of the Bible largely retained.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter III, ¶97",
+   "quote": "in the concrete calling an individual pursued he saw more and more a special command of God to fulfil these particular duties",
+   "stance": "Weber holds that Luther increasingly treated one's particular occupation as a duty specially commanded by God.",
+   "position": "calling",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Chapter III, ¶97",
+   "quote": "The individual should remain once and for all in the station and calling in which God had placed him",
+   "stance": "Weber argues that Luther's growing belief in providence led him to teach acceptance of one's appointed station and of things as they are.",
+   "position": "providence",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter III, ¶98",
+   "quote": "His calling is something which man has to accept as a divine ordinance, to which he must adapt himself.",
+   "stance": "Weber concludes that Luther's idea of the calling stayed traditionalistic, preaching adaptation and obedience to authority more than an active task.",
+   "position": "station",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter III, ¶116",
+   "quote": "It was the power of religious influence, not alone, but more than anything else, which created the differences of which we are conscious today.",
+   "stance": "Weber rejects national character as an explanation and holds that religion above all produced the differences between these peoples.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter III, ¶117",
+   "quote": "the cultural consequences of the Reformation were to a great extent, perhaps in the particular aspects with which we are dealing predominantly, unforeseen and even unwished for",
+   "stance": "Weber holds that the reformers sought only salvation, so the cultural effects of their work were largely unintended and sometimes contrary to their aims.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter III, ¶120",
+   "quote": "we have no intention whatever of maintaining such a foolish and doctrinaire thesis",
+   "stance": "Weber denies that the Reformation alone created capitalism or its spirit, and asks only how far religious forces joined others in shaping and spreading it.",
+   "position": "overdetermined",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter IV, ¶126",
+   "quote": "the influence of those psychological sanctions which, originating in religious belief and the practice of religion, gave a direction to practical conduct",
+   "stance": "Weber holds that what matters is less official ethical teaching than the psychological sanctions from religious belief that steered everyday conduct.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter IV, ¶126",
+   "quote": "We can of course only proceed by presenting these religious ideas in the artificial simplicity of ideal types",
+   "stance": "Weber holds that historical ideas can be understood only by constructing consistent ideal types that reality seldom shows in pure form.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Chapter IV, A. Calvinism, ¶129",
+   "quote": "Man, by his fall into a state of sin, hath wholly lost all ability of will to any spiritual good accompanying salvation.",
+   "stance": "The Westminster Confession, quoted by Weber, holds that fallen man cannot by his own strength turn to the good or convert himself.",
+   "position": "bound",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Chapter IV, A. Calvinism, ¶130",
+   "quote": "some men and angels are predestinated unto everlasting life, and others foreordained to everlasting death",
+   "stance": "The Westminster Confession states the Calvinist doctrine that God has eternally decreed who is saved and who damned, which Weber treats as historically decisive.",
+   "position": "predestination",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter IV, A. Calvinism, ¶137",
+   "quote": "God does not exist for men, but men for the sake of God.",
+   "stance": "Weber expounds Calvin's view that God is a free sovereign bound by no human standard of justice, whose glory is the only meaning of creation.",
+   "position": "hidden",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter IV, A. Calvinism, ¶138",
+   "quote": "God’s grace is, since His decrees cannot change, as impossible for those to whom He has granted it to lose",
+   "stance": "Weber expounds the Calvinist view that salvation rests wholly on God's unchangeable grace, which merit can neither win nor forfeit.",
+   "position": "grace",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter IV, A. Calvinism, ¶139",
+   "quote": "That was a feeling of unprecedented inner loneliness of the single individual.",
+   "stance": "Weber argues that predestination left each believer utterly alone before an eternal destiny, unaided by priest, sacrament, church or even Christ.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Chapter IV, A. Calvinism, ¶140",
+   "quote": "That great historic process in the development of religions, the elimination of magic from the world",
+   "stance": "Weber argues that Puritanism completed the removal of magic from salvation, rejecting even graveside ceremony as superstition.",
+   "position": "empty",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Chapter IV, A. Calvinism, ¶141",
+   "quote": "the entirely negative attitude of Puritanism to all the sensuous and emotional elements in culture and in religion",
+   "stance": "Weber explains Puritan hostility to sensuous culture as following from its belief that such things aid no salvation and breed illusion and idolatry.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Chapter IV, A. Calvinism, ¶141",
+   "quote": "Even the amiable Baxter counsels deep distrust of even one’s closest friend",
+   "stance": "Weber reports that Puritan writers warned against trusting friends, since God alone should be one's confidant.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Chapter IV, A. Calvinism, ¶141",
+   "quote": "The means to a periodical discharge of the emotional sense of sin",
+   "stance": "Weber holds that the disappearance of private confession in Calvinism removed the periodic release from guilt and so spurred a distinct ethic.",
+   "position": "guilt",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter IV, A. Calvinism, ¶142",
+   "quote": "thinking only of his own salvation. It is expressed in the unctuous conversations which he holds with fellow-seekers",
+   "stance": "Weber reads Bunyan's pilgrim, who flees wife and children crying for eternal life, as showing the Puritan's solitary concern for his own salvation.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Chapter IV, A. Calvinism, ¶143",
+   "quote": "Brotherly love, since it may only be practised for the glory of God",
+   "stance": "Weber argues that Calvinist neighbour-love took the impersonal form of labour in a calling, serving the rational order of society for God's glory.",
+   "position": "charity",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Chapter IV, A. Calvinism, ¶143",
+   "quote": "The complete elimination of the theodicy problem and of all those questions about the meaning of the world and of life",
+   "stance": "Weber holds that for the Puritan the problem of evil and the meaning of life simply did not arise, unlike for those whom such questions tortured.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter IV, A. Calvinism, 145",
+   "quote": "He rejects in principle the assumption that one can learn from the conduct of others whether they are chosen or damned.",
+   "stance": "Weber reports that Calvin held no one can read another's election from outward signs, and that to try is to force God's secrets.",
+   "position": "limits",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Chapter IV, A. Calvinism, 145",
+   "quote": "The question, Am I one of the elect? must sooner or later have arisen for every believer and have forced all other interests into the background.",
+   "stance": "Weber argues that the decisive historical problem is how believers bore predestination, which made certainty of one's own election the overriding concern.",
+   "position": "predestination",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter IV, A. Calvinism, 147",
+   "quote": "in order to attain that self-confidence intense worldly activity is recommended as the most suitable means.",
+   "stance": "Weber argues that Reformed pastors prescribed intense worldly work to dispel religious doubt and give certainty of grace.",
+   "position": "calling",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter IV, A. Calvinism, 150",
+   "quote": "The religious believer can make himself sure of his state of grace either in that he feels himself to be the vessel of the Holy Spirit or the tool",
+   "stance": "Weber distinguishes a mystical, emotional piety of being God's vessel, near to Luther, from the Calvinist's ascetic action as God's tool.",
+   "position": "experience",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter IV, A. Calvinism, 151",
+   "quote": "They are the technical means, not of purchasing salvation, but of getting rid of the fear of damnation.",
+   "stance": "Weber argues that for Calvinists good works could not earn salvation but were indispensable signs of election that relieved fear of damnation.",
+   "position": "grace",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter IV, A. Calvinism, 153",
+   "quote": "the normal medieval Catholic layman lived ethically, so to speak, from hand to mouth.",
+   "stance": "Weber contrasts the Catholic's succession of separate dutiful acts, redeemable by sacraments, with the Calvinist demand for a unified system of conduct.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Chapter IV, A. Calvinism, 154",
+   "quote": "The rationalization of the world, the elimination of magic as a means to salvation, the Catholics had not carried nearly so far as the Puritans",
+   "stance": "Weber argues that Puritans, unlike Catholics, stripped salvation of priestly magic and sacramental release, leaving the believer without relief from tension.",
+   "position": "empty",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter IV, A. Calvinism, 155",
+   "quote": "The moral conduct of the average man was thus deprived of its planless and unsystematic character and subjected to a consistent method for conduct as a whole.",
+   "stance": "Weber argues that the need to prove grace turned ordinary people's haphazard morality into a methodical discipline of the whole life.",
+   "position": "practice",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Chapter IV, A. Calvinism, 157",
+   "quote": "the most urgent task the destruction of spontaneous, impulsive enjoyment, the most important means was to bring order into the conduct of its adherents.",
+   "stance": "Weber argues that Puritan asceticism, like rational monasticism, aimed at constant self-control and an alert life by destroying impulsive enjoyment.",
+   "position": "ascetic",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Chapter IV, A. Calvinism, 157",
+   "quote": "tried to enable a man to maintain and act upon his constant motives, especially those which it taught him itself, against the emotions.",
+   "stance": "Weber holds that rational asceticism sought to make a man a personality by upholding constant motives against passing emotions.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter IV, A. Calvinism, 159",
+   "quote": "those passionately spiritual natures which had formerly supplied the highest type of monk were now forced to pursue their ascetic ideals within mundane occupations.",
+   "stance": "Weber argues that the Reformation dammed the flow of ascetics into monasteries and turned their discipline into everyday occupations.",
+   "position": "calling",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Chapter IV, A. Calvinism, 160",
+   "quote": "it substituted for the spiritual aristocracy of monks outside of and above the world the spiritual aristocracy of the predestined saints of God within the world.",
+   "stance": "Weber argues that predestination created an inner-worldly spiritual aristocracy of saints, cut off from the damned more sharply than monks from laity.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Chapter IV, A. Calvinism, 160",
+   "quote": "but of hatred and contempt for him as an enemy of God bearing the signs of eternal damnation.",
+   "stance": "Weber argues that the elect's sense of grace bred not sympathy for a neighbour's sin but contempt for the sinner as God's enemy.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter IV, A. Calvinism, 161",
+   "quote": "For the believer, the law was an ideal though never quite attainable norm while Luther, on the other hand, originally had prized freedom from subjugation",
+   "stance": "Weber reports that Calvinists took biblical law, Old Testament included, as the standing norm of conduct, unlike Luther's early freedom from law.",
+   "position": "divine",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter IV, A. Calvinism, 162",
+   "quote": "The Reformed Christian, however, felt his own pulse with its aid.",
+   "stance": "Weber argues that the Puritan's religious account-book was an instrument of continual self-supervision, not a preparation for confession as among Catholics.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Chapter IV, A. Calvinism, 165",
+   "quote": "The combination of faith in absolutely valid norms with absolute determinism and the complete transcendentality of God was in its way a product of great genius.",
+   "stance": "Weber judges Calvinism's joining of binding norms, determinism and divine transcendence a work of genius, more modern than milder doctrines.",
+   "position": "freedom",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Chapter IV, A. Calvinism, 165",
+   "quote": "The motive to constant self-control and thus to a deliberate regulation of one’s own life, which the gloomy doctrine of Calvinism gave, was lacking.",
+   "stance": "Weber argues that Lutheranism, whose lost grace could always be regained, gave no motive for systematic self-regulation and left impulse largely unchanged.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Chapter IV, B. Pietism, 171",
+   "quote": "mere knowledge of theology by no means guaranteed the proof of faith through conduct.",
+   "stance": "Weber reports that Reformed Pietists held that conduct, not theological learning or doctrinal correctness, gave proof of faith.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Chapter IV, B. Pietism, 173",
+   "quote": "It meant a weakening of the inhibitions which protected the rational personality of the Calvinist from his passions.",
+   "stance": "Weber argues that Pietist emotionalism sought present enjoyment of salvation, at times hysterically, and so weakened Calvinism's rational discipline.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Part 6, paragraph 174",
+   "quote": "The religious aristocracy of the elect, which developed in every form of Calvinistic asceticism, the more seriously it was taken, the more surely, was then organized",
+   "stance": "Weber holds that serious Calvinist asceticism produces a religious aristocracy of the elect, organized as conventicles, active memberships or sects.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Part 6, paragraph 177",
+   "quote": "Labour in a calling was also the ascetic activity par excellence for A. H. Francke",
+   "stance": "Weber reports that for Francke work in a calling was the chief ascetic exercise, and that God blessed the elect through its success.",
+   "position": "calling",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Part 6, paragraph 178",
+   "quote": "by the creation of a method to induce repentance even the attainment of divine grace became in effect an object of rational human activity.",
+   "stance": "Weber argues that Pietist methods for inducing repentance made the gaining of grace itself a matter of rational human effort.",
+   "position": "grace",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part 6, paragraph 183",
+   "quote": "the rationalization of life was necessarily less intense because the pressure of occupation with a state of grace which had continually to be proved",
+   "stance": "Weber argues that Pietism's turn to present feeling weakened the systematic rationalization of life compared with Calvinism's demand for continual proof.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Part 6, paragraph 183",
+   "quote": "the tendency of the pursuit of present enjoyment to hinder the rational organization of economic life, depending as it does on provision for the future",
+   "stance": "Weber holds that rational economic life rests on provision for the future, which seeking present enjoyment, religious or worldly, obstructs.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part 6, paragraph 184",
+   "quote": "the virtues favoured by Pietism were more those on the one hand of the faithful official, clerk, labourer, or domestic worker",
+   "stance": "Weber suggests that Pietism favoured the virtues of faithful subordinates and patriarchal employers, while Calvinism suited the hard, active bourgeois entrepreneur.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part 6, C. Methodism, paragraph 191",
+   "quote": "The emotional excitement took the form of enthusiasm which was only occasionally, but then powerfully stirred, but which by no means destroyed the otherwise rational character of conduct.",
+   "stance": "Weber holds that Methodism methodically induced conversion emotion and then channelled it into a rational struggle for perfection.",
+   "position": "trained",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Part 6, C. Methodism, paragraph 186",
+   "quote": "The attainment of repentance under certain circumstances involved an emotional struggle of such intensity as to lead to the most terrible ecstasies",
+   "stance": "Weber describes Methodist conversion as an intense, sometimes ecstatic experience grounding an immediate consciousness of undeserved grace and forgiveness.",
+   "position": "experience",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Part 6, C. Methodism, paragraph 187",
+   "quote": "even in this life attain sanctification, the consciousness of perfection in the sense of freedom from sin, by a second, generally separate and often sudden spiritual transformation.",
+   "stance": "Weber reports Wesley's doctrine that the reborn can, through grace, attain freedom from sin in this life, which guarantees certainty of salvation.",
+   "position": "grace",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Part 6, D. The Baptist Sects, paragraph 194",
+   "quote": "solely as a community of personal believers of the reborn, and only these. In other words, not as a Church but as a sect.",
+   "stance": "Weber explains that the Baptists rejected the Church as an institution of salvation for a voluntary community of the personally reborn.",
+   "position": "inner",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Part 6, D. The Baptist Sects, paragraph 195",
+   "quote": "What God had revealed to the prophets and apostles was not all that He could and would reveal.",
+   "stance": "Weber reports the Baptist and Quaker belief that revelation continues, the Spirit speaking directly to any willing individual, so the Bible is not sole authority.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Part 6, D. The Baptist Sects, paragraph 196",
+   "quote": "carried out the most radical devaluation of all sacraments as means to salvation, and thus accomplished the religious rationalization of the world",
+   "stance": "Weber argues that Baptists and strict Calvinists, by stripping sacraments of saving power, carried religious rationalization of the world to its extreme.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Part 6, D. The Baptist Sects, paragraph 197",
+   "quote": "only one who followed the dictates of his conscience could be justified in considering himself reborn.",
+   "stance": "Weber reports Barclay's Quaker teaching that obedience to God speaking in conscience is the indispensable sign of rebirth, though it earns no grace.",
+   "position": "conscience",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Part 6, D. The Baptist Sects, paragraph 198",
+   "quote": "The purpose of this silent waiting is to overcome everything impulsive and irrational, the passions and subjective interests of the natural man.",
+   "stance": "Weber argues that Quaker silent waiting for the Spirit disciplined passion and impulse and so grounded a rational, deliberate morality.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Part 6, D. The Baptist Sects, paragraph 201",
+   "quote": "The whole shrewd and conscientious rationality of Baptist conduct was thus forced into nonpolitical callings.",
+   "stance": "Weber argues that refusing state office, arms, oaths and aristocratic ways drove Baptist energies into economic callings.",
+   "position": "calling",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Part 6, D. The Baptist Sects, paragraph 202",
+   "quote": "that most important principle of the capitalistic ethic which is generally formulated “honesty is the best policy.”",
+   "stance": "Weber holds that the conscientious worldly asceticism of Baptists, especially Quakers, practised honesty as a maxim vital to the spirit of capitalism.",
+   "position": "capital",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Part 6, D. The Baptist Sects, paragraph 204",
+   "quote": "where they assumed a despotic, authoritarian character, they to a large extent directly hindered it.",
+   "stance": "Weber argues that despotic state mercantilism, like excessive church regimentation, might develop industry but hindered the spirit of capitalism.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Part 6, D. The Baptist Sects, paragraph 204",
+   "quote": "the great difference between the results of the authoritarian moral discipline of the Established Churches and the corresponding discipline in the sects which rested on voluntary submission.",
+   "stance": "Weber holds that voluntary discipline in sects intensified asceticism, whereas authoritarian church discipline could weaken the inner motives of rational conduct.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "IV, ¶206",
+   "quote": "This rationalization of conduct within this world, but for the sake of the world beyond, was the consequence of the concept of calling",
+   "stance": "Weber argues that ascetic Protestantism's idea of the calling made believers organize their whole worldly life rationally for the sake of salvation.",
+   "position": "instrumental",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "IV, ¶207",
+   "quote": "Now it strode into the marketplace of life, slammed the door of the monastery behind it",
+   "stance": "Weber holds that Christian asceticism left the monastery and set out to make ordinary daily life methodical, living in the world but not for it.",
+   "position": "ascetic",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "V, ¶210",
+   "quote": "the religious forces which express themselves through such channels are the decisive influences in the formation of national character.",
+   "stance": "Weber holds that in an age preoccupied with the beyond, religious teaching and church discipline decisively shaped national character.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "V, ¶213",
+   "quote": "it is only because possession involves this danger of relaxation that it is objectionable at all.",
+   "stance": "Weber reads the Puritan suspicion of wealth, as in Baxter, as aimed at the idleness, enjoyment and temptation it invites rather than at possession itself.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "V, ¶214",
+   "quote": "Waste of time is thus the first and in principle the deadliest of sins.",
+   "stance": "In the Puritan ethic Weber reports, every lost hour is condemned because it is lost to labour for God's glory and to making sure of election.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "V, ¶215",
+   "quote": "Unwillingness to work is symptomatic of the lack of grace.",
+   "stance": "For Baxter and the Puritans, hard continuous labour is both an ascetic defence against temptation and the God-ordained end of life.",
+   "position": "calling",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "V, ¶215",
+   "quote": "The sexual asceticism of Puritanism differs only in degree, not in fundamental principle, from that of monasticism",
+   "stance": "Weber holds that Puritanism restrained sexuality as monasticism did, permitting it even in marriage only for procreation to God's glory.",
+   "position": "ascetic",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "V, ¶217",
+   "quote": "but God’s commandment to the individual to work for the divine glory.",
+   "stance": "Weber contrasts Baxter's calling, a command to work that binds rich and poor alike, with the Lutheran calling as a lot to be accepted.",
+   "position": "divine",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "V, ¶218",
+   "quote": "Hence the world had to be accepted as it was, and this alone could be made a religious duty.",
+   "stance": "Weber argues that Luther made it a religious duty to remain in one's assigned place, offering no ethical principle for reforming the world.",
+   "position": "station",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "V, ¶219",
+   "quote": "The specialization of occupations leads, since it makes the development of skill possible, to a quantitative and qualitative improvement in production",
+   "stance": "Baxter, as Weber reports him, justifies the division of labour by its fruits: greater skill and output that serve the common good.",
+   "position": "division",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "V, ¶221",
+   "quote": "What God demands is not labour in itself, but rational labour in a calling.",
+   "stance": "Weber holds that the Puritan and Quaker calling stresses methodical, conscientious work as ascetic virtue and proof of grace.",
+   "position": "calling",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "V, ¶223",
+   "quote": "you may labour to be rich for God, though not for the flesh and sin.",
+   "stance": "Baxter teaches that a lawful chance of greater gain is a call from God which the faithful steward must not refuse.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "V, ¶224",
+   "quote": "To wish to be poor was, it was often argued, the same as wishing to be unhealthy",
+   "stance": "Puritan writers, as Weber reports, rejected chosen poverty and able-bodied begging as offences against God's glory and neighbourly love.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "V, ¶229",
+   "quote": "But Puritanism carried the ethos of the rational organization of capital and labour.",
+   "stance": "Weber distinguishes Puritan rational capitalism from what he calls the politically and speculatively oriented pariah-capitalism of the Jews.",
+   "position": "capital",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "V, ¶232",
+   "quote": "Impulsive enjoyment of life, which leads away both from work in a calling and from religion, was as such the enemy of rational asceticism",
+   "stance": "Weber reports that Puritans accepted recreation that restored efficiency but condemned spontaneous enjoyment, whether aristocratic sport or the common man's tavern.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "V, ¶234",
+   "quote": "Here asceticism descended like a frost on the life of “Merrie old England.”",
+   "stance": "Weber argues that Puritan asceticism was hostile to the fine arts, the theatre and festivity as idle, superstitious or vain.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "V, ¶237",
+   "quote": "The idea of a man’s duty to his possessions, to which he subordinates himself as an obedient steward",
+   "stance": "Weber argues that the ascetic ethic bound owners to preserve and increase their goods for God, a duty that weighs chillingly on life.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "V, ¶238",
+   "quote": "It broke the bonds of the impulse of acquisition in that it not only legalized it",
+   "stance": "Weber argues that Protestant asceticism restrained luxurious consumption while freeing acquisition from traditional inhibitions as something God willed.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "V, ¶240",
+   "quote": "the inevitable practical result is obvious: accumulation of capital through ascetic compulsion to save.",
+   "stance": "Weber argues that limited consumption joined to released acquisition necessarily built up capital for productive investment.",
+   "position": "capital",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "V, ¶240",
+   "quote": "must have been the most powerful conceivable lever for the expansion of that attitude toward life which we have here called the spirit of capitalism.",
+   "stance": "Weber holds that the religious valuation of systematic worldly work was a powerful cause of the spread of the capitalist spirit.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "V, ¶242",
+   "quote": "It stood at the cradle of the modern economic man.",
+   "stance": "Weber holds that modern economic man is a historical product, whose rational bourgeois life Puritanism above all helped to form.",
+   "position": "historical",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "V, ¶244",
+   "quote": "the whole history of monasticism is in a certain sense the history of a continual struggle with the problem of the secularizing influence of wealth.",
+   "stance": "Weber sees a recurring pattern in which ascetic discipline creates wealth, wealth erodes the discipline, and reform or revival follows.",
+   "position": "cycles",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Asceticism and the Spirit of Capitalism, ¶245",
+   "quote": "For religion must necessarily produce both industry and frugality, and these cannot but produce riches. But as riches increase, so will pride",
+   "stance": "Wesley, quoted by Weber, holds that true religion breeds industry and riches, which then breed pride and worldliness and destroy the religious spirit.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Asceticism and the Spirit of Capitalism, ¶247",
+   "quote": "the intensity of the search for the Kingdom of God commenced gradually to pass over into sober economic virtue; the religious roots died out slowly",
+   "stance": "Weber holds that ascetic religious movements had their full economic effect only after their fervour faded into utilitarian worldliness.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Asceticism and the Spirit of Capitalism, ¶248",
+   "quote": "an amazingly good, we may even say a pharisaically good, conscience in the acquisition of money, so long as it took place legally",
+   "stance": "Weber argues that the religious seventeenth century left its utilitarian successor a thoroughly clear conscience about lawful money-making.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Asceticism and the Spirit of Capitalism, ¶250",
+   "quote": "the unequal distribution of the goods of this world was a special dispensation of Divine Providence",
+   "stance": "Weber reports that ascetic religion reassured the bourgeois that economic inequality served God's secret providential ends.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Asceticism and the Spirit of Capitalism, ¶251",
+   "quote": "It remained for Puritan Asceticism to take part in the severe English Poor Relief Legislation which fundamentally changed the situation.",
+   "stance": "Weber contrasts medieval toleration and even glorification of begging with Puritan asceticism's support for severe poor laws.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Asceticism and the Spirit of Capitalism, ¶253",
+   "quote": "the psychological sanction of it through the conception of this labour as a calling, as the best, often in the last analysis the only means",
+   "stance": "Weber argues that Protestant asceticism made labour a calling that assured grace, which raised productivity and also legitimated exploiting willing workers.",
+   "position": "calling",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Asceticism and the Spirit of Capitalism, ¶254",
+   "quote": "Over against it they placed the individualistic motives of rational legal acquisition by virtue of one’s own ability and initiative.",
+   "stance": "Weber holds that Calvinists opposed state-privileged monopoly capitalism and favoured acquisition by individual ability and initiative.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Asceticism and the Spirit of Capitalism, ¶255",
+   "quote": "rational conduct on the basis of the idea of the calling, was born⁠—that is what this discussion has sought to demonstrate⁠—from the spirit of Christian asceticism.",
+   "stance": "Weber concludes that rational conduct in a calling, basic to modern capitalism and culture, arose from Christian asceticism.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Asceticism and the Spirit of Capitalism, ¶255",
+   "quote": "Limitation to specialized work, with a renunciation of the Faustian universality of man which it involves, is a condition of any valuable work",
+   "stance": "Weber, invoking Goethe, holds that valuable modern work requires specialization and the ascetic renunciation of all-round humanity.",
+   "position": "division",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Asceticism and the Spirit of Capitalism, ¶256",
+   "quote": "The Puritan wanted to work in a calling; we are forced to do so.",
+   "stance": "Weber holds that the economic order asceticism helped build now compels everyone born into it, turning chosen discipline into an iron cage.",
+   "position": "compulsion",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Asceticism and the Spirit of Capitalism, ¶256",
+   "quote": "This order is now bound to the technical and economic conditions of machine production which today determine the lives of all the individuals",
+   "stance": "Weber holds that machine production now irresistibly determines the lives of all who are born into the modern economic mechanism.",
+   "position": "machine",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Asceticism and the Spirit of Capitalism, ¶257",
+   "quote": "the idea of duty in one’s calling prowls about in our lives like the ghost of dead religious beliefs.",
+   "stance": "Weber holds that the duty of one's calling survives as an empty remnant of the religion that once justified it.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Asceticism and the Spirit of Capitalism, ¶258",
+   "quote": "Specialists without spirit, sensualists without heart; this nullity imagines that it has attained a level of civilization never before achieved.",
+   "stance": "Weber warns that, unless new prophets or old ideals revive, this cultural development may end in mechanized, self-satisfied emptiness.",
+   "position": "doubted",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Asceticism and the Spirit of Capitalism, ¶260",
+   "quote": "it is, of course, not my aim to substitute for a one-sided materialistic an equally one-sided spiritualistic causal interpretation of culture and of history.",
+   "stance": "Weber holds that neither a materialist nor a spiritualist causal account of history suffices as the conclusion of an inquiry.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Endnotes, ¶269",
+   "quote": "still less to designate every tendency to the acquisition of money as the spirit of capitalism as against other types of acquisition.",
+   "stance": "Weber insists that precise concepts require distinguishing Western rational capitalism from mere acquisitiveness or booty-seeking.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Endnotes, ¶281",
+   "quote": "precisely because they were superficial and unrefined, have often influenced outward behaviour most profoundly.",
+   "stance": "Weber holds that the cruder aspects of religious life, of little value to theologians, have often shaped conduct most deeply.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Endnotes, ¶319",
+   "quote": "The simple fact of working in quite different surroundings from those to which one is accustomed breaks through the tradition and is the educative force.",
+   "stance": "Weber holds that moving to unfamiliar surroundings breaks traditional work habits and intensifies labour, though religion also acts independently.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Notes, para 323",
+   "quote": "What a religion has sought after as an ideal, and what the actual result of its influence on the lives of its adherents has been, must be sharply distinguished",
+   "stance": "Weber holds that a religion's professed ideals must be kept apart from the actual effects it has on how its followers live.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Notes, para 329",
+   "quote": "But in his view of the problem it appears as a result of capitalism, whereas for our purposes we must assume the opposite as an hypothesis.",
+   "stance": "Against Sombart, Weber takes as a working hypothesis that the ethical spirit of the entrepreneur helps produce capitalism rather than merely resulting from it.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Notes, para 330",
+   "quote": "yet probably these actions might be forbidden because they were bad for us, or commanded because they were beneficial to us in their own nature",
+   "stance": "Franklin, quoted by Weber, grounds right and wrong in what benefits or harms us rather than in the bare command of revelation.",
+   "position": "pleasure",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Notes, para 332",
+   "quote": "A thing is never irrational in itself, but only from a particular rational point of view.",
+   "stance": "Weber holds that rationality is relative to basic values, so a rationalized way of life may look irrational from another standpoint.",
+   "position": "instrumental",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, para 336",
+   "quote": "In the conception of industria, which comes from monastic asceticism and which was developed by monastic writers, lies the seed of an ethos",
+   "stance": "Weber traces the ethos of diligent work from monastic industria to its full growth in Protestant worldly asceticism.",
+   "position": "calling",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Notes, para 336",
+   "quote": "A lack of care in the handling of money means to him that one so to speak murders capital embryos, and hence it is an ethical defect.",
+   "stance": "Weber argues that for Franklin careful handling of money is a moral obligation, not just worldly prudence as in Cato and Alberti.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes, para 337",
+   "quote": "how can anyone believe that such a literary theory could develop into a revolutionary force at all comparable to the way in which a religious belief",
+   "stance": "Weber argues that literary economic rationalism could not transform conduct as religious belief did by attaching salvation and damnation to a methodical way of life.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes, para 338",
+   "quote": "an ethic based on religion places certain psychological sanctions (not of an economic character) on the maintenance of the attitude prescribed by it",
+   "stance": "Weber states the point of his essay: living religious belief gives an ethic non-economic psychological sanctions that let it shape conduct and the economy, often apart from theologians' doctrine.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Notes, para 339",
+   "quote": "these two partly, but by no means always, convergent lines of development should for purposes of analysis be kept perfectly distinct",
+   "stance": "Weber holds that the humanist attitude shaped the policy of statesmen and princes, while the Protestant ethic shaped the life of the rising bourgeoisie.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, para 344",
+   "quote": "the, so to speak, ethical qualities of the capitalistic workman (and to a certain extent also of the entrepreneur) often had a higher scarcity value than the skill",
+   "stance": "Weber holds that early capitalism depended more on the workers' ethical qualities, which were scarcer than craft skill.",
+   "position": "dignity",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Notes, para 344",
+   "quote": "to ascribe it to congenital racial qualities rather than to tradition and education, in my opinion with very doubtful validity",
+   "stance": "Weber doubts racial explanations of a population's capacity for intensive work and attributes it to long tradition and education.",
+   "position": "second-nature",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes, para 349",
+   "quote": "Naturally that of the modern rational enterprise peculiar to the Occident, not of the sort of capitalism spread over the world for three thousand years",
+   "stance": "Weber distinguishes modern rational enterprise, peculiar to the West, from the age-old capitalism of usurers, traders and financiers.",
+   "position": "capital",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Notes, para 350",
+   "quote": "there were at all times large bankers and merchants. But a rational capitalistic organization of industrial labour was never known until the transition",
+   "stance": "Weber holds that the historically new thing is the rational organization of industrial labour, carried chiefly by a Calvinist middle and small bourgeoisie.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Notes, para 352",
+   "quote": "The following picture has been put together as an ideal type from conditions found in different industrial branches and at different places.",
+   "stance": "Weber uses a constructed ideal type, not a literal record of any one case, to illustrate a historical process.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Notes, para 353",
+   "quote": "was accompanied by certain other phenomena, for instance the catastrophic degradation of taste in the style of articles of everyday use",
+   "stance": "Weber connects the first wave of economic rationalism in German industry with a collapse of taste in everyday goods.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes, para 357",
+   "quote": "a traditional, mostly inarticulate hostility towards the growing power of capital which was impersonal, and hence not readily amenable to ethical control",
+   "stance": "Weber holds that the medieval Church's stance on capital mixed hostility to its impersonal power with accommodation to practical needs, the usury ban being only symptomatic.",
+   "position": "usury",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Notes, para 359",
+   "quote": "the characteristic Protestant conception of the proof of one’s own salvation, the certitudo salutis in a calling, provided the psychological sanctions",
+   "stance": "Weber argues that the Protestant need to prove one's salvation in a calling drove diligent work, which Catholicism's different means of salvation could not do.",
+   "position": "works",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, para 360",
+   "quote": "the real roots of the religious ethics which led the way to the modern conception of a calling lay in the sects and the heterodox movements",
+   "stance": "Weber locates the origin of the modern idea of a calling in sects and heterodox movements, above all Wyclif's.",
+   "position": "calling",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes to chapter III, [365]",
+   "quote": "a man’s sustained activity under the division of labour, which is thus (normally) his source of income and in the long run the economic basis",
+   "stance": "Weber defines a calling as sustained work within the division of labour that normally provides a person's income and livelihood.",
+   "position": "calling",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Notes to chapter III, [372]",
+   "quote": "the modern conception of Beruf undoubtedly goes linguistically back to the Bible translations by Protestants",
+   "stance": "Weber argues that the modern secular word for a calling was created through Protestant Bible translation and is absent, in that sense, from languages untouched by it.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Notes to chapter III, [377]",
+   "quote": "also use Beruf for πόνος in the traditionalistic and anti-chrematistic commandment of Jesus Sirach, that everyone should remain in the same business.",
+   "stance": "Weber holds that Luther joined the religious and worldly senses of Beruf because he saw the same exhortation to stay in one's place in Paul and in Sirach.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes to chapter III, [378]",
+   "quote": "But now, under the influence of this dogma, life in a worldly calling came for Luther to have the same connotation.",
+   "stance": "Weber argues that Luther transferred to worldly occupations the sense of a divine call to holiness formerly reserved for monks and priests.",
+   "position": "calling",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Notes to chapter III, [378]",
+   "quote": "his increasing inclination to accept the existing order of things in the world as immutably willed by God.",
+   "stance": "Weber says Luther's growing belief in a detailed divine providence led him to treat each person's existing station as holy and fixed by God.",
+   "position": "providence",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes to chapter III, [383]",
+   "quote": "But that the individual should take up a particular calling (as we should say; Thomas, however, says ministerium or officium) is due to causae naturales.",
+   "stance": "Weber contrasts Luther with Aquinas, for whom providence orders the division of society into occupations but natural causes place each individual in one.",
+   "position": "division",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes to chapter III, [385]",
+   "quote": "Labour is hence, as the reasoning is continued with another appearance of the idea of lex naturae in another sense",
+   "stance": "Weber shows that Luther's early treatise justifies labour on several loosely joined grounds, including bodily discipline, love of neighbour and an instinct God gave Adam.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Notes to chapter III, [387]",
+   "quote": "both of them, while valuing all occupations equally, looked upon their order of rank as willed by God.",
+   "stance": "Weber says the German mystics and Luther held all occupations equal in value while still accepting their social ranking as God's will.",
+   "position": "before-god",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Notes to chapter III, [388]",
+   "quote": "It is astonishing that some investigators can maintain that such a change could have been without effect upon the actions of men.",
+   "stance": "Weber insists that a change in the religious valuation of work must have affected how people actually behaved.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes to chapter III, [390]",
+   "quote": "Apropos of the Fuggers, he thinks that it “cannot be right and godly for such a great and regal fortune to be piled up",
+   "stance": "Weber reports that Luther condemned great fortunes amassed in one lifetime, which Weber reads as a peasant's mistrust of capital.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Notes to chapter III, [393]",
+   "quote": "bases the moral justification of the subjection of the Irish, in calling God to witness, on the fact that English capital has taught the Irish to work.",
+   "stance": "Weber observes that Cromwell sincerely justified subjugating Ireland before God on the ground that English capital had taught the Irish to work.",
+   "position": "mission",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes to chapter III, [402]",
+   "quote": "In any case, for Luther the Christian serves God only in vocatione, not per vocationem",
+   "stance": "Weber argues that for Luther one serves God within a calling, not through it as a proof of salvation, unlike later Puritanism.",
+   "position": "faith-alone",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes to chapter III, [404]",
+   "quote": "The sinfulness of the pursuit of acquisition beyond the point set by the needs of one’s station in life is based by Thomas on the lex naturae",
+   "stance": "Weber says Aquinas and Luther alike condemned acquisition beyond the needs of one's station, Aquinas on natural law and Luther on God's will.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes to chapter III, par. 406",
+   "quote": "It has been much more concrete religious values and ideals which have influenced the development of capitalism in its early stages",
+   "stance": "Weber holds that bare church membership matters little for conduct, while concrete religious values and ideals have shaped the growth of capitalism.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes to chapter IV, par. 416",
+   "quote": "without ever asking which of them were supported by psychologically effective religious sanctions.",
+   "stance": "Weber argues that ethical writings count as rules actually shaping conduct only where effective religious sanctions backed them, a test he says his critics ignore.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Notes to chapter IV, par. 418",
+   "quote": "It is an aspect of the general tendency to the secularization of American life which will in a short time have dissolved the traditional national character",
+   "stance": "Weber predicts that secularization will soon dissolve America's traditional national character and completely change many of its basic institutions.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Notes to chapter IV, par. 427",
+   "quote": "both Luther and Calvin believed fundamentally in a double God",
+   "stance": "Weber holds that Luther and Calvin both set a hidden, arbitrary God behind the gracious Father, with the transcendent God winning out in Calvin.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Notes to chapter IV, par. 430",
+   "quote": "the various inconsistent attempts to combine with the predestination and providence of God the responsibility and free will of the individual.",
+   "stance": "Weber judges the theological attempts to reconcile predestination with individual free will and responsibility to be inconsistent and sets them aside.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Notes to chapter IV, par. 434",
+   "quote": "rested, as is shown there, entirely on this fundamental fact, the rejection of sacramental magic as a road to salvation.",
+   "stance": "Weber holds that the distinctiveness of the old Hebrew ethic rested on rejecting sacramental magic as a means of salvation, part of the disenchantment of the world.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Notes to chapter IV, par. 436",
+   "quote": "This negative attitude toward all sensuous culture is, as Dowden, Puritan and Anglican, shows, a very fundamental element of Puritanism.",
+   "stance": "Weber identifies hostility to sensuous culture as a basic element of Puritanism.",
+   "position": "suspect",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Notes to chapter IV, par. 440",
+   "quote": "A friend seldom gives advice for the glory of God, but generally for mundane (though not necessarily egotistical) reasons.",
+   "stance": "Weber shows through Puritan and Pietist writers that ascetic Protestantism bred a deep distrust of friendship and of reliance on other people.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Notes to chapter IV, par. 440",
+   "quote": "a subtle intensification and refinement of the spirit of revenge compared to the older “eye for an eye.”",
+   "stance": "Weber argues that handing one's enemy over to God's vengeance refines and intensifies revenge rather than renouncing it.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Notes to chapter IV, par. 442",
+   "quote": "They all rest on spiritually individualistic, rational motives. The individual never enters emotionally into them.",
+   "stance": "Weber holds that Calvinist social organizations bind inwardly isolated individuals by rational purposes, not by emotional attachment.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Notes to chapter IV, par. 445",
+   "quote": "Every purely emotional, that is not rationally motivated, personal relation of man to man easily fell in the Puritan",
+   "stance": "Weber argues that Puritan asceticism suspected unreasoned personal affection of being idolatry of the flesh and turned energy toward impersonal service of God's ends.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Notes to chapter IV, par. 446",
+   "quote": "The active energies of the elect, liberated by the doctrine of predestination, thus flowed into the struggle to rationalize the world.",
+   "stance": "Weber argues that predestination released the energies of the elect into rationally ordering worldly life for God's glory.",
+   "position": "instrumental",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Notes to chapter IV, par. 446",
+   "quote": "a repudiation of all hysterical idolization of him and of the naive idea that political obedience could be due anyone from thankfulness.",
+   "stance": "Weber holds that the Puritan rejection of creature-worship left once-Puritan peoples relatively immune to Caesarism and free in their attitude to great statesmen.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Notes to chapter IV, par. 450",
+   "quote": "The neighbour thereby receives all that is due him, and anything further is God’s affair. Humanity in relation to one’s neighbour has, so to speak, died out.",
+   "stance": "Weber argues that Puritan neighbourly love became impersonal fulfilment of God's commands for His glory, so that human feeling toward the neighbour withered.",
+   "position": "charity",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Notes to chapter IV, par. 456",
+   "quote": "the Mohammedan idea was that of predetermination, not predestination, and was applied to fate in this world, not in the next.",
+   "stance": "Weber argues that Islamic predetermination, lacking any proof of election, produced warrior fearlessness but no rationalization of life, unlike Puritan predestination.",
+   "position": "predestination",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Notes to chapter IV, par. 458",
+   "quote": "for every non-sacramental religion of salvation, whether Buddhism, Jainism, or anything else, been absolutely fundamental",
+   "stance": "Weber holds that the question of certainty of salvation is fundamental to every non-sacramental religion of salvation and the source of purely religious psychological drives.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Notes to chapter IV, par. 461",
+   "quote": "The actual evolution to the proof of faith through works, which is characteristic of asceticism, is parallel to a gradual modification",
+   "stance": "Weber holds that although Calvin denied works were signs of God's favour, ascetic Calvinism gradually came to treat conduct as proof of faith.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "reminiscent of Pascal’s psychological interpretation of the impulse of acquisition and ascetic activity as means to deceive oneself",
+   "stance": "Weber likens the Puritan use of worldly activity against feelings of unworthiness to Pascal's view that acquisitive striving is a means of self-deception.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "All the religious movements which have affected large masses have started from the question, “How can I become certain of my salvation?”",
+   "stance": "Weber holds that the need for certainty of salvation drives every mass religious movement, and that religious practice must be distinguished from theological system.",
+   "position": "experience",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "mystic contemplation and a rational attitude toward the calling are not in themselves mutually contradictory.",
+   "stance": "Weber argues, citing Tauler, that mystical contemplation can support a rational attitude to worldly work unless religion turns hysterical.",
+   "position": "calling",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "“Do what you are able first, and then complain of God for denying you grace if you have cause,”",
+   "stance": "Baxter answers the objection that the will is unfree and only God can save by telling people to act first before blaming God.",
+   "position": "free",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "Fatalism is, of course, the only logical consequence of predestination. But on account of the idea of proof the psychological result was precisely the opposite.",
+   "stance": "Weber holds that although predestination logically implies fatalism, the Calvinist need to prove one's election produced its opposite, energetic action.",
+   "position": "predestination",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "does not prevent its being of the greatest practical importance, of what particular type the system of ideas is, that captures and moulds",
+   "stance": "Against William James, Weber holds that although religious experience is irrational, the system of ideas that shapes it has great practical consequences.",
+   "position": "experience",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "It has a specific character and appears as knowledge, but cannot be adequately reproduced by means of our lingual and conceptual apparatus.",
+   "stance": "Weber, following James, holds that mystical experience appears as knowledge but cannot be fully put into language or concepts.",
+   "position": "lived",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "it is absolutely necessary, in order to bring out the characteristic differences, to speak in terms of ideal types",
+   "stance": "Weber holds that ideal types, though they do some violence to historical reality, are needed to formulate differences clearly.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "every single sin would destroy everything which might have been accumulated in the way of merit by good works in a lifetime",
+   "stance": "Puritan preachers held that no balance of merit can offset sin, so a whole life stands under the alternative of grace or damnation.",
+   "position": "grace",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "the Reformation took rational Christian asceticism and its methodical habits out of the monasteries and placed them in the service of active life",
+   "stance": "Weber states as fundamental to his thesis that the Reformation carried monastic rational asceticism into worldly life.",
+   "position": "ascetic",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "The ascetic principle of self-control also made Puritanism one of the fathers of modern military discipline.",
+   "stance": "Weber holds that Puritan self-control helped create modern military discipline, which made Cromwell's troops superior to the impetuous Cavaliers.",
+   "position": "armies",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "Not only passions which have a sinful content, but all feelings which are senseless and intemperate as such.",
+   "stance": "Baxter holds that all senseless and intemperate feelings are sinful because they prevent the rational direction of action to God.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "extension of the idea of idolatry to all sensuous pleasures, so far as they are not justified by hygienic considerations",
+   "stance": "Weber reports that Baxter's Puritanism treated sensuous pleasure as idolatry unless justified by health, under which recreation is permitted.",
+   "position": "suspect",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "“Bless God that we are not of the many”",
+   "stance": "Puritan writers such as Thomas Adams saw the elect as a privileged few whose inheritance of eternal life was secure like a firstborn's birthright.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "Instead of repenting of it they hate it and attempt to overcome it by activity for the glory of God.",
+   "stance": "Weber holds that Calvinists assured of election did not dwell in penitent grief, as Lutherans did, but hated sin and fought it through activity.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "“The law appears to the Calvinist as an ideal norm of action. It oppresses the Lutheran because it is for him unattainable.”",
+   "stance": "The divine law is presented as a guiding norm of conduct for Calvinists but an unattainable burden for Lutherans.",
+   "position": "divine",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "These commercial similes rather than the forensic ones customary with the older moralists and the Lutherans are thoroughly characteristic of Puritanism",
+   "stance": "Weber observes that Puritanism spoke of salvation in the language of trade, in effect making man buy his own salvation.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "The resignation of the Germans to foreign cultures, their rapid change of nationality, of which there is so much complaint",
+   "stance": "Weber attributes German passivity toward authority and foreign cultures partly to Lutheranism's unsystematic ethic of accepting things as they are.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Notes to Chapter IV, paragraph 462",
+   "quote": "it could develop neither a morality free from the law nor a rational asceticism in terms of the law.",
+   "stance": "Weber argues that Lutheran confession and particular acts of grace left conduct unmethodical, without the systematic ethic that Calvinist proof produced.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter IV notes, ¶534",
+   "quote": "Pietism differs not in degree, but in kind from Calvinism only when the increasing fear of the world leads to flight from ordinary economic life",
+   "stance": "Weber holds that Pietism breaks essentially with Calvinism only when it withdraws from worldly economic duties into monastic conventicles or contemplation.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter IV notes, ¶536",
+   "quote": "Predestination made it fundamentally impossible for the State really to promote religion by intolerance. It could not thereby save a single soul.",
+   "stance": "Weber argues that radical Calvinism was one source of toleration, since under predestination state coercion could save no one.",
+   "position": "tolerance",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter IV notes, ¶537",
+   "quote": "Cromwell’s army upheld the liberty of conscience and the parliament of saints even advocated the separation of Church and State",
+   "stance": "Weber argues that the believers' Church led its members to defend liberty of conscience and church-state separation on positively religious grounds.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter IV notes, ¶539",
+   "quote": "Religious toleration is neither peculiar to modern times nor to the West. It has ruled in China, in India",
+   "stance": "Weber denies that toleration is a modern Western achievement or that toleration as such favoured capitalism; what matters is who benefited.",
+   "position": "tolerance",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter IV notes, ¶543",
+   "quote": "The use of its terminology would only form a temptation to hide phenomena which were immediately understandable, or even sometimes trivial, behind a veil of foreign words",
+   "stance": "Weber holds that psychology is not yet firm enough to aid this historical inquiry, and that its jargon would give a false air of exactness.",
+   "position": "limits",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter IV notes, ¶547",
+   "quote": "the idea of natural rights to which we are nevertheless indebted for not much less than everything which even the most extreme reactionary prizes as his sphere of individual freedom",
+   "stance": "Weber affirms that, however unhistorical its positivist critics find natural-rights doctrine unfounded, individual freedom owes nearly everything to it, a doctrine close to the Puritan claim of inalienable rights.",
+   "position": "natural-right",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter IV notes, ¶554",
+   "quote": "The methodical practice and habit of virtue was supposed to cause its growth and the separation of good from evil.",
+   "stance": "Weber reports that Francke's Pietism sought growth in virtue through methodical practice, recorded in religious account books.",
+   "position": "virtue",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Chapter IV notes, ¶555",
+   "quote": "the sudden flash of clarity over what is to happen, which comes as a result of quiet waiting for decision, is to be considered as “God’s hint,”",
+   "stance": "Weber shows that Francke's rational belief in Providence, unlike orthodox Lutheranism, held that methodical waiting could discern God's will for action.",
+   "position": "providence",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter IV notes, ¶572",
+   "quote": "In place of the sense of being the instrument of God comes the possession of the divine; mysticism, not asceticism",
+   "stance": "Weber contrasts Zinzendorf's emotional possession of the divine with the Puritan's assurance of salvation through feeling himself God's active instrument.",
+   "position": "experience",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter IV notes, ¶575",
+   "quote": "The empiricism of the seventeenth century was the means for asceticism to seek God in nature. It seemed to lead to God, philosophical speculation away from Him.",
+   "stance": "Weber argues that ascetic Protestantism favoured physics and mathematical empiricism as a way to know God through His works rather than through metaphysics.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter IV notes, ¶575",
+   "quote": "modern natural science can be understood as the product of material and technical interests. Highly important relationships exist, of course, but they are much more complex.",
+   "stance": "Weber endorses Windelband's denial that material and technical interests alone explain modern natural science.",
+   "position": "overdetermined",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter IV notes, ¶576",
+   "quote": "to work as wage labourers, not for the sake of the wage, but of the calling in the service of the Lord and their neighbour",
+   "stance": "Zinzendorf, as quoted by Weber, holds that the Lord's disciples should labour for wages as a calling of service rather than for pay.",
+   "position": "calling",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter IV notes, ¶579",
+   "quote": "The psychological effect of the confessional was everywhere to relieve the individual of responsibility for his own conduct",
+   "stance": "Weber holds that confession relieved individuals of responsibility for their conduct and so weakened the rigour of ascetic demands.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter IV notes, ¶598",
+   "quote": "if, in the popular manner, one wished to interpret these religious conceptions as only exponents or reflections of capitalistic institutions, just the opposite would have to be the case",
+   "stance": "Weber rejects the popular view that these religious ideas merely reflect capitalist institutions, since the evidence would require the opposite pattern.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Notes, par. 602",
+   "quote": "every asceticism, no matter what its faith, has need of certain tried methods of subduing the flesh.",
+   "stance": "Weber holds that the likenesses between monastic and Protestant asceticism come chiefly from needs common to all asceticism, including disciplined methods for subduing the flesh.",
+   "position": "ascetic",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes, par. 607",
+   "quote": "such a religious community could only be voluntarily organized as a sect, not compulsorily as a Church, if it did not wish to include the unregenerate",
+   "stance": "Weber distinguishes sect from Church: a community of believers that excludes the unregenerate has to be voluntary, which for Baptists was essential to the very idea of their church.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Notes, par. 612",
+   "quote": "The overturning of this principle in Protestant asceticism is the historical basis of the peculiarities of even the contemporary democracy of the peoples influenced by Puritanism",
+   "stance": "Weber argues that Protestant asceticism's hostility to human authority underlies the distinctive democracy, and the lack of deference, of peoples shaped by Puritanism.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Notes, par. 616",
+   "quote": "We should do, not the good in the general sense of natural reason, but God’s will as it is written in our hearts and known through the conscience",
+   "stance": "Weber reports the Quaker ethic, following Barclay, that each person's calling and duty are revealed individually through conscience rather than by general rules of natural reason.",
+   "position": "conscience",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, par. 620",
+   "quote": "the acceptance of the bourgeois practical ethics by these movements was the worldly application of an asceticism which had originally fled from the world.",
+   "stance": "Weber holds that the Protestant sects' bourgeois practical ethic was monastic-style asceticism, once world-fleeing, now applied to work and acquisition within the world.",
+   "position": "calling",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Notes, par. 623",
+   "quote": "It means that the Puritan honesty is formalistic legality, just as the uprightness which the sometime Puritan people like to claim as a national virtue",
+   "stance": "Weber characterizes Puritan honesty as formal legality arising from its relation to the law, distinct from the German idea of honesty.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes, par. 631",
+   "quote": "the spirit of this ascetic religion nevertheless, just as in the monastic communities, gave birth to economic rationalism because it placed a premium on",
+   "stance": "Weber insists that ascetic Protestantism, despite its anti-mammon doctrines, bred economic rationalism by rewarding ascetic and rational motives.",
+   "position": null,
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes, par. 633",
+   "quote": "Those that are eager in pursuit of worldly wealth despise their Soul, not only because the Soul is neglected and the body preferred before it",
+   "stance": "Weber cites Matthew Henry to show that English and Dutch Puritan writing widely condemned the eager pursuit of riches as harmful to the soul.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes, par. 634",
+   "quote": "For not wealth alone, but also the impulsive pursuit of it (or what passed as such) was condemned with similar severity.",
+   "stance": "Weber shows Reformed synods barring moneylenders from communion, and denies that such usurious capitalists typified the ethic he studies.",
+   "position": "usury",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Notes, par. 635",
+   "quote": "Complete satisfaction of desires is not attainable on earth because God’s will has decreed it should not be so.",
+   "stance": "Weber summarizes Baxter's view that resting content in possessions signals moral decline, since God has denied complete satisfaction on earth.",
+   "position": "beatitude",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, par. 636",
+   "quote": "“It is for action that God maintaineth us and our activities; work is the moral as well as the natural end of power.",
+   "stance": "Baxter holds that work is the end for which God sustains us and that the public good outranks our own, which Weber sees as a bridge to utilitarianism.",
+   "position": "calling",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Notes, par. 638",
+   "quote": "it transformed that calculating spirit (what Sombart calls Rechenhaftigkeit), which is in truth essential to capitalism, from a mere means to economy into a principle of general conduct.",
+   "stance": "Weber argues that Puritan self-control broke down natural spontaneity and made capitalist calculation a rule for the whole of conduct.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Notes, par. 642",
+   "quote": "the first people to live (in the Middle Ages) with careful measurement of time were the monks",
+   "stance": "Weber notes that the careful husbanding of time, urged by Puritans and thought typically modern, began with monastic asceticism.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, par. 643",
+   "quote": "Everyone as a member of Church or Commonwealth must employ their parts to the utmost for the good of the Church and the Commonwealth.",
+   "stance": "Baxter holds that concern for salvation does not excuse anyone from bodily and mental labour serving the common good, as God commands.",
+   "position": "calling",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Notes, par. 650",
+   "quote": "the highest form of Christian marriage is that with the preservation of virginity, the next highest that in which sexual intercourse is only indulged in for the procreation of children",
+   "stance": "Weber reports that Pietist groups ranked marriages by ascetic standards, treating concupiscence as sinful and rational motives as better than erotic ones.",
+   "position": "marriage",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Notes, par. 651",
+   "quote": "For the Puritan the expert was the moral theorist, now he is the medical man",
+   "stance": "Weber argues that hygienic rationalism treats sex as Puritanism did, narrowly, with the physician replacing the moralist as the expert claiming authority.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Notes, par. 652",
+   "quote": "Baptist influences have played a part in the emancipation of woman; the protection of her freedom of conscience",
+   "stance": "Weber holds that Baptist defence of women's freedom of conscience and universal priesthood made the first breaches in patriarchal ideas.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Notes, par. 656",
+   "quote": "Sloth and idleness are such deadly sins because they have a cumulative character.",
+   "stance": "Weber reports Baxter's view that idleness is deadly sin, destroying grace as the opposite of the methodical life.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes, par. 658",
+   "quote": "It may excuse you from some sordid sort of work by making you more serviceable to another, but you are no more excused from service of work",
+   "stance": "Baxter holds that riches do not release anyone from God's command to labour.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Notes, par. 661",
+   "quote": "The pious Hindu could advance in the scale of transmigration only by the strictly traditional fulfilment of the duties of the caste of his birth.",
+   "stance": "Weber argues that the Indian doctrine of rebirth gave the strongest religious sanction to economic traditionalism, the antithesis of the Puritan ethic.",
+   "position": "karma",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Notes, ¶663",
+   "quote": "Utilitarianism is thus, as has already been pointed out, the result of the impersonal character of brotherly love",
+   "stance": "Weber argues that Puritan utilitarianism grew from serving God's glory through impersonal usefulness to the community, not the other way round.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Notes, ¶667",
+   "quote": "Above all, this sort of religious ethic cannot be regarded as a reflex of economic conditions.",
+   "stance": "Weber denies that the Puritan ethic of specialized callings can be explained as a mere reflection of economic circumstances, since medieval Italy was more specialized.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Notes, ¶668",
+   "quote": "God never commanded “love thy neighbour more than thyself,” but only as thyself. Hence self-regard is also a duty.",
+   "stance": "Weber reports the Puritan view that brotherly love leaves self-regard a duty, so one who can use goods better for God need not give them up.",
+   "position": "self-love",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes, ¶672",
+   "quote": "Possession in the feudal-seigneurial form of its use is what is odious",
+   "stance": "Weber holds that Baxter condemned the feudal, fleshly enjoyment of riches, not possession as such.",
+   "position": "external",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, ¶674",
+   "quote": "the Protestant idea of the calling in effect placed the most serious enthusiasts for asceticism in the service of capitalistic acquisition.",
+   "stance": "Weber argues that unlike lax Catholic casuistry, the Protestant calling made acquisition a positive moral good pursued by the most earnest ascetics.",
+   "position": "calling",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, ¶677",
+   "quote": "the Puritan battle-cry was: “Giving alms is no charity”",
+   "stance": "Weber records that Puritans opposed begging and Stuart poor relief, and later began deterrent workhouses for the unemployed.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Notes, ¶679",
+   "quote": "the precisely opposite bourgeois attitude which glorifies business success and earnings as a symptom of mental achievement, but has no respect for mere inherited wealth",
+   "stance": "Weber contrasts feudal esteem for inherited station with a bourgeois attitude that honours earned business success.",
+   "position": "class",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Notes, ¶681",
+   "quote": "That prosperity is often the reward of a godly life is a common expression in Quaker writings",
+   "stance": "Weber shows that Puritans and Quakers read worldly success as a sign of God's special providential care for his own.",
+   "position": "providence",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes, ¶693",
+   "quote": "the Puritan conception of lawfulness as proof evidently provided a much stronger motive to positive action than the Jewish unquestioned fulfillment of all commandments.",
+   "stance": "Weber argues that Puritan proof through lawful success drove methodical conduct more strongly than Jewish law-keeping, which he says a double ethic toward strangers limited.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes, ¶695",
+   "quote": "that Jewish capitalism was speculative pariah-capitalism, while the Puritan was bourgeois organization of labour.",
+   "stance": "Weber distinguishes, with qualifications, what he calls speculative Jewish pariah-capitalism from the Puritan capitalism of organized labour.",
+   "position": "capital",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Notes, ¶701",
+   "quote": "very striking is the decline from what seemed to be a promising musical beginning",
+   "stance": "Weber links Puritanism with the decline of English drama, lyric and especially music into what he calls an absolute musical vacuum.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Notes, ¶704",
+   "quote": "one could fight justly only for the glory of God in a cause hallowed by conscience, but not at the whim of a sovereign.",
+   "stance": "Weber explains that Cromwell's soldiers rejected conscription on the moral ground that only a war of conscience is just.",
+   "position": "just",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Notes, ¶708",
+   "quote": "for the Puritan there was only the alternative of divine will or earthly vanity. Hence for him there could be no adiaphora.",
+   "stance": "Weber holds that later Puritans, unlike Calvin, left no morally indifferent enjoyments between God's will and vanity.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Notes, ¶711",
+   "quote": "what is expended for personal ends is withdrawn from the service of God’s glory.",
+   "stance": "Weber finds decisive Baxter's teaching that all spending on oneself and one's own must serve God, or else it robs him.",
+   "position": "ascetic",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Notes, ¶716",
+   "quote": "a survival of that ascetic feeling which looks upon enjoyment of wealth for oneself as morally reprehensible, but has nothing whatever to do with avarice.",
+   "stance": "Weber reads a rich manufacturer's reluctance to eat prescribed oysters as surviving ascetic feeling, not miserliness.",
+   "position": "ascetic",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Notes, ¶718",
+   "quote": "In its pure and simple non-rationality it is a sort of categorical imperative. Only the glory of God and one’s own duty",
+   "stance": "Weber distinguishes bourgeois accumulation from dynastic vanity: it is an imperative to earn, driven by God's glory and today only by duty to one's calling.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Notes, ¶721",
+   "quote": "The Quaker was, so to speak, a living law of marginal utility. “Moderate use of the creature” is definitely permissible",
+   "stance": "Weber describes the Quaker ideal of moderate, practical use that shuns ostentation while allowing quality and durability.",
+   "position": "mean",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Notes, ¶724",
+   "quote": "those religious ideas themselves simply cannot be deduced from economic circumstances. They are in themselves, that is beyond doubt, the most powerful plastic elements",
+   "stance": "Weber grants that economics affects the fate of religious ideas but insists they have their own law of development and shape national character.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes, para. 725",
+   "quote": "For not only the accumulation of capital, but the ascetic rationalization of the whole of economic life was involved.",
+   "stance": "Weber holds that asceticism did more than build up capital, as Bernstein saw: it rationalized the whole of economic life.",
+   "position": "capital",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes, para. 727",
+   "quote": "the compulsion continually to reinvest savings, which the Puritan curtailment of consumption exercised, played a part.",
+   "stance": "Weber argues that Puritan restraint on consumption forced savings back into investment and helped New England's early economy outstrip other colonies.",
+   "position": "capital",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Notes, para. 732",
+   "quote": "The power of Puritan asceticism at the time of its predominance is shown most strikingly in the astonishing degree",
+   "stance": "Weber holds that Puritan asceticism showed its power by disciplining the hearty, unrestrained enjoyment of life that was native to the English.",
+   "position": "self-mastery",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, para. 734",
+   "quote": "there originated what was characteristic of Occidental capitalism: the middle-class organization of industrial labour on the basis of private property",
+   "stance": "Weber locates the origin of distinctively Western capitalism in small capitalists' organization of labour, not in great financiers, monopolists or promoters.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, para. 742",
+   "quote": "It appears here that the interests of God and of the employers are curiously harmonious.",
+   "stance": "Weber observes that Baxter's preference for godly servants, who work conscientiously out of obedience to God, serves employers as much as God.",
+   "position": "calling",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Notes, para. 743",
+   "quote": "The analogy between the unjust (according to human standards) predestination of only a few and the equally unjust, but equally divinely ordained, distribution of wealth",
+   "stance": "Weber holds that Puritans readily likened the divinely ordained unequal distribution of wealth to predestination, and that Baxter often saw poverty as a sign of sloth.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Notes, para. 748",
+   "quote": "a typical example of how asceticism educated the masses to labour, or, in Marxian terms, to the production of surplus value",
+   "stance": "Weber argues that Baxter's religious discipline trained a debauched community to labour and so first made their capitalist employment possible.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Notes, para. 749",
+   "quote": "Today it is in the saddle, and hence able to force people to labour without transcendental sanctions.",
+   "stance": "Weber holds that early capitalism needed workers exploitable for conscience' sake, whereas established capitalism compels joyless labour without religious justification.",
+   "position": "calling",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "alienation",
+   "where": "Notes, para. 749",
+   "quote": "asceticism certainly deprived all labour of this worldly attractiveness, today forever destroyed by capitalism, and oriented it to the beyond.",
+   "stance": "Weber holds that asceticism, and then capitalism, stripped work of worldly joy, leaving impersonal labour that for the individual lacks meaning.",
+   "position": "labor",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Notes, para. 751",
+   "quote": "above all free trade, i.e. the abolition of the monopolistic barriers to trade at home and abroad, as a violation",
+   "stance": "Weber reports that the English hostility to monopolies joined political struggle, Puritan ethics and small capitalists' interests, and that radicals claimed free trade as a natural right.",
+   "position": "natural-right",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Notes, para. 753",
+   "quote": "Real piety favours the success of a trader by insuring his integrity and fostering habits of prudence and forethought",
+   "stance": "Weber cites Rowntree's view that Quaker piety promoted commercial success through integrity and prudence, supporting a Puritan origin for the maxim that honesty pays.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Notes, para. 756",
+   "quote": "Sundays he looks at the clock every five minutes to see when the day will be over⁠—what a futile life!",
+   "stance": "A German-born son-in-law judges a rich merchant's ceaseless business striving futile, while Weber notes the old man would find this incomprehensible.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Notes, para. 759",
+   "quote": "that sort of thing may be left to the type of dilettante who believes in the unity of the group mind",
+   "stance": "Weber refuses to deduce all of modern culture from Protestant rationalism, limiting his claim to places where religious influence on material culture is beyond doubt.",
+   "position": "overdetermined",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  }
+ ]
+}

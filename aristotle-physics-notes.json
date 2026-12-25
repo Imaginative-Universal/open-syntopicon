@@ -1,0 +1,2713 @@
+{
+ "parts": 16,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "notes": [
+  {
+   "idea": "knowledge",
+   "where": "Book I, ch. 1, [1]",
+   "quote": "For we do not think that we know a thing until we are acquainted with its primary conditions or first principles,",
+   "stance": "Aristotle holds that scientific knowledge of a thing comes only through grasping its first principles, causes and simplest elements.",
+   "position": "causes",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book I, ch. 1, [1]",
+   "quote": "Plainly therefore in the science of Nature, as in other branches of study, our first task will be",
+   "stance": "Aristotle sets the study of nature the first task of determining its principles.",
+   "position": "principles",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, ch. 1, [2]",
+   "quote": "The natural way of doing this is to start from the things which are more knowable and obvious to us",
+   "stance": "Inquiry should move from what is clearer to us toward what is clearer and more knowable by nature.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book I, ch. 1, [24]",
+   "quote": "vaguely a sort of whole: its definition analyses this into its particular senses.",
+   "stance": "A name signifies a vague whole, and definition analyses it into its distinct particulars.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Book I, ch. 2, [35]",
+   "quote": "so a man investigating principles cannot argue with one who denies their existence.",
+   "stance": "A science cannot argue for its principles against someone who denies them; that belongs to another or a more general science.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, ch. 2, [37]",
+   "quote": "must take for granted that the things that exist by nature are, either all or some of them, in motion",
+   "stance": "The physicist must assume, as induction shows, that natural things are in motion, against those who make Being motionless.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book I, ch. 2, [45]",
+   "quote": "In what sense is it asserted that all things are one? For ‘is’ is used in many senses.",
+   "stance": "Aristotle attacks Eleatic monism by insisting that being is said in many senses, such as substance, quantity and quality.",
+   "position": "many-senses",
+   "weight": 3,
+   "part": 1,
+   "found": false
+  },
+  {
+   "idea": "being",
+   "where": "Book I, ch. 2, [49]",
+   "quote": "substance alone is independent: for everything is predicated of substance as subject.",
+   "stance": "Only substance exists independently, while quantity, quality and the rest depend on it as their subject.",
+   "position": "substance",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book I, ch. 2, [75]",
+   "quote": "it turns out that they are maintaining the Heraclitean doctrine, for it will be the same thing ‘to be good’ and ‘to be bad’",
+   "stance": "If all things are one in definition, contradictories collapse together and things become nothing determinate, which Aristotle treats as a reductio.",
+   "position": "logical",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book I, ch. 2, [76]",
+   "quote": "as if there was any difficulty about the same thing being both one and many, provided that these are not opposites",
+   "stance": "The same thing can be one and many without contradiction, as when it has several attributes or is potentially one and actually many.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book I, ch. 3, [127]",
+   "quote": "for even if what is not cannot Je without qualification, there is no reason why it should not bea particular not-being.",
+   "stance": "Against Parmenides, Aristotle holds that not-being need not be absolute: something can be a particular not-being, so plurality is possible.",
+   "position": "nothing",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book I, ch. 4, [129]-[130]",
+   "quote": "then generate everything else from this, and obtain multiplicity by condensation and rarefaction.",
+   "stance": "Aristotle reports that one school of physicists derives all things from a single underlying body through the contraries of condensation and rarefaction.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, ch. 4, [140]",
+   "quote": "the common opinion of the physicists that nothing comes into being from not-being.",
+   "stance": "Aristotle reports that Anaxagoras, accepting that nothing comes from not-being, held that all things pre-exist in mixture and emerge by separation.",
+   "position": "atoms",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book I, ch. 4, [153]",
+   "quote": "Therefore it is impossible to know things which are composed of them; for it is when we know the nature and quantity",
+   "stance": "Principles infinite in number and kind, as Anaxagoras posits, would make composite things unknowable.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, ch. 4, [154]",
+   "quote": "since it is impossible for an animal or plant to be indefinitely big or small, neither can its parts be such,",
+   "stance": "Natural wholes and their parts have definite limits of size, so flesh or bone cannot be indefinitely large or small.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, ch. 4, [166]",
+   "quote": "So his ‘Mind’ is an absurd person aiming at the impossible, if he is supposed to wish to separate them,",
+   "stance": "Aristotle mocks Anaxagoras' cosmic Mind for attempting a complete separation of the mixture that is impossible in quantity and quality.",
+   "position": "cosmic",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book I, ch. 5, [175]-[177]",
+   "quote": "It is plain then that they all in one way or another identify the contraries with the principles.",
+   "stance": "Aristotle finds that all earlier thinkers make contraries principles, and agrees with them.",
+   "position": "contraries",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, ch. 5, [177]",
+   "quote": "For first principles must not be derived from one another nor from anything else, while everything has to be derived from them.",
+   "stance": "First principles are underived and the source of everything else, conditions that primary contraries satisfy.",
+   "position": "first",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book I, ch. 5, [181]",
+   "quote": "in nature nothing acts on, or is acted on by, any other thing at random,",
+   "stance": "Natural action and generation are not random; only through a concomitant attribute can anything come from just anything.",
+   "position": "accident",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, ch. 5, [192]",
+   "quote": "everything that comes to be or passes away comes from, or passes into, its contrary or an intermediate state.",
+   "stance": "All natural and artificial coming-to-be and passing away runs between contraries or their intermediates.",
+   "position": "contraries",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book I, ch. 5, [193]",
+   "quote": "giving no reason indeed for the theory, but constrained as it were by the truth itself.",
+   "stance": "Earlier thinkers were led to contraries as principles by the force of truth itself, even without giving reasons.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book I, ch. 5, [196]",
+   "quote": "The universal is more knowable in the order of explanation, the particular in the order of sense",
+   "stance": "Universals come first for rational explanation and particulars for perception.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, ch. 6, [197]-[199]",
+   "quote": "also a finite number\nis sufficient, and a finite number, such as the principles of Empedocles, is better than an infinite multitude",
+   "stance": "The principles can be neither one nor infinite, and a finite set that explains as much is preferable.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, ch. 6, [205]",
+   "quote": "nor does 25 Strife make anything out of Love, but both act on a third thing different from both.",
+   "stance": "Contraries cannot act on each other, so change requires a third thing on which they act.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, ch. 6, [206]",
+   "quote": "we hold that a substance is not contrary to another substance. How then can substance be derived from what are not substances?",
+   "stance": "Aristotle argues that contraries alone cannot be the first principles, since substance cannot derive from non-substance, so an underlying subject is needed.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book I, ch. 6, [218]",
+   "quote": "in a single genus there is always a single contrariety, all the other contrarieties in it being held to be reducible to one.",
+   "stance": "Aristotle holds that substance, as one genus, has only one primary pair of contraries, so the principles cannot be indefinitely many.",
+   "position": "contraries",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, ch. 7, [228]",
+   "quote": "there must always be an underlying something, namely that which becomes, and that this, though always one numerically, in form at least is not one.",
+   "stance": "Aristotle holds that every coming to be requires a subject that is numerically one but distinct in description from the opposite it loses.",
+   "position": "contraries",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book I, ch. 7, [241]",
+   "quote": "a subject is always presupposed, since substance alone is not predicated of another subject, but everything else of substance.",
+   "stance": "Aristotle holds that substance is primary, the subject of which quantity, quality, relation and the rest are predicated.",
+   "position": "substance",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, ch. 7, [274]",
+   "quote": "There is a sense, therefore, in which we must declare the principles to be two, and a sense in which they are three",
+   "stance": "Aristotle concludes that natural becoming has as principles a substratum and a pair of contraries, form and privation, counted as two or three according to the point of view.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book I, ch. 7, [276]",
+   "quote": "The underlying nature is an object of scientific knowledge, by an analogy. For as the bronze is to the statue, the wood to the bed",
+   "stance": "Aristotle holds that underlying matter is known by analogy, being to substance as bronze or wood is to the thing made from it.",
+   "position": "potency",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, ch. 8, [289]",
+   "quote": "what comes to be must do so either from what is or from what is not, both of which are impossible.",
+   "stance": "Aristotle reports the early thinkers' dilemma, which led them through inexperience to deny coming to be and even plurality.",
+   "position": "illusion",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book I, ch. 8, [300]",
+   "quote": "For a thing comes to be from the privation, which in its own nature is not-being,—this not surviving as a constituent of the result.",
+   "stance": "Aristotle answers the denial of becoming by holding that things come from not-being only in a qualified sense, namely from privation.",
+   "position": "nothing",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, ch. 8, [307]",
+   "quote": "Another consists in pointing out that the same things can be explained in terms of potentiality and actuality.",
+   "stance": "Aristotle offers potentiality and actuality as a second way to dissolve the puzzle about how anything can come to be.",
+   "position": "potency-act",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book I, ch. 9, [311]",
+   "quote": "the matter, is not-being only in virtue of an attribute which it has, while the privation in its own nature is not-being",
+   "stance": "Aristotle, against the Platonists, distinguishes matter, which is nearly substance, from privation, which in no sense is.",
+   "position": "potency",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book I, ch. 9, [322]",
+   "quote": "The truth is that what desires the form is matter, as the female desires the male and the ugly the beautiful",
+   "stance": "Aristotle likens matter's desire for form to the female's desire for the male, ranking the female with what lacks and the male with what completes.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book I, ch. 9, [324]",
+   "quote": "the primary substratum of each thing, from which it comes to be without qualification, and which persists in the result.",
+   "stance": "Aristotle defines matter as the persisting primary substratum, which as potentiality neither comes to be nor ceases to be.",
+   "position": "conserved",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book I, ch. 9, [327]",
+   "quote": "The accurate determination of the first principle in respect of form, whether it is one or many and what it is",
+   "stance": "Aristotle assigns the study of the first formal principle to first philosophy rather than to physics.",
+   "position": "first-philosophy",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, ch. 1, [342]",
+   "quote": "nature ts a source or cause of being moved and of being at rest in that to which it belongs primarily",
+   "stance": "Aristotle defines nature as an inner source of motion and rest, which natural things have and artifacts as such lack.",
+   "position": "inner-principle",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, ch. 1, [356]",
+   "quote": "That nature exists, it would be absurd to try to prove; for it is obvious that there are many things of this kind",
+   "stance": "Aristotle holds that the self-evident, such as the existence of nature, should not be proved from what is less evident.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, ch. 1, [375]",
+   "quote": "The form indeed is ‘nature’ rather than the matter; for a thing is more properly said to be what it is",
+   "stance": "Aristotle holds that form, inseparable except in statement, is a thing's nature more than its matter, because it is the thing's fulfilment.",
+   "position": "immanent",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book II, ch. 2, [387]",
+   "quote": "That is why he separates them; for in thought they are separable from motion, and it makes no difference, nor does any falsity",
+   "stance": "Aristotle holds that the mathematician studies surfaces and lines of physical bodies by separating them in thought from motion, without falsehood.",
+   "position": "abstraction",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, ch. 2, [393]",
+   "quote": "The holders of the theory of Forms do the same, though they are not aware of it; for they separate the objects of physics",
+   "stance": "Aristotle objects that believers in Forms wrongly separate natural things from matter, though these are less separable than mathematical objects.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, ch. 2, [402]",
+   "quote": "if on the other hand art imitates nature, and it is the part of the same discipline to know the form and the matter",
+   "stance": "Aristotle argues that since art imitates nature and knows both form and matter, physics must know both as well.",
+   "position": "imitation",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, ch. 2, [409]",
+   "quote": "But the nature is the end or ‘that for the sake of which’. For if a thing undergoes a continuous change",
+   "stance": "Aristotle holds that nature is an end, the culmination of a continuous change, though only the best last stage counts as an end.",
+   "position": "final",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, ch. 3, [418]",
+   "quote": "Knowledge is the object of our inquiry, and men do not think they know a thing till they have grasped the",
+   "stance": "Aristotle holds that to know a thing is to grasp why it is, that is, its primary cause.",
+   "position": "causes",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, ch. 3, [420]",
+   "quote": "that out of which a thing comes to be and which persists, is called ‘cause’, e.g. the bronze",
+   "stance": "Aristotle distinguishes four senses of cause: material, form, source of change, and end.",
+   "position": "four-causes",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, ch. 3, [437]",
+   "quote": "All the causes now mentioned fall into four familiar divisions.",
+   "stance": "Aristotle sorts every sense of 'cause' into four kinds: substratum, essence, source of change, and the end or good.",
+   "position": "four-causes",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, ch. 3, [452]-[455]",
+   "quote": "causes which are actually at work and particular exist and cease",
+   "stance": "Aristotle holds that actual, particular causes exist and cease together with their effects, while potential causes need not.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book II, ch. 4, [460]-[461]",
+   "quote": "They say that nothing happens by chance, but that everything which we ascribe to chance or spontaneity has some definite cause",
+   "stance": "Aristotle reports the view that chance is unreal because a definite cause can always be found, and faults earlier thinkers for neglecting the question.",
+   "position": "denied",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book II, ch. 4, [467]-[469]",
+   "quote": "they assert that the heavenly sphere and the divinest of visible things arose spontaneously, having no such cause",
+   "stance": "Aristotle finds it absurd to say the heavens arose spontaneously while animals and plants have regular causes, since nothing in the heavens is seen to happen by chance.",
+   "position": "origin",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book II, ch. 5, [493]",
+   "quote": "chance is an incidental cause in the sphere of those actions for the sake of something which involve purpose.",
+   "stance": "Aristotle defines chance as an incidental cause among purposive actions, when a result worth aiming at comes about without having been aimed at.",
+   "position": "accident",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book II, ch. 5, [502]",
+   "quote": "it is with reason that good fortune is regarded as unstable ; for chance is unstable",
+   "stance": "Aristotle holds that good and ill fortune are chance results of great magnitude, and unstable because nothing from chance is invariable or normal.",
+   "position": "fortune",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, ch. 6, [523]",
+   "quote": "an inanimate thing or a lower animal or a child cannot do anything by chance, because it is incapable of deliberate intention",
+   "stance": "Aristotle separates lower animals, with children and lifeless things, from moral agents because they lack deliberate choice and so cannot have good or ill fortune.",
+   "position": "difference",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book II, ch. 6, [523]",
+   "quote": "happiness to be a kind of moral action, since it is well-doing.",
+   "stance": "Aristotle takes happiness to be a kind of moral action, which is why good fortune is thought nearly the same as happiness.",
+   "position": "activity",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book II, ch. 6, [538]",
+   "quote": "it will still be true that intelligence and nature will be prior causes",
+   "stance": "Aristotle argues that even if the heavens were due to spontaneity, intelligence and nature would be prior causes of the whole universe.",
+   "position": "ordered",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book II, ch. 7, [540]",
+   "quote": "it is the business of the physicist to know about them all",
+   "stance": "Aristotle holds that the student of nature must explain things through all four causes: matter, form, mover and end.",
+   "position": "principles",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book II, ch. 7, [550]",
+   "quote": "whatever causes movement, not being itself moved, such as (1) that which is completely unchangeable, the primary reality",
+   "stance": "Aristotle holds that there are movers that are not themselves moved, including a wholly unchangeable primary reality, which lie outside physics.",
+   "position": "mover",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Book II, ch. 8, [561]",
+   "quote": "such things survived, being organized spontaneously in a fitting way ; whereas those which grew otherwise perished",
+   "stance": "Aristotle states, as an objection he will reject, the Empedoclean view that fitting organs arose by necessity and coincidence and only the well-formed survived.",
+   "position": "selection",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, ch. 8, [561]-[565]",
+   "quote": "it is plain that this kind of cause is operative in things which come to be and are by nature.",
+   "stance": "Aristotle argues from the regularity of natural processes, animal making and plant growth that nature acts for an end, not by coincidence.",
+   "position": "final",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, ch. 8, [564]",
+   "quote": "generally art partly completes what nature cannot bring to a finish, and partly imitates her.",
+   "stance": "Aristotle holds that art both completes and imitates nature, and that both proceed step by step toward an end.",
+   "position": "completes",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, ch. 8, [574]",
+   "quote": "those things are natural which, by a continuous movement originated from an internal principle, arrive at some completion",
+   "stance": "Aristotle holds that natural things move from an internal principle toward the same completion unless impeded, which random generation would abolish.",
+   "position": "inner-principle",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book II, ch. 9, [585]",
+   "quote": "What is necessary then, is necessary on a hypothesis; it is not a result necessarily determined by antecedents.",
+   "stance": "Aristotle holds that necessity in natural production is conditional: the materials are required if the end is to be, but do not by themselves bring it about.",
+   "position": "hypothetical",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book II, ch. 9, [592]",
+   "quote": "Both causes must be stated by the physicist, but especially the end ;",
+   "stance": "Aristotle identifies the necessary in nature with matter and its changes, and ranks the end above it as the cause of the matter.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book III, ch. 1, [599]",
+   "quote": "NATURE has been defined as a ‘ principle of motion and change’, and it is the subject of our inquiry.",
+   "stance": "Aristotle takes nature to be a principle of motion and change, so that understanding nature requires understanding motion.",
+   "position": "inner-principle",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book III, ch. 1, [600]",
+   "quote": "the infinite presents itself first in the continuous",
+   "stance": "Aristotle holds that the study of motion requires the study of the infinite, since motion is continuous and the continuous is infinitely divisible.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book III, ch. 1, [618]",
+   "quote": "Hence there are as many types of motion or change as there are meanings of the word ‘is’",
+   "stance": "Aristotle holds that change has no existence apart from things, and its kinds correspond to the several senses of being.",
+   "position": "many-senses",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book III, ch. 1, [622]",
+   "quote": "as it exists potentially, is motion—namely, of what is alterable gua alterable, alteration",
+   "stance": "Aristotle defines motion as the actualization of what exists potentially, precisely in so far as it is potential.",
+   "position": "potency-act",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book III, ch. 2, [653]",
+   "quote": "a sort of actuality, but incomplete, the reason for this view being that the potential whose actuality it is is incomplete.",
+   "stance": "Aristotle explains that motion is hard to grasp because it is neither mere potentiality nor full actuality, but an incomplete actuality.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book III, ch. 2, [656]",
+   "quote": "The mover or agent will always be the vehicle of a form, either a ‘this’ or a ‘such’",
+   "stance": "Aristotle holds that every mover conveys a form that is the source of the change, as a full-grown man begets man.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book III, ch. 3, [665]",
+   "quote": "Hence there is a single actuality of both alike, just as one to two and two to one are the same interval",
+   "stance": "Aristotle holds that the mover's causing and the moved's being moved are one actualization, located in the movable and described in two ways.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book III, ch. 3, [684]",
+   "quote": "For it is not things which are in a way the same that have all their attributes the same, but only such as have the same definition.",
+   "stance": "Aristotle distinguishes sameness of subject from sameness of definition, so teaching and learning can share one motion without being identical.",
+   "position": "identity",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book III, ch. 4, [697]",
+   "quote": "The science of nature is concerned with spatial magnitudes and motion and time",
+   "stance": "Aristotle holds that natural science studies magnitude, motion and time, and so must ask whether and how the infinite exists.",
+   "position": "principles",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book III, ch. 4, [709]",
+   "quote": "One such source there is which he calls Mind, and Mind begins its work of thinking from some starting-point.",
+   "stance": "Aristotle reports Anaxagoras's view that Mind is a source of coming to be and started the motion of things once all together.",
+   "position": "cosmic",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book III, ch. 4, [716]",
+   "quote": "Everything is either a source or derived from a source. But there cannot be a source of the infinite or limitless",
+   "stance": "Aristotle sets out the reasoning by which natural philosophers made the infinite an ungenerated, indestructible first principle of other things.",
+   "position": "origin",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book III, ch. 4, [717]",
+   "quote": "Further they identify it with the Divine, for it is ‘deathless and imperishable’ as Anaximander says",
+   "stance": "Aristotle reports that Anaximander and most natural philosophers identify the all-encompassing, all-steering infinite with the divine.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book III, ch. 4, [729]",
+   "quote": "infinite body too, for in the case of eternal things what may be must be.",
+   "stance": "In stating the case for an infinite body, Aristotle presents the argument that among eternal things whatever is possible is necessary.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book III, ch. 5, [741]",
+   "quote": "is plain, too, that the infinite cannot be an actual thing and a substancesand principle.",
+   "stance": "Aristotle argues against Pythagoreans and Platonists that the infinite cannot be a self-subsistent substance, since its parts would themselves be infinite.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book III, ch. 5, [770]",
+   "quote": "Everything can be resolved into the elements of which it is composed. Hence the body in question would have been present in our world",
+   "stance": "Aristotle rejects an infinite body beyond the four elements because analysis of things reveals no such body.",
+   "position": "four",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book III, ch. 5, [772]",
+   "quote": "nature of every kind of sensible body to be somewhere, and there is a place appropriate to each, the same for the part",
+   "stance": "Aristotle holds that every sensible body has a proper place shared by whole and part, which an infinite body could not have.",
+   "position": "place",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book III, ch. 5, [801]-[805]",
+   "quote": "if a body has a natural locomotion towards the centre if it is heavy, and upwards if it is light.",
+   "stance": "Aristotle argues that heavy bodies naturally move to the centre and light ones upward, which is incompatible with any infinite body.",
+   "position": "natural-violent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book III, ch. 5, [811]",
+   "quote": "these distinctions hold not only in relation to us and by arbitrary agreement, but also in the whole itself.",
+   "stance": "Aristotle holds that up, down and the other differences of place are real features of the universe, not merely relative or conventional.",
+   "position": "place",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book III, ch. 6, [817]",
+   "quote": "magnitude is not actually infinite. But by division it is infinite.",
+   "stance": "Aristotle concludes that the infinite exists only potentially, as in the endless divisibility of magnitude, never as an actual whole.",
+   "position": "potential",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book III, ch. 6, [825]",
+   "quote": "things whose being has not come to them like that of a substance, but consists in a process of coming to be",
+   "stance": "Aristotle holds that the infinite exists as a day or the games do, in continual succession rather than as a substance.",
+   "position": "many-senses",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book III, chapter 6 [834]",
+   "quote": "The infinite, then, exists in no other way, but in this way it does exist, potentially and by reduction.",
+   "stance": "Aristotle holds that the infinite exists only potentially, as a process such as endless division, and never as a finished independent thing.",
+   "position": "potential",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book III, chapter 6 [836]",
+   "quote": "there cannot be an infinite 20 which even potentially exceeds every assignable magnitude, unless it has the attribute of being actually infinite",
+   "stance": "Aristotle denies that magnitude can be increased without limit even potentially, since that would require an actually infinite sensible body.",
+   "position": "potential",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book III, chapter 6 [837]",
+   "quote": "The infinite turns out to be the contrary of what it is said to be.",
+   "stance": "Aristotle argues that the infinite is not what has nothing outside it but what always has something more outside what has been taken, so it is incomplete.",
+   "position": "potential",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book III, chapter 6 [846]",
+   "quote": "what has nothing outside it is complete and whole. For thus we define the whole—that from which nothing is wanting",
+   "stance": "Aristotle defines the whole as that which lacks no part, and holds that whatever is complete has an end that limits it.",
+   "position": "whole",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book III, chapter 6 [853]",
+   "quote": "it is absurd 30 and impossible to suppose that the unknowable and indeterminate should contain and determine.",
+   "stance": "Aristotle holds that the infinite as such is unknowable because it is formless matter, and so it is contained and determined by form rather than containing anything.",
+   "position": "limits",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book III, chapter 7 [854]",
+   "quote": "in number there is a limit in the direction of the minimum, and that in the other direction every assigned number is surpassed.",
+   "stance": "Aristotle contrasts number, which stops at the indivisible unit but can always grow, with magnitude, which can always be divided but cannot grow without limit.",
+   "position": "continuous-discrete",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book III, chapter 7 [861]",
+   "quote": "Our account does not rob the mathematicians of their science, by disproving the actual existence of the infinite",
+   "stance": "Aristotle argues that mathematicians lose nothing without an actual infinite, since their proofs need only finite lines extended as far as they wish.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book III, chapter 7 [863]",
+   "quote": "In the four-fold scheme of causes, it is plain that the infinite is a cause in the sense of matter",
+   "stance": "Aristotle places the infinite among the four causes as material cause, its essence being privation.",
+   "position": "four-causes",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book III, chapter 8 [869]",
+   "quote": "The passing away of one thing may be the coming to be of another, the All being limited.",
+   "stance": "Aristotle answers that unfailing generation needs no infinite body, because one thing's destruction can be another's coming to be within a finite universe.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book III, chapter 8 [871]",
+   "quote": "Torely on mere thinking is absurd, for then the excess or defect is not in the thing but in the thought.",
+   "stance": "Aristotle holds that being able to imagine something larger without end does not make it so, since things are as they are whatever anyone thinks.",
+   "position": "correspondence",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book IV, chapter 2 [895]",
+   "quote": "This is why Plato in the 7zmaeus* says that matter and space are the same; for the ‘participant’ and space are identical.",
+   "stance": "Aristotle reports that Plato identified space with matter, crediting him as the only one who tried to say what place is, before rejecting that identification.",
+   "position": "receptacle",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book IV, chapter 4 [975]",
+   "quote": "the assumption being that the extension is something over and above the body displaced. But there is no such extension.",
+   "stance": "Aristotle denies that place is an independent interval between a container's surfaces, over and above whatever body happens to fill it.",
+   "position": "place",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book IV, chapter 4 [999]",
+   "quote": "Hence we conclude that the innermost motionless boun- 20 dary of what contains is place.",
+   "stance": "Aristotle concludes that place is neither form, matter nor extension, but the innermost motionless boundary of the containing body.",
+   "position": "place",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Book IV, chapter 4 [962]",
+   "quote": "will not only solve the difficulties connected with it, but will also show that the attributes supposed to belong to it do really belong",
+   "stance": "Aristotle holds that a satisfactory account starts from accepted attributes, solves the difficulties, vindicates those attributes and explains the source of the trouble.",
+   "position": "probable",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book IV, chapter 4 [967]",
+   "quote": "have been thought of, if there had not been a special kind of motion, namely that with respect to place.",
+   "stance": "Aristotle holds that the inquiry into place arises from motion in place, including locomotion and the changes of growth and diminution.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book IV, chapter 4 [1000]",
+   "quote": "since the light is what is naturally carried up, and 25 the heavy what is carried down",
+   "stance": "Aristotle holds that up and down are real regions of the universe, toward which light and heavy bodies are naturally carried.",
+   "position": "natural-violent",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book IV, chapter 5 [1011]",
+   "quote": "alongside the All or the Whole there is nothing outside the All, and for this reason all things are in the heaven",
+   "stance": "Aristotle holds that the universe as a whole is in no place, since nothing lies outside it to contain it, while all other things are within the heaven.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book IV, chapter 5 [1024]",
+   "quote": "it is reasonable that each kind of body should be carried to its own place.",
+   "stance": "Aristotle argues that each element moves by nature to its proper place because it is akin to the body next to it there, as a part is to a whole.",
+   "position": "inner-principle",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book IV, chapter 5 [1025]",
+   "quote": "water is the matter of air, air as it were the actuality of water, for water is potentially air",
+   "stance": "Aristotle holds that the elements are related as matter and form, each potentially the other, which explains their places in the cosmic order.",
+   "position": "four",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book IV, chapter 6 [1039]",
+   "quote": "But people really mean that there is an empty interval in which there is zo sensible body.",
+   "stance": "Aristotle argues that showing air is something does not refute the void; one must disprove any interval distinct from bodies.",
+   "position": "void",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book IV, ch. 6, 1051",
+   "quote": "held that void exists and that it enters the heaven itself,t which as it were inhales it, from the infinite air.",
+   "stance": "Aristotle reports that the Pythagoreans held a void inhaled by the heaven from infinite air, which keeps things and numbers distinct.",
+   "position": "void",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book IV, ch. 7, 1057",
+   "quote": "As a step towards settling which view is true, we must 7 determine the meaning of the name.",
+   "stance": "Before deciding whether the void exists, Aristotle holds that one must first settle what the name means, namely place with nothing in it.",
+   "position": "nominal",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book IV, ch. 7, 1070",
+   "quote": "it is plain that on this showing void does not exist, either unseparated or separated",
+   "stance": "Since void would have to be place deprived of body, Aristotle concludes from his account of place that no void exists.",
+   "position": "void",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book IV, ch. 7, 1074",
+   "quote": "for bodies may simultaneously make room for one another, _ though there is no interval separate and apart from the bodies",
+   "stance": "Aristotle argues that movement in place needs no void, because bodies can give way to one another within a plenum, as in swirling liquids.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book IV, ch. 8, 1100",
+   "quote": "there is no place to which things can move more or less than to another; since the void",
+   "stance": "Far from making motion possible, a void would forbid it, since it has no differences to give movement any direction.",
+   "position": "void",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book IV, ch. 8, 1101",
+   "quote": "all movement is either com- 2152 pulsory or according to nature, and if there is compulsory movement there must also be natural",
+   "stance": "Aristotle holds that forced motion presupposes natural motion, which requires real differences of up, down and middle that a void or infinite lacks.",
+   "position": "natural-violent",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book IV, ch. 8, 1103",
+   "quote": "So that a thing will either be at rest or must be moved ad infinitum, unless something more powerful get in its way.",
+   "stance": "Aristotle argues that in a void a moving body would never stop unless obstructed, and counts this against the void's existence.",
+   "position": "inertia",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book IV, ch. 8, 1122",
+   "quote": "by so much as the medium is more incorporeal and less resistant and more easily divided, the faster will be the movement.",
+   "stance": "Aristotle holds that speed is proportional to the thinness of the medium, so motion through a void would be faster beyond any ratio, which is impossible.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book IV, ch. 8, 1123",
+   "quote": "Now there is no ratio in which the void is exceeded by body, as there is no ratio of o to a number.",
+   "stance": "Nothing stands in no ratio to something, just as zero has none to a number, so void and full cannot be compared.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book IV, ch. 8, 1151",
+   "quote": "why need we assume a place for bodies over and above the volume of each, if their volume be conceived of as free from attributes?",
+   "stance": "A separate empty interval equal to a body's own volume is redundant and absurd, since it adds nothing to the body's extension.",
+   "position": "void",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Book IV, ch. 8, 1151",
+   "quote": "But in fact it is found nowhere in the world. For air is something, though it does not seem to be so",
+   "stance": "A bracketed passage, probably spurious, holds that there is no void anywhere in the world, since even air is something.",
+   "position": "plenum",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book IV, ch. 9, 1173",
+   "quote": "The same matter also serves for both a large and a small body. This is evident; for when air is produced from water",
+   "stance": "Rarefaction and condensation need no void, because one matter is potentially both large and small and becomes actually either without gaining anything.",
+   "position": "potency",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book IV, ch. 9, 1174",
+   "quote": "For as the same matter becomes hot from being cold, and cold from being hot, because it was potentially both",
+   "stance": "Change between contraries, including density and rarity, is the actualizing of what one underlying matter already was potentially.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, ch. 10, 1187",
+   "quote": "One would naturally suppose that what is made up of things which do not exist",
+   "stance": "Aristotle raises the difficulty that time seems barely to exist, being composed of a past that is gone and a future not yet here.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, ch. 10, 1208",
+   "quote": "‘fast’ and ‘slow’ are defined by time— ‘fast’ is what moves much in a short time",
+   "stance": "Time cannot be identical with movement, since movement is faster or slower and local, while time is uniform, everywhere and the measure of speed.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, ch. 11, 1215",
+   "quote": "and when we perceive and distinguish we say time has elapsed, evidently time is not independent of movement and change.",
+   "stance": "Aristotle argues that time is not independent of change, since we notice time only when we distinguish some change, even within the soul.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book IV, ch. 11, 1218",
+   "quote": "Because the magnitude is continuous, the movement too must be continuous, and if the movement, then the time",
+   "stance": "The continuity of time derives from the continuity of movement, which in turn derives from that of magnitude.",
+   "position": "continuous-discrete",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, ch. 11, 1226",
+   "quote": "For time is just this—-number of motion in respect of ‘before’ and walter",
+   "stance": "Aristotle defines time as the number of motion with respect to before and after, not motion itself but motion as countable.",
+   "position": "number",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book IV, ch. 11, 1234",
+   "quote": "The ‘now’ in one sense is the same, in another it is not the same. In so far as it is in succession, it is different",
+   "stance": "The now, like a body carried along, stays the same in its underlying subject while differing in what is predicated of it at each stage.",
+   "position": "identity",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, ch. 12, [1253]",
+   "quote": "time is ‘number of movement in respect of the before and after’, and is continuous since it is an attribute",
+   "stance": "Aristotle concludes that time is the number of movement according to before and after, continuous because movement is continuous.",
+   "position": "number",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book IV, ch. 12, [1257]",
+   "quote": "In respect of number the miaimum is one (or two); in point of extent there is no minimum.",
+   "stance": "Aristotle holds that time, like a line, has a smallest number but no smallest magnitude, since it is endlessly divisible.",
+   "position": "continuous-discrete",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book IV, ch. 12, [1268]",
+   "quote": "the movement goes with the distance and the time with the movement, because they are quanta and continuous and divisible",
+   "stance": "Aristotle argues that distance, movement and time are corresponding continuous quantities, so each can measure the others.",
+   "position": "measure",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, ch. 12, [1288]",
+   "quote": "that time wastes things away, and that all things grow old through time, and that there is oblivion",
+   "stance": "Aristotle endorses the common saying that time wears things down, since as the number of change it is by nature a cause of decay rather than of growth.",
+   "position": "devouring",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book IV, ch. 12, [1289]",
+   "quote": "things which are always are not, as such, in time, for they are not contained by time",
+   "stance": "Aristotle holds that everlasting things are outside time, because time neither contains nor measures their being nor affects them.",
+   "position": "timeless",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book IV, ch. 12, [1300]",
+   "quote": "A thing whose contrary is not eternal can be and not be, and it is of such things",
+   "stance": "Aristotle distinguishes what eternally is or cannot be, like the incommensurable diagonal, from contingent things that come to be and pass away.",
+   "position": "contingent",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, ch. 13, [1301]",
+   "quote": "The ‘now’ is the link of time, as has been said ? (for it connects past and future time)",
+   "stance": "Aristotle holds that the present instant both joins past to future and potentially divides them, being the same in one way and always different in another.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book IV, ch. 13, [1308]",
+   "quote": "Will time then fail? Surely not, if motion always exists.",
+   "stance": "Aristotle argues that time will never come to an end if motion always exists, since every present instant is also a beginning.",
+   "position": "world-eternal",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, ch. 13, [1320]",
+   "quote": "the Pythagorean Paron® called it the most stupid, because in it we also forget; and his was the truer view.",
+   "stance": "Aristotle sides with Paron against those who call time wisest, holding that time in itself conditions destruction and only incidentally coming into being.",
+   "position": "devouring",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, ch. 14, [1330]",
+   "quote": "count, there would not be time unless there were soul, but",
+   "stance": "Aristotle raises and argues that without a soul able to count there would be no time as number, though the movement underlying it might still exist.",
+   "position": "mind",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book IV, ch. 14, [1336]",
+   "quote": "the time is everywhere the same, because the number of equal and simultaneous movements is everywhere",
+   "stance": "Aristotle holds that many different simultaneous movements share one time, as seven dogs and seven horses share one number.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book IV, ch. 14, [1343]",
+   "quote": "regular circular motion is above all else the measure, because the number of this is the best known.",
+   "stance": "Aristotle holds that uniform circular motion is the primary measure of time, which explains why some take time to be the motion of the heavenly sphere.",
+   "position": "spheres",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, ch. 14, [1344]",
+   "quote": "This also explains the common saying that human affairs form a circle",
+   "stance": "Aristotle explains the saying that human affairs and natural processes run in circles by the fact that time is measured by circular motion and itself seems a circle.",
+   "position": "cyclical",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book IV, ch. 14, [1345]",
+   "quote": "For things are called the same so-and-so if they do not differ by a differentia of that thing",
+   "stance": "Aristotle holds that sameness is relative to a kind: things are the same such-and-such when no differentia of that kind separates them.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, ch. 1, [1356]",
+   "quote": "every goal of motion, whether it be a form, an affection, or a place, is immovable",
+   "stance": "Aristotle holds that motion resides in the movable thing, while the form, affection or place it moves toward does not itself move.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, ch. 1, [1362]",
+   "quote": "is not to be found in everything, but only in contraries, in things intermediate between contraries, and in contradictories",
+   "stance": "Aristotle holds that non-accidental change occurs only between contraries, their intermediates, or contradictories.",
+   "position": "contraries",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book V, ch. 1, [1376]",
+   "quote": "therefore it is impossible for that which zs not to be in motion.",
+   "stance": "Aristotle argues that what without qualification is not cannot move, so coming to be is a change but not a motion, noting that not-being has several senses.",
+   "position": "nothing",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, ch. 1, [1383]",
+   "quote": "it necessarily follows that there are three kinds of motion—qualitative, quantitative, and local.",
+   "stance": "Aristotle concludes that motion proper occurs only in quality, quantity and place, as distinct from coming to be and perishing.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Book V, ch. 2, [1384]",
+   "quote": "it may happen that when one correlative changes, the other, although this does not itself change, is no longer® applicable",
+   "stance": "Aristotle denies that there is motion in respect of relation, since a thing's relation can alter merely because its correlative changes.",
+   "position": "category",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book V, ch. 2, [1405]",
+   "quote": "since in an infinite series there is no first term, here there will be no first stage",
+   "stance": "Aristotle argues that there cannot be change of change, for the infinite regress would leave no first stage and so nothing could ever become or move.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, ch. 2 [1407]",
+   "quote": "there must be a substrate underlying all processes of becoming and changing. What can this be in the present case?",
+   "stance": "Aristotle argues that every change needs an underlying subject, so there can be no becoming of becoming or change of change.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, ch. 2 [1422]",
+   "quote": "Place: for with each of these we have a pair of contraries. Motion in respect of Quality let us call alteration",
+   "stance": "Aristotle holds that motion occurs only in quality, quantity and place, because only these admit contraries between which a thing can pass.",
+   "position": "contraries",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Book V, ch. 2 [1422]",
+   "quote": "a passive quality in virtue of which a thing is said to be acted on or to be incapable of being acted on.",
+   "stance": "Aristotle distinguishes the affective quality that can be altered from the specific difference that belongs to a substance's very nature.",
+   "position": "category",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book V, ch. 3 [1432]",
+   "quote": "are said to be together in place when they are in one place (in the strictest sense",
+   "stance": "Aristotle defines togetherness and separation by place, the basis for his definitions of contact, betweenness and continuity.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book V, ch. 3 [1445]",
+   "quote": "continuity belongs to things that naturally in virtue of their mutual contact form a unity.",
+   "stance": "Aristotle holds that things are continuous when their touching limits become one, so that the whole is unified in the way its parts are held together.",
+   "position": "whole",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book V, ch. 3 [1446]",
+   "quote": "‘point’ and ‘unit’ have an independent existence of their own, it is impossible for the two to be identical",
+   "stance": "Aristotle argues that even if points and units exist independently they differ, since points can touch while units can only be in succession.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book V, ch. 4 [1462]",
+   "quote": "it is the thing moved that makes the motion one in subject, and it is the time that makes it consecutive",
+   "stance": "Aristotle holds that a motion is one without qualification only when its subject, its kind and its time are all one.",
+   "position": "whole",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book V, ch. 4 [1463]",
+   "quote": "if it is possible for that which ceased to be again to come into being and remain numerically the same",
+   "stance": "Aristotle raises without settling the puzzle whether a state or motion interrupted and resumed, such as health, can be numerically the same.",
+   "position": "identity",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book V, ch. 4 [1486]",
+   "quote": "So quickness and. slowness are not species of motion nor do they constitute specific differences of motion",
+   "stance": "Aristotle holds that speed makes a motion regular or irregular but does not make it a different kind of motion, since it occurs in every kind.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book V, ch. 5 [1496]",
+   "quote": "contrary motions are motions respectively from a contrary to the opposite contrary and from the latter to the former",
+   "stance": "Aristotle concludes that motions are contrary only when each runs between the same pair of contraries in opposite directions, as health to disease and disease to health.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, ch. 6 [1518]",
+   "quote": "Of all things that have no contraries there are opposite changes (viz. change from the thing and change to the thing",
+   "stance": "Aristotle holds that coming to be and ceasing to be are opposed changes but not motions, and their absence is not strictly rest.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book V, ch. 6 [1529]",
+   "quote": "if what happens under violence is unnatural, then violent perishing is unnatural and as such contrary to natural perishing.",
+   "stance": "Aristotle extends the contrast of natural and violent from locomotion to perishing, becoming, growth and alteration.",
+   "position": "inner-principle",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book V, ch. 6 [1536]",
+   "quote": "fire moves up naturally and down unnaturally: and its natural motion is certainly contrary to its unnatural motion.",
+   "stance": "Aristotle holds that each element has a natural direction of motion, fire up and earth down, and that motion against it is forced.",
+   "position": "natural-violent",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, ch. 6 [1549]",
+   "quote": "whenever a thing is in motion, part of it is at the starting-point while part is at the goal",
+   "stance": "Aristotle argues that a moving thing is partly at its origin and partly at its goal, so it can be called stationary only in a qualified sense.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book VI, ch. 1 [1564]",
+   "quote": "nothing that is continuous can be composed of indivisibles : e.g. a line cannot be composed of points",
+   "stance": "Aristotle argues that no continuum is made of indivisibles, since indivisibles have no extremities by which to be continuous or in contact.",
+   "position": "continuous-discrete",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book VI, ch. 1 [1566]",
+   "quote": "that which is intermediate between moments is always a period of time.",
+   "stance": "Aristotle holds that time is not composed of instants, because between any two moments there is always a stretch of time.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book VI, ch. 1, [1576]",
+   "quote": "But, as we saw, no continuous thing is divisible into things without parts.",
+   "stance": "Aristotle holds that a continuum such as a line or a time cannot be made up of or resolved into indivisible units.",
+   "position": "continuous-discrete",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VI, ch. 1, [1577]",
+   "quote": "it is plain that everything continuous is divisible into divisibles that are infinitely divisible",
+   "stance": "Aristotle argues that every continuum can be divided without end, each part being divisible again.",
+   "position": "potential",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 1, [1578]",
+   "quote": "either all of these are composed of indivisibles and are divisible into indivisibles, or none.",
+   "stance": "Aristotle argues that magnitude, time and motion share one structure, so motion is continuous if the distance and time are.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 1, [1581]",
+   "quote": "So it will be possible for a thing to have completed a walk without ever walking",
+   "stance": "Aristotle rejects indivisible units of motion because they would make movement a string of completed steps without any process of moving.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book VI, ch. 2, [1596]",
+   "quote": "all time must be continuous. And at the same time it is clear that all magnitude is also continuous",
+   "stance": "Aristotle argues from the comparison of faster and slower movers that time and magnitude are both continuous and divide alike.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VI, ch. 2, [1600]",
+   "quote": "So while a thing in a finite time cannot come in contact with things quantitatively infinite, it can come in contact",
+   "stance": "Aristotle answers Zeno by distinguishing infinite extent from infinite divisibility: a finite time, itself infinitely divisible, suffices to cross infinitely divisible distance.",
+   "position": "paradox",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VI, ch. 2, [1605]",
+   "quote": "The passage over the infinite then, cannot occupy a finite time, and the passage over the finite cannot occupy an infinite time",
+   "stance": "Aristotle holds that the finitude or infinity of a distance and of the time taken to cross it go together.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book VI, ch. 3, [1630]",
+   "quote": "present is something that is an extremity of the past (no part of the future being on this side of it)",
+   "stance": "Aristotle holds that the present in the strict sense is an indivisible limit shared by past and future, not a stretch of time.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 3, [1647]",
+   "quote": "It is impossible, therefore, for anything to be in motion in a present.",
+   "stance": "Aristotle holds that motion, and likewise rest, can occur only over a period of time and never in an indivisible instant.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 4, [1653]",
+   "quote": "since every change is from something to something, and when a thing is at the goal of its change",
+   "stance": "Aristotle argues that whatever is changing must be divisible, being partly at the starting point and partly at the goal.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 4, [1680]",
+   "quote": "the attributes ‘divisible’ and ‘infinite’ belong in the first instance to the thing that changes.",
+   "stance": "Aristotle holds that motion, time and sphere of change are divisible and finite or infinite together, mostly in consequence of the changing thing.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book VI, ch. 5, [1694]",
+   "quote": "for everything must either be or not be.",
+   "stance": "Aristotle uses excluded middle to argue that what has changed from not-being has, on leaving it, arrived at being.",
+   "position": "logical",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 5, [1715]",
+   "quote": "for there is no such thing as a beginning of a process of change,",
+   "stance": "Aristotle holds that a change has an indivisible moment of completion but no first moment or first part at which it began.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 6, [1736]",
+   "quote": "Now everything that»changes changes in time, and that 6 in two senses",
+   "stance": "Aristotle holds that all change takes time, and that a changing thing must be changing in every part of the primary time of its change.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 6, [1754]",
+   "quote": "and we can never take any stage and say that it is absolutely the first.",
+   "stance": "Aristotle argues that every completed change presupposes a process of changing and every process a prior completion, so change has no first stage.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VI, ch. 6, [1754]",
+   "quote": "no two things without parts can be contiguous, and therefore in change the process of division is",
+   "stance": "Aristotle holds that change, like a line, is divisible without end, so its infinity lies in the unending division of a continuum.",
+   "position": "potential",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 6, [1763]",
+   "quote": "cannot be in process of becoming without having become or have become without having been in process of becoming.",
+   "stance": "Aristotle extends the continuity of change to coming to be and perishing: in divisible, continuous things neither has an absolute first step.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VI, ch. 7, [1771]",
+   "quote": "the infinite cannot be composed of finite parts whether equal or unequal",
+   "stance": "Aristotle argues that a finite motion cannot fill an infinite time, since finite parts, finite in number, can only add up to a finite whole.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VI, ch. 7, [1780]",
+   "quote": "If either of the two is infinite, the other must be so likewise: for all locomotion is in space.",
+   "stance": "Aristotle concludes that there can be no infinite motion in a finite time, since infinity of motion and of magnitude traversed stand or fall together.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 8, [1804]",
+   "quote": "a state of rest to be the state of a thing to which motion is natural but which is not in motion",
+   "stance": "Aristotle defines rest as the absence of motion in something naturally able to move, so that rest, like motion, requires a stretch of time.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book VI, ch. 8, [1805]",
+   "quote": "rest and motion are always in a period of time, and a period of time has no primary part",
+   "stance": "Aristotle holds that neither motion nor rest occurs in an instant, and that time, being continuous, has no first or smallest part.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book VI, ch. 9, [1819]",
+   "quote": "indivisible moments any more than any other magnitude is composed of indivisibles.",
+   "stance": "Aristotle rejects Zeno's proof that the flying arrow is at rest by denying that time is made up of indivisible instants.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VI, ch. 9, [1824]",
+   "quote": "the axiom that that which holds a lead is never overtaken is false",
+   "stance": "Aristotle answers Zeno's Achilles as he does the bisection argument: endless division of a finite distance does not stop the pursuer from overtaking the slower runner.",
+   "position": "paradox",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book VI, ch. 9, [1854]",
+   "quote": "The fallacy of the reasoning lies in the assumption that a body occupies an equal time in passing",
+   "stance": "Aristotle answers Zeno's moving rows by distinguishing the time taken to pass a moving body from the time taken to pass a stationary one.",
+   "position": "relativity",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book VI, ch. 9, [1868]",
+   "quote": "while the changing thing must of necessity be in one of the two opposites, it is never wholly in either.",
+   "stance": "Aristotle holds that change between contradictories breaks no logical law, since a changing thing may be called one or the other by its chief parts without being wholly either.",
+   "position": "logical",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 10, [1879]",
+   "quote": "that which is without parts cannot be in motion except accidentally",
+   "stance": "Aristotle argues that an indivisible thing cannot move or change of itself, but only as carried along within a divisible body.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book VI, ch. 10, [1890]",
+   "quote": "time is not composed of moments, just as a line is not composed of points, and motion is not composed of starts",
+   "stance": "Aristotle denies that continua such as lines, times and motions can be built out of indivisible points, instants or jerks.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book VI, ch. 10, par. 1897",
+   "quote": "Thus the line will be composed of points, for the point, as it continually traverses a distance equal to itself",
+   "stance": "Aristotle argues that an indivisible cannot move, since its motion would make a continuous line out of points, which is impossible.",
+   "position": "continuous-discrete",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VI, ch. 10, par. 1901",
+   "quote": "for every change, whether between contradictories or between contraries, is a change from something to something.",
+   "stance": "No process of change is infinite, because every change is bounded by the terms from which and to which it proceeds.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book VI, ch. 10, par. 1920",
+   "quote": "respect of the time that it occupies, with the single excep- 20 tion of rotatory locomotion.",
+   "stance": "Rotation is the only single motion that can go on for infinite time.",
+   "position": "everlasting",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VII, ch. 1, par. 1923",
+   "quote": "EVERYTHING that is in motion must be moved by something. For if it has not the source of its motion in itself",
+   "stance": "Whatever is in motion is moved by something, and even a self-mover can be shown to depend on a mover because it is divisible.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VII, ch. 1, par. 1931",
+   "quote": "then the series cannot go on to infinity, but there must be some first movent.",
+   "stance": "A chain of moved movers cannot regress forever, so there must be a first mover.",
+   "position": "first-cause",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book VII, ch. 1, par. 1933",
+   "quote": "By a motion that is numerically one I mean a motion that proceeds from something numerically one and the same",
+   "stance": "A motion can be the same generically, specifically or numerically, and numerical identity requires the same start, end and time.",
+   "position": "identity",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book VII, ch. 1, par. 1953",
+   "quote": "the assumption of a theoretically possible case ought not to give rise to any impossible result.",
+   "stance": "An impossibility that follows from assuming a possible case is enough to refute the hypothesis of an infinite series of movers.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VII, ch. 2, par. 1959",
+   "quote": "is always together with that which is moved by it (by ‘together’ I mean that there is nothing intermediate between them)",
+   "stance": "The immediate source of any motion, alteration or growth is in contact with what it moves, with nothing in between.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book VII, ch. 2, par. 1960",
+   "quote": "for there are four kinds of locomotion caused by something other than that which is in motion, viz. pulling, pushing, carrying, and twirling.",
+   "stance": "All externally caused locomotion reduces to four kinds of action, and ultimately to pushing and pulling by contact.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book VII, ch. 2, par. 1974",
+   "quote": "this can be proved by induction: for in every case we find that the respective extremities of that which causes",
+   "stance": "Aristotle establishes by induction from cases that what causes alteration is in contact with what is altered.",
+   "position": "to-universal",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book VII, ch. 2, par. 1995",
+   "quote": "the inanimate is unconscious of being affected by alteration, whereas the animate is conscious of it",
+   "stance": "Sensing is a kind of bodily alteration caused by sensible things, and awareness of being affected marks off the animate from the inanimate.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VII, ch. 3, par. 2012",
+   "quote": "having regard to a thing’s affections or alterations we still call it by the name of its material",
+   "stance": "Coming to be through a new shape or form is not alteration, as our ways of naming things show, though it may require alteration in the material.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VII, ch. 3, par. 2012",
+   "quote": "excellence is a perfection (for when anything acquires its proper excellence we call it perfect",
+   "stance": "Excellence is the completion of a thing's nature and defect a departure from it, so acquiring either is not itself an alteration.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book VII, ch. 3, par. 2020",
+   "quote": "blending of hot and cold elements within the body in due proportion, in relation either to one another or to the surrounding atmosphere",
+   "stance": "Health and good bodily condition consist in a due proportion of hot and cold, within the body or relative to its surroundings.",
+   "position": "balance",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Book VII, ch. 3, par. 2020",
+   "quote": "relatives are neither themselves alterations nor the subjects of alteration or of becoming or in fact of any change whatever",
+   "stance": "Relations do not themselves undergo change, so states, which are relational, are not alterations.",
+   "position": "category",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VII, ch. 3, par. 2026",
+   "quote": "all moral excellence is concerned with bodily pleasures and pains, which again depend either upon acting or upon remembering or upon anticipating.",
+   "stance": "Moral virtue and vice concern pleasures and pains, so acquiring them follows from alteration of the sensitive soul without being an alteration.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VII, ch. 3, par. 2037",
+   "quote": "ledge becomes actually possessed of it not by being set in motion at all itself but by reason of the presence",
+   "stance": "A potential knower comes to know actually, without itself being moved, when it meets a particular that it knows through the universal.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book VII, ch. 3, par. 2037",
+   "quote": "the terms ‘knowing’ and ‘understanding’ imply that the intellect has reached a state of rest and come to a standstill",
+   "stance": "Gaining understanding is not a change or becoming but the intellect's settling into rest out of natural restlessness.",
+   "position": "intellect",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VII, ch. 3, par. 2039",
+   "quote": "in learning and in forming judgements on matters relating to their sense-perceptions children are inferior to adults",
+   "stance": "Children learn and judge less well than adults because their souls are still restless and in motion.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book VII, ch. 4, par. 2053",
+   "quote": "an alteration and a locomotion equal to one another: thus an affection will be equal to a length, which is impossible.",
+   "stance": "Aristotle raises the difficulty that not all motions are commensurable, since a change of quality cannot be equal to a distance.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book VII, ch. 4 [2061]",
+   "quote": "But these are not commensurable: and so the corresponding motions are not commensurable either.",
+   "stance": "Aristotle holds that a circular arc and a straight line cannot be compared as greater, less or equal, so circular and rectilinear motions cannot be compared in speed.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book VII, ch. 4 [2062]",
+   "quote": "they are incommensurable because it is only equivocally that the same term ‘sharp’ is applied to them",
+   "stance": "Aristotle argues that one word applied in different senses gives no common measure, so a pen, a wine and a note cannot be compared in sharpness.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VII, ch. 4 [2087]",
+   "quote": "That would be absurd, and the reason is that there are different species of motion.",
+   "stance": "Aristotle denies that an alteration and a locomotion taking equal time can be called equally fast, because they are different species of change.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book VII, ch. 4 [2101]",
+   "quote": "the genus is not a unity but contains a plurality latent in it and distinct from it",
+   "stance": "Aristotle holds that a shared genus or name can hide real differences, with senses ranging from remote through analogous to so close that the equivocation goes unnoticed.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Book VII, ch. 4 [2106]",
+   "quote": "what corresponds in the category of quality to equality in the category of quantity is ‘likeness’.",
+   "stance": "Aristotle distinguishes quality from quantity: qualities are properly called like or unlike, while quantities are called equal or unequal.",
+   "position": "category",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book VII, ch. 5 [2116]",
+   "quote": "force A will move 4B twice the distance TI, and in 4A it will move $B the whole distance T",
+   "stance": "Aristotle states proportional rules linking motive force, weight moved, distance covered and time taken.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book VII, ch. 5 [2125]",
+   "quote": "half that power will cause motion either of any particular amount or in any length of time: otherwise one man might move a ship",
+   "stance": "Aristotle limits the proportions: a fraction of a moving force need not produce any fraction of the motion, and may move nothing at all.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, ch. 1 [2155]",
+   "quote": "Motion, we say, is the o fulfilment of the movable in so far as it is movable.",
+   "stance": "Aristotle defines motion as the actualization of what can be moved, so every kind of motion presupposes things capable of it.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book VIII, ch. 1 [2168]",
+   "quote": "time is the number of motion or itself a kind of motion, it follows that, if there is always time, motion must also be eternal.",
+   "stance": "Aristotle ties time to motion and argues from the eternity of time to the eternity of motion.",
+   "position": "number",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book VIII, ch. 1 [2168]",
+   "quote": "the moment is a kind of middle-point, uniting as it does in itself both a beginning and an end",
+   "stance": "Aristotle argues that every present moment ends a past and begins a future, so time can have no first or last instant, against Plato's created time.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book VIII, ch. 1 [2176]",
+   "quote": "it is clear that motion is eternal and cannot have existed at one time and not at another",
+   "stance": "Aristotle concludes that motion, and with it the changing world, never began and will never cease.",
+   "position": "world-eternal",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book VIII, ch. 1 [2178]",
+   "quote": "that which is produced or directed by nature can never be anything disorderly: for nature is",
+   "stance": "Aristotle holds that nature is everywhere the cause of order, so an unexplained start of motion after infinite rest cannot be nature's work.",
+   "position": "order",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book VIII, ch. 1 [2186]",
+   "quote": "he should not make any mere assumption or lay down any gratuitous axiom, but should employ either",
+   "stance": "Aristotle requires that a cosmic theory such as Empedocles' give causes supported by induction or demonstration, not bare assertion.",
+   "position": "demonstration",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book VIII, ch. 1 [2192]",
+   "quote": "an ulterior cause of the eternity of this truth, whereas first principles are eternal and have no ulterior cause.",
+   "stance": "Aristotle rejects Democritus' appeal to what always happens: some eternal truths still have causes, while first principles alone have none.",
+   "position": "first",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VIII, ch. 1 [2162]",
+   "quote": "for there must have been some cause of its rest, rest! being the privation of motion.",
+   "stance": "Aristotle argues that even rest needs a cause, so any supposed first change must have been preceded by an earlier change.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book VIII, ch. 2, [2211]",
+   "quote": "many motions are produced in the body by its environment, and some of these set in motion the intellect or the appetite",
+   "stance": "Aristotle argues that an animal's self-movement is only locomotion, and that environmental changes within its body can rouse thought or appetite, which then move the whole animal.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, ch. 3, [2220]",
+   "quote": "and to disregard sense-perception in an attempt to show the theory to be reasonable",
+   "stance": "Aristotle holds that denying all motion against the evidence of the senses is intellectual weakness that would undermine nearly every science and received opinion.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book VIII, ch. 3, [2220]",
+   "quote": "it is a fundamental assumption with him that motion is ultimately referable to nature herself",
+   "stance": "Aristotle holds that the physicist takes it as a basic assumption that nature is the source of motion, and need not answer objections to that principle.",
+   "position": "inner-principle",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, ch. 3, [2230]",
+   "quote": "it does not follow that some part must always be passing away: it all passes away at a particular moment",
+   "stance": "Against those who say everything is always changing, Aristotle argues that the divisibility of a thing or amount does not make its change continuous, since change may come all at once.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book VIII, ch. 3, [2250]",
+   "quote": "Now if there is such a thing as false opinion or opinion at all, there is also motion",
+   "stance": "Aristotle argues that even those who call motion mere appearance must admit it, because opinion and imagination are themselves thought to be kinds of motion.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book VIII, ch. 3, [2250]",
+   "quote": "to seek a reasoned justification of a belief with regard to which we are too well off to require reasoned justification",
+   "stance": "Aristotle holds that demanding proof of what is evident and ultimate, such as the reality of motion, shows bad judgement about what needs argument.",
+   "position": "first",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book VIII, ch. 4, [2268]",
+   "quote": "whenever the source of the motion of a thing is in the thing itself we say that the motion of that thing is natural",
+   "stance": "Aristotle holds that motion arising from within a thing is natural, as in animals, though an animal's body may still be moved unnaturally.",
+   "position": "inner-principle",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book VIII, ch. 4, [2275]",
+   "quote": "It is impossible to say that their motion is derived from themselves: this is a characteristic of life and peculiar to living things.",
+   "stance": "Aristotle holds that self-movement belongs only to living things, so light and heavy bodies cannot be said to move themselves.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VIII, ch. 4, [2300]",
+   "quote": "one who possesses knowledge of a science but is not actually exercising it knows the science potentially in a sense",
+   "stance": "Aristotle distinguishes the potential knowledge of a learner from that of one who has knowledge but is not using it, and will use it unless hindered.",
+   "position": "use",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book VIII, ch. 4, [2300]",
+   "quote": "they have a natural tendency respectively towards a certain position: and this constitutes the essence of lightness and heaviness",
+   "stance": "Aristotle explains the rise of light bodies and the fall of heavy ones by a natural tendency to their proper places, which they follow unless obstructed.",
+   "position": "natural-violent",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VIII, ch. 4, [2319]",
+   "quote": "then all things that are in motion must be moved by something.",
+   "stance": "Aristotle concludes that everything in motion, whether its motion is natural or forced, is moved by something.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VIII, ch. 5, [2326]",
+   "quote": "since the first movent moves the last, whereas the last does not move the first",
+   "stance": "Aristotle argues that in a chain of movers the first is more truly the cause, and that there must be a first mover not moved by another.",
+   "position": "first-cause",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VIII, ch. 5, [2326]",
+   "quote": "it is impossible that there should be an infinite series of movents, each of which is itself moved by something else",
+   "stance": "Aristotle denies an infinite regress of moved movers, since an infinite series has no first term.",
+   "position": "potential",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, ch. 5, [2344]",
+   "quote": "But the non-existence of motion is an impossibility: for we have shown above ! that there must always be motion.",
+   "stance": "Aristotle holds that there must always be motion, so motion in movers cannot be merely accidental, or it might at some time cease altogether.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VIII, ch. 5, [2344]",
+   "quote": "it is reasonable, therefore, not to say necessary, to suppose the existence of the third term also, that which causes motion but is itself unmoved",
+   "stance": "Aristotle infers that, besides things moved and self-movers, there must be something that causes motion while remaining unmoved.",
+   "position": "mover",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book VIII, ch. 5, [2352]",
+   "quote": "impassive and unmixed, since he makes it the principle of motion",
+   "stance": "Aristotle approves Anaxagoras' view that Mind, as the source of motion, must be impassive, unmoved and unmixed in order to rule.",
+   "position": "cosmic",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VIII, ch. 5, [2377]",
+   "quote": "that which is itself independently a cause is always prior as a cause",
+   "stance": "Aristotle holds that a self-mover is a more primary principle of motion than what moves only because something else moves it.",
+   "position": "first-cause",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, ch. 5, [2379]",
+   "quote": "the potential is in process to actuality, and motion is an incomplete actuality of the movable",
+   "stance": "Aristotle defines motion as the incomplete actuality of what can be moved, so a thing cannot as a whole both cause and undergo the same change.",
+   "position": "potency-act",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VIII, ch. 5, [2387]",
+   "quote": "If a thing is moved by a series of movents, that which is earlier in the series is more the cause",
+   "stance": "Aristotle holds that in a chain of movers the earlier one is more truly the cause, so mutual moving without a first mover cannot explain self-motion.",
+   "position": "first-cause",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, ch. 5, [2407]",
+   "quote": "that which moves itself must be composed of something that is unmoved but imparts motion and also of something that is moved",
+   "stance": "Aristotle argues that any self-mover divides into an unmoved part that causes motion and a part that is moved.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book VIII, ch. 6, [2419]",
+   "quote": "in things constituted by nature that which is finite and that which is better ought, if possible, to be present",
+   "stance": "Aristotle holds that where explanations serve equally, nature should be assumed to have the finite and the better, so one first mover suffices.",
+   "position": "order",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book VIII, ch. 6, [2420]",
+   "quote": "motion must also be continuous, because what is always is continuous, whereas what is merely in succession is not continuous",
+   "stance": "Aristotle argues that since there is always motion it must be continuous and one, which requires a single mover and a single thing moved.",
+   "position": "world-eternal",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VIII, ch. 6, [2444]",
+   "quote": "the necessity that there should be motion continuously requires that there should be a first movent that is unmoved even accidentally",
+   "stance": "Aristotle concludes that unceasing motion requires an eternal first mover that is not moved in any way, even incidentally.",
+   "position": "mover",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book VIII, ch. 6, [2444]",
+   "quote": "if the first principle is permanent, the universe must also be permanent, since it is continuous with the first principle",
+   "stance": "Aristotle holds that the universe is everlasting and self-contained because the principle it depends on is permanent.",
+   "position": "eternal",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book VIII, ch. 6, [2444]",
+   "quote": "Therefore animals are not always in continuous motion by their own agency: it is something else that moves them",
+   "stance": "Aristotle holds that animal self-motion is only partial and originates in outside causes such as air and food, so it shows no absolute beginning of motion.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VIII, ch. 6, [2454]",
+   "quote": "some things are moved by an eternal unmoved movent and are therefore always in motion",
+   "stance": "Aristotle explains that some things move always because their mover is unchanging, while others alternate with rest because their mover itself changes.",
+   "position": "first-cause",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book VIII, ch. 7, [2466]",
+   "quote": "what is posterior in the order of becoming is prior in the order of nature",
+   "stance": "Aristotle holds that what develops last, such as locomotion in living things, is prior by nature as a mark of completeness.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, ch. 7, [2466]",
+   "quote": "it is the only motion that does not involve a change of being in the sense in which there is a change in quality",
+   "stance": "Aristotle argues that change of place is the primary kind of change, since it alters the moving thing's being least and comes first in perfection.",
+   "position": null,
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book VIII, ch. 7, [2487]",
+   "quote": "it is impossible for the opposite motions or changes to be present to a thing at the same time",
+   "stance": "Aristotle holds that opposed changes cannot coexist in one thing, so a period of time separates them and breaks continuity.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, ch. 8, [2488]",
+   "quote": "there should be an infinite motion that is single and continuous, and that this motion is rotatory motion",
+   "stance": "Aristotle maintains that only circular rotation can be a single, continuous and endless motion, since motion in a straight line must turn back and stop.",
+   "position": null,
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book VIII, ch. 8, [2513]",
+   "quote": "any one of the points lying between the two extremes is potentially a middle-point: but it is not actually so unless",
+   "stance": "Aristotle distinguishes potential from actual points on a line: a midpoint becomes actual only when the moving thing stops and starts there.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VIII, ch. 8, [2534]",
+   "quote": "though what is continuous contains an infinite number of halves, they are not actual but potential halves",
+   "stance": "Aristotle answers Zeno by holding that a continuum can be traversed because its infinitely many divisions exist only potentially, not actually.",
+   "position": "potential",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VIII, ch. 8, [2534]",
+   "quote": "although this solution is adequate as a reply to the questioner",
+   "stance": "Aristotle judges his earlier reply to Zeno, matching infinite distance with infinitely divisible time, enough against the questioner but inadequate as an account of the truth.",
+   "position": "paradox",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book VIII, ch. 8, [2540]",
+   "quote": "the point of time that divides earlier from later always belongs only to the later so far as the thing is concerned",
+   "stance": "Aristotle holds that the instant of change belongs to the later state, which avoids a thing being both existent and non-existent, and rules out time-atoms.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book VIII, chapter 8, [2549]",
+   "quote": "this point has no other point consecutive with or in succession to it, whereas time-atoms are conceived as successive.",
+   "stance": "Aristotle denies that time is made of successive atoms, holding that the instant at which a thing has become something has no next instant.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, chapter 8, [2558]",
+   "quote": "the thing must come to a stand at I. Therefore the motion is not a single motion",
+   "stance": "Aristotle argues that motion reversing along a straight line must pause at the turning point, so it is not one continuous motion.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, chapter 8, [2573]",
+   "quote": "rotatory motion is motion of a thing from its place to its place, whereas rectilinear motion is motion from its place to another place.",
+   "stance": "Aristotle holds that circular motion alone can be single and continuous, because it involves no contrary motions or interruption.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, chapter 8, [2591]",
+   "quote": "those physicists who assert that all sensible things are always in motion are wrong",
+   "stance": "Aristotle rejects the doctrine of universal flux, since no change such as alteration, growth or becoming can go on continuously.",
+   "position": "flux",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VIII, chapter 9, [2595]",
+   "quote": "for there is no such thing as an infinite straight line; and even if there were, it would not be traversed",
+   "stance": "Aristotle denies that there is an infinite straight line and holds that an infinite distance cannot be traversed.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book VIII, chapter 9, [2595]",
+   "quote": "a motion that admits of being eternal is prior to one that does not.",
+   "stance": "Aristotle holds that only rotation can be eternal and is therefore prior to every other motion, as the complete and imperishable precede the incomplete and perishable.",
+   "position": "everlasting",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book VIII, chapter 9, [2604]",
+   "quote": "so that a revolving sphere, while it is in motion, is also in a sense at rest, for it continues to occupy the same place",
+   "stance": "Aristotle argues that a rotating sphere moves about its centre without beginning or end point, so it can move continuously while in a sense at rest.",
+   "position": "spheres",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book VIII, chapter 9, [2604]",
+   "quote": "In rectilinear locomotion the motion of things in leaving the starting-point is not uniform",
+   "stance": "Aristotle holds that rectilinear motion changes speed with distance from rest, whereas rotation alone can be regular.",
+   "position": "natural-violent",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, chapter 9, [2612]",
+   "quote": "we say that a thing ‘is in motion’ in the strict sense of the term only when its motion is motion in respect of place",
+   "stance": "Aristotle holds that locomotion is the primary and strict sense of motion, a view he finds implied by all earlier theorists.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book VIII, chapter 9, [2623]",
+   "quote": "there always was motion and always will be motion throughout all time",
+   "stance": "Aristotle concludes that motion has neither beginning nor end and has an unmoved first mover as its principle.",
+   "position": "world-eternal",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VIII, chapter 10, [2627]",
+   "quote": "It is clear, then, that it is impossible for the finite to cause motion during an infinite time.",
+   "stance": "Aristotle argues that nothing finite can produce motion lasting for infinite time, nor can a finite magnitude hold infinite force.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book VIII, chapter 10, [2644]",
+   "quote": "it ceases to be in motion at the moment when its movent ceases to move it, but it still remains a movent",
+   "stance": "Aristotle explains projectile motion by successive portions of air or water that receive from the thrower a gradually weakening power to move the next.",
+   "position": "natural-violent",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VIII, chapter 10, [2659]",
+   "quote": "a point will be reached at which motion is imparted by something that is unmoved.",
+   "stance": "Aristotle argues that the series of moved movers must end in an unmoved mover, which can cause motion always and without effort.",
+   "position": "first-cause",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book VIII, chapter 10, [2665]",
+   "quote": "in this case it is the motion of the circumference that is the quickest : therefore the movent occupies the circumference.",
+   "stance": "Aristotle places the first mover at the circumference of the cosmic sphere rather than at its centre, since motion there is swiftest.",
+   "position": "spheres",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VIII, chapter 10, [2678]",
+   "quote": "It is clear, therefore, that the first movent is indivisible and is without parts and without magnitude.",
+   "stance": "Aristotle concludes that the first mover, which causes eternal motion, has no parts and no magnitude.",
+   "position": "mover",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  }
+ ]
+}

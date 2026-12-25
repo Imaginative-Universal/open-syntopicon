@@ -1,0 +1,479 @@
+{
+ "parts": 2,
+ "read": [
+  1,
+  2
+ ],
+ "notes": [
+  {
+   "idea": "god",
+   "where": "Preface, ¶5",
+   "quote": "whether there might be found a single argument which would require no other for its proof",
+   "stance": "Anselm sets out to find one self-sufficient argument showing that God truly exists, is the supreme good, and is all that is believed of him.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter I, ¶14",
+   "quote": "Enter the inner chamber of thy mind; shut out all thoughts save that of God",
+   "stance": "Anselm urges that the search for God begins by withdrawing from outward business into one's own mind.",
+   "position": "inward",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Chapter I, ¶16",
+   "quote": "Finally, I was created to see thee, and not yet have I done that for which I was made.",
+   "stance": "The speaker longs to see a God who is inaccessible, since seeing him is the end for which humans were made.",
+   "position": "for-god",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Chapter I, ¶17",
+   "quote": "He has lost the blessed ness for which he was made, and has found the misery",
+   "stance": "Humanity is fallen: it lost the happiness it was created for and now lives in a misery it was not made for.",
+   "position": "fallen",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Chapter I, ¶20",
+   "quote": "From a native country into exile, from the vision of God into our present blindness",
+   "stance": "The first man's loss brought on all his descendants exile from God, blindness and death.",
+   "position": "original",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Chapter I, ¶24",
+   "quote": "thou hast created me in this thine image, in order that I may be mindful of thee",
+   "stance": "Humans are made in God's image to know and love him, but vice has so worn the image away that only God can renew it.",
+   "position": "image",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter I, ¶24",
+   "quote": "for I cannot seek thee, except thou teach me, nor find thee, except thou reveal thyself.",
+   "stance": "God can be sought and found only if God himself teaches and reveals.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter I, ¶26",
+   "quote": "For this also I believe, — that unless I beleved, 1 should not understand.",
+   "stance": "Anselm holds that belief comes before understanding and that he seeks to understand what he already believes and loves.",
+   "position": "faith",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Chapter II, ¶33",
+   "quote": "he has it in his under standing, but he does not yet understand it to be",
+   "stance": "Something can exist in the understanding without being understood to exist in reality, as with a painting not yet made.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter II, ¶36",
+   "quote": "there exists a being, than which nothing greater can be conceived, and it exists both in the understanding",
+   "stance": "Anselm argues that the being than which nothing greater can be conceived must exist in reality, since otherwise a greater could be conceived.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Chapter III, ¶40",
+   "quote": "it is possible to conceive of a being which cannot be conceived not to exist",
+   "stance": "Because existence that cannot be conceived away is greater, God exists so truly that he cannot be thought not to exist.",
+   "position": "necessary-being",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Chapter III, ¶43",
+   "quote": "To thee alone, therefore, it belongs to exist more truly than all other beings",
+   "stance": "Existence has degrees, and God alone exists in the highest degree while all other things exist less truly.",
+   "position": "god-as-being",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Chapter IV, ¶49",
+   "quote": "can conceive fire to be water, in accordance with the nature of the facts themselves, although this is possible",
+   "stance": "Thinking the words differs from understanding the thing, so the fool can say there is no God only by not grasping what the words mean.",
+   "position": "signs",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter IV, ¶50",
+   "quote": "what I formerly believed by thy bounty, I now so understand by thine illumination",
+   "stance": "Anselm thanks God that what he first received by faith he now understands through divine illumination.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter V, ¶53",
+   "quote": "as the highest of all beings, alone exists through itself, and creates all other things from nothing",
+   "stance": "God alone exists through himself, creates everything else from nothing, and is whatever it is better to be than not to be.",
+   "position": "creator",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Chapter VI, ¶58",
+   "quote": "thou dost cognise all things in the highest degree ; and not as an animal cognises",
+   "stance": "God, though bodiless, can be called sensible because feeling is a kind of knowing and he knows all things without bodily senses.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter VII, ¶66",
+   "quote": "the more truly art thou omnipotent, since thou art capable of nothing through impotence",
+   "stance": "Ability to lie or be corrupted is weakness rather than power, so God is omnipotent precisely in being unable to do these.",
+   "position": "for-good",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter VIII, ¶70",
+   "quote": "when thou beholdest us in our wretchedness, we experience the effect of compassion, but thou dost not experience",
+   "stance": "God is compassionate in the effects we receive but passionless in himself, feeling no sympathetic distress.",
+   "position": "love",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Chapter IX, ¶85",
+   "quote": "Truly, then, thou art compassionate even because thou art just.",
+   "stance": "God's mercy to the wicked does not oppose his justice but springs from it, since it is just that he be supremely good.",
+   "position": "mercy",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Chapter X, ¶91",
+   "quote": "when thou punishest the wicked, it is just, because it is consistent with their deserts",
+   "stance": "God justly punishes the wicked according to their deserts and also justly spares them according to his own goodness.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Chapter XI, ¶96",
+   "quote": "For that alone is just which thou dost will; and that alone unjust which thou dost not",
+   "stance": "God's will is the measure of what is just and unjust in his punishing and sparing.",
+   "position": "divine",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Chapter XI, ¶97",
+   "quote": "can we comprehend why, of those who are",
+   "stance": "Why God saves some and condemns others who are equally wicked cannot be understood by any reasoning.",
+   "position": "predestination",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Chapter XIII, ¶107",
+   "quote": "thou alone among all beings not only dost not cease to be, but also dost not begin to be.",
+   "stance": "God alone is eternal in the full sense, having neither beginning nor end and being bounded by no time or place.",
+   "position": "everlasting",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Chapter XIII, ¶108",
+   "quote": "if the soul were not as a whole in the separate members of the body, it would not feel",
+   "stance": "A created spirit such as the soul is wholly present in each part of the body, yet is not everywhere as God is.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter XIV, ¶116",
+   "quote": "Doubtless it is both obscured by its own insignificance, and overwhelmed by thy infinity.",
+   "stance": "The soul that has found God still cannot see him as he is, being darkened by its own infirmity and dazzled by his greatness.",
+   "position": "limits",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter XV, ¶120",
+   "quote": "thou art a being greater than can be conceived.",
+   "stance": "God not only is the greatest conceivable being but exceeds what can be conceived.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter XVI, ¶122",
+   "quote": "And yet, whatsoever I see, I see through it, as the weak eye sees",
+   "stance": "Every truth the mind sees it sees by the divine light, which it cannot look upon directly.",
+   "position": "divine",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Chapter XVII, ¶128",
+   "quote": "thou hast these attributes in thy self, Lord God, after thine ineffable manner",
+   "stance": "God possesses beauty, harmony and sweetness ineffably and has given them sensibly to creatures, though the sinful soul cannot perceive them in him.",
+   "position": "good",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Chapter XVIII, ¶135",
+   "quote": "ever is composed of parts is not altogether one, but is in some sort plural, and diverse from itself",
+   "stance": "Anselm holds that anything composed of parts is not truly one, is somehow plural, and can be dissolved in fact or in thought.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter XVIII, ¶138",
+   "quote": "Therefore, life and wisdom and\\ the rest are not parts of thee, but all are one; and each of these is the whole",
+   "stance": "Anselm argues that God is absolutely simple: his attributes are not parts, and each is the whole that God is.",
+   "position": "unity",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Chapter XVIII, ¶133",
+   "quote": "Truly, in darkness I was conceived, and in the cover of darkness I was born. Truly, in him we all fell",
+   "stance": "Anselm confesses that all humanity fell and sinned in the first man, so that he is born in darkness and unable to find God.",
+   "position": "original",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter XVIII, ¶134",
+   "quote": "Cleanse, heal, sharpen, enlighten the eye of my mind, that it may behold thee.",
+   "stance": "Anselm holds that the mind can behold God only if God himself heals and enlightens it, and he prays for this.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Chapter XIX, ¶143",
+   "quote": "dost not ex ist in space or time, but all things exist in thee. For nothing contains thee, but thou containest all.",
+   "stance": "Anselm holds that God is in no place, contains all things and is contained by none.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Chapter XIX, ¶143",
+   "quote": "neither yesterday nor to-day nor to-morrow thou art; but simply, thou art, outside all time.",
+   "stance": "Anselm argues that God's eternity is not endless succession but a whole present existence outside all time.",
+   "position": "timeless",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Chapter XX, ¶147",
+   "quote": "be cause thy eternity and theirs is present as a whole with thee; while they have not yet that part",
+   "stance": "Anselm holds that God transcends even endless things because their whole duration is present to him, while they possess it only part by part.",
+   "position": "timeless",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Chapter XXII, ¶154",
+   "quote": "what has a past existence, which is no longer, or a future existence, which is not yet, — this does not properly and absolutely exist.",
+   "stance": "Anselm holds that only what is wholly, unchangeably and presently itself exists properly, and that this is God alone.",
+   "position": "permanence",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Chapter XXIII, ¶164",
+   "quote": "there is a single necessary Being. Now, this is that single, necessary Being, in which is every good",
+   "stance": "Anselm identifies the triune God as the one necessary being, who contains and is every good.",
+   "position": "necessary-being",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter XXIII, ¶163",
+   "quote": "But what each is, separately, this is all the Trinity at once, Father, Son, and Holy Spirit",
+   "stance": "Anselm argues that Father, Son and Spirit are each the whole supremely simple unity, which cannot be multiplied, since nothing other than itself can come from it.",
+   "position": "unity",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Chapter XXIII, ¶160",
+   "quote": "This very good is the one love common to thee and to thy Son, that is, the Holy Spirit proceeding from both.",
+   "stance": "Anselm holds that the Holy Spirit is the one love shared by Father and Son, equal to both.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Chapter XXIV, ¶169",
+   "quote": "if individual goods are delectable, conceive in earnest ness how delectable is that good which contains the pleasantness of all goods",
+   "stance": "Anselm reasons from the delight of created goods to the far greater goodness of their Creator, who contains them all.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Chapter XXV, ¶173",
+   "quote": "Love the one good in which are all goods, and it sufficeth. Desire the simple good which is every good",
+   "stance": "Anselm urges that the scattered search for goods of soul and body is satisfied only by desiring the one simple good.",
+   "position": "for-god",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Chapter XXV, ¶174",
+   "quote": "because it is sown a natural body; it is raised a spiritual body",
+   "stance": "Anselm holds that the righteous will live for ever with raised spiritual bodies, in eternal health and with angel-like powers.",
+   "position": "resurrection",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Chapter XXV, ¶178",
+   "quote": "For, as they will not will aught else than he, he shall will whatever they will",
+   "stance": "Anselm holds that the blessed will have power to do all they will because their wills wholly agree with God's.",
+   "position": "surrender",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Chapter XXV, ¶183",
+   "quote": "thy joy would be doubled, because thou wouldst re joice not less for him than for thyself.",
+   "stance": "Anselm argues that heavenly joy is multiplied because each of the blessed, loving others as himself, rejoices in their good, and in God's most of all.",
+   "position": "beatitude",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Chapter XXV, ¶184",
+   "quote": "each one should love God beyond compare, more than him self and all the others with him",
+   "stance": "Anselm holds that in perfect felicity each loves God above all and every neighbour as himself, and joy is proportioned to that love.",
+   "position": "charity",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter XXVI, ¶190",
+   "quote": "they shall rejoice ac cording as they shall love; and they shall love accord ing as they shall know.",
+   "stance": "Anselm holds that joy follows love and love follows knowledge of God, whose full measure is beyond what anyone in this life can conceive.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Chapter XXVI, ¶193",
+   "quote": "Let the love of thee increase, and there let it be full, that here my joy may be great in hope",
+   "stance": "Anselm holds that full joy is not attained in this life but grows here in hope and is completed in God hereafter.",
+   "position": "beatitude",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  }
+ ]
+}

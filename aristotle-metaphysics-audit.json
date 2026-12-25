@@ -1,0 +1,419 @@
+{
+ "entries": [
+  {
+   "idea": "astronomy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    337,
+    347,
+    348
+   ]
+  },
+  {
+   "idea": "being",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    84,
+    172,
+    173,
+    206,
+    232,
+    291
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    16,
+    28,
+    29,
+    49,
+    51,
+    117
+   ]
+  },
+  {
+   "idea": "change",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    139,
+    141,
+    234,
+    240,
+    245,
+    249,
+    250
+   ]
+  },
+  {
+   "idea": "definition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    178,
+    180,
+    204,
+    205,
+    229
+   ]
+  },
+  {
+   "idea": "element",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    120,
+    121,
+    216,
+    217
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "idea": "form",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    36,
+    37,
+    189,
+    190,
+    216,
+    367,
+    368
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    332,
+    334,
+    338,
+    339,
+    342,
+    344,
+    351
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    293,
+    356,
+    358,
+    360,
+    362,
+    376,
+    406
+   ]
+  },
+  {
+   "idea": "matter",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    175,
+    176,
+    218,
+    229
+   ]
+  },
+  {
+   "idea": "metaphysics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    83,
+    163,
+    164,
+    165,
+    290,
+    309
+   ]
+  },
+  {
+   "idea": "one-many",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    85,
+    127,
+    129,
+    262,
+    265,
+    266
+   ]
+  },
+  {
+   "idea": "opposition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    113,
+    268,
+    269,
+    276,
+    277
+   ]
+  },
+  {
+   "idea": "principle",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    90,
+    91,
+    92,
+    93,
+    111,
+    297
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    112,
+    170,
+    171,
+    257
+   ]
+  },
+  {
+   "idea": "universal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    206,
+    207,
+    364,
+    365,
+    377,
+    378
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    8,
+    9,
+    11,
+    12,
+    13,
+    284
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "knowledge",
+   "weight": 3,
+   "stance": "To know a thing is to grasp its what and why.",
+   "note": "Knowledge is of universals, yet substances are individuals. This makes first principles seem either unknowable or not substances. Book XIII answers that potential knowledge is of the universal and indefinite, while actual knowledge is of a definite object.",
+   "positions": [
+    "causes"
+   ],
+   "where": "I.1; II.2; III.6; VII.1; XIII.10",
+   "evidence": [
+    5,
+    53,
+    61,
+    82,
+    174,
+    379,
+    381
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 3,
+   "stance": "The good is the end and belongs to the first principle.",
+   "note": "An infinite series of ends would destroy the good and all action. Book XII compares the universe to an army, whose good lies in its order but more in its leader. Nothing bad exists among eternal things.",
+   "positions": [
+    "end"
+   ],
+   "where": "I.2; II.2; IX.9; XII.10; XIV.4",
+   "evidence": [
+    10,
+    52,
+    255,
+    352,
+    395
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "weight": 2,
+   "stance": "Inquiry must first work through the difficulties on both sides.",
+   "note": "Book III sets out opposing arguments, since no one can untie an unknown knot. Book IV says dialectic tests where philosophy claims to know. Refutation still serves philosophy: whoever denies non-contradiction is answered once he says something meaningful.",
+   "positions": [
+    "elenchus",
+    "probable"
+   ],
+   "where": "III.1; IV.2; IV.4-5; XI.5",
+   "evidence": [
+    58,
+    87,
+    92,
+    101,
+    298
+   ]
+  },
+  {
+   "idea": "necessity",
+   "weight": 2,
+   "stance": "The necessary cannot be otherwise, but not everything is necessary.",
+   "note": "Book V distinguishes compulsion, demonstration and the simple, which is necessary in the primary sense. The first mover exists necessarily. Yet some causal chains start from a fresh point, and a thing able to walk may not walk.",
+   "positions": [
+    "necessary-being",
+    "contingent",
+    "logical"
+   ],
+   "where": "V.5; VI.2-3; IX.3; XI.8; XII.7",
+   "evidence": [
+    124,
+    125,
+    126,
+    168,
+    169,
+    236,
+    311,
+    340
+   ]
+  },
+  {
+   "idea": "chance",
+   "weight": 2,
+   "stance": "The accidental is real but has no definite cause.",
+   "note": "The accidental happens neither always nor for the most part, so no science studies it. Matter that can be otherwise makes it possible. Luck is an accidental cause in events usually brought about by will. Reason and nature are prior to it.",
+   "positions": [
+    "accident"
+   ],
+   "where": "V.30; VI.2-3; XI.8",
+   "evidence": [
+    158,
+    166,
+    167,
+    168,
+    310,
+    312,
+    313
+   ]
+  },
+  {
+   "idea": "soul",
+   "weight": 2,
+   "stance": "Soul is the substance and form of a living body.",
+   "note": "A human being is a compound, with soul as primary substance and body as matter. No extra bond is needed to join them. A dead finger is a finger only in name. Reason alone may perhaps survive the compound.",
+   "positions": [
+    "form-of-body"
+   ],
+   "where": "V.8; VII.10-11; VIII.3; VIII.6; XII.3",
+   "evidence": [
+    133,
+    197,
+    198,
+    202,
+    221,
+    231,
+    328
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 2,
+   "stance": "Art makes things from a form in the maker's soul.",
+   "note": "A house comes from the house in the builder's mind. The physician reasons back from health to a first step he can take. Because art works by a rational account, medicine can produce both health and disease, while heat only heats.",
+   "positions": [
+    "techne"
+   ],
+   "where": "VII.7; IX.2; XII.3",
+   "evidence": [
+    186,
+    187,
+    233,
+    327
+   ]
+  },
+  {
+   "idea": "same-other",
+   "weight": 2,
+   "stance": "Difference, unlike mere otherness, requires something shared.",
+   "note": "Things different in species share a genus that is itself varied in each. Only contrariety in the formula makes such a difference, not contrariety in matter. So Callias and Socrates differ in matter but are the same in form.",
+   "positions": [
+    "kinds",
+    "identity",
+    "analogy"
+   ],
+   "where": "V.9; VII.8; X.3; X.8-9",
+   "evidence": [
+    135,
+    191,
+    267,
+    278,
+    279
+   ]
+  }
+ ]
+}

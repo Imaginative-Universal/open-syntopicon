@@ -1,0 +1,295 @@
+{
+ "entries": [
+  {
+   "idea": "animal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    50,
+    67,
+    76,
+    77,
+    132,
+    192,
+    199,
+    206,
+    209
+   ]
+  },
+  {
+   "idea": "definition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    5,
+    43,
+    65
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    188,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    36
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    40,
+    171
+   ]
+  },
+  {
+   "idea": "judgment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    172,
+    174,
+    187
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    169,
+    182,
+    183,
+    184,
+    186
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    55,
+    58,
+    79,
+    80,
+    82,
+    89
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    139,
+    150,
+    151,
+    154,
+    157,
+    178,
+    186
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    159,
+    162,
+    168,
+    170
+   ]
+  },
+  {
+   "idea": "sense",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    90,
+    99,
+    127,
+    130,
+    135,
+    150,
+    214
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    59,
+    62,
+    63,
+    72
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "cause",
+   "weight": 3,
+   "stance": "Soul causes the living body as mover, end and substance.",
+   "note": "Soul is cause of the living body in three senses: source of motion, end and substance. Fire only assists in nutrition and growth. Nature acts for a purpose, using breath and tongue for both survival and living well.",
+   "positions": [
+    "four-causes",
+    "final"
+   ],
+   "where": "II.4; II.8; III.12",
+   "evidence": [
+    81,
+    83,
+    84,
+    111,
+    205
+   ]
+  },
+  {
+   "idea": "change",
+   "weight": 2,
+   "stance": "Perceiving makes actual what the sense already is potentially.",
+   "note": "Motion is an incomplete actuality, brought about by an agent already actual. The sense organ is potentially like its object and becomes actually like it. Exercising sense or knowledge is not ordinary alteration, just as a builder is not altered by building.",
+   "positions": [
+    "potency-act"
+   ],
+   "where": "II.5; II.11; III.2; III.7",
+   "evidence": [
+    92,
+    95,
+    127,
+    141,
+    175
+   ]
+  },
+  {
+   "idea": "form",
+   "weight": 2,
+   "stance": "Form is the actuality that makes matter a determinate thing.",
+   "note": "Matter is potentiality and form is actuality. An eye without sight is an eye in name only. Flesh, like the snub-nosed, is a particular form in a particular matter. The thinking soul is a place of forms, but holds them only potentially.",
+   "positions": [
+    "immanent"
+   ],
+   "where": "II.1-2; III.4; III.8",
+   "evidence": [
+    56,
+    57,
+    62,
+    71,
+    163,
+    166,
+    184
+   ]
+  },
+  {
+   "idea": "element",
+   "weight": 2,
+   "stance": "Soul is not composed of the elements it knows.",
+   "note": "Empedocles and Plato built soul from the elements so that like could know like. Aristotle replies that elements alone cannot explain knowledge of bone or man, which depend on proportion. The theory would also make God the least intelligent of beings.",
+   "positions": [
+    "four"
+   ],
+   "where": "I.2; I.5; III.13",
+   "evidence": [
+    14,
+    20,
+    44,
+    45,
+    48,
+    208
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "weight": 2,
+   "stance": "Practical reasoning calculates toward an end and measures goods.",
+   "note": "Practical intellect differs from speculative intellect by its end. Deliberation weighs actions by a single standard and combines many images into one. The particular judgment moves to action more than the universal does. In incontinence, appetite prevails over rational wish.",
+   "positions": [
+    "practical"
+   ],
+   "where": "III.7; III.10-11",
+   "evidence": [
+    179,
+    193,
+    201,
+    202,
+    203
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "weight": 2,
+   "stance": "Pleasure and pain are the sensitive mean responding to good and bad.",
+   "note": "Sense is a kind of proportion, so sensible things please when they fall within it, and excess pains or destroys. Feeling pleasure or pain resembles affirming or denying, and leads to pursuit or avoidance. Whatever has sensation has both, and therefore desire.",
+   "positions": [],
+   "where": "II.2; III.2; III.7; III.11",
+   "evidence": [
+    68,
+    143,
+    176,
+    199
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 1,
+   "stance": "Soul and body are one, as wax and imprint are.",
+   "note": "Asking whether soul and body are one is needless, since matter and its actuality are one. Segments of divided plants and insects each keep all the soul's parts. The faculty that tells sweet from white is, like a point, both one and divisible.",
+   "positions": [
+    "whole"
+   ],
+   "where": "I.5; II.1; III.2",
+   "evidence": [
+    54,
+    60,
+    144,
+    145,
+    146
+   ]
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "entries": [
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    12,
+    31
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    28,
+    33
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    35
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "partly",
+   "problem": "The life story is right, but the entry presents a unified self with a vocation and omits her claim that her inclination to study is her own worst enemy.",
+   "stance": "I fled myself and brought my worst enemy along.",
+   "note": "She tells her life from childhood study to the convent, chosen because she was averse to marriage. She hoped there to flee herself. Instead she brought herself along, with her inclination to study as her greatest enemy.",
+   "evidence": [
+    5,
+    6,
+    7,
+    8,
+    12
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    32,
+    33
+   ]
+  },
+  {
+   "idea": "theology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    11
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    14,
+    17,
+    18,
+    20,
+    21
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "knowledge",
+   "weight": 3,
+   "stance": "I study only to be less ignorant.",
+   "note": "She claims neither to write nor to teach by study, only to lessen her ignorance. Understanding Scripture also needs prayer and purity of life. Learning in arrogant minds is a sword in a madman's hands and has bred heresies.",
+   "positions": [
+    "ignorance",
+    "revelation",
+    "forbidden"
+   ],
+   "where": "Reply, pars. 36, 64, 151, 156, 196",
+   "evidence": [
+    2,
+    10,
+    29,
+    30,
+    34
+   ]
+  },
+  {
+   "idea": "poetry",
+   "weight": 2,
+   "stance": "Verse is harmless; only its misuse is at fault.",
+   "note": "She defends her verses against those who blame them. The prophets, Scripture, the Church's hymns and the Virgin's Magnificat all use verse. Where poetry does harm, the fault lies with the bad practitioner and not with the art.",
+   "positions": [],
+   "where": "Reply, par. 213",
+   "evidence": [
+    36
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 2,
+   "stance": "Envy hates whoever stands out and dims others.",
+   "note": "She explains persecution by envy and cites a maxim she gives to Machiavelli. The Pharisees hated Christ despite his beauty and miracles. People concede another's rank, wealth or beauty, but hardly a greater intellect. Envy is worse than pride wounded by rebuke.",
+   "positions": [],
+   "where": "Reply, pars. 86, 89, 96, 114",
+   "evidence": [
+    14,
+    15,
+    16,
+    19
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "My inclination to study acts in me by necessity.",
+   "note": "Her drive toward letters began with the first light of reason. Neither others' reproofs nor her own reflections could stop it. Even asleep she argues and composes verses. Because it works by necessity, she claims no merit and accepts no blame.",
+   "positions": [
+    "essence"
+   ],
+   "where": "Reply, pars. 40, 130, 131",
+   "evidence": [
+    3,
+    25,
+    26
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Applause is more dangerous than slander.",
+   "note": "Slanders have pained her but never harmed her. Applause is riskier, because human weakness claims what belongs to God and steals his honor. Roman triumphs mixed insults and reminders of death with praise to steady the victor.",
+   "positions": [
+    "vanity",
+    "true"
+   ],
+   "where": "Reply, pars. 220, 225",
+   "evidence": [
+    38,
+    40,
+    42,
+    43
+   ]
+  }
+ ]
+}

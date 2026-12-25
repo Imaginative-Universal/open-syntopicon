@@ -1,0 +1,254 @@
+{
+ "entries": [
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    22,
+    32
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    8
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    14,
+    15,
+    17
+   ]
+  },
+  {
+   "idea": "judgment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    12
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6
+   ]
+  },
+  {
+   "idea": "necessity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    12,
+    13,
+    17
+   ]
+  },
+  {
+   "idea": "one-many",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16
+   ]
+  },
+  {
+   "idea": "principle",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10
+   ]
+  },
+  {
+   "idea": "same-other",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "idea": "space",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    5
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    26
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "infinity",
+   "weight": 2,
+   "stance": "Matter is actually divided without end.",
+   "note": "The ancients saw that matter can be divided infinitely. Leibniz adds that each portion is actually subdivided without end. Every particle therefore holds a world of living creatures. Living bodies are likewise machines in their smallest parts.",
+   "positions": [],
+   "where": "§§64-67",
+   "evidence": [
+    19,
+    20
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "Eternal truths depend on God's understanding, not his will.",
+   "note": "Descartes held that eternal truths are arbitrary and depend on God's will. Leibniz rejects this. Necessary truths depend on God's understanding alone. Only contingent truths rest on his will, which chooses the best.",
+   "positions": [
+    "unchanging",
+    "divine"
+   ],
+   "where": "§46",
+   "evidence": [
+    15
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 2,
+   "stance": "Perfection comes from God, imperfection from the creature's limits.",
+   "note": "Created beings receive their perfections from the influence of God. Their imperfections come from their own nature, which cannot be without limits. This limitation belongs to being created and distinguishes creatures from God.",
+   "positions": [
+    "privation"
+   ],
+   "where": "§§41-42",
+   "evidence": [
+    18
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Sins bring their penalty through the order of nature.",
+   "note": "Nature and grace are in harmony, so sins carry their penalty through the mechanical structure of things. Good actions gain their rewards in the same way, though not always at once. Under God's government none goes unanswered.",
+   "positions": [
+    "divine"
+   ],
+   "where": "§§88-90",
+   "evidence": [
+    25,
+    27
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 2,
+   "stance": "Rational minds are images of God, not only mirrors.",
+   "note": "All souls mirror the universe, but rational minds are also images of its author. They can know the system of the universe and imitate its design. Each mind is like a small divinity in its own sphere.",
+   "positions": [
+    "image",
+    "rational"
+   ],
+   "where": "§§29-30; §83",
+   "evidence": [
+    8,
+    23
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 2,
+   "stance": "Pure love takes pleasure in the happiness of the beloved.",
+   "note": "The closing section describes the good members of God's state. They love and imitate the author of all good and take pleasure in contemplating his perfections. They do their duty, trust Providence and rest content with what God brings about.",
+   "positions": [
+    "charity",
+    "devotion"
+   ],
+   "where": "§90",
+   "evidence": [
+    28,
+    29,
+    30
+   ]
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "parts": 2,
+ "read": [
+  1,
+  2
+ ],
+ "notes": [
+  {
+   "idea": "being",
+   "where": "Monadology §1–3, [2]",
+   "quote": "The Monad, of which we shall here speak, is nothing but a ''simple'' substance, which enters into compounds.",
+   "stance": "Leibniz holds that the basic realities are simple, partless substances, from which all compounds are made.",
+   "position": "substance",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Monadology §3, [4]",
+   "quote": "These Monads are the real atoms of nature and, in a word, the elements of things.",
+   "stance": "The true elements of nature are not extended bodies but partless monads, without shape or divisibility.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Monadology §10–13, [12]",
+   "quote": "the natural changes of the Monads come from an ''internal principle'', since an external cause can have no influence upon their inner being.",
+   "stance": "Every created substance changes continuously and gradually, and does so from an inner principle, not from outside causes.",
+   "position": "development",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Monadology §14, [15]",
+   "quote": "the Cartesian view is extremely defective, for it treats as non-existent those perceptions of which we are not consciously aware.",
+   "stance": "Leibniz distinguishes perception from consciousness and faults the Cartesians for denying unnoticed perceptions, and with them animal souls.",
+   "position": "surface",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "unconscious",
+   "where": "Monadology §21–23, [24]",
+   "quote": "we must have had perceptions immediately before we awoke, although we were not at all conscious of them",
+   "stance": "Since perception arises only from perception, there are perceptions below awareness, even in stupor and dreamless sleep.",
+   "position": "petites",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Monadology §17, [18]",
+   "quote": "''perception'' and that which depends upon it are ''inexplicable on mechanical grounds'', that is to say, by means of figures and motions.",
+   "stance": "Perception cannot be explained mechanically: inside a thinking machine enlarged like a mill we would find only parts pushing parts.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Monadology §28–29, [29]",
+   "quote": "In so far as the concatenation of their perceptions is due to the principle of memory alone, men act like the lower animals",
+   "stance": "Animals, and men in most of their actions, merely expect from memory; knowledge of necessary truths is what sets humans apart.",
+   "position": "difference",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Monadology §29–30, [30]",
+   "quote": "it is the knowledge of necessary and eternal truths that distinguishes us from the mere animals and gives us ''Reason'' and the sciences",
+   "stance": "Knowledge of necessary truths, unlike empirical habit, gives reason and science and raises us to know ourselves and God.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Monadology §30, [31]",
+   "quote": "thinking of ourselves, we think of being, of substance, of the simple and the compound, of the immaterial, and of God Himself",
+   "stance": "Reflection on the I yields the basic notions of being, substance and God, the chief objects of reasoning.",
+   "position": "inward",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Monadology §31–32, [32]",
+   "quote": "Our reasonings are grounded upon ''two great principles, that of contradiction''",
+   "stance": "All reasoning rests on two principles: contradiction and sufficient reason.",
+   "position": "sufficient-reason",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Monadology §33, [34]",
+   "quote": "Truths of reasoning are necessary and their opposite is impossible: truths of fact are contingent and their opposite is possible.",
+   "stance": "Truths divide into necessary truths of reasoning, resolvable by analysis, and contingent truths of fact.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Monadology §36, [37]",
+   "quote": "There is an infinity of present and past forms and motions which go to make up the efficient cause of my present writing",
+   "stance": "Each contingent fact has endlessly many efficient and final causes, so its sufficient reason must lie outside the series.",
+   "position": "first-cause",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Monadology §37–39, [39]",
+   "quote": "the final reason of things must be in a necessary substance, in which the variety of particular changes exists only eminently",
+   "stance": "God is proved as the necessary substance that is the single sufficient reason of all contingent things.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Monadology §44–45, [46]",
+   "quote": "Thus God alone (or the necessary Being) has this prerogative that He must necessarily exist, if He is possible.",
+   "stance": "God is the necessary being, whose possibility, involving no limits or contradiction, suffices to prove that he exists.",
+   "position": "necessary-being",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Monadology §46, [47]",
+   "quote": "eternal truths, being dependent on God, are arbitrary and depend on His will, as Descartes",
+   "stance": "Against Descartes, necessary truths depend on God's understanding, not his will; only contingent truths rest on his choice of the best.",
+   "position": "unchanging",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Monadology §56–57, [58]",
+   "quote": "as the same town, looked at from various sides, appears quite different and becomes as it were numerous in aspects",
+   "stance": "The countless monads are so many perspectives on one universe, each mirroring all the others from its own point of view.",
+   "position": "whole",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Monadology §53–55, [56]",
+   "quote": "the actual existence of the best that wisdom makes known to God is due to this, that His goodness makes Him choose it",
+   "stance": "Of infinitely many possible universes, God knows, chooses and produces the best, the one with most perfection.",
+   "position": "best",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Monadology §41–42, [43]",
+   "quote": "created beings derive their perfections from the influence of God, but that their imperfections come from their own nature",
+   "stance": "Creatures owe their perfections to God, while their imperfections come from the limits inherent in being created.",
+   "position": "privation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Monadology §65–67, [66]",
+   "quote": "each portion of matter is not only infinitely divisible, as the ancients observed, but is also actually subdivided without end",
+   "stance": "Matter is actually divided without end, so that every particle holds a world of living creatures.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Monadology §64, [65]",
+   "quote": "the machines of nature, namely, living bodies, are still machines in their smallest parts ''ad infinitum''.",
+   "stance": "Divine art surpasses human art because living bodies are machines in every part, unlike artificial automata.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Monadology §73–77, [74]",
+   "quote": "there never is absolute birth [''génération''] nor complete death, in the strict sense",
+   "stance": "Birth and death are only growth and envelopment; no animal is naturally generated from nothing or wholly destroyed.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Monadology §78–79, [79]",
+   "quote": "The soul follows its own laws, and the body likewise follows its own laws; and they agree with each other",
+   "stance": "Soul and body do not act on each other but agree through pre-established harmony, souls by final and bodies by efficient causes.",
+   "position": "monad",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Monadology §83, [84]",
+   "quote": "minds are also images of the Deity or Author of nature Himself, capable of knowing the system of the universe",
+   "stance": "Rational minds not only mirror the universe but image God, each a small divinity able to know and imitate its design.",
+   "position": "image",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Monadology §85–86, [86]",
+   "quote": "the totality [''assemblage''] of all spirits [''esprits''] must compose the City of God, that is to say, the most perfect State",
+   "stance": "All rational spirits form the City of God, a moral monarchy within the natural world and the most perfect state.",
+   "position": "two-cities",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Monadology §88–89, [90]",
+   "quote": "sins must bear their penalty with them, through the order of nature, and even in virtue of the mechanical structure of things",
+   "stance": "Harmony between nature and grace ensures that sins are punished and good deeds rewarded through natural mechanisms, though not always at once.",
+   "position": "divine",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Section 90, paragraph 91",
+   "quote": "it exceeds all the desires of the wisest men, and that it is impossible to make it better than it is",
+   "stance": "Leibniz holds that if we understood the order of the universe well enough, we would see that it could not be made better, either as a whole or for us.",
+   "position": "best",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Section 90, paragraph 91",
+   "quote": "under this perfect government no good action would be unrewarded and no bad one unpunished",
+   "stance": "Leibniz holds that under God's perfect government every good deed is rewarded and every bad one punished.",
+   "position": "divine",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Section 90, paragraph 91",
+   "quote": "as is the way of genuine 'pure love,' which takes pleasure in the happiness of the beloved",
+   "stance": "Leibniz describes pure love of God as finding pleasure in contemplating His perfections, as genuine love delights in the beloved's happiness.",
+   "position": "charity",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Section 90, paragraph 91",
+   "quote": "makes them content with what God actually brings to pass by His secret, consequent and positive [''décisive''] will",
+   "stance": "Leibniz holds that the wise work for what seems to accord with God's antecedent will, yet rest content with what His decisive will actually brings about.",
+   "position": "surrender",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Section 90, paragraph 91",
+   "quote": "who trust in Providence, after having done their duty, and who love and imitate, as is meet, the Author of all good",
+   "stance": "Leibniz holds that good members of God's state first do their duty and then trust Providence, loving and imitating God.",
+   "position": "divine",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Section 90, paragraph 91",
+   "quote": "the final cause, which ought to be the whole aim of our will, and which can alone make our happiness",
+   "stance": "Leibniz holds that God, as master and final end of the will, is alone able to make us happy.",
+   "position": "beatitude",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Section 90, paragraph 91",
+   "quote": "not only as to the architect and efficient cause of our being, but as to our master and to the final cause",
+   "stance": "Leibniz holds that God is both the efficient cause of our being and the final cause at which our will should aim.",
+   "position": "final",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  }
+ ]
+}

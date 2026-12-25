@@ -1,0 +1,273 @@
+{
+ "entries": [
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    49,
+    50,
+    140,
+    142,
+    161,
+    201,
+    202
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    29,
+    30,
+    33,
+    111,
+    132
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    44,
+    45,
+    46,
+    76,
+    83,
+    91,
+    133,
+    156
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    25,
+    27,
+    39,
+    107
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    94,
+    100,
+    141
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    42,
+    47,
+    48
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    114,
+    121,
+    122,
+    124
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    56,
+    57,
+    58,
+    183
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    79,
+    100,
+    115,
+    120,
+    125
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "truth",
+   "weight": 3,
+   "stance": "Nothing is simply one thing.",
+   "note": "Mr Ramsay never softens a fact, even for his children. His wife finds such disregard for feelings an outrage. Sailing close, James sees a stark striped tower where he remembered a silvery one, and decides that both are the Lighthouse.",
+   "positions": [
+    "perspective",
+    "correspondence"
+   ],
+   "where": "I.1; I.6; III.8; III.12",
+   "evidence": [
+    3,
+    23,
+    169,
+    192
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 3,
+   "stance": "Separate people and things can briefly be made whole.",
+   "note": "At dinner Mrs Ramsay takes on the work of joining separate guests. By candlelight they become one party against the dark outside. Lily faces a similar problem in paint: how to connect the mass on the right with that on the left.",
+   "positions": [
+    "whole"
+   ],
+   "where": "I.9; I.17; I.18; III.11",
+   "evidence": [
+    50,
+    75,
+    88,
+    103,
+    175
+   ]
+  },
+  {
+   "idea": "beauty",
+   "weight": 2,
+   "stance": "Beauty unites and calms, but it can hide the person.",
+   "note": "Bankes feels chaos subdued when he contemplates Mrs Ramsay. Looking together at a dish of fruit unites her with Carmichael. Yet Lily later thinks beauty comes too completely and freezes life, smoothing away the small agitations that make a face distinct.",
+   "positions": [
+    "form",
+    "dangerous"
+   ],
+   "where": "I.5; I.9; I.17; III.5",
+   "evidence": [
+    21,
+    43,
+    87,
+    98,
+    158
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Words miss what matters most; silence can convey it.",
+   "note": "Mrs Ramsay cannot say she loves her husband, yet he knows it from her look. Lily finds that words strike too low when she tries to speak of life and death. At the end she and Carmichael understand each other without speaking.",
+   "positions": [
+    "limits"
+   ],
+   "where": "I.4; I.19; III.5; III.13",
+   "evidence": [
+    13,
+    110,
+    111,
+    151,
+    159,
+    199
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "weight": 2,
+   "stance": "A father's domination breeds a vow of resistance.",
+   "note": "Forced to sail to the Lighthouse, James and Cam silently vow to resist tyranny to the death. James comes to separate the old man from the despotism that seizes him. Cam feels rage and attraction together, and safety under her father's eye.",
+   "positions": [
+    "resist"
+   ],
+   "where": "III.4; III.8; III.12",
+   "evidence": [
+    143,
+    149,
+    166,
+    167,
+    193,
+    194
+   ]
+  },
+  {
+   "idea": "memory",
+   "weight": 2,
+   "stance": "The dead return unbidden through things, places and work.",
+   "note": "Mrs McNab, among the dead woman's belongings, sees Mrs Ramsay stooping over her flowers. James searches layers of childhood impressions for the source of his hatred. As Lily paints, scenes rise from her mind, and Mrs Ramsay appears again in her chair.",
+   "positions": [
+    "involuntary",
+    "storehouse"
+   ],
+   "where": "II.8; III.3; III.8; III.11",
+   "evidence": [
+    127,
+    139,
+    148,
+    168,
+    190
+   ]
+  },
+  {
+   "idea": "immortality",
+   "weight": 2,
+   "stance": "Fame fades; people live on for a while in others.",
+   "note": "Mr Ramsay longs for lasting fame but reflects that a stone will outlast Shakespeare. Mrs Ramsay takes comfort that her dinner guests will return to this night and to her in memory. Lily later finds that the dead are at our mercy.",
+   "positions": [
+    "fame"
+   ],
+   "where": "I.6; I.18; I.19; III.5",
+   "evidence": [
+    27,
+    102,
+    107,
+    154
+   ]
+  },
+  {
+   "idea": "labor",
+   "weight": 1,
+   "stance": "Humble, painful work holds back ruin.",
+   "note": "Nature overruns the deserted house until two old women, Mrs McNab and Mrs Bast, stop the rot and rescue it from time. Elsewhere Bankes measures a dinner party against his work and finds it trifling, while Lily is steadied by remembering her own.",
+   "positions": [
+    "dignity",
+    "calling"
+   ],
+   "where": "I.17; II.9",
+   "evidence": [
+    76,
+    81,
+    124,
+    125
+   ]
+  }
+ ]
+}

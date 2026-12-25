@@ -1,0 +1,194 @@
+{
+ "entries": [
+  {
+   "idea": "definition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    3,
+    29,
+    32,
+    42,
+    58,
+    76
+   ]
+  },
+  {
+   "idea": "element",
+   "verdict": "unsettled",
+   "problem": "The notes show later propositions built on earlier ones, but nothing in them bears on the title, its link to letters, or what an element is.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    24,
+    41
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "partly",
+   "problem": "The book asks for its postulates to be granted but never claims that they cannot be proved, and the later history of the fifth postulate is not part of the book.",
+   "stance": "Some constructions and claims must be granted without proof.",
+   "note": "Book I asks that a line may be drawn between any two points and extended to any length. It also assumes that lines making angles less than two right angles with a transversal will meet. Proposition 29 uses this to prove the properties of parallels.",
+   "evidence": [
+    4,
+    5,
+    10,
+    23
+   ]
+  },
+  {
+   "idea": "infinity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    20
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    24,
+    30,
+    40,
+    61,
+    78
+   ]
+  },
+  {
+   "idea": "principle",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    6,
+    7,
+    15,
+    17,
+    44
+   ]
+  },
+  {
+   "idea": "quantity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    67,
+    68,
+    69,
+    74,
+    79
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    13,
+    18,
+    39,
+    41,
+    56
+   ]
+  },
+  {
+   "idea": "same-other",
+   "verdict": "partly",
+   "problem": "The stance makes sameness of ratio enough for similarity, but the definition in Book VI requires equal angles as well as proportional sides.",
+   "stance": "Coinciding figures are equal; similar figures share angles and proportions.",
+   "note": "Equality is tested by laying one figure on another, as in proposition 4 of Book I. Book VI defines similar figures by equal angles and proportional sides together. Similar figures need not be equal in size. Figures similar to the same figure are similar to each other.",
+   "evidence": [
+    8,
+    12,
+    76,
+    77,
+    80,
+    86
+   ]
+  },
+  {
+   "idea": "space",
+   "verdict": "partly",
+   "problem": "The claim that the Elements never speaks of space is too strong, since an axiom in the text noted says that two straight lines cannot enclose a space.",
+   "stance": "Lines, planes and solids obey fixed limits on their arrangement.",
+   "note": "Space is not defined, but its properties are assumed and proved. Two straight lines cannot enclose a space. A line cannot lie partly in a plane and partly outside it. The plane angles forming a solid angle total less than four right angles.",
+   "evidence": [
+    9,
+    22,
+    92,
+    93,
+    98
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "logic",
+   "weight": 2,
+   "stance": "A claim is proved when its denial leads to absurdity.",
+   "note": "Proposition 6 of Book I supposes two sides unequal and finds a lesser triangle equal to a greater. Book III refutes a rival centre of the circle the same way. A converse needs its own proof, as proposition 48 of Book I shows.",
+   "positions": [],
+   "where": "I.6; I.14; I.27; I.48; III.1; VI.7",
+   "evidence": [
+    13,
+    16,
+    21,
+    31,
+    43,
+    44,
+    81
+   ]
+  },
+  {
+   "idea": "relation",
+   "weight": 2,
+   "stance": "Ratio is a relation between magnitudes of the same kind.",
+   "note": "Book V defines ratio as a mutual relation of two magnitudes in respect of quantity. Ratios can themselves be compared. Those equal to the same ratio are equal to one another. Proportion is therefore a likeness between relations, not between the things related.",
+   "positions": [
+    "category"
+   ],
+   "where": "V, Definitions 3 and 8; V.11",
+   "evidence": [
+    67,
+    70,
+    73
+   ]
+  },
+  {
+   "idea": "universal",
+   "weight": 1,
+   "stance": "What is proved of one figure holds for its whole kind.",
+   "note": "Proposition 32 of Book I proves the angle sum for every triangle from one lettered figure. Proposition 47 relates the squares on the sides of any right-angled triangle. Book VI extends that result from squares to all similar figures described on the sides.",
+   "positions": [
+    "law"
+   ],
+   "where": "I.32; I.47; VI.31",
+   "evidence": [
+    24,
+    30,
+    89
+   ]
+  }
+ ]
+}

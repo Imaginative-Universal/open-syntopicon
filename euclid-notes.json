@@ -1,0 +1,1000 @@
+{
+ "parts": 13,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "notes": [
+  {
+   "idea": "definition",
+   "where": "Book I, Definitions, 105",
+   "quote": "A point is that which has position but not dimensions.",
+   "stance": "Geometry opens by defining its simplest object through what it has and what it lacks, as a starting point for all later proof.",
+   "position": "axiomatic",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book I, Definitions, 108",
+   "quote": "A line is length without breadth.",
+   "stance": "The objects of geometry are stripped of dimensions that any physical mark would have, so a line has length alone.",
+   "position": "abstraction",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book I, Definitions, 156",
+   "quote": "A circle is a plane figure formed by a curved line called the circumference, and is such that all right lines drawn",
+   "stance": "The circle is defined by its kind, a plane figure, and by the property that sets it apart, equal lines from a centre, which later proofs rely on.",
+   "position": "genus",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book I, Postulates, 161-162",
+   "quote": "A right line may be drawn from any one point to any other point.",
+   "stance": "Certain basic constructions are not proved but asked to be granted, and the geometry is built on them.",
+   "position": "postulate",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book I, Postulates, 164",
+   "quote": "A terminated right line may be produced to any length in a right line.",
+   "stance": "A finite straight line can always be extended as far as one pleases, so length is unbounded by extension rather than given as a completed infinite.",
+   "position": "potential",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, Axioms, 169",
+   "quote": "Things which are equal to the same, or to equals, are equal to each other.",
+   "stance": "Common notions about equality are laid down without proof and govern the demonstrations that follow.",
+   "position": "axioms",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book I, Axioms, 179",
+   "quote": "The whole is greater than its part.",
+   "stance": "It is taken as axiomatic that any whole magnitude exceeds a part of it.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book I, Axioms, 177",
+   "quote": "Magnitudes that can be made to coincide are equal.",
+   "stance": "Equality of magnitudes is established by their being able to coincide when one is laid upon another.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book I, Axioms, 182",
+   "quote": "Two right lines cannot enclose a space.",
+   "stance": "It is assumed as a basic truth about straight lines that two of them can never bound a region.",
+   "position": "geometry",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book I, Axioms, 187",
+   "quote": "so as to make the sum of the two interior angles (BAC, ACD) on the same side less than two right angles",
+   "stance": "It is assumed without proof that two lines inclined toward each other across a third will meet if produced, the foundation of the theory of parallels.",
+   "position": "postulate",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book I, Proposition I, 212-215",
+   "quote": "But things which are equal to the same are equal to one another (Axiom i.); therefore AC is equal to BC",
+   "stance": "A construction is shown to succeed by a chain of steps each resting on a definition, postulate or axiom.",
+   "position": "demonstration",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book I, Proposition IV, 255",
+   "quote": "Let us conceive the triangle BAC to be applied to EDF, so that the point A shall coincide with D",
+   "stance": "Congruence of triangles is demonstrated by imagining one laid on the other and deducing from the given equalities that they must coincide.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book I, Proposition VI, 293",
+   "quote": "Therefore [iv.] the triangle DBC is equal to the triangle ACB—the less to the greater, which is absurd",
+   "stance": "A claim is proved indirectly by showing that its denial leads to the absurdity of a part equalling the whole.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book I, Prop. VIII, par. 314",
+   "quote": "Let the triangle ABC be applied to DEF, so that the point B will coincide with E, and the line BC with the line EF",
+   "stance": "The equality of figures is demonstrated by laying one on the other and showing that any failure to coincide would lead to an impossibility.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, Prop. XIII, par. 357",
+   "quote": "And things which are equal to the same are equal to one another. Therefore the sum of the angles CBA, ABD is equal",
+   "stance": "A common notion about equality, accepted without proof, serves as the hinge that carries the demonstration to its conclusion.",
+   "position": "axioms",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book I, Prop. XIV, par. 369",
+   "quote": "we have the angle ABE equal to the angle ABD—that is, a part equal to the whole—which is absurd.",
+   "stance": "A proposition is established indirectly, by showing that its denial would make a part equal to its whole.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, Questions on Props. XIII–XV, par. 376",
+   "quote": "What theorem? Ans. No theorem, only the axioms.",
+   "stance": "The editor's question and answer point out that a proof may rest on no earlier theorem at all, only on the axioms.",
+   "position": "axioms",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book I, Prop. XIX, par. 409",
+   "quote": "If AC be not greater than AB, it must be either equal to it or less than it. Let us examine each case",
+   "stance": "A truth is demonstrated by listing every possible alternative and ruling out all but one.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book I, Prop. XXVI, Def., par. 491",
+   "quote": "If every point on a geometrical figure satisfies an assigned condition, that figure is called the locus of the point",
+   "stance": "A geometrical term is fixed by stating the condition that all points of a figure must satisfy, with the circle as example.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book I, Parallel Lines, Def. i, par. 504",
+   "quote": "when produced indefinitely, they do not meet at any finite distance, they are said to be parallel.",
+   "stance": "Parallel lines are defined through indefinite extension, as lines that never meet at any finite distance however far they are produced.",
+   "position": "potential",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book I, Prop. XXVII, par. 513",
+   "quote": "AEF is greater than EFD; but it is also equal to it (hyp.), that is, both equal and greater, which is absurd.",
+   "stance": "Supposing that the lines meet would make one angle both equal to and greater than another, so the supposition must be rejected.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book I, Prop. XXVII, par. 514",
+   "quote": "if AB, CD meet on one side of O, they must also meet on the other side; but two right lines cannot enclose a space",
+   "stance": "An alternative proof argues from the figure's symmetry and the axiom that two straight lines cannot enclose a space that the lines are parallel.",
+   "position": "geometry",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, Prop. XXIX, par. 521",
+   "quote": "therefore (Axiom xii.) the lines AB, CD, if produced, will meet at some finite distance",
+   "stance": "The properties of parallels are derived from an assumed axiom that lines making less than two right angles with a transversal will meet.",
+   "position": "axioms",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book I, Prop. XXXII, par. 549",
+   "quote": "hence the sum of the three angles ACB, BAC, ABC is two right angles.",
+   "stance": "A universal property of every triangle is deduced step by step from a constructed parallel and previously proved propositions.",
+   "position": "demonstration",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book I, Prop. XXXV, par. 605",
+   "quote": "Parallelograms on the same base (BC) and between the same parallels are equal.",
+   "stance": "Figures of different shape can be equal in magnitude when they share a base and lie between the same parallels.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, Prop. XXXIX, par. 644",
+   "quote": "the triangle BEC is equal to the triangle BDC—that is, a part equal to the whole which is absurd.",
+   "stance": "A supposition is refuted when it would make a part equal to the whole, so its contradictory must be accepted.",
+   "position": "axioms",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, Prop. XLIV, par. 681",
+   "quote": "the sum of the angles BHF, HFE is less than two right angles; and therefore (Axiom xii.) the lines HB, FE, if produced, will meet",
+   "stance": "The meeting of two lines, on which the construction depends, is secured by appeal to the parallel axiom.",
+   "position": "axioms",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book I, Prop. XLV, par. 684",
+   "quote": "To construct a parallelogram equal to a given rectilineal figure (ABCD), and having an angle equal to a given rectilineal angle (X).",
+   "stance": "The area of any straight-sided figure can be re-expressed as an equal parallelogram with a chosen angle, by adding it up triangle by triangle.",
+   "position": "measure",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book I, Prop. XLVI, par. 697",
+   "quote": "Hence the four sides are equal; therefore AC is a lozenge, and the angle A is a right angle. Therefore AC is a square",
+   "stance": "A constructed figure is shown to be a square by proving that it has every property the definition requires.",
+   "position": "axiomatic",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book I, Prop. XLVII, par. 704",
+   "quote": "In a right-angled triangle (ABC) the square on the hypotenuse (AB) is equal to the sum of the squares on the other two sides",
+   "stance": "A universal relation among the sides of every right-angled triangle is demonstrated from earlier propositions and axioms.",
+   "position": "demonstration",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book I, Prop. XLVIII, par. 731-732",
+   "quote": "If the square on one side (AB) of a triangle be equal to the sum of the squares on the remaining sides",
+   "stance": "The converse of the preceding theorem needs its own proof, which shows that the equality of squares also implies a right angle.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book II, Definitions, [837]",
+   "quote": "A rectangle is said to be contained by any two adjacent sides.",
+   "stance": "A rectangle is defined as contained by two adjacent sides, which fixes the term on which the propositions of Book II are built.",
+   "position": "axiomatic",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book II, Definitions, [839]",
+   "quote": "In any parallelogram the figure which is composed of either of the parallelograms about a diagonal and the two complements",
+   "stance": "The gnomon is defined by the way it is composed from the parts of a parallelogram, giving a name to a figure that later proofs use.",
+   "position": "axiomatic",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book II, Prop. I, [841]",
+   "quote": "the rectangle contained by the two lines (A, BC), is equal to the sum of the rectangles contained by the undivided line",
+   "stance": "A rectangle on a whole line equals the sum of the rectangles on its parts, so relations of magnitude can be shown through areas.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book II, Prop. I, [847]",
+   "quote": "But BK is equal to the sum of BG, DH, EK (I., Axiom ix.). Therefore the rectangle contained by A and BC",
+   "stance": "The proof of the first proposition of Book II rests finally on an axiom accepted in Book I, that the whole equals its parts taken together.",
+   "position": "axioms",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book II, Prop. IV, [875]",
+   "quote": "the square on the whole line is equal to the sum of the squares on the parts (AC, CB), together with twice their rectangle.",
+   "stance": "The square on a divided line is wholly accounted for by the squares on its parts and twice the rectangle they contain.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book II, Prop. V, [900]",
+   "quote": "the rectangle (AD.DB) contained by the unequal parts, together with the square on the part (CD) between the points of section",
+   "stance": "An exact equality holds wherever a bisected line is also cut unequally, shown by construction and comparison of areas rather than by measurement.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book II, Prop. XI, [1008]",
+   "quote": "so that the rectangle (AB.BH) contained by the whole line and one segment may be equal to the square on the other segment.",
+   "stance": "A line can be constructed so divided that the whole and one segment bound an area equal to the square on the other segment.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book II, Prop. XI, [1010]",
+   "quote": "Rejecting EA2, which is common, we get the rectangle CF.AF equal to AB2.",
+   "stance": "A construction is proved correct by chaining earlier propositions and removing what is common to equals until the required equality remains.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book II, Prop. XIV, 1060",
+   "quote": "To construct a square equal to a given rectilineal figure (X).",
+   "stance": "Euclid sets squaring any straight-sided figure as a problem to be solved by construction and then proved from earlier propositions, closing the theory of rectangles.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book II, Prop. XIV, 1062",
+   "quote": "Therefore BG2 is equal to the figure AC, and therefore equal to the given rectilineal figure (X).",
+   "stance": "A construction is accepted only once a chain of equalities, resting on propositions already proved, shows that it does what was asked.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book III, Definitions iii, 1123",
+   "quote": "A right line is said to touch a circle when it meets the circle, and, being produced both ways, does not cut it",
+   "stance": "Tangency is fixed at the outset by definition, as meeting without cutting, and serves as a starting point for later proofs about circles.",
+   "position": "axiomatic",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book III, Prop. I, 1147",
+   "quote": "If possible, let any other point G be the centre. Join GA, GC, GB.",
+   "stance": "A rival supposition is granted for the sake of argument and its consequences traced until it defeats itself, which establishes the contrary.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book III, Prop. I, 1147",
+   "quote": "therefore ACD is equal to ACG—a part equal to the whole—which is absurd.",
+   "stance": "That a part cannot equal the whole is treated as evident without proof, so any supposition implying it must be rejected.",
+   "position": "axioms",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book III, Prop. VII, 1199",
+   "quote": "the line which is nearest to the one through the centre is equal to the one which is more remote, which is impossible.",
+   "stance": "A claim is proved by showing that its denial contradicts a result already demonstrated in the same proposition.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book III, Prop. X, 1222",
+   "quote": "Two circles not coinciding cannot have more than two points common.",
+   "stance": "It follows necessarily from the nature of the circle and its single centre that distinct circles can share at most two points.",
+   "position": "logical",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book III, Prop. XVI, [1270]",
+   "quote": "the sum of the three angles of the triangle CPQ is equal to two right angles; but the angle C is infinitely small",
+   "stance": "The editor proves the tangent perpendicular to the radius by treating two points of the circle as consecutive and the angle between their radii as infinitely small.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book III, Prop. XVI, [1272]",
+   "quote": "A tangent is a limiting position of a secant, namely, when the secant moves out until the two points of intersection",
+   "stance": "The editor treats a tangent as the limit reached by a moving secant, so that what holds of the secant carries over to the tangent.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book III, Prop. XVIII, [1301]",
+   "quote": "therefore OF is greater than OG—that is, a part greater than the whole, which is impossible.",
+   "stance": "The proof refutes the contrary supposition by showing that it breaks the axiom that a part cannot exceed its whole.",
+   "position": "axioms",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book III, Prop. XIX, Observation, [1307]",
+   "quote": "Hence it would, in strict logic, be sufficient to prove any one of the three, and the others would follow.",
+   "stance": "The editor holds that the three tangent theorems are so logically related that, by the Rule of Identity, proving one would in strictness yield the others.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book III, Prop. XIX, Observation, [1307]",
+   "quote": "these three theorems are limiting cases of Proposition i., Cor. 1., and Parts 1, 2, of Proposition iii.",
+   "stance": "The editor holds that theorems about tangents are limiting cases of theorems about chords, reached when the two points of intersection become consecutive.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book III, Prop. XXIV, [1357]",
+   "quote": "Since the chords are equal, they are congruent; and therefore the segments, being similar, must be congruent.",
+   "stance": "The editor holds that equality and similarity together secure congruence, so figures that would coincide when applied to each other are equal.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book III, Prop. XXIX, Observation, [1391]",
+   "quote": "they are congruent figures, and the truth of the Propositions is evident by superposition.",
+   "stance": "The editor holds that in equal circles these theorems can be seen to be true simply by laying one figure on the other.",
+   "position": "demonstration",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book III, Prop. XXXII, [1417]",
+   "quote": "Now let the point B move until it becomes consecutive to A; then AB will be a tangent",
+   "stance": "The editor derives the tangent-chord theorem from the equality of angles in a segment by letting one point move until it is consecutive to another.",
+   "position": "mathematical",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book III, Prop. XXXVI, ¶1482",
+   "quote": "The two Propositions xxxv., xxxvi., may be included in one enunciation, as follows:—The rectangle AP.BP contained by the segments",
+   "stance": "The editor holds that two separately proved cases, a point inside and a point outside the circle, are instances of one general law of a constant rectangle.",
+   "position": "law",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book III, Prop. XXXVII, ¶1490",
+   "quote": "but OQP is a right angle, since PQ is a tangent [xviii.]; hence OTP is right, and therefore [xvi.] PT is a tangent.",
+   "stance": "The converse theorem is established by deduction from earlier propositions, showing that the equality of rectangle and square forces the line to be a tangent.",
+   "position": "demonstration",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book III, Questions for Examination, ¶1511",
+   "quote": "What does the line become when the points of intersection become consecutive?",
+   "stance": "The examination question treats a tangent as what a secant becomes when its two points of intersection move together, so one figure passes into another at a limit.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book IV, Definitions, ¶1596",
+   "quote": "A rectilineal figure which is both equilateral and equiangular is said to be regular.",
+   "stance": "Regularity is fixed at the outset by stating two joint properties, which later constructions must each prove their figures to have.",
+   "position": "axiomatic",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Book IV, Definitions, ¶1593",
+   "quote": "the former is said to be inscribed in the latter; 2, the latter is said to be described about the former.",
+   "stance": "Inscription and circumscription are defined as reciprocal relations, one arrangement of two figures named from either side.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book IV, Observation, ¶1605",
+   "quote": "Every Proposition in the fourth Book is a problem.",
+   "stance": "The editor presents this part of geometry as a science of construction, where each proposition asks for a figure to be made and then proved correct.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book IV, Prop. X, ¶1681",
+   "quote": "Hence each of the base angles of the triangle ABD is double of the vertical angle.",
+   "stance": "A required triangle is secured by constructing it from a line cut in a set ratio and then proving its property step by step from earlier results.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book IV, Prop. V, Exercises, ¶1651",
+   "quote": "hence the polar circle is imaginary; but it is real when the point O is without the triangle",
+   "stance": "The editor allows magnitudes measured in opposite directions to carry contrary signs, so that a circle may be imaginary or real according to the triangle's shape.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book IV, Prop. XII, ¶1705",
+   "quote": "This Proposition is a particular case of the following general theorem, of which the proof is the same as the foregoing",
+   "stance": "The editor holds that the proof about the pentagon is really general, holding for tangents at the vertices of a regular inscribed polygon with any number of sides.",
+   "position": "law",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book IV, Prop. XIV, ¶1719",
+   "quote": "A regular polygon of any number of sides has one circle inscribed in it, and another described about it, and both circles are concentric.",
+   "stance": "The results for the pentagon are gathered under one theorem true of every regular polygon.",
+   "position": "law",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book IV, Prop. XVI, 1732-1734",
+   "quote": "To inscribe a regular polygon of fifteen sides in a given circle.",
+   "stance": "Geometry builds a new figure from ones already constructed, here pentagon and triangle, and then demonstrates that the result is what was required.",
+   "position": "demonstration",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, Definitions i-ii, 1845",
+   "quote": "A less magnitude is said to be a part or submultiple of a greater magnitude, when the less measures the greater",
+   "stance": "Part and multiple are defined by measurement: one magnitude is contained an exact number of times in another.",
+   "position": "ratio",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Book V, Definition iii, 1847",
+   "quote": "Ratio is the mutual relation of two magnitudes of the same kind with respect to quantity.",
+   "stance": "Ratio is defined as a relation of quantity that holds only between magnitudes of the same kind.",
+   "position": "category",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, Definition iv, 1848",
+   "quote": "Magnitudes are said to have a ratio to one another when the less can be multiplied so as to exceed the greater.",
+   "stance": "Magnitudes are comparable by ratio only if some multiple of the smaller can surpass the larger.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, Definition v, 1863",
+   "quote": "The first of four magnitudes has to the second the same ratio which the third has to the fourth, when any equimultiples whatsoever",
+   "stance": "Sameness of ratio is fixed by whether all equimultiples of the four magnitudes exceed, equal or fall short together.",
+   "position": "ratio",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book V, Definition viii, 1865",
+   "quote": "Analogy or proportion is the similitude of ratios.",
+   "stance": "Proportion, or analogy, is defined as a likeness between relations rather than between the things related.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, Definitions x-xi, 1894-1895",
+   "quote": "When three magnitudes are continual proportionals, the first is said to have to the third the duplicate ratio",
+   "stance": "Ratios can be compounded along a continued proportion, giving duplicate and triplicate ratios.",
+   "position": "ratio",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, Prop. IX, 2005",
+   "quote": "Magnitudes which have equal ratios to the same magnitude are equal to one another",
+   "stance": "Euclid holds that equality of magnitudes can be established from the equality of their ratios to a common third magnitude.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Book V, Prop. XI, 2025",
+   "quote": "Ratios that are equal to the same ratio are equal to one another.",
+   "stance": "Euclid treats ratios, which are relations between magnitudes, as things that can themselves be equal, with equality carrying across them through a common ratio.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, Prop. XV, 2067",
+   "quote": "Magnitudes have the same ratio which all equimultiples of them have.",
+   "stance": "Euclid holds that ratio is independent of absolute size, since multiplying both magnitudes equally leaves it unchanged.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, Prop. XVI, 2073",
+   "quote": "If four magnitudes of the same kind be proportionals they are also proportionals by alternation (alternando).",
+   "stance": "Euclid shows that a proportion among magnitudes of one kind still holds when its middle terms exchange places.",
+   "position": "ratio",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book VI, Definitions, 2219",
+   "quote": "Similar Rectilineal Figures are those whose several angles are equal, each to each, and whose sides about the equal angles are proportional.",
+   "stance": "Euclid fixes at the outset what similarity of figures means, requiring both equal angles and proportional sides as the starting point for Book VI's proofs.",
+   "position": "axiomatic",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book VI, Definitions, 2219",
+   "quote": "Similar Rectilineal Figures are those whose several angles are equal, each to each, and whose sides about the equal angles are proportional.",
+   "stance": "Euclid defines likeness between figures as an exact correspondence of angles and proportions, which does not require equal size.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book VI, Prop. I, 2234",
+   "quote": "we have proved that according as the multiple of the first is greater than, equal to, or less than the multiple of the second",
+   "stance": "The proof establishes that triangles of equal height are as their bases by testing arbitrary equimultiples against the definition of proportion, deriving a geometric result strictly from earlier principles.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book VI, Prop. I, 2232",
+   "quote": "Triangles (ABC, ACD) and parallelograms (EC, CF) which have the same altitude are to one another as their bases",
+   "stance": "Euclid holds that areas of equal height stand in the same ratio as lines, their bases, applying the theory of proportion across geometric magnitudes.",
+   "position": "ratio",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book VI, Prop. IV, 2276",
+   "quote": "The sides about the equal angles of equiangular triangles (BAC, CDE) are proportional",
+   "stance": "Euclid demonstrates that triangles alike in their angles are also alike in the proportions of their corresponding sides.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book VI, Prop. VII, 2306",
+   "quote": "therefore the angles ACB, DFE are of different species; but (hyp.) they are of the same species, which is absurd.",
+   "stance": "The proof establishes its conclusion indirectly, rejecting the supposition of unequal angles because it contradicts what was given.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book VI, Prop. XVI, [2404]",
+   "quote": "If the rectangle contained by the extremes of four right lines be equal to the rectangle contained by the means, the four lines are proportional.",
+   "stance": "Euclid holds that proportion among four lines and equality of the rectangles formed from them imply each other, so a relation of ratios can be tested by comparing areas.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book VI, Prop. XVIII, [2449]",
+   "quote": "it is evident that the figures are equiangular, and it is only required to prove that the sides about the equal angles are proportional.",
+   "stance": "The proof treats the definition of similar figures as fixing exactly what must be shown: equal angles and proportional sides about them.",
+   "position": "axiomatic",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book VI, Prop. XIX, [2456]",
+   "quote": "Similar triangles (ABC, DEF) have their areas to one another in the duplicate ratio of their homologous sides.",
+   "stance": "Euclid holds that the areas of similar triangles vary not as their corresponding sides but as the duplicate ratio of those sides.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book VI, Prop. XX, [2475]",
+   "quote": "Similar polygons may be divided (1) into the same number of similar triangles; (2) the corresponding triangles have the same ratio",
+   "stance": "Euclid shows that likeness between whole polygons is preserved in their corresponding parts, which stand to one another as the wholes do.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book VI, Prop. XXI, [2513]",
+   "quote": "Rectilineal figures (A, B), which are similar to the same figure (C), are similar to one another.",
+   "stance": "Euclid proves that similarity carries across a common term: two figures each like a third are like each other.",
+   "position": "analogy",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book VI, Prop. XXV, [2545]",
+   "quote": "To describe a rectilineal figure equal to a given one (A), and similar to another given one (BCD).",
+   "stance": "The problem treats a figure's shape and its size as separable, so that one given figure can supply the shape and another the magnitude.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book VI, Prop. XXVII, [2556]",
+   "quote": "To inscribe in a given triangle (ABC) the maximum parallelogram having a common angle (B) with the triangle.",
+   "stance": "Euclid shows by construction and proof that among the parallelograms inscribed at one angle of a triangle there is a greatest, found by bisecting the opposite side.",
+   "position": "demonstration",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book VI, Prop. XXXI, [2581]",
+   "quote": "If any similar rectilineal figure be similarly described on the three sides of a right-angled triangle (ABC), the figure on the hypotenuse is equal",
+   "stance": "Euclid demonstrates that the relation among squares on a right triangle's sides holds generally for any similar figures described on them.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book VI, Prop. XXXIII, [2600]",
+   "quote": "according as the multiple of the first is greater than, equal to, or less than the multiple of the second, the multiple of the third",
+   "stance": "The proof establishes that angles are proportional to their arcs by the test of equimultiples, which defines sameness of ratio between different kinds of magnitude.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book XI, Definitions, 2783",
+   "quote": "A solid angle is that which is made by more than two plane angles, in different planes, meeting in a point.",
+   "stance": "Solid geometry opens by fixing its terms, building each new figure out of simpler ones already understood, as starting points for the proofs that follow.",
+   "position": "axiomatic",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book XI, Prop. I, 2787",
+   "quote": "One part (AB) of a right line cannot be in a plane (X), and another part (BC) not in it.",
+   "stance": "Geometrical space is so ordered that a straight line cannot lie partly in a plane and partly outside it, which grounds the theory of solids.",
+   "position": "geometry",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book XI, Prop. III, 2794",
+   "quote": "Then the right lines BED, BFD enclose a space, which [I., Axiom x.] is impossible.",
+   "stance": "A claim about solids is settled by appeal to an earlier axiom, that two straight lines cannot enclose a space, which is accepted without further proof.",
+   "position": "axioms",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XI, Prop. XIV, 2849",
+   "quote": "Hence the plane triangle ABK has two right angles, which is impossible. Therefore the planes CD, EF cannot meet",
+   "stance": "A property of planes in space is demonstrated by showing that its denial contradicts what has already been proved about plane triangles.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book XI, Prop. XIII, 2846",
+   "quote": "if there could be two, they would be parallel [XI. vi.] to one another, which is absurd.",
+   "stance": "The uniqueness of the perpendicular from a point to a plane is necessary, because supposing two such lines leads to absurdity.",
+   "position": "logical",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book XI, Prop. XVII, para 2867",
+   "quote": "(A, E, B; C, F, D), their segments between those points are proportional.",
+   "stance": "Parallel planes cut any two parallel lines into proportional segments, so a relation of ratio follows necessarily from spatial position.",
+   "position": "ratio",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XI, Prop. XIX, para 2876",
+   "quote": "Therefore from the point D there are two distinct normals to the plane ADC, which [XI. xiii.] is impossible.",
+   "stance": "A geometric truth is demonstrated by showing that denying it contradicts a proposition already proved.",
+   "position": "demonstration",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book XI, Prop. XXI, para 2886",
+   "quote": "forming any solid angle (A) is less than four right angles.",
+   "stance": "The structure of three-dimensional space limits solid angles: the plane angles forming one must total less than four right angles.",
+   "position": "geometry",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "entries": [
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    43,
+    60
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    45,
+    46,
+    47,
+    56
+   ]
+  },
+  {
+   "idea": "chance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    51,
+    53,
+    55
+   ]
+  },
+  {
+   "idea": "change",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    67,
+    68,
+    70,
+    137,
+    138,
+    140
+   ]
+  },
+  {
+   "idea": "emptiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    106,
+    107,
+    108,
+    110,
+    111,
+    112
+   ]
+  },
+  {
+   "idea": "eternity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    214,
+    215,
+    216,
+    220,
+    264
+   ]
+  },
+  {
+   "idea": "evolution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    58,
+    59
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    231,
+    233,
+    235,
+    240,
+    243,
+    250,
+    269
+   ]
+  },
+  {
+   "idea": "infinity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    82,
+    83,
+    84,
+    86,
+    89
+   ]
+  },
+  {
+   "idea": "matter",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    29,
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "idea": "mechanics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    99,
+    109,
+    111,
+    155,
+    211,
+    230,
+    231,
+    266
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    38,
+    40,
+    61
+   ]
+  },
+  {
+   "idea": "necessity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    62,
+    63
+   ]
+  },
+  {
+   "idea": "opposition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    19,
+    20,
+    24,
+    29
+   ]
+  },
+  {
+   "idea": "physics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    3,
+    42,
+    43,
+    56,
+    59
+   ]
+  },
+  {
+   "idea": "quantity",
+   "verdict": "partly",
+   "problem": "It gives one reply for both Zeno paradoxes, but the arrow is answered by denying that time is made of indivisible instants, not by matching divisible time to divisible length.",
+   "stance": "Magnitude, motion and time are continuous, divisible without end.",
+   "note": "A line is not made of points, nor time of instants. Zeno's arrow fails because it assumes time is composed of instants. His Achilles fails because endless division of a finite distance does not prevent overtaking. Number, by contrast, has a least unit.",
+   "evidence": [
+    89,
+    157,
+    159,
+    163,
+    164,
+    180,
+    181
+   ]
+  },
+  {
+   "idea": "space",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    79,
+    81,
+    95,
+    96,
+    101
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    118,
+    119,
+    121,
+    129,
+    132
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "principle",
+   "weight": 3,
+   "stance": "First principles are underived, finite in number, and not proved.",
+   "note": "Everything comes from the principles, and they come from nothing else. They are neither one nor infinite. A science cannot argue with someone who denies its principles. Book VIII calls it bad judgement to demand proof that motion exists.",
+   "positions": [
+    "first",
+    "origin"
+   ],
+   "where": "I.2; I.5-7; VIII.1; VIII.3",
+   "evidence": [
+    5,
+    18,
+    23,
+    29,
+    219,
+    226
+   ]
+  },
+  {
+   "idea": "form",
+   "weight": 3,
+   "stance": "Form is a thing's nature more than its matter is.",
+   "note": "A thing is more properly called what it is when it has reached fulfilment. Natural form is separable only in statement. Believers in separate Forms wrongly detach natural things from matter. Every mover carries a form, as a man begets a man.",
+   "positions": [
+    "immanent"
+   ],
+   "where": "II.1-2; III.2",
+   "evidence": [
+    40,
+    42,
+    69
+   ]
+  },
+  {
+   "idea": "being",
+   "weight": 3,
+   "stance": "Being has many senses, and substance underlies the rest.",
+   "note": "Quantity and quality are predicated of substance, which alone is independent. Against Parmenides, not-being need not be absolute. A thing comes to be from privation, which is not-being in a qualified sense. This answers those who denied all becoming.",
+   "positions": [
+    "substance",
+    "many-senses",
+    "nothing"
+   ],
+   "where": "I.2-3; I.7-8; III.1; V.1",
+   "evidence": [
+    8,
+    11,
+    28,
+    31,
+    32,
+    66,
+    139
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "We know a thing when we grasp its primary causes.",
+   "note": "Inquiry starts from what is clearer to us and moves to what is clearer by nature. A learner knows potentially in one sense, an idle knower in another. Coming to understand is the intellect settling into rest, not a motion.",
+   "positions": [
+    "causes",
+    "use"
+   ],
+   "where": "I.1; II.3; VII.3; VIII.4",
+   "evidence": [
+    1,
+    3,
+    45,
+    202,
+    203,
+    229
+   ]
+  },
+  {
+   "idea": "astronomy",
+   "weight": 2,
+   "stance": "Only circular motion can be single, continuous and eternal.",
+   "note": "Motion on a straight line must stop before turning back. A rotating sphere has no such break and keeps the same place. Its regular motion best measures time. The first mover is placed at the circumference, where motion is quickest.",
+   "positions": [
+    "spheres"
+   ],
+   "where": "IV.14; VIII.8-10",
+   "evidence": [
+    134,
+    250,
+    256,
+    257,
+    260,
+    261,
+    268
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 2,
+   "stance": "The same thing can be one and also many.",
+   "note": "Against those who make all being one, a thing may have several attributes, or be one potentially and many actually. Continuous things are one because their touching limits become one. A motion is strictly one when its subject, kind and time are one.",
+   "positions": [
+    "whole"
+   ],
+   "where": "I.2; III.6; V.3-4",
+   "evidence": [
+    9,
+    10,
+    87,
+    147,
+    149
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "weight": 2,
+   "stance": "Mathematicians separate figures from motion in thought, without error.",
+   "note": "The mathematician studies the surfaces and lines of physical bodies, but apart from motion. No falsity results. Denying an actual infinite does not harm the science, since proofs need only finite lines extended as far as one wishes.",
+   "positions": [
+    "abstraction"
+   ],
+   "where": "II.2; III.7",
+   "evidence": [
+    41,
+    90
+   ]
+  },
+  {
+   "idea": "same-other",
+   "weight": 1,
+   "stance": "Things can be the same in subject yet differ in definition.",
+   "note": "Teaching and learning share one motion but are not the same in definition. The now is one in its subject and different in succession. A shared name can hide differences, so a pen, a wine and a note cannot be compared in sharpness.",
+   "positions": [
+    "identity",
+    "analogy"
+   ],
+   "where": "III.3; IV.11; VII.4",
+   "evidence": [
+    71,
+    122,
+    207,
+    209
+   ]
+  }
+ ]
+}

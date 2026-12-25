@@ -1,0 +1,434 @@
+{
+ "entries": [
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    124,
+    201,
+    208,
+    210,
+    211,
+    212,
+    216,
+    239
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1211,
+    1214,
+    1215,
+    1217,
+    1233,
+    1235
+   ]
+  },
+  {
+   "idea": "evolution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    144,
+    146,
+    147,
+    862,
+    863
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    92,
+    93,
+    335,
+    344,
+    346,
+    404,
+    581,
+    584
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    7,
+    9,
+    19,
+    21,
+    72,
+    73,
+    75,
+    77,
+    303,
+    325
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    84,
+    530,
+    537,
+    541,
+    542,
+    543,
+    546,
+    547
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    89,
+    690,
+    691,
+    693,
+    700,
+    701,
+    737,
+    739,
+    740,
+    750
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    85,
+    89,
+    334,
+    689,
+    774,
+    850,
+    865
+   ]
+  },
+  {
+   "idea": "metaphysics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    856,
+    958,
+    959,
+    1163,
+    1166,
+    1175,
+    1178
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    298,
+    301,
+    303,
+    305,
+    307,
+    316,
+    317
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    149,
+    156,
+    162,
+    164,
+    165,
+    167,
+    170,
+    181,
+    864
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    266,
+    278,
+    279,
+    280,
+    281,
+    283,
+    287,
+    623
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    874,
+    875,
+    881,
+    1053,
+    1225,
+    1242,
+    1243
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    220,
+    222,
+    234,
+    244,
+    251,
+    272,
+    274,
+    310,
+    560
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    523,
+    524,
+    525,
+    527,
+    528,
+    530,
+    549
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "habit",
+   "weight": 3,
+   "stance": "Repeated acts give the soul a second nature.",
+   "note": "An act done once leaves a passing quality. Repetition turns it into a state, then a rooted faculty. Crafts, speech, virtue and faith are all formed this way. A soul already colored by one skill rarely masters a second equally well.",
+   "positions": [
+    "second-nature",
+    "practice",
+    "virtue"
+   ],
+   "where": "Muqaddimah ch. 2 (character); ch. 5 (crafts); ch. 6 (kalam, teaching, language)",
+   "evidence": [
+    212,
+    744,
+    769,
+    771,
+    781,
+    962,
+    965,
+    1217,
+    1270,
+    1300
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 3,
+   "stance": "Language is a skill gained by practice, like a craft.",
+   "note": "Arabs seemed to speak correctly by instinct, but they had learned by hearing. Contact with foreigners corrupted their speech, so grammar arose to protect understanding of scripture. Knowing its rules is not speaking well. Memorizing and imitating old models forms the skill.",
+   "positions": [
+    "signs",
+    "use"
+   ],
+   "where": "Muqaddimah ch. 6 (sections on grammar, the Arabic language, taste and poetry)",
+   "evidence": [
+    1254,
+    1269,
+    1271,
+    1276,
+    1280,
+    1282,
+    1285,
+    1287,
+    1305,
+    1314
+   ]
+  },
+  {
+   "idea": "cause",
+   "weight": 3,
+   "stance": "Events have ordered causes, and all causes end in God.",
+   "note": "Social events are explained by causes, as the Barmakids fell because they seized the caliph's authority. Victory often turns on hidden causes. Yet how a cause produces its effect is known only through customary experience, and every chain leads back to God, the sole agent.",
+   "positions": [
+    "historical",
+    "first-cause",
+    "habit"
+   ],
+   "where": "Muqaddimah, Introduction; ch. 3 (on war); ch. 6 (on kalam; refutation of astrology)",
+   "evidence": [
+    17,
+    31,
+    516,
+    518,
+    846,
+    948,
+    953,
+    960,
+    1183
+   ]
+  },
+  {
+   "idea": "progress",
+   "weight": 3,
+   "stance": "Settled civilization is the peak where decline begins.",
+   "note": "Peoples move from bare necessity in the countryside to comfort and luxury in cities. Crafts and sciences grow with this movement. Luxury then multiplies wants, raises expenses and corrupts character. City life is the limit of advance, and decay follows as in a living body.",
+   "positions": [
+    "corrupts",
+    "decline",
+    "knowledge"
+   ],
+   "where": "Muqaddimah ch. 2; ch. 4 (on sedentary culture as the goal of civilization)",
+   "evidence": [
+    204,
+    209,
+    714,
+    715,
+    716,
+    722,
+    874
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 2,
+   "stance": "Crafts are learned skills that grow with city life.",
+   "note": "A craft is an acquired capacity for work guided by thought, best learned by watching a master. Demand, wealth and the ruling dynasty's purchases bring crafts to perfection. Building, weaving, midwifery, writing and song are surveyed. Song appears last and disappears first.",
+   "positions": [
+    "techne",
+    "useful-fine"
+   ],
+   "where": "Muqaddimah ch. 5",
+   "evidence": [
+    771,
+    772,
+    775,
+    778,
+    789,
+    799,
+    817,
+    834,
+    838
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "Revealed law serves human welfare here and hereafter.",
+   "note": "Rational codes serve only this world, while revealed law also serves the next. Its rulings have purposes, including preserving religion, intellect, life, offspring and property. Jurists draw them from Quran, Sunna, consensus and analogy. Without a strong party to enforce it, law has no effect.",
+   "positions": [
+    "divine"
+   ],
+   "where": "Muqaddimah ch. 3 (caliphate, injustice); ch. 6 (jurisprudence and its principles)",
+   "evidence": [
+    344,
+    354,
+    364,
+    544,
+    581,
+    721,
+    921,
+    936,
+    937
+   ]
+  },
+  {
+   "idea": "race",
+   "weight": 2,
+   "stance": "Climate, not Ham's curse, explains skin color.",
+   "note": "The tale that Noah's curse blackened Ham's descendants is rejected, since heat causes dark skin and traits change with place over generations. Yet peoples of the extreme climates, Black Africans and Slavs among them, are described as close to beasts, partly on hearsay.",
+   "positions": [
+    "dehumanize"
+   ],
+   "where": "Muqaddimah ch. 1, second and third prefatory discussions; ch. 2",
+   "evidence": [
+    107,
+    112,
+    113,
+    116,
+    118,
+    119,
+    121,
+    261
+   ]
+  },
+  {
+   "idea": "theology",
+   "weight": 2,
+   "stance": "Theology defends revealed dogma and does not discover it.",
+   "note": "Kalam takes the articles of faith from revelation and uses rational proofs against innovators. Al-Ashari held a middle path between likening God to creatures and denying his attributes. Later theologians wrongly merged it with philosophy. With heretics gone, students no longer need it.",
+   "positions": [
+    "sacred",
+    "harmonized"
+   ],
+   "where": "Muqaddimah ch. 6 (on kalam; on ambiguous verses; on metaphysics)",
+   "evidence": [
+    947,
+    969,
+    972,
+    977,
+    979,
+    980,
+    1096,
+    1098,
+    1100
+   ]
+  }
+ ]
+}

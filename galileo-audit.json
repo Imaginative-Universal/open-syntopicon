@@ -1,0 +1,263 @@
+{
+ "entries": [
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    142,
+    143
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    154,
+    155
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    136,
+    138,
+    149,
+    152,
+    154
+   ]
+  },
+  {
+   "idea": "infinity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    34,
+    36
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    134,
+    150,
+    151,
+    182,
+    201
+   ]
+  },
+  {
+   "idea": "matter",
+   "verdict": "partly",
+   "problem": "Resistance to fracture does grow with size, only not in proportion to it, and the account of cohesion by minute voids is offered as a tentative conjecture.",
+   "stance": "Minute voids between particles may hold solids together.",
+   "note": "Salviati conjectures that countless minute vacua between the smallest particles make solids cohere. He calls this a passing thought, not an absolute fact. Fire particles may melt metals by filling these voids. Fluids seem to be matter resolved into indivisible atoms.",
+   "evidence": [
+    16,
+    17,
+    18,
+    38,
+    115
+   ]
+  },
+  {
+   "idea": "mechanics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    70,
+    151,
+    180,
+    182,
+    190
+   ]
+  },
+  {
+   "idea": "physics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    130,
+    131,
+    132,
+    179
+   ]
+  },
+  {
+   "idea": "quantity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    84,
+    108,
+    114,
+    115
+   ]
+  },
+  {
+   "idea": "space",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    57,
+    60,
+    63,
+    68,
+    72
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "science",
+   "weight": 3,
+   "stance": "Well-chosen experiments establish principles; demonstration builds the science on them.",
+   "note": "Salviati doubts that Aristotle ever tested his claim about falling stones. He says principles confirmed by well-chosen experiments become the foundation of the whole structure. Theorems are proved for motion without resistance, then applied within limits that experience teaches.",
+   "positions": [
+    "demonstrative",
+    "experimental",
+    "mathematical"
+   ],
+   "where": "First Day; Third Day, on accelerated motion; Fourth Day, after Theorem I",
+   "evidence": [
+    7,
+    55,
+    153,
+    178,
+    185
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 3,
+   "stance": "Nature works by simple means and within necessary limits.",
+   "note": "The Author takes nature's use of the simplest means as his guide to the law of fall. Salviati argues that neither art nor nature can enlarge structures without limit. Hollow bird bones and reeds show how nature gains strength without weight.",
+   "positions": [
+    "order"
+   ],
+   "where": "First Day, opening; Second Day; Third Day, on naturally accelerated motion",
+   "evidence": [
+    4,
+    113,
+    129,
+    136
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "weight": 2,
+   "stance": "Demonstration can refute what seems probable, even without further experiment.",
+   "note": "Salviati joins a heavy stone to a light one in thought and refutes the claim that heavier bodies fall faster. He also shows that speed proportional to distance fallen, a view that won everyone's assent, is impossible.",
+   "positions": [
+    "demonstration"
+   ],
+   "where": "First Day, on falling bodies; Third Day, on accelerated motion",
+   "evidence": [
+    8,
+    57,
+    122,
+    144
+   ]
+  },
+  {
+   "idea": "definition",
+   "weight": 2,
+   "stance": "Definitions are free, but physical ones must fit nature.",
+   "note": "Salviati says mathematical definitions merely impose names. The Author grants that anyone may invent a motion and study its properties. He seeks instead a definition matching the acceleration found in nature. Sagredo doubts whether the proposed one does.",
+   "positions": [
+    "nominal",
+    "axiomatic"
+   ],
+   "where": "First Day; Third Day, on uniform and naturally accelerated motion",
+   "evidence": [
+    25,
+    133,
+    135,
+    138
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "Knowing one fact through its causes opens up others.",
+   "note": "Gunners' reports say a shot carries farthest at forty-five degrees. Salviati says that knowing the cause also reveals facts perhaps never observed, such as equal ranges at angles equally above and below it. Sagredo prefers first-hand knowledge to another's word.",
+   "positions": [
+    "causes",
+    "limits"
+   ],
+   "where": "Fourth Day, after Proposition VII; Second Day; First Day, on vacua and indivisibles",
+   "evidence": [
+    41,
+    124,
+    200,
+    202,
+    203
+   ]
+  },
+  {
+   "idea": "beauty",
+   "weight": 2,
+   "stance": "Consonance pleases because its pulses strike the ear in order.",
+   "note": "Sagredo rejects string length as a sufficient ground for musical ratios. Salviati traces intervals to ratios of vibration frequency. Tones agree when their pulses reach the ear in commensurable numbers. Irregular pulses pain the ear, and pendulums can make such patterns visible.",
+   "positions": [
+    "form"
+   ],
+   "where": "First Day, closing discussion of strings and musical intervals",
+   "evidence": [
+    94,
+    99,
+    100,
+    102
+   ]
+  },
+  {
+   "idea": "logic",
+   "weight": 1,
+   "stance": "Logic tests arguments, but geometry teaches how to discover them.",
+   "note": "After the demonstrations on beams, Sagredo praises geometry as the most powerful instrument for training the mind. He and Simplicio agree that logic tests arguments already found. It does not teach their discovery, as geometry does.",
+   "positions": [
+    "new-method"
+   ],
+   "where": "Second Day, after the propositions on beams",
+   "evidence": [
+    119,
+    120
+   ]
+  }
+ ]
+}

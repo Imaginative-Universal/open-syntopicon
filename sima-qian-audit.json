@@ -1,0 +1,260 @@
+{
+ "entries": [
+  {
+   "idea": "custom",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "fate",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "god",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "government",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "history",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    65,
+    66,
+    68,
+    237
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "revolution",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "suffering",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    156
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "way",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "wealth",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  }
+ ],
+ "missing": [
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "A ruler's virtue draws people without force.",
+   "note": "Farmers near Shun yield field boundaries to one another before he holds power. Quarrelling foreigners see King Wen's deferential people and are shamed into yielding. Gao Yao lists nine virtues, each balanced by a counterweight, and says rank should follow them.",
+   "positions": [
+    "potency",
+    "mean"
+   ],
+   "where": "ch. 1; ch. 2; ch. 4",
+   "evidence": [
+    38,
+    94,
+    95,
+    140,
+    153
+   ]
+  },
+  {
+   "idea": "ritual",
+   "weight": 3,
+   "stance": "Correct rites and music keep the realm in order.",
+   "note": "Shun sacrifices to mountains and rivers in fixed order and makes the rites uniform. Tang's first campaign punishes a lord who neglected sacrifices. Guan Zhong refuses honors above his rank. The end of Zhou is marked by the end of its sacrifices.",
+   "positions": [
+    "order",
+    "sacrifice"
+   ],
+   "where": "ch. 1; ch. 3; ch. 4",
+   "evidence": [
+    25,
+    26,
+    115,
+    180,
+    216,
+    236
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 3,
+   "stance": "Whoever orders his own family can order the empire.",
+   "note": "Shun's father, stepmother and brother try to kill him. He escapes, keeps serving his parents and loves his brother. The chiefs recommend him to Yao for this filial piety. As emperor he still visits his father with a son's respect.",
+   "positions": [
+    "filial",
+    "inheritance"
+   ],
+   "where": "ch. 1; ch. 2; ch. 4",
+   "evidence": [
+    14,
+    21,
+    35,
+    40,
+    61,
+    74,
+    159
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "A minister must remonstrate and stay loyal, even unto death.",
+   "note": "Bi Gan contends with the tyrant Zhou and is killed. The Duke of Shao gives up his own son to save the heir of a king who ignored him. The Duke of Zhou returns power to young King Cheng and resumes a subject's place.",
+   "positions": [
+    "station"
+   ],
+   "where": "ch. 3; ch. 4",
+   "evidence": [
+    144,
+    179,
+    204,
+    219
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "weight": 3,
+   "stance": "Terror silences the people and then destroys the ruler.",
+   "note": "The last Shang king makes a pool of wine and a forest of meat, and answers revolt with torture. King Li of Zhou silences critics with informers and executions. The Duke of Shao compares this to damming water. A revolt drives the king out.",
+   "positions": [
+    "fear",
+    "soul",
+    "hybris"
+   ],
+   "where": "ch. 2; ch. 3; ch. 4",
+   "evidence": [
+    112,
+    137,
+    138,
+    139,
+    200,
+    201,
+    203
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Penalties bring calm only when applied with care.",
+   "note": "Shun's code pardons inadvertent faults and punishes hardened crime. King Mu's code remits doubtful penalties or commutes them to graded fines. Under Kings Cheng and Kang, punishments go unused for over forty years. Conquerors claim to carry out Heaven's own punishment.",
+   "positions": [
+    "deterrence",
+    "divine"
+   ],
+   "where": "ch. 1; ch. 2; ch. 4",
+   "evidence": [
+    28,
+    29,
+    49,
+    108,
+    164,
+    182,
+    192
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Know the right moment, and know when to stop.",
+   "note": "King Wu turns back although eight hundred lords urge attack, because Heaven's moment has not come. Later, weak Zhou survives among strong states through envoys' stratagems. The general Bai Qi is warned by a parable of an archer who should stop while successful.",
+   "positions": [
+    "timing",
+    "cunning",
+    "statecraft"
+   ],
+   "where": "ch. 3; ch. 4",
+   "evidence": [
+    143,
+    161,
+    227,
+    231,
+    233
+   ]
+  },
+  {
+   "idea": "sign",
+   "weight": 2,
+   "stance": "Portents warn rulers, but virtue can overcome them.",
+   "note": "Monstrous mulberry trees appear at the Shang court. The minister Yi Zhi blames faulty government, the king reforms, and the trees wither. Under Zhou, Boyang Fu reads an earthquake and drying rivers as omens of the dynasty's ruin.",
+   "positions": [
+    "omens"
+   ],
+   "where": "ch. 1; ch. 3; ch. 4",
+   "evidence": [
+    60,
+    128,
+    160,
+    207,
+    208,
+    222
+   ]
+  }
+ ]
+}

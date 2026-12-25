@@ -1,0 +1,4086 @@
+{
+ "parts": 19,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "notes": [
+  {
+   "idea": "knowledge",
+   "where": "Book A, ch. 1, ¶1",
+   "quote": "ALL men by nature desire to know. An indication of this 980 is the delight we take in our senses",
+   "stance": "Aristotle holds that the desire to know is natural to all humans, shown by our love of the senses, especially sight, apart from their use.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book A, ch. 1, ¶3",
+   "quote": "The animals other than man live by appearances and 25 memories, and have but little of connected experience; but the human race lives also by art and reasonings.",
+   "stance": "Aristotle distinguishes humans from other animals, which have sensation and some memory, by the human possession of art and reasoning.",
+   "position": "difference",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book A, ch. 1, ¶3",
+   "quote": "when from many notions gained by experience one universal judgement about a class of objects is produced.",
+   "stance": "Aristotle holds that art arises when many observations from experience yield one universal judgement about a class of cases.",
+   "position": "to-universal",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book A, ch. 1, ¶12",
+   "quote": "With a view to action experience seems in no respect inferior to art, and we even see men of experience succeeding more",
+   "stance": "Aristotle holds that in practice experience of individuals can serve better than theory without it, since action always concerns particular cases.",
+   "position": "practical",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book A, ch. 1, ¶13",
+   "quote": "and this because the former know the cause, but the latter do not. For men of experience",
+   "stance": "Aristotle holds that those with art are wiser than those with mere experience because they know why a thing is so, not only that it is.",
+   "position": "causes",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book A, ch. 1, ¶25",
+   "quote": "these give the most authoritative knowledge of particulars. But they do not tell us the ‘why’ of anything",
+   "stance": "Aristotle holds that the senses know particulars best but are not wisdom, because they cannot give causes.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book A, ch. 1, ¶26",
+   "quote": "the inventors of the latter were naturally always regarded as wiser than the inventors of the former, because their branches of knowledge did not aim at utility.",
+   "stance": "Aristotle ranks arts and sciences not aimed at utility above those serving necessities, noting that they arose where people first had leisure.",
+   "position": "useful-fine",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book A, ch. 1, ¶27",
+   "quote": "all men suppose what is called Wisdom to deal with the first causes and the principles of things.",
+   "stance": "Aristotle argues from common opinion that wisdom is theoretical knowledge of first causes and principles.",
+   "position": "highest",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book A, ch. 2, ¶39",
+   "quote": "the first principles and the causes are most knowable; for by reason of these, and from these, all other things are known",
+   "stance": "Aristotle holds that first principles and causes are the most knowable things, since everything else is known through them and not the reverse.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book A, ch. 2, ¶39",
+   "quote": "this end is the good in each class, and in general the supreme good in the whole of nature.",
+   "stance": "Aristotle holds that the most authoritative science knows the end of each thing, which is its good, and ultimately the supreme good of all nature.",
+   "position": "end",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book A, ch. 2, ¶44",
+   "quote": "it is owing to their wonder that men both now begin and at first began to philosophize",
+   "stance": "Aristotle holds that philosophy begins in wonder and seeks knowledge to escape ignorance, not for any practical use.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book A, ch. 2, ¶44",
+   "quote": "as the man is free, we say, who exists 25 for himself and not for another, so we pursue this as the only free science",
+   "stance": "Aristotle likens first philosophy to a free man: it alone among sciences exists for its own sake and serves nothing else.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book A, ch. 2, ¶48",
+   "quote": "(1) God is thought to be among the causes of all things and to be a first principle",
+   "stance": "Aristotle holds the science of first causes most divine and honourable, since it treats of God and is such as God above all would have.",
+   "position": "theology",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book A, ch. 3, ¶55",
+   "quote": "causes are spoken of in four senses. In one of these we mean the substance, i.e. the essence",
+   "stance": "Aristotle holds that there are four causes (essence, matter, source of change and purpose) and tests this scheme against earlier philosophers.",
+   "position": "four-causes",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book A, ch. 3, ¶59",
+   "quote": "they think nothing is either generated or destroyed, since this sort of entity is always conserved",
+   "stance": "Aristotle reports that most early philosophers took matter as the only principle, persisting through all changes and never generated or destroyed.",
+   "position": "conserved",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book A, ch. 3, ¶77",
+   "quote": "For at least the substratum itself does not make itself change ; e.g. neither the wood nor the bronze causes the change",
+   "stance": "Aristotle argues that matter cannot explain its own change, so a second cause, the source of movement, must be sought.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book A, ch. 3, ¶81",
+   "quote": "reason was present—as in animals, so throughout nature—as the cause of the world and of all its order",
+   "stance": "Aristotle praises Anaxagoras as a sober man among random talkers for making reason the cause of the world's order, rather than matter or luck.",
+   "position": "cosmic",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book A, ch. 4, ¶99",
+   "quote": "we should find that friendship is the cause of good things, and strife of bad.",
+   "stance": "Aristotle reads Empedocles as making friendship and strife cosmic causes of good and evil in nature.",
+   "position": "cosmic",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book A, ch. 4, ¶107",
+   "quote": "Leucippus and his associate Democritus say that the full and the empty are the 5 elements",
+   "stance": "Aristotle reports the atomists' view that the full and the void are material causes, differing in shape, order and position, while neglecting the source of motion.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book A, ch. 5, ¶129",
+   "quote": "they supposed the elements of numbers to be the elements of all things, and the whole heaven to be a musical scale",
+   "stance": "Aristotle reports that the Pythagoreans, steeped in mathematics, took numbers to be the principles of all things and of the heavens.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book A, ch. 5, ¶129",
+   "quote": "if there was a gap anywhere, they readily made additions so as to make their whole theory coherent.",
+   "stance": "Aristotle faults the Pythagoreans for adding unseen things, such as a counter-earth, to make the heavens fit their number theory.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book A, ch. 5, ¶134",
+   "quote": "From both these schools, then, we can learn this much, that the contraries are the principles of things",
+   "stance": "Aristotle draws from the Pythagoreans and Alcmaeon the doctrine that contraries are the principles of things.",
+   "position": "contraries",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book A, ch. 5, ¶146",
+   "quote": "claiming that, besides the existent, nothing non-existent exists, he thinks 30 that the existent is of necessity one",
+   "stance": "Aristotle reports Parmenides' argument that being is necessarily one, though observed facts forced him to posit hot and cold as two principles.",
+   "position": "monism",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book A, ch. 6, ¶160",
+   "quote": "the Heraclitean doctrines (that all sensible things are ever in a state of flux and there is no knowledge about them)",
+   "stance": "Aristotle reports that Plato retained the Heraclitean view that sensible things are always in flux and cannot be objects of knowledge.",
+   "position": "flux",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book A, ch. 6, ¶160",
+   "quote": "seeking the universal in these ethical matters, and fixed thought for the first time on definitions",
+   "stance": "Aristotle credits Socrates with first seeking universal definitions, in ethics, which Plato then referred to non-sensible entities.",
+   "position": "socratic",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book A, ch. 6, ¶160",
+   "quote": "Things of this other H sort, then, he called Ideas, and sensible things, he said, were apart from these",
+   "stance": "Aristotle reports Plato's theory of Forms existing apart from sensible things, which exist by participation, a relation Plato left unexplained.",
+   "position": "separate",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book I (A), ch. 6 [165]",
+   "quote": "the latter is impregnated by one copulation, but the male impregnates many females ; yet these are analogues",
+   "stance": "Aristotle likens form to the male and matter to the female, using generation to argue against the Platonists' account of matter.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book I (A), ch. 7 [177]",
+   "quote": "no one has mentioned any principle except those which have been distinguished in our work on nature",
+   "stance": "Aristotle holds that his predecessors all glimpsed, though vaguely, some of his four causes and found no others, which confirms his account.",
+   "position": "four-causes",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book I (A), ch. 7 [185]",
+   "quote": "in a sense they both say and do not say the good is a cause;",
+   "stance": "Aristotle faults earlier thinkers for treating the good only incidentally as a cause, not as the end for whose sake things exist or come to be.",
+   "position": "final",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book I (A), ch. 8 [191]",
+   "quote": "For they posit the elements of bodies only, not of incorporeal things",
+   "stance": "Aristotle argues that those who make one bodily matter the principle of everything go wrong, since there are incorporeal things and they neglect both movement and essence.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book I (A), ch. 8 [195]",
+   "quote": "if that which is later in generation is prior in nature, and that which is concocted and compounded is later in generation",
+   "stance": "Aristotle weighs which simple body is most elementary, arguing that priority by generation and priority by nature give opposite rankings.",
+   "position": "four",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book I (A), ch. 8 [205]",
+   "quote": "those who extend their vision to all things that exist, and of existing things suppose some to be perceptible and others not perceptible",
+   "stance": "Aristotle holds that an inquiry into all being must take in imperceptible as well as perceptible things, beyond the physicists' concern with generation and movement.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book I (A), ch. 8 [217]",
+   "quote": "They do not tell us at all, however, how there can be movement",
+   "stance": "Aristotle objects that Pythagorean number principles cannot explain movement, generation or weight, and so fail to account for perceptible nature.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book I (A), ch. 9 [226]",
+   "quote": "as if a man who wanted to count things thought he could not do it while they were few",
+   "stance": "Aristotle objects that positing separate Ideas merely doubles the things to be explained.",
+   "position": "immanent",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book I (A), ch. 9 [229]",
+   "quote": "according to the argument that there is one attribute common to many things there will be Forms even of negations",
+   "stance": "Aristotle argues that the proofs of Forms from common attributes and the sciences prove too much or fail to follow.",
+   "position": "in-things",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book I (A), ch. 9 [247]",
+   "quote": "For they cause neither movement nor any change in them.",
+   "stance": "Aristotle holds that separate Forms contribute nothing to the change, knowledge or being of sensible things, since they are not in them.",
+   "position": "immanent",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I (A), ch. 9 [248]",
+   "quote": "patterns and the other things share them is to use empty words and poetical metaphors.",
+   "stance": "Aristotle dismisses the Platonic talk of patterns and participation as metaphor that explains nothing.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book I (A), ch. 9 [250]",
+   "quote": "still the things that share in them do not come into being, unless there is some efficient cause",
+   "stance": "Aristotle argues against the Phaedo that Forms cannot cause becoming without an efficient cause, which alone suffices for artefacts.",
+   "position": "four-causes",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book I (A), ch. 9 [282]",
+   "quote": "mathematics has come to be the whole of philosophy for modern thinkers",
+   "stance": "Aristotle complains that contemporary Platonists have let mathematics absorb philosophy, losing the final and moving causes and the study of nature.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book I (A), ch. 9 [285]",
+   "quote": "without distinguishing the many senses in which things are said to exist, we cannot succeed",
+   "stance": "Aristotle holds that there can be no single set of elements of all beings, because things are said to be in many senses.",
+   "position": "many-senses",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I (A), ch. 9 [289]",
+   "quote": "Yet all learn- 30 ing is by means of premises which are (either all or some of them) known before",
+   "stance": "Aristotle argues that all learning, by demonstration, definition or induction, starts from prior knowledge, so a learnable science of all things' elements is problematic.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Book I (A), ch. 9 [290]",
+   "quote": "is wonderful that we are unaware of our possession of the greatest of sciences.",
+   "stance": "Aristotle doubts that the highest science could be innate, since we would then possess it without knowing.",
+   "position": "innate",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book I (A), ch. 10 [300]",
+   "quote": "For the earliest philosophy is, on all subjects, like one who lisps",
+   "stance": "Aristotle judges early philosophy childlike, seeking the true causes but stating them only vaguely.",
+   "position": "knowledge",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book II (α), ch. 1 [305]",
+   "quote": "every one says something true about the nature of things, and while individually they contribute little or nothing",
+   "stance": "Aristotle holds that truth is hard for one person to grasp whole, yet the combined contributions of many amass a considerable amount.",
+   "position": "sought",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book II (α), ch. 1 [306]",
+   "quote": "the cause of the present difficulty is not in the facts but in us.",
+   "stance": "Aristotle says our reason is dazzled by what is by nature most evident, as bats' eyes are by daylight.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book II (α), ch. 1 [307]",
+   "quote": "It is just that we should be grateful, not only to those whose opinions we may share",
+   "stance": "Aristotle holds that even superficial predecessors deserve thanks, since inquiry advances by building on earlier thinkers.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book II (α), ch. 1 [308]",
+   "quote": "For the end of theoretical knowledge is truth",
+   "stance": "Aristotle calls philosophy knowledge of the truth, theoretical knowledge aiming at truth and practical knowledge at action.",
+   "position": "science",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book II (α), ch. 1 [312]",
+   "quote": "that which causes derivative truths to be true is most true.",
+   "stance": "Aristotle holds that the principles of eternal things are most true, since as each thing stands in being, so it stands in truth.",
+   "position": "unchanging",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II (α), ch. 2 [315]",
+   "quote": "there is a first principle, and the causes of things are neither an infinite series nor infinitely various in kind.",
+   "stance": "Aristotle argues that no kind of cause can regress without end, for without a first cause there is no cause at all.",
+   "position": "first-cause",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II (α), ch. 2 [318]",
+   "quote": "as the man comes from the boy, by the boy’s changing, or (b) as air comes from water.",
+   "stance": "Aristotle distinguishes coming-to-be as the completion of something developing from coming-to-be through the destruction of something else.",
+   "position": "potency-act",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II (a), ch. 2, [329]",
+   "quote": "the final cause is an end, and that sort of end which is not for the sake of something else",
+   "stance": "Aristotle argues that final causes cannot regress to infinity, because an endless series would abolish any end for whose sake things are done.",
+   "position": "final",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book II (a), ch. 2, [329]",
+   "quote": "those who maintain the infinite series destroy the Good without knowing it. Yet no one would try to do anything",
+   "stance": "Aristotle holds that the good is a limiting end, without which there would be neither action nor reason in the world.",
+   "position": "end",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II (a), ch. 2, [335]-[343]",
+   "quote": "we know, only when we have ascertained all the causes, but that which is infinite by addition cannot be gone through",
+   "stance": "Aristotle holds that knowing means grasping all the causes, so infinitely many causes or kinds of cause would make knowledge impossible.",
+   "position": "causes",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book II (a), ch. 2, [334]",
+   "quote": "Again, nothing infinite can exist; and if it could, at least being infinite is not infinite.",
+   "stance": "Aristotle denies that anything actually infinite can exist, and adds that the notion of infinity is not itself infinite.",
+   "position": "potential",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book II (a), ch. 3, [345]",
+   "quote": "The effect which lectures produce on a hearer depends on his habits; for we demand the language we are accus-",
+   "stance": "Aristotle observes that habit governs what hearers find intelligible, and even in law can outweigh knowledge.",
+   "position": "second-nature",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II (a), ch. 3, [345]",
+   "quote": "one must be already trained to know how to take each sort of argument, since it is absurd to seek at the same time knowledge",
+   "stance": "Aristotle holds that a student must first be trained in what kind of proof each subject admits before pursuing the subject itself.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book II (a), ch. 3, [346]",
+   "quote": "The minute accuracy of mathematics is not to be demanded in all cases, but only in the case of things which have no matter.",
+   "stance": "Aristotle limits mathematical exactness to immaterial objects and denies that it is the method of natural science.",
+   "position": "abstraction",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Book III (B), ch. 1, [351]",
+   "quote": "it is not possible to untie a knot which one does not know. But the difficulty of our thinking points to a ‘knot’ in the object",
+   "stance": "Aristotle holds that inquiry must begin by stating the difficulties and hearing the opposing arguments, as a judge hears the parties to a case.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book III (B), ch. 2, [370]-[376]",
+   "quote": "in mathematics nothing is proved by means of this kind of cause, nor is there any demonstration of this kind",
+   "stance": "Aristotle raises the difficulty that unchangeable things such as mathematical objects admit no final cause or good, so one science may not cover all causes.",
+   "position": "final",
+   "weight": 1,
+   "part": 3,
+   "found": false
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book III (B), ch. 2, [377]",
+   "quote": "For inasmuch as it is most architectonic and authoritative and the other sciences, like slave-women, may not even contradict it",
+   "stance": "Aristotle argues that the name Wisdom can be claimed both by the science of the end and good and by the science of first causes and substance.",
+   "position": "highest",
+   "weight": 2,
+   "part": 3,
+   "found": false
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book III (B), ch. 2, [377]-[388]",
+   "quote": "he knows most fully who knows what a thing is, not he who knows its quantity or quality",
+   "stance": "Aristotle holds that the fullest knowledge of anything is knowledge of what it is, rather than of its quantity, quality or powers.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book III (B), ch. 2, [389]",
+   "quote": "the common beliefs, on which all men base their proofs, e. g. that everything must be either affirmed or denied",
+   "stance": "Aristotle asks whether the axioms all reasoning rests on, such as excluded middle and non-contradiction, belong to the science of substance.",
+   "position": "axioms",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book III (B), ch. 2, [389]",
+   "quote": "it is impossible that there should be demonstration about all things) ; for the demonstration must start from certain premises",
+   "stance": "Aristotle holds that not everything can be demonstrated, since every proof starts from premises about an underlying subject to prove its attributes.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book III (B), ch. 2, [401]-[402]",
+   "quote": "nor are the Platonists making the Forms anything other than eternal sensible things.",
+   "stance": "Aristotle objects that the Platonic Forms merely duplicate sensible things as eternal copies, much as anthropomorphic gods are only eternal men.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book III (B), ch. 2, [409]",
+   "quote": "neither are perceptible lines such lines as the geometer speaks of (for no perceptible thing is straight or curved",
+   "stance": "Aristotle states the difficulty that geometry and astronomy cannot be about perceptible magnitudes, which never match their definitions, citing Protagoras against the geometers.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book III (B), ch. 3, [412]-[419]",
+   "quote": "whether it is the genera that should be taken as elements and principles, or rather the primary constituents of a thing",
+   "stance": "Aristotle weighs whether the principles of things are their physical constituents, like letters in speech, or the genera used to define them.",
+   "position": "principles",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book III (B), ch. 3, [419]",
+   "quote": "it is not possible that either unity or being should be a genus of things; for the differentiae of any genus",
+   "stance": "Aristotle argues that being and unity cannot be genera, because every differentia must itself be and be one.",
+   "position": "many-senses",
+   "weight": 2,
+   "part": 3,
+   "found": false
+  },
+  {
+   "idea": "universal",
+   "where": "Book III (B), ch. 4, [432]-[433]",
+   "quote": "For all things that we know, we know in so far as they have some unity and identity",
+   "stance": "Aristotle poses the hardest difficulty: knowledge requires something universal beyond countless individuals, yet separately existing genera seem impossible.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book III (B), ch. 4, [434]-[439]",
+   "quote": "if there is nothing eternal, neither can there be a process of coming to be",
+   "stance": "Aristotle argues that generation requires something ungenerated and a limit to the series, since nothing comes to be from what is not.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book III (B), ch. 4, [444]-[452]",
+   "quote": "If they are one zz kind only, nothing will be numerically one, not even unity-itself and being-itself.",
+   "stance": "Aristotle poses a dilemma: principles one only in kind give no numerical unity, while numerically one principles would leave nothing besides the elements.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Book III (B), ch. 4, [453]-[455]",
+   "quote": "into the subtleties of the mythologists it is not worth our while to inquire seriously",
+   "stance": "Aristotle dismisses Hesiod and the theologians, whose myths of nectar and ambrosia explain nothing, in favour of those who argue by proof.",
+   "position": "poets",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book III (B), ch. 4, [456]-[459]",
+   "quote": "on his theory it follows that strife is as much the cause of existence as of destruction.",
+   "stance": "Aristotle argues that Empedocles' strife produces things as well as destroying them, while friendship destroys them by gathering all into the One.",
+   "position": "strife",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book III (B), ch. 4, [459]",
+   "quote": "This implies that change was necessary,; but he shows no cause of the necessity.",
+   "stance": "Aristotle faults Empedocles for asserting that cosmic change happens by necessity without giving any cause of that necessity.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book III, ch. 4, [462]",
+   "quote": "for all things that perish, perish by being resolved into the elements of which they consist",
+   "stance": "Aristotle argues that principles cannot be perishable, since perishing means dissolving into elements, which would require principles prior to the principles.",
+   "position": "principles",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book III, ch. 4, [465]",
+   "quote": "whether being and unity are the substances of things, and whether each of them, without being anything else",
+   "stance": "Aristotle poses as the hardest and most necessary inquiry whether being and unity are themselves substances, as Plato and the Pythagoreans held, or have some underlying nature.",
+   "position": "question",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book III, ch. 4, [472]",
+   "quote": "it necessarily follows, according to the argument of Parmenides, that all things that are are one and this is being.",
+   "stance": "Aristotle raises the difficulty that if there is a being-itself and a unity-itself, it is hard to see how there can be more than one thing, as Parmenides concluded.",
+   "position": "monism",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book III, ch. 5, [484]",
+   "quote": "most of the philosophers and the earlier among them thought that substance and being were identical with corporeal",
+   "stance": "Aristotle sets the older view that body is substance against the later view that numbers, points and lines are more truly substance, and finds both baffling.",
+   "position": "substance",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book III, ch. 5, [487]",
+   "quote": "for this also cannot be in process of coming into being or of ceasing to be, but yet seems to be always",
+   "stance": "Aristotle argues that the 'now', like a point or a boundary, is not a substance, since it seems always different without ever coming to be or perishing.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book III, ch. 6, [501]",
+   "quote": "but only in kind,—if then this must be so, the Forms also must therefore be held to exist.",
+   "stance": "Aristotle states the case for separate Forms, that without them no principle would be numerically one, while noting elsewhere in the chapter that positing them yields impossibilities.",
+   "position": "separate",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book III, ch. 6, [506]",
+   "quote": "if the elements exist potentially, it is possible that everything that is should not be.",
+   "stance": "Aristotle raises the difficulty that if the first elements exist only potentially, it would be possible for nothing at all to exist.",
+   "position": "contingent",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book III, ch. 6, [507]",
+   "quote": "for everything that is common indicates not a ‘ this’ but a ‘such’, but substance is a ‘this ’.",
+   "stance": "Aristotle argues that if the first principles are universals they cannot be substances, because a common predicate names a kind and not an individual thing.",
+   "position": "in-things",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book III, ch. 6, [507]",
+   "quote": "if they are not universals but of the nature of individuals, they will not be knowable; for the knowledge of anything is universal.",
+   "stance": "Aristotle poses the dilemma that individual principles would be unknowable, since all knowledge is of the universal.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book IV, ch. 1, [511]",
+   "quote": "THERE is a science which investigates being as being and the attributes which belong to this in virtue of its own nature.",
+   "stance": "Aristotle affirms a universal science of being as being, distinct from the special sciences, which seeks the first principles and highest causes.",
+   "position": "first-philosophy",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book IV, ch. 2, [515]",
+   "quote": "There are many senses in which a thing may be said to ‘be’, but they are related to one central point",
+   "stance": "Aristotle holds that being is said in many ways, all referred to one primary thing, substance, so that a single science can study them.",
+   "position": "many-senses",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book IV, ch. 2, [523]",
+   "quote": "being and unity are the same and are one thing in the sense that they are implied in one another",
+   "stance": "Aristotle holds that being and unity imply each other and are not separable, so there are as many species of being as of unity.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book IV, ch. 2, [556]",
+   "quote": "For all things are either contraries or composed of contraries, and unity and",
+   "stance": "Aristotle holds that all things are contraries or made of them, and that contraries reduce to unity and plurality, studied by the one science of being.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Book IV, ch. 2, [553]",
+   "quote": "Dialectic is merely critical where philosophy claims to know, and sophistic is what appears to be philosophy but is not.",
+   "stance": "Aristotle distinguishes philosophy from dialectic, which only tests, and from sophistry, which only seems wise, though all three range over the same subjects.",
+   "position": "probable",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book IV, ch. 3, [564]",
+   "quote": "for these truths hold good for everything that is, and not for some special genus apart from others.",
+   "stance": "Aristotle holds that the axioms apply to all being, so examining them belongs to the philosopher and not to any special science.",
+   "position": "axioms",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book IV, ch. 3, [567]",
+   "quote": "Physics also is a kind of Wisdom, but it is not the first kind",
+   "stance": "Aristotle ranks the study of nature below the universal inquiry into primary substance, since nature is only one genus of being.",
+   "position": "highest",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book IV, ch. 3, [567]",
+   "quote": "the most certain principle of all is that regarding which it is impossible to be mistaken",
+   "stance": "Aristotle holds that the surest principle, that the same attribute cannot both belong and not belong to a subject in the same respect, is non-hypothetical and underlies every demonstration.",
+   "position": "sufficient-reason",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book IV, ch. 4, [572]",
+   "quote": "For it is impossible that there should be demonstration of absolutely everything; there would be an infinite regress",
+   "stance": "Aristotle holds that not everything can be demonstrated, and that demanding proof of the first principle shows a want of education.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Book IV, ch. 4, [586]",
+   "quote": "that he shall say something which is significant both for himself and for another",
+   "stance": "Aristotle holds that a denier of non-contradiction can be refuted negatively, provided only that he says something meaningful.",
+   "position": "elenchus",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book IV, ch. 4, [573]",
+   "quote": "For such a man, as such, is seen already to be no better than a mere plant.",
+   "stance": "Aristotle holds that a person who refuses to reason about anything has fallen to the level of a plant.",
+   "position": "rational",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book IV, ch. 4, [587]",
+   "quote": "for not to have one meaning is to have no meaning, and if words have no meaning reasoning with other people",
+   "stance": "Aristotle argues that words must have determinate meanings, or else reasoning with others and even with oneself is destroyed.",
+   "position": "signs",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book IV, ch. 4, [612]",
+   "quote": "this is the distinction between substance and accident—‘ white’ is accidental to man, because though he is white, whiteness is not his essence.",
+   "stance": "Aristotle argues that denying non-contradiction abolishes essence and definition, leaving only accidents with nothing primary for them to belong to.",
+   "position": "essence",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book IV, chapter 4, par. 615",
+   "quote": "There must, then, be something which denotes substance. And it has been shown that, if this is so, contradictory statements",
+   "stance": "Aristotle argues that not every predicate can be accidental: there must be substance, and this rules out asserting contradictories together.",
+   "position": "substance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book IV, chapter 4, par. 616",
+   "quote": "if all contradictory statements are true of the same subject at the same time, evidently all things will be one.",
+   "stance": "Aristotle argues that denying non-contradiction collapses all distinct things into one indeterminate mixture, so that nothing really exists.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book IV, chapter 4, par. 631",
+   "quote": "For why does a man walk to Megara and not stay at home thinking he is walking?",
+   "stance": "Aristotle holds that people's actions show nobody really believes contradictories are equally true, since everyone judges some things better and avoids others.",
+   "position": "practical",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book IV, chapter 4, par. 643",
+   "quote": "he who has opinions is, in comparison with the man who knows, not in a healthy state as far as the truth is concerned.",
+   "stance": "Aristotle holds that opinion falls short of knowledge as sickness does of health, so those who only opine should be the more anxious for truth.",
+   "position": "vs-knowledge",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book IV, chapter 4, par. 644",
+   "quote": "there must be some truth to which the more true is nearer.",
+   "stance": "Aristotle argues that since some errors are less wrong than others, there is a standard of truth that defeats unqualified relativism.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Book IV, chapter 5, par. 649",
+   "quote": "the same method of discussion must not be used with all opponents; for some need persuasion, and others compulsion.",
+   "stance": "Aristotle holds that sincere doubters should be cured by meeting their thought, while those who argue for argument's sake must be refuted in their words.",
+   "position": "elenchus",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book IV, chapter 5, par. 650",
+   "quote": "The same thing can be potentially at the same time two contraries, but it cannot actually.",
+   "stance": "Aristotle explains coming-to-be without contradiction: a thing may hold contraries potentially but never actually at once.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book IV, chapter 5, par. 653",
+   "quote": "it is because these thinkers suppose knowledge to be sensation, and this to be a physical alteration, that they",
+   "stance": "Aristotle traces the doctrine that all appearances are true to the earlier thinkers' identification of knowledge with sensation as bodily change.",
+   "position": "senses",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book IV, chapter 5, par. 674",
+   "quote": "Cratylus, who finally did not think it right to say anything but only moved his finger",
+   "stance": "Aristotle reports that extreme Heracliteans held nothing can truly be said of a world in constant flux, and goes on to answer that change presupposes something that persists.",
+   "position": "flux",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book IV, chapter 5, par. 689",
+   "quote": "Grant that in quantity a thing is not constant; still it is in respect of its form that we know each thing.",
+   "stance": "Aristotle answers the Heracliteans that quantitative flux does not prevent knowledge, because things are known by their form.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book IV, chapter 5, par. 689",
+   "quote": "only that region of the sensible world which immediately surrounds us is always in process of destruction and generation",
+   "stance": "Aristotle holds that generation and decay belong to a tiny part of the universe, so it is wrong to judge the whole by it.",
+   "position": "ordered",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book IV, chapter 5, par. 693",
+   "quote": "in the case of colour, sight, not taste, has the authority, and in the case of flavour, taste, not sight",
+   "stance": "Aristotle holds that each sense is authoritative for its proper object and never contradicts itself about the quality at one moment.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book IV, chapter 5, par. 694",
+   "quote": "sensation is surely not the sensation of itself, but there is something beyond the sensation, which must be prior to the sensation",
+   "stance": "Aristotle argues that the things causing sensation exist independently of and prior to the perceiver.",
+   "position": "reception",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book IV, chapter 6, par. 707",
+   "quote": "they seek a reason for that for which no reason can be given; for the starting-point of demonstration is not demonstration.",
+   "stance": "Aristotle holds that first principles cannot be demonstrated, and that demanding a proof of everything is a mistake.",
+   "position": "first",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Book IV, chapter 6, par. 707",
+   "quote": "if not all things are relative, but some are self-existent, not everything that appears will be true",
+   "stance": "Aristotle argues that holding all appearances true makes everything relative to a perceiver, which fails if anything exists in itself.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book IV, chapter 6, par. 718",
+   "quote": "the most indisputable of all beliefs is that contradictory statements are not at the same time true",
+   "stance": "Aristotle concludes that non-contradiction is the most certain of all beliefs, and that contraries likewise cannot belong together without qualification.",
+   "position": "sufficient-reason",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book IV, chapter 7, par. 733",
+   "quote": "To say of what is that it is not, or of what is not that it is, is false",
+   "stance": "Aristotle defines truth as saying of what is that it is and of what is not that it is not.",
+   "position": "correspondence",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book IV, chapter 7, par. 720",
+   "quote": "there cannot be an intermediate between contradictories, but of one subject we must either affirm or deny any one predicate.",
+   "stance": "Aristotle maintains the excluded middle: between contradictories nothing intermediate is possible.",
+   "position": "logical",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book IV, chapter 7, par. 740",
+   "quote": "the starting-point in dealing with all such people is definition. Now the definition rests on the necessity of their meaning something",
+   "stance": "Aristotle holds that deniers of logical principles are met by definition, since they must at least mean something by their words.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book IV, chapter 8, par. 753",
+   "quote": "there is something which always moves the things that are in motion, and the first mover must itself be unmoved.",
+   "stance": "Aristotle asserts that not everything is sometimes at rest and sometimes moving, for there is an unmoved first mover.",
+   "position": "mover",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book V, chapter 1, par. 758",
+   "quote": "to all beginnings to be the first point from which a thing either is or comes to be or is known",
+   "stance": "Aristotle distinguishes senses of 'beginning' and finds their common meaning in a first point of being, becoming or knowing.",
+   "position": "origin",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book V, chapter 2, par. 767",
+   "quote": "All the causes now mentioned fall under four senses which are the most obvious.",
+   "stance": "Aristotle sorts causes into matter, form, source of change and end, noting one thing may have several causes.",
+   "position": "four-causes",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book V, chapter 2, par. 767",
+   "quote": "that, for the sake of which other things are, is naturally the best and the end of the other things",
+   "stance": "Aristotle holds that the end for whose sake other things exist is their good, whether real or apparent.",
+   "position": "end",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book V, ch. 2, [771]",
+   "quote": "the acting causes and the individuals exist, or do not exist, simultaneously with the things of which they are causes",
+   "stance": "Aristotle holds that particular active causes exist and cease together with their effects, while potential causes need not, as a house outlasts its builder.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book V, ch. 3, [774]",
+   "quote": "indivisible in kind into other kinds, e.g. the elements of speech are the parts of which speech consists",
+   "stance": "Aristotle defines an element as the primary immanent component of a thing, which cannot be divided into parts different in kind.",
+   "position": "chemical",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book V, ch. 3, [781]",
+   "quote": "for the primary demonstrations, each of which is implied in many demonstrations, are called elements",
+   "stance": "Aristotle extends the sense of element to the primary proofs and syllogisms that are contained in many other demonstrations.",
+   "position": "principles",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book V, ch. 4, [802]",
+   "quote": "we say they have not their nature yet, unless they have their form or shape.",
+   "stance": "Aristotle holds that a natural thing does not yet have its nature merely because its matter is present; it must also have its form.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book V, ch. 4, [808]",
+   "quote": "primary and strict sense is the essence of things which have in themselves, as such, a source of movement",
+   "stance": "Aristotle concludes that nature in the strict sense is the essence of things that have within themselves a source of movement.",
+   "position": "inner-principle",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book V, ch. 5, [810]",
+   "quote": "necessity is held to be something that cannot be persuaded—and rightly, for it is contrary to the movement which accords with purpose",
+   "stance": "Aristotle affirms that one kind of necessity is compulsion, which works against impulse, purpose and reasoning.",
+   "position": "compulsion",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book V, ch. 5, [810]",
+   "quote": "demonstration is a necessary thing, because the conclusion cannot be otherwise, if there has been demonstration in the full sense",
+   "stance": "Aristotle holds that demonstrated conclusions are necessary because the premises from which they follow cannot be otherwise.",
+   "position": "logical",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book V, ch. 5, [813]",
+   "quote": "Therefore the necessary in the primary and strict sense is the simple ; for this does not admit of more states than one",
+   "stance": "Aristotle holds that the simple is necessary in the primary sense, so that eternal unmovable things suffer no compulsion.",
+   "position": "necessary-being",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book V, ch. 6, [843]",
+   "quote": "the things that are primarily called one are those whose substance is one,—and one either in continuity or in form or in formula",
+   "stance": "Aristotle holds that unity has many senses but belongs primarily to things whose substance is one in continuity, form or definition.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book V, ch. 6, [847]",
+   "quote": "they are put together so as to be a shoe and have already some one form.",
+   "stance": "Aristotle holds that mere continuity of parts does not make something fully one; it must be a whole with a single form.",
+   "position": "whole",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, ch. 6, [852]",
+   "quote": "The essence of‘ one’ is to be a beginning of number ; for the first measure is the beginning",
+   "stance": "Aristotle holds that the one is the first measure of each class, and so the starting point of number and of knowing that class.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book V, ch. 6, [853]",
+   "quote": "some things are one in number, others in species, others in genus, others by analogy",
+   "stance": "Aristotle ranks kinds of unity from numerical to analogical, each earlier kind implying the later ones but not the reverse.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book V, ch. 7, [871]",
+   "quote": "for the senses of ‘being’ are just as many as these figures.",
+   "stance": "Aristotle holds that essential being is said in as many senses as there are categories of predication.",
+   "position": "many-senses",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book V, ch. 7, [872]",
+   "quote": "‘Being’ and ‘is’ mean that a statement is true, ‘not being’ that it is not true but false",
+   "stance": "Aristotle notes that one sense of being is truth, and of not being falsehood, in affirmations and negations alike.",
+   "position": "correspondence",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book V, ch. 8, [878]",
+   "quote": "is the cause of their being, as the soul is of the being of animals.",
+   "stance": "Aristotle counts the soul as substance in the sense of an indwelling cause of an animal's being.",
+   "position": "form-of-body",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book V, ch. 8, [879]",
+   "quote": "It follows, then, that substance has two senses, (a) the ultimate substratum, which is no longer predicated of anything",
+   "stance": "Aristotle concludes that substance means either the ultimate substratum or the separable individual 'this', namely shape or form.",
+   "position": "substance",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book V, ch. 9, [892]",
+   "quote": "Clearly, therefore, sameness is a unity of the being either of more than one thing or of one thing",
+   "stance": "Aristotle holds that sameness is a kind of unity, holding between several things or of one thing treated as two.",
+   "position": "identity",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book V, ch. 10, [900]",
+   "quote": "to the most different of the things in the same genus, (3) to the most different of the attributes",
+   "stance": "Aristotle defines contraries chiefly as the attributes or things most different within a shared genus, subject or faculty, which cannot belong together.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book V, ch. 11, [923]",
+   "quote": "For in formula universals are prior, in perception individuals.",
+   "stance": "Aristotle holds that universals come first in the order of definition but individuals come first in the order of perception.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book V, ch. 11, [925]",
+   "quote": "those which can be without other things, while the others cannot be without",
+   "stance": "Aristotle affirms, citing Plato's distinction, that priority in nature and substance belongs to what can exist without other things, so substance is prior.",
+   "position": "substance",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, ch. 12, [938]",
+   "quote": "a source of movement or change, which is in another thing than the thing moved or in the same thing",
+   "stance": "Aristotle defines potency primarily as a source of change in another thing, or in the same thing considered as other.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book V, ch. 12, [952]",
+   "quote": "The contrary of this, the possible, is found when it is not necessary that the contrary is false",
+   "stance": "Aristotle defines the impossible as that whose contrary is necessarily true, and the possible as that whose contrary is not necessarily false.",
+   "position": "logical",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, ch. 12, [952]",
+   "quote": "Therefore the proper definition of the primary kind of potency will be ‘a source of change in another thing or in the same thing gva other’.",
+   "stance": "Aristotle holds that the primary sense of potency is a source of change, and that the other potency-related senses of capable refer back to it.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, ch. 13, [957]",
+   "quote": "‘ Plurality’ means that which is divisible potentially into non-continuous parts, ‘magnitude’ that which is divisible into continuous parts",
+   "stance": "Aristotle divides quantity into numerable plurality with discontinuous parts and measurable magnitude with continuous parts.",
+   "position": "continuous-discrete",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Book V, ch. 14, [970]",
+   "quote": "‘Quality’ means (1) the differentia of the essence, e.g. man is an animal of a certain quality because he is two-footed",
+   "stance": "Aristotle holds that quality in its primary sense is the differentia of an essence, and secondarily the modifications of things in motion.",
+   "position": "category",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book V, ch. 14, [984]",
+   "quote": "Virtue and vice fall among these modifications; for they indicate differentiae of the movement or activity",
+   "stance": "Aristotle classes virtue and vice as qualities that mark whether things in motion act or are acted on well or badly.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Book V, ch. 15, [986]",
+   "quote": "Things are relative (1) as double to half and treble to a third, and in general that which contains something else many times",
+   "stance": "Aristotle sorts relatives into numerical ones, those of active to passive potency, and those of the measured, known or perceived to their measure, knowledge or perception.",
+   "position": "category",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book V, ch. 15, [995]",
+   "quote": "For ‘that which is thought’ implies that the thought of it exists, but the thought is not relative to ‘that of which it is the thought’",
+   "stance": "Aristotle holds that the knowable or thinkable is called relative only because knowledge or thought is referred to it.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book V, ch. 15, [989]",
+   "quote": "those are like whose quality is one; those are equal whose quantity is one",
+   "stance": "Aristotle defines sameness, likeness and equality by unity of substance, quality and quantity respectively.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book V, ch. 16, [999]",
+   "quote": "And excellence is a completion; for each thing is complete and every substance is complete, when in respect of its proper kind",
+   "stance": "Aristotle holds that excellence is a thing's completion, its lacking nothing proper to its kind.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book V, ch. 18, [1009]",
+   "quote": "a man is alive in virtue of himself; for the soul, in which life directly resides, is a part of the man.",
+   "stance": "Aristotle holds that a man is alive of himself because the soul, where life directly resides, is part of him.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book V, ch. 20, [1017]",
+   "quote": "is either well or ill disposed, either in itself or with reference to something else, e.g. health is a ‘habit’",
+   "stance": "Aristotle defines a habit or state as a disposition by which something is well or ill disposed.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book V, ch. 22, [1027]",
+   "quote": "This is why not every man is good or bad, just or unjust, but there is also an intermediate state.",
+   "stance": "Aristotle holds that privation is not mere negation of its opposite, so there are intermediates between good and bad or just and unjust.",
+   "position": "contraries",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book V, ch. 26, [1054]",
+   "quote": "that which so contains the things it contains that they form a unity ; and this in two senses",
+   "stance": "Aristotle treats wholeness as a sort of oneness, found in a universal over its instances or in a continuum of parts, more fully by nature than by art.",
+   "position": "whole",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book V, ch. 28, [1069]",
+   "quote": "element, which is included in the essence, is the genus, whose differentiae the qualities are said to be",
+   "stance": "Aristotle holds that the genus is the first element in a definition, the substratum that the differentiae qualify.",
+   "position": "genus",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book V, ch. 28, [1070]",
+   "quote": "some of the things that are said to ‘be’ signify essence, others a quality",
+   "stance": "Aristotle holds that the categories of being differ in genus and cannot be reduced to one another or to a single thing.",
+   "position": "many-senses",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book V, ch. 29, [1076]",
+   "quote": "We call things false in this way, then,—either because they themselves do : not exist, or because the appearance which results",
+   "stance": "Aristotle holds that things are false when they do not exist or when they produce the appearance of what does not exist.",
+   "position": "correspondence",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book V, ch. 29, [1077]",
+   "quote": "Hence Antisthenes foolishly claimed that nothing could be described except by its own conception,—one predicate to one subject",
+   "stance": "Aristotle rejects Antisthenes' rule of one predicate to one subject, which would abolish contradiction and nearly abolish error.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book V, ch. 29, [1089]",
+   "quote": "if the man were actually lame willingly, he would perhaps be worse in this case as in the corresponding case of moral character.",
+   "stance": "Aristotle rejects the Hippias argument that the willingly bad are better, saying that actually being bad by choice is worse than merely mimicking it.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book V, ch. 30, [1091]",
+   "quote": "Therefore there is no definite cause for an accident, but a chance cause, i.e. an indefinite one.",
+   "stance": "Aristotle holds that what happens neither necessarily nor usually is accidental and has only an indefinite, chance cause.",
+   "position": "accident",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book VI, ch. 1, [1096]",
+   "quote": "all these sciences mark off some particular being—some genus, and inquire into this, but not into being simply nor gua being",
+   "stance": "Aristotle holds that the special sciences each demonstrate the attributes of one genus from an assumed essence, without examining being as such or proving that essence.",
+   "position": "demonstrative",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book VI, ch. 1, [1097]",
+   "quote": "if all thought is either practical or productive or theoretical, physics must be a theoretical science",
+   "stance": "Aristotle holds that physics is a theoretical science of beings that have in themselves the principle of motion and are mostly inseparable from matter.",
+   "position": "principles",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book VI, ch. 1, [1112]",
+   "quote": "for none of these can be defined without reference. to movement—they always have matter",
+   "stance": "Aristotle holds that natural forms are like snubness, definable only with matter and motion, unlike concavity.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book VI, ch. 1, [1112]",
+   "quote": "it considers some mathematical objects gva immovable and gua separable from matter.",
+   "stance": "Aristotle holds that mathematics is theoretical and studies some objects as if immovable and separate from matter, leaving open whether they really are.",
+   "position": "abstraction",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book VI, ch. 1, [1112]",
+   "quote": "But if there is something which is eternal and immovable -and separable, clearly the knowledge of it belongs to a theoretical science",
+   "stance": "Aristotle argues that knowledge of anything eternal, immovable and separate belongs to a science prior to both physics and mathematics.",
+   "position": "first-philosophy",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Book VI (E), ch. 1, [1117]",
+   "quote": "theology, since it is obvious that if the divine is present anywhere, it is present in things of this sort.",
+   "stance": "Aristotle names theology as one of three theoretical philosophies and ranks it highest because it deals with the highest genus, the separable and unmoved.",
+   "position": "queen",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book VI (E), ch. 1, [1121]",
+   "quote": "is an immovable substance, the science of this must be prior and must be first philosophy, and universal in this way",
+   "stance": "If there is an unmoved substance, its science is first philosophy, universal because first, and it studies being as being; otherwise physics would be first.",
+   "position": "first-philosophy",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book VI (E), ch. 2, [1139]",
+   "quote": "that there is no science of the accidental is obvious; for all science is either of that",
+   "stance": "There can be no science of the accidental, since science and teaching concern only what holds always or for the most part.",
+   "position": "demonstrative",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book VI (E), ch. 2, [1134]",
+   "quote": "for that which is neither always nor for the most part, we call accidental.",
+   "stance": "The accidental is what happens neither always nor usually; it is real but has only an accidental cause and no determinate art or potency.",
+   "position": "accident",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book VI (E), ch. 2, [1139]",
+   "quote": "The matter, therefore, which is capable of being otherwise than as it usually is, is the cause of the accidental.",
+   "stance": "Not everything happens of necessity, because matter can be otherwise than it usually is, which makes room for the accidental.",
+   "position": "contingent",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book VI (E), ch. 3, [1151]",
+   "quote": "Clearly then the process goes back to a certain starting-point, but this no longer points to something further.",
+   "stance": "Against a universal causal chain that would make every future event necessary, some causal series begin from a fresh starting-point not itself produced by a prior process.",
+   "position": "contingent",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book VI (E), ch. 4, [1157]",
+   "quote": "not in things—it is not as if the good were true, and the bad were in itself false—but in thought",
+   "stance": "Truth and falsity belong to thought that combines or separates, not to things, so being in the sense of truth is set aside from the study of being itself.",
+   "position": "correspondence",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book VI (E), ch. 4, [1156]",
+   "quote": "and predicate really are combined, and denies where they are separated, while the false judgement predicates the contradictory",
+   "stance": "A true judgement affirms what is really combined and denies what is really separated, and a false one does the contradictory.",
+   "position": "proposition",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book VII (Z), ch. 1, [1161]",
+   "quote": "obviously that which ‘is’ primarily is the ‘what’, which indicates the substance of the thing.",
+   "stance": "Being has many senses, but substance is primary; qualities, quantities and the rest are only because they belong to substance.",
+   "position": "substance",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book VII (Z), ch. 1, [1169]",
+   "quote": "the question which was raised of old and is raised now and always, and is always the subject of doubt",
+   "stance": "The perennial question of what being is comes down to the question of what substance is.",
+   "position": "substance",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VII (Z), ch. 1, [1168]",
+   "quote": "we think we know each thing most fully, when we know what it is, e.g. what man is",
+   "stance": "We know a thing most fully by knowing what it is, more than by knowing its quality, quantity or place, which shows that substance is prior in knowledge.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book VII (Z), ch. 3, [1192]",
+   "quote": "in itself is neither a particular thing nor of a certain quantity nor assigned to any other of the categories",
+   "stance": "Matter as ultimate substratum has no positive character of its own, and stripping away all predicates seems to leave it alone as substance.",
+   "position": "potency",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book VII (Z), ch. 3, [1194]",
+   "quote": "And so form and the compound of form and matter would be thought to be substance, rather than matter.",
+   "stance": "Matter cannot be substance in the chief sense, since substance must be separable and individual, so form and the compound have the better claim.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VII (Z), ch. 3, [1198]",
+   "quote": "is our work to start from what is more intelligible to oneself and make what is intelligible by nature intelligible to oneself.",
+   "stance": "Learning proceeds from what is barely real but familiar to us toward what is intelligible by nature, so inquiry should begin with sensible substances.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book VII (Z), ch. 4, [1217]",
+   "quote": "Therefore there is an essence only of those things whose formula is a definition.",
+   "stance": "A definition is not just any phrase equivalent to a name but the formula of something primary, so strictly only species of a genus have essence and definition.",
+   "position": "essence",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book VII (Z), ch. 4, [1229]",
+   "quote": "instrument are called medical neither by an ambiguity nor with a single meaning, but with reference to a common end.",
+   "stance": "Terms such as essence and being apply across categories like 'medical', neither equivocally nor univocally but by reference to one primary thing.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book VII (Z), ch. 5, [1243]",
+   "quote": "Clearly, then, definition is the formula of the essence, and essence must belong to substances",
+   "stance": "Coupled attributes like snub or female can be defined only by adding their subject, so definition and essence belong to substances alone or primarily.",
+   "position": "essence",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book VII (Z), ch. 6, [1267]",
+   "quote": "For it is enough if they are this, even if there are no Forms",
+   "stance": "Self-subsistent primary things must be identical with their essences whether or not Forms exist, and separating essence from thing destroys both knowledge and being.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book VII (Z), ch. 6, [1269]",
+   "quote": "Each thing then and its essence are one and the same in no merely accidental way",
+   "stance": "A primary, self-subsistent thing is identical with its essence, though this does not hold without qualification of accidental unities like white man.",
+   "position": "identity",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book Z, ch. 6 [1280]",
+   "quote": "each primary and self-subsistent thing is one and the same as",
+   "stance": "Aristotle holds that each primary, self-subsistent thing is identical with its essence, so sophistical puzzles about Socrates and his essence can be answered.",
+   "position": "substance",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book Z, ch. 7 [1284]",
+   "quote": "everything that comes to be comes to be by the agency of something and from something and comes to be something",
+   "stance": "Aristotle analyses every coming to be, whether natural, artificial or spontaneous, into an agent, a source material and a resulting form.",
+   "position": "four-causes",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book Z, ch. 7 [1285]",
+   "quote": "for each of them is capable both of being and of not being, and this capacity is the matter",
+   "stance": "Aristotle identifies the matter in anything produced by nature or art with its capacity both to be and not to be.",
+   "position": "potency",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book Z, ch. 7 [1295]",
+   "quote": "from art proceed the things of which the form is in the soul of the artist.",
+   "stance": "Aristotle holds that art produces things whose form or essence first exists in the maker's soul, so that house comes from house without matter.",
+   "position": "techne",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book Z, ch. 7 [1295]",
+   "quote": "The healthy subject, then, is produced as the result of the following train of thought",
+   "stance": "Aristotle presents healing as reasoning back from the form of health to a first step the physician can perform, after which the making proceeds.",
+   "position": "art",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book Z, ch. 7 [1313]",
+   "quote": "it is said to come rather from its privation (e. g. it is from an invalid rather than from a man",
+   "stance": "Aristotle holds that a thing comes both from a privation and from an underlying matter, though we speak of it as coming rather from the privation.",
+   "position": "contraries",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book Z, ch. 8 [1326]",
+   "quote": "It is obvious then from what has been said that the thing, in the sense of form or substance, is not produced",
+   "stance": "Aristotle argues that form is never itself produced, on pain of infinite regress; only the compound of form in matter comes to be.",
+   "position": "immanent",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book Z, ch. 8 [1337]",
+   "quote": "is useless with regard both to comings-to-be and to substances ; and the Forms need not, for this reason at least, be self-subsistent substances.",
+   "stance": "Aristotle rejects separately existing Forms as causes of generation, since a parent of the same kind suffices to put the form into matter.",
+   "position": "immanent",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book Z, ch. 8 [1337]",
+   "quote": "and they are different in virtue of their matter (for that is different), but the same in form",
+   "stance": "Aristotle holds that individuals such as Callias and Socrates are distinguished by their matter while sharing one indivisible form.",
+   "position": "identity",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Book Z, ch. 8 [1337]",
+   "quote": "the producer is of the same kind as the produced (not, however, the same nor one in number, but in form)",
+   "stance": "Aristotle holds that natural generation reproduces the same form, as man begets man, with cases like the mule only an apparent exception.",
+   "position": "fixity",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book Z, ch. 9 [1339]",
+   "quote": "The reason is that in some cases the matter which determines the production in the making and producing of any work of art",
+   "stance": "Aristotle explains spontaneous production by matter that can move itself in the way art or seed would move it.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book Z, ch. 9 [1344]",
+   "quote": "It is from the ‘what’ that syllogisms start ; and from it also we now find processes of production to start.",
+   "stance": "Aristotle holds that essence is the starting point both of syllogistic reasoning and of all production.",
+   "position": "syllogism",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book Z, ch. 9 [1352]",
+   "quote": "there must exist beforehand another actual substance which produces it, e.g. an animal if an animal is produced",
+   "stance": "Aristotle marks substance off from the other categories by requiring a prior actual substance to produce it, whereas a quality need only pre-exist potentially.",
+   "position": "substance",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book Z, ch. 10 [1368]",
+   "quote": "those which are parts of the formula, and of the substance according to its formula, are prior, either all or some of them.",
+   "stance": "Aristotle holds that parts of a thing's form are prior to the whole, while its material parts are posterior to it.",
+   "position": "whole",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book Z, ch. 10 [1369]",
+   "quote": "soul of animals (for this is the substance of living beings) is their substance according to the formula",
+   "stance": "Aristotle holds that the soul is the form and essence of a living body of a certain kind, and its parts are prior to the concrete animal.",
+   "position": "form-of-body",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book Z, ch. 10 [1372]",
+   "quote": "it is not a finger in avy state that is the finger of a living thing, but the dead finger is a finger only in name.",
+   "stance": "Aristotle holds that bodily parts are what they are only within a living whole, so a dead finger is a finger in name alone.",
+   "position": "soul-life",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book Z, ch. 10 [1373]",
+   "quote": "of these there is no definition, but they are known by the aid of intuitive reason or sensation",
+   "stance": "Aristotle holds that individual things cannot be defined but are grasped by intuition or perception, while matter in itself is unknowable.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book Z, ch. 11 [1387]",
+   "quote": "for definition is of the universal and of the form.",
+   "stance": "Aristotle holds that definition concerns the universal form, so one must tell which parts belong to form and which to matter.",
+   "position": "essence",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book Z, ch. 11 [1398]",
+   "quote": "an animal is something perceptible, and it is not possible to define it without reference to movement",
+   "stance": "Aristotle argues against Socrates the younger that an animal cannot be defined apart from its movement and working bodily parts, unlike a circle apart from bronze.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book Z, ch. 11 [1418]",
+   "quote": "the soul is the primary substance and the body is matter, and man or animal is the compound of both",
+   "stance": "Aristotle holds that a human being is a compound in which soul is the primary substance and body the matter.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book Z, ch. 11 [1419]",
+   "quote": "the inquiry about perceptible substances is the work of physics, i.e. of second philosophy",
+   "stance": "Aristotle assigns perceptible substance to physics as second philosophy, which must study form even more than matter.",
+   "position": "principles",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book Z, ch. 12 [1437]",
+   "quote": "If then the genus absolutely does not exist apart from the species which it as genus includes",
+   "stance": "Aristotle explains the unity of a definition by holding that the genus is no separate thing beside its differentiae, which the definition comprises.",
+   "position": "genus",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book VII (Z), ch. 12, par. 1441",
+   "quote": "Therefore it is plain that the definition is the formula which contains the differentiae, or, according to the right method, the last of these.",
+   "stance": "Aristotle holds that a rightly divided definition states the differentiae, and that the last differentia is the form and substance of the thing.",
+   "position": "genus",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book VII (Z), ch. 13, par. 1453",
+   "quote": "substahce which is peculiar to an individual, which does not belong to anything else ; but the universal is common",
+   "stance": "Aristotle argues that the primary substance of a thing is peculiar to it, so what is common to many cannot be anything's substance.",
+   "position": "substance",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book VII (Z), ch. 13, par. 1463",
+   "quote": "it is plain that no universal attribute is a substance, and this is plain also from the fact that no common predicate indicates a ‘this’",
+   "stance": "Aristotle concludes that universals are not substances, since a common predicate signifies a kind of thing and not a particular this, and nothing universal exists apart from individuals.",
+   "position": "in-things",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book VII (Z), ch. 13, par. 1464",
+   "quote": "a substance cannot consist of substances present in it actually (for things that are thus actually two are never actually one",
+   "stance": "Aristotle argues that a true unity cannot be made of actual substances, though its parts may be present in it potentially.",
+   "position": "whole",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book VII (Z), ch. 13, par. 1465",
+   "quote": "There cannot, then, be a definition of anything; or rather in a sense there can be, and in a sense there cannot.",
+   "stance": "Aristotle raises the difficulty that if substance is incomposite and has no universal parts it seems indefinable, and answers that in one sense it can be defined and in another not.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book VII (Z), ch. 14, par. 1481",
+   "quote": "If, then, these consequences are impossible, clearly there are not Forms of sensible things in the sense in which some maintain their existence.",
+   "stance": "Aristotle rejects separate Forms of sensible things because combining them with genus and differentiae leads to contradictions about unity and substance.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book VII (Z), ch. 15, par. 1483",
+   "quote": "it is opinion that deals with that which can be otherwise than as it is",
+   "stance": "Aristotle holds that demonstration and definition concern what is necessary, while perishable and variable things are objects only of opinion.",
+   "position": "vs-knowledge",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book VII (Z), ch. 15, par. 1491",
+   "quote": "Nor is it possible to define any Idea. For the Idea is, as its supporters say, an individual, and can exist apart",
+   "stance": "Aristotle argues that an individual, including a Platonic Idea or the sun, cannot be defined, because the words of any formula are general and could apply to another.",
+   "position": "individual",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book VII (Z), ch. 16, par. 1504",
+   "quote": "evidently neither unity nor being can be the substance of things, just as being an element or a principle cannot be the substance",
+   "stance": "Aristotle holds that being and unity, though nearer to substance than principle or element, are common predicates and so are not the substance of things.",
+   "position": "substance",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book VII (Z), ch. 16, par. 1516",
+   "quote": "in one respect are right, in saying the Forms exist apart, if they are substances; but in another respect they are not right",
+   "stance": "Aristotle grants that there must be eternal substances apart from sensible ones but denies that they are universal Forms modelled on perishable things.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VII (Z), ch. 17, par. 1521",
+   "quote": "And this is the essence (to speak abstractly), which in some cases is the end, e.g. perhaps in the case of a house",
+   "stance": "Aristotle holds that asking why is asking why one thing belongs to another, and that the cause sought is the essence, sometimes an end and sometimes a first mover.",
+   "position": "four-causes",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book VII (Z), ch. 17, par. 1533",
+   "quote": "The syllable, then, is something—not only its elements (the vowel and the consonant) but also something else",
+   "stance": "Aristotle argues that a unified whole is more than a heap of its elements, the something more being a principle and cause that is not itself another element.",
+   "position": "whole",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book VII (Z), ch. 17, par. 1533",
+   "quote": "An element is that into which a thing is divided and which is",
+   "stance": "Aristotle defines an element as a material constituent into which a thing divides, distinct from the principle that makes the thing what it is.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book VIII (H), ch. 1, par. 1555",
+   "quote": "by matter I mean that which, not being a ‘this’ actually, is potentially a ‘this’",
+   "stance": "Aristotle holds that matter is substance as what is potentially a definite thing, alongside form and the compound of the two.",
+   "position": "potency",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII (H), ch. 1, par. 1556",
+   "quote": "in all the opposite changes that occur there is something which underlies the changes",
+   "stance": "Aristotle holds that every change between opposites, whether of place, size, quality or substance, requires an underlying subject that persists.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book VIII (H), ch. 2, par. 1561",
+   "quote": "a thing is a threshold because it lies in such and such a position, and its being means its lying in that position",
+   "stance": "Aristotle holds that 'is' has as many meanings as there are differentiae by which matter is organised.",
+   "position": "many-senses",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book VIII (H), ch. 3, par. 1581",
+   "quote": "For ‘soul’ and ‘to be soul’ are the same, but ‘to be man’ and ‘man’ are not the same",
+   "stance": "Aristotle identifies the soul with the actuality and essence of a living body, while the man as a compound is not simply identical with his essence.",
+   "position": "form-of-body",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book VIII (H), ch. 3, par. 1595",
+   "quote": "might say that the nature in natural objects is the only substance to be found in destructible things.",
+   "stance": "Aristotle suggests that artifacts may not be substances at all, and that among perishable things only the nature of natural objects is substance.",
+   "position": "inner-principle",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book VIII (H), ch. 3, par. 1601",
+   "quote": "a definitory formula predicates something of something, and one part of the definition must play the part of matter",
+   "stance": "Aristotle grants the Antisthenean difficulty in part: composite substances can be defined, but their simple primary constituents cannot.",
+   "position": "limits",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book VIII (H), ch. 3, par. 1602",
+   "quote": "substance is one in the sense which we have explained, and not, as some say, by being a sort of unit or point",
+   "stance": "Aristotle holds that a substance or definition is one by being a complete actuality and definite nature, not a heap or a numerical unit.",
+   "position": "whole",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VIII (H), ch. 4, par. 1608",
+   "quote": "one should, as ‘causes’ are spoken of in several senses, state all the possible causes.",
+   "stance": "Aristotle holds that inquiry should state the proximate material, moving, formal and final causes, illustrated by the generation of a human being.",
+   "position": "four-causes",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VIII, chapter 4, ¶1614",
+   "quote": "The formal principle is the definitory formula, but this is obscure if it does not include the cause.",
+   "stance": "Aristotle holds that inquiry must identify each kind of cause, and that a definition such as that of eclipse is clear only when it states the cause.",
+   "position": "four-causes",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book VIII, chapter 5, ¶1619",
+   "quote": "Nor has everything matter, but only those things which come to be and change",
+   "stance": "Aristotle limits matter to things that come to be and change into one another; points and forms, which simply are or are not, have none.",
+   "position": "potency",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VIII, chapter 5, ¶1624",
+   "quote": "al the things which change thus into one another must be reduced to their matter",
+   "stance": "Aristotle holds that a thing corrupted, such as a corpse or vinegar, must first return to its underlying matter before becoming its former contrary again.",
+   "position": "contraries",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book VIII, chapter 6, ¶1630",
+   "quote": "one element is matter and another is form, and one is potentially and the other actually",
+   "stance": "Aristotle solves the problem of what makes a defined thing one by saying its parts are matter and form, the potential and the actual, not two separate things.",
+   "position": "whole",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book VIII, chapter 6, ¶1629",
+   "quote": "so that men would exist by participation not in man, nor in one Idea, but in two, animal and biped?",
+   "stance": "Aristotle objects that separate Ideas of animal and biped would make a man two things rather than one, so they cannot explain the unity of what is defined.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book VIII, chapter 6, ¶1642",
+   "quote": "others say life is a ‘composition’ or ‘connexion’ of soul with body. Yet the same account applies to all cases",
+   "stance": "Aristotle rejects accounts that need a link to join soul and body, since matter and form are already one, potentially and actually.",
+   "position": "form-of-body",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book IX, chapter 1, ¶1656",
+   "quote": "it is in virtue of the concept of substance that the others are said to be—quantity and quality and the like",
+   "stance": "Aristotle holds that substance is what primarily is, and that every other category is said to be by reference to it, while being also divides into potency and actuality.",
+   "position": "substance",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book IX, chapter 2, ¶1677",
+   "quote": "e.g. the hot is capable only of heating, but the medical art can produce both disease and health.",
+   "stance": "Aristotle holds that arts are rational potencies which, unlike non-rational powers, can produce contrary effects, because one rational account covers a thing and its privation.",
+   "position": "techne",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book IX, chapter 3, ¶1697",
+   "quote": "these views do away with both movement and becoming. For that which stands will always stand, and that which sits will always sit",
+   "stance": "Aristotle refutes the Megaric claim that a thing can act only while acting, arguing that potency must be distinct from actuality or change is impossible.",
+   "position": "potency-act",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book IX, chapter 3, ¶1683",
+   "quote": "nothing will be either cold or hot or sweet or perceptible at all if people are not perceiving it",
+   "stance": "Aristotle counts it an absurdity of the Megaric view that sensible qualities would exist only while perceived, committing its holders to Protagoras' doctrine.",
+   "position": "qualities",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book IX, chapter 3, ¶1698",
+   "quote": "walking and yet not walk, or capable of not walking and yet walk.",
+   "stance": "Aristotle affirms real unrealized possibility: a thing may be capable of being or doing something that it does not in fact do.",
+   "position": "contingent",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book IX, chapter 4, ¶1704",
+   "quote": "For the false and the impossible are not the same; that you are standing now is false, but that you should be standing is not impossible.",
+   "stance": "Aristotle distinguishes falsehood from impossibility, and argues that if one thing's reality entails another's, its possibility entails the other's possibility.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book IX, chapter 5, ¶1720",
+   "quote": "those which come by practice or by rational formula we must acquire by previous exercise",
+   "stance": "Aristotle holds that some capacities are innate, while those gained by practice or reason must be acquired through prior exercise.",
+   "position": "practice",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book IX, chapter 5, ¶1722",
+   "quote": "That which decides, then, must be something else ; I mean by this, desire or will.",
+   "stance": "Aristotle holds that since rational potencies can produce contraries, desire or choice must decide which of the two is actually done.",
+   "position": "choice",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book IX, chapter 6, ¶1725",
+   "quote": "we must not seek a definition of everything but be content to grasp the analogy",
+   "stance": "Aristotle holds that actuality cannot be defined and must be grasped by induction from particular cases through analogy.",
+   "position": "limits",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book IX, chapter 6, ¶1735",
+   "quote": "the infinite does not exist potentially in the sense that it will ever actually have separate existence",
+   "stance": "Aristotle holds that the infinite exists only potentially, as endless divisibility that is never completed as a separate actual thing.",
+   "position": "potential",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book IX, chapter 6, ¶1736",
+   "quote": "At the same time we are living well and have lived well, and are happy and have been happy.",
+   "stance": "Aristotle holds that living well and being happy are complete activities that contain their end, unlike incomplete movements such as building or walking.",
+   "position": "activity",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book IX, chapter 6, ¶1736",
+   "quote": "For every movement is incomplete—making thin, learning, walking, building; these are movements,",
+   "stance": "Aristotle separates movements, which are incomplete and aim at an end outside them, from actualities, whose end is present in the doing.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book IX, chapter 7, ¶1757",
+   "quote": "And if there is a first thing, which no longer is called after something else, and said to be ‘of it’, this is prime matter",
+   "stance": "Aristotle describes a series in which each thing's matter is potentially what comes after it, ending, if there is a first term, in indeterminate prime matter.",
+   "position": "potency",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book IX, chapter 8, ¶1766",
+   "quote": "from the potential the actual is always produced by an actual thing, e.g. man by man, musician by musician",
+   "stance": "Aristotle holds that whatever becomes actual is moved by something already actual, so actuality precedes potency in time within a species.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book IX, chapter 8, ¶1770",
+   "quote": "he who learns to play the harp learns to play it by playing it, and all other learners do similarly.",
+   "stance": "Aristotle holds that skills are learned by performing them, and answers the sophistic puzzle by saying the learner already knows some part of the science.",
+   "position": "experience",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book IX, chapter 8, ¶1783",
+   "quote": "For animals do not see in order that they may have sight, but they have sight that they may see.",
+   "stance": "Aristotle holds that the end is the principle of becoming and that potencies exist for the sake of their actual exercise, so actuality is prior in substance.",
+   "position": "final",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book IX, ch. 8, [1791]",
+   "quote": "For the action is the end, and the actuality is the action.",
+   "stance": "Aristotle holds that activity is the end for which a potency exists, so even the word for actuality points to complete reality.",
+   "position": "potency-act",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book IX, ch. 8, [1794]",
+   "quote": "From this argument it is obvious that actuality is prior in substantial being to potency",
+   "stance": "Aristotle argues that substance or form is actuality, and that actuality is prior to potency in being.",
+   "position": "substance",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book IX, ch. 8, [1795]",
+   "quote": "eternal things are prior in substance to perishable things, and no eternal thing exists potentially.",
+   "stance": "Aristotle holds that eternal things are wholly actual and prior to perishable ones, since whatever is potential may fail to be.",
+   "position": "everlasting",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book IX, ch. 8, [1806]",
+   "quote": "Nor can anything which is of zecessity be potential ; yet these things are primary ; for if these did not exist, nothing would exist.",
+   "stance": "Aristotle holds that necessary things are fully actual and primary, and that without them nothing would exist.",
+   "position": "necessary-being",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book IX, ch. 8, [1806]",
+   "quote": "Therefore the sun and the stars and the whole heaven are ever active, and there is no fear that they may sometime stand still",
+   "stance": "Against the natural philosophers, Aristotle holds that the heavens move eternally and without tiring because their motion involves no potency for the opposite.",
+   "position": "celestial-terrestrial",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Book IX, ch. 8, [1811]",
+   "quote": "these will be more of the nature of actualities, while the Ideas of science and movement are potencies of these.",
+   "stance": "Aristotle argues that separate Ideas, as the dialecticians conceive them, would be mere potencies, inferior to actual instances of knowing and moving.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book IX, ch. 9, [1813]",
+   "quote": "Therefore one of them must be the good, but the capacity is both the contraries alike, or neither ; the actuality, then, is better.",
+   "stance": "Aristotle argues that a good actuality is better than its potency, and a bad actuality worse, because a capacity covers both contraries.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book IX, ch. 9, [1814]",
+   "quote": "in eternal things, there is nothing bad, nothing defective, nothing perverted",
+   "stance": "Aristotle holds that evil has no existence apart from particular bad things and is absent from the eternal first things.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book IX, ch. 9, [1822]",
+   "quote": "so that potency is discovered from actuality (and therefore it is by an act of construction that people acquire the knowledge)",
+   "stance": "Aristotle holds that geometrical relations exist potentially in figures and are discovered when thought actualizes them by construction.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book IX, ch. 10, [1835]",
+   "quote": "It is not because we think truly that you are white, that you are white, but because you are white",
+   "stance": "Aristotle holds that truth consists in thought combining and separating as things are, with the facts grounding the truth and not the reverse.",
+   "position": "correspondence",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book IX, ch. 10, [1836]",
+   "quote": "for it is not possible to be in error regarding the question what a thing is, save in an accidental sense",
+   "stance": "Aristotle holds that simple essences are grasped by a kind of contact or missed in ignorance, but cannot strictly be mistaken.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book IX, ch. 10, [1850]",
+   "quote": "whether our judgement be true or false, it is implied that the fact is eternal.",
+   "stance": "Aristotle holds that about unchangeable things a judgement cannot be true at one time and false at another.",
+   "position": "unchanging",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book X, ch. 1, [1856]",
+   "quote": "That which is a whole and has a certain shape and form is ove in a still higher degree",
+   "stance": "Aristotle distinguishes senses of one (continuous, whole, individual, universal), ranking a natural whole with form above mere continuity.",
+   "position": "whole",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book X, ch. 1, [1880]",
+   "quote": "the name ‘element’ means that it has this attribute, that there is something which is made of it as a primary constituent.",
+   "stance": "Aristotle distinguishes the nature of a thing such as fire from its being an element, which means being a primary constituent of something.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book X, ch. 1, [1880]",
+   "quote": "but it means especially ‘to be the first measure of a kind’, and above all of quantity",
+   "stance": "Aristotle holds that unity is above all the first indivisible measure by which quantity is known, and the starting-point of number.",
+   "position": "measure",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book X, ch. 1, [1885]",
+   "quote": "Now where it is thought impossible to take away or to add, there the measure is exact. Hence that of number is most exact",
+   "stance": "Aristotle holds that number has the most exact measure because its unit is absolutely indivisible, and other measures imitate it.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book X, ch. 1, [1900]",
+   "quote": "But Protagoras says ‘ man’ is the measure of all things, meaning really ‘the man who knows’ or ‘the man who perceives’",
+   "stance": "Aristotle deflates Protagoras: man measures only through knowledge and perception, which are themselves more measured by things than measuring them.",
+   "position": "measure",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book X, ch. 2, [1909]",
+   "quote": "if being itself cannot be a substance in the sense of a one apart from the many",
+   "stance": "Aristotle argues that no universal is a substance, so neither being nor unity exists as a separate thing apart from the many.",
+   "position": "in-things",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book X, ch. 2, [1928]",
+   "quote": "in ‘one man’ nothing more is predicated than in ‘man’, just as being is nothing apart from substance or quality or quantity",
+   "stance": "Aristotle holds that unity and being mean the same in a sense, each running through all the categories without adding a separate nature.",
+   "position": "many-senses",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book X, ch. 3, [1941]",
+   "quote": "that which is different from anything is different in some respect, so that there must be something identical whereby they differ.",
+   "stance": "Aristotle distinguishes the same, like, other and different, holding that difference, unlike bare otherness, presupposes a shared genus or species.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book X, ch. 4, [1955]",
+   "quote": "there is also a greatest difference, and this I call contrariety.",
+   "stance": "Aristotle defines contrariety as the greatest and complete difference within a genus, so that each thing has only one contrary.",
+   "position": "contraries",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book X, ch. 4, [1978]",
+   "quote": "Therefore it is evident that one of the contraries is always privative",
+   "stance": "Aristotle holds that every contrariety involves a privation in one term, though not every privation or contradiction is a contrariety.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book X, ch. 5 [1985]",
+   "quote": "The equal, then, is that which is neither great nor small and is naturally",
+   "stance": "Aristotle holds that the equal is opposed to both great and small as their privative negation, not as a contrary, and so is intermediate between them.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book X, ch. 5 [1998]",
+   "quote": "and a certain natural interval; but in the other case there",
+   "stance": "Aristotle denies that every joint denial of opposites marks an intermediate, since one exists only where the terms share a genus and a natural interval.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book X, ch. 6 [2009]",
+   "quote": "The one is opposed then to the many in numbers as measure to",
+   "stance": "Aristotle holds that the one and numerical plurality are opposed not as contraries but as relatives, the measure to the measurable.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book X, ch. 6 [2009]",
+   "quote": "Plurality is as it were the class to which number belongs; for number is plurality measurable by one.",
+   "stance": "Aristotle defines number as a plurality measurable by one, so that unity serves as its measure and is not itself a number.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book X, ch. 6 [2012]",
+   "quote": "able is knowledge, because in a sense knowledge is measured by the knowable.",
+   "stance": "Aristotle holds that knowledge is not the measure of the knowable but is rather measured by it.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book X, ch. 7 [2016]",
+   "quote": "for only between these can change take place in virtue of their own nature.",
+   "stance": "Aristotle argues that intermediates lie only between opposites, because change in its own right proceeds only from one opposite toward another.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book X, ch. 7 [2016]",
+   "quote": "for contradiction is this—an opposition, one or other side of which must attach to anything whatever",
+   "stance": "Aristotle holds that contradictories, unlike other opposites, admit no middle term.",
+   "position": "logical",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book X, ch. 7 [2026]",
+   "quote": "all intermediates must be compounded out of the contraries.",
+   "stance": "Aristotle concludes that intermediates belong to the same genus as the contraries, lie between them and are composed out of them.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book X, ch. 8 [2040]",
+   "quote": "For I give the name of ‘ difference in the genus’ to an otherness which makes the genus itself other.",
+   "stance": "Aristotle holds that things other in species share a genus which is itself differentiated in each, and that this difference is a contrariety.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book X, ch. 9 [2051]",
+   "quote": "contrarieties which are in the formula make a difference in species, but those which are in the concrete material thing do not",
+   "stance": "Aristotle holds that only contrariety in a thing's formula, not in its matter, makes it different in species.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Book X, ch. 9 [2051]",
+   "quote": "nor is there a difference in species between the white man and the black man",
+   "stance": "Aristotle holds that skin colour is incidental and material, so white and black men are of one indivisible species.",
+   "position": "one-blood",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book X, ch. 9 [2064]",
+   "quote": "male and female are indeed modifications peculiar to ‘animal’, not however in virtue of its essence but in the matter",
+   "stance": "Aristotle argues that male and female differ in body and matter, not in essence, so woman and man are not different species.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book X, ch. 10 [2072]",
+   "quote": "perishableness is one of the attributes that belong of necessity to the things",
+   "stance": "Aristotle holds that perishability and imperishability are never accidental, so perishable and imperishable things must differ in kind.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book X, ch. 10 [2073]",
+   "quote": "Yet the Forms are said to be the same in form with the individuals and not merely to have the same name",
+   "stance": "Aristotle argues against Platonic Forms, since an imperishable ideal man could not share one form with perishable men.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book XI, ch. 1 [2079]",
+   "quote": "THAT Wisdom is a science of first principles, is evident from the introductory chapters",
+   "stance": "Aristotle affirms that Wisdom is the science of first principles, then asks whether it is one science or several.",
+   "position": "highest",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XI, ch. 1 [2094]",
+   "quote": "does the science which we are now seeking treat of the objects of mathematics ; for none of them can exist separately.",
+   "stance": "Aristotle holds that mathematical objects have no separate existence and so are not the subject of first philosophy.",
+   "position": "abstraction",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book XI, ch. 1 [2102]",
+   "quote": "species are involved in the destruction of the genera, the genera are more like principles",
+   "stance": "Aristotle poses the difficulty whether the highest genera or the simpler species have the better claim to be principles.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book XI, ch. 2 [2111]",
+   "quote": "does not exist in actuality, but exists in potency, and it would seem rather that the form or shape",
+   "stance": "In weighing a difficulty, Aristotle suggests that matter, existing only potentially, is a less important principle than form.",
+   "position": "potency",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book XI, ch. 2 [2111]",
+   "quote": "for how is there to be order unless there is something eternal and independent and permanent",
+   "stance": "Aristotle presses that the world's order seems to require an eternal, separate and permanent substance, though it is hard to say what it is.",
+   "position": "permanence",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book XI, ch. 2 [2127]",
+   "quote": "all knowledge is of universals and of the ‘such’, but substance does not belong to universals",
+   "stance": "Aristotle poses the difficulty of how first principles can be both knowable, as universals are, and substances, which are individual.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book XI, ch. 3 [2134]",
+   "quote": "Since the science of the philosopher treats of being gua being universally and not of some part of it",
+   "stance": "Aristotle holds that the philosopher's one science studies being as being universally, together with its basic contrarieties.",
+   "position": "first-philosophy",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book XI, ch. 3 [2145]",
+   "quote": "Everything that is, then, is said to ‘be’ in this same way",
+   "stance": "Aristotle holds that being has many senses, all referred to one common nature, so that a single science can study it.",
+   "position": "many-senses",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book XI, ch. 3 [2145]",
+   "quote": "if the just man is ‘ by virtue of some permanent disposition obedient to the laws’",
+   "stance": "Using justice as a lawful disposition to illustrate privation, Aristotle says the unjust man is deficient in obedience only in some respect.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book K (XI), ch. 3, [2151]",
+   "quote": "and leaves only the quantitative and continuous, sometimes in one, sometimes in two, sometimes in three dimensions",
+   "stance": "Aristotle holds that the mathematician strips away sensible qualities and studies only quantity and continuity, abstracted from everything else.",
+   "position": "abstraction",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book K (XI), ch. 3, [2151]",
+   "quote": "therefore it remains that the phzlosopher studies the things we have named, in so far as they are being.",
+   "stance": "Aristotle assigns to philosophy alone, not to physics, dialectic or sophistic, the study of things simply as beings.",
+   "position": "first-philosophy",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book K (XI), ch. 3, [2151]",
+   "quote": "Since all that is is said to ‘be’ in virtue of one common character though the term has many meanings",
+   "stance": "Aristotle argues that being has many meanings yet is referred to one common character, so a single science can study things differing in genus.",
+   "position": "many-senses",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book K (XI), ch. 4, [2158]",
+   "quote": "Physics is in the same position as mathematics; for physics studies the attributes and the principles of the things that are",
+   "stance": "Aristotle ranks physics and mathematics as partial sciences under the primary science, since each studies beings only in a particular respect and not as being.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book K (XI), ch. 5, [2161]",
+   "quote": "There is a principle in things, about which we cannot be deceived, but must always, on the contrary, recognize the truth",
+   "stance": "Aristotle holds that the principle of non-contradiction cannot be mistaken and cannot be proved from anything more certain.",
+   "position": "first",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Book K (XI), ch. 5, [2161]",
+   "quote": "About 1062 such matters there is no proof in the full sense, though there is proof ad hominem.",
+   "stance": "Aristotle holds that a denier of non-contradiction can be refuted only by drawing from him an admission that already contains the principle.",
+   "position": "elenchus",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book K (XI), ch. 5, [2161]",
+   "quote": "Therefore every word must be intelligible and signify something, and not many things but only one",
+   "stance": "Aristotle argues that shared argument requires each word to have a definite signification, which rules out asserting and denying it at once.",
+   "position": "signs",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book K (XI), ch. 5, [2171]",
+   "quote": "Further, if it is not possible to affirm anything truly, this itself will be false—the assertion that there is no true affirmation.",
+   "stance": "Aristotle argues that denying the possibility of true affirmation refutes itself and destroys rational discourse.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book K (XI), ch. 6, [2176]",
+   "quote": "he said that man is the measure of all things, meaning simply that that which seems to each man assuredly is.",
+   "stance": "Aristotle rejects Protagoras' doctrine that whatever seems to each person is so, because it makes contradictories true together.",
+   "position": "perspective",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book K (XI), ch. 6, [2178]",
+   "quote": "for the same thing never appears sweet to some and bitter to others, unless in the one case the sense-organ",
+   "stance": "Aristotle holds that conflicting perceptions arise from a damaged organ, so only the healthy perceiver should be taken as the measure.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book K (XI), ch. 6, [2187]",
+   "quote": "always in the same state and suffer no change. Such are the heavenly bodies ; for these do not appear to be now of one nature",
+   "stance": "Aristotle says truth should be judged starting from the unchanging heavenly bodies, not from the changeable things on earth.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book K (XI), ch. 6, [2198]",
+   "quote": "Yet they should not, if there were no fixed constant nature in sensible things, but all moved and flowed for ever.",
+   "stance": "Aristotle argues against universal flux that our practical conduct, such as eating bread, presupposes a stable nature in sensible things.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book K (XI), ch. 6, [2200]",
+   "quote": "if they posit nothing, they destroy discussion and all reasoning.",
+   "stance": "Aristotle holds that not everything can be given a reason, since all proof depends on positing something without further demand.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book K (XI), ch. 7, [2209]",
+   "quote": "But the science of the natural philosopher deals with the things that have zz themselves a principle of movement.",
+   "stance": "Aristotle distinguishes natural science as theoretical because its objects have the source of movement within themselves, unlike products and actions.",
+   "position": "inner-principle",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book K (XI), ch. 7, [2211]",
+   "quote": "Evidently then the formula of flesh and the eye and the other parts must always be stated without eliminating the matter.",
+   "stance": "Aristotle holds that natural things must be defined like 'snub', with their matter included, and not like 'concave'.",
+   "position": "essence",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Book K (XI), ch. 7, [2212]",
+   "quote": "of these themselves the last named is best; for it deals with the highest of existing things",
+   "stance": "Aristotle ranks theology, the science of separable and unmovable being, above physics and mathematics as the best of the theoretical sciences.",
+   "position": "queen",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book K (XI), ch. 7, [2213]",
+   "quote": "the knowledge of it must be different and prior to physics and universal because it is prior.",
+   "stance": "Aristotle argues that if unmovable substance exists, the science of it is first and therefore universal.",
+   "position": "theology",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book K (XI), ch. 8, [2227]",
+   "quote": "The accidental, then, is what occurs, but not always nor of necessity, nor for the most part.",
+   "stance": "Aristotle defines the accidental as what happens neither necessarily nor usually, and concludes that there is no science of it.",
+   "position": "accident",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book K (XI), ch. 8, [2234]",
+   "quote": "chance and the possibility of a thing’s either occurring or not occurring are removed entirely from the range of events.",
+   "stance": "Aristotle argues that if accidents had necessary causal chains like essential events, everything would be necessary, which he treats as unacceptable.",
+   "position": "contingent",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book K (XI), ch. 8, [2236]",
+   "quote": "Luck is a cause accidentally effecting such events adapted to an end as are usually effected by will.",
+   "stance": "Aristotle holds that luck is an incidental cause in the sphere of purposive action, indeterminate and obscure to human calculation.",
+   "position": "accident",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book K (XI), ch. 8, [2237]",
+   "quote": "If, then, luck or spontaneity is a cause of the material universe, reason and nature are causes",
+   "stance": "Aristotle argues that essential causes such as reason and nature are prior to chance, even as causes of the universe.",
+   "position": "final",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book K (XI), ch. 9, [2247]",
+   "quote": "Each kind of thing being divided into the potential and the completely real, I call the actuality of the potential as such, movement.",
+   "stance": "Aristotle defines movement as the actuality of what is potential precisely as potential, lasting only while that actualization goes on.",
+   "position": "potency-act",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book K (XI), ch. 10, [2274]",
+   "quote": "And evidently the infinite cannot exist actually. For then any part of it that might be taken would be infinite",
+   "stance": "Aristotle denies that the infinite exists actually or as an independent substance; it can only be an attribute of something else.",
+   "position": "potential",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book K (XI), ch. 10, [2276]",
+   "quote": "there is no such body apart from the elements ; for everything can be resolved into that of which it consists",
+   "stance": "Aristotle rejects a primary body beyond the simple bodies, since analysis of things never yields anything but the elements.",
+   "position": "chemical",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book K (XI), ch. 10, [2293]",
+   "quote": "every sensible body is in a place, and there are six kinds of place, but these cannot exist in an infinite body.",
+   "stance": "Aristotle argues that place is always limited and directional, so there can be neither an infinite place nor an infinite body.",
+   "position": "place",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book XI, ch. 11, [2303]",
+   "quote": "Change which is not accidental is found not in all things, but between contraries, and their intermediates, and between contradictories.",
+   "stance": "Aristotle holds that non-accidental change runs only between opposites, which yields generation, destruction and movement as its three kinds.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book XI, ch. 12, [2317]",
+   "quote": "there must be three kinds of movement—of quality, of quantity, of place.",
+   "stance": "Movement proper occurs only in quality, quantity and place, not in substance, relation, action or passion, since only the former admit contraries.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book XI, ch. 12, [2328]",
+   "quote": "Now since of an infinite number of terms there is not a first, the first in this series will not exist",
+   "stance": "There can be no change of change, because an infinite regress with no first term would mean nothing could come to be or move.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book XI, ch. 12, [2347]",
+   "quote": "two things are called continuous when the limits of each, with which they touch and are kept together, become one and the same",
+   "stance": "Aristotle distinguishes the successive, the contiguous and the continuous, and so separates points, which touch, from units, which only succeed one another.",
+   "position": "continuous-discrete",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book XII, ch. 1, [2351]",
+   "quote": "SUBSTANCE is the subject of our inquiry ; for the principles and the causes we are seeking are those of substances.",
+   "stance": "Substance is primary among beings; the other categories are not being in the full sense and cannot exist apart.",
+   "position": "substance",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book XII, ch. 1, [2360]",
+   "quote": "but the third kind belongs to another science, if there is no principle common to it and to the other kinds.",
+   "stance": "Sensible substances belong to physics, while immovable substance is the object of a distinct science.",
+   "position": "first-philosophy",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book XII, ch. 2, [2365]",
+   "quote": "all things come to be out of that which is, but is potentially, and is not",
+   "stance": "Change passes from potential to actual being through an underlying matter, so things do not arise from sheer non-being.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book XII, ch. 2, [2373]",
+   "quote": "two being the pair of contraries of which one is definition and form and the other is privation",
+   "stance": "The principles of changeable things are three: form, privation and matter.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book XII, ch. 3, [2376]",
+   "quote": "For things come into being either by art or by nature or by luck or by spontaneity.",
+   "stance": "Luck and spontaneity are sources of coming-to-be alongside art and nature, being privations of those two.",
+   "position": "accident",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book XII, ch. 3, [2384]",
+   "quote": "nature is a principle in the thing itself (for man begets man",
+   "stance": "Nature is a source of movement within the thing itself, whereas art is a source located in something else.",
+   "position": "inner-principle",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book XII, ch. 3, [2384]",
+   "quote": "e.g. the soul may be of this sort—not all soul but the reason",
+   "stance": "Some form may survive the composite, possibly the rational part of the soul but not the whole soul.",
+   "position": "intellect",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book XII, ch. 3, [2390]",
+   "quote": "Evidently then there is no necessity, on this ground at least, for the existence of the Ideas.",
+   "stance": "Separate Ideas are not needed to explain generation, since an individual parent or the art already supplies the form.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book XII, ch. 4, [2392]",
+   "quote": "in a sense different, but in a sense, if one speaks universally and analogically, they are the same for all.",
+   "stance": "Different kinds of things have different causes and principles, which are nevertheless the same by analogy.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book XII, ch. 5, [2439]",
+   "quote": "For while man is the cause of man universally, there zs no universal man",
+   "stance": "The proximate causes of individuals are individuals; no separately existing universal causes anything.",
+   "position": "in-things",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book XII, ch. 6, [2446]",
+   "quote": "it is necessary that there should be an eternal unmovable substance.",
+   "stance": "Because movement and time are eternal and substances are primary, there must be an eternal, unmoving substance.",
+   "position": "mover",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book XII, ch. 6, [2446]",
+   "quote": "Nor can time come into being or cease to be; for there could not be a before and an after",
+   "stance": "Time has no beginning or end and is either identical with movement or an attribute of it.",
+   "position": "number",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book XII, ch. 6, [2447]",
+   "quote": "There must, then, be such a principle, whose very essence is actuality.",
+   "stance": "Eternal movement requires a first moving principle that is pure actuality without matter; Forms that do not act cannot explain it.",
+   "position": "first-cause",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book XII, ch. 6, [2456]",
+   "quote": "Now nothing is moved at random, but there must be some cause",
+   "stance": "Those who posit everlasting movement must still say why it moves as it does, since nothing moves at random.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book XII, ch. 6, [2459]",
+   "quote": "Therefore chaos or night did not exist for an infinite time, but the same things have always existed",
+   "stance": "Because actuality precedes potency, the world did not arise from primal night but has always existed in cycle or under law.",
+   "position": "eternal",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book XII, ch. 7, [2472]",
+   "quote": "something which is always moved with an unceasing motion, which is motion in a circle",
+   "stance": "The outermost heaven moves eternally in a circle, as both theory and observation show, and so must be eternal.",
+   "position": "spheres",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book XII, ch. 7, [2472]",
+   "quote": "the apparent good is the object of appetite, and the real good is the primary object of rational desire.",
+   "stance": "Desire follows thought: the object of desire and thought moves without being moved, and rational desire aims at the real good.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book XII, ch. 7, [2483]",
+   "quote": "produces motion by being loved, and by that which it moves, it moves all other things.",
+   "stance": "The unmoved first mover moves the heavens, and through them everything, as a final cause that is loved.",
+   "position": "mover",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book XII, ch. 7, [2483]",
+   "quote": "The first mover, then, of necessity exists; and in so far as it is necessary, it is good",
+   "stance": "The first mover exists necessarily, in the sense that it cannot be otherwise, and is therefore good and a first principle.",
+   "position": "necessary-being",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book XII, ch. 7, [2484]",
+   "quote": "On such a principle, then, depend the heavens and the world of nature.",
+   "stance": "Aristotle holds that the heavens and all nature depend on a first principle that moves as an end.",
+   "position": "first-cause",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book XII, ch. 7, [2492]",
+   "quote": "the act of contemplation is what is most pleasant and best.",
+   "stance": "Contemplation is the best and most pleasant activity, which God enjoys always and we only for a short time.",
+   "position": "contemplation",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book XII, ch. 7, [2492]",
+   "quote": "thought thinks itself because it shares the nature of the object of thought",
+   "stance": "In grasping its object thought becomes identical with it and so thinks itself, and this possession is the divine element in thought.",
+   "position": "intellect",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book XII, ch. 7, [2492]",
+   "quote": "the actuality of thought is life, and God is that actuality; and God’s essential actuality is life most good and eternal.",
+   "stance": "God is an eternal, supremely good living being whose life is the activity of thought.",
+   "position": "mover",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book XII, ch. 7, [2493]",
+   "quote": "the first thing is not seed but the complete being",
+   "stance": "Against the Pythagoreans and Speusippus, Aristotle holds that the complete and best is prior at the beginning, not a late product of incomplete origins.",
+   "position": "origin",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book XII, ch. 7, [2503]",
+   "quote": "it cannot have infinite magnitude because there is no infinite magnitude at all.",
+   "stance": "The first mover has no magnitude, since it has infinite power that no finite magnitude could hold and no infinite magnitude exists.",
+   "position": "potential",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book XII, ch. 8, [2526]",
+   "quote": "the number of all the spheres—those which move the planets and those which counteract these—will be fifty-five.",
+   "stance": "Building on Eudoxus and Callippus, Aristotle posits nested moving and counteracting spheres to explain the observed planetary motions, each movement tied to an eternal unmoved substance.",
+   "position": "spheres",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book XII, ch. 8, [2532]",
+   "quote": "So the unmovable first mover is one both in formula and in number",
+   "stance": "There is only one heaven, because its first mover is without matter and therefore numerically one.",
+   "position": "ordered",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book XII, ch. 8, [2538]",
+   "quote": "added later in mythical form with a view to the persuasion of the multitude and to its legal and utilitarian expediency",
+   "stance": "The ancient insight that the first substances are divine is inspired, but its human and animal gods are later myth added to persuade the many and serve law.",
+   "position": "myth",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Book XII, ch. 8, [2540]",
+   "quote": "probably each art and science has often been developed as far as possible and has again perished",
+   "stance": "Arts and sciences have probably arisen and perished many times, with ancient opinions about the gods surviving as relics.",
+   "position": "cycles",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book XII, ch. 9, [2547]",
+   "quote": "Therefore it must be itself that thought thinks (since it is the most excellent of things), and its thinking is a thinking on thinking.",
+   "stance": "The divine mind, to be the best, thinks only itself, without change.",
+   "position": "mover",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book XII, ch. 10, [2557]",
+   "quote": "For the good is found both in the order and in the leader, and more in the latter",
+   "stance": "The universe holds its highest good both as a separate principle and as the order of its parts, as an army does, but chiefly in the former.",
+   "position": "end",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book XII, ch. 10, [2557]",
+   "quote": "And all things are ordered together somehow, but not all alike,—both fishes and fowls and plants",
+   "stance": "The world is a connected whole in which all things are ordered to one end, though with differing degrees of regularity, as free people, slaves and beasts are in a household.",
+   "position": "ordered",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book XII, ch. 10, [2569]",
+   "quote": "For there is nothing contrary to that which is primary",
+   "stance": "Contraries cannot be the ultimate principles, since they need a substratum and what is primary has no contrary.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book XII, ch. 10, [2574]",
+   "quote": "‘The rule of many is not good; one is the ruler.’",
+   "stance": "Aristotle cites Homer to conclude that the universe must be governed by a single principle, not many unconnected ones.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XIII, ch. 2, [2621]",
+   "quote": "they are not prior to sensibles in being, but only in formula, and that they cannot in any way exist separately.",
+   "stance": "Mathematical objects are neither separate substances nor entities lodged in sensible things, though they are prior in definition.",
+   "position": "abstraction",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book XIII, ch. 2, [2620]",
+   "quote": "those things are prior in substance which when separated from other things surpass them in the power of independent existence",
+   "stance": "Priority in substance means capacity for independent existence, which differs from priority in definition.",
+   "position": "substance",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XIII, ch. 3, [2627]",
+   "quote": "the objects of mathematics exist, and with the character ascribed to them by mathematicians.",
+   "stance": "Mathematics truly treats sensible things, not as sensible but only as bodies, planes, lines or units, so its objects exist in this qualified way.",
+   "position": "abstraction",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book XIII, ch. 3, [2634]",
+   "quote": "in proportion as we are dealing with things which are prior in formula and simpler, our knowledge will have more accuracy",
+   "stance": "A science is more precise the simpler its object, so abstracting from magnitude and movement increases accuracy.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XIII (M), ch. 3, par. 2635",
+   "quote": "Each question will be best investigated in this way—by supposing separate what is not separate, as the arithmetician and the geometer do.",
+   "stance": "Aristotle holds that mathematicians rightly study real things by treating as separate some aspect of them that does not exist separately.",
+   "position": "abstraction",
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book XIII (M), ch. 3, par. 2635",
+   "quote": "for being has two forms—it 30 exists not only in complete reality but also as matter.",
+   "stance": "Aristotle holds that mathematical objects can truly be said to exist because being includes existence as matter as well as in complete reality.",
+   "position": "many-senses",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book XIII (M), ch. 3, par. 2640",
+   "quote": "symmetry and definiteness, which the mathematical sciences demonstrate in a special degree.",
+   "stance": "Aristotle holds that order, symmetry and definiteness are the chief forms of beauty, so mathematics does speak of the beautiful and treats it as a kind of cause.",
+   "position": "form",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book XIII (M), ch. 4, par. 2644",
+   "quote": "so that if knowledge or thought is to have an object, there must be some other and permanent entities",
+   "stance": "Aristotle reports that believers in Ideas accepted Heraclitean flux and so concluded that knowledge needs permanent objects apart from sensible things.",
+   "position": "forms",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book XIII (M), ch. 4, par. 2649",
+   "quote": "For two things may be fairly ascribed to Socrates—inductive arguments and universal definition, both of which are concerned with the 30 starting-point",
+   "stance": "Aristotle credits Socrates with inductive argument and universal definition, both bearing on the starting-points of science.",
+   "position": "to-universal",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book XIII (M), ch. 4, par. 2649",
+   "quote": "But Socrates did not make the universals or the definitions exist apart; his successors, however, gave them separate existence",
+   "stance": "Aristotle distinguishes Socrates, who sought universals without separating them, from his successors, who made them separately existing Ideas.",
+   "position": "in-things",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book XIII (M), ch. 4, par. 2651",
+   "quote": "Again, of the ways in which it is proved that the Forms exist, none is convincing",
+   "stance": "Aristotle argues that no proof of separate Forms succeeds, since each is either invalid or implies Forms its own supporters reject.",
+   "position": null,
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Book XIII (M), ch. 5, par. 2675",
+   "quote": "to say that they are patterns and the other things share in them is to use empty words and poetical metaphors.",
+   "stance": "Aristotle dismisses the account of Ideas as patterns in which things participate as empty metaphor that explains nothing.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book XIII (M), ch. 5, par. 2684",
+   "quote": "how, therefore, could the Ideas, being substances of things, exist apart?",
+   "stance": "Aristotle argues that the substance of a thing cannot exist apart from the thing, so Ideas cannot be separate substances.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book XIII (M), ch. 5, par. 2685",
+   "quote": "Yet though the Forms exist, still things do not come into being, unless there is something to move them",
+   "stance": "Aristotle argues that Forms do not explain coming to be, which needs a moving cause and can occur without any Form.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book XIII (M), ch. 7, par. 2759",
+   "quote": "by a fiction I mean that which is brought in forcibly to suit a hypothesis.",
+   "stance": "Aristotle condemns differences among units as an absurd fiction, forced in only to rescue the theory of ideal numbers.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XIII (M), ch. 8, par. 2792",
+   "quote": "but that bodies should be composed of numbers, and that this should be mathematical number, is impossible.",
+   "stance": "Aristotle rejects the Pythagorean view that bodies are made of numbers, since units lack magnitude and magnitudes cannot be composed of indivisibles.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XIII (M), ch. 8, par. 2793",
+   "quote": "evidently number has no such nature as those who make it separable construct for it.",
+   "stance": "Aristotle concludes that number is not a self-subsistent reality, because every way of conceiving it as separate fails.",
+   "position": "abstraction",
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book XIII (M), ch. 8, par. 2798",
+   "quote": "for infinite number is 1084? neither odd nor even, but the generation of numbers is always",
+   "stance": "Aristotle argues that a separately existing number series cannot be infinite, since every generated number is either odd or even.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book XIII (M), ch. 8, par. 2812",
+   "quote": "for each of the units is part of the number as its matter, and the number acts as form.",
+   "stance": "Aristotle holds that the unit is prior to number as matter but number prior as form, and that units exist in a number only potentially.",
+   "position": "whole",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book XIII, ch. 8, ¶2820",
+   "quote": "they conducted their inquiry at the same time from the standpoint of mathematics and from that of universal formulae",
+   "stance": "Aristotle traces the Platonists' confusion about the unit to treating unity both as a material part of number and as a universal form, which one thing cannot be at once.",
+   "position": null,
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XIII, ch. 9, ¶2855",
+   "quote": "All these objections and others of the sort make it evident that number and spatial magnitudes cannot exist apart from things.",
+   "stance": "Aristotle concludes that numbers and geometrical magnitudes have no existence separate from sensible things.",
+   "position": "abstraction",
+   "weight": 3,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book XIII, ch. 9, ¶2866",
+   "quote": "And Socrates gave the impulse to this theory, as we said before,’ by means of his definitions, but he did not separate them",
+   "stance": "Aristotle holds that Socrates' search for definitions prompted the theory of Ideas, but that Socrates rightly did not separate universals from particulars.",
+   "position": "socratic",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book XIII, ch. 9, ¶2869",
+   "quote": "it is not possible to get knowledge, but the separation is the cause of the objections that arise with regard to the Ideas.",
+   "stance": "Aristotle holds that universals are needed for knowledge, but that setting them apart as separate Forms causes the theory's difficulties.",
+   "position": "immanent",
+   "weight": 3,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book XIII, ch. 10, ¶2876",
+   "quote": "(2) Again, the elements will not be even knowable; for they are not universal, and knowledge is of universals.",
+   "stance": "Aristotle poses the dilemma that if first principles are individual they cannot be known, since demonstration and definition concern universals.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book XIII, ch. 10, ¶2881",
+   "quote": "non-substance will be 10877 prior to substance ; for the universal is not a substance, and the element or principle is universal",
+   "stance": "Aristotle argues the other horn of the dilemma: universal principles would make something that is not substance prior to substance, since a universal is no substance.",
+   "position": "in-things",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book XIII, ch. 10, ¶2882",
+   "quote": "The potency, being, as matter, universal and indefinite, deals with the universal and indefinite ; but the actuality, being definite, deals with a definite object",
+   "stance": "Aristotle resolves the dilemma by holding that potential knowledge is of the universal, while actual knowing is of a definite individual.",
+   "position": null,
+   "weight": 3,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book XIV, ch. 1, ¶2886",
+   "quote": "No contrary, then, is the first principle of all things in the full sense; the first principle is something different.",
+   "stance": "Aristotle argues against all who make contraries first principles, because contraries always belong to an underlying subject that would be prior to them.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book XIV, ch. 1, ¶2888",
+   "quote": "‘the one’ means the measure of some plurality, and ‘number’ means a measured 5 plurality and a plurality of measures.",
+   "stance": "Aristotle holds that unity is not itself a substance but the measure in each kind, and that number is a measured plurality.",
+   "position": "measure",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Book XIV, ch. 1, ¶2897",
+   "quote": "the relative is least of all things—of all the categories—a real thing or substance, and is posterior to quality and quantity",
+   "stance": "Aristotle argues that the relative, including the Platonists' great and small, is the least real category and cannot serve as the matter of substance.",
+   "position": "category",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book XIV, ch. 2, ¶2909",
+   "quote": "They cannot, then, be eternal, since that which is capable of not existing is not eternal",
+   "stance": "Aristotle argues that nothing composed of material elements can be eternal, since whatever has potentiality can fail to exist; eternal substance must be actuality.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book XIV, ch. 2, ¶2914",
+   "quote": "if ‘being’ has many senses (for it means sometimes substance, sometimes quality, sometimes quantity, and at other times the other categories)",
+   "stance": "Aristotle argues that the Platonists answer Parmenides in an obsolete way, ignoring that being has many senses according to the categories.",
+   "position": "many-senses",
+   "weight": 3,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book XIV, ch. 2, ¶2917",
+   "quote": "generation proceeds from the latter, man from that which is not man but potentially man, and white from that which is not white",
+   "stance": "Aristotle holds that things come to be not from sheer non-being or falsity but from what potentially is them.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book XIV, ch. 2, ¶2917",
+   "quote": "For neither do geometers assume anything false (for the proposition in question is extraneous to the inference)",
+   "stance": "Aristotle denies that geometers reason from falsehoods, since the false description of a drawn line forms no premise of their proof.",
+   "position": "suppose",
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XIV, ch. 3, ¶2939",
+   "quote": "the Pythagoreans, because they saw many attributes of numbers belonging to sensible bodies, supposed real things to be numbers",
+   "stance": "Aristotle reports that the Pythagoreans made things consist of numbers, and faults them for building bodies with weight out of what is weightless.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book XIV, ch. 3, ¶2955",
+   "quote": "But the observed facts show that nature is not a series of episodes",
+   "stance": "Aristotle objects that accounts leaving numbers, magnitudes and bodies unconnected are wrong because nature is a connected order, not a badly plotted tragedy.",
+   "position": "order",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book XIV, ch. 3, ¶2959",
+   "quote": "But it is not hard to assume any random hypotheses and spin out a long string of conclusions.",
+   "stance": "Aristotle condemns the Platonists for inventing arbitrary assumptions, foreign to mathematics, to join mathematical objects to the Ideas.",
+   "position": "feign",
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book XIV (N), ch. 3, [2962]",
+   "quote": "It is strange also to attribute generation to eternal things, or rather this is one of the things that are impossible.",
+   "stance": "Aristotle holds that eternal things cannot be generated, so an account that produces eternal numbers is impossible.",
+   "position": null,
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book XIV (N), ch. 3, [2967]",
+   "quote": "we are investigating the principles at work in wuchangeable things",
+   "stance": "Aristotle sets physical theories aside because the present inquiry concerns the principles of unchangeable things.",
+   "position": "first-philosophy",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Book XIV (N), ch. 4, [2976]",
+   "quote": "they say that not those who are first in time, e.g. Night and Heaven or Chaos or Ocean, reign and",
+   "stance": "Aristotle reports that the old poets give rule to Zeus rather than to the first in time, while some who mix myth with argument make the original generator the Best.",
+   "position": "poets",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book XIV (N), ch. 4, [2977]",
+   "quote": "Therefore to say that the first principle is good is probably correct",
+   "stance": "Aristotle holds that the eternal, self-sufficient first principle is good by nature, but denies that it can be the One as an element of numbers.",
+   "position": null,
+   "weight": 3,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book XIV (N), ch. 4, [2983]",
+   "quote": "the matter is that which is potentially each thing, e.g. that of actual fire is that which is potentially fire",
+   "stance": "Aristotle argues that making the bad a contrary material principle leads to the absurdity that the bad is just the potentially good.",
+   "position": null,
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book XIV (N), ch. 4, [2984]",
+   "quote": "partly because they make every principle an element, partly because they make contraries principles, partly because they make the one a principle",
+   "stance": "Aristotle traces the absurdities to treating every principle as an element, contraries and the one as principles, and numbers as separable first substances.",
+   "position": null,
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book XIV (N), ch. 5, [2987]",
+   "quote": "it is a man that produces a man, and the seed is not first.",
+   "stance": "Aristotle holds that the complete is prior to the incomplete, so first principles cannot be indefinite beginnings from which perfection later grows.",
+   "position": "origin",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book XIV (N), ch. 5, [2989]",
+   "quote": "place is peculiar to the individual things, and hence they are separable in place",
+   "stance": "Aristotle holds that place belongs to individual things, whereas mathematical objects are nowhere, so generating place along with solids is strange.",
+   "position": null,
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book XIV (N), ch. 5, [2996]",
+   "quote": "all things that come in this way come also from something else which does persist.",
+   "stance": "Aristotle holds that coming to be from a contrary also requires a persisting subject, which the generation of number from contraries overlooks.",
+   "position": "contraries",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book XIV (N), ch. 5, [3008]",
+   "quote": "but the essence is that there is so much of one thing to so much of another in the mixture",
+   "stance": "Aristotle holds that the essence of a thing such as flesh or bone is the ratio of its mixture, while number is only its matter.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book XIV (N), ch. 5, [3009]",
+   "quote": "or the number which consists of abstract units, is neither the cause as agent,",
+   "stance": "Aristotle concludes that number is not the efficient, material, formal or final cause of things.",
+   "position": "four-causes",
+   "weight": 3,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book XIV (N), ch. 6, [3021]",
+   "quote": "Surely the champions were seven because there were seven gates or for some other reason, and the Pleias we count as seven",
+   "stance": "Aristotle rejects number mysticism: shared numbers among unlike things are coincidences or conventions of counting, not causes.",
+   "position": null,
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book XIV (N), ch. 6, [3032]",
+   "quote": "the odd, the straight, the equal, the potencies of certain numbers, are in the catalogue è of the beautiful.",
+   "stance": "Aristotle grants that goodness and beauty can be predicated of mathematical features as thinkers conceive them, though this does not make them causes of nature.",
+   "position": "form",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book XIV (N), ch. 6, [3032]",
+   "quote": "For in each category of being an analogous term is",
+   "stance": "Aristotle holds that correspondences across categories, such as straight in length and plane in surface, are unities by analogy.",
+   "position": "analogy",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book XIV (N), ch. 6, [3035]",
+   "quote": "the objects of mathematics are not separable from sensible things, as some say, and that they are not the first principles.",
+   "stance": "Aristotle concludes that mathematical objects do not exist apart from sensible things and are not the first principles of reality.",
+   "position": "abstraction",
+   "weight": 3,
+   "part": 19,
+   "found": true
+  }
+ ]
+}

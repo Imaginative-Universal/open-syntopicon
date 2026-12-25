@@ -1,0 +1,290 @@
+{
+ "entries": [
+  {
+   "idea": "being",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    27,
+    28,
+    76
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    3,
+    43,
+    45,
+    63
+   ]
+  },
+  {
+   "idea": "change",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    5,
+    13
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    8,
+    58,
+    62,
+    63
+   ]
+  },
+  {
+   "idea": "emptiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    25,
+    61,
+    64,
+    71
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    38,
+    47,
+    49,
+    64,
+    79
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    37,
+    75,
+    76,
+    78,
+    79
+   ]
+  },
+  {
+   "idea": "logic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    39,
+    47,
+    77
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    87,
+    88
+   ]
+  },
+  {
+   "idea": "relation",
+   "verdict": "partly",
+   "problem": "The stance presents mutual dependence as the settled account of fire and fuel, but chapter 10 argues that such dependence leaves neither term able to be established.",
+   "stance": "Things that depend on each other have no independent existence.",
+   "note": "Actor and act occur only in dependence on each other. Chapter 10 presses further with fire and fuel. If each needs the other to be established, neither can be established first. Pleasant and unpleasant fail in the same way.",
+   "evidence": [
+    11,
+    16,
+    19,
+    54
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    18,
+    36,
+    46,
+    52,
+    83
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    57,
+    62,
+    66,
+    67,
+    74
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    59,
+    60
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "time",
+   "weight": 3,
+   "stance": "Past, present and future have no real existence.",
+   "note": "Present and future cannot be established in dependence on the past. They cannot be established without it either. Time also has no existence apart from things. Since things do not inherently exist, time does not.",
+   "positions": [],
+   "where": "MMK ch. 19",
+   "evidence": [
+    41,
+    42
+   ]
+  },
+  {
+   "idea": "same-other",
+   "weight": 2,
+   "stance": "Dependent things are neither the same nor different.",
+   "note": "Goer and going are neither identical nor distinct. An other is other only in dependence on another. Chapter 27 applies this to past lives. The earlier person was not simply someone else, yet was not the same person.",
+   "positions": [
+    "identity",
+    "the-other"
+   ],
+   "where": "MMK ch. 2; ch. 14; 18.10; 27.9-11; 27.22",
+   "evidence": [
+    5,
+    26,
+    40,
+    84,
+    86
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 2,
+   "stance": "Desire, hatred and confusion arise from conceptual thought.",
+   "note": "Chapter 23 traces the afflictions to how things are construed as pleasant or unpleasant. They therefore have no nature of their own. No self can be established as their owner. When confusion stops, ignorance and compulsive action stop too.",
+   "positions": [
+    "judgment"
+   ],
+   "where": "MMK ch. 23",
+   "evidence": [
+    51,
+    52,
+    54,
+    56
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "Acts bear fruit only because they lack fixed nature.",
+   "note": "Chapter 17 voices the view that an act persists like an unpaid debt until it bears fruit. Nāgārjuna likens acts, agents and fruits to a mirage. He still refuses to say that deeds are wasted or their results fall on others.",
+   "positions": [
+    "karma"
+   ],
+   "where": "MMK 8.5-6; ch. 17; 24.33-35; 27.11",
+   "evidence": [
+    15,
+    33,
+    34,
+    35,
+    69,
+    70,
+    85
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "Craving leads to rebirth, yet has no independent reality.",
+   "note": "Chapter 6 finds desire and the desirous one established neither together nor apart. Chapter 23 removes desire's object, the pleasant. Chapter 26 gives its place in the chain of rebirth: feeling conditions craving, and craving leads to clinging.",
+   "positions": [
+    "root-suffering"
+   ],
+   "where": "MMK ch. 6; 23.12; 26.6",
+   "evidence": [
+    11,
+    55,
+    81
+   ]
+  },
+  {
+   "idea": "sense",
+   "weight": 2,
+   "stance": "Neither the senses nor their objects exist by themselves.",
+   "note": "Chapter 3 argues that seeing does not see itself, and asks how it could then see anything else. The argument extends to the other senses. Chapter 23 compares the six sense objects to mirages, dreams and gandharva cities.",
+   "positions": [
+    "deceive"
+   ],
+   "where": "MMK ch. 3; 23.8",
+   "evidence": [
+    6,
+    53
+   ]
+  },
+  {
+   "idea": "eternity",
+   "weight": 2,
+   "stance": "Samsara has no beginning and no end.",
+   "note": "Chapter 11 cites the Buddha that the round of rebirth has no beginning or end, and so no before or after. Permanence is also rejected as an extreme view. Since all things are empty, such views have no object or holder.",
+   "positions": [
+    "world-eternal"
+   ],
+   "where": "MMK 11.1-2; 15.10; 27.29",
+   "evidence": [
+    20,
+    28,
+    87
+   ]
+  }
+ ]
+}

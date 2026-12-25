@@ -1,0 +1,290 @@
+{
+ "entries": [
+  {
+   "idea": "astronomy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    228,
+    229,
+    236,
+    242,
+    244,
+    254,
+    280,
+    291
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    15,
+    94,
+    219,
+    221,
+    334
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    36,
+    37,
+    38,
+    227
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    324,
+    325,
+    329,
+    330
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    332,
+    217,
+    320
+   ]
+  },
+  {
+   "idea": "induction",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    219,
+    221,
+    222,
+    234,
+    276,
+    333
+   ]
+  },
+  {
+   "idea": "infinity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    42,
+    47,
+    49
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "verdict": "partly",
+   "problem": "The book does not use synthetic geometry throughout, since it also relies on limits, equations, infinite series and numerical approximation.",
+   "stance": "Geometry is the exact part of universal mechanics.",
+   "note": "The Preface founds geometry in mechanical practice, as the part of universal mechanics that demonstrates measuring. Proofs are mainly geometrical and rest on limiting ratios. Newton also uses equations, converging series and approximations. Book III builds natural philosophy on these mathematical principles.",
+   "evidence": [
+    3,
+    43,
+    63,
+    67,
+    74,
+    85,
+    145,
+    218
+   ]
+  },
+  {
+   "idea": "matter",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    10,
+    163,
+    200,
+    222,
+    224,
+    225
+   ]
+  },
+  {
+   "idea": "mechanics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    26,
+    28,
+    29
+   ]
+  },
+  {
+   "idea": "physics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    5,
+    115
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    36,
+    198,
+    243,
+    333
+   ]
+  },
+  {
+   "idea": "space",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    20,
+    23
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    363
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "quantity",
+   "weight": 2,
+   "stance": "Quantities grow by continuous flux, and their ratios have limits.",
+   "note": "Book II, Lemma II treats quantities as variable, increasing or decreasing by a perpetual flux. Moments are their nascent beginnings, not small finite parts. Book I, Lemma I holds that ratios converging within any given difference become ultimately equal.",
+   "positions": [
+    "ratio",
+    "measure"
+   ],
+   "where": "Book I, Section I, Lemma I; Book II, Section II, Lemma II",
+   "evidence": [
+    42,
+    142,
+    143,
+    353
+   ]
+  },
+  {
+   "idea": "principle",
+   "weight": 2,
+   "stance": "Laws of motion are axioms confirmed by experiment.",
+   "note": "Newton sets down the three laws as axioms. The Scholium says mathematicians have received them and many experiments confirm them. Book III calls such principles mathematical rather than philosophical, and from them deduces the motions of the heavens.",
+   "positions": [
+    "axioms"
+   ],
+   "where": "Axioms, or Laws of Motion, with Scholium; Book III, Introduction and Prop. XIII",
+   "evidence": [
+    26,
+    28,
+    29,
+    34,
+    218,
+    243
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "We know properties and motions, not inner substances.",
+   "note": "In bodies we see only figures and colours, and their real substance is unknown. True motions are hard to tell from apparent ones, but forces give evidence. The tension in a cord joining two globes can reveal their true motion.",
+   "positions": [
+    "limits",
+    "causes"
+   ],
+   "where": "Scholium to the Definitions; General Scholium",
+   "evidence": [
+    25,
+    329
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Nature is simple and does nothing in vain.",
+   "note": "Rule I grounds economy of explanation in nature itself, which is pleased with simplicity. Rule II therefore assigns like effects to like causes, as with the light of a fire and of the sun. Rule III relies on nature's uniformity.",
+   "positions": [
+    "order"
+   ],
+   "where": "Book III, Rules of Reasoning in Philosophy, Rules I-III",
+   "evidence": [
+    220,
+    221,
+    222
+   ]
+  },
+  {
+   "idea": "sense",
+   "weight": 1,
+   "stance": "Philosophy must look past sensible measures to things themselves.",
+   "note": "The parts of absolute space cannot be seen, so common life uses sensible measures instead. Philosophy must abstract from the senses. Later, Newton says the mutual gravitation of ordinary bodies is real though too weak for the senses to observe.",
+   "positions": [],
+   "where": "Scholium to the Definitions; Book III, Prop. VII, Cor. 1",
+   "evidence": [
+    21,
+    237
+   ]
+  },
+  {
+   "idea": "theology",
+   "weight": 1,
+   "stance": "Discourse about God from appearances belongs to natural philosophy.",
+   "note": "The General Scholium places reasoning about God within natural philosophy when it starts from appearances. Newton argues from contrivances and final causes. He also sets a limit: we do not know the substance of bodies, and much less that of God.",
+   "positions": [
+    "natural"
+   ],
+   "where": "Book III, General Scholium",
+   "evidence": [
+    329,
+    330
+   ]
+  }
+ ]
+}

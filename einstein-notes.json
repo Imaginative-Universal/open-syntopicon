@@ -1,0 +1,843 @@
+{
+ "parts": 6,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "notes": [
+  {
+   "idea": "truth",
+   "where": "Part I, I. Physical Meaning of Geometrical Propositions, [21]",
+   "quote": "The concept “true” does not tally with the assertions of pure geometry, because by the word “true” we are eventually in the habit of designating",
+   "stance": "Einstein holds that truth ordinarily means correspondence with a real object, so it does not properly apply to the propositions of pure geometry.",
+   "position": "correspondence",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Part I, I. Physical Meaning of Geometrical Propositions, [21]",
+   "quote": "geometry, however, is not concerned with the relation of the ideas involved in it to objects of experience, but only with the logical connection",
+   "stance": "Einstein holds that pure geometry concerns only the logical connections among its ideas, not their relation to experienced objects.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Part I, I. Physical Meaning of Geometrical Propositions, [21]",
+   "quote": "Now it has long been known that the last question is not only unanswerable by the methods of geometry, but that it is in itself entirely without meaning.",
+   "stance": "Einstein holds that geometry's theorems follow from axioms, but asking whether the axioms themselves are true is meaningless within pure geometry.",
+   "position": "axioms",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Part I, I. Physical Meaning of Geometrical Propositions, [22]",
+   "quote": "Geometrical ideas correspond to more or less exact objects in nature, and these last are undoubtedly the exclusive cause of the genesis of those ideas.",
+   "stance": "Einstein holds that geometrical ideas arise solely from objects in nature.",
+   "position": "from-sense",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Part I, I. Physical Meaning of Geometrical Propositions, [23]",
+   "quote": "Geometry which has been supplemented in this way is then to be treated as a branch of physics.",
+   "stance": "Einstein argues that once distance is tied to practically rigid bodies, geometry becomes a part of physics whose truth can legitimately be questioned.",
+   "position": "geometry",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Part I, I. Physical Meaning of Geometrical Propositions, [25]",
+   "quote": "Of course the conviction of the “truth” of geometrical propositions in this sense is founded exclusively on rather incomplete experience.",
+   "stance": "Einstein holds that belief in the physical truth of geometry rests only on incomplete experience and will prove to have limits.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Part I, II. The System of Co-ordinates, [27]",
+   "quote": "The number of these operations required is the numerical measure of the distance _AB_. This is the basis of all measurement of length.",
+   "stance": "Einstein grounds magnitude of length in the physical operation of repeatedly laying off a standard rod.",
+   "position": "measure",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Part I, III. Space and Time in Classical Mechanics, [45]",
+   "quote": "we entirely shun the vague word “space,” of which, we must honestly acknowledge, we cannot form the slightest conception",
+   "stance": "Einstein rejects any conception of space in itself and replaces motion in space with motion relative to a rigid body of reference.",
+   "position": "relational",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Part I, III. Space and Time in Classical Mechanics, [45]",
+   "quote": "there is no such thing as an independently existing trajectory (lit. “path-curve”[6], but only a trajectory relative to a particular body of reference.",
+   "stance": "Einstein holds that the path of a moving body, such as a dropped stone, exists only relative to a chosen body of reference.",
+   "position": "relativity",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Part I, IV. The Galileian System of Co-ordinates, [49]",
+   "quote": "A body removed sufficiently far from other bodies continues in a state of rest or of uniform motion in a straight line.",
+   "stance": "Einstein states the law of inertia and holds that classical mechanics is valid only in reference systems where it applies.",
+   "position": "inertia",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Part I, V. The Principle of Relativity, [54]",
+   "quote": "natural phenomena run their course with respect to _K′_ according to exactly the same general laws as with respect to _K_.",
+   "stance": "Einstein states the restricted principle of relativity: the general laws of nature are the same in all uniformly moving, non-rotating reference systems.",
+   "position": "principles",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Part I, V. The Principle of Relativity, [56]",
+   "quote": "a principle of such broad generality should hold with such exactness in one domain of phenomena, and yet should be invalid for another",
+   "stance": "Einstein argues it is antecedently improbable that so general a principle would hold exactly in mechanics yet fail elsewhere in nature.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Part I, V. The Principle of Relativity, [58]",
+   "quote": "the most careful observations have never revealed such anisotropic properties in terrestrial physical space, _i.e._ a physical non-equivalence of different directions.",
+   "stance": "Einstein tests the principle by what its failure would predict, and takes the absence of any observed directional effect as strong support.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Part I, VII. The Apparent Incompatibility, [71]",
+   "quote": "_in reality there is not the least incompatibilitiy between the principle of relativity and the law of propagation of light_",
+   "stance": "Einstein holds that the seeming conflict between relativity and the constant speed of light vanishes once the concepts of time and space are analysed.",
+   "position": "apparent",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Part I, VIII. On the Idea of Time in Physics, [75]",
+   "quote": "The concept does not exist for the physicist until he has the possibility of discovering whether or not it is fulfilled in an actual case.",
+   "stance": "Einstein insists that a physical concept such as simultaneity has meaning only if its definition supplies an experimental method of deciding when it applies.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part I, VIII. On the Idea of Time in Physics, [78]",
+   "quote": "in reality neither a _supposition nor a hypothesis_ about the physical nature of light, but a _stipulation_ which I can make of my own freewill",
+   "stance": "The imagined reader, whose answer Einstein builds on, holds that equal light travel times are not a hypothesis but a free stipulation defining simultaneity.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Part I, VIII. On the Idea of Time in Physics, [79]",
+   "quote": "we understand by the “time” of an event the reading (position of the hands) of that one of these clocks which is in the immediate vicinity",
+   "stance": "Einstein defines physical time as the reading of a synchronized clock next to the event, tied to a particular body of reference.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part I, section VIII, paragraph 80",
+   "quote": "This assumption is a physical hypothesis about the law of propagation of light; it must certainly be fulfilled",
+   "stance": "Einstein holds that even the consistency of simultaneity among three events rests on a physical hypothesis about light, which the theory must assume.",
+   "position": "postulate",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Part I, section IX, paragraph 88",
+   "quote": "Every reference-body (co-ordinate system) has its own particular time; unless we are told the reference-body to which the statement of time refers",
+   "stance": "Einstein concludes that simultaneity is relative, so a statement of an event's time means nothing without naming the body of reference.",
+   "position": "relative",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Part I, section X, paragraph 97",
+   "quote": "Thus the length of the train as measured from the embankment may be different from that obtained by measuring in the train itself.",
+   "stance": "Einstein argues that we cannot assume distance is the same for observers in different states of motion, since it depends on how it is measured from each.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Part I, section XI, paragraph 103",
+   "quote": "How have we to modify the considerations of Section VI in order to remove the apparent disagreement between these two fundamental results of experience?",
+   "stance": "Einstein treats the light law and the relativity principle as both given by experience, so the unwarranted assumptions about time and distance must give way.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Part I, section XII, paragraph 136",
+   "quote": "in the theory of relativity the velocity _c_ plays the part of a limiting velocity, which can neither be reached nor exceeded",
+   "stance": "Einstein holds that moving rods shorten and clocks slow relative to a reference system, making light's velocity an unattainable limit for real bodies.",
+   "position": "relativity",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Part I, section XII, paragraph 141",
+   "quote": "are nothing more nor less than the results of measurements obtainable by means of measuring-rods and clocks.",
+   "stance": "Einstein holds that the coordinates of physics are simply measurement results, so transformation equations must tell us how rods and clocks physically behave.",
+   "position": "observer",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Part I, section XIII, paragraph 165",
+   "quote": "Experiment[10] decides in favour of equation (B) derived from the theory of relativity, and the agreement is, indeed, very exact.",
+   "stance": "Einstein holds that experiment, here Fizeau's measurement of light in flowing liquid, decides between the classical and relativistic laws of adding velocities.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Part I, section XIV, paragraph 182",
+   "quote": "General laws of nature are co-variant with respect to Lorentz transformations.",
+   "stance": "Einstein sums up special relativity as a requirement that every general law of nature keep the same form under Lorentz transformations.",
+   "position": "principles",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part I, section XIV, paragraph 183",
+   "quote": "If a general law of nature were to be found which did not satisfy this condition, then at least one of the two fundamental assumptions",
+   "stance": "Einstein holds that the theory guides the search for laws and is also exposed to disproof, since a non-conforming law would refute a postulate.",
+   "position": "test",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Part I, section XV, paragraph 186",
+   "quote": "it has considerably reduced the number of independent hypotheses forming the basis of theory.",
+   "stance": "Einstein judges that simplifying a theory and reducing its independent hypotheses matters far more than changing its predictions.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Part I, section XV, paragraph 207",
+   "quote": "the inertial mass of a body is not a constant but varies according to the change in the energy of the body.",
+   "stance": "Einstein holds that inertial mass measures energy, so the once separate conservation laws of mass and energy become a single law.",
+   "position": "energy",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Part I, section XV, paragraph 216",
+   "quote": "action at a distance with the velocity of light always takes the place of instantaneous action at a distance",
+   "stance": "Einstein holds that relativity replaces Newtonian instantaneous action at a distance with action transmitted at the velocity of light.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Part I, section XVI, paragraph 219",
+   "quote": "no other theory than that of Maxwell and Lorentz has been able to hold its own when tested by experience.",
+   "stance": "Einstein argues that the wide experimental support for electromagnetic theory narrows the possible theories and thereby also supports relativity.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part I, section XVI, paragraph 226",
+   "quote": "The theory of relativity leads to the same law of motion, without requiring any special hypothesis whatsoever",
+   "stance": "Einstein prefers relativity because it derives what Lorentz could obtain only through an added, otherwise unjustified hypothesis about the electron's contraction.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Part I, section XVI, paragraph 227",
+   "quote": "The inherited prejudices about time and space did not allow any doubt to arise as to the prime importance of the Galileian transformation",
+   "stance": "Einstein holds that inherited prejudices about time and space kept physicists from questioning the classical transformation and so from explaining negative experiments.",
+   "position": "critique",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Part I, section XVI, paragraph 228",
+   "quote": "there is no such thing as a “specially favoured” (unique) co-ordinate system to occasion the introduction of the æther-idea",
+   "stance": "Einstein rejects a privileged rest frame and the æther, holding that motion and contraction have meaning only relative to a chosen body of reference.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Part I, XVII, par. 233",
+   "quote": "the world of physical phenomena which was briefly called “world” by Minkowski is naturally four dimensional in the space-time sense.",
+   "stance": "Einstein holds that the physical world is a four-dimensional continuum of individual events, each fixed by three space coordinates and one time coordinate.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Part I, XVII, par. 234",
+   "quote": "The four-dimensional mode of consideration of the “world” is natural on the theory of relativity, since according to this theory time is robbed of its independence.",
+   "stance": "Against the absolute time of classical mechanics, Einstein holds that time depends on the reference system and mixes with space.",
+   "position": "relative",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Part I, XVII, par. 238",
+   "quote": "as a consequence of this purely formal addition to our knowledge, the theory perforce gained clearness in no mean measure.",
+   "stance": "Einstein holds that Minkowski's purely formal mathematical recasting, which treats time like a space coordinate in a Euclidean-like geometry, greatly clarified and advanced the physics.",
+   "position": "language-nature",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Part II, XVIII, par. 252",
+   "quote": "it is not contained in the conceptions of “motion” and “reference-body” and derivable from them; only _experience_ can decide",
+   "stance": "Einstein holds that the principle of relativity cannot be derived a priori from concepts, so only experience can judge whether it is correct.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Part II, XVIII, par. 254",
+   "quote": "All bodies of reference _K, K′_, etc., are equivalent for the description of natural phenomena (formulation of the general laws of nature), whatever may be their state of motion.",
+   "stance": "Einstein proposes as a general principle of relativity that the laws of nature can be formulated equally from any body of reference, however it moves.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part II, XIX, par. 258",
+   "quote": "we have come to regard action at a distance as a process impossible without the intervention of some intermediary medium.",
+   "stance": "Einstein reports that modern physics rejects direct action at a distance and explains attraction, including gravity, through a physically real field in the intervening space.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Part II, XIX, par. 268",
+   "quote": "_The same_ quality of a body manifests itself according to circumstances as “inertia” or as “weight”",
+   "stance": "Einstein holds that the equality of inertial and gravitational mass, long recorded but never interpreted, shows that inertia and weight are one property of a body.",
+   "position": "gravitation",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Part II, XX, par. 275",
+   "quote": "Even though it is being accelerated with respect to the “Galileian space” first considered, we can nevertheless regard the chest as being at rest.",
+   "stance": "Einstein argues that even acceleration is relative, since the man in the pulled chest may consistently regard himself as at rest in a gravitational field.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Part II, XXI, par. 283",
+   "quote": "no person whose mode of thought is logical can rest satisfied with this condition of things.",
+   "stance": "Einstein insists that logical thought demands a reason why some reference bodies should be privileged over others, and will not accept an unexplained preference.",
+   "position": "sufficient-reason",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part II, XXI, par. 284",
+   "quote": "I shall remain astonished and dissatisfied until I have discovered some circumstance to which I can attribute the different behaviour of the two pans.",
+   "stance": "Through the example of two pans on a stove, Einstein holds that a difference in behaviour calls for a real, observable cause, which classical mechanics cannot supply for its privileged frames.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part II, XXII, par. 292",
+   "quote": "The examination of the correctness or otherwise of this deduction is a problem of the greatest importance, the early solution of which is to be expected of astronomers.",
+   "stance": "Einstein holds that the theory's deduction that starlight bends near the sun must be put to the test of astronomical observation.",
+   "position": "test",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Part II, XXII, par. 295",
+   "quote": "No fairer destiny could be allotted to any physical theory, than that it should of itself point out the way to the introduction of a more comprehensive theory",
+   "stance": "Einstein holds that a superseded theory is not overthrown but survives as a limiting case within the more comprehensive theory it led to.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Part II, XXIII, par. 302",
+   "quote": "the space-distribution of this gravitational field is of a kind that would not be possible on Newton’s theory of gravitation.",
+   "stance": "Einstein holds that an observer on a rotating disc may rightly regard himself at rest and treat the outward force as a gravitational field of a non-Newtonian kind.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Part II, XXIII, par. 305",
+   "quote": "in every gravitational field, a clock will go more quickly or less quickly, according to the position in which the clock is situated (at rest).",
+   "stance": "Einstein argues that gravitation makes clock rates vary with position, so no reasonable common time can be defined by clocks at rest in the reference body.",
+   "position": "relative",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Part II, XXIII, paragraph 306",
+   "quote": "This proves that the propositions of Euclidean geometry cannot hold exactly on the rotating disc, nor in general in a gravitational field",
+   "stance": "Einstein argues from measurements on a rotating disc that Euclidean geometry fails in gravitational fields, provided measuring-rods are everywhere taken as unit length.",
+   "position": "curved",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Part II, XXIII, paragraph 306",
+   "quote": "as long as the co-ordinates and times of events have not been defined, we cannot assign an exact meaning to the natural laws",
+   "stance": "Einstein holds that natural laws have no exact meaning until the coordinates and times appearing in them have been defined.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Part II, XXIV, paragraph 316",
+   "quote": "it is possible quite naturally to maintain the point of view that the marble slab is a “Euclidean continuum.”",
+   "stance": "Einstein allows that a heated slab may still be regarded as Euclidean if other things escape the temperature's effect and lengths are compared by a subtler stipulation.",
+   "position": "geometry",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Part II, XXIV, paragraph 317",
+   "quote": "for how else should we define the distance without our proceeding being in the highest measure grossly arbitrary?",
+   "stance": "Einstein argues that if all rods behaved alike and nothing else revealed the distortion, distance ought to be defined by what the rods measure.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Part II, XXIV, paragraph 318",
+   "quote": "Thus it is that mathematicians long ago solved the formal problems to which we are led by the general postulate of relativity.",
+   "stance": "Einstein credits Gauss and Riemann with having worked out, well in advance, the mathematics of non-Euclidean continua that general relativity requires.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Part II, XXVI, paragraph 352",
+   "quote": "we can regard the space-time contintium—accordance with the special theory of relativity—as a “Euclidean” four-dimensional continuum",
+   "stance": "Following Minkowski, Einstein holds that with an imaginary time variable, time enters special relativity as a fourth coordinate of a Euclidean continuum.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Part II, XXVII, paragraph 356",
+   "quote": "according to the general principle of relativity, the space-time continuum cannot be regarded as a Euclidean one",
+   "stance": "Einstein concludes that space-time under general relativity is non-Euclidean, so rigid rods and clocks cannot directly indicate position and time.",
+   "position": "curved",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Part II, XXVII, paragraph 358",
+   "quote": "such encounters constitute the only actual evidence of a time-space nature with which we meet in physical statements.",
+   "stance": "Einstein holds that the only physically real evidence about space and time consists in encounters, or coincidences, of material points.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Part II, XXVII, paragraph 360",
+   "quote": "Every physical description resolves itself into a number of statements, each of which refers to the space-time coincidence of two events",
+   "stance": "Einstein holds that all physical description reduces to statements of coincidences, so arbitrary Gaussian coordinates can fully replace a rigid reference body.",
+   "position": "observer",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Part II, XXVIII, paragraph 363",
+   "quote": "All Gaussian co-ordinate systems are essentially equivalent for the formulation of the general laws of nature.",
+   "stance": "Einstein states as the exact general principle of relativity that the laws of nature hold in the same form under every Gaussian coordinate system.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Part II, XXVIII, paragraph 367",
+   "quote": "a physical definition of time which is made directly with the aid of clocks has by no means the same degree of plausibility",
+   "stance": "Einstein holds that gravitation affects clocks, so time can no longer be defined directly by them as in special relativity; irregular clocks must serve.",
+   "position": "relative",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Part II, XXVIII, paragraph 370",
+   "quote": "The great power possessed by the general principle of relativity lies in the comprehensive limitation which is imposed on the laws of nature",
+   "stance": "Einstein holds that the general principle's strength is that it sharply restricts which laws of nature are admissible.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part II, XXIX, paragraph 375",
+   "quote": "Hereupon we introduce a hypothesis: that the influence of the gravitational field on measuring-rods, clocks and freely-moving material points continues",
+   "stance": "Einstein extends by hypothesis the laws found for coordinate-generated gravitational fields to gravitational fields in general.",
+   "position": "postulate",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Part II, XXIX, paragraph 382",
+   "quote": "The theory of gravitation derived in this way from the general postulate of relativity excels not only in its beauty",
+   "stance": "Einstein counts beauty among the merits of his theory of gravitation, alongside its removal of a defect and its agreement with observation.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Part II, XXIX, paragraph 383",
+   "quote": "Thus the latter theory is obtained here without any particular assumption, whereas Newton had to introduce the hypothesis",
+   "stance": "Einstein holds that Newton's theory survives as a first approximation of general relativity, which derives the inverse-square result that Newton had to assume.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Part II, XXIX, paragraph 385",
+   "quote": "in the case of Mercury it must amount to 43 seconds of arc per century, a result which is strictly in agreement with observation.",
+   "stance": "Einstein holds that general relativity accounts for Mercury's orbital precession, which classical mechanics could explain only through improbable special hypotheses.",
+   "position": "celestial-terrestrial",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Part III, XXX, paragraph 393",
+   "quote": "The stellar universe ought to be a finite island in the infinite ocean of space.",
+   "stance": "Einstein argues that Newton's theory cannot allow a uniformly filled infinite universe but requires a finite stellar island in endless empty space.",
+   "position": "universe",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Part III, XXX, paragraph 395",
+   "quote": "Such a finite material universe would be destined to become gradually but systematically impoverished.",
+   "stance": "Einstein finds the Newtonian island universe unsatisfactory because its light and stars would be lost to infinite space, steadily impoverishing it.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part III, XXX, paragraph 396",
+   "quote": "at the cost of a modification and complication of Newton’s law which has neither empirical nor theoretical foundation.",
+   "stance": "Einstein rejects Seeliger's altered force law as arbitrary, since countless such laws would serve and none rests on observation or general principle.",
+   "position": "feign",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "XXXI, 399",
+   "quote": "The development of non-Euclidean geometry led to the recognition of the fact, that we can cast doubt",
+   "stance": "Einstein holds that non-Euclidean geometry shows we may doubt that space is infinite without contradicting either the laws of thought or experience.",
+   "position": "geometry",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "XXXI, 401",
+   "quote": "The great charm resulting from this consideration lies in the recognition of the fact that",
+   "stance": "Einstein argues through flat beings on a sphere that a universe can be finite in size and yet have no limits, so boundlessness does not imply infinity.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "XXXI, 404",
+   "quote": "By means of this relation the spherical beings can determine the radius of their universe (“world”), even when only a relatively small part",
+   "stance": "Einstein holds that the geometry and size of a universe can be found by measurements made within it, provided the region measured is not too small.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "XXXI, 407",
+   "quote": "To imagine a space means nothing else than that we imagine an epitome of our “space” experience",
+   "stance": "Einstein holds that imagining a space is only imagining the experiences we could have moving rigid bodies, so spherical space is imaginable.",
+   "position": "image",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "XXXI, 410",
+   "quote": "Our experience is far from being sufficient to enable us to answer this question. But the general theory of relativity permits",
+   "stance": "Einstein holds that observation alone cannot yet say whether the universe is finite or infinite, but general relativity can answer with moderate certainty.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "XXXII, 413",
+   "quote": "According to the general theory of relativity, the geometrical properties of space are not independent, but they are determined by matter.",
+   "stance": "Einstein holds that the geometry of space is not given independently but is fixed by the distribution of matter.",
+   "position": "curved",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "XXXII, 415",
+   "quote": "the results of calculation indicate that if matter be distributed uniformly, the universe would necessarily be spherical (or elliptical).",
+   "stance": "Einstein concludes that a universe with any non-zero average density of matter cannot be infinite and quasi-Euclidean but must be finite and quasi-spherical.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Appendix II, 490",
+   "quote": "the “time” _x_4, enters into natural laws in the same form as the space co ordinates",
+   "stance": "Einstein holds that in relativity an imaginary time coordinate enters the laws of nature in exactly the same way as the three space coordinates.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Appendix II, 491",
+   "quote": "From a “happening” in three-dimensional space, physics becomes, as it were, an “existence” in the four-dimensional “world.”",
+   "stance": "Einstein suggests that Minkowski's four-dimensional world turns physics from an account of happenings into an account of something that simply exists.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Appendix III, 498",
+   "quote": "it slurs over the important part played by intuition and deductive thought in the development of an exact science.",
+   "stance": "Einstein denies that exact science advances merely by inductive cataloguing, since intuition and deduction from a few fundamental assumptions drive mature theory.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Appendix III, 498",
+   "quote": "The theory finds the justification for its existence in the fact that it correlates a large number of single observations",
+   "stance": "Einstein holds that the truth of a scientific theory lies in its correlating a large number of individual observations.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Appendix III, 499",
+   "quote": "Corresponding to the same complex of empirical data, there may be several theories, which differ from one another to a considerable extent.",
+   "stance": "Einstein holds that very different theories can fit the same data and agree so closely in testable consequences that it is hard to decide between them.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Appendix III (b), 516",
+   "quote": "Undaunted by the [first world] war and by difficulties of both a material and a psychological nature aroused by the war",
+   "stance": "Einstein honours the British societies for testing his theory by eclipse expeditions despite wartime obstacles, obtaining results that confirmed it.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Appendix III (c), 541",
+   "quote": "If the displacement of spectral lines towards the red by the gravitational potential does not exist, then the general theory of relativity will be untenable.",
+   "stance": "Einstein stakes general relativity on an observable prediction, holding that the theory must be abandoned if the gravitational red shift does not exist.",
+   "position": "test",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Appendix IV, 552",
+   "quote": "In that sense one can say, according to Friedman, that the theory demands an expansion of space.",
+   "stance": "Einstein accepts Friedman's result that, dropping the assumption of a constant world radius, the original field equations naturally require an expanding space.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Appendix IV, 554",
+   "quote": "leads to an origin of this expansion which lies “only” about 109 years ago, while physical astronomy makes it appear likely",
+   "stance": "Einstein admits that the expansion implies a cosmic beginning apparently too recent for the development of stars, a difficulty not yet resolved.",
+   "position": "origin",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Relativity, closing remark, par. 555",
+   "quote": "the theory of expanding space, together with the empirical data of astronomy, permit no decision to be reached about the finite or infinite character",
+   "stance": "Einstein holds that expanding-space theory and astronomical data cannot settle whether three-dimensional space is finite or infinite, although the original static hypothesis implied a finite, closed space.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  }
+ ]
+}

@@ -1,0 +1,891 @@
+{
+ "parts": 4,
+ "read": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "notes": [
+  {
+   "idea": "cause",
+   "where": "Chapter 1, [3]",
+   "quote": "No thing anywhere is ever born from itself, from something else, from both or without a cause.",
+   "stance": "Nāgārjuna denies all four ways a thing could be thought to arise: from itself, another, both, or no cause.",
+   "position": "dependent",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Chapter 1, [3]",
+   "quote": "No thing anywhere is ever born from itself, from something else, from both or without a cause.",
+   "stance": "Nāgārjuna's method is to exhaust the four alternatives and reject each one, without affirming a remaining option.",
+   "position": "beyond",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 1, [23]",
+   "quote": "There is no effect at all in the conditions individually or together. How can that which is not in the conditions",
+   "stance": "Nāgārjuna argues that an effect is neither contained in its conditions nor intelligibly produced by them if absent from them.",
+   "position": "dependent",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter 2, [35]",
+   "quote": "Then there is no going in what has gone; there is no going also in what has not [yet] gone.",
+   "stance": "Nāgārjuna argues that motion cannot be located in the traversed, the untraversed or a present moving apart from them, so going cannot be established.",
+   "position": "illusion",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Chapter 2, [73]",
+   "quote": "It is inappropriate to say: \"going and a goer are the same.\" It is inappropriate to say: \"going and a goer are different.\"",
+   "stance": "Nāgārjuna holds that agent and action can be established neither as identical nor as distinct.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Chapter 3, [98]",
+   "quote": "Seeing does not see itself. How can what does not see itself see anything else?",
+   "stance": "Nāgārjuna denies that the faculty of sight, and by extension every sense and its perceiver, can be established as something that perceives by itself.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 4, [118]",
+   "quote": "Apart from the cause of form, form is not perceived. Apart from \"form\", the cause of form also does not appear.",
+   "stance": "Nāgārjuna holds that material form and its cause cannot be found apart from each other, so neither stands on its own.",
+   "position": "dependent",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Chapter 4, [134]",
+   "quote": "When having argued by means of emptiness, everything of that one who objects is not an objection; it is similar to what is to be established",
+   "stance": "Nāgārjuna claims that objections to an argument from emptiness fail because they presuppose the very thing in question.",
+   "position": "sunyata",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Chapter 5, [158]",
+   "quote": "Those of small minds see things as existent and non-existent. They do not behold the utter pacification of what is seen.",
+   "stance": "Nāgārjuna says that seeing things as either existent or non-existent is shallow and misses the stilling of what is perceived.",
+   "position": "appearance",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Chapter 5, [156]",
+   "quote": "Therefore, space is not a thing; it is not a non-thing; it is not something characterized; it is not a characteristic.",
+   "stance": "Nāgārjuna denies that space, or any other element, can be established as thing, non-thing, bearer of characteristics or characteristic.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Chapter 6, [187]",
+   "quote": "In that way, desire and the desirous one are not established as co-existent or not co-existent.",
+   "stance": "Nāgārjuna argues that desire and the one who desires can be established neither as arising together nor apart, and that all phenomena are likewise.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Chapter 7, [230]",
+   "quote": "Whatever is dependently arising, such is by nature pacified. Therefore, being born and what is born too are pacified.",
+   "stance": "Nāgārjuna holds that whatever arises dependently is by its very nature at peace, including birth and what is born.",
+   "position": "sunyata",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter 7, [269]",
+   "quote": "Like a dream, like a magician's illusion, like a city of gandharvas, likewise birth and likewise remaining, likewise perishing are taught.",
+   "stance": "Nāgārjuna concludes that arising, abiding and perishing are like dream or illusion and cannot be established as real.",
+   "position": "illusion",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Chapter 7, [199]",
+   "quote": "If birth, abiding and perishing had another characteristic of being compounded, this would be endless. If not, they would not be compounded.",
+   "stance": "Nāgārjuna uses the threat of infinite regress to argue that the marks of conditioned things cannot themselves be coherently conditioned.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 8, [285]",
+   "quote": "If activity etc. did not appear, dharma and adharma would not be evident. If dharma and adharma did not exist, there would be no fruit",
+   "stance": "Nāgārjuna argues that denying causality would destroy action, merit, its fruits and the path to liberation, making all activity meaningless.",
+   "position": "dependent",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Chapter 8, [304]",
+   "quote": "An actor depends on acts and acts too occur in dependence on an actor. Apart from this, one does not see a cause",
+   "stance": "Nāgārjuna holds that agent and act are established only in dependence on each other.",
+   "position": "internal",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter 9, [338]",
+   "quote": "Reject the concepts \"it exists,\" \"it doesn't exist\" about that which is not evident prior to, now or after seeing etc.",
+   "stance": "Nāgārjuna rejects a subject existing before its perceptions and feelings, and also rejects the concept of its non-existence.",
+   "position": "no-self",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter 10, [378]",
+   "quote": "I do not think those who teach the identity or difference of self and things are wise in the meaning of the teaching.",
+   "stance": "Nāgārjuna says that teaching the self to be either identical with or different from its appropriated things misunderstands the Buddhist teaching.",
+   "position": "no-self",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Chapter 10, [365]",
+   "quote": "If a thing (A) is established dependently (on B), [but] if what it depends upon (B) is established also in dependence on that very thing",
+   "stance": "Nāgārjuna argues that mutual dependence, as of fire and fuel, leaves neither term able to be established first or independently.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Chapter 11, [385]",
+   "quote": "the great Muni said, \"it is not.\" Samsara has no beginning, no end; it has no before, no after.",
+   "stance": "Nāgārjuna cites the Buddha that the round of rebirth has no discernible beginning, and infers it has no before, middle or after.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chapter 11, [394]",
+   "quote": "It is not suitable for birth and aging / death to be simultaneous; that which is being born would be dying",
+   "stance": "Nāgārjuna argues that birth cannot precede, follow or coincide with aging and death, so one should not fixate on them.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Chapter 12, [411]",
+   "quote": "Some assert that anguish arises from being made by self, made by other, by both, without cause. To do that is not suitable.",
+   "stance": "Nāgārjuna denies that suffering is made by oneself, by another, by both, or arises without cause.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter 13, [441]",
+   "quote": "The Bhagavan said that whatever dharma is deceptive, that is false. All conditions [are] deceptive dharmas, thus they are false.",
+   "stance": "Nāgārjuna cites the Buddha's saying that what deceives is false, and that all conditioned things are deceptive and therefore false.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Chapter 13, [448]",
+   "quote": "Things have no essential nature because they are seen to change into something else. Things do not lack an essential nature because things are emptiness.",
+   "stance": "Nāgārjuna argues that change shows things have no fixed essence, and ties what they are to emptiness.",
+   "position": "sunyata",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Chapter 13, [462]",
+   "quote": "The Conquerors taught emptiness as the forsaking of all views. Those who view emptiness are taught to be without realisation",
+   "stance": "Emptiness is meant to release one from every view, and whoever turns it into a view of its own is beyond cure.",
+   "position": "sunyata",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Chapter 14, [479]",
+   "quote": "The other is other in dependence upon the other. Without the other, the other would not be other.",
+   "stance": "Otherness is wholly dependent, so nothing is other in its own right, and what depends on something cannot be wholly other than it.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Chapter 15, [494]",
+   "quote": "How is it possible for there to be \"an essence which has been made?\" Essences are not contrived and not dependent on anything else.",
+   "stance": "An essence would have to be unmade and independent, so nothing arising from causes and conditions can have one.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Chapter 15, [512]",
+   "quote": "\"Existence\" is the grasping at permanence; \"non-existence\" is the view of annihilation. Therefore, the wise do not dwell, in existence or non-existence.",
+   "stance": "Nāgārjuna, following the Buddha's advice to Katyayana, rejects both existence and non-existence as extremes the wise do not settle in.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter 16, [537]",
+   "quote": "\"I, without clinging, am beyond misery. Nirvana is mine.\" Those who grasp in that way have great grasping and clinging.",
+   "stance": "Claiming nirvana as one's own attainment is itself a strong form of the clinging that liberation is meant to end.",
+   "position": "nirvana",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter 16, [539]",
+   "quote": "When nirvana is not born and samsara not eliminated, then what is samsara? And what is considered as nirvana?",
+   "stance": "Nirvana is not something newly produced by removing samsara, which puts in question any real division between the two.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Chapter 17, [546]",
+   "quote": "Restraining oneself well and loving thoughts that benefit others are the Dharma which is the seed of fruits here and elsewhere.",
+   "stance": "Self-restraint and benevolent thought are presented as the practice that bears fruit in this life and beyond.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 17, [561]",
+   "quote": "Because continuums are from seeds and fruits emerge from continuums and seeds precede fruits, therefore, there is no annihilation and no permanence.",
+   "stance": "A voice in the debate on action holds that a causal continuum links cause to fruit without either permanence or annihilation.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Chapter 17, [577]",
+   "quote": "It is not let go of by letting go, but only let go of by cultivation. Therefore through irrevocability are the fruits of acts produced.",
+   "stance": "A position voiced in the chapter holds that each act persists like an unpaid debt until it yields its fruit or is removed by cultivation.",
+   "position": "karma",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Chapter 17, [596]",
+   "quote": "All conventions also without doubt would be contradictory. Also the distinction between doing good and evil would not be valid.",
+   "stance": "Nāgārjuna argues that if actions existed by their own nature, ordinary conventions and the difference between good and evil would collapse.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Chapter 17, [614]",
+   "quote": "Afflictions, actions and bodies and agents and fruits are like a city of gandharvas, a mirage, a dream.",
+   "stance": "Acts, agents, bodies and their results are likened to illusions, lacking real nature of their own.",
+   "position": "illusion",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter 18, [621]",
+   "quote": "If the aggregates were self, it would be possessed of arising and decaying. If it were other than the aggregates",
+   "stance": "The self can be neither identical with the bodily and mental aggregates nor something apart from them.",
+   "position": "no-self",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter 18, [629]",
+   "quote": "Action and affliction [come] from thoughts and they from fixations. Fixations are stopped by emptiness.",
+   "stance": "Release comes when emptiness stops the mental fixations that give rise to thoughts, afflictions and action.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Chapter 18, [633]",
+   "quote": "That to which language refers is denied, because an object experienced by the mind is denied.",
+   "stance": "Ultimate reality, unborn and unceasing like nirvana, offers no object for the mind and so nothing for words to refer to.",
+   "position": "limits",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter 18, [635]",
+   "quote": "Everything is real, not real; both real and not real; neither not real nor real: this is the teaching of the Buddha.",
+   "stance": "The Buddha's teaching is stated through all four alternatives about what is real, not through any single one.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 18, [639]",
+   "quote": "Whatever arises dependent on something else is at that time neither that very thing nor other than it.",
+   "stance": "What arises dependently is neither the same as its condition nor different, and so is neither cut off nor permanent.",
+   "position": "dependent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Chapter 19, [658]",
+   "quote": "Without being contingent on the past neither can be established. Hence the present and the future times also do not exist.",
+   "stance": "Present and future can be established neither as dependent on the past nor independently of it, so the three times lack real existence.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Chapter 19, [684]",
+   "quote": "If time depended on things, where would time which is a non-thing exist? If there were no things at all",
+   "stance": "Time has no existence apart from things, and since things do not inherently exist, neither does time.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 20, [730]",
+   "quote": "It is never possible that cause and fruit are identical. It is never possible that cause and fruit are other.",
+   "stance": "Cause and effect can be neither the same nor different, which undoes the idea of a really existing causal production.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter 21, [756]",
+   "quote": "How could rising exist without passing? Things are never not impermanent.",
+   "stance": "Arising cannot occur without passing away, since all things are always impermanent.",
+   "position": "impermanence",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 21, [777]",
+   "quote": "Things are not created from themselves, nor are they created from something else; they are not created from [both] themselves and something else.",
+   "stance": "Nāgārjuna denies that things are produced from themselves, from another or from both, and asks how they could be produced at all.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter 22, [804]",
+   "quote": "Not the aggregates, not other than the aggregates; the aggregates are not in him; he is not in them",
+   "stance": "Even the Tathagata cannot be found as identical with, different from, containing, contained in or possessing the aggregates.",
+   "position": "no-self",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Chapter 22, [832]",
+   "quote": "Do not say \"empty,\" or \"not empty,\" or \"both,\" or \"neither:\" these are mentioned for the sake of [conventional] understanding.",
+   "stance": "Even the word empty is only a conventional aid to understanding and should not be asserted as a final description.",
+   "position": "limits",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Chapter XXII, verse 14, para 842",
+   "quote": "it is entirely inappropriate to think that once the buddha has nirvana-ed he either \"exists\" or \"does not exist.\"",
+   "stance": "Nāgārjuna holds that, since the Buddha is empty of own-nature, neither existence nor non-existence after nirvana can rightly be affirmed of him.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Chapter XXII, verse 15, para 845",
+   "quote": "Those who make fixations about Buddha who is beyond fixations and without deterioration -- all those who are damaged by fixations do not see the tathagata.",
+   "stance": "Nāgārjuna says that conceptual elaboration about the Buddha, who lies beyond it, prevents one from seeing him.",
+   "position": "limits",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Chapter XXII, verse 16, para 847",
+   "quote": "Whatever is the own-nature of the tathagata, that is the own-nature of this world. The tathagata has no own-nature.",
+   "stance": "Nāgārjuna asserts that the Buddha and the world alike lack any nature of their own.",
+   "position": "sunyata",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Chapter XXIII, verses 1-2, para 855",
+   "quote": "It is said that desire, hatred, stupidity arise from conceptuality; they arise in dependence on the pleasant, the unpleasant and confusion.",
+   "stance": "The afflicting passions arise from conceptual construal and confusion about what is pleasant and unpleasant, and so, as verse 2 concludes, have no nature of their own.",
+   "position": "judgment",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter XXIII, verses 3-4, para 861",
+   "quote": "The existence or non-existence of self is not established in any way. Without that, how can the existence or non-existence of afflictions be established?",
+   "stance": "Nāgārjuna argues that neither a self nor its non-existence can be established, so the afflictions have no established owner either.",
+   "position": "no-self",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Chapter XXIII, verse 8, para 872",
+   "quote": "Colour/shape, sound, taste, tactile sensation, smell and dharmas: these are like gandharva-cities (dri za'i grong khyer) and similar to mirages, dreams.",
+   "stance": "The six sense objects on which desire and hatred seem to rest are illusory, like mirages and dreams.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Chapter XXIII, verses 10-11, para 877",
+   "quote": "Something is called \"pleasant\" in dependence on the unpleasant. Since that would not exist without relation to the pleasant, therefore, the pleasant is not tenable.",
+   "stance": "Because the pleasant and unpleasant are each defined only in relation to the other, neither can stand on its own.",
+   "position": "internal",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Chapter XXIII, verse 12, para 881",
+   "quote": "If the pleasant does not exist, how can desire exist? If the unpleasant does not exist, how can hatred exist?",
+   "stance": "Nāgārjuna argues that desire and hatred lack real existence because their objects, the pleasant and unpleasant, lack it.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter XXIII, verse 23, para 906",
+   "quote": "Thus by stopping confusion, ignorance will stop. If ignorance is stopped, impulsive acts etc. will stop.",
+   "stance": "Ending confused apprehension ends ignorance and with it the whole chain of compulsive action that follows.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Chapter XXIV, verse 1, para 918",
+   "quote": "\"If all were empty, nothing could come about or perish. It would follow for you that the four ennobling truths could not exist.",
+   "stance": "An imagined opponent objects that universal emptiness is nihilism, abolishing arising, the four truths and hence the whole Buddhist path.",
+   "position": "nihilism",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Chapter XXIV, verse 7, para 936",
+   "quote": "since you do not understand the need for emptiness, the nature of emptiness, and the point of emptiness, therefore in that way you malign.",
+   "stance": "Nāgārjuna replies that the charge of nihilism rests on misunderstanding why emptiness is taught and what it means.",
+   "position": "sunyata",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter XXIV, verses 8-9, para 945",
+   "quote": "The Dharma taught by Buddhas perfectly relies on two truths: the ambiguous truths of the world and the truths of the sublime meaning.",
+   "stance": "Nāgārjuna holds that the Buddha's teaching rests on two truths, conventional and ultimate, and cannot be understood without distinguishing them.",
+   "position": "two",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Chapter XXIV, verse 10, para 957",
+   "quote": "Without relying on conventions, the sublime meaning cannot be taught. Without understanding the sublime meaning, one will not attain nirvana.",
+   "stance": "Nāgārjuna holds that ultimate truth, needed for release, can be taught only by means of worldly convention.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter XXIV, verse 11, para 960",
+   "quote": "If their view of emptiness is wrong, those of little intelligence will be hurt. Like handling a snake in the wrong way",
+   "stance": "Nāgārjuna warns that emptiness wrongly grasped harms the dull-witted, like a mishandled snake or spell.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Chapter XXIV, verse 14, para 971",
+   "quote": "Those for whom emptiness is possible, for them everything is possible. Those for whom emptiness is not possible, for them everything is not possible.",
+   "stance": "Nāgārjuna turns the objection around: only if things are empty can anything, including the path and its fruits, occur.",
+   "position": "sunyata",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XXIV, verses 16-17, para 979",
+   "quote": "If you view all things as existing from their own nature, then you would view all things as not having causes and conditions.",
+   "stance": "Nāgārjuna argues that things with intrinsic nature could have no causes, so affirming own-nature destroys cause, effect and agency.",
+   "position": "dependent",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Chapter XXIV, verses 18-19, para 985",
+   "quote": "Whatever is contingently related, that is explained as emptiness. That is contingently configured; it is the central path.",
+   "stance": "Nāgārjuna identifies emptiness with dependent arising and the middle path, so that nothing whatever is non-empty.",
+   "position": "sunyata",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter XXIV, verse 18 commentary, para 988",
+   "quote": "they gain certainty about its emptiness of inherent existence. This is so because they have understood (a) that something inherently existent cannot be related",
+   "stance": "Tsongkhapa holds that only those who have already refuted inherent existence gain certainty of emptiness from seeing that something arises dependently.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Chapter XXIV, verse 21, para 1001",
+   "quote": "If things were not contingently emergent, how could anguish exist? Impermanent things are taught to be anguish; in their very own nature they do not exist.",
+   "stance": "Suffering belongs to impermanent, dependently arisen things, and would be impossible if things existed by their own nature.",
+   "position": "truth",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter XXIV, verses 23-25, para 1011",
+   "quote": "If the path existed by its own nature, cultivation would not be appropriate. If the path is to be cultivated, your own nature cannot exist.",
+   "stance": "Nāgārjuna argues that cessation of suffering and cultivation of the path are possible only if neither suffering nor path has a fixed nature.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter XXIV, verse 26, para 1017",
+   "quote": "If non-understanding existed by its very own nature, how could one ever understand? Doesn't it abide also - by nature?",
+   "stance": "Whatever had a fixed own-nature could never change, so ignorance could never give way to understanding or awakening.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Chapter XXIV, verse 33, para 1039",
+   "quote": "No one would ever do what is Dharma and what is not Dharma. What can that which is not empty do? Inherent nature is inactive.",
+   "stance": "Nāgārjuna contends that a being with intrinsic, non-empty nature would be inert, unable to act well or badly.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 24, verse 35, commentary [1046]",
+   "quote": "They must be because they are contingently emergent [things] which have arisen from the Dharma and not-Dharma, like reflections in a mirror.",
+   "stance": "The commentary argues that the fruits of good and bad acts, because they arise dependently, must be empty of inherent existence, like mirror reflections.",
+   "position": "dependent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Chapter 24, verse 36 [1048]",
+   "quote": "Whoever undermines emptiness which is contingent emergence also undermines all the conventions of the world.",
+   "stance": "Nāgārjuna identifies emptiness with dependent arising and holds that denying it destroys, rather than saves, everyday conventional life.",
+   "position": "sunyata",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter 24, verse 38 [1054]",
+   "quote": "If there were inherent nature, all beings would be unborn and unceasing, would be fixed in place forever",
+   "stance": "Nāgārjuna argues that if things had a nature of their own nothing could arise, cease or vary, so change requires emptiness.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter 24, verse 39 [1057]",
+   "quote": "If [things] were not empty, there could be no attainment of what had not been attained, no ending of anguish",
+   "stance": "Nāgārjuna holds that release from anguish and affliction is possible only because things are empty of inherent existence.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Chapter 24, verse 40 [1060]",
+   "quote": "He who sees contingent emergence sees anguish and origins and cessation and the path itself.",
+   "stance": "Nāgārjuna holds that insight into dependent arising is insight into the four noble truths about suffering and its end.",
+   "position": "truth",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter 25, verse 3 [1072]",
+   "quote": "No letting go, no attainment, no annihilation, no permanence, no cessation, no birth: that is spoken of as nirvana.",
+   "stance": "Nāgārjuna describes nirvana only by negation, as neither something gained nor something destroyed.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Chapter 25, verse 10 [1087]",
+   "quote": "The teacher taught [it] to be the letting go of arising and perishing. Therefore, it is correct that nirvana is not a thing or nothing.",
+   "stance": "Nāgārjuna concludes that nirvana is neither an existing thing, which would be conditioned and mortal, nor mere nothingness, which would be dependent.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Chapter 25, verse 17 [1101]",
+   "quote": "After the Bhagavan has entered nirvana, one cannot perceive [him? it?] as \"existing,\" likewise as \"not existing,\"",
+   "stance": "Nāgārjuna rejects all four alternatives (existing, not existing, both, neither) when speaking of the Buddha in nirvana.",
+   "position": "beyond",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Chapter 25, verse 19 [1105]",
+   "quote": "Samsara does not have the slightest distinction from Nirvana. Nirvana does not have the slightest distinction from Samsara.",
+   "stance": "Nāgārjuna holds that there is no difference at all between the round of rebirth and nirvana.",
+   "position": "nondual",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Chapter 25, verse 24 [1116]",
+   "quote": "Totally pacifying all referents and totally pacifying fixations is peace. The Buddha nowhere taught any dharma to anyone.",
+   "stance": "Nāgārjuna holds that peace lies in stilling reference and fixation, so that ultimately the Buddha taught no doctrine to anyone.",
+   "position": "limits",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Chapter 26, verse 1 [1124]",
+   "quote": "In order to become again, those obscured by ignorance are moved into destinies by actions",
+   "stance": "Nāgārjuna sets out the chain of dependent arising in which ignorance drives action and rebirth and so produces the whole mass of anguish.",
+   "position": "ignorance",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Chapter 26, verse 6 [1139]",
+   "quote": "Due to the condition of feeling, there is craving; one craves for what is felt. When one craves, one clings",
+   "stance": "Nāgārjuna holds that craving arises from feeling and leads to the clinging that produces further becoming and suffering.",
+   "position": "root-suffering",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Chapter 26, verse 11 [1155]",
+   "quote": "When ignorance stops, formative impulses too do not occur. The stopping of ignorance [comes] through practising that with understanding.",
+   "stance": "Nāgārjuna holds that practice with understanding ends ignorance, and with it each later link and the whole of anguish.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter 27, verse 8 [1178]",
+   "quote": "In that way, it is not other than that-which-is-clung-to nor is it that-which-is-clung-to.",
+   "stance": "Nāgārjuna argues that the self is neither identical with what is clung to nor separate from it, and cannot be fixed as nothing either.",
+   "position": "no-self",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Chapter 27, verses 9–11 [1180]",
+   "quote": "It is incorrect to say: \"I did not occur at a time in the past.\" Whatever occurred before, this is not other than that.",
+   "stance": "Nāgārjuna denies that a past life was simply someone else, since continuity would break and one person would reap another's acts, though he also denies it was the same.",
+   "position": "identity",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Chapter 27, verse 11 [1184]",
+   "quote": "Cut off and actions wasted, acts committed by others would be experienced by someone else.",
+   "stance": "Nāgārjuna rejects a wholly different past self because deeds would then be wasted or their results would fall on someone who did not do them.",
+   "position": "karma",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Chapter 27, verse 22 [1209]",
+   "quote": "Because the continuity of the aggregates is similar to the light of a lamp, therefore the very existence or non-existence of an end is unreasonable.",
+   "stance": "Nāgārjuna likens the continuity of the aggregates to a lamp's light, so it can be said neither to end nor not to end.",
+   "position": "identity",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter 27, verse 29 [1225]",
+   "quote": "And because all things are empty, about what and in whom do views such as that of permanence spring forth?",
+   "stance": "Nāgārjuna holds that once all things are seen as empty, speculative views about self and world have neither object nor holder.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Chapter 27, verse 30 [1227]",
+   "quote": "I bow down to Gautama, whose kindness holds one close, who revealed the sublime dharma in order to let go of all views.",
+   "stance": "Nāgārjuna closes by praising the Buddha's compassionate teaching, whose purpose is the abandoning of every view.",
+   "position": "therapy",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  }
+ ]
+}

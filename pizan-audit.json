@@ -1,0 +1,324 @@
+{
+ "entries": [
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    168,
+    220,
+    221,
+    234,
+    235,
+    236,
+    239
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    66,
+    67,
+    69,
+    70,
+    156
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    24,
+    39,
+    40,
+    69
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    5,
+    6,
+    8,
+    16
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    125,
+    126,
+    127,
+    129,
+    139,
+    253,
+    256
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    4,
+    5,
+    22,
+    23,
+    24,
+    35,
+    82,
+    124
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    42,
+    43,
+    45,
+    47,
+    52,
+    53,
+    59,
+    236
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    75,
+    77,
+    78,
+    81,
+    83,
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "idea": "prudence",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    33,
+    34,
+    35,
+    37,
+    38,
+    96,
+    98,
+    99,
+    103
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    12,
+    16,
+    42,
+    105,
+    122,
+    123,
+    218,
+    251
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "Men demand of women a constancy they lack themselves.",
+   "note": "Men call women frail yet demand more constancy from them than they show themselves. Rectitude defines inconstancy as acting against reason. She sets Nero and other emperors against Griselda and Florence. Christine ends by asking women to grow humbler as their virtues increase.",
+   "positions": [
+    "hypocrisy",
+    "unity"
+   ],
+   "where": "Part I, Justice's speech; Part II, the emperors, Griselda and Florence; Part III, conclusion",
+   "evidence": [
+    15,
+    167,
+    168,
+    169,
+    171,
+    174,
+    177,
+    183,
+    189,
+    252
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 3,
+   "stance": "Women love faithfully, but illicit passion ruins them.",
+   "note": "Hypsicratea cuts her hair and follows her husband to war. Xanthippe reveres the old Socrates. Lisabetta's grief for her murdered lover keeps growing. Rectitude still warns that illicit passion harms body, goods, honour and soul. Christine's closing address tells women to flee it.",
+   "positions": [
+    "marriage",
+    "madness",
+    "illusion"
+   ],
+   "where": "Part II, the faithful wives and the constant lovers; Part III, conclusion",
+   "evidence": [
+    128,
+    129,
+    134,
+    137,
+    195,
+    203,
+    204,
+    256
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Women were wronged because no one answered their accusers.",
+   "note": "Reason says an unjust case can be won when no one contests it. Lady Justice declares that friendship, pity and threats never move her. Rectitude argues that writers claiming to serve the common good should have warned women against men too.",
+   "positions": [
+    "due",
+    "denied"
+   ],
+   "where": "Part I, speeches of the three ladies; Part II, on Ovid and the common good",
+   "evidence": [
+    11,
+    13,
+    14,
+    193,
+    194
+   ]
+  },
+  {
+   "idea": "opinion",
+   "weight": 2,
+   "stance": "Slander of women springs from men's passions, not from truth.",
+   "note": "Christine finds philosophers and poets agreeing that women are vicious, and she believes them. Reason rebukes her for trusting the opinions of others. She traces old men's attacks to frustrated appetite and envy of the young. Rectitude adds that women did not write these books.",
+   "positions": [
+    "passion",
+    "vs-knowledge"
+   ],
+   "where": "Part I, opening and Reason's answers; Part II, on marriage",
+   "evidence": [
+    1,
+    2,
+    5,
+    20,
+    125
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "weight": 2,
+   "stance": "God has often revealed his secrets through women.",
+   "note": "Rectitude says God gave the ten Sibyls, though pagan, prophecy equal to or greater than that of his prophets. Erythraea foretold Christian mysteries plainly, where the prophets used figures. Cassandra foretold Troy's ruin and was mocked. Hector died after scorning Andromache's warning.",
+   "positions": [
+    "prophet",
+    "ignored"
+   ],
+   "where": "Part II, the Sibyls, Cassandra, Queen Basine and Andromache",
+   "evidence": [
+    106,
+    107,
+    108,
+    111,
+    114,
+    115,
+    145
+   ]
+  },
+  {
+   "idea": "sign",
+   "weight": 2,
+   "stance": "Fables and images must be read for their hidden meaning.",
+   "note": "Reason says poets often mean the opposite of what they say, so attacks on women can be read in reverse. Christine digs with the pickaxe of inquiry and builds with a trowel. Minerva's statue signifies wisdom and knighthood. Medusa's fable signifies a beauty that held beholders fast.",
+   "positions": [
+    "allegory"
+   ],
+   "where": "Part I, Reason's first speech, the building and Minerva; Part II, Medusa",
+   "evidence": [
+    7,
+    16,
+    42,
+    80,
+    206
+   ]
+  },
+  {
+   "idea": "liberty",
+   "weight": 2,
+   "stance": "Force cannot reach the spirit, though subjection may sometimes help.",
+   "note": "The Amazons resolve to rule themselves without men. Saint Christine tells her father he can torment her flesh but not touch her spirit. Lucy says the soul is not defiled without consent. Yet the conclusion tells wives that freedom from subjection is not always best.",
+   "positions": [
+    "self-rule",
+    "inner",
+    "licence"
+   ],
+   "where": "Part I, the Amazons; Part III, Saint Lucy, Saint Christine and the conclusion",
+   "evidence": [
+    47,
+    132,
+    225,
+    233,
+    253,
+    254
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Women's speech is God's gift and deserves trust.",
+   "note": "Reason answers mockery of women's talk by recalling that Christ chose a woman to announce his resurrection. Carmentis invents the Latin letters, which preserve deeds and join distant friends. Saint Christine speaks more clearly after a tyrant has her tongue cut out.",
+   "positions": [
+    "origin",
+    "power"
+   ],
+   "where": "Part I, Reason's answers and Carmentis; Part III, Saint Christine",
+   "evidence": [
+    30,
+    77,
+    83,
+    235
+   ]
+  }
+ ]
+}

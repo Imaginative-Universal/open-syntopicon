@@ -1,0 +1,2123 @@
+{
+ "parts": 16,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "notes": [
+  {
+   "idea": "experience",
+   "where": "First Day, paragraph 4",
+   "quote": "Conference with them has often helped me in the investigation of certain effects including not only those which are striking",
+   "stance": "Sagredo holds that skilled artisans, taught by inherited experience and their own observation, can help the inquirer investigate and explain puzzling effects.",
+   "position": "practical",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "First Day, paragraph 14",
+   "quote": "we are no less able to treat this constant and invariable property in a rigid manner than if it belonged to simple and pure mathematics",
+   "stance": "Salviati argues that because matter's properties are constant, the strength of material bodies can be demonstrated as rigorously as anything in pure mathematics.",
+   "position": "language-nature",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "First Day, paragraph 14",
+   "quote": "the mere fact that it is matter makes the larger machine, built of the same material and in the same proportion as the smaller",
+   "stance": "Salviati argues that even perfect, unalterable matter would make a larger machine proportionately weaker than a geometrically similar smaller one, so imperfections do not explain it.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "First Day, paragraph 14",
+   "quote": "there is set a necessary limit beyond which neither art nor nature can pass",
+   "stance": "Salviati holds that every structure, natural or artificial, has a necessary limit of size, given the same material and proportions, that neither art nor nature can exceed.",
+   "position": "order",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "First Day, paragraph 22",
+   "quote": "just as smaller animals are proportionately stronger and more robust than the larger, so also smaller plants are able to stand up better",
+   "stance": "Salviati argues that size governs the strength of living things, so a much larger horse or man would need greatly altered bones and proportions.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "First Day, paragraph 30",
+   "quote": "Surely this is the explanation, and the moment the cause is known our surprise vanishes",
+   "stance": "Salviati holds that a surprising event, such as a column broken by its added support, ceases to amaze once its physical cause is understood.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "First Day, paragraph 38",
+   "quote": "demonstrated everything by geometrical methods so that one might fairly call this a new science",
+   "stance": "Salviati presents the study of material resistance as a new science because it is proved geometrically and rigorously from fundamental principles, beyond what Aristotle and others reached.",
+   "position": "demonstrative",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "First Day, paragraph 38",
+   "quote": "I wish to convince you by demonstrative reasoning rather than to persuade you by mere probabilities",
+   "stance": "Salviati prefers demonstration from a simple, granted first principle to persuasion by probable arguments.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "First Day, paragraph 76",
+   "quote": "between the two plates, a vacuum really exists, at least for a very short time",
+   "stance": "Sagredo infers from the lifting of one plate by another that motion in a vacuum is not instantaneous and that a momentary vacuum can really exist, contrary perhaps to Aristotle.",
+   "position": "void",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "First Day, paragraph 76",
+   "quote": "although in my opinion nothing occurs contrary to nature except the impossible, . and that never occurs",
+   "stance": "Sagredo holds that even a vacuum produced by violence is not truly against nature, since only the impossible is, and it never happens.",
+   "position": "order",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "First Day, paragraph 77",
+   "quote": "in the order of nature, the cause must precede the effect, even though it appears to follow in point of time",
+   "stance": "Sagredo objects that a vacuum which follows the separation of the plates cannot cause their resistance, since a cause must be prior and the non-existent produces nothing.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "First Day, paragraph 80",
+   "quote": "Since nature abhors a vacuum, she prevents that from which a vacuum would follow as a necessary consequence.",
+   "stance": "Simplicio, relying on Aristotle's maxims, explains the plates' cohesion by nature's acting to prevent a vacuum.",
+   "position": "teleological",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "First Day, paragraph 105",
+   "quote": "Next weigh the stopper and wire together with the attached vessel and its contents; we shall then have the force of the vacuum",
+   "stance": "Salviati proposes an experiment that isolates the vacuum's resistance in water and measures it by weight, so that its share in a solid's cohesion can be computed.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "First Day, paragraph 112",
+   "quote": "as our experience increases, we shall learn whether or not these alleged difficulties really exist",
+   "stance": "Salviati answers Simplicio's doubts by saying that carefully designed trial will itself show whether the suspected sources of error are real.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "First Day, paragraph 118",
+   "quote": "we shall obtain the value of the resistance of the vacuum in a cylinder of any solid material",
+   "stance": "Salviati holds that the vacuum's resistance is a definite, limited force, measured by the eighteen-cubit column of water a pump can lift.",
+   "position": "void",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "First Day, [126]",
+   "quote": "Now, since each effect must have one true and sufficient cause and since I find no other cement",
+   "stance": "Salviati holds that each effect has one true and sufficient cause, so he is justified in testing whether the vacuum alone explains the cohesion of solids.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "First Day, [131]",
+   "quote": "which I do not offer as an absolute fact, but rather as a passing thought, still immature and calling for more careful consideration",
+   "stance": "Salviati puts forward his account of cohesion by minute vacua as a tentative conjecture for others to weigh, not as established fact.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "First Day, [131]-[133]",
+   "quote": "the extremely fine particles of fire, penetrating the slender pores of the metal",
+   "stance": "Salviati conjectures that metals melt when fine fire particles fill the tiny vacua between their particles, and harden again when the fire leaves and the vacua resume their attraction.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, [134]-[137]",
+   "quote": "The nature and the amount of force \\Jorza] which results [risulta] from adding together an immense number of small forces",
+   "stance": "Salviati argues that immensely many tiny forces add up to a great one, as water particles swelling ropes can lift a huge weight.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, [165]-[174]",
+   "quote": "How now can the smaller circle traverse a length greater than its circumference unless it go by jumps ?",
+   "stance": "Salviati solves the paradox of concentric rolling circles by treating them as infinite-sided polygons, the smaller one's path being interspersed with infinitely many indivisible gaps.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "First Day, [177]",
+   "quote": "a small ball of gold expanded into a very large space without the introduction of a finite number of empty spaces",
+   "stance": "Salviati holds that if bodies consist of infinitely many indivisible atoms, they can expand indefinitely through infinitely many indivisible voids.",
+   "position": "atoms",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "First Day, [176]-[177]",
+   "quote": "we shall be able to conceive the line extended indefinitely by the interposition, not of a finite, but of an infinite number",
+   "stance": "Salviati argues that lines, surfaces and solids can be extended by interposing infinitely many infinitely small empty spaces.",
+   "position": "void",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "First Day, [185]",
+   "quote": "we are dealing with infinities and indivisibles, both of which transcend our finite understanding",
+   "stance": "Salviati says the infinite and the indivisible exceed finite understanding, yet people cannot refrain from discussing them, if only indirectly.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "First Day, [187]",
+   "quote": "conversation between friends, especially upon subjects freely chosen and not forced upon us, a matter vastly different from dealing with dead books",
+   "stance": "Sagredo holds that free conversation among friends is far better than dead books, which raise many doubts and remove none.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "First Day, [200]",
+   "quote": "the nature of mathematical definitions which consist merely in the imposition of names or, if you prefer, abbreviFig. 6 ations of speech",
+   "stance": "Salviati holds that mathematical definitions are only the giving of names, abbreviations introduced to save tedious repetition.",
+   "position": "nominal",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "First Day, [206]",
+   "quote": "all circumferences of circles, however different, are equal to each other, and are each equal to a single point.",
+   "stance": "Salviati argues from two solids that stay equal as they vanish that a circumference of any size may be equated with a single point.",
+   "position": "paradox",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "First Day, [207]",
+   "quote": "to deface so beautiful a structure by a blunt pedantic attack would be nothing short of sinful",
+   "stance": "Sagredo finds the argument so beautiful that he would not wish to spoil it with pedantic objections.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "First Day, [217]",
+   "quote": "supernatural truth which furnishes the one true and safe recourse for decision in our discussions and which is an infallible guide",
+   "stance": "Salviati offers his speculations as human fancies, subordinate to supernatural truth, the infallible guide in the dark paths of thought.",
+   "position": "divine",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "First Day, [220]",
+   "quote": "a divisible magnitude cannot be constructed out of two or ten or a hundred or a thousand indivisibles, but requires an infinite number",
+   "stance": "Salviati answers the objection to composing continua from indivisibles by holding that only infinitely many of them can make a divisible magnitude.",
+   "position": "continuous-discrete",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "First Day, [237]-[240]",
+   "quote": "the attributes \"equal,\" \"greater,\" and \"less,\" are not applicable to infinite,",
+   "stance": "Salviati concludes from the one-to-one matching of numbers with their squares that equal, greater and less apply only to finite quantities, not infinite ones.",
+   "position": "paradox",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "First Day, [248]",
+   "quote": "thus we have a continuous quantity built up of an infinite number of indivisibles.",
+   "stance": "Salviati argues that endless divisibility shows a continuum is composed of infinitely many indivisibles.",
+   "position": "continuous-discrete",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "First Day, [251]",
+   "quote": "potentially infinite but actually finite [infinite, in potenza; e finite, in atto] ; that is to say, potentially infinite before division",
+   "stance": "Simplicio, following Aristotelian usage, holds that the parts of a continuum are infinite only potentially and finite when actually divided.",
+   "position": "potential",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "First Day, par. 263",
+   "quote": "the best reply is that they are neither finite nor infinite but correspond to every assigned number.",
+   "stance": "Salviati holds that the finite parts of a continuum form a third kind of quantity between finite and infinite, answering to any number one cares to assign.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "First Day, par. 266",
+   "quote": "so it contains an infinite number of points; call them actual or potential, as you like",
+   "stance": "Salviati maintains that a line contains infinitely many points just as it contains any number of finite lengths, and treats the actual-potential distinction as indifferent here.",
+   "position": "continuous-discrete",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "First Day, par. 275",
+   "quote": "by continuing this division and by multiplying the multitude of parts, he will approach infinity, he is, in my opinion, getting farther and farther away",
+   "stance": "Salviati argues that successive division or counting upward never approaches the infinite but recedes from it, since squares and cubes grow ever sparser.",
+   "position": "paradox",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "First Day, par. 282",
+   "quote": "the serious error of those who attempt to discuss the infinite by assigning to it the same properties which we employ for the finite",
+   "stance": "Salviati concludes that unity is the only infinite number and warns that the infinite shares no nature with the finite, whose properties cannot be transferred to it.",
+   "position": "paradox",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "First Day, par. 290",
+   "quote": "we already clearly understand that there can be no such thing as an infinite circle; similarly there can be no infinite sphere, no infinite body",
+   "stance": "Salviati argues that a circle growing to infinity turns into a straight line and loses even the possibility of being a circle, so no infinite figure or body can exist.",
+   "position": "paradox",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "First Day, par. 298",
+   "quote": "the smallest particles into which it can be resolved are quite different from finite and divisible particles; indeed the only difference I am able to discover is that the former are indivisible.",
+   "stance": "Salviati infers from water's lack of firmness that fluids are matter resolved into indivisible atoms, unlike powders made of finite grains.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "First Day, par. 314",
+   "quote": "it does not inform me whether the coming of the light is instantaneous or whether, although extremely rapid, it still occupies time.",
+   "stance": "Sagredo answers Simplicio that everyday observation of a distant gun flash cannot decide whether light travels instantaneously.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "First Day, par. 315",
+   "quote": "once led me to devise a method by which one might accurately ascertain whether illumination, i. e., the propagation of light, is really instantaneous.",
+   "stance": "Salviati holds that the speed of light should be settled by a designed experiment with lanterns at increasing distances rather than by inconclusive common observation.",
+   "position": "experimental",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "First Day, par. 326",
+   "quote": "With vacua and infinities and indivisibles and instantaneous motions, shall we ever be able, even by means of a thousand discussions, to reach dry land?",
+   "stance": "Salviati doubts that discussion can ever bring certainty on the void, the infinite and the indivisible.",
+   "position": "limits",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "First Day, par. 327",
+   "quote": "that which is ever divisible is derived from indivisibles; the vacuum is found inseparably connected with the plenum",
+   "stance": "Sagredo remarks that inquiry into the infinite reverses common views, so that apparent contraries turn out to be bound together.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "First Day, par. 350",
+   "quote": "when I have bent the straight line into a polygon having an infinite number of sides, i. e., into a circle, I have reduced to actuality",
+   "stance": "Salviati argues that bending a line into a circle actualizes its infinitely many points all at once, as bending it into a square actualizes four parts.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "First Day, par. 353",
+   "quote": "the final and ultimate division is rather one which resolves a continuous quantity into an infinite number of indivisible quantities",
+   "stance": "Salviati grants the Peripatetics that successive division never ends but holds that a continuum is nonetheless ultimately composed of infinitely many indivisibles.",
+   "position": "continuous-discrete",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "First Day, par. 355",
+   "quote": "without forcing upon us the objectionable admission of empty spaces [in solids] which carries with it the penetrability of bodies.",
+   "stance": "Salviati argues that composing bodies of indivisibles explains cohesion, expansion and contraction without admitting finite empty spaces or interpenetrating bodies.",
+   "position": "void",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "First Day, par. 374",
+   "quote": "an instant is such a fraction of a finite interval as a point is of a line which contains an infinite number of points.",
+   "stance": "Salviati holds that a finite time contains infinitely many instants as a line contains infinitely many points.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "First Day, par. 376-379",
+   "quote": "the most that can be said concerning the contraction and rarefaction of bodies, unless we give up the impenetrability of matter",
+   "stance": "Salviati proposes that condensation and rarefaction arise from infinitely small superpositions and indivisible vacua, preserving the impenetrability of matter.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 3,
+   "found": false
+  },
+  {
+   "idea": "mathematics",
+   "where": "First Day, [381]",
+   "quote": "The arguments and demonstrations which you have advanced are mathematical, abstract, and far removed from concrete matter",
+   "stance": "Simplicio objects that mathematical demonstrations are abstract and will not hold when applied to the physical world.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "First Day, [407]",
+   "quote": "this experiment does not suggest that physical bodies [materie fisiche] are composed of infinitely small indivisible particles",
+   "stance": "Salviati argues that the extreme thinning of gold on drawn wire suggests that physical bodies are made of infinitely small indivisible particles.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "First Day, [416]",
+   "quote": "we learn not only the general fact that one sack holds more than the other, but we also get specific and particular information",
+   "stance": "Salviati holds that geometry explains a popular wonder about sacks and tells exactly how much, not merely that, one holds more.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "First Day, [422]",
+   "quote": "you would scarcely find four persons in a hundred who would not, at first sight, make the mistake",
+   "stance": "Sagredo observes that people untrained in geometry naturally but wrongly suppose that equal surfaces or boundaries imply equal contents.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "First Day, [422]",
+   "quote": "the circle which is a polygon of an infinite number of sides contains the largest area of all polygons of equal perimeter",
+   "stance": "Sagredo treats the circle as a polygon with infinitely many sides, which therefore encloses the most area for its perimeter.",
+   "position": "mathematical",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "First Day, [449]",
+   "quote": "But where the senses fail us reason must step in",
+   "stance": "Salviati holds that reason can grasp processes such as the condensation of tenuous substances that the senses never observe.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "First Day, [452]",
+   "quote": "taken pains to find an explanation of how expansion and contraction can take place without our admitting the penetrability of matter",
+   "stance": "Salviati offers his account as one that saves expansion and contraction without unwelcome assumptions, to be accepted unless someone suggests a better.",
+   "position": "save",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "First Day, [459]",
+   "quote": "I greatly doubt that Aristotle ever tested by experiment whether it be true that two stones",
+   "stance": "Salviati challenges Aristotle's law of falling bodies on the ground that it was probably never tested by experiment.",
+   "position": "experimental",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "First Day, [462]",
+   "quote": "I, Simplicio, who have made the test can assure you that a cannon ball weighing one or two hundred pounds",
+   "stance": "Sagredo sets his own trial against Aristotle's authority: heavy and light balls dropped together reach the ground almost at once.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "First Day, [463]",
+   "quote": "even without further experiment, it is possible to prove clearly, by means of a short and conclusive argument",
+   "stance": "Salviati holds that reasoning alone, by joining a heavy and a light stone in thought, can refute the claim that heavier bodies fall faster.",
+   "position": "demonstration",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, [467]",
+   "quote": "one and the same body moving in a single medium has a fixed velocity which is determined by nature",
+   "stance": "Simplicio, with Salviati building on the premise, holds that a falling body has a natural speed changed only by added impetus or resistance.",
+   "position": "natural-violent",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, [479]",
+   "quote": "during free and natural fall, the small stone does not press upon the larger and consequently does not increase its weight",
+   "stance": "Salviati distinguishes bodies at rest from bodies falling freely, where one does not press its weight upon another.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, [482]",
+   "quote": "large and small bodies move with the same speed provided they are of the same specific gravity",
+   "stance": "Salviati concludes against Aristotle that bodies of the same material fall at the same speed whatever their size.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "First Day, [484]",
+   "quote": "fasten upon some statement of mine which lacks a hair's-breadth of the truth",
+   "stance": "Salviati argues that a tiny experimental discrepancy does not discredit a principle, especially when the rival principle errs enormously.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "First Day, [487]",
+   "quote": "Thus we observe that gold, the densest of all substances, when beaten out into a very thin leaf, goes floating through the air",
+   "stance": "Salviati holds that shape and the medium modify the pure effect of gravity, which must be distinguished from these influences.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "First Day, [510]",
+   "quote": "the argument does not bear against the existence of a vacuum",
+   "stance": "Salviati holds that Aristotle's argument from motion does not disprove the vacuum, at most large ones, and that vacua might be produced by force.",
+   "position": "void",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, [515]",
+   "quote": "the differences in speed were greater in those media which were more resistant, that is, less yielding",
+   "stance": "Salviati holds that differences in falling speed between unlike bodies grow with the resistance of the medium.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "First Day, par. 520",
+   "quote": "men are surpassed by animals. In this problem of yours one may learn much from the fish",
+   "stance": "Salviati holds that in many operations animals outdo humans, and that fish can teach us how to keep equilibrium in water.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "First Day, par. 529",
+   "quote": "I do not understand how these large globules of water stand out and hold themselves up, although I know for a certainty",
+   "stance": "Salviati holds that one can be certain what does not cause an effect while admitting ignorance of how it happens, and that this inability should not cloud the truth.",
+   "position": "limits",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "First Day, par. 536",
+   "quote": "Alright, if it please Simplicio, let this word antipathy be the solution of our difficulty.",
+   "stance": "Salviati ironically concedes the word antipathy to Simplicio, implying that naming an unexplained effect does not explain it.",
+   "position": "abuse",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "First Day, par. 542",
+   "quote": "then we are justified in believing it highly probable that in a vacuum all bodies would fall with the same speed.",
+   "stance": "Salviati argues that the trend observed as media grow thinner justifies a probable conclusion about the unobtainable case of a vacuum.",
+   "position": "converging",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "First Day, par. 549",
+   "quote": "is not caused by the difference of specific gravity but depends upon external circumstances and, in particular, upon the resistance of the medium",
+   "stance": "Salviati holds that differences in falling speed come from the medium's resistance, not from the bodies' specific gravity, and proves it from how the gap grows with distance.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, par. 552",
+   "quote": "a heavy body has an inherent tendency to move with a constantly and uniformly accelerated motion toward the common center of gravity",
+   "stance": "Salviati holds that, with hindrances removed, a heavy body falls by its own tendency with uniform acceleration, gaining equal speed in equal times.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "First Day, par. 554",
+   "quote": "which body, as I have said,. is by nature continuously accelerated so that it meets with more and more resistance",
+   "stance": "Salviati treats acceleration as belonging to a falling body by nature, with uniform speed arising only when the medium's resistance balances it.",
+   "position": "inner-principle",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "First Day, par. 558",
+   "quote": "Assuming this principle, that all falling bodies acquire equal speeds in a medium which, on account of a vacuum or something else, offers no resistance",
+   "stance": "Salviati takes equal fall in a void as a supposed principle from which the speeds of bodies in real resisting media can be calculated.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "First Day, par. 564",
+   "quote": "we shall, I believe, find a much closer agreement of experiment with our computation than with that of Aristotle.",
+   "stance": "Salviati holds that a physical theory is to be judged by how closely its computed ratios agree with experiment, where his surpasses Aristotle's.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "First Day, par. 583",
+   "quote": "air possesses positive gravity and not, as some have believed, levity, a property possessed possibly by no substance whatever",
+   "stance": "Salviati holds that air has weight and that perhaps no substance at all possesses a positive quality of lightness.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "First Day, par. 593",
+   "quote": "we shall find, contrary to the opinion of Aristotle, that this is not 10 times, but, as our experiment shows, more nearly 400 times.",
+   "stance": "Salviati shows that the weight of air relative to water can be settled by measurement, which overturns Aristotle's figure.",
+   "position": "measure",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "First Day, par. 607",
+   "quote": "it diffuses into the vacuities which are not completely filled by the original and uncondensed air.",
+   "stance": "Salviati holds that air contains unfilled vacuities, so that extra compressed air is weighed as if it were in a vacuum.",
+   "position": "void",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "First Day, par. 617",
+   "quote": "if we do not have the means of making it just as clear as sunlight, it had better not be mentioned",
+   "stance": "Salviati holds that a new truth that seems remote from fact must be established by every available experiment and argument.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "First Day, par. 618",
+   "quote": "men do not look with favor upon discoveries — either of truth or fallacy — in their own field, when made by others",
+   "stance": "Sagredo holds that experts resent others' discoveries and attack the discoverer as an innovator when they cannot refute him.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "First Day, par. 625",
+   "quote": "repeat many times the fall through a small height in such a way that I might accumulate all those small intervals of time",
+   "stance": "Salviati holds that experience must be artfully arranged, with slowed and repeated motion, to make an otherwise imperceptible difference observable or show its absence.",
+   "position": "experiment",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, par. 630",
+   "quote": "diminishes the vibration of the cork more than that of the lead, but without altering the frequency of either",
+   "stance": "Salviati reports that pendulums of very different weight keep equal times even as resistance shrinks their arcs unequally.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, paragraph 632",
+   "quote": "Each vibration, whether of ninety, fifty, twenty, ten, or four degrees occupies the same time",
+   "stance": "Salviati holds that a pendulum's swings take equal times whatever their arc, so its speed falls as the arcs shrink, and lead and cork keep the same period.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "First Day, paragraph 647",
+   "quote": "it springs from and grows out of principles wellknown, understood and conceded by all.",
+   "stance": "Sagredo answers a professor who scorned these discoveries as commonplace, saying it is a merit of demonstrative science to grow from principles everyone concedes.",
+   "position": "demonstrative",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "First Day, paragraph 652",
+   "quote": "The solution of the present problem lies, I think, in the roughness and porosity which are generally and almost necessarily found",
+   "stance": "Salviati explains why small bodies of the same material fall more slowly by the friction of their rough surfaces against the medium, which counts for more as size diminishes.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "First Day, paragraph 662",
+   "quote": "in the case of similar solids, the ratio of two volumes is greater than the ratio of their surfaces",
+   "stance": "Salviati uses geometry to show that weight shrinks faster than surface as similar solids get smaller, so a difference of size alone changes physical behaviour.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "First Day, paragraph 668-671",
+   "quote": "start with mathematics, a science which proceeds very cautiously md admits nothing as established until it has been rigidly demonstrated.",
+   "stance": "Simplicio, persuaded by the geometry, says that if he began his studies again he would follow Plato and start with mathematics because it admits only what is demonstrated.",
+   "position": "education",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, paragraph 688",
+   "quote": "the resistance of the medium, although very slight, would check its acceleration and would, in time reduce its motion to uniformity",
+   "stance": "Salviati maintains that any falling body, however large and dense, stops accelerating in a resisting medium and reaches a constant speed.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "First Day, paragraph 696-698",
+   "quote": "No doubt many objections may be raised not all of which can be refuted by experiment",
+   "stance": "Salviati grants that experiment cannot answer every objection, and supplements it by reasoning from the pendulum and proposing a test with a cannon fired straight up.",
+   "position": "experiment",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "First Day, paragraph 699-702",
+   "quote": "he did not fail to discuss every subject which he thought in any degree worthy of consideration.",
+   "stance": "Salviati defends studying pendulums, which philosophers busy with profound questions may find arid, by citing Aristotle's readiness to examine every worthy subject.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "First Day, paragraph 711",
+   "quote": "it would seem reasonable that motion along this line should be executed in the shortest time; but this is not the case",
+   "stance": "Salviati shows that a plausible inference from the shortness of the straight line is wrong, since experiment shows descent along the arc is quicker than along its chord.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "First Day, paragraph 712-714",
+   "quote": "they bear to each other the same proportion as the square roots of the lengths of the thread",
+   "stance": "Salviati states that pendulum periods obey an exact mathematical proportion to length, which Sagredo then applies to measure a cord whose upper end cannot be seen.",
+   "position": "language-nature",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "First Day, paragraph 720",
+   "quote": "the wealth and profusion of nature when, from such common and even trivial phenomena, you derive facts which are not only striking and new",
+   "stance": "Sagredo marvels that nature yields surprising new truths from trivial everyday phenomena, and finds it absurd that the air should keep a pendulum swinging so regularly.",
+   "position": "order",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "First Day, paragraph 723",
+   "quote": "it is not possible to make it move with any other period [altro periodo] than that which nature has given it.",
+   "stance": "Salviati holds that each pendulum has a fixed period given by nature, which force cannot alter, though well-timed small impulses can greatly enlarge its motion.",
+   "position": "inner-principle",
+   "weight": 1,
+   "part": 6,
+   "found": false
+  },
+  {
+   "idea": "cause",
+   "where": "First Day, paragraph 730",
+   "quote": "these vibrations cause the immediately su: rounding air to vibrate and quiver; then these ripples in the a expand far into space",
+   "stance": "Salviati explains sympathetic resonance mechanically: waves in the air deliver timed impulses that set in motion any body with the same period as the sounding string.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "First Day, paragraph 737-744",
+   "quote": "This explanation does not impress me as sufficient t establish 2 and 3/2 as the natural ratios",
+   "stance": "Sagredo rejects the musicians' account that string lengths fix the natural ratios of harmonies, since tension and thickness give the squares of those ratios, and looks to vibration frequencies instead.",
+   "position": "form",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "First Day, paragraph 745",
+   "quote": "bringing to the tympanum of the ear a stimulus which the mind translates into sound.",
+   "stance": "Salviati holds that what reaches the ear are waves from a vibrating body, which the mind turns into the experience of sound.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "First Day, 747",
+   "quote": "my part consists merely in the observation of it and in the appreciation of its value as a confirmation of something",
+   "stance": "Salviati holds that a common occurrence noticed by accident can confirm a theory when the observer has already reflected deeply on the question.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "First Day, 752",
+   "quote": "Repeating the trick several times and making the stroke, now with greater now with less speed, the whistling followed with a pitch",
+   "stance": "Salviati establishes the link between pitch and frequency by repeating the scraping, varying the speed and measuring the marks left on the brass.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "First Day, 759",
+   "quote": "it is the weight rather than the size of a moving body which offers resistance to change of motion",
+   "stance": "Salviati asserts that weight, not bulk, is what resists a change of motion, against what one might at first suppose.",
+   "position": "inertia",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "First Day, 760",
+   "quote": "the ratio of a musical interval is not immediately determined either by the length, size, or tension of the strings but rather by the ratio of their frequencies",
+   "stance": "Salviati holds that the immediate determinant of a musical interval is the ratio of the pulses striking the ear, not the properties of the strings that produce them.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "First Day, 766",
+   "quote": "Agreeable consonances are pairs of tones which strike the ear with a certain regularity; this regularity consists in the fact that the pulses",
+   "stance": "Salviati explains the pleasantness of consonance by commensurable numbers of pulses, and the harshness of dissonance by pulses that never fall into order.",
+   "position": "form",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "First Day, 786",
+   "quote": "its softness is modified with sprightliness, giving at the same moment the impression of a gentle kiss and of a bite",
+   "stance": "Sagredo finds that the particular delight of the fifth comes from its pattern of displaced beats, which mixes softness with liveliness on the eardrum.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "First Day, 794",
+   "quote": "In like manner the ear is pained by an irregular sequence of air waves which strike the tympanum without any fixed order.",
+   "stance": "Salviati holds that eye and ear alike delight in ordered cycles and are confused or pained by disorderly ones, as pendulums can make visible.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Second Day, 801",
+   "quote": "whatever the nature of this resistance which solids offer to large tractive forces [violenta attrazzione] there can at least be no doubt",
+   "stance": "Salviati sets aside the question of what causes solids to cohere and proceeds to study the measurable proportions of their resistance to breaking.",
+   "position": "set-aside",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Second Day, 807",
+   "quote": "I am willing to concede him priority in point of time; but as regards rigor of demonstration the first place must be given to Archimedes",
+   "stance": "Salviati ranks Archimedes above Aristotle in mechanics because rigor of demonstration counts for more than being first.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Second Day, 809",
+   "quote": "by first assuming merely that equal weights placed in a balance of equal arms will produce equilibrium",
+   "stance": "Salviati derives the whole law of the lever from one simple assumed principle about equal weights on equal arms.",
+   "position": "axioms",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Second Day, 824",
+   "quote": "the properties which belong to figures that are merely geometrical and non-material must be modified when we fill these figures with matter",
+   "stance": "Salviati distinguishes abstract geometrical instruments from material ones, whose own weight must be brought into the mathematical account.",
+   "position": "abstraction",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Second Day, Proposition III, 883",
+   "quote": "the moment, which is the product of these two, is increased in a ratio which is the square of the preceding proportion",
+   "stance": "Salviati shows that the bending moment of a beam's own weight grows as the square of its length, so enlargement does not scale simply.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Second Day, Proposition IV, 896",
+   "quote": "it is precisely in this ratio that the number of fibres binding the parts of the solid together in the one cylinder exceeds",
+   "stance": "Salviati treats a solid's strength as that of the fibres across its section, so that it can be reckoned geometrically from the area of the base.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Second Day [919]",
+   "quote": "the moment of force tending to produce fracture [momenta sopra le proprie resistenze] varies as the square of the length",
+   "stance": "Salviati holds that the breaking of beams obeys exact mathematical ratios, with bending moment growing as the square of length and resistance as the cube of thickness.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Second Day [918]",
+   "quote": "Give up then this erroneous view which you share with many very intelligent people, and let us proceed.",
+   "stance": "Salviati shows by argument that the plausible and widely held belief that a longer rope is weaker than a short one is false.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Second Day [953]",
+   "quote": "a certain casual observation showed me that similar solids do not exhibit a strength which is proportional to their size",
+   "stance": "Salviati says a chance observation that larger bodies break more easily overturned his assumption and prompted him to seek a demonstration.",
+   "position": "source",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Second Day, Proposition VII [962]",
+   "quote": "there is one and only one which under the stress of its own weight lies just on the limit between breaking and not breaking",
+   "stance": "Salviati demonstrates that among similar heavy solids absolute size matters, since only one marks the limit beyond which a body breaks under itself.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Second Day [1018]",
+   "quote": "you can plainly see the impossibility of increasing the size of structures to vast dimensions either in art or in nature",
+   "stance": "Salviati concludes that mathematical necessity limits the size of both human structures and natural bodies such as trees and animals.",
+   "position": "order",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Second Day [1018]",
+   "quote": "it would be impossible to build up the bony structures of men, horses, or other animals so as to hold together",
+   "stance": "Salviati holds that an animal's form is bound to its size, so a giant would need stronger material or monstrously thickened bones.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Second Day [1024]",
+   "quote": "if the size of a body be diminished, the strength of that body is not diminished in the same proportion",
+   "stance": "Salviati argues that strength does not scale with size, so smaller bodies are relatively stronger than larger ones.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Second Day [1030]",
+   "quote": "It is this second principle which is employed by nature in the structure of fish, making their bones and muscles not merely light",
+   "stance": "Salviati holds that nature allows huge sea creatures to exist by taking away the weight their skeletons must bear.",
+   "position": "order",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Second Day [1035]",
+   "quote": "fish are able to remain motionless under water is a conclusive reason for thinking that the material of their bodies has the same specific gravity",
+   "stance": "Salviati infers the hidden composition of fish conclusively from an observed effect and the principle of equilibrium.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Second Day [1073]",
+   "quote": "Now you see how readily one falls into error and what caution and circumspection are required to avoid it.",
+   "stance": "Salviati warns that what looks highly probable at first glance may prove quite false under close examination, so judgment needs caution.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Second Day [1092]",
+   "quote": "geometry is the most powerful of all instruments for sharpening the wit and training the mind to think corredtly",
+   "stance": "Sagredo praises geometry as the best training of the mind and agrees with Plato that pupils should first be grounded in mathematics.",
+   "position": "education",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Second Day [1094]",
+   "quote": "Logic, it appears to me, teaches us how to test the",
+   "stance": "Sagredo, following Simplicio, holds that logic tests arguments already found but does not teach us to discover them, as geometry does.",
+   "position": "new-method",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Second Day [960]",
+   "quote": "since this solution seemed to leave room for doubt, Bishop di Guevara,* whose truly learned commentaries have greatly enriched",
+   "stance": "Salviati holds that Aristotle's and his commentator's accounts of the strength of beams fall short, and offers a new result that goes beyond them.",
+   "position": "knowledge",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Second Day, 1139",
+   "quote": "You have missed the mark, Simplicio. For, as I shall presently show you, the amount which you can remove",
+   "stance": "Salviati overturns Simplicio's plausible guess that a middle cut gives uniform strength, holding that only demonstration can settle the true amount and curve.",
+   "position": "demonstration",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Second Day, 1161",
+   "quote": "one can diminish the weight of a beam by as much as thirty-three per cent without diminishing its strength; a fact of no small utility",
+   "stance": "Salviati holds that geometrical demonstration about the strength of solids yields practical benefit, as in building lighter decks for large ships.",
+   "position": "utility",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Second Day, 1162",
+   "quote": "this I can only accept on the word of Salviati who is always reliable; however I prefer first-hand knowledge to the word of another.",
+   "stance": "Sagredo holds that even a trustworthy authority's word is inferior to seeing the demonstration for oneself.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Second Day, 1167",
+   "quote": "if the process be continued we shall finally reach a division into parts so small that each of them will be smaller than the area X",
+   "stance": "Salviati proves the area under the parabola by subdividing as far as needed, until the error is less than any assigned quantity, without positing actual infinitesimals.",
+   "position": "potential",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Second Day, 1203",
+   "quote": "A fine, clever demonstration; and all the more so because it gives us the quadrature of the parabola",
+   "stance": "Sagredo admires a proof by double reductio that establishes the parabola's area, and notes that Archimedes and Valerio reached it by other routes.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Second Day, 1216",
+   "quote": "The above experiment furnishes clear and tangible evidence that the path of a projectile is a parabola",
+   "stance": "Salviati holds that a simple experiment with a ball rolled on a mirror makes visible the parabolic path that his friend has demonstrated of projectiles.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Second Day, 1220",
+   "quote": "we assumed that the resistance offered by the solid to a straight-away pull was known; from this base one might proceed",
+   "stance": "Salviati presents the new science of resistance as resting on one assumed starting point from which endlessly many results can be demonstrated.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Second Day, 1224",
+   "quote": "hollow solids, which are employed in art — and still oftener in nature — in a thousand operations for the purpose of greatly increasing strength",
+   "stance": "Salviati holds that nature, like human craft and more often, uses hollow forms such as bird bones and reeds to gain strength without weight.",
+   "position": "order",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Third Day, 1250",
+   "quote": "Y purpose is to set forth a very new science dealing with a very ancient subject. There is, in nature, perhaps nothing older than motion",
+   "stance": "The author claims that, despite the philosophers' many books on motion, experiment and proof can still found a wholly new science of it.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, 1250",
+   "quote": "the distances traversed, during equal intervals of time, by a body falling from rest, stand to one another in the same ratio as the odd numbers",
+   "stance": "The author holds that the acceleration of falling bodies and the path of projectiles follow exact mathematical laws that can be proved.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Third Day, 1251-1255",
+   "quote": "work is merely the beginning, ways and means by which other minds more acute than mine will explore its remote corners.",
+   "stance": "The author presents his science as only an opening that later and sharper minds will carry further.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Third Day, 1261",
+   "quote": "We must add to the old definition (which defined steady motion simply as one in which equal distances are traversed in equal times) the word \"any,\"",
+   "stance": "The author tightens the old definition of uniform motion so that it excludes motions that are equal only over some chosen intervals.",
+   "position": "axiomatic",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Third Day, Theorem I, 1288-1291",
+   "quote": "Therefore the first is to the second, namely the distance AB is to the distance BC, as the third is to the fourth",
+   "stance": "The author treats distance and time as magnitudes that can be set in proportion, proving laws of uniform motion by Euclid's theory of equimultiples.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Third Day, Naturally Accelerated Motion, ¶1354",
+   "quote": "For anyone may invent an arbitrary type of motion and discuss its properties; thus, for instance, some have imagined helices",
+   "stance": "The Author holds that one may define motions at will, but a physical definition should show the essential features of the motion actually found in nature.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Third Day, Naturally Accelerated Motion, ¶1357",
+   "quote": "nature herself, in all her various other processes, to employ only those means which are most common, simple and easy.",
+   "stance": "The Author takes nature's habit of using the simplest means as his guide to the law of accelerated fall.",
+   "position": "order",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Third Day, Naturally Accelerated Motion, ¶1359",
+   "quote": "This we readily understand when we consider the intimate relationship between time and motion; for just as uniformity of motion is defined",
+   "stance": "The Author holds that motion is conceived through time, so uniform acceleration is rightly defined by equal gains of speed in equal times.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Third Day, ¶1365",
+   "quote": "since all definitions are arbitrary, I may nevertheless without offense be allowed to doubt whether such a definition as the above",
+   "stance": "Sagredo argues that a definition is arbitrary and cannot be refuted, yet it remains open whether anything in nature answers to it.",
+   "position": "nominal",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Third Day, ¶1372",
+   "quote": "a phenomenon which baffles the imagination, while our senses show us that a heavy falling body suddenly acquires great speed.",
+   "stance": "Sagredo objects that passing through every degree of slowness defies imagination and seems contrary to what the senses show.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Third Day, ¶1378",
+   "quote": "the same experiment which at first glance seemed to show one thing, when more carefully examined, assures us of the contrary.",
+   "stance": "Salviati holds that observation must be examined carefully, since the blows of falling bodies, rightly read, show that fall begins very slowly.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Third Day, ¶1381",
+   "quote": "This would happen, Simplicio, if the moving body were to maintain its speed for any length of time at each degree of velocity",
+   "stance": "Salviati answers Simplicio that a body can pass through infinitely many degrees of speed in finite time, since any interval contains infinitely many instants.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, ¶1388",
+   "quote": "as this continues to diminish it also continues to be more and more overcome by gravity, hence the continuous acceleration of motion.",
+   "stance": "Sagredo explains the acceleration of fall by a gradually dwindling impressed force that gravity increasingly overcomes.",
+   "position": "natural-violent",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Third Day, ¶1401",
+   "quote": "investigate and to demonstrate some of the properties of accelerated motion (whatever the cause of this acceleration may be)",
+   "stance": "Salviati sets aside the disputed causes of gravitational acceleration so as to demonstrate the measurable properties of the motion.",
+   "position": "set-aside",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Third Day, ¶1404",
+   "quote": "two propositions so inherently probable that they commanded the assent of everyone to whom they were presented, proven in a few simple words",
+   "stance": "Salviati holds that what seems highly probable and wins universal assent, such as speed proportional to distance fallen, may be demonstrably impossible.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Third Day, ¶1413",
+   "quote": "people esteem more lightly that knowledge which they acquire with so little labor than that acquired through long and obscure discussion.",
+   "stance": "Sagredo remarks that clear and easy demonstration is undervalued compared with knowledge won through long, obscure discussion.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Third Day, ¶1417",
+   "quote": "I would call it a strong desire to maintain old errors, rather than accept newly discovered truths.",
+   "stance": "Salviati charges that learned rivals resist new truths, even uniting against what they privately believe, to lower the discoverer's reputation.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Third Day, ¶1438",
+   "quote": "I hope by experiment to increase the probability to an extent which shall be little short of a rigid demonstration.",
+   "stance": "Salviati holds that experiment, here with a pendulum and nails, can raise a plausible assumption nearly to the certainty of demonstration.",
+   "position": "experiment",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, ¶1451",
+   "quote": "through an arc is equal to that which can lift the same body through the same arc.",
+   "stance": "Salviati concludes from the pendulum that the momentum gained in falling just suffices to raise the body again to the same height.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Third Day, ¶1457",
+   "quote": "take this as a postulate, the absolute truth of which will be established when we find that the inferences from it correspond",
+   "stance": "Salviati proposes accepting the principle of inclined planes as a postulate, to be confirmed when its consequences agree with experiment.",
+   "position": "test",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Third Day, Theorem I, ¶1462",
+   "quote": "then all lines drawn from equidistant points on AB and parallel to BE will represent the increasing values of the speed",
+   "stance": "The Author represents continuously changing speed by geometrical lines and areas, so that accelerated motion can be demonstrated like a theorem of geometry.",
+   "position": "language-nature",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, Theorem II, ¶1469",
+   "quote": "The spaces described by a body falling from rest with a uniformly accelerated motion are to each other as the squares of the time-intervals",
+   "stance": "The Author demonstrates that in uniformly accelerated fall the distances traversed are as the squares of the times.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Third Day, Naturally Accelerated Motion, [1495]",
+   "quote": "But as to whether this acceleration is that which one meets in nature in the case of falling bodies, I am still doubtful",
+   "stance": "Simplicio holds that a clear demonstration from a definition does not show that nature behaves that way, so experiments are needed.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Third Day, Naturally Accelerated Motion, [1496]",
+   "quote": "where the principles, once established by well-chosen experiments, become the foundations of the entire superstructure.",
+   "stance": "Salviati holds that where mathematics is applied to nature, principles confirmed by well-chosen experiments support the whole demonstrative structure.",
+   "position": "experimental",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Third Day, Naturally Accelerated Motion, [1500]",
+   "quote": "in such experiments, repeated a full hundred times, we always found that the spaces traversed were to each other as the squares of the times",
+   "stance": "Salviati reports that repeated, controlled trials with a ball on an inclined groove confirm the mathematical law of accelerated fall.",
+   "position": "experiment",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Third Day, Naturally Accelerated Motion, [1501]",
+   "quote": "the differences and ratios of these weights gave us the differences and ratios of the times",
+   "stance": "Salviati shows that time can be measured accurately by weighing water that flows during each descent, turning durations into comparable ratios.",
+   "position": "measure",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Third Day, Naturally Accelerated Motion, [1502]",
+   "quote": "feeling confidence in the care with which you performed them, and in the fidelity with which you relate them, I am satisfied",
+   "stance": "Simplicio, though he did not witness the trials, accepts the principle as tested on the strength of Salviati's careful and faithful report.",
+   "position": "test",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Third Day, added dialogue after Corollary II, [1510]",
+   "quote": "for the better establishment on logical and experimental grounds, of the principle which we have above considered",
+   "stance": "Salviati holds that a principle already tested by experiment is better established if it can also be derived geometrically from mechanics.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, added dialogue after Corollary II, [1521]",
+   "quote": "it is impossible for any body of its own ac- O",
+   "stance": "Salviati holds that a heavy body of itself moves only toward the common center, so on a level surface it is indifferent to rest or motion.",
+   "position": "inertia",
+   "weight": 2,
+   "part": 11,
+   "found": false
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, added dialogue after Corollary II, [1537]",
+   "quote": "the impetus, energy, momentum or tendency to motion of a moving body is as great as the force or least resistance",
+   "stance": "Salviati holds that a body's tendency to descend is measured by the least force that holds it still, which on an incline varies as height to length.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Third Day, Theorem VI, [1666]",
+   "quote": "an infinite number of spheres are produced about a single point, or rather a single sphere which expands in size without limit",
+   "stance": "Sagredo finds in the theorems a striking geometrical order, uniform and accelerated motions alike tracing ever-expanding circles and spheres, which Salviati calls beautiful.",
+   "position": "form",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Third Day, Theorem VI, [1670]",
+   "quote": "there may be some great mystery hidden in these true and wonderful results, a mystery related to the creation of the universe",
+   "stance": "Simplicio suggests that the geometry of falling bodies may hint at the creation of a spherical universe and the seat of the first cause.",
+   "position": "first-cause",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Third Day, Theorem VI, [1672]",
+   "quote": "profound considerations of this kind belong to a higher science than ours",
+   "stance": "Salviati holds that questions of creation and first cause lie beyond the science of motion, whose humbler task is to quarry material for higher work.",
+   "position": "limits",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, Theorem X, Proposition X, para 1708",
+   "quote": "The times of descent along inclined planes of the same height, but of different slope, are to each other as the lengths of these planes",
+   "stance": "Galileo's treatise states, and then proves geometrically, that the times of fall along slopes of equal height follow an exact proportion with their lengths.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Third Day, Theorem XI, Proposition XI, para 1726",
+   "quote": "If we agree to represent the time along AC by the length AC then the time along CB will be represented by CF.",
+   "stance": "The demonstration lets lengths stand for times, so that questions about the duration of motion are settled by geometrical proportion.",
+   "position": "language-nature",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Third Day, Proposition XXIII, Scholium, para 1866",
+   "quote": "the ratio of the infinite length TX to the infinite length VX is the same as the ratio of the infinite distance VX",
+   "stance": "In the limiting case of horizontal motion, Galileo's treatise extends the rules of proportion to lines of infinite length.",
+   "position": "mathematical",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Third Day, Proposition XXIII, Scholium, para 1869",
+   "quote": "if these lines are infinite in number, just as the points in the line AC are infinite or as the number of instants",
+   "stance": "A time interval holds infinitely many instants, each with its own speed, and together the lines representing these speeds make up a finite area that measures the motion.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, Proposition XXIII, Scholium, para 1873",
+   "quote": "any velocity once imparted to a moving body will be rigidly maintained as long as the external causes of acceleration or retardation are removed",
+   "stance": "Galileo's treatise holds that a body keeps its speed unless external causes speed it up or slow it down, a condition found only on horizontal planes.",
+   "position": "inertia",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Third Day, Proposition XXIII, Scholium, para 1873",
+   "quote": "motion along a horizontal plane is perpetual; for, if the velocity be uniform, it cannot be diminished or slackened, much less destroyed.",
+   "stance": "Uniform motion on a level plane needs nothing to sustain it and continues forever.",
+   "position": "laws",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Third Day, Proposition XXIII, Scholium, para 1873",
+   "quote": "any velocity which a body may have acquired through natural fall is permanently maintained so far as its own nature [suapte natura] is concerned",
+   "stance": "Of its own nature a body retains the speed gained in falling, and any loss must come from some other cause.",
+   "position": "inner-principle",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, Proposition XXIII, Scholium, para 1873",
+   "quote": "we have here the superposition of two different states, namely, the velocity acquired during the preceding fall",
+   "stance": "Motion up a slope is analysed as a retained uniform velocity combined with a natural downward acceleration common to all bodies.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Third Day, Proposition XXIII, Scholium, paras 1873-1876",
+   "quote": "assume that the maximum speed acquired during descent is permanently maintained during the ascent.",
+   "stance": "To trace a body deflected up a slope, Galileo's treatise judges it reasonable to assume that the speed gained in descent persists while downward acceleration acts on it anew.",
+   "position": "suppose",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, paragraph 1885",
+   "quote": "by thus superposing upon the body a uniform motion of ascent and an accelerated motion of descent, it will be carried along the plane",
+   "stance": "Galileo's text analyses motion up an incline as a uniform ascent and an accelerated descent superposed, each treated quantitatively.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, paragraph 1889",
+   "quote": "along any inclined plane and continues its motion along a plane inclined upwards will, on account of the momentum acquired",
+   "stance": "The text infers that the momentum gained in descent carries a body back up to its original height, whatever the slope of the ascending plane.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Third Day, paragraph 1893",
+   "quote": "by a previous postulate [p. 184] the speeds acquired by fall along variously inclined planes having the same vertical height are the same.",
+   "stance": "The argument rests on an earlier postulate about speeds on inclines, from which further results about motion are deduced.",
+   "position": "postulate",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Third Day, Theorem XV, Proposition XXIV, paragraph 1909",
+   "quote": "Let us agree to represent the time of fall along AE by the length AE, then the time of descent along BE",
+   "stance": "Times of motion are represented by lengths of lines, so that questions about falling bodies can be proved by geometrical proportion.",
+   "position": "language-nature",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Third Day, Theorem XIX, Proposition XXX, paragraph 1972",
+   "quote": "a plane which shall cut the perpendicular and along which a body will descend to the perpendicular in the shortest possible time.",
+   "stance": "The text holds that the path of quickest descent can be determined exactly and proved geometrically, placing natural motion under mathematical law.",
+   "position": "laws",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Third Day, Scholium after Proposition XXXVI, 2107",
+   "quote": "the path of quickest descent [lationem omnium velocissimam] from one point to another is not the shortest path, namely, a straight line",
+   "stance": "The author concludes that a heavy body descends fastest not along the straight line but along a circular arc, which inscribed chords approach ever more closely.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Third Day, after Proposition XXXVIII, 2142",
+   "quote": "Observing with what ease and clearness he deduces from a single principle the proofs of so many theorems",
+   "stance": "Sagredo grants that the author has founded a new science on an old subject by deducing many theorems from the single principle of accelerated motion.",
+   "position": "demonstrative",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Third Day, after Proposition XXXVIII, 2147",
+   "quote": "the door is now opened, for the first time, to a new method fraught with numerous and wonderful results",
+   "stance": "Salviati holds that the new method opens the way to results that later minds will pursue beyond anything the ancients investigated.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Fourth Day, The Motion of Projectiles, 2157",
+   "quote": "this particle will move along this same plane with a motion which is uniform and perpetual, provided the plane has no limits",
+   "stance": "The author holds that without friction horizontal motion continues uniformly forever, and that a projectile compounds it with accelerated fall.",
+   "position": "inertia",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Fourth Day, Theorem I, 2173",
+   "quote": "I desire that you should understand them from the Author himself",
+   "stance": "Against Simplicio's readiness to take theorems on faith, Salviati insists that he should understand them through demonstration needing no prior knowledge.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Fourth Day, Theorem I, Proposition I, 2197",
+   "quote": "thus it is evident that the distances eh, df, ci will be to one another as the squares of the lines be, bd, be.",
+   "stance": "The author demonstrates geometrically that a projectile's compounded motion traces a semi-parabola, so that a natural motion has the form of a conic section.",
+   "position": "language-nature",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Fourth Day, Theorem I, 2208",
+   "quote": "These various difficulties render it highly improbable that a result derived from such unreliable hypotheses should hold true in practice.",
+   "stance": "Simplicio objects that conclusions drawn from assumptions ignoring the earth's curvature and air resistance are unlikely to hold in practice.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Fourth Day, Theorem I, 2209",
+   "quote": "these conclusions proved in the abstract will be different when applied in the concrete and will be fallacious to this extent",
+   "stance": "Salviati admits that abstract demonstrations do not hold exactly of concrete bodies, but defends idealising assumptions on the precedent of Archimedes.",
+   "position": "abstraction",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Fourth Day, Theorem I, 2221",
+   "quote": "in order to handle this matter in a scientific way, it is necessary to cut loose from these difficulties",
+   "stance": "Salviati holds that science must demonstrate theorems for the case of no resistance and then apply them with the limitations that experience teaches, since disturbances are infinitely various.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Fourth Day, Theorem I, 2225",
+   "quote": "Experiment shows that they will reach the earth with slight difference in speed, showing us that in both cases the retardation caused by the air is small",
+   "stance": "Salviati appeals to dropping balls of very different weights to show that air resistance disturbs dense falling bodies only slightly.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Fourth Day, Theorem I, 2231",
+   "quote": "but this prediction is not verified by experiment; because if two persons start to count the vibrations",
+   "stance": "Salviati uses counted pendulum swings to test a prediction and to reject the common opinion that air resists fast motions disproportionately more than slow ones.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Fourth Day, Theorem I, 2237",
+   "quote": "the speed with which a body moves is at once the cause and measure [cagione e misura] of the resistance which it meets",
+   "stance": "Sagredo reasons that a body's speed causes and measures the air's resistance, so fast and slow motions are retarded in the same proportion.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Fourth Day, Theorem I, 2246",
+   "quote": "Now if the ball which has come from the greater elevation is found to be the less flattened of the two, this will show",
+   "stance": "Salviati proposes a gunshot experiment, which he says he has not performed, to test his conjecture that falling cannot give a bullet the speed powder gives it.",
+   "position": "test",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Fourth Day, paragraph 2262",
+   "quote": "from these two components results the path of a projectile, which is a parabola. The problem is to determine the speed",
+   "stance": "Salviati presents projectile motion as a mathematical compound of uniform horizontal motion and naturally accelerated fall, giving a parabolic path.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Fourth Day, paragraph 2311",
+   "quote": "So for velocities, just as for intervals of time, there is need of a common standard which shall be understood and accepted by everyone",
+   "stance": "Salviati holds that speeds and momenta can be spoken of definitely only once a shared measure for them has been fixed.",
+   "position": "measure",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Fourth Day, paragraph 2311",
+   "quote": "since this velocity increases according to the same law in all parts of the world",
+   "stance": "Salviati holds that free fall follows one law everywhere and so can serve as a universal natural standard of speed.",
+   "position": "order",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Fourth Day, Theorem III, paragraph 2319",
+   "quote": "we take the same limited straight line as the measure of the speed, and of the time, and also of the space traversed",
+   "stance": "Salviati represents different physical quantities by geometrical lines, so that geometry of mean proportionals yields the times and speeds of falling bodies.",
+   "position": "language-nature",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Fourth Day, paragraph 2289",
+   "quote": "He made them start from rest and move over definite distances under a natural and rectilinear acceleration such as governs the motion of terrestrial bodies.",
+   "stance": "Sagredo reports with approval Plato's idea that God gave the planets their speeds through an acceleration like that of falling bodies on earth, later turned into circular motion.",
+   "position": "celestial-terrestrial",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Fourth Day, paragraph 2291",
+   "quote": "until discovered by our Author who removed from them the mask and poetical dress and set forth the idea",
+   "stance": "Sagredo holds that Plato's poetic conception contained a truth whose principles stayed hidden until the Author stripped off its poetical form and demonstrated them.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Fourth Day, paragraph 2295",
+   "quote": "view of the odium which his many new discoveries had already brought upon him, this might be adding fuel to the fire.",
+   "stance": "Salviati says the Academician withheld his planetary computation because his new discoveries had already earned him hostility.",
+   "position": "mocked",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Fourth Day, paragraph 2353",
+   "quote": "if the shot reaches the target with a speed of 10 while the latter recedes with a speed of 4",
+   "stance": "Salviati holds that the force of a blow depends on the relative motion of projectile and target, not on the projectile's speed alone.",
+   "position": "relativity",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Fourth Day, paragraph 2362",
+   "quote": "I can hardly think it infinite, but incline rather to the view that it has its limit and can be counterbalanced",
+   "stance": "Sagredo suspects that the astonishing force of percussion is finite and can be measured against weights or machines, though no author has explained it.",
+   "position": "mathematical",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Fourth Day, paragraph 2365",
+   "quote": "after having spent some thousands of hours in speculating and contemplating thereon, he had arrived at some -notions which are far removed from our earlier ideas",
+   "stance": "Salviati reports that the Academician reached new understanding of percussion, far from earlier ideas, only after long groping in the dark.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Fourth Day, Proposition VII, Corollary, paragraph 2402",
+   "quote": "the maximum range, i. e., amplitude of the semi-parabola or of the entire parabola, will be obtained when the elevation is 45°",
+   "stance": "The Author derives by geometrical demonstration that, at equal speed, a projectile ranges farthest when fired at forty-five degrees.",
+   "position": "language-nature",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Fourth Day, par. 2406",
+   "quote": "The force of rigid demonstrations such as occur only in mathematics fills me with wonder and delight.",
+   "stance": "Sagredo holds that mathematical demonstration has a unique compelling power that brings wonder and delight.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Fourth Day, par. 2407",
+   "quote": "The knowledge of a single fact acquired through a discovery of its causes prepares the mind to understand and ascertain other facts",
+   "stance": "Salviati holds that knowing one fact through its causes lets the mind reach further facts without new experiments, which mere testimony or observation cannot do.",
+   "position": "causes",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Fourth Day, par. 2407",
+   "quote": "He thus demonstrates what has perhaps never been observed in experience",
+   "stance": "Salviati holds that demonstrative science can prove by argument alone results, such as equal ranges either side of 45°, that no one may have observed.",
+   "position": "demonstrative",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Fourth Day, par. 2813",
+   "quote": "you will have to make great strides toward an infinite speed",
+   "stance": "Salviati holds that keeping the same range at elevations ever nearer the horizontal or vertical demands speeds that grow without limit.",
+   "position": "potential",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Fourth Day, par. 3063",
+   "quote": "the speed is the resultant of two motions, namely, one horizontal and uniform, the other vertical and naturally accelerated",
+   "stance": "Salviati holds that projectile motion is mathematically composed of a uniform horizontal motion and an accelerated vertical one, so that the least speed for a given range is at 45°.",
+   "position": "mathematical",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Fourth Day, par. 3072",
+   "quote": "The curvature of the path of the shot fired horizontally appears to result from two forces, one (that of the weapon) drives it horizontally",
+   "stance": "Salviati argues that a fired shot and a stretched rope are alike, since each bends under its weight against a horizontal force.",
+   "position": "analogy",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Fourth Day, par. 3074",
+   "quote": "a cord stretched more or less tightly assumes a curve which closely approximates the parabola.",
+   "stance": "Salviati holds that the geometrical curve of projectiles also appears, closely though not exactly, in a hanging chain.",
+   "position": "language-nature",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Fourth Day, par. 3081",
+   "quote": "what is evident not alone from experiment but also from theoretical considerations",
+   "stance": "Sagredo takes as granted a principle of machines that rests jointly on experiment and on theoretical reasoning.",
+   "position": "experiment",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Fourth Day, par. 3084",
+   "quote": "it will overcome any resistance, however great, provided it gains more in velocity than it loses in force and weight",
+   "stance": "Sagredo holds that any small force can overcome any resistance if its gain in velocity outweighs its deficit in force, so no pull can stretch a heavy cord perfectly straight.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Fourth Day, par. 3097",
+   "quote": "this question of impulsive forces is very obscure",
+   "stance": "Sagredo holds that the nature of impact has so far defeated all who treated it and lies almost beyond human imagination.",
+   "position": "limits",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  }
+ ]
+}

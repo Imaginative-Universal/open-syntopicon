@@ -1,0 +1,408 @@
+{
+ "entries": [
+  {
+   "idea": "citizen",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    34,
+    55,
+    64,
+    99,
+    168
+   ]
+  },
+  {
+   "idea": "constitution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    211,
+    218,
+    219,
+    222
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    385,
+    387,
+    394
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    21,
+    153,
+    155
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    32,
+    33,
+    37,
+    41,
+    61
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    37,
+    40,
+    45,
+    51
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    10
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    16,
+    17
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    208,
+    209,
+    210,
+    253
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "partly",
+   "problem": "The frozen sheep's tongue is used to show how cold shelters the nerves and dulls sensation, not to show the tightening of the body's fibres.",
+   "stance": "Climate and institutions shape the character of peoples.",
+   "note": "Cold strengthens the body's fibres and makes northern peoples brave and frank. Heat makes southern ones timid. A frozen sheep's tongue shows cold sheltering the nerves and dulling sensation. Good legislators oppose the vices of climate, as China's did.",
+   "evidence": [
+    300,
+    301,
+    303,
+    306
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    30,
+    82,
+    162
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    14
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    209,
+    26,
+    242
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    119,
+    120,
+    124,
+    256
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    550,
+    552,
+    585,
+    589,
+    590
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    320,
+    321,
+    322,
+    325,
+    327
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    171,
+    176,
+    177
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    42,
+    52,
+    84,
+    85
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "partly",
+   "problem": "The book does not say conquest never permits enslavement, since it allows servitude as a temporary necessity of preservation.",
+   "stance": "Only self-preservation gives a state the right of war.",
+   "note": "The right of war derives from necessity and strict justice, never from a prince's glory. Conquest aims at preservation. It permits servitude only as a temporary necessity, after which the conquered must be freed. Trade naturally leads nations to peace.",
+   "evidence": [
+    184,
+    185,
+    186,
+    188,
+    425
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    424,
+    425,
+    426
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "temperance",
+   "weight": 3,
+   "stance": "The spirit of a legislator should be moderation.",
+   "note": "Book XXIX declares that proving this is the aim of the whole work. Political good, like moral good, lies between two extremes. Rome's severe usury laws show excess producing evil. Even the highest refinement of reason is not always desirable.",
+   "positions": [
+    "mean"
+   ],
+   "where": "XI.6; XXII.21-22; XXIX.1-2",
+   "evidence": [
+    704,
+    227,
+    513,
+    516,
+    706
+   ]
+  },
+  {
+   "idea": "equality",
+   "weight": 3,
+   "stance": "True equality means obeying and commanding only one's equals.",
+   "note": "Men are born equal but lose this in society and recover it only through laws. A democracy must guard equal land division by rules on dowries, gifts and succession. Where exact equality is impossible, taxes should burden the rich and relieve the poor.",
+   "positions": [
+    "natural",
+    "conditions"
+   ],
+   "where": "V.5; VIII.3; XV.7",
+   "evidence": [
+    68,
+    69,
+    157,
+    158,
+    327
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 2,
+   "stance": "Education must follow the principle of each government.",
+   "note": "Education aims at honor in monarchies, virtue in republics and fear in despotisms. Despotic education debases the mind to make a good slave. A republic needs education's full power to instil love of country, and parents teach it best by example.",
+   "positions": [
+    "habituation",
+    "corruption"
+   ],
+   "where": "IV.1-5",
+   "evidence": [
+    46,
+    47,
+    52,
+    56
+   ]
+  },
+  {
+   "idea": "aristocracy",
+   "weight": 2,
+   "stance": "Aristocracy survives by the moderation of its nobles.",
+   "note": "A few hold power, so the laws must restrain the nobles and lessen the inequality between rulers and ruled. Aristocracy is best when it approaches democracy. It decays when the nobles' power becomes arbitrary or hereditary, which makes a despotism of many princes.",
+   "positions": [
+    "decay"
+   ],
+   "where": "II.3; III.4; V.8; VIII.5",
+   "evidence": [
+    25,
+    36,
+    76,
+    77,
+    160
+   ]
+  },
+  {
+   "idea": "empire",
+   "weight": 3,
+   "stance": "Conquest obliges the conqueror to repair the harm done.",
+   "note": "Alexander is praised for uniting victors and vanquished and keeping local customs. The Spanish in Mexico are condemned. Rome had liberty at its centre and tyranny in its provinces. A monarchy that enlarges too far breaks apart or turns despotic.",
+   "positions": [
+    "hybris",
+    "critique"
+   ],
+   "where": "VIII.17; X.4; X.14; XI.19",
+   "evidence": [
+    173,
+    189,
+    190,
+    199,
+    201,
+    249
+   ]
+  },
+  {
+   "idea": "gender",
+   "weight": 2,
+   "stance": "Women's condition follows the form of government.",
+   "note": "Republics leave women free by law but restrained by manners. Monarchies restrain them little, and despotisms keep them in servitude. The book calls women naturally dependent and unfit to rule households, yet suited to govern empires. It also grants wives an equal right of repudiation.",
+   "positions": [
+    "hierarchy"
+   ],
+   "where": "VII.9; VII.17; XVI.2; XVI.9; XVI.15; XIX.15",
+   "evidence": [
+    147,
+    151,
+    337,
+    344,
+    350,
+    397
+   ]
+  },
+  {
+   "idea": "history",
+   "weight": 2,
+   "stance": "Laws and history must be used to explain each other.",
+   "note": "The closing books trace French feudal law from German customs to hereditary fiefs. They reject Du Bos's claim that the Franks came as friends of the Romans. Applying present ideas to distant ages is named the most fruitful source of error.",
+   "positions": [
+    "inquiry"
+   ],
+   "where": "XXVIII.3; XXX.1-24; XXXI.2; XXXI.32",
+   "evidence": [
+    641,
+    727,
+    729,
+    742,
+    766,
+    788,
+    827
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "Nature requires feeding children, but civil law decides inheritance.",
+   "note": "Marriage arises from the father's natural duty to provide for his children. Succession depends on political or civil law. Early Roman inheritance followed Romulus's division of land, and French primogeniture followed from perpetual fiefs. In republics, paternal authority helps preserve morals.",
+   "positions": [
+    "household",
+    "inheritance"
+   ],
+   "where": "V.7; XXIII.2; XXVI.6; XXVII.1; XXXI.33",
+   "evidence": [
+    75,
+    518,
+    600,
+    625,
+    831
+   ]
+  }
+ ]
+}

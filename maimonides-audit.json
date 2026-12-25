@@ -1,0 +1,407 @@
+{
+ "entries": [
+  {
+   "idea": "angel",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    266,
+    273,
+    274,
+    276,
+    410,
+    411
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    485,
+    486,
+    487,
+    493,
+    494,
+    498,
+    500,
+    521
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    38,
+    84,
+    90,
+    100,
+    190,
+    255,
+    256,
+    258,
+    261
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    455,
+    456,
+    460,
+    463,
+    465
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    542,
+    673,
+    674,
+    694,
+    695,
+    696,
+    697,
+    700,
+    701
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    50,
+    67,
+    68,
+    72,
+    77,
+    79,
+    80,
+    525
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    37,
+    55,
+    82,
+    119,
+    134,
+    506
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    536,
+    537,
+    540,
+    555,
+    559,
+    566,
+    650
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    544,
+    676,
+    677,
+    682,
+    688
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    5,
+    14,
+    185,
+    186,
+    262
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    381,
+    382,
+    385,
+    386,
+    387,
+    408,
+    419,
+    424
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    6,
+    15,
+    16,
+    21
+   ]
+  },
+  {
+   "idea": "theology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    111,
+    120,
+    138,
+    140,
+    143,
+    145,
+    149
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    188,
+    253,
+    293,
+    296,
+    298,
+    306,
+    307,
+    308,
+    342,
+    343,
+    344
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "education",
+   "weight": 3,
+   "stance": "Metaphysics must come last, and only to the prepared few.",
+   "note": "The student proceeds from logic to mathematics, then physics, then metaphysics. Moral refinement is also required. Starting with metaphysics is like giving an infant solid food. The multitude is taught God's incorporeality on authority, while the deeper secrets are passed on by hints.",
+   "positions": [
+    "restricted",
+    "turning"
+   ],
+   "where": "Guide, Introduction; I.5; I.33-35; III.51",
+   "evidence": [
+    1,
+    6,
+    32,
+    73,
+    77,
+    80,
+    81,
+    85,
+    361,
+    674
+   ]
+  },
+  {
+   "idea": "matter",
+   "weight": 3,
+   "stance": "Matter is the source of all decay, defect and sin.",
+   "note": "Matter always lacks some form it could receive, so it never keeps one. Solomon's adulterous woman stands for this restlessness. Bodies perish through matter, not form. Human vices come from it too, and it screens the mind from God.",
+   "positions": [
+    "potency",
+    "evil"
+   ],
+   "where": "Guide, Introduction; I.17; III.8-9",
+   "evidence": [
+    17,
+    45,
+    444,
+    445,
+    446,
+    452
+   ]
+  },
+  {
+   "idea": "astronomy",
+   "weight": 3,
+   "stance": "Astronomy fits the appearances but cannot reveal the heavens' true nature.",
+   "note": "Epicycles and eccentrics predict eclipses accurately yet contradict Aristotle's physics. The astronomer therefore offers hypotheses, not the real structure of the spheres. Aristotle is reliable below the moon only. The unexplained variety of spheres and stars points to a Creator's design.",
+   "positions": [
+    "saving",
+    "spheres",
+    "heavens-declare"
+   ],
+   "where": "Guide II.4-11; II.19; II.22; II.24",
+   "evidence": [
+    264,
+    283,
+    320,
+    324,
+    333,
+    337,
+    338,
+    339
+   ]
+  },
+  {
+   "idea": "memory",
+   "weight": 3,
+   "stance": "Imagination misleads reason, yet serves as the organ of prophecy.",
+   "note": "Imagination combines sense impressions and pictures God and angels as bodies. The Kalam theologians wrongly make it the test of what is possible. Intellect must correct it. Yet when the senses rest, a perfect imagination receives true dreams and prophetic images.",
+   "positions": [
+    "deceiver",
+    "dream",
+    "image"
+   ],
+   "where": "Guide I.49; I.73; II.12; II.36-38",
+   "evidence": [
+    107,
+    221,
+    223,
+    226,
+    291,
+    388,
+    398,
+    424
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 3,
+   "stance": "The Law uproots idolatry and leads toward worship by the mind.",
+   "note": "Maimonides studies Sabean star worship to explain obscure commandments as remedies against it. Prayer stands nearer the Law's aim than sacrifice. True worship needs correct notions of God. Commandments performed only with the limbs are like digging in the ground.",
+   "positions": [
+    "law",
+    "inner",
+    "superstition"
+   ],
+   "where": "Guide III.29-32; III.37; III.49; III.51",
+   "evidence": [
+    550,
+    552,
+    564,
+    577,
+    666,
+    676,
+    680
+   ]
+  },
+  {
+   "idea": "cause",
+   "weight": 3,
+   "stance": "Every chain of causes ends in God, working through intermediaries.",
+   "note": "God is the efficient, formal and final cause of the universe. He acts through Intelligences, spheres and elements, so prophets may omit the intermediate causes. Maimonides opposes the Kalam view that God recreates every accident each instant and that natural causation is mere habit.",
+   "positions": [
+    "first-cause",
+    "four-causes",
+    "final"
+   ],
+   "where": "Guide I.69; I.73; II.4; II.12; II.48",
+   "evidence": [
+    171,
+    172,
+    175,
+    215,
+    222,
+    269,
+    288,
+    430
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 3,
+   "stance": "Intellect makes us human, but the universe is not ours.",
+   "note": "The image of God in Genesis means intellect, not bodily shape. Someone without this form is an animal in human shape. Yet man ranks far below the spheres and Intelligences, and the measured size of the heavens shows they do not exist for him.",
+   "positions": [
+    "image",
+    "rational",
+    "limits"
+   ],
+   "where": "Guide I.1; I.7; III.12-14; III.54",
+   "evidence": [
+    24,
+    35,
+    461,
+    474,
+    475,
+    477,
+    697
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "Bodily desires must be reduced to what necessity requires.",
+   "note": "Eating, drinking and sex should serve need, not pleasure. The laws on forbidden unions, vows and circumcision train this restraint. Maimonides still invokes the golden mean and says the Law avoids a hermit's excesses. Weakened passion leaves the intellect freer to know God.",
+   "positions": [
+    "ascetic",
+    "self-mastery",
+    "mean"
+   ],
+   "where": "Guide II.39; III.8; III.33; III.48-49; III.51",
+   "evidence": [
+    400,
+    448,
+    567,
+    568,
+    651,
+    659,
+    662,
+    665,
+    687
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1655 @@
+{
+ "parts": 19,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "notes": [
+  {
+   "idea": "philosophy",
+   "where": "Preface to Pope Paul III, paragraph 30",
+   "quote": "hominisphi lofophi cogitationes effe remotas a iudicio uulgi , propterea quod illius ftudium lit ueritatem",
+   "stance": "Copernicus holds that a philosopher's thoughts stand apart from popular judgment because his task is to seek truth in all things, as far as God permits human reason.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Preface to Pope Paul III, paragraph 30",
+   "quote": "fed per manus tradere foliti funt myfteria philofophisc propinquis & amicis duntaxat",
+   "stance": "Copernicus weighs following the Pythagoreans, who passed philosophy's secrets only to kin and friends so that hard-won truths would not be scorned by the unfit.",
+   "position": "restricted",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Preface to Pope Paul III, paragraph 35",
+   "quote": "quanto abfurdior pSc rifq; nunc haec mea dodrina de terrae motu uideretur, tanto plus admirationis",
+   "stance": "Copernicus reports friends urging that the more absurd the earth's motion now seems to most people, the more it will be admired once demonstrations dispel the obscurity.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Preface to Pope Paul III, paragraph 38",
+   "quote": "ut monflrum potius quam homo ex illiscorn poneretur",
+   "stance": "Copernicus charges that earlier astronomers could not find the world's form and symmetry, assembling a monster from ill-matched limbs rather than one coherent body.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Preface to Pope Paul III, paragraph 38",
+   "quote": "Nam li aflumptac illorum hypotheies non clTeni fallaces , omnia quae cx illis requuntur,uerificarentur procuidubio.",
+   "stance": "Copernicus argues that if earlier astronomers' hypotheses were not false, everything following from them would be confirmed, so their failures impugn their principles.",
+   "position": "test",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Preface to Pope Paul III, paragraph 38",
+   "quote": "motuum machinae mundi , qui propter nos , ab optimo di rc gularifs. omnium opifice , conditus eflet",
+   "stance": "Copernicus holds that the world machine was made for us by the best and most orderly craftsman, so its motions must admit of a certain account.",
+   "position": "ordered",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Preface to Pope Paul III, paragraph 46",
+   "quote": "ut experk rem, an pofico terrae aliquo motu firmiores demon flrationes, quam illorum elTcnt",
+   "stance": "Copernicus claims the astronomers' freedom to suppose any circles, and so tries whether supposing the earth moves yields firmer demonstrations of the heavens.",
+   "position": "save",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Preface to Pope Paul III, paragraph 47",
+   "quote": "coelum ipfum ita connedat,ut in nulla fui parte pofsit tranfponi aliquid,finc reliquarum partiu",
+   "stance": "Copernicus asserts that a moving earth binds the orders and sizes of all the spheres into a system where nothing can be moved without confusing the whole.",
+   "position": "heliocentric",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Preface to Pope Paul III, paragraph 50",
+   "quote": "Mathemata mathe» inaticisfcribuntur,quibus &hi noftri labores",
+   "stance": "Copernicus insists that mathematics is written for mathematicians, and dismisses critics ignorant of it who twist scripture against him, as Lactantius childishly mocked a round earth.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Preface to Pope Paul III, paragraph 50",
+   "quote": "uidebuntur etiam Reipub.ecclefiafticae conducere ali» quid, cuius principatum tua Sancflitasnunc tenet.",
+   "stance": "Copernicus holds that his astronomical labors will also serve the Church, whose calendar could not be reformed while the motions of sun and moon were poorly measured.",
+   "position": "utility",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book I, chapter 1, paragraph 215",
+   "quote": "gIo bofum cfle mundum , fiuc quod ipfa for* ma perfccfliffimant omnium, nulla indi* gens compagine , tota integra",
+   "stance": "Copernicus holds that the world is spherical because the sphere is the most perfect, whole and capacious form, suited to contain all things.",
+   "position": "ordered",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book I, chapter 4, paragraph 228",
+   "quote": "cocleftium mo* tum effe circularera«Mobilitas enim Sphaer3e,cft in circulum uoIui,ipfo adu formam fuam exprimetis",
+   "stance": "Copernicus holds that heavenly motion is circular, since a sphere expresses its own form by rotating, and that observed irregularities arise from compounded circles.",
+   "position": "spheres",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book I, chapter 4, paragraph 232",
+   "quote": "indignum tale quiddam in illis exiftimari,qu3e in optima funt ordinatione confiituta",
+   "stance": "Copernicus argues that it is unworthy to suppose real irregularity in the perfectly ordered heavens, so apparent unevenness must come from our viewpoint or differing centers.",
+   "position": "spheres",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book I, chapter 5, paragraph 234",
+   "quote": "Omnis enim quae uidetur fecundum locum mutatio, aut eft propter fpeiflataerei motum , aut uiden* tis",
+   "stance": "Copernicus states that every apparent change of place may come from motion of the thing seen, of the observer, or both, so the heavens' circuit may reflect the earth's motion.",
+   "position": "relativity",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book I, ch. 5, par. 237",
+   "quote": "At qui fi coelum nihil de hoc motu habere concefleris, terram uero ab occafu in ortum uolui,",
+   "stance": "Copernicus holds that the daily rising and setting of sun, moon and stars can be fully accounted for by the earth turning from west to east while the heaven does not share that motion.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book I, ch. 6, par. 246",
+   "quote": "immenfum effe caelum comparatione terrx ac infinitae magnitudinis fpeciem prae fe ferre",
+   "stance": "Copernicus argues that the heaven is immense beyond comparison with the earth, which is like a point to it, though this does not prove the earth rests at the centre.",
+   "position": "universe",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book I, ch. 8, par. 262",
+   "quote": "Quae uero fecundum natu ram fiint, contrarios operantur effecflus his quae fecunduuiolentiam.",
+   "stance": "Against Ptolemy's fear that a spinning earth would fly apart, Copernicus argues that its rotation is natural, not violent, and so preserves rather than destroys.",
+   "position": "natural-violent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book I, ch. 8, par. 265",
+   "quote": "Siue igitur finitus fit munduSjfiue infinituSjdiTputationiphyfioIogorum dimitta mus:hoc certum habentes",
+   "stance": "Copernicus leaves to the natural philosophers whether the world is finite or infinite, holding only that the earth is certainly a bounded globe.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book I, ch. 8, par. 265",
+   "quote": "Quoniam fluitante fub tranquillitate nauigio , cuntfla quae extrinfecus funt,ad motus illius imaginem moueri cernun turinauigantibuS",
+   "stance": "As sailors on a smoothly moving ship see outside things move and think themselves at rest, so the earth's motion can make the whole world seem to revolve.",
+   "position": "relativity",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, ch. 8, par. 268",
+   "quote": "Retfius ergo motus non a€cidit,nifi rebus non retfte fe habenti^ bus,ncc^perfe(flis fecundum naturam",
+   "stance": "Copernicus holds that circular motion belongs to bodies whole and in their natural place, while straight motion occurs only in things displaced from their proper condition.",
+   "position": "inner-principle",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book I, ch. 8, par. 272",
+   "quote": "dicio immobilitatis exiftimatur,quam mutationis 8C inilabili^* tatis,quacterra[; magis ob hoc quam mundo conueniatt",
+   "stance": "Copernicus argues that since rest is deemed nobler and more divine than change and instability, it befits the universe more than the earth.",
+   "position": "permanence",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book I, ch. 9, par. 274",
+   "quote": "grauitatem no aliud e{re,quam appetentiam quandam naturalem partibus ins ditam d diuina prouidentia opificis uniuerforum",
+   "stance": "Copernicus proposes that gravity is a natural striving of parts, implanted by the Creator, to unite into a globe, present probably in sun, moon and planets as well as earth.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book I, ch. 10, par. 290",
+   "quote": "nempe uniuer^ fi locus,ad quem motus di politio caeterorum omnium fyderum conferatur.",
+   "stance": "The motionless sphere of fixed stars contains everything and is the place of the universe to which all other motions and positions are referred.",
+   "position": "place",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book I, ch. 10, par. 289",
+   "quote": "nos fateri hoc totum , quod Luna praecingit , ac centrum terrae per orbem illum magnum inter caeteras errantes ffellas annua reuolutione circa Solem tranlire",
+   "stance": "Copernicus affirms that the earth with its moon circles the sun yearly among the planets, so that the sun's apparent motion is really the earth's.",
+   "position": "heliocentric",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, ch. 10, par. 289",
+   "quote": "Sed nature fagacitas magis fequen da eft,quae ficut maxime cauit fuperfluum quiddam,uel inutile produxiire",
+   "stance": "Copernicus holds that we should follow nature's wisdom, which makes nothing superfluous and lets one cause produce many effects, rather than multiply spheres to keep the earth central.",
+   "position": "order",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book I, ch. 10, par. 296",
+   "quote": "Tanta nimirum eft diui na haec Opt»Max,fabrica",
+   "stance": "Copernicus marvels that the immense structure of the universe is the work of the best and greatest divine maker.",
+   "position": "creator",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book I, ch. 10, par. 294",
+   "quote": "non inepte quidam lucernam mundi,alq mentem, alq redorem uos eant, Trimegiftus uilibilem Deum",
+   "stance": "Copernicus places the sun at the centre as the lamp of a most beautiful temple, enthroned and governing the family of planets.",
+   "position": "heavens-declare",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book I, ch. 10, par. 296",
+   "quote": "ordinatione admirandam mundi fymmetriam, ac certu bar monia^ nexum motus 6C magnitudinis orbiumr",
+   "stance": "Copernicus holds that only the sun-centred order reveals a wonderful symmetry in the world and a fixed harmony between the motions and sizes of the orbs.",
+   "position": "form",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book I, ch. 11, par. 299",
+   "quote": "quatenus apparentia per ip* fumtanquahypotefim demon ftrentur,que triplice omnino oportet admittere",
+   "stance": "Copernicus takes the earth's threefold motion as a hypothesis from which the appearances are to be demonstrated.",
+   "position": "save",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book I, ch. 12, par. 320",
+   "quote": "rus ad numeru , in his proximum aflequi fatis eft",
+   "stance": "Where magnitudes are not to one another as number to number, Copernicus holds that a close approximation is enough for computation.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Liber I, cap. XII, Theorema quintum, [348]",
+   "quote": "Quoniam graphicae rationes quibus demonftrarentur,nobis deficiunt ♦",
+   "stance": "Copernicus admits that geometrical constructions cannot demonstrate the chords of the smallest arcs, so another method must supply them within an error the senses cannot notice.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Liber I, cap. XII, Problema, [358]",
+   "quote": "IpTa tamen inaequalitas , i maioribus ad mino^^ res circuli Tediones ad aequalitatem tendit",
+   "stance": "Copernicus holds that the inequality between an arc and its chord shrinks toward equality as the arcs grow smaller, so their ratios can be treated as practically the same.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Liber I, cap. XII, Problema, [360]",
+   "quote": "ubi recftsc ambitiofae differentia fenfum prorfus euadit tanquam una linea faeffarum",
+   "stance": "Copernicus accepts an approximation once the difference between straight line and arc wholly escapes the senses, as though the two had become one line.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Liber I, cap. XIII, [2059]",
+   "quote": "de triangulis recflilineis di(fta fufficiant , in quibus ma< gna pars Geodefiae confiftit.",
+   "stance": "Copernicus remarks that the theory of plane triangles makes up a great part of geodesy, the measuring of the earth.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Liber I, cap. XII [2129]",
+   "quote": "Sunt enim hfc omnia mutuo femper nexu coIligata,atcp perpetuo, uti formam globi decet",
+   "stance": "Copernicus holds that the theorems on spherical triangles are all permanently linked with one another, as befits the form of the sphere.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Liber II, praefatio [2150]",
+   "quote": "quonia abipfa menfes,anni & aliatem pora multis nominibus exurgur,tanquam ab unitate numerus.",
+   "stance": "The daily revolution is the basic unit of time, from which months, years and other periods arise as number arises from unity.",
+   "position": "number",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Liber II, praefatio [2150]",
+   "quote": "fiquodilliper quietam terram, mundi uertiginem dcmonftrant,hoc nos ex oppofito fufeipien tes ad eandem concurramus metam",
+   "stance": "Results that others prove by resting the earth and turning the heavens can be reached equally well from the opposite supposition of a moving earth.",
+   "position": "save",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Liber II, praefatio [2150]",
+   "quote": "quonia in his quae ad inuU cem funt,ita coniingit,utuicifsim fibrjpfis cofentiat.",
+   "stance": "Where motions are relative to each other, either description agrees with the other, so a moving earth and a moving heaven yield the same appearances.",
+   "position": "relativity",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Liber II, praefatio [2150]",
+   "quote": "femper tamen in mete tenetes , qd Qui terra uehimur,nobis Sol Lunac^ tranfit.",
+   "stance": "Copernicus keeps the common speech of rising and setting but insists that the sun and moon seem to pass only because we ride on the moving earth.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Liber II, cap. I [2154]",
+   "quote": "At quoniam terra ad cacli im menfitatem incomparabilis exifl:ir,pr2eferrim quod etiam totu hoc, quod inter Solem",
+   "stance": "The earth, and even the whole distance between sun and earth, is negligible beside the immensity of the heavens, so the horizon seems to bisect the sky.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Liber II, cap. I [2154]",
+   "quote": "Nam oculus u< bkp centrum fphaerae omnium circumquaepuifibilium fibi afa fumit",
+   "stance": "The eye everywhere takes itself to be the centre of the sphere of all it can see around it.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Liber II, cap. II [2160]",
+   "quote": "Id enim fenfu percipere neceffariu, & artificio inftrum€ntorum,quibus hoc potifsimum habetur",
+   "stance": "The obliquity of the ecliptic must be found by observation with carefully built and levelled instruments, not merely assumed.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Liber II, cap. II [2163]",
+   "quote": "Ve rumab eo tempore inueniuntur hac continue decreuilTe ad nos ufep",
+   "stance": "Against Ptolemy's belief that the obliquity is fixed forever, observations show it has steadily decreased, varying within set limits.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Liber II, cap. viii [5409]",
+   "quote": "durauit^ talis ho rarum ufus omnium tacito gentium cofenfu longo tempore",
+   "stance": "Copernicus notes that unequal seasonal hours long prevailed by the tacit consent of all peoples, then fell out of use once equal hours, easier to observe, were commonly adopted.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Liber II, cap. viii [5409]",
+   "quote": "alrj a meridie , altj ab occafii , alq a media node, nonnulli ab ortu Solis accipiunt",
+   "stance": "Copernicus observes that the point from which the hours are counted (noon, sunset, midnight or sunrise) is fixed differently by each community.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Liber II, cap. xiv [6799]",
+   "quote": "Oft expolitam a nobis cotidianam reuolutione glo bi terrae,S£ quae eam requuntur,iam annui circuitus fcqui debebant demonftrationcs",
+   "stance": "Copernicus treats the daily phenomena of the heavens as consequences of the earth globe's own daily rotation, with its annual circuit next to be demonstrated.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Liber II, cap. xiv [6800]",
+   "quote": "non errantium ftellarum fphaeram omnino immobilem efle,ad qua uagantium omnium (iderum errores ex aequo coferuntur.",
+   "stance": "Copernicus assumes among his principles and hypotheses that the sphere of fixed stars is wholly motionless, the common standard for all the wandering bodies' motions.",
+   "position": "postulate",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Liber II, cap. xiv [6804]",
+   "quote": "admonuit poftericatem,ut ulteriorem poft hac ferutaretur cius rei certitudinem.",
+   "stance": "Copernicus recalls that Ptolemy, suspecting an error that time might reveal in his measure of the year, urged later generations to seek greater certainty.",
+   "position": "knowledge",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Liber II, cap. xiv [6804]",
+   "quote": "oftcndamus,quomodo artificio inftrumentorum Solis Lu« nae loca capiantur, quantum uidelicet ab acquinodlio uerno",
+   "stance": "Copernicus grounds the cataloguing of the stars in positions of sun and moon observed with constructed instruments, not merely computed from tables of apparent motion.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Liber II, cap. xiv [6815]",
+   "quote": "qui ftellaru loca no ad aequinoftia,quc cu tempore mutatur,fedaequino(fl:iaad ftellaru fixarufphaera referenda pu tauimas",
+   "stance": "Copernicus holds that because the equinoxes shift with time, they should be located against the fixed stars, an unchanging reference, rather than the stars against them.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Liber II, cap. xiv [6815]",
+   "quote": "ut tan ta earu multitudo p partes difcerneret,& denominatioibus qui bufda figillatim pofsintdefignari",
+   "stance": "Following Theon, Copernicus explains that the constellation figures were devised so that the great multitude of stars could be divided into parts and individually named.",
+   "position": "natural-conventional",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Book III, ch. 1 [11254]",
+   "quote": "Hipparchus aute Rhodius uir mirae fagacitatis, primus animaduertit haec inuicem diffare",
+   "stance": "Copernicus traces how the ancients first took the solstitial and sidereal years to be the same, until Hipparchus's closer observation told them apart.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book III, ch. 1 [11258]",
+   "quote": "non qu6d ftellarum fixaru fphg ra in confequentia feratur , fed magis circulus aequinoftialis in praecedentia",
+   "stance": "Copernicus holds that the equinoxes seem to advance because the earth's equator shifts backward, not because the sphere of fixed stars moves forward.",
+   "position": "heliocentric",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book III, ch. 1 [11258]",
+   "quote": "lam quoq^ undecima fphaeraifi lucem prodire cceperat,quem circulorum numerum uti fuper* fluum facile refutabimus in motu terrae.",
+   "stance": "Copernicus rejects the piling up of ninth, tenth and eleventh spheres as superfluous, since the earth's motion accounts for the appearances they were invented to explain.",
+   "position": "save",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book III, ch. 1 [11258]",
+   "quote": "Huius autem motus menfura & ratio diuerfitatis ideo latuit priores , qu6d reuolutio eius, quanta fit adhuc, ignoretur",
+   "stance": "Copernicus says the measure of precession escaped earlier astronomers because it is so slow that only a small part of its cycle has passed since it was first noticed.",
+   "position": "limits",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book III, ch. 1 [11258]",
+   "quote": "per ea quae ex hiftoriarum obfer* natione ad noftramufq^ memoriam dc his accepimus, efficic* mus certiora",
+   "stance": "Copernicus proposes to reach greater certainty about very slow celestial motions by drawing on the recorded observations handed down to his own day.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book III, ch. 2 [11263]",
+   "quote": "obfcruauimus faepe nominatam fpicaminFrueburgio Prufsijc,8C uidebatur maxima eius altitudo",
+   "stance": "Copernicus adds his own measurements of Spica at Frauenburg to the ancient record, deriving the star's present position from them geometrically.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book III, ch. 2 [11271]",
+   "quote": "tardiorem fuiffc prae r celsi Nicolai Copernici c^fsioncmsequinodiorumante PtoIemgum",
+   "stance": "Copernicus concludes from compared observations that the precession of the equinoxes has not been uniform, being slower before Ptolemy and faster afterwards.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book III, ch. 3 [11273]",
+   "quote": "Cuius caufam nemo foriitan meliorem afferet , quam axis terrae, 62 polorum circuli aequinocflialis deflexum quendam.",
+   "stance": "Copernicus argues that the best cause for the unequal motion of the equinoxes is a certain deflection of the earth's axis and equatorial poles.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book III, ch. 3 [11273]",
+   "quote": "circulum qui per medium fignorumeft,immu tabilem perpetuo manere,attefl;antibus id certis ffellarum hae« rentium latitudinibus",
+   "stance": "Copernicus holds that the ecliptic stays forever unchanged, as the constant latitudes of the stars testify, so it is the equator that shifts.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book III, ch. 3 [11275]",
+   "quote": "Sicut autem in omni moa tu inaequali apparente, medium quiddam oportet intelligi,p quod inaequalitatis ratio pofsitaccipuita",
+   "stance": "Copernicus lays it down that any apparently irregular motion must be analysed against a supposed mean motion by which its irregularity can be reckoned.",
+   "position": "save",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, ch. 3 [11275]",
+   "quote": "At quoniam haecuerbis fufficienter ex plicafTe facile non eft,aceo m!nus,uti uereor,auditu percipien** tur, nifi etiam confpiciantur oculis.",
+   "stance": "Copernicus says the compound motion of the poles can hardly be grasped by hearing words alone and must be seen in a diagram.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book III, ch. 4 [11284]",
+   "quote": "cum a principio didlum iit, motum c^Ic ftem aequale effejUel ex aequalibus ac circularibus copoiitum",
+   "stance": "Copernicus raises the objection that back-and-forth librations seem to break the principle that heavenly motion is uniform or composed of uniform circles, and undertakes to answer it.",
+   "position": "spheres",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book III, ch. 4 [11288]",
+   "quote": "Patet igitur e duobus motibus circularibus , S! hoc modo fibi inuicem occurrentibus in redam lineam motu componi",
+   "stance": "Copernicus demonstrates geometrically that two uniform circular motions can combine into an uneven back-and-forth motion along a straight line.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book III, ch. 5 [11300]",
+   "quote": "erit quoq^ inter AMCcuruam,&ADc redfam differentia mfenfibilis,ut nihil erroris emergatjfi",
+   "stance": "Copernicus allows the curve to be treated as a straight line because the variation is so small that no perceptible error results.",
+   "position": "measure",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book III, ch. 6 [11305]",
+   "quote": "Mnis autem circularis motus diuerfus apparens,in quatuor terminis ueriatur",
+   "stance": "Copernicus holds that any apparently uneven circular motion passes through slow, increasing, fast and decreasing phases, which reveal where in its cycle it stands.",
+   "position": "laws",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book III, ch. 6 [11308]",
+   "quote": "fed examinatiori calculo reuoIucntes,quat6!J nus obreruatis exaclius cofentiret",
+   "stance": "Copernicus revises his first simple estimate of the period by closer calculation so that it agrees more exactly with the observations.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 7,
+   "found": false
+  },
+  {
+   "idea": "quantity",
+   "where": "Book III, ch. 6, [11314]",
+   "quote": "oportebac em mefura cogruere cu mefurato,qd in annis RomanoR2, Grae coru,& Perfaru non adeo couenit",
+   "stance": "Copernicus holds that a measure must agree with what it measures, so uniform motions should be reckoned in fixed Egyptian years, not in variably intercalated calendars.",
+   "position": "measure",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book III, ch. 7, [12728]",
+   "quote": "nihil erroris committemus , fi pro circumferentijs reas dis utamur lineis.",
+   "stance": "Copernicus holds that very small arcs may be treated as straight lines in calculation, since the difference from their chords is scarcely detectable.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book III, ch. 9, [13044]",
+   "quote": "quoniam per coniecfluram fumpfimus augmenti principiu in motu difFerete,medio tempore fuiffe",
+   "stance": "Copernicus treats the starting point of the anomaly as a conjecture that must still be tried against ancient and later observations before it is accepted.",
+   "position": "test",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book III, ch. 9, [13048]",
+   "quote": "Per hoc enim u^ tricp errori uidebitur efife latisfadu,accscteris omnibus.",
+   "stance": "Copernicus adjusts the arcs of his small circle until the discrepancies are removed and the model agrees with all the recorded observations.",
+   "position": "saving",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book III, ch. 13, [13070]",
+   "quote": "motus quocp annuus centri terrae , qualis circa Solem ap(>aret,de quo iam differendu nobis cft",
+   "stance": "Copernicus ties precession to the bending of the earth's axis and treats the annual motion seen around the Sun as a motion of the earth's centre.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book III, ch. 13, [13073]",
+   "quote": "Naturale quippe feu tem poralem uocamus annu,qui nobis quaternas uicifsicudines tem pcratannuaSiSidercu ueroeum,qui ad aliqua ftcllarum non er rantiureuoluitun",
+   "stance": "Copernicus distinguishes the seasonal year, which gives us the four seasons and is unequal in length, from the sidereal year measured by return to a fixed star.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book III, ch. 13, [13078]",
+   "quote": "ReRius igitur anni folaris aequalitas a non errantium Rellarum iphae* ra fumitur,quod primus inuenic Thebites Chorae filius",
+   "stance": "Following Thabit, Copernicus holds that the uniform length of the solar year must be measured against the sphere of fixed stars, not the equinoxes.",
+   "position": "number",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book III, ch. 13, [13078]",
+   "quote": "Quapropter non eR audiedus Ptolemgus in hac parte, qui abfurdum &impcrtincnsexiRimauit,annuam Solis aequalitate metiri ad aliquam Rellarum fixarum",
+   "stance": "Copernicus rejects Ptolemy's authority here, because the accumulated observations show that the equinoctial year varies and only a stellar standard gives uniformity.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book III, ch. 13, [13081]",
+   "quote": "Quo circa nec^ fimplex nec^ facilis eft cognitu ratio annuae aequalitatis",
+   "stance": "Copernicus holds that the uniform annual motion is hard to know, since its irregularities are compound and some were detected only over long stretches of time.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book III, ch. 13, [13081]",
+   "quote": "ad refolutionem huius nodi aliquando ueniamus,quatuor omnia no caufas inuenimus inaequalis apparentiae",
+   "stance": "Copernicus explains the apparent irregularity of the solar year by four distinct causes acting together, only one of which Ptolemy knew.",
+   "position": "overdetermined",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book III, ch. 15, par. 15118",
+   "quote": "qu6d Sole medium mundi tenente, circa quem,tanquam centrum terra uoluatur, fi fuerit, ut diximus,inter Solem terram diftantia,",
+   "stance": "Copernicus holds the Sun at the middle of the world with the earth circling it, at a distance negligible beside that of the fixed stars.",
+   "position": "heliocentric",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book III, ch. 15, par. 15122",
+   "quote": "Eius autem inaequalitas demonfl;ratur,qu6d motus centri' ac annuae reuolutfonis terrae , non fit omnino circa Solis centrum,",
+   "stance": "Copernicus explains the Sun's apparent irregularity by the earth's annual circle not being exactly centred on the Sun, which an eccentric or an epicycle can represent.",
+   "position": "saving",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book III, ch. 15, par. 15123",
+   "quote": "Eftcp prorfus eadem demonftra tio,fi terra in f quiefeeret , atep Sol in a r c circumcurrente mo« ueretur",
+   "stance": "Copernicus notes that the geometrical proof of the apparent motion is exactly the same whether the earth rests and the Sun moves or the reverse.",
+   "position": "relativity",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book III, ch. 15, par. 15129",
+   "quote": "Ex quibus omnibus patet eandem femper apparentia: inaequalitate produci, fiue per cpicyclium in homocentro, fi ue per cccentrum circulum",
+   "stance": "Copernicus argues that an epicycle on a concentric circle and a matching eccentric circle yield the same apparent irregularity and so are equivalent.",
+   "position": "save",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book III, ch. 15, par. 15129",
+   "quote": "Vtrum igitur eorum cxiftat in caelo, non efi: facu le difccrnere.",
+   "stance": "Copernicus admits that it is not easy to discern which of two geometrically equivalent arrangements actually exists in the heavens.",
+   "position": "limits",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book III, ch. 16, par. 15135",
+   "quote": "ac primii ea quae a Ptolemaeo alfjs antiquioribus accepimus , deinde quae recentior aetas di experientia nos docuit.",
+   "stance": "Copernicus sets what was received from Ptolemy and the ancients beside what a later age and experience have since taught about the Sun.",
+   "position": "knowledge",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book III, ch. 16, par. 15142",
+   "quote": "ali am adhuc fuperefle differentiam in motu centri terrae,quod cti am noffrae aetatis obferuationibus coprobatur",
+   "stance": "Copernicus holds that observations since Ptolemy, including his own, show that the values once thought permanent for the solar apogee and eccentricity have changed.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book III, ch. 18, par. 15157",
+   "quote": "medius aequalis^ motus cetri terr je,eo certioribus red detur numeris,quo magis fuerit ab inaequalitatis differdijs fe paratus, ac longiori temporis interuallo diftans.",
+   "stance": "Copernicus holds that the mean motion is fixed more surely the better it is separated from irregularities and the longer the interval between observations.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book III, ch. 20, par. 15168",
+   "quote": "Pulchrum fanc inuentum,fed ideo non rece^ ptum,qudd in Uniuerfum collatione caeteris non cohaereat",
+   "stance": "Copernicus rejects Arzachel's small circle, ingenious as it is, because it does not cohere with the whole series of other observations.",
+   "position": "test",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book III, ch. 20, par. 15168",
+   "quote": "Quae nullatenus pof funt intelligi,in motu canonico & circulari, Quaproter creditur dmultis,iIlorum obferuatioibus error aliquis incidiffe.",
+   "stance": "Copernicus reports that reversals of motion cannot be understood within regular circular motion, so many believe some error entered the observations.",
+   "position": "spheres",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book III, ch. 20, par. 15168",
+   "quote": "quam in appraehendendo Solis apo<* geojubi perminima quaedam, uix appraehenfibilia , magna ratiocinamur",
+   "stance": "Copernicus confesses that locating the solar apogee is the hardest task, since great conclusions are drawn from tiny, barely perceptible quantities.",
+   "position": "limits",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book III, ch. 20, par. 15171",
+   "quote": "non fuimus contenti, utih« ftnimentis horofcopis confideremus,niii etiam Solis 3C Lunaet defecflus redderent nos certiores",
+   "stance": "Copernicus would not rest on instrument readings alone for the apogee's place but checked them against solar and lunar eclipses.",
+   "position": "experiment",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book III, ch. 20, par. 15178",
+   "quote": "niii qu6d illa numerorum ac apparentia perpetua conlbnantia credere cogit eorum ciTe aliquem",
+   "stance": "Copernicus cannot say which of several equivalent constructions is real, but the constant agreement of numbers and appearances compels belief that one of them is.",
+   "position": "save",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book III, ch. 25, [15677]",
+   "quote": "ma3 nebit^ propterea adhuc dubitatio de centro mundi,utruilIoR2 fit, ut a principio diximus in Sole uel circa ipfum",
+   "stance": "Copernicus holds that the solar appearances alone cannot settle whether the centre of the world lies in or near the Sun, and defers the question to the planets.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book III, ch. 25, [15677]",
+   "quote": "Ignoramus, quod fi quis exifiimaret centrum annuae rcuo lutionis efie fixum tanquam centrum mundi, Solem uero mo* kilem",
+   "stance": "Copernicus grants that a fixed Earth with a Sun moving by two equal motions would yield the same numbers, appearances and proof.",
+   "position": "save",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book III, ch. 26, [15682]",
+   "quote": "idcirco medium quendam ae^ qualem in his eligere diem oportunum fuit , quo fine fcrupulo",
+   "stance": "Because apparent days are unequal, Copernicus holds that a uniform mean day must be adopted as the sure measure of celestial motion.",
+   "position": "number",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book IV, proem, [15697]",
+   "quote": "Et propterea quantum in ipfa eft, non indicat aliqd de mobilitate terreftri,nifi foriitan de cotidiana",
+   "stance": "Copernicus holds that the Moon, circling and akin to the Earth, gives no sign of the Earth's motion except perhaps its daily rotation, which explains why the ancients put the Earth at the centre of everything.",
+   "position": "heliocentric",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book IV, ch. 1, [15704]",
+   "quote": "Porrd quae per epicydum fi unt,etiam per eccentrum fieri pofife demonffratum eff.",
+   "stance": "Copernicus notes that epicycle and eccentric can produce the same appearances, and that the ancients chose between them according to which better suited the Moon's double irregularity.",
+   "position": "save",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book IV, ch. 2, [15709]",
+   "quote": "Verum fi rem ipfam diligetius expenderimus no aptam fatis nec fufficietem hancinueniemus hy pothefim",
+   "stance": "Copernicus rejects the ancient lunar hypothesis as inadequate, something he says can be shown by both reason and sense even though it was thought to agree with appearances.",
+   "position": "test",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book IV, ch. 2, [15716]",
+   "quote": "fi motus epicycli aequae Iis apparenSjfuerit reipfa inaequalis C accL det^ conftituto principio ^afiTumptope nitus contrarium.",
+   "stance": "Copernicus objects that the ancient lunar model makes a heavenly motion really non-uniform, contradicting the axiom that celestial bodies move uniformly and only appear irregular.",
+   "position": "spheres",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book IV, ch. 2, [15716]",
+   "quote": "Deinde experientia SCfenfus ipfenosdocet,qu6d parallaxes Lunae non confentiunt tjs,quas ratio ipforum circu lorum promittit.",
+   "stance": "Copernicus holds that observed lunar parallaxes and apparent size refute what the ancient circles predict, so experience must judge the model.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book IV, ch. 3, [15724]",
+   "quote": "Quibus fic conditu^ tis,aio lunares apparentias congruere",
+   "stance": "Copernicus asserts that his double epicycle fits the lunar appearances, including parallax and apparent size, though eccentrics could also be made to do so.",
+   "position": "save",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book IV, ch. 3, [15724]",
+   "quote": "Sed natura benignitas humano defiderio etiam in hac parte prouidit, quo certius per defedus eius,qudm ufu indrumeniorum depraeheadatur",
+   "stance": "Copernicus says nature has kindly provided for human inquiry, since lunar eclipses reveal the Moon's place more surely than instruments can.",
+   "position": "order",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book IV, ch. 4, [15736]",
+   "quote": "attamen in omnibus adhuc numeris abfolutos fuifle fuccedentia fecula manifeflarunt",
+   "stance": "Copernicus holds that even Hipparchus's unrivalled lunar values were shown by later ages to need correction, which Ptolemy and then he himself supplied.",
+   "position": "knowledge",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book IV, ch. 13, [18545]",
+   "quote": "Quanto igitur maius in* ter utrunc^ tempus mediauerit, tanto definitiorem habere pos: terimus latitudinis Lunae motum",
+   "stance": "Copernicus holds that the longer the interval between two comparable eclipses, the more precisely the Moon's motion in latitude can be determined from them.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book IV, ch. 16, [18571]",
+   "quote": "noftras de Lu na hypothefes illis eflfe tato certiores, quo magis colentiant ap paretijs,nec relinquat aliqd dubitatiois",
+   "stance": "Copernicus argues that his lunar hypotheses are surer than the ancients' because they agree better with what is observed.",
+   "position": "test",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book IV, ch. 16, [18571]",
+   "quote": "Atiam in propatulo eft confiderare uolentibus , haec longe aliter fe habere , ut multipliciter experti fumus.",
+   "stance": "Against Ptolemy's computed lunar parallaxes, Copernicus appeals to his own repeated observations, which anyone willing can see show otherwise.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book IV, ch. 19, [18604]",
+   "quote": "nulla ratione pofTunt coniungi. Nos ea concinnanda ac emen^ danda fic rati {umus",
+   "stance": "Copernicus holds that the inherited values for distances and diameters cannot be reconciled with one another and must therefore be harmonized and corrected.",
+   "position": "mathematical",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book IV, ch. 19, [18604]",
+   "quote": "Haec enim fic polita certa ratione cum in« ter fe,tum in caeteris cohaerere uidentur,& apparentibus SoIis & Lunae deliquijs confentanea",
+   "stance": "Copernicus commends his assumed values because they cohere with one another and with the rest, and agree with observed solar and lunar eclipses.",
+   "position": "save",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book IV, ch. 20, [18607]",
+   "quote": "proueniut partes clxii. minus odaua unius, qbus Sol maior eft terreftriglobo.",
+   "stance": "Copernicus concludes by geometrical demonstration that the Sun is nearly one hundred and sixty-two times larger than the globe of the Earth.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book IV, ch. 21, [18617]",
+   "quote": "attenco quod fcrup* unum , uel alterum non facile fenfu percipiatur , quanto minus pofTibile eif lieri id in fecundis",
+   "stance": "Copernicus accepts that differences of a minute or two, and still more of seconds, lie below what the senses can readily detect and may be neglected.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book IV, ch. 22, [18622]",
+   "quote": "oporterete^ accidere, ut Luna tuc dimidia lucens, tao tum lucis afferret terris, quantum plena»",
+   "stance": "Copernicus objects that the Ptolemaic lunar model implies an apparent size at quadrature so great that the half Moon would light the Earth as much as the full.",
+   "position": "saving",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book IV, ch. 23, [18627]",
+   "quote": "modicu errorem committemus, fi ubicp eadem uli fuerimus labori par« centes,^ prifeorum fecuti fententiam«",
+   "stance": "Copernicus judges that using one mean value for the Earth's shadow, following the ancients, saves labour at the cost of only a slight error.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book IV, ch. 27, [19344]",
+   "quote": "quae admodum congruunt obferuationi,quo minus dubitaue rit aliquis noftras hypothefes , & quae ex eis prodita funt,rcd:e fe habere",
+   "stance": "Copernicus holds that the close agreement of his computed lunar parallax with his own observation at Bologna confirms his hypotheses and what follows from them.",
+   "position": "test",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, proem, [19578]",
+   "quote": "ipfa terrae mobilis tas confenfu mirabili,ac certa Tymmetria connedit,utin primo libro fummatim recenfuimuSjdum oftenderemus",
+   "stance": "Copernicus holds that the earth's motion links the order and sizes of the planetary orbs in a wonderful, sure harmony, with their centres about the Sun rather than the earth.",
+   "position": "heliocentric",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book V, proem, [19578]",
+   "quote": "adhibitis praefertim apparentibus experimentis, quae <um abantiquis,tum a noftris temporibus accepimus , quibus ratio ipforummotuu certior habeatur",
+   "stance": "Copernicus undertakes to make good his theory of planetary motion by appeal to observations, both ancient and recent, which render the account more certain.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, ch. 1, [19583]",
+   "quote": "non qudd planeta fic di'ft:rahatur,qui motltfuo femper procedit,fed qu6d per modum commutationis fic ap^ pareat, quam cfficitmotus terrae",
+   "stance": "Copernicus argues that the planets' stations and retrogressions are appearances produced by the earth's motion, while each planet in fact always moves forward.",
+   "position": "heliocentric",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book V, ch. 1, [19583]",
+   "quote": "quibus etiam emendatiores horum quin<^ fide rum motus a nobis funt reftituti, prout hoc no ftro tempore",
+   "stance": "Copernicus holds that by measuring years from the fixed stars, not the unequal solar years of the ancients, he has restored the planetary motions more correctly.",
+   "position": "knowledge",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, chapter 2, [22908]",
+   "quote": "Concedunt igitur di hic motus circula ris aequalitatem fieri pofTe circa centrum alienum 8i non propri um.",
+   "stance": "Copernicus objects that the ancient models let circular motion be uniform about a centre other than its own, which gives up the uniformity astronomy requires.",
+   "position": "spheres",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book V, chapter 2, [22908]",
+   "quote": "nobis oc cafionem praefiiterunt de mobilitate terrae,alrjs^ modis cogU tandi,quibus aequalitas 6^ principia artis permanerent",
+   "stance": "Copernicus says the ancients' breach of uniform motion led him to consider a moving earth, so that the principles of the science could be preserved.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, chapter 3, [22919]",
+   "quote": "manifeftum efi:,ea omnia accidere per unum motum terrae, qua? prifei cjuaefiuerunt per epicyclia finguloru.",
+   "stance": "Copernicus holds that the single motion of the earth accounts for the planets' stations and retrogressions, which the ancients explained by a separate epicycle for each.",
+   "position": "heliocentric",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, chapter 4, [22924]",
+   "quote": "nos duos efle motus cenfemus sequales, qbus inaequalitas ap parentisc com* ponitur",
+   "stance": "Copernicus holds that each planet's apparently irregular motion in longitude is compounded of two uniform circular motions.",
+   "position": "laws",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, chapter 4, [22929]",
+   "quote": "fidus hoc motu com pofito , no deferibit circulu perfecfium iuxta prifeoru fententia MathematicorUjdifferetia infenfibili.",
+   "stance": "Copernicus shows that a planet moved by compounded uniform circles does not trace a perfect circle, contrary to the ancient mathematicians, though the difference is imperceptible.",
+   "position": "spheres",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, chapter 4, [22933]",
+   "quote": "Qu6d igitur hae hypothefes aps parentijs fufhiciant, ammodoex obferuatis demonflrabimus",
+   "stance": "Copernicus undertakes to show from observations that his hypotheses are adequate to the appearances.",
+   "position": "save",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book V, chapter 5, [22943]",
+   "quote": "Illi ergodemon^ ftrationu medqi def^ituti a poderiori ac per ambages adnixi funt, ad quae recfla sci priori non patuit acceffus",
+   "stance": "Copernicus observes that where the givens allow no direct demonstration from prior principles, astronomers must work a posteriori and by roundabout approximation, as Ptolemy did and he will too.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book V, chapter 6, [22954]",
+   "quote": "haud parum diferepet noilris temporibus, ne<^ ftatim potuerit intelligi,m qua parte laceret er ror, coatfli fumus nouas obferuationes adhibere",
+   "stance": "Because Ptolemy's computation of Saturn no longer agrees with present positions, Copernicus holds that new observations are needed to find where the error lies.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book V, chapter 6, [22975]",
+   "quote": "inuenimus nonnihil di fcrepatia",
+   "stance": "Copernicus finds that his first fitted values for Saturn disagree with observation, and adjusts the apogee and other quantities until the model agrees with all three oppositions.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 14,
+   "found": false
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, ch. 7, [22982]",
+   "quote": "qucm credebat Ptolemaeus eode modo fixum^ at nunc apparet ipfum moueri in centumannis per gradum u« num fere",
+   "stance": "Copernicus holds that Saturn's apsis, which Ptolemy believed fixed among the stars, in fact advances about one degree a century.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, ch. 9, [22998]",
+   "quote": "Caetera enim qu2c illi accidunt apparentia, commutationes funt, ut diximus, ab orbe terrae annuo proficifcetes.",
+   "stance": "Copernicus explains the remaining irregularities in Saturn's appearance as parallaxes produced by the earth's annual orbit, not as motions belonging to the planet.",
+   "position": "heliocentric",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, ch. 9, [23000]",
+   "quote": "Tales autem commutationes accipi nequeunt, nia* fi prius altitudo ftellae innotuerit. Quam tamen per una quam libet commutationis confiderationem pofsibile efi: depraehen^ dere.",
+   "stance": "Copernicus holds that a planet's distance can be measured from a single observation of its parallax, using the earth's orbit as the baseline.",
+   "position": "measure",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, ch. 10, [23026]",
+   "quote": "quac omnia huic quoc^noftrae hypo* thefi mobilitatis terrae, accp aequalitatis abfolutifsime plane, funteonuenientia*",
+   "stance": "Copernicus claims that Jupiter's observed positions agree completely with his hypothesis of a moving earth and uniform motion.",
+   "position": "save",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book V, ch. 11, [23028]",
+   "quote": "alia tria fubfi:ituemus,qug etiam fumma diligentia obferuauimus ipfi louis acronychi*",
+   "stance": "Copernicus sets his own carefully made observations of Jupiter's oppositions beside Ptolemy's ancient ones as the basis for recomputing its motion.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, ch. 11, [23038]",
+   "quote": "modushicdemonftrationisin incerto nixus principio certi quid pofsitadferre , cuius etiam hoc inter multa indicium eft",
+   "stance": "Copernicus rejects a computation through a simple eccentric because it misses the appearances, and a demonstration resting on an uncertain starting assumption yields nothing certain.",
+   "position": "test",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book V, ch. 12, [23051]",
+   "quote": "ficc^ numerus uifu copertis cofentiens certus examinatusc^ habetur.",
+   "stance": "Copernicus holds that Jupiter's computed mean motion is confirmed and certain because it agrees with what was observed across nearly fourteen centuries.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, ch. 15, [23087]",
+   "quote": "Proindeetiaminter caetera demon» if ratum habemus per hac hypothcfim mobilitatis terra!",
+   "stance": "Copernicus holds that the hypothesis of a moving earth accounts for Mars's ancient observed positions as well as its mean motion and parallax.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, ch. 16, [23092]",
+   "quote": "quibus apparens aequalis^ motus dcmonftratur inuicecohaerere,acpIanecofeti tire experimentis.",
+   "stance": "Copernicus holds that his revised values for Mars are vindicated because apparent and uniform motions cohere with each other and agree with observation.",
+   "position": "test",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, third opposition of Mars (before the chapter confirming Mars' motion), [23105]",
+   "quote": "non qudd errauerit Ptolemaeus ucl nos,(ed argumento manifc fto, qu6d centrum orbis magni telluris acceflerit centro orbis MartiSjSoleinterim immobili permanente",
+   "stance": "Copernicus explains the changed eccentricity of Mars not as error but as evidence that the centre of the earth's orbit has moved relative to Mars' orbit, while the sun stays still.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, chapter xix, [23124]",
+   "quote": "lta quo(^ dC in Marte motus magnitudinis di difiantiae ratione certa per terraemocum explicata funn",
+   "stance": "The earth's motion accounts, in definite ratios, for the motions, sizes and distances of Mars, as for the other outer planets.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, chapter xx, [23126]",
+   "quote": "nifi quatenus ipfa etiam rtoi* lirae hypothefi mobilitatis terrenae applicentur ex eifdem Pto lemaei confiderationibus",
+   "stance": "Copernicus takes over Ptolemy's observations and demonstrations of Venus but reapplies them to his own hypothesis of a moving earth.",
+   "position": "save",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, chapter xxii, [23141]",
+   "quote": "accidit etiam V cneri motus e duobus aequalibus compofitus, fiue per cccentri epicy dium id Hat",
+   "stance": "The irregular motion of Venus is composed of two uniform circular motions, which may be modelled by more than one equivalent geometrical device.",
+   "position": "spheres",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, chapter xxii, [23143]",
+   "quote": "Per talem enim circa Venerem hypothefim omnimodis exemplis confentiunt aequalitas 6C apparentia, ut mox apparebit",
+   "stance": "The proposed hypothesis for Venus is justified because it brings uniform motion into agreement with the appearances in every instance.",
+   "position": "save",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book V, chapter xxiii, [23151]",
+   "quote": "fuerit fccundu centra coitus Lunae & Veneris, id^ Frueburgi nadfi fumus fpedaculu.",
+   "stance": "Copernicus grounds the motion of Venus in his own timed observation at Frauenburg of the moon occulting the planet, set beside an ancient observation.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, chapter xxv, [23162]",
+   "quote": "non nifi circa aequantis centrum aequa liter ferri epicyclium conceflerunt , quod erat a uero centro di cius ratione",
+   "stance": "Copernicus faults the ancients, who assumed an immobile earth, for being forced to make Mercury's motion uniform only about an equant centre foreign to the true centres.",
+   "position": "spheres",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, chapter xxv, [23162]",
+   "quote": "pateat^ non minus quam aliorum praecedentium eius aequalitas fub mobilitate terrae , afsignabimus etiam illi eccen» tri eccentrum",
+   "stance": "To vindicate Mercury against detractors, Copernicus undertakes to show that a moving earth preserves its uniform motion as well as that of the other planets.",
+   "position": "save",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book V, chapter xxv, [23162]",
+   "quote": "Proclus in expofitionc Ele mentorum Euclidis fatetur pluribus etiam motibus reefiam Ii* neam deferibi polTc.",
+   "stance": "Citing Proclus, Copernicus holds that a straight reciprocating motion can be generated from several motions, here uniform circular ones.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, chapter xxv, [23170]",
+   "quote": "Atc^ haechypothefisap parentrjs omnibu$, quae uidentur Mercurrj,fufFjcit,quod ex hi iforiaobferuationum Ptolemaei, ac aliorum fiet manifeftum",
+   "stance": "The hypothesis for Mercury is held sufficient for all its appearances, something to be shown from the record of observations by Ptolemy and others.",
+   "position": "save",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, ch. 28 [23195]",
+   "quote": "Que oia ta pfentibus ^ pteritis ob (eruatioibusfunteofentanea, 6^ ex aeqlibus motibus coEuunt»",
+   "stance": "Copernicus holds that his model of Mercury is borne out because it agrees with both present and past observations and is composed from uniform motions.",
+   "position": "save",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book V, ch. 30 [23205]",
+   "quote": "Multis propterea ambagibus dClabo re nos torfit hoc fidus,ut cius errores fcrutaremur ♦ Mutuaui* mus propterea tria loca",
+   "stance": "Copernicus admits that northern skies rarely let him see Mercury, so his theory must rest on careful observations borrowed from others at Nuremberg.",
+   "position": "experiment",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book V, ch. 30 [23210]",
+   "quote": "concedendum putamus comenfurati^ ones circuloru manhlTe a Ptolemaeo etia nunc,cu 8C inalqsnon inueniantur in hac parte fefellilTe priores bonos authores",
+   "stance": "Copernicus accepts that Ptolemy's circle proportions still hold, trusting good earlier authors who have not been found wrong on such points.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book V, ch. 30 [23227]",
+   "quote": "Hsecergotria Io ca licobferuatis confonan»'^^ tia atteflatur proculdubio ipfum effe locum fummx abiidis eccentri",
+   "stance": "Copernicus argues that the agreement of three independent observations with calculation establishes beyond doubt the assumed place of Mercury's apogee.",
+   "position": "converging",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, ch. 32 [23235]",
+   "quote": "placuit alium adhuc modum recenfere priore non minus credibilem , per quem acceflfus ddreceffus ille Heri ac intelligi pofsit*",
+   "stance": "Copernicus offers a second mechanism for Mercury's approach and withdrawal as no less credible than the first, so more than one supposition can account for the appearances.",
+   "position": "save",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book V, ch. 32 [23238]",
+   "quote": "lta fane circa hoc ndus,6^ tam admirabili uarie tate luiitnatura,qua tame ordine perpetuo, certo, Si immutabi li coBrmauit",
+   "stance": "Copernicus holds that nature plays with wonderful variety in Mercury's motion yet secures it in a perpetual, certain and unchanging order.",
+   "position": "order",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, ch. 35 [25985]",
+   "quote": "quam refpecflu Solis (lel laeipfac mouercntur,quamnoscommutationcm diximns, pro pter motum orbis magni terrae",
+   "stance": "Copernicus attributes the planets' second inequality, which bears on their stations and retrogressions, to the earth's motion in its great circle.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 17,
+   "found": false
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book V, ch. 35 [25989]",
+   "quote": "red ad immobilitatis terre hypothe fim,quod nihilo fecius etiam noftris congruit principrjs in mo biIitatetelluris,quo propterea nos etiam utemun",
+   "stance": "Copernicus holds that Apollonius's lemma, devised for a resting earth, serves equally for a moving one, since the geometry of apparent motion carries over.",
+   "position": "relativity",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book VI, preface, 26011",
+   "quote": "eadem terrae mobilitas exercet imperia , U$ ges^praefcripfitillisetiaminhacparte.",
+   "stance": "Copernicus holds that the earth's motion, which already orders the planets' apparent longitudes, also governs and lays down laws for their motions in latitude.",
+   "position": "heliocentric",
+   "weight": 3,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book VI, preface, 26011",
+   "quote": "eadem per aflumptam eius mobilitatem maiori fortaOTe compendio , ac magis appoiite fa iJluri fumus",
+   "stance": "Copernicus says that what the ancients thought they proved with a stationary earth he will show, perhaps more concisely and aptly, by assuming that the earth moves.",
+   "position": "save",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book VI, chapter 1, 26013",
+   "quote": "aliam penes epi cycIos,quorum loco epicyclorum unum orbem terrae magnum iamfaepe repetitum accepimus.",
+   "stance": "Copernicus replaces the several epicycles that the ancients used to explain planetary latitude with the single great orbit of the earth.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book VI, chapter 1, 26016",
+   "quote": "Quae quidem uarietas ad motum ac re uolucfones orbis magni terrae reguletur.",
+   "stance": "Copernicus holds that the planes of the planetary orbits have a varying tilt whose changes are regulated by the revolutions of the earth.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book VI, chapter 2, 26024",
+   "quote": "fed maiori differentia excrefcuntdeficiunic^ harum ftellarum latitudines , quod fieri non poieft,nifi etiam orbes iliorum in obliquitate fua libretur.",
+   "stance": "Copernicus argues that changing distance from the earth cannot account for the size of the variations in latitude, so the orbits must be supposed to oscillate in their tilt.",
+   "position": "save",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book VI, chapter 2, 26038",
+   "quote": "fatis apparet unum efle motum, eandemc^ librationem, quae potuit utramep uarietate efficere, eccentraSd obliqua fimulexiftens.",
+   "stance": "Copernicus concludes that a single motion and oscillation of an orbit both eccentric and inclined can produce both the variation in longitude and that in latitude.",
+   "position": "save",
+   "weight": 2,
+   "part": 18,
+   "found": false
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book VI, chapter 3, 26047",
+   "quote": "rint,nos minime erraffe fignificabunt, Exems plificabimus aute de Marte, eo quod iple prsc caeteris excurrit",
+   "stance": "Copernicus holds that if the northern latitudes computed from his assumed inclinations agree with observation, this will show that he has not erred.",
+   "position": "test",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book VI, ch. 7, ¶26095",
+   "quote": "tanti funt,quae inftrti mentoru Aftrolabicoruartificio caperetur,bene ergo fe habet, quae putabatur maxima latitudo",
+   "stance": "Copernicus holds that a computed discrepancy of a few minutes is too small for astrolabe instruments to detect, so the accepted maximum latitude of Venus stands.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book VI, ch. 7, ¶26098",
+   "quote": "Mathematicae quidem artis fubtilitateex pro pofita circulorum hypothefi poterit explicari, non fine labore camen.",
+   "stance": "Copernicus holds that mathematics can derive the intermediate latitudes exactly from the hypothesis of circles, though only with labour, which is why Ptolemy preferred compendious proportions.",
+   "position": null,
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book VI, ch. 8, ¶26103",
+   "quote": "Sedhic de motu agimus, qui inftantaneus no eftjfed ip fi fuapte natura comcnfurabiIis*OportctigiturfateriIibratios nem illis ineire",
+   "stance": "Copernicus argues that the deviation of Venus and Mercury is a real, measurable motion, unlike optical refraction, so a libration of their orbits must be admitted to account for it.",
+   "position": "saving",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book VI, ch. 8, ¶26103",
+   "quote": "fi fecundu noftra quoc^ hypothefim ua^ riabilis efi:,nec adeo fimplex haec latitudo,non tame apparente produces errore",
+   "stance": "Copernicus defends his hypothesis, under which the deviation is variable rather than simple, on the ground that it produces no error in what is observed.",
+   "position": "save",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book VI, ch. 8, ¶26108",
+   "quote": "tamen hae differentiae fub radrjs Solis fere ab fumutur,priufquam confpedf ui noflro emer* gat Mercurius",
+   "stance": "Copernicus explains that the ancients treated Mercury's deviation as simple because its variations are lost in the Sun's rays, yet he shows how to compute them exactly for anyone who wishes.",
+   "position": "mathematical",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  }
+ ]
+}

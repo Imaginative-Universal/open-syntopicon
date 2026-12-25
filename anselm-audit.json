@@ -1,0 +1,202 @@
+{
+ "entries": [
+  {
+   "idea": "being",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    12,
+    30,
+    36
+   ]
+  },
+  {
+   "idea": "eternity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    10,
+    11
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    8
+   ]
+  },
+  {
+   "idea": "theology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    15
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "desire",
+   "weight": 3,
+   "stance": "Desire the one good that contains every good.",
+   "note": "In chapter 1 the speaker longs to see God, the end for which he was made and has not reached. Chapter 25 tells those who seek many goods of soul and body to desire the one simple good, which suffices.",
+   "positions": [
+    "for-god"
+   ],
+   "where": "Proslogion 1; 25",
+   "evidence": [
+    3,
+    41
+   ]
+  },
+  {
+   "idea": "sin",
+   "weight": 2,
+   "stance": "All fell in the first man and lost God's sight.",
+   "note": "Chapter 1 laments that the first man's loss brought his descendants exile, blindness and death. Chapter 18 returns to this when the search falters. Anselm says he was conceived in darkness, and asks God to cleanse and heal his mind's eye.",
+   "positions": [
+    "original"
+   ],
+   "where": "Proslogion 1; 18",
+   "evidence": [
+    5,
+    31,
+    32
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 2,
+   "stance": "Whatever has parts is not truly one.",
+   "note": "A thing made of parts is in some way plural and can be broken up, in fact or in thought. God cannot be. His life and wisdom are therefore not parts. Each is the whole of him, and so is each person of the Trinity.",
+   "positions": [],
+   "where": "Proslogion 18; 23",
+   "evidence": [
+    29,
+    30,
+    38
+   ]
+  },
+  {
+   "idea": "idea",
+   "weight": 2,
+   "stance": "Being in the understanding differs from being understood to exist.",
+   "note": "Chapter 2 uses the example of a painter. Before he paints, he has the picture in his understanding but does not yet understand it to exist. The distinction lets Anselm ask whether the greatest conceivable being could be in the understanding alone.",
+   "positions": [],
+   "where": "Proslogion 2",
+   "evidence": [
+    9,
+    10
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Thinking a word is not understanding the thing.",
+   "note": "Chapter 4 asks how the fool could say in his heart what cannot be thought. Anselm separates thinking the words from understanding the thing. One who understands what fire and water are cannot think fire is water. The fool only has the words.",
+   "positions": [
+    "signs"
+   ],
+   "where": "Proslogion 4",
+   "evidence": [
+    13
+   ]
+  },
+  {
+   "idea": "power",
+   "weight": 2,
+   "stance": "Being able to do evil is weakness, not power.",
+   "note": "Chapter 7 asks how God can be omnipotent if he cannot lie or be corrupted. Anselm answers that such abilities are really impotence. God is more truly omnipotent because he can do nothing through lack of power.",
+   "positions": [
+    "for-good"
+   ],
+   "where": "Proslogion 7",
+   "evidence": [
+    17
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 2,
+   "stance": "Humans were made to see God but lost that happiness.",
+   "note": "Chapter 1 says humans were created in God's image to remember, know and love him. They lost the blessedness they were made for and found misery instead. Vice has worn the image away, and only God can renew it.",
+   "positions": [
+    "image",
+    "fallen"
+   ],
+   "where": "Proslogion 1",
+   "evidence": [
+    3,
+    4,
+    6
+   ]
+  }
+ ]
+}

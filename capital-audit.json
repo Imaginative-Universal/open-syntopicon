@@ -1,0 +1,381 @@
+{
+ "entries": [
+  {
+   "idea": "alienation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    227,
+    317,
+    370,
+    431,
+    617,
+    697,
+    698
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    631,
+    661,
+    830
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    307,
+    482,
+    488
+   ]
+  },
+  {
+   "idea": "empire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    815,
+    817,
+    819,
+    821,
+    842
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    405,
+    490,
+    491
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    771,
+    772,
+    781,
+    797,
+    815,
+    825,
+    830
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    165,
+    166,
+    187,
+    630,
+    632
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    18,
+    154,
+    159,
+    185,
+    578
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    229,
+    230,
+    231,
+    256,
+    282,
+    287
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    167,
+    168,
+    177
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    37,
+    38,
+    39,
+    44
+   ]
+  },
+  {
+   "idea": "quantity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    5,
+    16,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "idea": "revolution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    816,
+    828,
+    829
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    284,
+    621,
+    823
+   ]
+  },
+  {
+   "idea": "technology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    386,
+    405,
+    415,
+    424,
+    437,
+    439,
+    447
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    84,
+    129,
+    130,
+    131,
+    132,
+    137,
+    642
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "liberty",
+   "weight": 3,
+   "stance": "The worker is free to sell himself and forced to.",
+   "note": "The wage worker owns his labor-power and lacks all means to use it. Contract hides his dependence on the capitalist class. Legal limits on the working day give him some time of his own. Freely associated producers would control production by plan.",
+   "positions": [
+    "emancipation",
+    "under-law"
+   ],
+   "where": "ch. 1 §4; ch. 6; ch. 10 §7; ch. 23; ch. 26",
+   "evidence": [
+    49,
+    156,
+    285,
+    287,
+    312,
+    622,
+    625,
+    773
+   ]
+  },
+  {
+   "idea": "opposition",
+   "weight": 3,
+   "stance": "Capitalism develops through contradictions and the struggle of classes.",
+   "note": "Each commodity contains an opposition of use value and value, which exchange turns into commodity and money. Sale and purchase split apart, and crisis reasserts their unity. In production, capitalist and worker face each other as classes and fight over hours and wages.",
+   "positions": [
+    "dialectical",
+    "class"
+   ],
+   "where": "ch. 1 §3; ch. 3 §2; ch. 10 §1; ch. 13; ch. 21",
+   "evidence": [
+    28,
+    81,
+    83,
+    91,
+    232,
+    336,
+    601
+   ]
+  },
+  {
+   "idea": "relation",
+   "weight": 3,
+   "stance": "Capital is a social relation between persons, not a thing.",
+   "note": "Wakefield found in the colonies that means of production are not capital without dependent wage workers. Marx applies the point widely. Value appears only between commodities. A man is king only because others are subjects. Flax becomes capital without one fibre changing.",
+   "positions": [
+    "social",
+    "internal"
+   ],
+   "where": "ch. 1 §3 and notes; ch. 16; ch. 30; ch. 33",
+   "evidence": [
+    14,
+    55,
+    550,
+    808,
+    835
+   ]
+  },
+  {
+   "idea": "progress",
+   "weight": 2,
+   "stance": "Capitalist progress ruins workers yet prepares a higher society.",
+   "note": "Manufacture is both a necessary advance and a refined method of exploitation. Progress in capitalist agriculture robs the laborer and the soil. Yet a form of production dissolves only through its own antagonisms, and accumulation creates the material basis of a higher society.",
+   "positions": [
+    "dialectical",
+    "doubted"
+   ],
+   "where": "ch. 14 §5; ch. 15 §9-10; ch. 24 §3; ch. 25 §5; ch. 32",
+   "evidence": [
+    375,
+    489,
+    501,
+    637,
+    721,
+    726,
+    827
+   ]
+  },
+  {
+   "idea": "science",
+   "weight": 2,
+   "stance": "Science must find the hidden relations behind economic appearances.",
+   "note": "Marx compares the analysis of competition to astronomy, which explains apparent motions by real ones. Wages look like payment for all labor and hide the unpaid part. Vulgar economy clings to such appearances. Classical economy came near the truth without knowing it.",
+   "positions": [],
+   "where": "ch. 11; ch. 12; ch. 19",
+   "evidence": [
+    313,
+    322,
+    579,
+    580,
+    582,
+    583
+   ]
+  },
+  {
+   "idea": "necessity",
+   "weight": 2,
+   "stance": "Competition imposes capital's laws on every capitalist and worker.",
+   "note": "The capitalist must extend hours, adopt new methods and accumulate, whatever his own will. Marx calls him a wheel in the social mechanism. The worker submits to the dull compulsion of economic relations. Direct force is then used only exceptionally.",
+   "positions": [
+    "compulsion"
+   ],
+   "where": "ch. 10 §5; ch. 12; ch. 24 §3; ch. 28",
+   "evidence": [
+    254,
+    324,
+    639,
+    799
+   ]
+  },
+  {
+   "idea": "power",
+   "weight": 2,
+   "stance": "Capital turns workers' collective power into command over them.",
+   "note": "Cooperation creates a new collective power that capital does not pay for. It appears as capital's own. Managers and foremen direct workers like an army. In the factory the owner legislates privately and enforces his code with fines instead of the lash.",
+   "positions": [
+    "in-concert",
+    "disciplinary"
+   ],
+   "where": "ch. 11; ch. 13; ch. 15 §4; ch. 25 §3",
+   "evidence": [
+    316,
+    329,
+    337,
+    338,
+    340,
+    434,
+    435,
+    690
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Capitalist relations are products of history, not laws of nature.",
+   "note": "Economists call bourgeois institutions natural and all others artificial. Marx answers that value is purely social and that propertyless workers were produced by history. What is lasting is the exchange of matter between man and nature, which capitalist farming and town growth disturb.",
+   "positions": [
+    "convention"
+   ],
+   "where": "ch. 1 §2-4 and notes; ch. 6; ch. 15 §10; ch. 16; ch. 31",
+   "evidence": [
+    8,
+    22,
+    50,
+    60,
+    157,
+    502,
+    555,
+    824
+   ]
+  }
+ ]
+}

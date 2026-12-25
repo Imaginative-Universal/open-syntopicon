@@ -1,0 +1,342 @@
+{
+ "entries": [
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    178,
+    256,
+    257,
+    258
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    7,
+    11,
+    24,
+    263
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    211,
+    212,
+    214,
+    215,
+    218
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    42,
+    93,
+    179
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    89,
+    92,
+    94,
+    110
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "unsettled",
+   "problem": "The notes confirm that the senses ground sameness and difference and that rulers regulate names, but they do not record the main claim that names are fixed by agreement.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    173,
+    247,
+    248,
+    255
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "unsettled",
+   "problem": "The notes confirm the points on punishment and on a just person guiding the law, but they do not show the archer Yi passage or the claim that the gentleman is the source of law.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    92,
+    110,
+    159,
+    161
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    47,
+    49,
+    105
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    230,
+    232,
+    234,
+    236
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    83,
+    201,
+    263,
+    264,
+    266
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    136,
+    143,
+    145,
+    146,
+    210
+   ]
+  },
+  {
+   "idea": "ritual",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    41,
+    177,
+    178,
+    194,
+    200
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    272,
+    273,
+    274,
+    275
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    124,
+    125,
+    126,
+    132
+   ]
+  },
+  {
+   "idea": "way",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    68,
+    148,
+    151,
+    226,
+    227
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "habit",
+   "weight": 3,
+   "stance": "Long practice changes a person's inmost being.",
+   "note": "Artisan, merchant and superior man are made by practice, not by birth. Goodness accumulates step by step, so persistence counts for more than speed. Company also shapes character unawares, toward virtue among the good and toward crime among the bad.",
+   "positions": [
+    "virtue",
+    "second-nature",
+    "practice"
+   ],
+   "where": "ch. 1; ch. 4; ch. 8; ch. 23",
+   "evidence": [
+    6,
+    34,
+    84,
+    85,
+    282
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 3,
+   "stance": "Partial views blind the mind, and knowing is completed in doing.",
+   "note": "Nearness, depth, shallowness and antiquity can each prejudice the mind. Inquiry into all things has no end, so study should stop at the Way of the Sage-Kings. Hearing ranks below seeing, seeing below understanding, and understanding below doing.",
+   "positions": [
+    "limits",
+    "use"
+   ],
+   "where": "ch. 2; ch. 8; ch. 17; ch. 21",
+   "evidence": [
+    22,
+    81,
+    138,
+    224,
+    241,
+    242
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "True honor and shame come from one's own conduct.",
+   "note": "Honor belongs to those who put justice before gain. A good name cannot be won by bragging or force. Against Sungtze, Xunzi separates just shame from the shame of circumstances. The superior man may suffer the second but never the first.",
+   "positions": [
+    "true"
+   ],
+   "where": "ch. 4; ch. 8; ch. 18",
+   "evidence": [
+    29,
+    72,
+    174
+   ]
+  },
+  {
+   "idea": "revolution",
+   "weight": 2,
+   "stance": "Killing a tyrant is not killing a true king.",
+   "note": "Xunzi denies that Tang and Wu murdered their sovereigns. The empire turned to them because they promoted the common benefit and removed common injury. A tyrant whom the empire has abandoned is no longer its king, even if he holds the registers.",
+   "positions": [
+    "right",
+    "mandate"
+   ],
+   "where": "ch. 18",
+   "evidence": [
+    154,
+    155
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "weight": 2,
+   "stance": "Only a sage can truly rule the empire.",
+   "note": "The empire is too heavy and too large for anyone less than a sage. Succession follows sagehood, within the family or to a worthy minister, so Xunzi denies any abdication. Duke Chou ruled for a young king, then returned the throne.",
+   "positions": [
+    "sage-king"
+   ],
+   "where": "ch. 8; ch. 18",
+   "evidence": [
+    64,
+    156,
+    164,
+    165
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Punishment must fit the crime and restrain violence.",
+   "note": "Xunzi rejects the claim that antiquity used only symbolic penalties. Light penalties favor wrongdoers, and all the kings put murderers to death. Yet offenders should first get training, work and time to reform. Under right rule, punishments exist but are seldom used.",
+   "positions": [
+    "deterrence",
+    "retribution",
+    "two-handles"
+   ],
+   "where": "ch. 9; ch. 18; ch. 19",
+   "evidence": [
+    90,
+    159,
+    161,
+    184
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "weight": 2,
+   "stance": "Argument needs a shared standard and a practical use.",
+   "note": "Xunzi dismisses puzzles about hardness and whiteness as useless to character and government. Huei Shih and Teng Si argue cleverly but impractically. No dispute can be settled without an agreed point of reference, and the Sage-Kings supply it.",
+   "positions": [],
+   "where": "ch. 2; ch. 6; ch. 8; ch. 18; ch. 22",
+   "evidence": [
+    22,
+    23,
+    54,
+    70,
+    172,
+    173
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Enrich the people, and let no one serve things.",
+   "note": "A state with a full treasury and poor people invites ruin. Xunzi advises light taxes and free movement of grain and goods. Theft comes from want or excess. The superior man employs things, while the small-minded man is their servant.",
+   "positions": [
+    "external",
+    "nations"
+   ],
+   "where": "ch. 2; ch. 9; ch. 18; ch. 22",
+   "evidence": [
+    19,
+    95,
+    101,
+    168,
+    261
+   ]
+  }
+ ]
+}

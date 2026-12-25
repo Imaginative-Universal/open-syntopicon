@@ -1,0 +1,314 @@
+{
+ "entries": [
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    41,
+    51,
+    52,
+    90
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    75,
+    76,
+    80,
+    89
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    14,
+    16,
+    18,
+    19,
+    21,
+    22,
+    23,
+    25
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    67,
+    71,
+    72,
+    73
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    45,
+    47,
+    48,
+    55,
+    95
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    57,
+    60,
+    70
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    30,
+    64,
+    65,
+    86
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    75,
+    77,
+    80,
+    81,
+    86
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    5,
+    9,
+    20,
+    25
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    75,
+    89,
+    96
+   ]
+  },
+  {
+   "idea": "technology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    80,
+    87,
+    88
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    61,
+    62,
+    70,
+    101
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "duty",
+   "weight": 3,
+   "stance": "Conscience is outer authority and aggression turned inward.",
+   "note": "Conscience is a function of the super-ego, which judges both acts and intentions. A community also forms a super-ego, whose ideals are enforced by anxiety. Its commands ask more control over the id than people have, and so produce revolt or neurosis.",
+   "positions": [
+    "critique"
+   ],
+   "where": "ch. 7; ch. 8",
+   "evidence": [
+    75,
+    80,
+    89,
+    94,
+    96
+   ]
+  },
+  {
+   "idea": "liberty",
+   "weight": 3,
+   "stance": "Individual liberty is not a gift of civilization.",
+   "note": "Freud says individual liberty was greatest before any culture existed. Communal life restricts it, and justice requires that the restriction fall on everyone. The demand for freedom may therefore seek to reform a civilization, or it may turn against civilization itself.",
+   "positions": [],
+   "where": "ch. 3",
+   "evidence": [
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "idea": "opposition",
+   "weight": 3,
+   "stance": "Individual happiness and communal unity pull against each other.",
+   "note": "The individual seeks happiness, while culture seeks unity and pushes happiness aside. Freud asks whether any form of culture can reconcile them. He traces this quarrel to a division within the libido, which may be settled, unlike the war of Eros and Death.",
+   "positions": [
+    "tragic",
+    "strife"
+   ],
+   "where": "ch. 3; ch. 6; ch. 8",
+   "evidence": [
+    39,
+    72,
+    92,
+    93
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 2,
+   "stance": "Suffering comes from body, world and other people.",
+   "note": "Life is too hard to bear without diversions, substitute gratifications and intoxicants. Of the three sources of suffering, relations with other people may hurt most. Suffering from nature and bodily decay cannot be abolished, but much of it can be reduced.",
+   "positions": [
+    "remedy"
+   ],
+   "where": "ch. 2; ch. 3",
+   "evidence": [
+    11,
+    14,
+    27
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "Culture began when the sons overthrew the father.",
+   "note": "The primal father ruled his family without restraint until the brothers killed him and bound one another by taboos. They had also loved him, so remorse followed. Later the family resists culture, because close kin will not give up the individual to wider society.",
+   "positions": [
+    "patriarchy",
+    "blood-city"
+   ],
+   "where": "ch. 4; ch. 7",
+   "evidence": [
+    43,
+    44,
+    49,
+    83,
+    84
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 2,
+   "stance": "God is an exalted father and a human ideal.",
+   "note": "The ordinary believer pictures Providence as a greatly exalted father, which Freud calls infantile. He scorns philosophers who keep God as an impersonal abstraction. The gods also embodied cultural ideals, holding the omnipotence and omniscience that people wished for themselves.",
+   "positions": [
+    "projection"
+   ],
+   "where": "ch. 2; ch. 3",
+   "evidence": [
+    10,
+    32
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Abolishing private property would not abolish aggression.",
+   "note": "Freud calls the communist hope a psychological illusion. Property is only one instrument of aggression, which existed before it and would outlast it. He sympathises with the fight against economic inequality and grants that changed attitudes to property would help more than ethical commands.",
+   "positions": [],
+   "where": "ch. 5; ch. 8",
+   "evidence": [
+    60,
+    66,
+    97
+   ]
+  }
+ ]
+}

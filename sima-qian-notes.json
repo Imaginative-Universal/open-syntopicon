@@ -1,0 +1,2406 @@
+{
+ "parts": 19,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "notes": [
+  {
+   "idea": "war",
+   "where": "Chapitre premier, Les cinq empereurs, para. 31",
+   "quote": "Alors Hien-yuen s’exerca au maniement du bouclier et de la lance afin de soumettre ceux qui ne rendaient pas hommage",
+   "stance": "The historian presents Hien-yuen's taking up arms as the rightful answer to lords who preyed on one another and oppressed the people when the reigning house could not restrain them.",
+   "position": "just",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre premier, Les cinq empereurs, para. 44",
+   "quote": "il fit du bien aux dix mille tribus et gouverna les quatre cétés.",
+   "stance": "The historian portrays the founding ruler as one who secures his rule by cultivating the crops and benefiting all the peoples, as well as by arms.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre premier, Les cinq empereurs, para. 57",
+   "quote": "Puis les seigneurs élevérent tous Hien-yuen au rang de Fils du ciel; il remplaca Chen-nong; ce fut Hoang-ti.",
+   "stance": "Supreme authority passes to Hoang-ti because the lords themselves raise him to Son of Heaven in place of a house that had failed.",
+   "position": "consent",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Chapitre premier, Les cinq empereurs, para. 58",
+   "quote": "Ceux qui dans le monde ne se soumirent pas a lui, Hoang-ti les poursuivit et les dompta; ceux qui se tinrent calmes, il les laissa aller.",
+   "stance": "The historian depicts the sage ruler as using force only against those who refuse submission and leaving the peaceful alone.",
+   "position": "peace-order",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Chapitre premier, Les cinq empereurs, para. 98",
+   "quote": "Les dix mille tribus vécurent en paix. Puis les (sacrifices aux) génies et aux dieux, aux montagnes et aux fleuves",
+   "stance": "Once the peoples are at peace, the sage ruler multiplies sacrifices to spirits, gods, mountains and rivers as part of ordering the realm.",
+   "position": "order",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "Chapitre premier, Les cinq empereurs, para. 109",
+   "quote": "[Il se conforma auxnombres du ciel et de la terre, aux",
+   "stance": "Hoang-ti rules well by conforming to the numbers of heaven and earth and to the subtle principles of life, death, order and disorder.",
+   "position": "cosmic",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre premier, Les cinq empereurs, para. 111",
+   "quote": "Il n’épargna aucune peine ason ceeur, a sa force, a ses oreilles et 4 ses yeux. Il régla l'usage de l'eau, du feu’",
+   "stance": "The sage ruler's task is tireless personal labour to order crops, creatures, heavens and resources for use.",
+   "position": "common-good",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Chapitre premier, Les cinq empereurs, para. 123",
+   "quote": "ILeut l’heureux présage de la vertu de la terre; c’est pourquoi son surnom fut Hoang-ic'.",
+   "stance": "The historian reports that an auspicious omen of the power of the earth element marked Hoang-ti's reign and gave him his title.",
+   "position": "omens",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapitre premier, Les cinq empereurs, para. 176",
+   "quote": "cultivait les plantes de la maniére qui convient a la terre. Il agissait suivant les saisons pour se conformer au ciel.",
+   "stance": "Emperor Tchoan-hiu is praised for acting in accord with what the earth suits and what the seasons of heaven require.",
+   "position": "norm",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Chapitre premier, Les cinq empereurs, para. 176",
+   "quote": "Il s’appuyait sur les manes et les dieux pour fixer la justice",
+   "stance": "Tchoan-hiu grounds what is right on the authority of spirits and gods.",
+   "position": "divine",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre premier, Les cinq empereurs, para. 208",
+   "quote": "Sa libéralité universelle favorisait tous les étres. I] ne pensait pas a lui-méme.",
+   "stance": "The historian holds up Emperor K'ou as a ruler whose selfless generosity and grasp of the people's needs win the empire's obedience.",
+   "position": "by-virtue",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Chapitre premier, Les cinq empereurs, para. 208",
+   "quote": "I] recueillait les productions de la terre et en usait avec mesure.",
+   "stance": "Moderation in using what the earth yields is counted among the sage ruler's virtues.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Chapitre premier, Les cinq empereurs, para. 234",
+   "quote": "Quoique puissant, il n’était pas arrogant; quoique élevé en dignité, il n’était pas méprisant.",
+   "stance": "The historian presents Yao as the model sovereign, godlike in goodness and knowledge yet without arrogance or contempt despite his rank.",
+   "position": "sage-king",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Les cinq empereurs, règne de Yao, [252]",
+   "quote": "Par Pamour qu’il eut pour ses parents aux neuf degrés’,",
+   "stance": "The historian presents Yao's love for his kin as what brought harmony to the whole family, the first step toward ordering officials and peoples.",
+   "position": "love",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les cinq empereurs, règne de Yao, [256]",
+   "quote": "I] maintint la concorde entre les dix mille tribus.",
+   "stance": "The historian shows good rule spreading outward from the ruler's virtue, through kin and officials, to concord among all peoples.",
+   "position": "by-virtue",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Les cinq empereurs, règne de Yao, [274]",
+   "quote": "d’appliquer les méthodes du calcul au soleil, ala lune, aux constellations et aux syzygies de conjonction",
+   "stance": "Yao makes it a royal task to reverence the sky, calculate the motions of sun, moon and stars, and tell the people the seasons.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Les cinq empereurs, règne de Yao, [330]",
+   "quote": "par le moyen du mois intercalaire' on détermine? les quatre saisons. En conformité avec cela on ordonne les cent fonctions",
+   "stance": "The historian holds that a correctly regulated calendar of seasons is the basis for ordering offices and making all work prosper.",
+   "position": "cyclical",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les cinq empereurs, règne de Yao, [332]",
+   "quote": "Yao dit: « Hélas, il est méchant et querelleur; on ne peut se servir de lui. »",
+   "stance": "Yao refuses to advance his own heir because of his bad character, putting worth above descent.",
+   "position": "sage-king",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Les cinq empereurs, règne de Yao, [342]",
+   "quote": "Kong-kong est un beau parleur; mais quand on le met a l’ceuvre il est mauvais",
+   "stance": "Yao rejects a candidate because fine speech and a show of respect hide bad conduct and contempt for heaven.",
+   "position": "hollow",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les cinq empereurs, règne de Yao, [360]",
+   "quote": "Cherchez partout quelqu’un a me proposer, peu importe qu'il soit élevé en dignité et qu'il soit mon parent",
+   "stance": "Yao holds that the throne should go to whoever is worthy, whether high-ranking kin or an obscure and unrecognised person.",
+   "position": "sage-king",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Les cinq empereurs, règne de Yao, [370]",
+   "quote": "I] a su les faire rentrer dans l’ordre par sa piéteé filiale; il les a graduellement amenés a bien agir",
+   "stance": "The chiefs of the four mountains commend Shun because his filial piety gradually reformed a perverse father, deceitful mother and insolent brother.",
+   "position": "filial",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Les cinq empereurs, règne de Yao, [380]",
+   "quote": "bles ces deux femmes’, en sorte qu’elles observérent les rites des épouses’.]",
+   "stance": "The historian counts it as proof of Shun's virtue that he made Yao's royal daughters humble and observant of wifely rites.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les cinq empereurs, règne de Yao, [398]",
+   "quote": "Montez a la dignité d’empereur. » Choen s’excusa en alléguant son peu de mérite et ne se réjouit pas’.",
+   "stance": "Yao offers the throne on the strength of Shun's proven deeds, and Shun modestly declines as unworthy.",
+   "position": "sage-king",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les cinq empereurs, règne de Yao, [419]",
+   "quote": "le suppléer dans l’exercice du gouvernement qui appartient au Fils du ciel, afin de voir quel était le décret du ciel",
+   "stance": "The historian holds that the right to rule rests on heaven's decree, which is discovered by letting the candidate govern on trial.",
+   "position": "divine",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Cinq Empereurs, paragraph 467",
+   "quote": "il fit le sacrifice wang aux montagnes et aux cours d'eau suivant ordre fixé",
+   "stance": "The narrative presents Shun's rule as exercised through sacrifices to mountains and rivers in a fixed order, joined to his audiences with the regional chiefs.",
+   "position": "order",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Cinq Empereurs, paragraph 479",
+   "quote": "il rendit uniformes les tubes musicaux'! et les mesures de longueur, de capacité et de poids; il restaura les cing rites",
+   "stance": "The historian presents good rulership as Shun ordering the calendar and making pitch-pipes, measures and rites uniform across the realm.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Cinq Empereurs, paragraph 501",
+   "quote": "Ils faisaient des rapports complets par leurs paroles; ils étaient clairement controlés par leurs ceuvres; ils recevaient des chars",
+   "stance": "The narrative shows Shun governing the lords by hearing their reports, checking them against their deeds and rewarding merit.",
+   "position": "art",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Cinq Empereurs, paragraph 515",
+   "quote": "Ceux qui péchent par inadvertance, on leur pardonne; ceux qui sont endurcis et persistants dans le crime, on leur inflige les chatiments.",
+   "stance": "The penal code set under Shun distinguishes inadvertent offences, which are pardoned, from hardened crime, which is punished.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Cinq Empereurs, paragraph 515",
+   "quote": "Soyez sur vos gardes! soyez sur vos gardes! c’est par les chatiments qu’on établit le calme.",
+   "stance": "The speaker of the code warns that punishments, applied with care, are what establish public calm.",
+   "position": "deterrence",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Les Cinq Empereurs, paragraph 535",
+   "quote": "qu’on bannit Hoanteou sur la montagne Tch’ong* pour réformer les Man du sud, qu’on transférat San-miao",
+   "stance": "Shun asks that the great offenders be banished to the four frontiers so as to reform the barbarian peoples there, after which the whole empire submits.",
+   "position": "mission",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Cinq Empereurs, paragraph 554",
+   "quote": "Les cent familles s’affligerent comme si elles avaient été en deuil d’un pére ou d’une mére; pendant trois ans",
+   "stance": "The historian portrays the sage ruler Yao as a parent to his people, who mourn him for three years without music.",
+   "position": "sage-king",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Cinq Empereurs, paragraph 555",
+   "quote": "Je ne me déciderai pas a favoriser un seul homme au détriment de tout ’empire.",
+   "stance": "Yao passes over his unworthy son and gives the empire to Shun, holding that rule must serve the whole realm rather than one man.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Cinq Empereurs, paragraph 566",
+   "quote": "ceux qui récitaient et chantaient ne célébrérent pas Tan-tchou mais célébrérent Choen. Choen dit: « C’est le Ciel! »",
+   "stance": "Shun withdraws in favour of Yao's son and takes the throne only when lords, litigants and singers turn to him, which he reads as Heaven's choice.",
+   "position": "divine",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Les Cinq Empereurs, paragraph 575",
+   "quote": "Choen lui échappa, mais lorsqu’il commettait quelque faute légére il se soumettait au chatiment.",
+   "stance": "The narrative praises Shun for escaping his father's attempts on his life while still submitting to punishment for small faults and serving his parents faithfully.",
+   "position": "filial",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Les Cinq Empereurs, paragraph 598",
+   "quote": "il ne lui arriva jamais de manquer a la conduite que doit avoir un fils, ni a l'amour fraternel.",
+   "stance": "The historian holds up Shun as never failing in filial and fraternal conduct, although his father, stepmother and brother wished to kill him.",
+   "position": "filial",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Les Cinq Empereurs, paragraph 599",
+   "quote": "alors Yao donna ses deux filles en mariage 4 Choen pour voir quelle était sa conduite a lintérieur",
+   "stance": "Yao tests Shun's worth both by his conduct within the household, through marriage to his daughters, and by his conduct outside it, through his sons.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Les Cinq Empereurs, paragraph 599",
+   "quote": "les deux filles de Yao n’osérent pas se targuer de leurnoblesse pour étre insolentes‘; elles servirent les parents de Choen",
+   "stance": "The narrative counts it to Shun's credit that his high-born wives set rank aside, served his parents and kept the duties of wives.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Cinq Empereurs, paragraph 600",
+   "quote": "les gens de la montagne Lise firent tous des concessions sur les limites de leurs champs",
+   "stance": "The narrative shows Shun's example alone leading farmers and fishermen to yield land and places to one another, even before he holds power.",
+   "position": "by-virtue",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Les Cinq Empereurs, paragraph 607",
+   "quote": "Au bout d’un an, dans l’endroit ot il habitait, il se formait un village; au bout de deux ans",
+   "stance": "The historian presents communities as growing into towns by gathering around a virtuous man.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Les Cinq Empereurs, paragraph 622",
+   "quote": "Choen recommenca 4a servir Kou-seou et a almer son frére cadet et fut sans cesse plein d’égards pour eux.",
+   "stance": "After his brother and father try to bury him alive, Shun goes on serving his father and loving his brother.",
+   "position": "family",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Les Cinq Empereurs (ch. I), [628]",
+   "quote": "les péres furent justes; les méres furent aimantes; les fréres ainés furent bienveillants ; les fréres cadets furent respectueux; les fils furent pieux",
+   "stance": "The historian holds that good order comes when each member of a family fulfils the duty proper to his or her place, as taught under Shun's ministers.",
+   "position": "station",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Les Cinq Empereurs (ch. I), [628]",
+   "quote": "Ces seize familles de génération en génération perfectionnérent leurs qualités et ne laissérent pas tomber leur réputation.",
+   "stance": "The narrative praises families that cultivate their talents over generations, and credits Shun, unlike Yao, with putting them in office.",
+   "position": "natural",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Cinq Empereurs (ch. I), [650]",
+   "quote": "exila les quatre familles criminelles et les bannit aux quatre frontiéres, afin de soumettre 4 la régle les démons",
+   "stance": "Shun is shown ridding the realm of hereditary wrongdoers by banishing them to the frontiers, where they also serve to bring outlying peoples to order.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Les Cinq Empereurs (ch. I), [651]",
+   "quote": "il y eut un vent violent, du tonnerre et de la pluie; il n’en fut pas troublé. Yao reconnut alors que Choen",
+   "stance": "Shun's calm in a violent mountain storm is what shows Yao that he is worthy to receive the empire.",
+   "position": "endurance",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Cinq Empereurs (ch. I), [652]",
+   "quote": "Lorsque le deuil de trois ans fut terminé, il céda le pouvoir a Tan-tchou. Le monde se réfugia auprés de Choen.",
+   "stance": "The narrative grounds Shun's right to rule in the world's turning to him after he has stood aside for Yao's son.",
+   "position": "consent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Cinq Empereurs (ch. I), [673]",
+   "quote": "d’éloigner les hommes artificieux. Alors les barbares Man et I se soumirent a l’envi.",
+   "stance": "Shun orders the provincial heads to take the emperor's virtue as their rule and shun schemers, and foreign peoples then submit willingly.",
+   "position": "by-virtue",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Les Cinq Empereurs (ch. I), [683]",
+   "quote": "Yu salua et se prosterna et voulut céder la place a Tsz*, a Své et a Kao-yao.",
+   "stance": "The appointed ministers, beginning with Yu, show their worth by trying to yield their office to others before accepting it.",
+   "position": "ritual",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Les Cinq Empereurs (ch. I), [696]",
+   "quote": "Soyez directeur des multitudes? et répandez les cing enseignements. Ayez soin d’agir avec douceur.",
+   "stance": "Shun holds that discord among the people is to be remedied by gently teaching the five family duties.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Cinq Empereurs (ch. I), [697]-[708]",
+   "quote": "Ce n’est que par le discernement? que vous pourrez mériter la confiance.",
+   "stance": "Shun charges his judge that graded penalties and banishments win trust only when applied with discernment.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Cinq Empereurs (ch. I), [718]-[726]",
+   "quote": "quez-vous a la vigilance. Soyez droit! appliquez-vous a étre pur.",
+   "stance": "Shun holds that whoever directs the ancestral temple and the rites must be constantly vigilant, upright and pure.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Les Cinq Empereurs (ch. I), [727]",
+   "quote": "a étre inflexibles mais avec douceur, indulgents mais avec énergie, fermes mais sans rigueur",
+   "stance": "Shun's charge to the music master sets as the ideal of character qualities each tempered so that it does not run to excess.",
+   "position": "mean",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Les Cinq Empereurs (ch. I), [727]",
+   "quote": "Il nomma K’oei intendant de la musique pour quwil enseignat aux enfants des princes",
+   "stance": "Shun makes music the means of forming the character of the sons of the ruling class.",
+   "position": "liberal",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Les Cinq Empereurs (ch. I), [727]",
+   "quote": "La poésie fut ’expression de la pensée; le chant prolongea cette expression; les notes résulterent de ces modulations",
+   "stance": "Poetry is presented as the voicing of thought, from which song, pitch and instrumental harmony follow in turn.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Cinq Empereurs (ch. I), [727]",
+   "quote": "les huit instruments de musique purent étre en harmonie et n’empiétérent pas sur les domaines les uns des autres. L’accord fut établi",
+   "stance": "Ordered ceremonial music, in which each instrument keeps its place, establishes accord between gods and humans.",
+   "position": "order",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Les Cinq Empereurs (ch. I), [736]-[738]",
+   "quote": "je redoute fort les paroles calomnieuses et les tromperies corruptrices; elles troublent et effraient mon peuple.",
+   "stance": "Shun holds that slander and deceit disturb the people, so an officer must faithfully carry his orders out and reports back.",
+   "position": "power",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Les Cinq Empereurs (ch. I), [746]",
+   "quote": "conformez-vous aux temps; observez quels devoirs prescrit le ciel",
+   "stance": "Shun tells his twenty-two officers that their duties are prescribed by heaven and must accord with the seasons.",
+   "position": "divine",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Cinq Empereurs (ch. I), [747]",
+   "quote": "Tous les trois ans il y avait un examen des mérites ?; au bout de trois examens, on faisait des dégradations et des promotions",
+   "stance": "Good administration rests on periodic review of officials, with promotion and demotion according to merit.",
+   "position": "art",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Les Cinq Empereurs (ch. I), [749]",
+   "quote": "Kao-yao étant chef de la justice, on eut la paix ; dans le peuple, chacun fut soumis et obtint ce quil méritait.",
+   "stance": "The historian holds that a just chief judge brings peace because each person receives what he deserves.",
+   "position": "due",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Les Cinq Empereurs (ch. I), [756]",
+   "quote": "il ouvrit les neuf montagnes ; il constitua les neuf lacs; il dirigea le cours des neuf fleuves",
+   "stance": "Yu's reshaping of mountains, lakes and rivers is ranked as the greatest of all the ministers' merits.",
+   "position": "mastered",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Les Cinq Empereurs (ch. I), [766]",
+   "quote": "il fit accourir les étres étranges’; le phénix male et le phénix femelle vinrent en volant",
+   "stance": "The appearance of marvellous creatures and phoenixes at Yu's music is narrated as marking the excellence of Shun's reign.",
+   "position": "omens",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Les Cinq Empereurs (ch. I), [778]",
+   "quote": "il fut plein de déférence et se montra trés respectueux, observant la conduite qui convient a un fils.",
+   "stance": "Shun, even as emperor, pays his father the respect of a son and enfeoffs his younger brother.",
+   "position": "filial",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Cinq Empereurs (ch. I), [788]",
+   "quote": "était indigne ; c'est pourquoi (Choen) présenta d’avance Yu au Ciel",
+   "stance": "The sage ruler passes over his own unworthy son and commends a worthy minister to Heaven, and the lords confirm the choice by gathering around him.",
+   "position": "sage-king",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Cinq Empereurs (ch. I), [788]",
+   "quote": "eurent tous deux un domaine déterminé pour y accomplir les sacrificesa leurs ancétres",
+   "stance": "The sons of former sovereigns are given land and honoured as guests so that the sacrifices to their ancestors may continue.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Chap. I, Les cinq empereurs, [799]",
+   "quote": "ils se distinguérent par les noms de leurs principautés, afin de mettre en lumiére leurillustre vertu",
+   "stance": "The historian holds that the emperors, though sharing one surname, took distinct territorial titles so that each one's illustrious virtue would be made manifest.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chap. I, Les cinq empereurs, [812]",
+   "quote": "les écrivains divers* qui ont parlé de Hoang-ti font des récits qui ne sont pas exacts",
+   "stance": "The Grand Astrologer says that knowledge of the remotest antiquity is doubtful, since the canon begins with Yao and other writers' accounts of Huangdi are unreliable.",
+   "position": "inquiry",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chap. I, Les cinq empereurs, [824]",
+   "quote": "d’une maniére générale celles qui ne s’écartent pas des anciens textes sont les plus proches de la vérité",
+   "stance": "Sima Qian tests local traditions gathered on his travels against the old texts, judging those that agree with them closest to the truth.",
+   "position": "inquiry",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chap. I, Les cinq empereurs, [824]",
+   "quote": "Le Chou (king) est incomplet et a des lacunes; mais ce qu’il omet peut se trouver parfois dans d’autres récits.",
+   "stance": "Sima Qian holds that even a canonical book is incomplete, and that only deep and learned reflection can recover what it omits from other accounts.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Chap. I, Les cinq empereurs, [831]",
+   "quote": "J’ai mis l’ordre dans tout cela; j’ai choisi ce quwil y avait de plus exact dans ces dires",
+   "stance": "Sima Qian presents the historian's work as critical discernment that orders conflicting reports and keeps the most accurate.",
+   "position": "practical",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chap. II, Les Hia, [847]",
+   "quote": "Les (chefs des) quatre montagnes dirent : « Parmi les autres, il n’y en a aucun qui soit plus sage que Koen.",
+   "stance": "In the narrative Yao, though he distrusts Gun, defers to his chief advisers and gives him a trial against the flood, which fails after nine years.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Chap. II, Les Hia, [853]",
+   "quote": "c’est pourquoi [il exila Koen sur la montagne Yu]pour qu'il y mourut. Tout l’empire approuva la condamnation prononcée par Choen.",
+   "stance": "The narrator reports that Shun rightly condemned Gun to die in exile for failing in his task, with the approval of the whole empire.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Chap. II, Les Hia, [854]",
+   "quote": "Y a-t il quelqu’un qui soit capable de mener a bien et d’illustrer les entreprises de Yao? je le mettrai en charge.",
+   "stance": "Emperor Shun seeks by consultation the man able to complete Yao's work, and appoints Yu, who tries to yield the post to others.",
+   "position": "sage-king",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Chap. II, Les Hia, [855]",
+   "quote": "actif, serviable, capable et diligent; sa vertu n’évitait pas la peine; sa bonté le rendait digne d’affection",
+   "stance": "The narrator portrays Yu's virtue as diligence that shirks no hardship, joined to kindness and trustworthy speech.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Chap. II, Les Hia, [855]",
+   "quote": "Sa voix était Pétalon des sons; son corps était étalon des mesures de longueur",
+   "stance": "The narrator makes the sage Yu's own voice and body the standard from which the measures of sound, length and weight derive.",
+   "position": "microcosm",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chap. II, Les Hia, [863]",
+   "quote": "Yu était affligé de ce que, avant lui, son pére Koen, pour n’avoir pas réussi dans sa tache, avait recu la mort.",
+   "stance": "The narrator shows Yu driven by grief at his father's execution to exhaust himself in completing the task in which his father failed.",
+   "position": "inheritance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chap. II, Les Hia, [863]",
+   "quote": "Il accabla donc de fatigues son corps; sa pensée fut dévorée par les soucis.",
+   "stance": "The narrator presents the sage minister Yu as one who wears out body and mind in toil for the public work, staying away from home for years.",
+   "position": "dignity",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Chap. II, Les Hia, [875]",
+   "quote": "II restreignait ses vétements et sa nourriture, mais il montrait une extréme piété pour les génies etles dieux",
+   "stance": "The narrator praises Yu for stinting his own food, clothing and dwelling while spending lavishly on piety and on public canals.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chap. II, Les Hia, [875]",
+   "quote": "Pour ouvrir les neuf provinces, il rendit les neuf chemins praticables, il endigua les neuf marais, il nivela les neuf montagnes.",
+   "stance": "The narrator presents Yu as ordering the land by human effort, opening roads, damming marshes and levelling mountains to make it habitable.",
+   "position": "mastered",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chap. II, Les Hia, [883]",
+   "quote": "en trop;] ainsi l’égalité fut établie parmi les seigneurs,",
+   "stance": "The narrator reports that Yu relieved scarcity by having people exchange their surplus for what they lacked, which established equality among the lords' domains.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chap. II, Les Hia, [884]",
+   "quote": "Yu fit une tournée pour examiner ce qu'il était convenable que la terre produisit, afin d’en déterminer le tribut",
+   "stance": "The narrator shows Yu fixing each region's tribute according to what its land, mountains and waters can suitably yield.",
+   "position": "art",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Hia (Yu kong), province de Yen, [981]",
+   "quote": "celle-ci fut mise en culture la treiziéme année et alors celles-la (furent exigées) comme (pour les autres provinces)",
+   "stance": "The narrative presents levies as fitted to a province's condition: flood-stricken Yen owed them like other provinces only once its land was under cultivation in the thirteenth year.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Hia (Yu kong), province de Yang, [1065]",
+   "quote": "Les champs sont au neuviéme rang; les redevances sont au septiéme rang et parfois au rang supérieur.",
+   "stance": "The account of Yu's work orders the realm by ranking each province's fields and levies separately and fixing the particular goods each owes as tribute, an administration measured to each region.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Les Hia (Yu kong), province de Yu, [1133]",
+   "quote": "Les eaux débordées du (lac) Yong' furent enfermées dans des limites fixes; — il ( Yu) conduisit (les eaux du) lac Ko",
+   "stance": "The narrative shows Yu making the land habitable and productive by confining floodwaters and leading them into set courses, so that nature is brought to order by human labour.",
+   "position": "mastered",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Hia (Yu kong), province de King, [1085]",
+   "quote": "se rendirent a la mer comme les seigneurs vont aux audiences impériales du printemps",
+   "stance": "The narrative likens the great rivers flowing to the sea to feudal lords attending the sovereign's court, making the political hierarchy and the natural order mirror each other.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Les Hia (Yu kong), province de Yang, [1074]",
+   "quote": "Les barbares des iles* (apportent) des vétements faits avec des matiéres végétales.",
+   "stance": "The account includes outlying non-Chinese peoples in the sovereign's order as bringers of their own local products as tribute to the centre.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Hia (Yu kong), province of Leang, [1166]",
+   "quote": "il (Yu) célébra par des sacrifices le rétablissement de lordre.",
+   "stance": "The narrative has Yu mark the restoration of order in the land with sacrifices to its mountains, making rite the seal of the work.",
+   "position": "order",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Hia (Yu kong), province of Leang, [1166]",
+   "quote": "Les champs sont au septiéme rang; les redevances sont au huitiéme rang",
+   "stance": "The account presents ordered rule as ranking each province's fields and dues separately, so that land quality and levy are assessed and need not coincide.",
+   "position": "art",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Les Hia (Yu kong), province of Yong, [1252]",
+   "quote": "Le territoire de San-wer fut réglé;— un ordre général fut établi chez",
+   "stance": "The narrative presents Yu's work as bringing settled order to outlying lands, including the territory of the San-miao people.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Les Hia (Yu kong), province of Yong, [1286]",
+   "quote": "les Si-tche, les K’iu-seou — et les Jong de louest furent soumis a la réole.",
+   "stance": "The account treats the submission of western peoples, who also appear among those sending or wearing woven skins, to a common rule as part of the achieved order.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Les Hia, para 1398",
+   "quote": "les neuf cours d’eau furent nettoyés jusqu’a leurs sources; les neuf lacs furent endigués",
+   "stance": "The narrative presents Yu's clearing of rivers, diking of lakes and marking of mountains as what made the whole world orderly and habitable.",
+   "position": "mastered",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Les Hia, para 1407",
+   "quote": "Les diverses terres furent déterminéesa leur valeur relative et, pour payer leurs contributions, eurent soin d’apporter la redevance",
+   "stance": "A well-ordered realm assesses each land by its relative worth and sets its tribute accordingly, in kind, from what it produces.",
+   "position": "due",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Les Hia, para 1428",
+   "quote": "on impose la régle par une instruction douce; dans les deux autres centaines de i, on déploie les garnisons militaires",
+   "stance": "The realm is ordered in concentric domains, where rule passes from gentle instruction to military garrisons and then to barbarians and exiles as distance from the capital grows.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Hia, para 1448",
+   "quote": "Oh! s'il veille a la bonne conduite de sa personne, ses pensées seront profondes; il fera observer la sincérité",
+   "stance": "Kao-yao holds that a ruler's cultivation of his own conduct orders his kin, draws sages to help him and brings distant lands within reach.",
+   "position": "by-virtue",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Les Hia, para 1456",
+   "quote": "Quand (le souverain) se connait en hommes, alors il est prudent et sait nommer aux charges les hommes",
+   "stance": "Yu holds that a ruler's wisdom lies in judging people and appointing the right ones, which, joined with goodness to the people, leaves him nothing to fear from schemers.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Les Hia, para 1462",
+   "quote": "il est indulgent, mais énergique; il est doux, mais ferme ; il est hardi, mais respectueux",
+   "stance": "Kao-yao describes nine virtues, each a quality balanced by a counterweight and shown in conduct, as the test of an excellent man.",
+   "position": "mean",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Les Hia, para 1470",
+   "quote": "six de ces vertus, celui-la est un serviteur fidéle et sera mis a la téte d’un royaume",
+   "stance": "Kao-yao holds that rank should follow virtue: three virtues practised daily fit a man to head a house, six to head a state.",
+   "position": "rule-of-best",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Hia, para 1470",
+   "quote": "Le Ciel punit le crime : les cing chatiments ont leurs cing applications!",
+   "stance": "Kao-yao presents the graded penalties as the means by which Heaven itself punishes crime.",
+   "position": "divine",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Les Hia, para 1477",
+   "quote": "Hé! que dirai-je ? Je n’ai pensé qu’a m’appliquer sans cesse chaque jour",
+   "stance": "Yu offers as his only counsel his unceasing daily toil against the flood, travelling by every means to save the people.",
+   "position": "dignity",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Les Hia, para 1489",
+   "quote": "ceux qui avaient peu de nourriture échangérent les objets quils avaient en trop contre ce qui leur manquait",
+   "stance": "Yu counts among his achievements that people short of food could exchange their surplus goods for what they lacked.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Hia, para 1489",
+   "quote": "par la, il seramis en lumiére que vous avez recu le mandat de l’Empereur d’en haut",
+   "stance": "Yu tells the emperor that attention to his office and virtuous aides will win the people's assent and show that Heaven has given and will renew his mandate.",
+   "position": "divine",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Les Hia, para 1496",
+   "quote": "observer les qualités et les défauts du gouvernement en répandant et en recueillant les paroles composées sur les cing notes",
+   "stance": "Emperor Choen holds that music and song reveal the merits and faults of government, and charges his ministers to listen to them.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Hia, para 1505",
+   "quote": "c’est a vous de me corriger et de me résister ; ne me flattez pas en face",
+   "stance": "Emperor Choen asks his ministers to correct and resist him openly when he strays, not flatter him and criticise behind his back.",
+   "position": "limited",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Hia, para 1516",
+   "quote": "par cette conduite il a mis fin a sa lignée; je ne pouvais pas favoriser cela",
+   "stance": "The emperor warns that a ruler's idle and debauched son, like Tan-tchou, forfeits the succession and must not be favoured.",
+   "position": "sage-king",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Les Hia, para 1517",
+   "quote": "elle enfanta K’c*. Je ne le traitai pas comme mon",
+   "stance": "Yu says he put the public work on waters and lands before fatherly affection for his newborn son, and so could complete it.",
+   "position": "conflict",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Hia, para 1538",
+   "quote": "Alors K’oez fit de la musique ; l’aieul et le pere décédés vinrent'; tous les princes* se firent des concessions mutuelles",
+   "stance": "The narrative shows ceremonial music under a virtuous ruler drawing ancestral spirits, making lords yield to one another and bringing birds and beasts into harmony.",
+   "position": "order",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Hia, para 1553",
+   "quote": "Lorsque la téte en haut est intelligente, Les jambes et les bras sont excellents, Toutes choses sont prospéres.",
+   "stance": "Kao-yao sings that the ruler is the head and ministers the limbs, so that the head's intelligence or narrowness decides whether all prospers or falls to ruin.",
+   "position": "body-politic",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre II, Les Hia, [1567]",
+   "quote": "Les seigneurs de l’empire quittérent tous Chang-kiun et vinrent rendre hommage a Yu.",
+   "stance": "The narrator presents Yu as taking the throne only after first yielding to Shun's son, when the lords themselves left the son and came to Yu.",
+   "position": "consent",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Chapitre II, Les Hia, [1579]",
+   "quote": "c’est pourquoi les seigneurs quittérent tous J et vinrent rendre hommage a Ki en disant",
+   "stance": "The lords pass over Yu's chosen successor for Yu's wise son, who had won the empire's attachment, and so hereditary kingship begins.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Chapitre II, Les Hia, [1593]",
+   "quote": "C’est pourquoi le Ciel supprime et interrompt son mandat; maintenant je ne fais qu’exécuter avec respect le chatiment céleste.",
+   "stance": "King Ki justifies war on the prince of Hu as merely carrying out Heaven's punishment on one who scorned the cosmic order and so lost its mandate.",
+   "position": "divine",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Chapitre II, Les Hia, [1608]",
+   "quote": "« Ceux qui observeront mes ordres, je les récompenserai devant l’ancétre;",
+   "stance": "King Ki rules his army by paired reward and death, rewards given before the ancestor and executions before the god of the earth.",
+   "position": "two-handles",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapitre II, Les Hia, [1625]",
+   "quote": "(Hi et Ho? se plongérent dans les orgies et les débauches; ils négligérent les saisons et mirent le trouble dans les jours;",
+   "stance": "The narrator reports that officials who neglected their charge of the calendar through debauchery were punished by military expedition.",
+   "position": "station",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Chapitre II, Les Hia, [1643]",
+   "quote": "il vécut dans la débauche et le désordre. La vertu de la dynastie Hia se pervertit; les seigneurs Vabandonnérent.",
+   "stance": "The historian holds that a ruler's debauchery corrupts his dynasty's virtue and costs it the allegiance of the lords.",
+   "position": "mandate",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapitre II, Les Hia, [1656]",
+   "quote": "Kié, (souverain de) Hia, ne se souciait pas de la vertu, mais il terrorisait et faisait souffrir les cent familles",
+   "stance": "The historian depicts King Jie as a ruler who governs by terror without virtue until the people can no longer bear him.",
+   "position": "fear",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Chapitre II, Les Hia, [1667]",
+   "quote": "T’ang pratiqua la vertu; tous les seigneurs se réfugiérent auprés de lui; il se mit donc a la téte des soldats pour punir Kié",
+   "stance": "The narrator presents Tang's overthrow of Jie as a rightful punishment led by a virtuous man to whom the lords had turned.",
+   "position": "right",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapitre III, Les Yn, [1707]",
+   "quote": "répandez avec soin les cing enseignements; les cing enseignements (ont leur principe) dans la douceur.",
+   "stance": "Emperor Shun charges Xie to restore harmony among the people by teaching the five duties, a teaching grounded in gentleness.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Chapitre III, Les Yn, [1743]",
+   "quote": "Le comte de Ko! ne faisait pas les sacrifices ; ce fut par sa punition que commenca T’ang.",
+   "stance": "The narrator treats a lord's neglect of the sacrifices as an offence deserving punishment, the first of Tang's campaigns.",
+   "position": "order",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre III, Les Yn, [1744]",
+   "quote": "Les hommes regardent dans leau pour voir leur visage; on regarde le peuple pour savoir si le gouvernement est bon ou non.",
+   "stance": "Tang declares that the condition of the people is the mirror by which a government is judged good or bad.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre III, Les Yn, [1744]",
+   "quote": "Celui qui régne sur l’état traite le peuple comme son fils ; le principe de tout ce qui se fait d’excellent",
+   "stance": "Yi Yin answers Tang that a ruler should treat the people as his child and that all good conduct springs from the king and his officers.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapitre III, Les Yn, [1785]",
+   "quote": "La vertu de Tang est extréme; elle s’étend jusqu’aux oiseaux et aux quadrupédes",
+   "stance": "After Tang removes three sides of a hunting net to spare game, the lords praise a virtue that reaches even birds and beasts.",
+   "position": "kinship",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Chapitre III, Les Yn, [1786]",
+   "quote": "son gouvernement était pervers et barbare; d’autre part, parmi les seigneurs, Koen-ou était un fauteur de troubles.",
+   "stance": "The narrator justifies Tang's taking up arms by the cruelty of the sovereign Jie and the disorder stirred by the lord Kunwu.",
+   "position": "just",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Les Yn, [1791]",
+   "quote": "Or, je crains ’Empereur d’en haut et je n’ose pas ne pas corriger (Hia).",
+   "stance": "T'ang denies that he is merely raising a rebellion: Heaven orders the guilty Hia ruler put to death, and he dares not disobey.",
+   "position": "mandate",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Les Yn, [1801]",
+   "quote": "il est le chef de ceux qui dépouillent le royaume de Hia'; le peuple en est de plus en plus las",
+   "stance": "T'ang charges that the Hia king exhausts and plunders his own realm, so that his people are weary of him and no longer attached to him.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Yn, [1813]",
+   "quote": "Si vous n’obéissez pas a ce que je dis dans cette harangue, « Je vous ferai périr avec vos enfants,",
+   "stance": "T'ang commands his host by pairing great rewards for those who join him with death, extending to their children and without pardon, for those who disobey.",
+   "position": "two-handles",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Les Yn, [1831]",
+   "quote": "Quand T’ang eut vaincu Hia, il voulut changer son dieu de la terre, mais ne put y parvenir",
+   "stance": "The historian reports that even the conqueror T'ang could not replace the fallen dynasty's god of the soil, a cult bound up with the political order.",
+   "position": "civil",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Yn, [1856]",
+   "quote": "Gardez-vous de ne pas vous donner de la peine pour le peuple ; appliquez-vous de toutes vos forces a votre tache",
+   "stance": "T'ang tells the lords they must toil for the people or be punished, since the ancient sages' descendants gained power because the sages had served the people well.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Yn, [1863]",
+   "quote": "T'ang alors changea le mois initial’ et le premier jour ; il modifia la couleur des vétements; il mit en honneur le blanc.",
+   "stance": "The new dynasty marks its founding by reordering the calendar, the colour of dress and court ceremony.",
+   "position": "order",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Yn, [1888]",
+   "quote": "il se repentit de ses fautes et blama sa propre conduite; il revint au bien. Alors / Yn alla chercher l’empereur",
+   "stance": "The narrative shows a minister rightly banishing a perverse king, ruling in his place, and restoring him only once he has repented.",
+   "position": "limited",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Yn, [1888]",
+   "quote": "L’empereur 7’aikia pratiqua la vertu; les seigneurs firent tous retour ala dynastie Yn; les cent familles jouirent ainsi du calme.",
+   "stance": "The historian holds that when the ruler practises virtue the feudal lords return their allegiance and the people enjoy peace.",
+   "position": "by-virtue",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Les Yn, [1900]",
+   "quote": "Un prodige n’est pas plus fort que la vertu. Le gouvernement de Votre Majesté a sans doute quelque défaut",
+   "stance": "The minister I Tche reads the monstrous mulberries as a warning of faulty government that virtue can overcome, and they wither when the king reforms.",
+   "position": "omens",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Yn, [1941]",
+   "quote": "A partir de Tchong-ting, on avait laissé tomber en désuétude le droit d’ainesse légitime et on avait préféré nommer",
+   "stance": "The historian traces nine reigns of disorder and lost allegiance to abandoning legitimate primogeniture, which set brothers and sons fighting for the throne.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Les Yn, [1951]",
+   "quote": "la conduite des Yn futde nouveau florissante; les seigneurs vinrent rendre hommage a la cour parce qu’il avait mis en pratique les vertus",
+   "stance": "The historian presents the dynasty as repeatedly declining and reviving, with revival coming when a ruler such as P'an-keng restores the founder's virtues.",
+   "position": "cycles",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Les Yn, [1958]",
+   "quote": "En ce temps Yue était parmi les malfaiteurs qui élevaient des terrassements dans les parages difficiles de Fou",
+   "stance": "King Ou-ting finds a true sage among convict labourers and raises him to chief counsellor, after which the kingdom is very well governed.",
+   "position": "natural",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Les Yn, [1958]",
+   "quote": "Ou-ting réva pendant la nuit qu il avait trouvé un sage; son nom était Yue",
+   "stance": "The narrative treats the king's dream as truthful, showing him the face and name of the sage who is then found.",
+   "position": "dream",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Les Yn, [1970]",
+   "quote": "ce n'est pas le Ciel qui donne une mort prématurée aux hommes et qui interrompt leur destinée en son milieu",
+   "stance": "Tsou-ki tells the king that Heaven lengthens or shortens lives according to people's justice, so an early end comes from their own lack of virtue and unacknowledged faults.",
+   "position": "character",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Yn, [1970]",
+   "quote": "les sacrifices étant réguliers ne doivent pas étre exagérés",
+   "stance": "Tsou-ki counsels that sacrifices follow a regular measure and that excess in them leads away from the right path.",
+   "position": "order",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Yn, [1987]",
+   "quote": "il le suspendit en Pair et tira sur lui des fléches, disant qu’il tirait sur le Ciel",
+   "stance": "The narrative tells how King Ou-i mocked and shot at Heaven and was afterwards killed by a thunderbolt.",
+   "position": "divine",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Les Yn, [1996]",
+   "quote": "Son savoir lui permettait de contredire les remontrances ; son habileté a parler lui permettait de colorer ses mauvaises actions.",
+   "stance": "The historian shows that the tyrant Tcheou's eloquence and intelligence served to defeat remonstrance and disguise his wrongdoing.",
+   "position": "hollow",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Les Yn, [1996]",
+   "quote": "II] aimait le vin, la débauche et les réjouissances; il s’adonnait aux femmes ; sa favorite était Ta-ki",
+   "stance": "The historian portrays the last Yn ruler as a gifted man enslaved to wine, debauchery and a favourite whose words became orders.",
+   "position": "soul",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Chapitre III, Les Yn [2004]",
+   "quote": "il fit un étang de vin; il suspendit des quartiers de viande de facon a en former une forét",
+   "stance": "The historian presents King Tcheou's boundless orgies and hoarding as the excess that set the people murmuring and waiting to be delivered.",
+   "position": "excess",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapitre III, Les Yn [2015]",
+   "quote": "Alors Tcheou rendit plus terrible les supplices et les chatiments ; il y eut la torture de la poutre",
+   "stance": "The historian shows a tyrant answering revolt with harsher tortures, cruelty that drives the lords further from him until he is destroyed.",
+   "position": "hybris",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre III, Les Yn [2037]",
+   "quote": "il pratiqua alors secrétement la vertu et fit le bien ; les seigneurs se détachérent en grand nombre de Tcheou",
+   "stance": "The historian holds that the Chief of the West's quiet virtue drew the lords to him and drained the wicked king of authority.",
+   "position": "by-virtue",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Chapitre III, Les Yn [2058]",
+   "quote": "c’est que Votre Majesté est débauchée et cruellet, et que, par sa conduite, elle cause elle-méme sa fin",
+   "stance": "The minister Tsou I warns the king that his own debauchery and cruelty have made Heaven withdraw the dynasty's mandate and the people wish his ruin.",
+   "position": "mandate",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Chapitre III, Les Yn [2058]",
+   "quote": "Tcheou dit : « La destinée de ma vie ne dépend-elle pas du Ciel?»",
+   "stance": "King Tcheou claims that Heaven has fixed his destiny, a confidence his minister has just rebutted by saying the king's conduct causes his fall.",
+   "position": "decree",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Chapitre III, Les Yn [2059]",
+   "quote": "Le roi Ou dit: « Vous ne connaissez point encore le décret du Ciel. » Alors il revint.",
+   "stance": "King Ou holds back from attacking, though eight hundred lords urge it, because Heaven's decreed moment has not yet come.",
+   "position": "timing",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapitre III, Les Yn [2067]",
+   "quote": "L;homme qui est un sujet ne saurait se dispenser de lutter jusqu’a la mort.",
+   "stance": "Pi-kan holds that a subject must contend with an erring ruler even at the cost of his life, and he is killed for doing so.",
+   "position": "station",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Chapitre III, Les Yn [2073]",
+   "quote": "Il conféra une terre au fils de Tcheou, Ou-keng Lou-fou‘ pour qwil perpétuat les sacrifices des Yn",
+   "stance": "The victorious King Ou preserves the fallen dynasty's ancestral sacrifices by granting land to the tyrant's son.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": false
+  },
+  {
+   "idea": "labor",
+   "where": "Chapitre IV, Les Tcheou [2108]",
+   "quote": "il se plut encore au labourage ; il connaissait ce qui convient a la terre",
+   "stance": "The historian honours the Zhou ancestor K'i for his skill in farming, which made him a model for all the people and founded his house's virtue.",
+   "position": "dignity",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre IV, Les Tcheou [2137]",
+   "quote": "Ceux qui voyageaient s’enrichirent ; ceux qui restaient chez eux eurent des troupeaux et des réserves de grain.",
+   "stance": "The historian traces the rise of the Zhou to Duke Lieou's diligence in enriching the people, which won their trust and love.",
+   "position": "common-good",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre IV, Les Tcheou [2146]",
+   "quote": "Lorsquwun peuple se nomme un chef, c’est afin de tirer de lui quelque avantage.",
+   "stance": "The Ancient Duke Tan-fou argues that a ruler exists for the people's benefit, so it matters little whether they depend on him or on his attackers.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Chapitre IV, Les Tcheou [2146]",
+   "quote": "Mais tuer les péres et les fils des hommes sur lesquels on régne, c’est ce que je ne puis souffrir.",
+   "stance": "Tan-fou refuses to spend his subjects' lives to keep his own rule and leaves his land rather than fight.",
+   "position": "nonviolence",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Chapitre IV, Les Tcheou [2155]",
+   "quote": "PAncien duc renonca aux meeurs des Jong et des Tv; caril construisit et éleva un rempart etune enceinte",
+   "stance": "The historian marks the founding of the Zhou polity by giving up nomad ways for walls, houses and officials with set functions.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Chapitre IV, Les Tcheou [2163]",
+   "quote": "L’Ancien duc dit: « Ce qui, chez mes descendants, doit étre glorieux, c'est chez Tch’ang que cela se trouve! »",
+   "stance": "The Ancient Duke reads the miracle at Tch'ang's birth as a sign that the family's glory will come through this grandson.",
+   "position": "omens",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Chapitre IV, Les Tcheou [2176]",
+   "quote": "I! honorait les vieillards ; il chérissait les enfants ; il était respectueux et humble a Pégard des sages.",
+   "stance": "The historian portrays King Wen's goodness as care for old and young and humility before the worthy, which drew able men to him.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapitre IV, Les Tcheou [2201]",
+   "quote": "les laboureurs ne se contestaient jamais les limites de leurs champs, que le peuple tout entier était habitué a témoigner de la déférence",
+   "stance": "The story shows that King Wen's virtue so shaped his people that quarrelling foreigners were shamed into yielding merely by seeing them.",
+   "position": "by-virtue",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou, [2208]",
+   "quote": "Le Chef de l’ouest est certainement un prince qui a recu le mandat (divin).",
+   "stance": "Those who witness the Chief of the West's conduct conclude that his authority to rule comes from a divine mandate.",
+   "position": "divine",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Les Tcheou, [2210]",
+   "quote": "Tcheou dit : « N’ai-je pas le mandat céleste ? Comment cela pourrait-il arriver‘? »",
+   "stance": "The tyrant Tcheou, warned of his rival's victories, trusts that Heaven's decree makes his rule secure whatever happens.",
+   "position": "decree",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Les Tcheou, [2229]",
+   "quote": "il passe? pour avoir multiplié les huit trigrammes des Changements et en avoir fait les soixante-quatre hexagrammes.",
+   "stance": "The historian reports the tradition that the future King Wen, while imprisoned, expanded the eight trigrams of the Changes into sixty-four hexagrams.",
+   "position": "symbol",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Tcheou, [2236]",
+   "quote": "I] conféra, par une vénération rétrospective, a l’ancien duc le titre d’Auguste roi?",
+   "stance": "The narrator records that a new royal order is founded by reforming calendar and measures and by honouring forebears retrospectively with royal titles.",
+   "position": "order",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Les Tcheou, [2259]",
+   "quote": "il disait qwil obéissait au roi Wen en dirigeant les hostilities et qu'il n’osait pas agir de sa propre autorité.",
+   "stance": "King Wu, carrying his dead father's tablet into the army, presents the war as filial obedience and not as his own initiative.",
+   "position": "filial",
+   "weight": 2,
+   "part": 12,
+   "found": false
+  },
+  {
+   "idea": "family",
+   "where": "Les Tcheou, [2270]",
+   "quote": "je suis ignorant mais, par mes ancétres} jai de la force ; moi, sujet et petit enfant', je suis le dépositaire de la gloire",
+   "stance": "King Wu tells his officers that his strength comes from his ancestors, whose glory he holds in trust and must preserve.",
+   "position": "inheritance",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Les Tcheou, [2284]",
+   "quote": "un poisson blanc sauta hors de |’eau et vint tomber dans la barque du roi’.",
+   "stance": "The narrator reports wonders at the river crossing, a leaping white fish and a flame turned red crow, as portents attending King Wu's campaign.",
+   "position": "omens",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Les Tcheou, [2285]",
+   "quote": "Vous ne connaissez pas encore la volonté du Ciel ; le moment n’est pas encore arrivé.",
+   "stance": "King Wu, though eight hundred lords urge an attack, withdraws his army because Heaven's moment has not yet come.",
+   "position": "timing",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Les Tcheou, [2292]",
+   "quote": "Yn a accumulé crime sur crime, I] mest impossible, si je ne le punis pas définitivement, d’obéir au rol Wen.",
+   "stance": "King Wu holds that the Yin ruler's mounting crimes oblige him to overthrow him, in obedience to his father.",
+   "position": "mandate",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Les Tcheou, [2301]",
+   "quote": "Il a interrompu et rejeté la musique de ses ancétres pour la remplacer par des chants de débauche",
+   "stance": "King Wu counts among Tcheou's crimes his corrupting of ancestral music with licentious songs to please his wife, treating music as a mark of moral order.",
+   "position": "moral",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Tcheou, [2301]",
+   "quote": "moi, #a, je me borne a exécuter avec respectle chatiment céleste.",
+   "stance": "King Wu claims that in attacking his sovereign he is only the respectful executor of Heaven's punishment.",
+   "position": "divine",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Les Tcheou, [2328]",
+   "quote": "La poule ne chante pas le matin; si la poule chante le matin, c'est la ruine de la maison",
+   "stance": "King Wu cites an ancient proverb that a woman who takes charge of affairs ruins the house, and blames Tcheou for heeding his wife.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou, [2337]",
+   "quote": "ce sont ceux-la qu’il emploie; de la sorte, ils exercent leurs cruautés sur les cent familles",
+   "stance": "King Wu charges that Tcheou forfeits good rule by neglecting sacrifices and kin and employing criminal fugitives who oppress the people.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Les Tcheou, [2337]",
+   "quote": "ne faites que six pas ou sept pas (a la fois), puis arrétez-vous pour reprendre vos rangs.",
+   "stance": "King Wu orders a disciplined battle in which soldiers advance a few paces and strike a few blows before re-forming their ranks, while also fighting fiercely.",
+   "position": "art",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou, [2366]",
+   "quote": "les soldats de Tcheou furent tous mis en déroute et firent défection a Tcheou.",
+   "stance": "The narrative shows a vast army turning its weapons to open the way for King Wu, so that a hated ruler falls when his people desert him.",
+   "position": "consent",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Tcheou, [2372]",
+   "quote": "avec la grande hache jaune il coupa la téte de Tcheou; il la suspendit au grand étendard blane.",
+   "stance": "The narrator relates that King Wu ritually shoots, strikes and beheads the already dead tyrant and his favourites, publicly displaying their heads.",
+   "position": "retribution",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Tcheou, [2382]",
+   "quote": "il méprisait et négligeait les dieux du ciel et les dieux du sol; il ne faisait pas les sacrifices",
+   "stance": "The officiant, at the sacrifice to the god of the soil, announces to Heaven that neglect of the gods and sacrifices condemned the last Yin king.",
+   "position": "sacrifice",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Les Tcheou, [2392]",
+   "quote": "Il faut changer le grand mandat, dégrader les Yn et recevoir le glorieux mandat du Ciel.",
+   "stance": "The officiant declares that Heaven's great mandate is to be transferred from the Yin to King Wu.",
+   "position": "mandate",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou, [2394]",
+   "quote": "il ordonna a Nan-kong Kouo’ de répandre les richesses de la Terrasse du Cerf® et de distribuer le grain",
+   "stance": "The narrator shows the victorious king establishing his rule by freeing prisoners, honouring a worthy man and distributing the tyrant's hoarded wealth and grain.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou (ch. IV), [2439]",
+   "quote": "il est de fait que le Ciel n’agréait pas les offrandes des Yn",
+   "stance": "King Wu holds that Heaven withdrew its favour from the Yin, so that his success and right to rule depend on Heaven.",
+   "position": "divine",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou (ch. IV), [2439]",
+   "quote": "quand le Ciel a établiles Yn, il a élevé (en méme temps) trois cent soixante hommes renommés",
+   "stance": "King Wu reasons that the worthy men Heaven raised alongside the Yin kept that dynasty from falling at once, though it had no great lustre.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Les Tcheou (ch. IV), [2449]",
+   "quote": "été assuré de la protection du Ciel; comment aurais-je le loisir de me coucher?",
+   "stance": "King Wu says a ruler cannot rest until he has secured Heaven's protection by punishing the wicked and making his virtue shine.",
+   "position": "station",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Les Tcheou (ch. IV), [2475]",
+   "quote": "il arréta! ses soldats et licencia ses troupes, montrant (ainsi) 4 empire qwil ne s’en servirait plus",
+   "stance": "After conquering, King Wu lays down arms and disbands his troops to show the empire that war is over.",
+   "position": "perpetual-peace",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "Les Tcheou (ch. IV), [2476]",
+   "quote": "le roi Ou de son cété fut honteux (de sa question) et c’est pourquoi il Tinterrogea sur la voie que suit le Ciel",
+   "stance": "Ashamed of asking a former Yin subject about his dynasty's faults, King Wu asks him instead about the Way that Heaven follows.",
+   "position": "cosmic",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Tcheou (ch. IV), [2477]",
+   "quote": "il s’offrit en victime et souhaita d’étre substitué au roi Ou. Le roi Ou guérit",
+   "stance": "The Duke of Zhou purifies himself and offers himself to the spirits in place of the sick king, who then recovers.",
+   "position": "sacrifice",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Les Tcheou (ch. IV), [2511]",
+   "quote": "le duc de Tcheou rendit le gouvernement au roi Tch’eng; il se tourna vers le nord? et se mit a la place des sujets",
+   "stance": "The Duke of Zhou, regent only while the king was young, hands back power and resumes the place of a subject.",
+   "position": "station",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Tcheou (ch. IV), [2536]",
+   "quote": "Les rites et la musique fleurirent et furent corrects ; les mesures et les régles furent alors changées. Le peuple vécut done dans l’harmonie",
+   "stance": "The historian links the flourishing of correct rites and music under King Cheng with harmony and concord among the people.",
+   "position": "order",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Les Tcheou (ch. IV), [2538]",
+   "quote": "l'essentiel était d’étre modéré, de n’avoir pas beaucoup de désirs",
+   "stance": "The two dukes instruct the heir that the essential thing in kingship is moderation and having few desires.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Tcheou (ch. IV), [2546]",
+   "quote": "relatives aux chatiments pendant plus de quarante années n’eurent pas a étre mises en vigueur",
+   "stance": "The historian presents the good order of Kings Cheng and Kang as shown by punishments going unused for over forty years.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Les Tcheou (ch. IV), [2549]",
+   "quote": "La conduite royale s’était pervertie et affaiblie ; le roi Mou, affligé de ce qu’on manquait a la conduite",
+   "stance": "The historian records the royal house declining from the conduct of its founders, which King Mu tries to restore.",
+   "position": "cycles",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Les Tcheou (ch. IV), [2566]",
+   "quote": "Les rois vos prédécesseurs rendaient éclatante leur vertu et ne faisaient point parade de leurs soldats",
+   "stance": "The Duke of Zhai, dissuading King Mu from attacking the Quanrong, argues that troops inspire fear only when used at the right time, not paraded.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou (ch. IV), [2583]",
+   "quote": "Les rois vos prédécesseurs donnaienttous leurs soins au peuple; ils faisaient prospérer et rectifiaient sa vertu",
+   "stance": "The Duke of Zhai holds that the former kings ruled by caring for the people, improving their virtue, nature and means of livelihood.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Les Tcheou (ch. IV), [2594]",
+   "quote": "Les générations qui lui succédérent furent aussi vertueuses et ne furent pas indignes de leurs ancétres",
+   "stance": "The Duke of Zhai praises the royal line for faithfully keeping the work and precepts handed down by its ancestor, even in exile.",
+   "position": "inheritance",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Les Tcheou (ch. IV), [2599]",
+   "quote": "le roi votre prédécesseur ne prenait pas intérét a la guerre; il avait seulement pitié des aspirations secrétes du peuple",
+   "stance": "The Duke of Zhai argues that King Wu made war on the Shang not from love of arms but to rid a suffering people of a scourge.",
+   "position": "just",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Tcheou (ch. IV), [2608]",
+   "quote": "Telle était la régle qu’observaient les anciens rois dans les sacrifices",
+   "stance": "The Duke of Zhai describes an order in which each rank of vassal, by its distance from the king, owes its own cycle of sacrificial contributions.",
+   "position": "order",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou, roi Mou, 2617",
+   "quote": "vassaux ne (contribuaient) pas aux sacrifices tsi, (le roi) améliorait ses pensées",
+   "stance": "Meou-fou holds that when vassals failed in their sacrificial dues, the ancient kings first reformed their own thoughts, words and virtue, and only then turned to punishment.",
+   "position": "by-virtue",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Les Tcheou, roi Mou, 2623",
+   "quote": "il améliorait derechef sa vertu, mais n’envoyait pas son peuple souffrir dans des contrées éloienées.",
+   "stance": "Meou-fou argues against a distant campaign, saying the ancient kings won obedience by virtue and did not make their people suffer in far lands.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Les Tcheou, roi Mou, 2632",
+   "quote": "A partir de ce moment, les vassaux des pays incultes ne vinrent plus a la cour",
+   "stance": "The historian reports that King Mou's expedition against the K'iuen Jong, made despite warnings, only alienated the peoples of the outlying lands.",
+   "position": "hybris",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Les Tcheou, roi Mou, 2668",
+   "quote": "Lorsqu’il est douteux que les cing chatiments (soient mérités), il faut en faire grace",
+   "stance": "King Mou's code holds that a doubtful penalty must be remitted or commuted to a graded fine, after sincere inquiry into the fault.",
+   "position": null,
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Les Tcheou, roi Mou, 2668",
+   "quote": "recherchez en toute sincérité quelle est la faute et ne la faites rentrer dans les erreurs qu’a juste titre",
+   "stance": "King Mou warns judges not to let officials' or women's involvement lead them to excuse a real crime as mere error.",
+   "position": "fairness",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Les Tcheou, roi Mou, 2645",
+   "quote": "Je vous ‘dirai comment on rend les chatiments bienfaisants",
+   "stance": "King Mou presents penal law as something that can be made beneficent through able men, fitting penalties and careful judgment.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Les Tcheou, roi Kong, 2723",
+   "quote": "Si vous, petit avorton, vivez avec faste, vous finirez par périr.",
+   "stance": "The duke of Mi's mother warns that keeping three women is an excess even a king does not deserve and will destroy him, as later happens.",
+   "position": "excess",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Les Tcheou, roi I, 2735",
+   "quote": "lamaison royale déclina rapidement; les poétes firent des satires",
+   "stance": "The historian links the decline of the royal house with the rise of satirical poetry.",
+   "position": "comic",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Les Tcheou, roi Li, 2748",
+   "quote": "Si Yon vient a l’accaparer, c’est une cause de maux nombreux.",
+   "stance": "Leang-fou of Joei argues that goods produced by heaven and earth belong to all, and that monopolizing them breeds hatred and danger.",
+   "position": "common",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou, roi Li, 2748",
+   "quote": "Celui qui régne sur les hommes doit diriger l'emploi de ce qui est utile et le répartir en haut et en bas",
+   "stance": "Leang-fou holds that a ruler must distribute useful things to high and low so that all may flourish and no resentment arises.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Tcheou, roi Li, 2761",
+   "quote": "Un homme du commun, s’il s’approprie un objet utile, est déclaré un voleur.",
+   "stance": "Leang-fou says a king who appropriates what is useful is worse placed than a common thief and will lose his subjects and his house.",
+   "position": "fall",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Les Tcheou, roi Li, 2787",
+   "quote": "les critiques furent rares, mais les seigneurs ne vinrent plus a la cour",
+   "stance": "The historian shows King Li silencing blame through informers and executions, which leaves the people mute and drives the lords away.",
+   "position": "fear",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Les Tcheou, roi Li, 2787",
+   "quote": "Mais retenir les bouches du peuple est plus difficile que de retenir les eaux.",
+   "stance": "The duke of Chao argues that suppressed speech bursts out destructively like dammed water, so a ruler must give the people an outlet and let them speak.",
+   "position": "free",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou, roi Li, 2796",
+   "quote": "les officiers qui approchaient (le souverain) rectifiaient tous (les abus); ses parents réparaient ses fautes",
+   "stance": "The duke of Chao holds that good rule draws criticism from every rank, through poetry, music and records, before the king decides.",
+   "position": "limited",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Les Tcheou, roi Li, 2810",
+   "quote": "des gens se hguérent pour faire une révolte et attaquérent a limproviste le roi Li.",
+   "stance": "The historian presents the revolt that drives King Li into exile as the outcome of his refusal to let the people speak.",
+   "position": "mandate",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Les Tcheou, 2818",
+   "quote": "Or celui qui sert un prince, méme quand ila été mis en danger, ne doit pas se venger ni étre haineux",
+   "stance": "The duke of Chao holds that a servant must bear no grudge against his ruler, and gives up his own son to save the heir of the king who ignored his warnings.",
+   "position": "station",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Les Tcheou, 2828",
+   "quote": "il prit pour régle les principes laissés par les rois Wen, Ou, Tch’ eng et Kang. Les seigneurs recommencérent a respecter les Tcheou.",
+   "stance": "The historian presents King Siuen's return to the principles of the founding kings as what restored the lords' respect for Zhou.",
+   "position": "tradition",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Les Tcheou, 2839",
+   "quote": "Tchong Chan-fou® Ven blama, en disant : « On ne doit pas faire le dénombrement du",
+   "stance": "The minister Tchong Chan-fou objects that the people should not be counted after military losses, but King Siuen overrides him and takes the census.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Les Tcheou, 2866",
+   "quote": "Lorsque le principe Yang est caché et qu’il ne peut sortir et lorsque le principe Yn l’opprime",
+   "stance": "Po-yang-fou explains earthquakes as a disturbance of the natural order, when Yin presses down Yang so that it cannot rise.",
+   "position": "order",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Les Tcheou, 2876",
+   "quote": "lorsque les montagnes s’écroulent et que les cours d’eau se desséchent, c'est un présage de la ruine de |’état.",
+   "stance": "Po-yang-fou reads drying rivers and falling mountains as omens of a state's ruin, since mountains and waters are its foundation.",
+   "position": "omens",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Les Tcheou, 2876",
+   "quote": "Autrefois le J et le Lo' se desséchérent et la dynastie des Hia périt. Le Ho se dessécha et la dynastie des Chang* périt.",
+   "stance": "Po-yang-fou argues from the fall of the Xia and Shang that the Zhou have reached the same stage of decline and will perish within a numbered cycle.",
+   "position": "cycles",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Les Tcheou, 2907",
+   "quote": "Celui qui a un arc fait avec du bois de murier sauvage et un carquois fait de roseaux, celui-la certainement perdra le royaume",
+   "stance": "A girl's song foretells the ruin of Zhou, and the king's attempt to kill those it names only saves the child who will fulfil it.",
+   "position": "fulfilled",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Les Tcheou, 2913",
+   "quote": "Le grand astrologue Poyang dit: « Le malheur est consommé; il n’y a plus moyen d’y échapper. »",
+   "stance": "The grand astrologer declares that once Pao-se and her son are raised up, the long-prepared disaster can no longer be escaped.",
+   "position": "decree",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Les Tcheou, 2914",
+   "quote": "Le roi Yeou désirait la faire rire; il eut recours 4 mille moyens, mais elle ne riait point.",
+   "stance": "The narrative shows King Yeou's infatuation leading him to light false alarm beacons to amuse Pao-se, squandering the lords' trust.",
+   "position": "madness",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Tcheou, 2920",
+   "quote": "Le roi Yeou allumale bucher destiné au jour, afin d’appeler les soldats; les soldats ne vinrent pas.",
+   "stance": "The historian shows a king who played with his alarms, trusted a flatterer and cast off his queen and heir being abandoned and killed.",
+   "position": "fall",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Les Tcheou, 2928",
+   "quote": "la maison des Tcheou déclina et s’affaiblit; les seigneurs usaient de leur force pour opprimer les faibles.",
+   "stance": "The historian states that when royal authority weakened, the lords oppressed the weak by force and regional hegemons took over power.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Les Tcheou, 2962",
+   "quote": "il (le roi) s’empara du jardin d’un de ses principaux officiers* pour en faire un parc; c’est pourquoi cing grands officiers",
+   "stance": "The historian traces a rebellion that drove out King Hoei to the king's seizure of an officer's garden.",
+   "position": "stasis",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Tcheou, 2983",
+   "quote": "Koan Tchong s’y refusa, disant : « Votre sujet est un fonctionnaire infime.",
+   "stance": "Koan Tchong refuses the ceremonial honors of a higher rank, holding that rites must match one's station, and accepts only those of the second rank.",
+   "position": "order",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Les Tcheou, 3007",
+   "quote": "lorsque le prince Toei s'est révolté, c'est grace a Teheng que Pordrea été rétabli. Maintenant, pour une petite animosité, vous le rejetez*.",
+   "stance": "Fou Tchen warns that a ruler should not throw away a long-standing ally over a petty grievance, but the king does not listen.",
+   "position": "statecraft",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Les Tcheou, 3008",
+   "quote": "que Votre Majesté rejette ses parents et s’apparente aux 77, c'est ce qu'on ne peut approuver’.",
+   "stance": "Fou Tchen argues that the king should not forsake his kin, who have served the throne, to take a wife from the Ti.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Les Tcheou, 3009",
+   "quote": "J’ai souvent fait des remontrances qui n’ont point été suivies. Dans ces circonstances, si je ne",
+   "stance": "Fou Tchen holds that although the king ignored his remonstrances, he must still fight and die for him, lest he seem to act from resentment.",
+   "position": "station",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Tcheou, 3018",
+   "quote": "Le roi Siang donna alors au duc Wen, de Tsin, une tablette de jade, un fourreau d’arc, un arc",
+   "stance": "The historian shows the king conferring the hegemony on the duke who restored him through the ceremonial gift of emblems.",
+   "position": "order",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Les Tcheou, 3025",
+   "quote": "Le livre * dissimule (ces faits) en disant : « Le roi (nommé) par le Ciel (passa l’inspection des) fiefs",
+   "stance": "The historian notes that the classic chronicle veils the king's answering a vassal's summons by recasting it as a royal tour of inspection.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Les Tcheou, 3100",
+   "quote": "les neuf trépieds furent frappés de la foudre. (Le roi) ordonna que Han, Wei et Tchao devinssent des seigneurs",
+   "stance": "The historian sets lightning striking the dynasty's nine tripods beside the king's recognition of the usurping houses as lords, suggesting an omen of decline.",
+   "position": "omens",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Tcheou, 3089",
+   "quote": "lorsque son frére cadet, Chou, l’attaqua soudain, le tua et s’arrogea le pouvoir; ce fut le roi Se.",
+   "stance": "The historian records royal brothers murdering one another in quick succession to seize the Zhou throne.",
+   "position": "fall",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Les Tcheou, 3110",
+   "quote": "apres cing cents ans de séparation, ils se réuniront de nouveau; apres dix-sept ans de réunion, celui qui sera roi par la force apparaitra",
+   "stance": "The Zhou grand astrologer Tan foretells that Zhou and Ts'in will reunite after long separation and that a king ruling by force will then arise.",
+   "position": "oracle",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Les Tcheou, 3127",
+   "quote": "le roi Hoez, de 7's’in, se proclama roi. A la suite de cela, tous les selgneurs devinrent rois.",
+   "stance": "The historian marks the collapse of the Zhou king's sole title, as the ruler of Ts'in and then all the lords call themselves kings.",
+   "position": "fall",
+   "weight": 1,
+   "part": 16,
+   "found": false
+  },
+  {
+   "idea": "language",
+   "where": "Les Tcheou, 3145",
+   "quote": "désirent faire que Tcheou s'unisse a Ts’in, et c'est pourquoi ils disent Tcheou-Ts in",
+   "stance": "Sou Tai argues that those who speak of Zhou and Ts'in as one do so in order to drive Zhou into that alliance.",
+   "position": "power",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Les Tcheou, 3154",
+   "quote": "C’est forcé par la contrainte que Han donne une terre 4 Tcheou, car il se propose de rendre ainsi Tcheou suspect",
+   "stance": "The clerk Yen advises a weak Zhou caught between two powers to gain land from one while disarming the other's suspicion through a contrived story.",
+   "position": "cunning",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Les Tcheou, 3168",
+   "quote": "Si Votre Majesté tient ses armes en repos et ne met pas ses soldats en campagne, elle pourra ainsi s’attirer la reconnaissance",
+   "stance": "An advocate for Eastern Zhou tells the king of Han that holding back his army will profit him more than intervening, winning gratitude and treasure.",
+   "position": "self-interest",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Les Tcheou, 3175",
+   "quote": "Si maintenant, 6 conseiller d’état, vous exigez de Tcheou des cuirasses et du grain, ce sera déclarer votre faiblesse a Tch’ou.",
+   "stance": "Sou Tai, by appealing to Han's own interest, turns its demand on Zhou into a gift of a city to Zhou, showing what skilled persuasion can do.",
+   "position": "political",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Les Tcheou, 3196",
+   "quote": "celui quia fait tout cela’, c’est Po Ki‘; en effet (ce général) sait fort bien se servir des soldats",
+   "stance": "Sou Li attributes the general Po Ki's victories both to his military skill and to his being destined by Heaven.",
+   "position": "decree",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Les Tcheou, parable of the archer Yang Yeou-ki, [3208]",
+   "quote": "si vous ne vous arrétez pas satisfait, petit 4 petit votre ardeur se ralentira, vos forces faibliront",
+   "stance": "In a parable meant for the general Po K'i, a stranger tells a master archer that a success not stopped in time will be undone by fatigue and one miss.",
+   "position": "timing",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Les Tcheou, speech to Po K'i, [3208]",
+   "quote": "Si une seule de vos entreprises ne réussit pas, toute votre gloire passée sera perdue.",
+   "stance": "An envoy presented as coming from the prince of Tcheou warns Po K'i that great military glory is fragile and a single failure can destroy it all, so he should feign illness.",
+   "position": "glory",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Les Tcheou, 42nd year, Ma Fan's stratagem, [3215]",
+   "quote": "Alors (Ma Fan) dit a Ts’in : « Leang ne veut point tenir garnison a Tcheou; mais il se propose de l’attaquer;",
+   "stance": "Ma Fan protects Tcheou by duping the kings of Leang and Ts'in in turn, showing cunning as the resource of a weak state among strong ones.",
+   "position": "cunning",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Les Tcheou, 45th year, advice to Tcheou Siu, [3223]",
+   "quote": "Ce que vous avez de mieux a faire, c'est de flatter la piété filiale du roi de Ts‘in",
+   "stance": "A stranger advises Tcheou Siu to win Ts'in's favour by giving a domain to the queen dowager, using the king's filial devotion as a political lever.",
+   "position": "cunning",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Les Tcheou, Tcheou Siu to the king of Ts'in, [3229]",
+   "quote": "Si Ts’in est abaissé aux yeux de l’empire, ses ordres ne seront plus obéis.",
+   "stance": "Tcheou Siu argues that attacking the weak but revered house of Tcheou would bring no profit, make Ts'in hated, unite others against it and cost it obedience.",
+   "position": "legitimate",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Tcheou, end of the dynasty, [3253]",
+   "quote": "dés lors les sacrifices des Tcheou cesserent.",
+   "stance": "The historian marks the final end of the Tcheou dynasty, after Ts'in annexed its remnants, by the cessation of its ancestral sacrifices.",
+   "position": "order",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Les Tcheou, the Grand Astrologer's comment, [3254]",
+   "quote": "en rassemblant les faits réels, on voit qu'il n’en est pas ainsi.",
+   "stance": "Se-ma Ts'ien rejects the scholars' unanimous account of where the early Tcheou had their capital and corrects it by assembling the actual facts.",
+   "position": "inquiry",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Les Tcheou, the Grand Astrologer's comment, [3261]",
+   "quote": "pour qu'il put s’acquitter des sacrifices a ses ancélres.",
+   "stance": "The historian records that the Han emperor granted a Tcheou descendant land and rank so that the ancestral sacrifices of the fallen house could be performed.",
+   "position": "sacrifice",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  }
+ ]
+}

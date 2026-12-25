@@ -1,0 +1,2191 @@
+{
+ "parts": 14,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "notes": [
+  {
+   "idea": "knowledge",
+   "where": "Book I, ch. 1, [1]",
+   "quote": "Cognition is in our eyes a thing of beauty and worth, and this 1 is true of one cognition more than another",
+   "stance": "Aristotle holds that all knowledge is worthy, but some ranks higher for its exactness or the dignity of its objects, which puts the study of soul high.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 1, [1]",
+   "quote": "an acquaintance with the subject contributes greatly to the whole domain of truth and, more particularly, to the study of nature",
+   "stance": "Aristotle holds that the soul is virtually the principle of animal life, so studying it serves all truth and especially natural science.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book I, ch. 1, [4]",
+   "quote": "If, however, there is no single procedure common to all sciences for defining the What, our task becomes still more difficult",
+   "stance": "Aristotle raises whether there is one method for finding essences or whether each subject needs its own, with its own starting premisses.",
+   "position": "essence",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book I, ch. 1, [25]",
+   "quote": "animal, as the universal, being reyardecd either as non-existent or, if existent, as logically posterior.",
+   "stance": "In asking whether soul has a single definition, Aristotle warns that a common universal such as animal may be nothing apart from, or posterior to, its particular kinds.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book I, ch. 1, [35]",
+   "quote": "In fact, the starting point of every demonstration is a definition of what something is.",
+   "stance": "Aristotle holds that definitions begin demonstration and that knowing attributes and essence aid each other, so a definition that explains no attributes is empty.",
+   "position": "essence",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 1, [36]",
+   "quote": "If, then, there be any of the ro functions or affections of the soul peculiar to it, it will be possible for the soul to be separated",
+   "stance": "Aristotle makes the soul's separability depend on whether it has any activity of its own, since most of its affections involve the body.",
+   "position": "form-of-body",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, ch. 1, [36]",
+   "quote": "Yet, if thought is a sort of imagination, or not independent of imagination, it will follow that even thought cannot be independent of the body.",
+   "stance": "Aristotle holds that thought seems the best candidate for an activity of soul alone, but not if it depends on imagination.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book I, ch. 1, [36]",
+   "quote": "all of which are attended by some particular affection of the body.",
+   "stance": "Aristotle argues that anger, fear, joy, love and the rest are conjoined with bodily states, and are forms realised in matter.",
+   "position": "bodily",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book I, ch. 1, [49]",
+   "quote": "Or is it rather he who in his definition takes account of both.",
+   "stance": "Aristotle holds that the student of nature, who treats the soul's affections, must define them by both matter and form, as anger is both heated blood and desire for retaliation.",
+   "position": "principles",
+   "weight": 3,
+   "part": 1,
+   "found": false
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book I, ch. 1, [49]",
+   "quote": "attributes which are regarded as having separate existence fall to the first philosopher or metaphysician.",
+   "stance": "Aristotle divides the sciences by separability: the physicist studies embodied attributes, the mathematician abstracted ones, and the first philosopher separate ones.",
+   "position": "first-philosophy",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 2, [60]",
+   "quote": "there are two points especially wherein that which is animate is held to differ from the inanimate, namely, motion and the act of sensation",
+   "stance": "Aristotle reports that his predecessors marked off the soul by two features, causing motion and perceiving, and proposes to sift their views.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book I, ch. 2, [62]",
+   "quote": "those which are spherical form the soul, because such figures most easily find their way through everything",
+   "stance": "Aristotle reports the atomists' view that soul and fire consist of spherical atoms, replenished by breathing, which keeps animals moving and alive.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 1,
+   "found": false
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, ch. 2, [74]",
+   "quote": "mind in the sense of intelligence would not seem to be present in all animals alike, nor even in all men.",
+   "stance": "Against Anaxagoras's loose identification of mind with soul, Aristotle observes that intelligence is not shared equally by all animals or even all humans.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, ch. 2, [83]",
+   "quote": "Like, he there maintains, is known by like, and the things we know are composed of the ultimate principles.",
+   "stance": "Aristotle reports that Plato, like Empedocles, built the soul from the elements of things so that it could know like by like.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 2, [83]",
+   "quote": "some thinkers have combined the two and defined the soul as a number. self-moving number.",
+   "stance": "Aristotle reports that some thinkers, to explain both knowing and moving, defined the soul as a self-moving number.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": false
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, ch. 2, par. 108",
+   "quote": "he says at any rate that mind alone of things that exist is simple, unmixed, pure.",
+   "stance": "Aristotle reports that Anaxagoras makes mind the pre-eminent first principle, simple and unmixed, the source of both knowing and the motion of the universe.",
+   "position": "cosmic",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 2, par. 108",
+   "quote": "Air, they thought, is made up of the finest particles and is the first principle",
+   "stance": "Aristotle reports that Diogenes and others identified soul with air, whose primacy explains knowing and whose fineness explains its power to move.",
+   "position": "material",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book I, ch. 2, par. 108",
+   "quote": "soul, he maintains, is immortal because it is like the beings which are immortal",
+   "stance": "Aristotle reports Alcmaeon's view that the soul is immortal because, like the divine heavenly bodies, it is always in motion.",
+   "position": "soul",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 2, par. 129",
+   "quote": "Thus practically all define the soul by three characteristics, 20 motion, perception and incorporeality",
+   "stance": "Aristotle sums up his predecessors as defining soul by motion, perception and incorporeality, each traced back to their ultimate principles.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, ch. 2, par. 129",
+   "quote": "Like, they tell us, is known by like; and therefore, since the soul knows all things",
+   "stance": "Aristotle reports the common doctrine that like is known by like, so that a knowing soul must be composed of the principles of all things.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, ch. 2, par. 129",
+   "quote": "Anaxagoras alone says that mind cannot be acted upon and has 22 nothing in common with any other thing.",
+   "stance": "Aristotle objects that Anaxagoras, having made mind impassive and unlike everything else, has not explained how it could know anything.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 3, par. 134",
+   "quote": "impossible for soul to have the attribute of motion at all. To begin with, it has been already stated",
+   "stance": "Aristotle rejects the definition of soul as self-mover, holding that soul cannot itself be moved and that a mover need not be in motion.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, ch. 3, par. 142",
+   "quote": "A thing is always moved in one of two ways; that is, either indirectly,",
+   "stance": "Aristotle distinguishes being moved through something else, as sailors are by a ship, from being moved of and through itself.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, ch. 3, par. 143",
+   "quote": "Of motion there are four species, change of place or loco- 3 motion, change of quality or alteration, diminution and augmentaSpecies",
+   "stance": "Aristotle divides motion into locomotion, alteration, diminution and growth, all occurring in place, and tests whether the soul could undergo any of them.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book I, ch. 3, par. 149",
+   "quote": "Again, if its motion tends upward, 5 it will be fire; if downward, earth; these being the motions proper",
+   "stance": "Aristotle argues from natural and constrained motion that a moving soul would have to behave like one of the elemental bodies, which is absurd.",
+   "position": "natural-violent",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book I, ch. 3, par. 160",
+   "quote": "it is not in this way that the soul motion is would seem to move the animal, but by means of purpose",
+   "stance": "Against Democritus's moving atoms, Aristotle holds that the soul moves the animal through purpose and thought, not by mechanically dragging the body.",
+   "position": "final",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, ch. 3, par. 169",
+   "quote": "But the thinking mind is one and continuous in the same sense as the process of thinking.",
+   "stance": "Against the Timaeus, Aristotle argues that mind is not a spatial magnitude: its unity is the successive unity of thoughts, and it has no extended parts.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book I, ch. 3, par. 191",
+   "quote": "Now every explanation consists either in definition or in demonstration. But demonstrations have a premiss for starting-point",
+   "stance": "Aristotle argues that thinking cannot be endless circular motion, since practical thought ends in an external goal and demonstration and definition are finite.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, ch. 3, par. 191",
+   "quote": "it is a sort of rest or coming to a halt, and not motion, which thinking resembles",
+   "stance": "Aristotle holds that thinking and inference are more like coming to rest than like movement.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 3, par. 192",
+   "quote": "And yet some such explanation would seem to be required, as it is owing to their relationship that the",
+   "stance": "Aristotle faults most theories for placing soul in a body without saying why they are joined or what condition the body must be in.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 3, par. 198",
+   "quote": "ὥσπερ ἐνδεχόμενον κατὰ τοὺς Πυθαγορικοὺς μύθους τὴν τυχοῦσαν ψυχὴν εἰς τὸ τυχὸν ἐνδύεσθαι σῶμα",
+   "stance": "Aristotle rejects the Pythagorean tales that any soul may enter any body, since each body has its own form and needs a soul suited to it.",
+   "position": "form-of-body",
+   "weight": 2,
+   "part": 2,
+   "found": false
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 4, par. 201",
+   "quote": "τῶν μειχθέντων ἢ σύνθεσις, τὴν δὲ ψυχὴν οὐδέτερον οἷόν",
+   "stance": "Aristotle argues against the popular theory that soul is a harmony, since harmony is a ratio or composition of ingredients and soul can be neither.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": false
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 3, [208]",
+   "quote": "for each body appears to have a distinctive form or shape of its own. It is just like talking of a transmigration of carpentry into flutes",
+   "stance": "Aristotle rejects the Pythagorean tales of any soul entering any body, holding that each soul needs its own fitting body, as a craft needs its proper tools.",
+   "position": "form-of-body",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 4, [209]",
+   "quote": "harmony must mean either a certain proportion in the components or else the combining of them; and the soul cannot possibly be either",
+   "stance": "Aristotle rejects the popular theory that the soul is a harmony, whether understood as a combination of bodily parts or as their proportion, since a harmony cannot cause motion.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book I, ch. 4, [209]",
+   "quote": "the facts to apply the term harmony to health or bodily excellence generally than to soul",
+   "stance": "Aristotle holds that harmony describes health and bodily excellence far better than it describes the soul.",
+   "position": "balance",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book I, ch. 4, [243]",
+   "quote": "suppose that to be angry, for instance, or to be afraid means a particular movement of the heart",
+   "stance": "Aristotle grants that anger and fear may be bodily movements, such as of the heart, but denies that this shows the soul itself is moved.",
+   "position": "bodily",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 4, [243]",
+   "quote": "Doubtless it would be better not to say that the soul pities or learns or thinks, but that the man does so with the soul",
+   "stance": "Aristotle holds that the subject of feeling, learning and thinking is the whole human being acting with the soul, not a soul that is itself moved.",
+   "position": "form-of-body",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book I, ch. 4, [243]",
+   "quote": "sensation originates in particular objects, while recollection, starting from the soul, is directed towards the movements or traces of movements",
+   "stance": "Aristotle contrasts sensation, a motion running from objects to the soul, with recollection, which starts in the soul and seeks the traces of earlier motions.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, ch. 4, [243]",
+   "quote": "Hence old age must be due to an affection or state not of the soul as such, but of that in which the soul resides",
+   "stance": "Aristotle suggests that intellect is impassive and imperishable, and that thought weakens in old age, drunkenness or disease only because something bodily decays.",
+   "position": "separable",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book I, ch. 4, [243]",
+   "quote": "Hence when this possessor perishes, there is neither memory nor love: for these never did belong to the thinking faculty",
+   "stance": "Aristotle holds that memory and love die with the composite individual, while the intellect is perhaps something more divine and unaffected.",
+   "position": "intellect",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 4, [268]",
+   "quote": "For how are we to conceive of a unit, a thing which is without parts or differences, as in motion?",
+   "stance": "Aristotle attacks as the most irrational theory the view that the soul is a self-moving number, since partless units cannot both move and be moved.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 5, [290]",
+   "quote": "on the assumption that the soul is a sort of body it necessarily follows that two bodies occupy the same space.",
+   "stance": "Aristotle objects that treating the soul as a fine body spread through the sentient body absurdly puts two bodies in one place.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book I, ch. 5, [290]",
+   "quote": "it is impossible that the conjunction of motion with number should form even an attribute, much less the definition, of soul.",
+   "stance": "Aristotle holds that a sound definition of soul should let us deduce its affections and functions, which the definition by moving number cannot do.",
+   "position": "essence",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book I, ch. 5, [310]",
+   "quote": "It is therefore of no use for the elements to be in the soul, unless it also contains their proportions",
+   "stance": "Aristotle argues against Empedocles that composing the soul of elements cannot explain its knowledge of compounds such as bone or man.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book I, ch. 5, [308]",
+   "quote": "it is not elements taken anyhow which constitute this or that thing",
+   "stance": "Aristotle holds that a compound is what it is through the proportion and mode of combination of its elements, not through the elements alone.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book I, ch. 5, [311]",
+   "quote": "the general opinion is that there are no elements common to all the categories.",
+   "stance": "Aristotle argues that being has several senses across the categories, so the soul cannot be built from elements that would yield substance, quantity and quality alike.",
+   "position": "many-senses",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book I, ch. 5, [319]",
+   "quote": "maintaining that like is unaffected by like and yet at the same time that like perceives like and knows like by like",
+   "stance": "Aristotle finds it inconsistent to say like cannot act on like while also saying like perceives like, since these thinkers take perceiving to be a way of being acted upon.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, ch. 5, [320]",
+   "quote": "It follows, for Empedocles at any rate, that God is quite the most unintelligent of beings.",
+   "stance": "Aristotle argues that the theory that like is known by like through elements absurdly leaves God more ignorant than mortals.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, ch. 5, [320]",
+   "quote": "Yet it is impossible that anything should be superior to the soul and overrule it; and still more impossible that anything should overrule intelligence.",
+   "stance": "Aristotle holds that intelligence has natural priority and authority, so material elements cannot be what rules or unifies it.",
+   "position": "intellect",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book I, ch. 5, [343]",
+   "quote": "For plants are found to live without any share in locomotion or sensation, and many animals to be destitute of thought.",
+   "stance": "Aristotle faults earlier theories of soul for ignoring that living things differ in which powers of movement, sensation and thought they possess.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book I, ch. 5, [343]",
+   "quote": "For by that which is straight we discern both the straight and the crooked, the carpenter’s rule being the test of both.",
+   "stance": "Aristotle argues that one of a pair of contraries suffices to judge both itself and its opposite, though the defective one cannot.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 5, [346]",
+   "quote": "To speak of fire or air as an animal is very irrational;",
+   "stance": "Aristotle rejects the view that soul pervades the elements of the universe, finding that it leads to absurdity either way.",
+   "position": "world-soul",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. 5, [359]",
+   "quote": "the soul seems rather to hold the body together; at all events, when it has departed, the body disperses",
+   "stance": "Aristotle argues that the body cannot be what unifies a divisible soul, since it is rather soul that holds the body together.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book I, ch. 5, [365]",
+   "quote": "the two halves of the soul are homogeneous alike with one another and with the whole",
+   "stance": "Aristotle infers from divided plants and insects that each segment keeps all the soul's parts, which are inseparable from one another though the whole is divisible.",
+   "position": "whole",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book I, ch. 5, [365]",
+   "quote": "For this principle is the only one common to plants and animals; and, while it can be separated from the sensitive principle",
+   "stance": "Aristotle holds that the vital principle of plants is a kind of soul, shared by all living things and presupposed by sensation.",
+   "position": "soul-life",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book II, ch. 1, [378]",
+   "quote": "Matter is identical with potentiality, form with actuality. And there are two meanings of actuality",
+   "stance": "Aristotle identifies matter with potentiality and form with actuality, distinguishing actuality as possessed knowledge from actuality as its exercise.",
+   "position": "potency",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book II, ch. 1, [378]",
+   "quote": "secondly, shape or form, in virtue of which the term this or that is at once applied",
+   "stance": "Aristotle holds that substance is said of matter, of form and of the compound, with form making a thing a determinate this.",
+   "position": "substance",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book II, ch. 1, [378]",
+   "quote": "by life we mean the power of self-nourishment and of independent growth and decay.",
+   "stance": "Aristotle defines life by self-nourishment and by growth and decay arising from the living body itself.",
+   "position": "soul-life",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book II, ch. 1, [378]",
+   "quote": "soul is substance in the sense that it is the form of a natural body having in it the capacity of life.",
+   "stance": "Aristotle defines soul as the form, or first actuality, of a natural body that is potentially alive, and not as a body itself.",
+   "position": "form-of-body",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book II, ch. 1, [389]",
+   "quote": "any more than whether the wax and the imprint are one; or, in general, whether the matter",
+   "stance": "Aristotle holds that asking whether soul and body are one is needless, since they are one as matter and its actuality are.",
+   "position": "whole",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, ch. 1, [390]",
+   "quote": "but of a natural body of a particular sort, having in itself the origination of motion and rest.",
+   "stance": "Aristotle distinguishes ensouled natural bodies from tools like an axe by their having within themselves the source of motion and rest.",
+   "position": "inner-principle",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, ch. 1, [392]",
+   "quote": "The eye is the matter of eyesight, and in default of eyesight it is no longer an eye, except equivocally,",
+   "stance": "Aristotle holds that form makes a thing what it is, so an organ without its function keeps only the name.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book II, ch. 1, [402]",
+   "quote": "There is, however, no reason why some parts should not be separated, if they are not the actualities",
+   "stance": "Aristotle holds that soul is inseparable from body, yet leaves open that a part which actualizes no bodily organ might be separable.",
+   "position": "separable",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, ch. 2, [408]",
+   "quote": "that we proceed to what is clear and, in the order of thought, more knowable",
+   "stance": "Aristotle holds that inquiry moves from things obscure by nature but familiar to us toward what is more knowable in reason.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book II, ch. 2, [409]",
+   "quote": "and present the cause: whereas in practice what is stated in the definition is usually no more than a conclusion.",
+   "stance": "Aristotle holds that a good definition must not merely state a fact but exhibit its cause, as a mean proportional explains quadrature.",
+   "position": "essence",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, ch. 2, [414]",
+   "quote": "τὸ δὲ ζῷον διὰ τὴν αἴσθησιν πρώτως",
+   "stance": "Aristotle holds that what makes a living thing an animal is first of all sensation, even where it cannot move from place to place.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 4,
+   "found": false
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, ch. 2, [422]",
+   "quote": "But it is sensation primarily in all which constitutes the animal.",
+   "stance": "Aristotle holds that all living things share nutrition, but sensation is what marks off an animal from a plant.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book II, ch. 2, [432]",
+   "quote": "For, where there is sensation, there is also pleasure and pain",
+   "stance": "Aristotle argues that any creature with sensation feels pleasure and pain and therefore necessarily has desire.",
+   "position": "pleasure",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book II, ch. 2, [433]",
+   "quote": "species of soul, and it alone is capable of separation from the body, as that which is eternal",
+   "stance": "Aristotle tentatively holds that the speculative intellect seems a distinct kind of soul that alone can be separated from the body, though the case is not yet clear.",
+   "position": "separable",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, ch. 2, [434]",
+   "quote": "Now of these knowledge and health are the shape and in some sort form, the notion and virtual activity,",
+   "stance": "Aristotle holds that form is the actuality realised in whatever is able to receive it, as knowledge and health are.",
+   "position": "immanent",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book II, ch. 2, [452]",
+   "quote": "form, matter and the whole made up of these two, matter is potentiality and form is actuality.",
+   "stance": "Aristotle distinguishes matter as potentiality from form as actuality, with concrete things made up of both.",
+   "position": "potency",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book II, ch. 2, [452]",
+   "quote": "the body is not the actuality of soul, but soul the actuality of a particular",
+   "stance": "Aristotle defines the soul as the actuality or form of a particular kind of body, neither a body itself nor independent of one.",
+   "position": "form-of-body",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book II, ch. 2, [454]",
+   "quote": "Our predecessors were wrong in endeavouring to fit the soul into a body without further determination",
+   "stance": "Aristotle rejects earlier accounts that put any soul into any body, since each actuality arises only in its appropriate matter.",
+   "position": "form-of-body",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book II, ch. 3, [465]",
+   "quote": "man and any other species like man or, possibly, superior to him—have also the thinking faculty and intellect.",
+   "stance": "Aristotle holds that thought and intellect set man, and any being like or above him, apart from other living things.",
+   "position": "rational",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book II, ch. 3, [468]",
+   "quote": "seek a general definition which will not be properly a definition of anything in existence",
+   "stance": "Aristotle argues that a common definition of soul, like one of figure, is not enough and that each particular kind must also be defined.",
+   "position": "limits",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book II, ch. 3, [471]",
+   "quote": "So that we must examine in each case separately, what is the soul of plant, of man or of beast.",
+   "stance": "Aristotle holds that kinds of soul form an ordered series in which each higher one potentially contains the lower, so each must be studied separately.",
+   "position": "tripartite",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, ch. 3, [484]",
+   "quote": "For those perishable creatures which possess reason are endowed with all the other species of soul",
+   "stance": "Aristotle ranks living things by their faculties, with reason the rarest and presupposing all the lower powers among mortal creatures.",
+   "position": "difference",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book II, ch. 4, [485]",
+   "quote": "For activities and functions are logically prior to faculties.",
+   "stance": "Aristotle holds that a faculty must be defined through its activity, and the activity through its object.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book II, ch. 4, [488]",
+   "quote": "in order that they may, so far as they can, share in the eternal and the divine.",
+   "stance": "Aristotle holds that living things reproduce in order to share, as far as mortals can, in the eternal and divine.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book II, ch. 4, [497]",
+   "quote": "each persists, though not in itself, yet in a representative which is specifically, not numerically, one with it.",
+   "stance": "Aristotle distinguishes numerical from specific identity: a perishable thing persists only as another of the same kind.",
+   "position": "identity",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, ch. 4, [498]",
+   "quote": "the soul is the cause of animate bodies as being in itself the origin of motion, as final cause",
+   "stance": "Aristotle holds that the soul is cause of the living body in three senses: source of motion, end and substance.",
+   "position": "four-causes",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book II, ch. 4, [498]",
+   "quote": "for living things existence means life, and it is the soul which is the cause and origin of life.",
+   "stance": "Aristotle holds that for living things to exist is to live, and that soul is the source of that life.",
+   "position": "soul-life",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, ch. 4, [498]",
+   "quote": "For nature, like intelligence, acts for a purpose, and this purpose is for it an end.",
+   "stance": "Aristotle holds that nature acts for ends, and that natural bodies are instruments for the sake of the soul.",
+   "position": "order",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book II, ch. 4, [512]",
+   "quote": "Whereas, though it is in a sense a joint cause, it is not a cause absolutely",
+   "stance": "Aristotle denies that the element fire by itself causes nutrition and growth; it only assists the soul, which is the true cause.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, ch. 4, [512]",
+   "quote": "in natural wholes there is always a limit or proportion which determines growth and size.",
+   "stance": "Aristotle argues that the limit and proportion of natural growth come from soul and form rather than from matter such as fire.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book II, ch. 4, [526]",
+   "quote": "in so far as it is undigested, contrary is nourished by contrary: and, in so far as it is digested, like by like.",
+   "stance": "Aristotle settles the dispute over nutrition by saying each side is partly right: food is contrary to the body before digestion and like it afterwards.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book II, ch. 4, [526]",
+   "quote": "since nothing is nourished unless it possesses life, that which is nourished must be the animate body as such",
+   "stance": "Nutrition belongs only to living things, so food is essentially, not incidentally, relative to an ensouled body.",
+   "position": "soul-life",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book II, ch. 4, [527]",
+   "quote": "the above described principle of the soul is the power to preserve in existence that which possesses it",
+   "stance": "The nutritive soul is the capacity that maintains a living individual in being, with food equipping it to act.",
+   "position": "form-of-body",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, ch. 4, [527]",
+   "quote": "it is right to name all things from the end they subserve, and the end here is reproduction of the species",
+   "stance": "Aristotle defines the primary soul by its purpose, which is to reproduce another being of the same kind.",
+   "position": "final",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, ch. 5, [544]",
+   "quote": "sensation consists in being moved and acted upon, for it is held to be a species of qualitative change.",
+   "stance": "Aristotle begins the general account of sensation by treating it as a way of being acted upon and altered.",
+   "position": "reception",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, ch. 5, [547]",
+   "quote": "sensation, too, will have two meanings: it may mean either potential or actual sensation.",
+   "stance": "The sensitive faculty exists of itself only potentially and needs an external object to become actual, as fuel needs something to kindle it.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, ch. 5, [549]",
+   "quote": "movement is in fact active operation of some sort, though incomplete, as we have elsewhere explained.",
+   "stance": "Motion is an incomplete actuality, and whatever is moved is moved by an agent already in actuality, being unlike it before and like it after.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, ch. 5, [561]",
+   "quote": "Whereas he who is at the moment exercising his wisdom is in actuality and is wise in the proper sense",
+   "stance": "Aristotle distinguishes the natural capacity to know, the possession of knowledge and its actual exercise, the last being knowing in the proper sense.",
+   "position": "use",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, ch. 5, [562]",
+   "quote": "Sometimes it means a sort of destruction by the contrary, sometimes it is rather a preservation of what is potentially existent",
+   "stance": "Being acted upon may be destructive alteration or the fulfilment of a capacity, which develops a thing into its own nature.",
+   "position": "potency-act",
+   "weight": 3,
+   "part": 6,
+   "found": false
+  },
+  {
+   "idea": "mind",
+   "where": "Book II, ch. 5, [562]",
+   "quote": "it is not right to say that that which thinks undergoes change when it thinks, any more than that the builder",
+   "stance": "Exercising thought is not an ordinary alteration of the thinker but the actualisation of what it already has.",
+   "position": "active",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II, ch. 5, [562]",
+   "quote": "that which learns and is brought from potential to actual knowledge by that which is in actuality and capable of instructing",
+   "stance": "Learning from a teacher who actually knows should not be called mere passive alteration, or else is a different kind of change, toward one's true nature.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book II, ch. 5, [581]",
+   "quote": "actual sensation is always of particulars, while knowledge is of universals: and these universals are, in a manner, in the soul itself.",
+   "stance": "Sensation grasps external particulars while knowledge grasps universals that are somehow within the soul, so we can think at will but not perceive at will.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, ch. 5, [583]",
+   "quote": "the sensitive faculty is potentially such as the sensible object is in actuality.",
+   "stance": "The sense is at first unlike its object and, in being acted upon, is assimilated to it and takes on its character.",
+   "position": "reception",
+   "weight": 3,
+   "part": 6,
+   "found": false
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, ch. 6, [588]",
+   "quote": "that which cannot be perceived by any other sense and in respect to which deception is impossible",
+   "stance": "Each sense has a proper object about which it is not deceived, though it can err about what or where the thing is.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, ch. 6, [597]",
+   "quote": "such qualities are not the special objects of any single sense, but are common to all.",
+   "stance": "Motion, rest, number, figure and size are perceived in common by several senses, unlike the special sensibles.",
+   "position": "qualities",
+   "weight": 1,
+   "part": 6,
+   "found": false
+  },
+  {
+   "idea": "quality",
+   "where": "Book II, ch. 7, [603]",
+   "quote": "what is visible because it contains within itself the cause of visibility, namely, colour.",
+   "stance": "Colour is a real feature of surfaces that makes them visible in themselves and is able to move the actually transparent medium.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book II, ch. 7, [610]",
+   "quote": "it is neither fire nor body generally nor an effluence from any body",
+   "stance": "Light is not a body or emanation but the actuality of a transparent medium, produced by the presence of something fiery in it.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book II, ch. 7, [610]",
+   "quote": "it is impossible for two bodies to occupy the same space at the same time.",
+   "stance": "Aristotle uses the impossibility of two bodies sharing a place to argue that light cannot be a body.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book II, ch. 7, [611]",
+   "quote": "this contradicts not only the clear evidence of reason, but also the facts of observation",
+   "stance": "Aristotle rejects Empedocles' view that light travels and takes time, since so great an unnoticed passage from east to west is incredible.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, ch. 7, para 626",
+   "quote": "For the very quiddity of colour is, as we saw, just this, that it is capable of exciting change",
+   "stance": "Aristotle holds that colour is by its essence what can move the actually transparent medium, so it is seen only in light.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, ch. 7, para 627",
+   "quote": "For sight takes place through an affection of the sensitive faculty. Now it cannot be affected by that which is seen",
+   "stance": "Aristotle argues that seeing is a being-affected that the coloured object produces only through an intervening medium, never by direct contact.",
+   "position": "reception",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book II, ch. 7, para 627",
+   "quote": "But, if the intermediate space became a void, so far from being seen distinctly, an object would not be visible at all.",
+   "stance": "Against Democritus, Aristotle denies that a void would improve sight, since without a medium nothing could be seen.",
+   "position": "void",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, ch. 8, para 636",
+   "quote": "others, for example, bronze and all things solid and smooth, we say have sound, because they can emit sound",
+   "stance": "Aristotle distinguishes potential sound, a body's capacity to sound, from actual sound produced between that body and the hearing organ.",
+   "position": "potency-act",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book II, ch. 8, para 636",
+   "quote": "actual sound occurs it is always of something on something and in something, for it is a blow which produces it.",
+   "stance": "Aristotle explains sound as arising from a blow between two distinct bodies, which requires spatial motion and a medium.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, ch. 8, para 671",
+   "quote": "But many animals have no voice: that is to say, all bloodless animals and, among animals that have blood, fishes.",
+   "stance": "Aristotle holds that voice belongs only to animate beings, and among animals only to those that breathe air.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, ch. 8, para 679",
+   "quote": "here nature uses the air that is inhaled for two purposes, just as it uses the tongue for tasting and for speech",
+   "stance": "Aristotle explains breath and tongue by their purposes, with nature using one thing both for bare survival and for living well.",
+   "position": "final",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book II, ch. 8, para 679",
+   "quote": "the former use, for tasting, being indispensable and therefore more widely found, while expression of thought isa means to well-being.",
+   "stance": "Aristotle treats speech as not necessary for bare life but as serving the good life.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book II, ch. 8, para 679",
+   "quote": "voice, the cause of the impact being the soul which animates the vocal organs.",
+   "stance": "Aristotle makes the soul in the bodily organs the cause of the breath's striking the windpipe to produce voice.",
+   "position": "form-of-body",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book II, ch. 8, para 679",
+   "quote": "For voice is certainly a sound which has signifcance and is not like a cough, the noise of air respired",
+   "stance": "Aristotle separates voice from mere noise because it signifies something and is accompanied by a mental image.",
+   "position": "natural-conventional",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, ch. 9, para 692",
+   "quote": "In the other senses man is inferior to many of the animals, but in delicacy of touch he is far superior",
+   "stance": "Aristotle holds that humans lag behind many animals in smell and other senses but excel them all in touch, to which they owe superior intelligence.",
+   "position": "difference",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book II, ch. 9, para 692",
+   "quote": "For hard-skinned men are dull of intellect, while those who are soft-skinned are gifted.",
+   "stance": "Aristotle links differences in human intellect to bodily differences in the sensitivity of the organ of touch.",
+   "position": "embodied",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book II, ch. 9, para 693",
+   "quote": "it is from these latter that the odours have taken their names, in virtue of the resemblance in the things.",
+   "stance": "Aristotle observes that because smells are poorly distinguished by us, their names are borrowed from the clearer flavours by resemblance.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, chapter 9, [703]",
+   "quote": "For perception of odour, be it fragrant or noisome, constitutes smelling.",
+   "stance": "Aristotle holds that a sense is identified by its object, so bloodless animals that perceive odour without breathing have smell and not some additional sense.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, chapter 9, [704]",
+   "quote": "in man the organ of this sense differs from that of the other animals, as his eyes differ from those",
+   "stance": "Aristotle classes animals by how their sense-organs are built: breathing animals have a covered organ of smell that opens on inhaling, while others have it unenclosed.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, chapter 10, [716]",
+   "quote": "sight is of the invisible as well as the visible (for darkness is invisible and this, too, sight discerns",
+   "stance": "Aristotle holds that each sense discerns its object together with the privation and the destructive excess of that object, such as darkness, silence or dazzling brightness.",
+   "position": "qualities",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, chapter 10, [729]",
+   "quote": "as with the sick, to whom all things appear bitter because they perceive them with their tongue full",
+   "stance": "Aristotle explains distorted taste by the prior condition of the organ, which is already filled with a moisture that colours whatever it then perceives.",
+   "position": "deceive",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, chapter 10, [730]",
+   "quote": "while the faculty of taste has potentially the qualities just described, the object of taste converts the potentiality into actuality.",
+   "stance": "Aristotle explains perception as a change in which the object makes actual what the sense faculty is only potentially.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book II, chapter 11, [732]",
+   "quote": "every sense seems to deal with a single pair of opposites, sight with white and black, hearing with high and low pitch",
+   "stance": "Aristotle argues that each sense ranges between contraries, which raises the question whether touch, with several pairs of them, is really one sense.",
+   "position": "contraries",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book II, chapter 11, [746]",
+   "quote": "the animate body cannot consist of air or water singly, it must be something solid.",
+   "stance": "Aristotle holds that a living body must be a compound of earth with the other elements, and so flesh can serve as the joined-on medium of touch.",
+   "position": "four",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, chapter 11, [754]",
+   "quote": "we really perceive all objects through a medium, though in touch and taste we fail to notice this.",
+   "stance": "Against the common view that touch and taste work by direct contact, Aristotle argues that every sense perceives through a medium, with flesh serving as the medium of touch.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book II, chapter 11, [772]",
+   "quote": "the distinctive qualities of body as body which are the objects of touch: I mean those qualities which determine the elements",
+   "stance": "Aristotle holds that touch perceives the basic contraries, hot, cold, dry and moist, that differentiate the elements of all body.",
+   "position": "four",
+   "weight": 1,
+   "part": 8,
+   "found": false
+  },
+  {
+   "idea": "change",
+   "where": "Book II, chapter 11, [772]",
+   "quote": "when the object makes the organ in actuality like itself it does so because that organ is potentially like it.",
+   "stance": "Aristotle holds that perceiving is being acted upon, in which the object makes actually like itself an organ that was already potentially like it.",
+   "position": "potency-act",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, chapter 11, [772]",
+   "quote": "the sense is a kind of mean between the opposite extremes in the sensibles. This is why it passes judgment",
+   "stance": "Aristotle holds that a sense is a mean between sensible extremes, which lets it discriminate them and explains why we do not feel what is just as warm or hard as we are.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, chapter 12, [777]",
+   "quote": "μὲν αἴσθησίς ἐστι τὸ δεκτικὸν τῶν αἰσθητῶν εἰδῶν ἄνευ τῆς",
+   "stance": "Aristotle defines sense in general as what receives sensible forms without their matter, as wax takes the print of a signet ring without its iron or gold.",
+   "position": "reception",
+   "weight": 3,
+   "part": 8,
+   "found": false
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, ch. 12, [782]",
+   "quote": "similarly sense as relative to each sensible is acted upon by that which possesses colour, flavour or sound",
+   "stance": "Aristotle holds that sense receives the sensible form without its matter, as wax takes a signet ring's imprint without the gold or bronze.",
+   "position": "reception",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, ch. 12, [782]",
+   "quote": "Sensitivity, however, is not an extended magnitude, nor is the sense: they are rather a certain character or power of the organ.",
+   "stance": "Aristotle holds that the sense is not a bodily magnitude but a form or power of the organ, one with it in fact yet distinct in definition.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, ch. 12, [783]",
+   "quote": "The reason is that they have in them no mean, no principle capable of receiving the forms of sensible objects without their matter",
+   "stance": "Aristotle holds that plants, though they have part of soul, lack sensation because they cannot receive forms without matter, and so are only materially affected.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book III, ch. 1, [807]",
+   "quote": "while fire, if present anywhere, enters into all, since nothing can be sentient without warmth.",
+   "stance": "Aristotle assigns the elements to the sense organs: water and air compose them, warmth is in all, and earth belongs at most to touch.",
+   "position": "four",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, ch. 1, [827]",
+   "quote": "there can be no sixth sense which we lack.",
+   "stance": "Aristotle argues from the possible media and organs that fully developed animals have all the senses there are, so there is no sixth.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, ch. 1, [828]",
+   "quote": "For all of these we perceive by motion. Thus it is by motion that we perceive magnitude, and consequently figure",
+   "stance": "Aristotle holds that motion, figure, magnitude and number have no special sense organ but are perceived directly by a common perception.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, ch. 1, [837]",
+   "quote": "Hence you are sometimes deceived and, on observing something yellow, fancy it to be gall.",
+   "stance": "Aristotle holds that error can arise when the senses jointly take one sensible quality as a sign of another, as yellow for gall.",
+   "position": "deceive",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book III, ch. 1, [838]",
+   "quote": "if sight had been our only sense and whiteness its object, we should have been more apt to overlook the common sensibles",
+   "stance": "Aristotle explains our having several senses by its purpose: that we may distinguish common attributes such as magnitude from the special sensibles.",
+   "position": "final",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book III, ch. 2, [839]",
+   "quote": "either the series would go on to infinity or some one of the series of senses would perceive itself.",
+   "stance": "Aristotle argues that to avoid an infinite regress, the very sense that sees should be held to perceive that it sees.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book III, ch. 2, [850]",
+   "quote": "this is why the sensations and images remain in the sense-organs even when the sensible objects are withdrawn.",
+   "stance": "Aristotle holds that because organs receive forms without matter, sensations and images can persist after the object is gone.",
+   "position": "image",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, ch. 2, [850]",
+   "quote": "that which is capable of sounding sounds, the actual hearing and the actual sound occur simultaneously",
+   "stance": "Aristotle holds that the activity of the sensible object and of the sense are one and the same event, though they differ in definition.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book III, ch. 2, [850]",
+   "quote": "the activity of agent and movent comes into play in the patient; and this is why that which causes motion need not itself be moved.",
+   "stance": "Aristotle holds that the actualising of an agent's power takes place in what is acted upon, so a mover need not be moved.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Book III, ch. 2, [863]",
+   "quote": "When they mean the actual sensation and the actual sensible thing, the statement holds good: when they mean potential sensation and potential sensible",
+   "stance": "Aristotle corrects earlier natural philosophers: colour and flavour depend on perception only as actually perceived, not as potential qualities.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book III, ch. 2, [865]",
+   "quote": "Hence sensibles are, it is true, pleasurable when they are brought into the range of this proportion pure and unmixed",
+   "stance": "Aristotle holds that sensibles please when they fall within the sense's proportion, blends more than extremes, while excess pains or destroys.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book III, ch. 2, [877]",
+   "quote": "οὔτε δὴ κεχωρισμένοις ἐνδέχεται κρίνειν ὅτι ἕτερον τὸ γλυκὺ τοῦ λευκοῦ, ἀλλὰ δεῖ Evi τινι ἄμφω δῆλα εἶναι.",
+   "stance": "Aristotle argues that separate senses cannot judge that sweet differs from white; a single thing must discern both, and at one time.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, chapter 2, [879]",
+   "quote": "Nor indeed can we with separate organs judge that sweet is different from white, but both objects must be clearly presented to some single faculty.",
+   "stance": "Aristotle argues that telling the objects of different senses apart requires one single perceiving faculty, not separate organs acting independently.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book III, chapter 2, [888]",
+   "quote": "in so far as the faculty which judges is indivisible, it is one and judges instantaneously; but, in so far as it is divisible, it is not one",
+   "stance": "Aristotle holds that the judging faculty is, like a point, one in one respect and two in another, so it can discern different objects at once.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book III, chapter 3, [889]",
+   "quote": "firstly, motion from place to place and, secondly, thinking and judging and perceiving.",
+   "stance": "Aristotle reports that soul is chiefly defined by two capacities, local movement and discernment through thought and perception.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book III, chapter 3, [925]",
+   "quote": "error, a state which is peculiarly characteristic of animal life and in which the soul continues the greater part of its time.",
+   "stance": "Aristotle objects that the ancients, who explained thought as like knowing like, failed to account for error, the soul's frequent condition.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book III, chapter 3, [926]",
+   "quote": "For all animals share in the one, but only a few in the other.",
+   "stance": "Aristotle distinguishes intelligence from perception because all animals perceive but only a few have intelligence.",
+   "position": "difference",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, chapter 3, [926]",
+   "quote": "For perception of the objects of the special senses is always true and is found in all animals, while thinking may be false",
+   "stance": "Aristotle holds that each sense is unerring about its proper object, unlike thinking, which may be true or false and requires reason.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book III, chapter 3, [926]",
+   "quote": "is something different both from perception and from thought, and is never found by itself apart from perception",
+   "stance": "Aristotle places imagination between sense and thought: distinct from both, dependent on perception, and required for belief.",
+   "position": "image",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book III, chapter 3, [926]",
+   "quote": "But opining is not in our power, for the opinion that we hold must be either false or true.",
+   "stance": "Aristotle argues that we can picture things at will but cannot believe at will, since belief answers to truth or falsehood.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book III, chapter 3, [926]",
+   "quote": "when we are of opinion that something is terrible or alarming, we at once feel the corresponding emotion",
+   "stance": "Aristotle holds that believing something fearful immediately stirs emotion, whereas merely imagining it affects us no more than a picture would.",
+   "position": "judgment",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book III, chapter 3, [943]",
+   "quote": "Among brutes, however, though some have imagination, none have reason.",
+   "stance": "Aristotle argues that brutes may imagine but lack opinion, since opinion involves conviction and persuasion, which imply reason.",
+   "position": "difference",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, chapter 3, [945]",
+   "quote": "the sun appears only a foot in diameter, but we are convinced that it is larger than the inhabited world",
+   "stance": "Aristotle uses the small-looking sun to show that appearances can be false while we hold a true belief, so imagination is not opinion joined with sensation.",
+   "position": "deceive",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, chapter 3, [953]",
+   "quote": "Next comes the perception that they are attributes: and at this point error may come in.",
+   "stance": "Aristotle grades perceptual reliability: proper objects are nearly infallible, identifying what has them may err, and common attributes like motion and size deceive most.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book III, chapter 3, [953]",
+   "quote": "imagination will be a motion generated by actual perception.",
+   "stance": "Aristotle defines imagination as a movement produced by active sensation, resembling it and capable of being true or false.",
+   "position": "image",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book III, chapter 3, [953]",
+   "quote": "and others, that is, men, because intellect is sometimes obscured by passion or disease or sleep.",
+   "stance": "Aristotle says people act on mere imaginings, as brutes do, when passion, disease or sleep clouds their intellect.",
+   "position": "disturbance",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book III, chapter 4, [957]",
+   "quote": "τὰ νοητά. ἀνάγκη apa, ἐπεὶ πάντα νοεῖ, ἀμιγῆ εἶναι,",
+   "stance": "Aristotle argues, citing Anaxagoras, that since mind can think all things it must be unmixed, receptive of forms and only potentially what they are.",
+   "position": "separable",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book III, chapter 4, [959]",
+   "quote": "οὐθέν ἐστιν ἐνεργείᾳ τῶν ὄντων πρὶν νοεῖν. διὸ οὐδὲ μεμεῖχθαι",
+   "stance": "Aristotle holds that mind is actually nothing before it thinks and so cannot reasonably be mixed with the body or have a bodily organ.",
+   "position": "separable",
+   "weight": 3,
+   "part": 10,
+   "found": false
+  },
+  {
+   "idea": "form",
+   "where": "Book III, chapter 4, [960]",
+   "quote": "καὶ εὖ δὴ οἱ λέγοντες τὴν ψυχὴν εἶναι",
+   "stance": "Aristotle endorses calling the soul the place of forms, with the reservation that this holds only of the thinking soul, and only potentially.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": false
+  },
+  {
+   "idea": "mind",
+   "where": "III.4, ¶972",
+   "quote": "for in that case it would acquire some particular quality, cold or heat, or would even have some organ",
+   "stance": "Aristotle argues that intellect cannot be mixed with the body or have a bodily organ, since it must be able to receive every form.",
+   "position": "separable",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "III.4, ¶972",
+   "quote": "Therefore it has been well said that the soul is a place of forms or ideas: except that this is not true",
+   "stance": "Aristotle accepts that the soul is the place of forms, but only the thinking soul, and it holds them potentially rather than actually.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "III.4, ¶972",
+   "quote": "The sense loses its power to perceive, if the sensible object has been too intense",
+   "stance": "Aristotle holds that intense objects impair the senses because they depend on the body, whereas intense objects of thought leave intellect more able, not less.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "III.4, ¶982",
+   "quote": "And, moreover, at this stage intellect is capable of thinking itself.",
+   "stance": "Once intellect has acquired knowledge it can actively exercise it and can then take itself as an object of thought.",
+   "position": "intellect",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "III.4, ¶987",
+   "quote": "For flesh is never found apart from matter, but, like “snub-nosed,” it is a particular form in a particular matter.",
+   "stance": "Aristotle holds that natural things are form embodied in matter, so sense and intellect grasp the thing and its essence differently.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "III.4, ¶987",
+   "quote": "the straight answers to the quality “snub-nosed,” being never found apart from extension.",
+   "stance": "Mathematical objects such as the straight are abstractions never found apart from extension, though intellect can grasp their essence distinctly.",
+   "position": "abstraction",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "III.4, ¶1000",
+   "quote": "potentially in the same sense as in a tablet which has nothing actually written upon it the writing exists",
+   "stance": "Aristotle likens mind to an unwritten tablet, potentially all objects of thought but actually none until it thinks.",
+   "position": "blank",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "III.4, ¶1000",
+   "quote": "For where the objects are immaterial that which thinks and that which is thought are identical.",
+   "stance": "In the case of immaterial objects, the knower and the known are one, so speculative knowledge is identical with its object.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "III.5, ¶1002",
+   "quote": "And it is this intellect which is separable and impassive and unmixed, being in its essential nature an activity.",
+   "stance": "Aristotle distinguishes an intellect that becomes all things from an active intellect that makes all things thinkable, as light makes colours actual, and holds the latter separable and unmixed.",
+   "position": "separable",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "III.5, ¶1002",
+   "quote": "only when separated that it is its true self, and this, its essential nature, alone is immortal and eternal.",
+   "stance": "Aristotle holds that only the active intellect, once separated, is immortal and eternal, while the passive intellect perishes.",
+   "position": "intellect",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "III.6, ¶1010",
+   "quote": "Falsehood, in fact, never arises except when notions are combined.",
+   "stance": "Truth and falsehood arise only where the mind combines notions into one, not in the thinking of indivisible wholes.",
+   "position": "correspondence",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "III.6, ¶1020",
+   "quote": "How, for instance, is evil apprehended, or black? In some fashion by its contrary.",
+   "stance": "Privations such as evil or black are known through their contraries, which the knowing faculty must potentially contain.",
+   "position": "contraries",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "III.6, ¶1022",
+   "quote": "thought is in every case true. But, as the perception by sight of the proper object of sight",
+   "stance": "Grasping what a thing is, without predicating anything of it, is always true, unlike affirmation, which may be true or false.",
+   "position": "proposition",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "III.7, ¶1060",
+   "quote": "For motion is, as we Saw, an activity of that which is imperfect; but activity in the absolute sense",
+   "stance": "Aristotle holds that sense passing into exercise is not ordinary motion or alteration but the activity of something already complete, unlike motion, which belongs to the incomplete.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "III.7, ¶1061",
+   "quote": "to feel pleasure or pain is precisely to function with the sensitive mean, acting upon good or evil as such.",
+   "stance": "Pleasure and pain are the sensitive faculty's activity toward good or bad, a kind of affirmation or denial that issues in pursuit or avoidance.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "III.7, ¶1061",
+   "quote": "nor is the appetitive faculty distinct from the faculty of avoidance, nor either from the sensitive faculty",
+   "stance": "Appetite, avoidance and sensation are one faculty in fact, differing only in definition.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "III.7, ¶1061",
+   "quote": "when it affirms or denies good or evil, it avoids or pursues (this is why the soul never thinks without an image).",
+   "stance": "Images serve the thinking soul as sensations serve perception, so that it never thinks without an image.",
+   "position": "image",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book III, ch. 7, para 1080",
+   "quote": "you calculate as though you had the objects before your eyes and deliberate about the future in the light of the present.",
+   "stance": "Aristotle holds that images in the soul stand in for present objects, so that thought can calculate and deliberate about what is to come.",
+   "position": "image",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book III, ch. 7, para 1080",
+   "quote": "what is unrelated to action, as truth and falsehood, is in the same class with the good and the evil.",
+   "stance": "Aristotle places the true and false in one class with the good and evil, differing in that truth is absolute while practical good is relative to someone.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book III, ch. 7, para 1085",
+   "quote": "when we think of mathematical objects, we conceive them, though not in fact separate",
+   "stance": "Aristotle holds that the mind thinks mathematical objects as if separate from matter, although they do not in fact exist apart from it.",
+   "position": "abstraction",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book III, ch. 7, para 1087",
+   "quote": "generally, mind in active operation is its objects",
+   "stance": "Aristotle holds that the mind in actual thinking is identical with what it thinks.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book III, ch. 8, para 1096",
+   "quote": "For they are all either objects of sensation or objects of thought; and knowledge and sensation are in a manner identical with their respective objects.",
+   "stance": "Aristotle sums up that the soul is in a way all existing things, since its powers of sense and knowledge are potentially their objects.",
+   "position": null,
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book III, ch. 8, para 1096",
+   "quote": "The things themselves they are not, for it is not the stone which is in the soul, but the form of the stone.",
+   "stance": "Aristotle holds that the soul receives the forms of things and not the material things themselves.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book III, ch. 8, para 1096",
+   "quote": "forms that the intelligible forms exist, both the abstractions of mathematics, as they are called, and all the qualities",
+   "stance": "Aristotle holds that intelligible forms exist in sensible forms, since nothing apparently exists independently of sensible magnitudes.",
+   "position": "in-things",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, ch. 8, para 1096",
+   "quote": "as without sensation a man would not learn or understand anything, so at the very time when he is actually thinking he must have an image",
+   "stance": "Aristotle holds that all learning depends on sensation and that actual thinking always requires a mental image.",
+   "position": "origin",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book III, ch. 8, para 1096",
+   "quote": "Imagination, however, is distinct from affirmation and negation, for it needs a combination of notions to constitute truth or falsehood.",
+   "stance": "Aristotle distinguishes imagining from affirming or denying, because truth and falsehood arise only when notions are combined.",
+   "position": "proposition",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book III, ch. 9, para 1115",
+   "quote": "we shall find that there are other parts separated by a greater distance than these",
+   "stance": "Aristotle criticizes the division of the soul into three parts, or into rational and irrational, as failing to capture its differing powers and as splitting appetency apart.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book III, ch. 9, para 1129",
+   "quote": "If, then, nature does nothing in vain and, except in mutilated and imperfect specimens, omits nothing that is indispensable",
+   "stance": "Aristotle argues from nature's purposiveness that sensation alone cannot cause locomotion, or all sentient animals would have organs for moving.",
+   "position": "order",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book III, ch. 9, para 1131",
+   "quote": "although a man possesses a knowledge of medicine, it does not follow that he practises",
+   "stance": "Aristotle holds that knowledge alone does not produce action; something else determines whether one acts on it.",
+   "position": "use",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book III, ch. 9, para 1131",
+   "quote": "The continent, though they feel desire, that is appetite, do not act as their desires prompt, but on the contrary obey reason.",
+   "stance": "Aristotle observes that the continent follow reason against appetite, while the incontinent act from desire against reason's command.",
+   "position": "self-mastery",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book III, ch. 10, para 1137",
+   "quote": "other animals there is no process of thinking or reasoning, but solely imagination.",
+   "stance": "Aristotle holds that other animals are moved by imagination without reasoning, whereas humans also have intellect.",
+   "position": "difference",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book III, ch. 10, para 1137",
+   "quote": "the practical intellect, which differs from the speculative intellect by the end at which it aims.",
+   "stance": "Aristotle distinguishes practical intellect, which calculates means to an end and can move us with desire, from speculative intellect, which does not move.",
+   "position": "practical",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book III, ch. 10, para 1137",
+   "quote": "Thus there is one single moving cause, the appetitive faculty.",
+   "stance": "Aristotle concludes that appetency is the single source of animal movement, since neither intellect nor imagination moves anything without it.",
+   "position": null,
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book III, ch. 10, para 1137",
+   "quote": "Hence it is invariably the object of appetency which causes motion, but this object may be either the good or the apparent good.",
+   "stance": "Aristotle holds that what moves us is the desired object, which is a real or merely apparent practical good.",
+   "position": "end",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book III, ch. 10, para 1145",
+   "quote": "For intelligence bids us resist because of the future, while appetite has regard only to the immediate present",
+   "stance": "Aristotle explains that desires conflict in beings who perceive time, when reason looking ahead opposes appetite for present pleasure.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book III, ch. 10, para 1146",
+   "quote": "The unmoved movent is the practical good, that which is moved and causes motion is the appetitive faculty",
+   "stance": "Aristotle analyzes animal motion into an unmoved mover, the practical good, a moved mover, desire, and the thing moved, the animal.",
+   "position": "final",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book III, ch. 10, [1161]",
+   "quote": "the animal is capable of moving itself just in so far as it is appetitive: and it cannot be appetitive without imagination.",
+   "stance": "Aristotle holds that animals move themselves through appetite, and that appetite depends on imagination, whether rational or sensory.",
+   "position": "image",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book III, ch. 11, [1162]",
+   "quote": "It is evident that they feel pleasure and pain: and, if they have these, then of necessity they must also feel desire.",
+   "stance": "Aristotle argues that even the lowest animals, having only touch, must have desire because they feel pleasure and pain, and so some vague imagination too.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book III, ch. 11, [1162]",
+   "quote": "The imagination of sense, then, as we have said, is found in the other animals also, but deliberative imagination in those alone which have reason.",
+   "stance": "Aristotle divides humans from other animals by deliberative imagination, which belongs only to beings with reason, while sensory imagination is shared.",
+   "position": "difference",
+   "weight": 2,
+   "part": 13,
+   "found": false
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book III, ch. 11, [1162]",
+   "quote": "the pursuit of the greater good necessarily implies some single standard of measurement.",
+   "stance": "Aristotle holds that deliberating between actions is reasoning that measures goods by one standard and so combines many images into one.",
+   "position": "practical",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book III, ch. 11, [1162]",
+   "quote": "sometimes it overpowers rational wish and moves to action; at other times the latter, rational wish, overpowers the former, appetency.",
+   "stance": "Aristotle holds that appetite and rational wish contend to move us, and that in incontinence one appetite prevails although the higher faculty is by nature authoritative.",
+   "position": "weakness",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book III, ch. 11, [1168]",
+   "quote": "Now it is the latter judgment which at once moves to action, not the universal,",
+   "stance": "Aristotle holds that in practical reasoning the particular judgment, rather than the universal rule, is what moves to action, or else both together with the universal unmoved.",
+   "position": "practical",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book III, ch. 12, [1169]",
+   "quote": "Every living thing, then, must have the nutritive soul and in fact has a soul from its birth till its death.",
+   "stance": "Aristotle holds that every living thing has a nutritive soul from birth to death, since growth and decline require nourishment.",
+   "position": "soul-life",
+   "weight": 2,
+   "part": 13,
+   "found": false
+  },
+  {
+   "idea": "cause",
+   "where": "Book III, ch. 12, [1170]",
+   "quote": "serves an end or else will be an accessory of things which subserve an end.",
+   "stance": "Aristotle holds that nature makes nothing in vain, so animals must have sensation for the sake of their survival and full development.",
+   "position": "final",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, ch. 12, [1180]",
+   "quote": "a being which has no sensation will be unable when it comes into contact with things to avoid some and seize others.",
+   "stance": "Aristotle argues that touch, with taste as a form of it, is indispensable to an animal's survival.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, ch. 12, [1191]",
+   "quote": "it would be better to say that the air is acted upon by the shape and colour, so long as it is one and unbroken.",
+   "stance": "Aristotle rejects a visual ray going out from the eye and holds that colour and shape act on the eye through a continuous medium.",
+   "position": "reception",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book III, ch. 13, [1192]",
+   "quote": "Thus, then, no one of the three elements referred to can constitute the body of the animal.",
+   "stance": "Aristotle argues that an animal's body cannot consist of any single element, earth included, because the organ of touch must be a mean able to receive all tangible qualities.",
+   "position": "four",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book III, ch. 13, [1213]",
+   "quote": "sense that the life of the animal is defined, touch having been proved to be indispensable to the existence of an animal.",
+   "stance": "Aristotle holds that touch defines animal life, so an excess of tangible qualities destroys the whole animal and not only the organ.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book III, ch. 13, [1216]",
+   "quote": "It has hearing in order that information may be conveyed to it, and",
+   "stance": "Aristotle holds that hearing and the tongue serve an animal's well-being by letting it receive information and convey it to its fellows.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Fragmenta (alternate recension), Book II, on smell, [1248]",
+   "quote": "ὅτι ἀνάγκη ἀναπνεύσαντα ὀσφρανθῆναι, ἐν δὲ τῷ ὑγρῷ ἀδύνατον τοῦτο ποιεῖν.",
+   "stance": "Aristotle holds that animals which breathe can smell only while inhaling, so they cannot smell in water, unlike other creatures whose organ of smell differs.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 14,
+   "found": false
+  },
+  {
+   "idea": "sense",
+   "where": "Fragmenta IV, Book II, 423b–424a, on touch, [1253]",
+   "quote": "ἀλλ᾽ ἅμα τῷ μεταξύ, ὥσπερ οἱ διὰ τῆς ἀσπίδος",
+   "stance": "Aristotle argues that touch too works through a medium, the flesh, which is affected together with us, like a blow received through a shield, rather than acting on us first.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": false
+  },
+  {
+   "idea": "sense",
+   "where": "Fragmenta IV, Book II, 423b–424a, on touch, [1259]",
+   "quote": "διὸ τοῦ ὁμοίως θερμοῦ ἢ ψυχροῦ ἢ σκληροῦ ἢ μαλακοῦ οὐκ αἰσθανόμεθα, ἀλλὰ",
+   "stance": "Aristotle holds that the sense is a kind of mean between opposite qualities, potentially what the object actually is, so it perceives only what exceeds its own state and can thereby discriminate.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 14,
+   "found": false
+  },
+  {
+   "idea": "sense",
+   "where": "Fragmenta IV, Book II, 424a, on sense in general, [1259]",
+   "quote": "μὲν αἴσθησίς ἐστι TO δεκτικὸν τῶν αἰσθητῶν ἄνευ τῆς",
+   "stance": "Aristotle defines sense as what receives the forms of perceptible things without their matter, as wax takes a signet's imprint without the iron or gold.",
+   "position": "reception",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Fragmenta IV, Book II, 424a, [1259]",
+   "quote": "μέγεθος μὲν γὰρ av τι εἴη τὸ αἰσθανόμενον",
+   "stance": "Aristotle holds that the sense organ and its power are the same thing but differ in being: the organ is extended, while the power is a ratio and capacity of it, not a magnitude.",
+   "position": "form-of-body",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Fragmenta IV, Book II, 424a, [1259]",
+   "quote": "ἂν yap ἢ ἡ κίνησις ἰσχυροτέρα τοῦ αἰσθητηρίου",
+   "stance": "Aristotle explains that excessive objects destroy the senses because too strong a motion breaks the organ's proportion, as hard striking spoils the tuning of strings.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Fragmenta IV, Book II, 424a–b, on plants, [1264]",
+   "quote": "αἴτιον δὲ τὸ μὴ ἔχειν μεσότητα, μηδὲ τοιαύ-",
+   "stance": "Aristotle holds that plants, though they have a part of soul and are warmed and cooled, do not perceive because they lack a mean able to receive forms without matter.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": false
+  }
+ ]
+}

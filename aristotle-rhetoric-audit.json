@@ -1,0 +1,295 @@
+{
+ "entries": [
+  {
+   "idea": "constitution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    7,
+    18,
+    22,
+    23
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    98,
+    100,
+    101,
+    102,
+    116,
+    129,
+    133
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    29
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    123,
+    124,
+    125,
+    126
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    197,
+    200,
+    219,
+    220,
+    222
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    61,
+    80,
+    84,
+    85,
+    89
+   ]
+  },
+  {
+   "idea": "logic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    15,
+    17,
+    169,
+    170
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    110,
+    111,
+    114,
+    115
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    7,
+    15,
+    187
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    11,
+    12,
+    97,
+    191
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    189
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "justice",
+   "weight": 3,
+   "stance": "Equity is justice that goes beyond the written law.",
+   "note": "Justice assigns each his due in conformity with law. Equity supplies what general rules omit. Wrongdoing requires a voluntary agent, and people do wrong when they expect to escape detection or penalty, or to gain more than they lose.",
+   "positions": [
+    "due",
+    "natural"
+   ],
+   "where": "I.9; I.12-14; II.23",
+   "evidence": [
+    54,
+    78,
+    81,
+    84,
+    171
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "Virtue is a power of providing and preserving good things.",
+   "note": "For the speaker who praises, virtue is a faculty of conferring benefits. Justice, courage and self-control are among its parts. The greatest virtues are those most useful to others. Deeds are signs of character, and speech shows character by revealing moral purpose.",
+   "positions": [],
+   "where": "I.9; III.16",
+   "evidence": [
+    53,
+    60,
+    239
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "weight": 2,
+   "stance": "Pleasure is a perceptible return to the soul's natural state.",
+   "note": "Aristotle assumes this definition for the orator's use. Pleasure lies in present sensation, memory or hope. Habit, honor and imitation all please. Even anger carries pleasure, because the angry person hopes for revenge and pictures it.",
+   "positions": [],
+   "where": "I.11; II.2",
+   "evidence": [
+    66,
+    67,
+    70,
+    73,
+    75,
+    103
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 2,
+   "stance": "The good is what is desirable for its own sake.",
+   "note": "Book I gives the adviser accepted tests of what is good and which good is greater. Ends outrank means. What more people desire, or the wise prefer, counts as greater. Later the useful is good for oneself, the noble good absolutely.",
+   "positions": [
+    "end"
+   ],
+   "where": "I.6-7; II.13",
+   "evidence": [
+    35,
+    38,
+    41,
+    43,
+    44,
+    142
+   ]
+  },
+  {
+   "idea": "judgment",
+   "weight": 2,
+   "stance": "Persuasive speech aims at a judgment, and feeling alters judgment.",
+   "note": "Whoever is to be persuaded is a judge, even a spectator. Things appear different to those who love or hate. Well-made laws should therefore leave judges little to decide, since verdicts are hasty and swayed by feeling.",
+   "positions": [
+    "practical"
+   ],
+   "where": "I.1; II.1; II.18",
+   "evidence": [
+    4,
+    97,
+    98,
+    152
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 2,
+   "stance": "Persuasion can be made an art, but art must hide.",
+   "note": "Some people persuade by habit or chance. Studying why they succeed yields a system. In Book III the speaker must conceal his art, because what seems natural persuades and evident artifice arouses suspicion. Voice, features and words should not all match.",
+   "positions": [
+    "techne"
+   ],
+   "where": "I.1; III.2; III.7",
+   "evidence": [
+    2,
+    10,
+    199,
+    211
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "Easy learning is naturally pleasant to everyone.",
+   "note": "Metaphors and smart sayings please because they teach quickly. Surprise makes the hearer more aware of having learned, as in riddles and wordplay. The speaker also needs knowledge: without the facts of his subject he has nothing to argue from.",
+   "positions": [],
+   "where": "II.22; III.10-11",
+   "evidence": [
+    168,
+    219,
+    220,
+    225
+   ]
+  },
+  {
+   "idea": "will",
+   "weight": 1,
+   "stance": "Guilt lies in the purpose, not in the bare act.",
+   "note": "Voluntary acts are done knowingly and without compulsion. Premeditated acts are a narrower class. Terms such as theft and outrage imply a purpose, so an admitted act may still be disputed. We deliberate only about what lies in our power.",
+   "positions": [
+    "choice"
+   ],
+   "where": "I.4; I.10; I.13",
+   "evidence": [
+    21,
+    62,
+    82,
+    83
+   ]
+  }
+ ]
+}

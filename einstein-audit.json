@@ -1,0 +1,253 @@
+{
+ "entries": [
+  {
+   "idea": "astronomy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    44,
+    63,
+    64,
+    68,
+    73
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    21,
+    24,
+    26,
+    31,
+    44
+   ]
+  },
+  {
+   "idea": "infinity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    67,
+    68,
+    73
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    3,
+    5,
+    36
+   ]
+  },
+  {
+   "idea": "matter",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28
+   ]
+  },
+  {
+   "idea": "mechanics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    22,
+    25,
+    38,
+    57
+   ]
+  },
+  {
+   "idea": "physics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "idea": "relation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    19,
+    20,
+    41
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    45,
+    62
+   ]
+  },
+  {
+   "idea": "space",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    54,
+    56,
+    72
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    19,
+    22,
+    35
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "experience",
+   "weight": 3,
+   "stance": "Only experience can decide whether the relativity principle is correct.",
+   "note": "The relativity principle cannot be derived from the concepts of motion and reference-body. Experience must judge it. Belief in the physical truth of geometry also rests on incomplete experience. The only actual space-time evidence is the encounter of material points.",
+   "positions": [
+    "experiment"
+   ],
+   "where": "§1; §16; §18; §27",
+   "evidence": [
+    6,
+    30,
+    37,
+    55
+   ]
+  },
+  {
+   "idea": "definition",
+   "weight": 3,
+   "stance": "A physical concept needs a way to test its application.",
+   "note": "Simultaneity means nothing to the physicist until a method can decide whether it holds in an actual case. Equal light travel times are stipulated to define it. Distance, likewise, is defined by what measuring-rods show, as on the marble slab.",
+   "positions": [],
+   "where": "§8; §§23-24",
+   "evidence": [
+    15,
+    16,
+    17,
+    49,
+    51
+   ]
+  },
+  {
+   "idea": "principle",
+   "weight": 3,
+   "stance": "A general principle limits which laws of nature are admissible.",
+   "note": "Special relativity requires general laws to keep their form under Lorentz transformations. General relativity extends the demand to all Gaussian co-ordinate systems. The strength of the principle lies in this restriction. Einstein also refuses to accept privileged reference-bodies without a reason.",
+   "positions": [
+    "sufficient-reason"
+   ],
+   "where": "§14; §18; §21; §28",
+   "evidence": [
+    25,
+    38,
+    42,
+    57,
+    59
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "Truth means agreement with real objects, not logical consistency alone.",
+   "note": "The word \"true\" ordinarily designates correspondence with a real object, so it does not fit pure geometry. A physical theory is justified by correlating many single observations. Yet several different theories may fit the same data, and deciding between them can be hard.",
+   "positions": [
+    "correspondence"
+   ],
+   "where": "§1; Appendix III",
+   "evidence": [
+    1,
+    77,
+    78
+   ]
+  },
+  {
+   "idea": "induction",
+   "weight": 2,
+   "stance": "Exact science does not grow by collecting observations alone.",
+   "note": "Appendix III rejects the picture of science as an inductive catalogue. That picture neglects intuition and deductive thought. A developed theory is built from a few fundamental assumptions, and it is justified when it correlates a large number of single observations.",
+   "positions": [
+    "intuition"
+   ],
+   "where": "Appendix III",
+   "evidence": [
+    76,
+    77
+   ]
+  },
+  {
+   "idea": "world",
+   "weight": 2,
+   "stance": "The physical world is a four-dimensional continuum of events.",
+   "note": "Following Minkowski, each event is fixed by three space co-ordinates and one time co-ordinate. Time loses its independence from space. Appendix II says physics then turns from a \"happening\" in three-dimensional space into an \"existence\" in the four-dimensional world.",
+   "positions": [],
+   "where": "§17; §26; Appendix II",
+   "evidence": [
+    34,
+    35,
+    53,
+    74,
+    75
+   ]
+  },
+  {
+   "idea": "cause",
+   "weight": 2,
+   "stance": "Different behaviour demands a real, discoverable cause.",
+   "note": "Two pans stand on a stove and behave differently. An observer stays dissatisfied until he finds what explains it. Classical mechanics offers no such cause for its privileged reference-bodies. Gravitational attraction, too, is explained through an intervening field, not direct action at a distance.",
+   "positions": [],
+   "where": "§19; §21",
+   "evidence": [
+    39,
+    42,
+    43
+   ]
+  }
+ ]
+}
