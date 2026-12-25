@@ -1,7 +1,7 @@
-/* Every color, face and step the site uses. Light first, then the dark values, once for
-   readers whose system asks for dark and once for an explicit choice. */
+/* Every color, face and step the site uses. The palette is one midnight blue for every
+   reader, whatever their system asks for. */
 :root {
-  color-scheme: light;
+  color-scheme: dark;
 
   --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px;
   --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
@@ -22,57 +22,20 @@
   --container: 1520px; --gutter: 32px; --bar: 3.75rem;
   --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-tray: 400; --z-tooltip: 600;
 
-  --color-paper: oklch(95% 0.020 300); --color-paper-2: oklch(91.5% 0.032 300); --color-paper-3: oklch(87% 0.050 298);
-  --color-sheet: oklch(99.3% 0.004 300); --color-sheet-2: oklch(96.5% 0.014 300);
-  --color-ink: oklch(20% 0.045 295); --color-ink-2: oklch(31% 0.045 295); --color-muted: oklch(46% 0.055 297);
-  --color-rule: oklch(89% 0.026 300); --color-rule-2: oklch(76% 0.070 296);
-  --color-accent: oklch(50% 0.250 290); --color-accent-2: oklch(43% 0.220 290); --color-accent-ink: oklch(98.5% 0.008 300);
-  --color-focus: oklch(50% 0.250 290);
-  --color-soft: oklch(88% 0.075 295); --color-soft-2: oklch(80% 0.115 294);
-  --color-against: oklch(59% 0.200 32);
-  --color-mark: oklch(27% 0.070 293); --color-mark-2: oklch(61% 0.110 293); --color-tie: oklch(66% 0.070 295);
-  --color-band: oklch(46% 0.235 290); --color-band-ink: oklch(97.5% 0.012 300); --color-band-2: oklch(39% 0.205 290);
-  --color-tab: oklch(99.3% 0.004 300); --color-tab-ink: oklch(40% 0.215 290);
-  --shadow-pop: 0 18px 44px -14px oklch(30% 0.12 292 / 0.34), 0 2px 6px oklch(30% 0.08 292 / 0.10);
-  --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8.6l3.3 3.3L13 4.6'/%3E%3C/svg%3E");
-  --shadow-thumb: 0 1px 3px oklch(30% 0.10 292 / 0.24);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --color-paper: oklch(14.5% 0.026 290); --color-paper-2: oklch(25% 0.048 290); --color-paper-3: oklch(33% 0.068 291);
-    --color-sheet: oklch(18.5% 0.032 290); --color-sheet-2: oklch(23% 0.042 290);
-    --color-ink: oklch(94% 0.022 300); --color-ink-2: oklch(85% 0.040 300); --color-muted: oklch(73% 0.055 299);
-    --color-rule: oklch(29% 0.045 290); --color-rule-2: oklch(47% 0.085 292);
-    --color-accent: oklch(74% 0.160 296); --color-accent-2: oklch(81% 0.120 297); --color-accent-ink: oklch(17% 0.050 290);
-    --color-focus: oklch(78% 0.150 296);
-    --color-soft: oklch(35% 0.105 292); --color-soft-2: oklch(45% 0.140 292);
-    --color-against: oklch(75% 0.150 42);
-    --color-mark: oklch(90% 0.035 300); --color-mark-2: oklch(63% 0.105 294); --color-tie: oklch(48% 0.080 293);
-    --color-band: oklch(20% 0.045 290); --color-band-ink: oklch(94% 0.022 300); --color-band-2: oklch(27% 0.060 290);
-    --color-tab: oklch(55% 0.235 290); --color-tab-ink: oklch(98.5% 0.008 300);
-    --shadow-pop: 0 20px 48px -12px oklch(6% 0.03 290 / 0.8), 0 0 0 1px oklch(40% 0.07 292 / 0.6);
-    --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231a0b33' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8.6l3.3 3.3L13 4.6'/%3E%3C/svg%3E");
-  --shadow-thumb: 0 1px 3px oklch(6% 0.03 290 / 0.5);
-  }
-}
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --color-paper: oklch(14.5% 0.026 290); --color-paper-2: oklch(25% 0.048 290); --color-paper-3: oklch(33% 0.068 291);
-  --color-sheet: oklch(18.5% 0.032 290); --color-sheet-2: oklch(23% 0.042 290);
-  --color-ink: oklch(94% 0.022 300); --color-ink-2: oklch(85% 0.040 300); --color-muted: oklch(73% 0.055 299);
-  --color-rule: oklch(29% 0.045 290); --color-rule-2: oklch(47% 0.085 292);
-  --color-accent: oklch(74% 0.160 296); --color-accent-2: oklch(81% 0.120 297); --color-accent-ink: oklch(17% 0.050 290);
-  --color-focus: oklch(78% 0.150 296);
-  --color-soft: oklch(35% 0.105 292); --color-soft-2: oklch(45% 0.140 292);
-  --color-against: oklch(75% 0.150 42);
-  --color-mark: oklch(90% 0.035 300); --color-mark-2: oklch(63% 0.105 294); --color-tie: oklch(48% 0.080 293);
-  --color-band: oklch(20% 0.045 290); --color-band-ink: oklch(94% 0.022 300); --color-band-2: oklch(27% 0.060 290);
-  --color-tab: oklch(55% 0.235 290); --color-tab-ink: oklch(98.5% 0.008 300);
-  --shadow-pop: 0 20px 48px -12px oklch(6% 0.03 290 / 0.8), 0 0 0 1px oklch(40% 0.07 292 / 0.6);
-  --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231a0b33' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8.6l3.3 3.3L13 4.6'/%3E%3C/svg%3E");
-  --shadow-thumb: 0 1px 3px oklch(6% 0.03 290 / 0.5);
+  --color-paper: oklch(14% 0.048 264); --color-paper-2: oklch(25% 0.060 264); --color-paper-3: oklch(32% 0.070 263);
+  --color-sheet: oklch(18.5% 0.052 264); --color-sheet-2: oklch(22% 0.055 264);
+  --color-ink: oklch(95% 0.016 250); --color-ink-2: oklch(88% 0.050 245); --color-muted: oklch(74% 0.040 256);
+  --color-rule: oklch(29% 0.058 264); --color-rule-2: oklch(52% 0.075 262);
+  --color-accent: oklch(80% 0.110 230); --color-accent-2: oklch(86% 0.090 228); --color-accent-ink: oklch(16% 0.050 264);
+  --color-focus: oklch(84% 0.120 228);
+  --color-soft: oklch(36% 0.090 246); --color-soft-2: oklch(48% 0.100 240);
+  --color-against: oklch(76% 0.150 50);
+  --color-mark: oklch(93% 0.020 250); --color-mark-2: oklch(62% 0.090 245); --color-tie: oklch(45% 0.070 255);
+  --color-band: oklch(19% 0.055 264); --color-band-2: oklch(26% 0.065 264); --color-band-ink: oklch(95% 0.016 250);
+  --color-tab: oklch(80% 0.110 230); --color-tab-ink: oklch(16% 0.050 264);
+  --shadow-pop: 0 20px 48px -12px oklch(6% 0.040 264 / 0.8), 0 0 0 1px oklch(40% 0.060 262 / 0.6);
+  --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23050f24' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8.6l3.3 3.3L13 4.6'/%3E%3C/svg%3E");
+  --shadow-thumb: 0 1px 3px oklch(6% 0.040 264 / 0.5);
 }
 @media (max-width: 60rem) { :root { --gutter: 20px; --bar: 3.25rem; } }
 @media (max-width: 40rem) { :root { --gutter: 16px; } }
