@@ -176,7 +176,7 @@ function page(root, id) {
   };
   view.append(h('section.stack',
     h('h2', `What it says, under ${spell(entries.length)} ${entries.length === 1 ? 'idea' : 'ideas'}`),
-    h('p.muted', `The ideas most central to the book come first. Each entry states a position and names passages where you can start reading. ${CHECKED.has(w.id) ? `Claude compared the positions with ${READ_FROM[w.id] ?? `a free English text${w.gutenberg?.note ? ', which holds only part of the work or differs from it' : ''}`}. The passage numbers have not been checked.` : 'Neither has been checked against the text.'}`),
+    h('p.muted', `The ideas most central to the book come first. Each entry states a position and names passages where you can start reading. ${CHECKED.has(w.id) ? `Claude compared the positions with ${READ_FROM[w.id] ?? `a free English text${w.gutenberg?.note ? ', which holds only part of the work or differs from it' : ''}`}. The quotations under each entry come from that reading. References marked as not checked come from memory.` : 'Neither has been checked against the text.'}`),
     h('div', entries.map((t) => entryCard(t, { headedBy: 'idea', answeredBy: answeredBy(t) })))));
 
   return Object.assign(() => {}, { onPick: drawActions });

@@ -38,6 +38,35 @@ function readIt(w) {
   return [' On Project Gutenberg: ', all.map((e, i) => [i ? ', ' : '', outLink(e)])];
 }
 
+/** Quotations noted in the reading, one file per book, fetched when a reader opens them. */
+const quoted = new Map();
+const passagesOf = (id) => {
+  if (!quoted.has(id)) {
+    quoted.set(id, fetch(`data/passages/${id}.json`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+    quoted.get(id).catch(() => quoted.delete(id));  // so that opening it again retries
+  }
+  return quoted.get(id);
+};
+const passage = ([where, quote, edition, place]) => h('li', h('q', quote), ' ', where ? h('span.where', where) : null,
+  edition ? [where ? '. ' : ' ', outLink({ url: `https://www.gutenberg.org/cache/epub/${edition}/pg${edition}-images.html${place}` }, 'Read it in place')] : null);
+
+/** Where an entry's idea is found in the book: the passages noted in the reading, then the references given from memory. */
+export function places(t, extra = null) {
+  const w = db.work.get(t.work);
+  let list = null;
+  if (t.found) {
+    const ul = h('ul');
+    list = h('details.found', { ontoggle: (e) => {
+      if (!e.target.open || ul.childElementCount) return;
+      ul.replaceChildren(h('li', 'Loading the passages.'));
+      passagesOf(w.id).then((p) => ul.replaceChildren(...p[t.idea].map(passage)),
+        () => ul.replaceChildren(h('li', 'The passages did not load. Close this and open it again to retry.')));
+    } }, h('summary', h('span', t.found.length ? `Found in the text: ${t.found.join('; ')}` : 'Found in the text')), ul);
+  }
+  const cited = t.loci ? `${t.found ? 'Also cited, not checked: ' : 'Cited from memory: '}${t.loci}.` : null;
+  return [list, cited || extra ? h('p.loci', cited, extra) : null];
+}
+
 export const weightDots = (n) => h('span.weight', { title: ['', 'A passage people cite', 'A substantial treatment', 'An organizing theme of the book'][n], role: 'img', 'aria-label': `Weight ${n} of 3` },
   [1, 2, 3].map((i) => h('i' + (i <= n ? '.on' : ''))));
 
@@ -66,7 +95,7 @@ export function entryCard(t, { headedBy = 'work', answeredBy = [] } = {}) {
       h('p.note', t.note),
       t.strands.length ? h('div.tags', t.strands.map((st) => h('span.tag', idea.strand.get(st)?.label ?? st))) : null,
       t.terms.length ? h('div.specimens', t.terms.map((x) => specimen(x))) : null,
-      t.loci ? h('p.loci', t.loci, headedBy === 'work' ? readIt(w) : null) : null,
+      places(t, headedBy === 'work' ? readIt(w) : null),
       headedBy === 'work' ? h('div.entry-actions',
         h('button.btn.quiet.tiny', { type: 'button', 'aria-pressed': String(picked), onclick: () => togglePick(w.id) },
           picked ? 'In the comparison' : 'Add to comparison')) : null),

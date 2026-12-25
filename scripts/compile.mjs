@@ -1,6 +1,6 @@
 // Builds site/data/*.json from the source files in data/.
 // Usage: node scripts/compile.mjs
-import { writeFileSync, readFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
+import { writeFileSync, readFileSync, readdirSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, DATA, LANGS, readIdeas, readWorks, readGutenberg, readLexicon, readBatches, checkBatch } from './lib.mjs';
 
@@ -49,7 +49,17 @@ for (const b of batches) {
   }
 }
 
-// 2. Collect entries.
+// 2. Collect entries. data/passages holds, for each book read, the places noted under an idea:
+// [where, quotation, Gutenberg number, link to the place on that page].
+const passages = {};
+rmSync(join(OUT, 'passages'), { recursive: true, force: true });  // rebuilt whole, so a removed book leaves nothing behind
+mkdirSync(join(OUT, 'passages'));
+for (const f of readdirSync(join(DATA, 'passages'))) {
+  const id = f.replace(/\.json$/, ''), p = JSON.parse(readFileSync(join(DATA, 'passages', f), 'utf8'));
+  if (!workById.has(id)) { warnings.push(`passages/${f}: no such work`); continue; }
+  passages[id] = p;
+  writeFileSync(join(OUT, 'passages', f), JSON.stringify(p));
+}
 const treatments = [];
 const seen = new Set();
 for (const b of batches) {
@@ -68,6 +78,7 @@ for (const b of batches) {
         strands: (t.strands ?? []).filter((s) => idea.strands.some((x) => x.id === s)),
         terms: (t.terms ?? []).filter((x) => termById.has(x)),
         loci: t.loci ?? '',
+        ...(passages[w.id]?.[t.idea] ? { found: [...new Set(passages[w.id][t.idea].map((p) => p[0]).filter(Boolean))] } : {}),
         links: (t.links ?? []).filter((l) => workById.has(l.to) && l.to !== w.id && workById.get(l.to).year <= w.year)
           .map((l) => ({ to: l.to, type: l.type, note: l.note ?? '' })),
       });

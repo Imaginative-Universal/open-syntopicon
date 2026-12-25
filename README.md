@@ -13,6 +13,7 @@ data/                 the index, as plain text you can edit
   lexicon.txt         one line per term: id | term in its own script | transliteration | lang | ideas | gloss
   canons.json         the reading lists
   treatments/*.json   the entries: what a book says on an idea (see data/BRIEF.md for the format)
+  passages/*.json     quotations noted in reading each book: [where, quotation, Gutenberg number, place on the page]
   gutenberg.txt       which Project Gutenberg ebook holds each book, and what is missing from it
   gitenberg.txt       where read_books.py gets each Gutenberg text
   arcs/*.json         optional short accounts of how each idea developed: [{ idea, turns: [{ text, works: [ids] }] }]
@@ -72,8 +73,9 @@ four entries, and anything in an entry that does not match the sources.
 
 The entries were drafted by an AI model from general knowledge of the books. A model then read the 159
 books that have a usable free text, corrected the entries those texts did not bear out and added others
-from them. The other 25 books are unchecked, no person has checked any of it, passage numbers have not
-been checked against editions, and membership of the reading lists is approximate. The About page
+from them. The quotations in `data/passages` come from that reading and were matched to the text by a
+script. The other 25 books are unchecked, no person has checked any of it, the references in `loci` are
+from memory, and membership of the reading lists is approximate. The About page
 of the site says the same thing at more length.
 
 ## License

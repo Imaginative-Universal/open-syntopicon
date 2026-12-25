@@ -3,7 +3,7 @@
 
 import { h, fold, yearOf, plural, spell, Spell, spelled, listing, LINK_VERB } from '../util.js';
 import { db, state, activeWorks, isActive, only1952, setIndex, togglePick, setPick, setWorkActive, workLabel, authorShort, byline } from '../store.js';
-import { specimen } from '../parts.js';
+import { specimen, places } from '../parts.js';
 
 const ui = { open: null };
 
@@ -178,7 +178,7 @@ function row(r, live) {
     r.entries.map((e) => e
       ? h('div.cell', h('p', e.note),
         e.terms.length ? h('div.specimens', e.terms.map((t) => specimen(t))) : null,
-        e.loci ? h('p.loci', e.loci) : null)
+        places(e))
       : h('div.cell')),
     direct.length ? h('div.cmp-links', direct) : null);
 
