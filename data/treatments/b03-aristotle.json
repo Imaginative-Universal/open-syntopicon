@@ -254,6 +254,66 @@
           ],
           "loci": "Post. An. I.11, 77a5-9; I.24, 85b23-86a30; I.31, 87b28-39",
           "links": []
+        },
+        {
+          "idea": "change",
+          "weight": 2,
+          "stance": "A substance stays one while taking on contrary qualities.",
+          "note": "The most distinctive mark of substance is that it admits contraries while remaining numerically one. Chapter 14 lists six kinds of movement: generation, destruction, increase, diminution, alteration and change of place. Alteration cannot be reduced to any of the others.",
+          "strands": [
+            "contraries"
+          ],
+          "terms": [],
+          "loci": "Cat. 5; Cat. 10; Cat. 14",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "A statement is true or false because of the facts.",
+          "note": "A statement does not change in itself when it passes from true to false. The facts change. Chapter 12 gives the case of a man's existence: the proposition's truth depends on his being, and the true proposition does not cause it.",
+          "strands": [
+            "correspondence"
+          ],
+          "terms": [],
+          "loci": "Cat. 5; Cat. 10; Cat. 12",
+          "links": []
+        },
+        {
+          "idea": "habit",
+          "weight": 2,
+          "stance": "A habit is a lasting condition, hard to displace.",
+          "note": "Habit and disposition are both kinds of quality, but a disposition changes easily. Knowledge and virtues such as justice are habits. Chapter 10 adds that a bad man who begins to improve moves more easily toward virtue with each advance.",
+          "strands": [
+            "virtue"
+          ],
+          "terms": [],
+          "loci": "Cat. 8; Cat. 10",
+          "links": []
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Things sharing a name may not share a definition.",
+          "note": "The Categories opens with equivocal naming, where the name is common but the definition differs for each thing. Univocal naming is distinguished from it. Later chapters sort what simple expressions signify, coin names for missing correlatives, and separate the senses of having.",
+          "strands": [
+            "signs"
+          ],
+          "terms": [],
+          "loci": "Cat. 1; Cat. 4; Cat. 7; Cat. 15",
+          "links": []
+        },
+        {
+          "idea": "judgment",
+          "weight": 1,
+          "stance": "Only combined terms affirm or deny anything.",
+          "note": "Chapter 4 says that simple terms assert nothing by themselves. Positive and negative statements arise when terms are combined, and every assertion is either true or false. Chapter 10 repeats that without combination of words truth and falsity have no place.",
+          "strands": [
+            "proposition"
+          ],
+          "terms": [],
+          "loci": "Cat. 4; Cat. 10",
+          "links": []
         }
       ]
     },
@@ -859,8 +919,8 @@
         {
           "idea": "emotion",
           "weight": 3,
-          "stance": "Tragedy accomplishes through pity and fear their catharsis.",
-          "note": "Pity is for one who suffers undeservedly, fear for one like ourselves. The plot itself should stir them, without spectacle, best when kin harm kin in ignorance. Catharsis is named once in the definition and nowhere explained in the text we have.",
+          "stance": "Tragedy through pity and fear effects their catharsis.",
+          "note": "Pity answers undeserved misfortune, and fear the misfortune of someone like ourselves. The most tragic deeds arise between kin or friends. Chapter 14 ranks best the deed stopped by recognition, as when Merope is about to kill her son and spares him.",
           "strands": [
             "catharsis"
           ],
@@ -1010,6 +1070,78 @@
             "tyche"
           ],
           "loci": "9, 1452a1-11",
+          "links": []
+        },
+        {
+          "idea": "necessity",
+          "weight": 3,
+          "stance": "Plot and character must follow by necessity or probability.",
+          "note": "A person of a given character should speak or act as is necessary or probable. Events should follow one another by the same rule. The gods may report what lies outside the drama, but they should not resolve the plot.",
+          "strands": [
+            "plot"
+          ],
+          "terms": [],
+          "loci": "9; 15",
+          "links": []
+        },
+        {
+          "idea": "one-many",
+          "weight": 2,
+          "stance": "A plot is one through one action, not one hero.",
+          "note": "The parts of a plot must be so joined that moving or removing any one disturbs the whole. Epic also needs a single complete action, like one living organism. A tragedy should not take on an epic's many plots.",
+          "strands": [
+            "whole"
+          ],
+          "terms": [],
+          "loci": "8; 18; 23",
+          "links": []
+        },
+        {
+          "idea": "pleasure",
+          "weight": 2,
+          "stance": "Each art should give the pleasure proper to it.",
+          "note": "Tragedy should not offer every kind of pleasure, only that which comes from pity and fear through imitation. Aristotle ranks tragedy above epic because it reaches its end more perfectly. Its concentrated effect pleases more than one spread over a long time.",
+          "strands": [
+            "proper"
+          ],
+          "terms": [],
+          "loci": "14; 26",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Poetry has its own standard of correctness.",
+          "note": "Poets may show things as they are, as they are said to be, or as they ought to be. An impossibility is excusable if it serves the art's end. A probable impossibility is better than an improbable possibility.",
+          "strands": [
+            "poetic"
+          ],
+          "terms": [],
+          "loci": "24-25",
+          "links": []
+        },
+        {
+          "idea": "rhetoric",
+          "weight": 1,
+          "stance": "Thought in drama belongs to the art of rhetoric.",
+          "note": "Chapter 19 places under Thought every effect that speech must produce. These include proof, refutation, the rousing of feelings, and making things seem greater or smaller. Aristotle assigns the study of such effects in dramatic speeches to rhetoric.",
+          "strands": [
+            "art"
+          ],
+          "terms": [],
+          "loci": "19",
+          "links": []
+        },
+        {
+          "idea": "gender",
+          "weight": 1,
+          "stance": "A woman may be good, though inferior.",
+          "note": "In discussing character, Aristotle says even a woman or a slave may be good, each relative to their class. He calls the woman inferior and the slave quite worthless. He judges manly valour inappropriate in a female character.",
+          "strands": [
+            "hierarchy"
+          ],
+          "terms": [],
+          "loci": "15",
           "links": []
         }
       ]
@@ -2867,6 +2999,31 @@
       "idea": "history",
       "id": "particular",
       "label": "History records particulars, not universals"
+    },
+    {
+      "idea": "change",
+      "id": "contraries",
+      "label": "A thing passes between contraries"
+    },
+    {
+      "idea": "necessity",
+      "id": "plot",
+      "label": "Necessity and probability in a plot"
+    },
+    {
+      "idea": "one-many",
+      "id": "whole",
+      "label": "One whole made of joined parts"
+    },
+    {
+      "idea": "pleasure",
+      "id": "proper",
+      "label": "Each activity has its own pleasure"
+    },
+    {
+      "idea": "truth",
+      "id": "poetic",
+      "label": "Truth proper to poetry"
     }
   ]
 }

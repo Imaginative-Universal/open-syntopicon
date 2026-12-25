@@ -3,6 +3,7 @@
 import { h } from '../util.js';
 import { db } from '../store.js';
 import { outLink } from '../parts.js';
+import { CHECKED, VERDICTS, ADDED } from '../checked.js';
 
 // Free copies of books Project Gutenberg lacks in English, found December 2026.
 // Each row: work id, [url, what the copy is], ..., then an optional remark.
@@ -33,8 +34,6 @@ const OTHER = [
   ['copernicus', [ia('nicolaicopernici00cope_1'), 'Latin, 1543']],
   ['sor-juana', [ia('famayobrasposthu00juan'), 'Spanish, 1700']],
 ];
-// Books read in full and compared with their entries.
-const CHECKED = ['daodejing', 'medea', 'clouds', 'plato-apology', 'gita', 'romans', 'machiavelli', 'hamlet', 'descartes-discourse', 'rousseau-inequality', 'kant-groundwork', 'douglass', 'manifesto'];
 const copies = (rows) => h('ul', rows.map(([id, ...rest]) => {
   const w = db.work.get(id), links = rest.filter(Array.isArray), remark = rest.find((r) => typeof r === 'string');
   return h('li', h('a', { href: `#work-${id}` }, w.title), ', ', links.map(([url, label], i) => [i ? ', ' : '', outLink({ url, label })]), remark ? ` (${remark})` : '', '.');
@@ -65,22 +64,23 @@ export function mount(root) {
         h('li', h('strong', 'The list of ideas can grow. '), `Adler came to regret leaving Equality out of the 102. It is added here with ${added.length - 1} others needed for the added books: ${added.filter((i) => i.id !== 'equality').map((i) => i.name).join(', ')}.`)))),
 
       h('section', h('h2', 'How it was made, and how far to trust it'), h('div',
-      h('p', 'The entries were drafted by Claude, an AI model, from its general knowledge of these books. Apart from the trial described below, they have not been compared with the books, and no human reader has checked them. A script checked the format of each entry: that it names a real book, idea, position and term, and that a reply points to an earlier book. The short account at the top of each idea’s page, “How the argument developed”, was drafted the same way and separately from the entries, so it sometimes names a book that has no entry under that idea.'),
+      h('p', 'The entries were drafted by Claude, an AI model, from its general knowledge of these books. Except where noted below, they have not been compared with the books, and no human reader has checked them. A script checked the format of each entry: that it names a real book, idea, position and term, and that a reply points to an earlier book. The short account at the top of each idea’s page, “How the argument developed”, was drafted the same way and separately from the entries, so it sometimes names a book that has no entry under that idea.'),
       h('ul',
         h('li', 'A position stated in one line is an interpretation. Many are contested, and a different reader would file some books differently.'),
         h('li', 'A recorded reply does not always mean the later author read the earlier book. Some replies mark a position that reached the later author through intermediaries, and the note on the reply says so where that is known.'),
         h('li', 'The passages named in an entry are the places usually cited for the point. Treat them as where to start reading, not as verified references. Where Project Gutenberg has an English text of a book, its page here links to it, and each passage does too. The link opens the book, not the passage.'),
-        h('li', 'Coverage is selective: each book has entries for the ideas most central to it, usually ten to twenty, not for every idea it touches. A missing entry does not mean the book says nothing on the idea.'),
+        h('li', 'Coverage is selective: each book has entries for the ideas most central to it, usually ten to twenty-five, not for every idea it touches. A missing entry does not mean the book says nothing on the idea.'),
         h('li', 'Reading lists change. St. John’s and Columbia revise theirs regularly, and some lists name authors rather than works, so membership here is approximate. Where a list prints a different work by the same author, the book’s page says so.'),
         h('li', 'Dates for ancient works are conventional, and the time axis gives crowded centuries extra room, so distances on it are not to scale.')),
       h('p', 'The quickest way to judge the index is to open the page of a book you know well and see whether you agree with the positions it gives.'))),
 
       h('section', h('h2', 'What has been checked against the texts'), h('div',
-      h('p', 'In December 2026 Claude read 13 books, in free English texts, and compared their entries with what they say. The texts were complete except Rousseau’s, which lacks his preface and notes.'),
-      h('ul', CHECKED.map((id) => { const w = db.work.get(id); return h('li', h('a', { href: `#work-${id}` }, w.title), `, ${w.author}`); })),
-      h('p', 'Of the 153 entries those books had, 142 were judged supported, ten partly right and none wrong. One could not be settled. The ten have been corrected. The reading also turned up ideas these books treat that had no entry, and 96 were added from the passages noted. Those additions have not had a second check. No person has checked any of this.'),
-      h('p', 'Most of these comparisons were made against notes taken during the reading, so a small error in an entry could have been missed. One sentence on animals in the Rousseau entries rests on the missing preface and is from memory. Most of the section and line numbers, and the links between books, still come from memory.'),
-      h('p', `The entries for the other ${n(indexed - CHECKED.length)} books were written from memory and have not been checked. Where no free text of a book can be found, its entries will stay that way.`))),
+      h('p', `Adler had a staff of readers. Here Claude is reading the books, in free English texts, noting each passage that takes a position on an idea and comparing the entries with those notes. ${n(CHECKED.size)} books have been read so far:`),
+      h('p', db.works.filter((w) => CHECKED.has(w.id)).flatMap((w, i) => [i ? ', ' : '', h('a', { href: `#work-${w.id}` }, w.title)]), '.'),
+      h('p', `${n(Object.values(VERDICTS).reduce((a, b) => a + b))} entries written from memory were judged: ${n(VERDICTS.supported)} supported, ${n(VERDICTS.partly)} partly right, ${VERDICTS.wrong ? n(VERDICTS.wrong) : 'none'} wrong, and ${n(VERDICTS.unsettled)} that the notes could not settle, often because the free text holds only part of the work. Entries found partly right or wrong have been corrected.`),
+      h('p', `The reading also turned up ideas these books treat that had no entry, and ${n(ADDED)} were added from the passages noted. Seventeen of those additions were checked by a second reading, which supported them all. No person has checked any of this.`),
+      h('p', 'The comparison was made against notes, so a small error could have been missed. Most section and line numbers, and the links between books, still come from memory. The Rousseau text lacks his preface and notes, and one sentence on animals in his entries rests on that preface.'),
+      h('p', `The entries for the other ${n(indexed - CHECKED.size)} books were written from memory and have not been checked. Where no free text of a book can be found, its entries will stay that way.`))),
 
       h('section', h('h2', 'Free copies of the older books'), h('div',
       h('p', `Project Gutenberg has an English text of ${n(db.works.filter((w) => w.gutenberg).length)} of the books here. These are free copies of others, found in December 2026. They are listed so that you can read them; the entries were not written from them. Some are scans with errors in the machine-read text.`),

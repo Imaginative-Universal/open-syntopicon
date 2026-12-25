@@ -434,6 +434,104 @@
               "note": "Beasts are not thoughtless machines. They draw the same experimental inferences humans do."
             }
           ]
+        },
+        {
+          "idea": "philosophy",
+          "weight": 3,
+          "stance": "Philosophy is common life's reflection, made methodical and corrected.",
+          "note": "Hume contrasts an easy philosophy that moves people to virtue with an abstract one that seeks the principles of human nature. Nature counsels the philosopher to remain a man. Moderate doubt prepares the mind, and inquiry should stay within common life.",
+          "strands": [
+            "critique",
+            "way-of-life"
+          ],
+          "terms": [],
+          "loci": "§I; §V.1; §VIII.2; §XII",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 2,
+          "stance": "Inference about facts rests on instinct, not on argument.",
+          "note": "Infants, beasts and philosophers all draw conclusions from experience without argument. Hume thinks reason too slow and fallible for so necessary a task. Long chains of argument also become suspect beyond common experience, as when occasionalism leads into \"fairy land\".",
+          "strands": [
+            "limits"
+          ],
+          "terms": [],
+          "loci": "§IV.2; §V.2; §VII.1; §IX",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "We know God only through the experienced course of nature.",
+          "note": "The idea of God comes from enlarging without limit the goodness and wisdom in our own minds. Hume rejects the occasionalist view that God is the only true cause. He says reason cannot reconcile God's causing all actions with freedom from guilt.",
+          "strands": [
+            "hidden",
+            "theodicy"
+          ],
+          "terms": [],
+          "loci": "§II; §VII.1; §VIII.2; §X.2; §XI",
+          "links": []
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "Morality needs liberty of action and necessity of motive.",
+          "note": "Liberty is the power to act or not as the will determines. Acts forced by external violence earn neither praise nor blame. Acts unconnected with lasting character could not justly be punished. Liberty opposed to necessity would be mere chance, which does not exist.",
+          "strands": [
+            "necessity"
+          ],
+          "terms": [],
+          "loci": "§VIII",
+          "links": []
+        },
+        {
+          "idea": "sense",
+          "weight": 2,
+          "stance": "The senses give us perceptions, never external objects themselves.",
+          "note": "Instinct takes perceptions for the objects themselves. Slight reflection shows that only images are present to the mind. No argument or experience can then prove that external objects cause them, and appealing to God's truthfulness does not help.",
+          "strands": [
+            "deceive"
+          ],
+          "terms": [],
+          "loci": "§XII.1",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Nature makes us believe and act despite skeptical doubt.",
+          "note": "Belief in matters of fact is a natural instinct that reasoning can neither produce nor prevent. Custom keeps our thoughts in step with the course of events, though nature's powers stay unknown. Daily life therefore dispels doubts that argument cannot answer.",
+          "strands": [
+            "order"
+          ],
+          "terms": [],
+          "loci": "§V; §XII.2",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Human nature stays the same in all nations and ages.",
+          "note": "The same motives produce the same actions across times and places. Records of wars and factions serve the moral philosopher as experiments that reveal constant principles. Custom and education still vary manners. Man is by nature reasonable, sociable and active together.",
+          "strands": [
+            "constant"
+          ],
+          "terms": [],
+          "loci": "§I; §VIII.1",
+          "links": []
+        },
+        {
+          "idea": "mind",
+          "weight": 2,
+          "stance": "The mind's operations can be mapped, but not its powers.",
+          "note": "Hume proposes a mental geography that sorts the mind's operations. He finds three principles joining ideas: resemblance, contiguity, and cause or effect. Even dreams show such connexion. How the mind produces an idea or moves the body remains unknown.",
+          "strands": [
+            "bundle"
+          ],
+          "terms": [],
+          "loci": "§I; §III; §VII.1",
+          "links": []
         }
       ]
     },
@@ -1234,8 +1332,8 @@
         {
           "idea": "state",
           "weight": 1,
-          "stance": "The perfect country exists where no one can reach it.",
-          "note": "In Eldorado children play quoits with gold and gems, there are no law courts or prisons, and a palace of sciences stands open. Candide and Cacambo are happy there and leave anyway, hoping to be richer than kings and to recover Cunégonde.",
+          "stance": "A good society stays happy by isolation from the world.",
+          "note": "El Dorado has no law courts or prisons, but it has a great palace of sciences. Mountains shelter it from European greed for gold. An old man says a ban on leaving preserved its innocence. Candide and Cacambo still choose to go.",
           "strands": [
             "ideal"
           ],
@@ -1248,6 +1346,103 @@
               "note": "The land where gold is despised returns, but the visitors load up on it and go."
             }
           ]
+        },
+        {
+          "idea": "good",
+          "weight": 3,
+          "stance": "Evils are real and do not add up to good.",
+          "note": "Pangloss argues that private misfortunes make up the general good. Candide later repeats that evils are shadows in a beautiful picture. Martin answers that the shadows are horrible blots. When a thieving captain drowns, Martin points out that his innocent passengers drowned too.",
+          "strands": [
+            "problem"
+          ],
+          "terms": [],
+          "loci": "ch. 4; ch. 20; ch. 22",
+          "links": []
+        },
+        {
+          "idea": "cause",
+          "weight": 2,
+          "stance": "Purpose can be claimed for anything, so it explains nothing.",
+          "note": "Pangloss teaches that everything is made for the best end. He proves that the Bay of Lisbon was made for the Anabaptist to drown in. In the last chapter he argues that every past calamity was needed to produce the present small good.",
+          "strands": [
+            "final"
+          ],
+          "terms": [],
+          "loci": "ch. 1; ch. 5; ch. 30",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "The world shows no sign of God's care for us.",
+          "note": "Martin professes Manicheism. From the evil he has seen, he concludes that God has abandoned the globe to some malignant being, El Dorado excepted. The Dervish compares God to a ruler who sends out a ship and ignores the mice aboard.",
+          "strands": [
+            "theodicy",
+            "remote"
+          ],
+          "terms": [],
+          "loci": "ch. 20; ch. 30",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Humans prey on one another, whether by nature or corruption.",
+          "note": "James the Anabaptist says men were not born wolves but have become wolves. Martin thinks their viciousness is as fixed as the hawk's appetite for pigeons. Candide, hearing of fanatical violence in France, says he has seen true men only in El Dorado.",
+          "strands": [
+            "bad-by-nature"
+          ],
+          "terms": [],
+          "loci": "ch. 4; ch. 21; ch. 22",
+          "links": []
+        },
+        {
+          "idea": "wealth",
+          "weight": 2,
+          "stance": "Riches buy favor and justice but not happiness.",
+          "note": "El Dorado's people treat gold and gems as pebbles and dirt. In France an arresting officer offered three diamonds calls Candide the most honest man in the world. Martin notes that millions left Candide and Cacambo no happier than Paquette and Friar Giroflée.",
+          "strands": [
+            "corrupting"
+          ],
+          "terms": [],
+          "loci": "ch. 17-19; ch. 22; ch. 24; ch. 30",
+          "links": []
+        },
+        {
+          "idea": "aristocracy",
+          "weight": 2,
+          "stance": "Pride of birth is absurd and outlasts every misfortune.",
+          "note": "A lady refuses to marry her child's father because he can prove only seventy-one quarterings. The young Baron, though indebted to Candide, twice forbids him to marry Cunégonde. Candide replies that Pangloss taught him all men are equal.",
+          "strands": [
+            "critique"
+          ],
+          "terms": [],
+          "loci": "ch. 1; ch. 15; ch. 29",
+          "links": []
+        },
+        {
+          "idea": "will",
+          "weight": 2,
+          "stance": "Talk of free will settles nothing and helps no one.",
+          "note": "Candide pleads that the will is free, yet the Bulgars make him choose between flogging and shooting. Pangloss calls liberty consistent with absolute necessity until the Inquisitor's agent cuts him off. Candide's later defense of free will to Martin also breaks off unfinished.",
+          "strands": [
+            "free"
+          ],
+          "terms": [],
+          "loci": "ch. 2; ch. 5; ch. 21",
+          "links": []
+        },
+        {
+          "idea": "life-death",
+          "weight": 2,
+          "stance": "People cling to life even while they detest it.",
+          "note": "The old woman tells of massacre, rape and mutilation. She says she wanted to kill herself a hundred times but still loved life. She regards this attachment as an absurd and perhaps fatal human trait, since people hold on to what they detest.",
+          "strands": [
+            "clinging"
+          ],
+          "terms": [],
+          "loci": "ch. 11-12",
+          "links": []
         }
       ]
     },
@@ -1742,8 +1937,8 @@
         {
           "idea": "equality",
           "weight": 3,
-          "stance": "All men are created equal.",
-          "note": "Equality stands first among the truths held to be self-evident, ahead of rights and of government. The text does not say in what respects men are equal. Its use here is to deny that any person or king holds authority over others by birth.",
+          "stance": "All men are created equal and share unalienable rights.",
+          "note": "Equality stands first among the truths held to be self-evident. It is equality by creation, and it is joined at once to unalienable rights given by the Creator. The passage then turns to government, which is instituted to secure those rights.",
           "strands": [
             "natural"
           ],
@@ -1879,6 +2074,54 @@
           ],
           "terms": [],
           "loci": "para. 1; conclusion",
+          "links": []
+        },
+        {
+          "idea": "opinion",
+          "weight": 1,
+          "stance": "A people that separates owes mankind its reasons.",
+          "note": "The opening says that a decent respect to the opinions of mankind requires a public statement of causes. The signers do not simply announce the separation. They declare what impels them to it and address their reasons to other peoples.",
+          "strands": [
+            "public"
+          ],
+          "terms": [],
+          "loci": "",
+          "links": []
+        },
+        {
+          "idea": "constitution",
+          "weight": 1,
+          "stance": "No outside jurisdiction may override the colonies' own constitution.",
+          "note": "The King is charged with joining others to subject the colonists to a jurisdiction foreign to their constitution and unacknowledged by their laws. The grievance treats the colonies' own constitution as a limit on what outside authority, including Parliament, may impose.",
+          "strands": [
+            "written"
+          ],
+          "terms": [],
+          "loci": "grievances",
+          "links": []
+        },
+        {
+          "idea": "race",
+          "weight": 1,
+          "stance": "Native Americans are merciless savages who spare no one.",
+          "note": "The grievances call Native Americans \"merciless Indian Savages\". Their rule of warfare is said to be the destruction of all ages, sexes and conditions. The passage places them outside the civilized people for whom the Declaration speaks.",
+          "strands": [
+            "dehumanize"
+          ],
+          "terms": [],
+          "loci": "grievances",
+          "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 1,
+          "stance": "Other nations are enemies in war and friends in peace.",
+          "note": "The signers will hold their British kindred as they hold the rest of mankind, enemies in war and friends in peace. Kinship gives no special standing. The conclusion claims for the new states full power to levy war and conclude peace.",
+          "strands": [
+            "politics"
+          ],
+          "terms": [],
+          "loci": "address to the British people; conclusion",
           "links": []
         }
       ]
@@ -2816,6 +3059,91 @@
             "achtung"
           ],
           "loci": "4:398-399; 4:442; 4:460",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "Morality does not rest on God's will or example.",
+          "note": "Even the Holy One is recognized as good by reason's prior idea of moral perfection. Deriving morality from a perfect divine will is circular, or rests on might and vengeance. The Supreme Being too must judge rational beings by their disinterested conduct.",
+          "strands": [
+            "moral"
+          ],
+          "terms": [],
+          "loci": "4:408-409; 4:439; 4:443",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "Inclinations pull against duty and have no absolute worth.",
+          "note": "A person feels wants and inclinations as a powerful counterweight to the commands of duty. Their whole satisfaction is what he calls happiness. As sources of want they lack absolute worth. Every rational being must wish to be wholly free of them.",
+          "strands": [
+            "appetite"
+          ],
+          "terms": [],
+          "loci": "4:405; 4:428",
+          "links": []
+        },
+        {
+          "idea": "judgment",
+          "weight": 2,
+          "stance": "The categorical ought is a synthetic a priori proposition.",
+          "note": "Willing the means is contained analytically in rationally willing the end. The moral ought is different. It joins a will affected by sensible desires to the idea of a pure will. Ordinary people still judge practical matters more surely than theoretical ones.",
+          "strands": [
+            "synthetic",
+            "practical"
+          ],
+          "terms": [],
+          "loci": "4:404; 4:417; 4:454",
+          "links": []
+        },
+        {
+          "idea": "world",
+          "weight": 2,
+          "stance": "The intelligible world is a standpoint, not a known realm.",
+          "note": "A human being can regard himself from two points of view, as belonging to the world of sense and to the world of understanding. Reason must take the second standpoint to think itself practical. It gains no knowledge of objects there.",
+          "strands": [
+            "illusion"
+          ],
+          "terms": [],
+          "loci": "4:451-453; 4:458",
+          "links": []
+        },
+        {
+          "idea": "dialectic",
+          "weight": 2,
+          "stance": "Inclination breeds specious arguments against the strict laws of duty.",
+          "note": "At the end of the First Section, common reason knows its duty but feels the pull of wants. A natural dialectic arises, a disposition to question the validity of strict laws. This drives common reason to seek help in a critical philosophy.",
+          "strands": [
+            "illusion"
+          ],
+          "terms": [],
+          "loci": "4:405",
+          "links": []
+        },
+        {
+          "idea": "unconscious",
+          "weight": 2,
+          "stance": "We can never fully know our own motives.",
+          "note": "The Second Section opens by doubting that any act was certainly done from pure duty. Even the strictest self-examination cannot get behind the secret springs of action. Hidden self-love may be the real cause of what we credit to duty.",
+          "strands": [
+            "self-deception"
+          ],
+          "terms": [],
+          "loci": "4:407; 4:419",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Nature's lawful order supplies a model for testing maxims.",
+          "note": "Kant assumes that nature fits every organ to its purpose, so reason must serve something other than happiness. Later he restates the imperative: act as if your maxim were to become a universal law of nature. Suicide from self-love fails this test.",
+          "strands": [
+            "order"
+          ],
+          "terms": [],
+          "loci": "4:395; 4:421-422",
           "links": []
         }
       ]
@@ -4176,6 +4504,106 @@
             "ewig-weibliche"
           ],
           "loci": "lines 12104-12111",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Man claims God's likeness but cannot escape his limits.",
+          "note": "Mephistopheles tells the Lord that reason only makes man more beastly than the beasts. Faust calls himself the image of the Godhead, and the Earth-Spirit denies that he is even its equal. Later he concludes that nothing perfect comes to man.",
+          "strands": [
+            "wretched-great"
+          ],
+          "terms": [],
+          "loci": "Prologue in Heaven; Part I, Night; Study; Forest and Cavern",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "Faust trusts feeling; Margaret asks for belief and sacraments.",
+          "note": "Easter memories call Faust back from suicide, though he lacks faith in the message. When Margaret questions him, he says feeling is everything and names are only sound and smoke. She answers that respect is not enough and finds no Christianity in him.",
+          "strands": [
+            "experience",
+            "inner"
+          ],
+          "terms": [],
+          "loci": "Part I, Night; Martha's Garden",
+          "links": []
+        },
+        {
+          "idea": "experience",
+          "weight": 2,
+          "stance": "Life must be lived through, not learned from theory.",
+          "note": "Disgusted with knowledge, Faust wants to test within himself all the joy and pain given to mankind. He would widen his own self into the selves of all. Mephistopheles tells the student that theories are gray and life's tree is green.",
+          "strands": [
+            "lived"
+          ],
+          "terms": [],
+          "loci": "Part I, second Study scene",
+          "links": []
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Words often stand in where understanding is missing.",
+          "note": "Mephistopheles advises the student that a word readily steps in where comprehension fails. In the Witches' Kitchen he says people hear words and assume there is thought behind them. Faust objects that writing kills the living word, and he finds no name for his love.",
+          "strands": [
+            "abuse",
+            "limits",
+            "writing"
+          ],
+          "terms": [],
+          "loci": "Part I, second Study scene; Witches' Kitchen; Street",
+          "links": []
+        },
+        {
+          "idea": "sin",
+          "weight": 2,
+          "stance": "Guilt cannot be hidden, and the tempter disowns the blame.",
+          "note": "Margaret once scorned fallen girls and now shares their sin, though what led her there seemed good. In the cathedral the Evil Spirit torments her over her mother and brother. Mephistopheles asks Faust who it was that plunged her into ruin.",
+          "strands": [
+            "guilt"
+          ],
+          "terms": [],
+          "loci": "Part I, At the Well; Cathedral; Dreary Day",
+          "links": []
+        },
+        {
+          "idea": "suffering",
+          "weight": 2,
+          "stance": "One person's misery is already more than can be borne.",
+          "note": "Mephistopheles remarks that Margaret is not the first. Faust answers that the misery of this single one pierces him, while the devil grins at the fate of thousands. Margaret herself had begged the sorrowing Mother of God to look upon her pain.",
+          "strands": [
+            "compassion"
+          ],
+          "terms": [],
+          "loci": "Part I, Margaret's prayer to the Mater Dolorosa; Dreary Day",
+          "links": []
+        },
+        {
+          "idea": "emptiness",
+          "weight": 2,
+          "stance": "The denying spirit holds that nothing should have been created.",
+          "note": "Mephistopheles names himself the spirit that denies. All things called from the void deserve destruction, he says, so it were better that nothing had begun. Yet he complains that new life keeps rising from water, earth and air despite his work.",
+          "strands": [
+            "nihilism"
+          ],
+          "terms": [],
+          "loci": "Part I, first Study scene",
+          "links": []
+        },
+        {
+          "idea": "poetry",
+          "weight": 2,
+          "stance": "The poet makes harmony; the stage wants a crowd.",
+          "note": "In the Prelude the Poet writes for posterity and says the bard brings the discord of existence into harmony. The Manager wants abundance that sells. The Merry-Andrew recommends much error with a little truth, so each spectator finds what lies within himself.",
+          "strands": [
+            "prophetic",
+            "teaches"
+          ],
+          "terms": [],
+          "loci": "Prelude at the Theatre",
           "links": []
         }
       ]
@@ -5922,6 +6350,26 @@
       "idea": "war",
       "id": "social",
       "label": "War begins with society, not nature"
+    },
+    {
+      "idea": "man",
+      "id": "constant",
+      "label": "The same in every age"
+    },
+    {
+      "idea": "life-death",
+      "id": "clinging",
+      "label": "Clinging to life"
+    },
+    {
+      "idea": "god",
+      "id": "moral",
+      "label": "God and the ground of morality"
+    },
+    {
+      "idea": "sin",
+      "id": "guilt",
+      "label": "The weight of guilt"
     }
   ]
 }

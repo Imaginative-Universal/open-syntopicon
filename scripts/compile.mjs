@@ -21,15 +21,17 @@ const warnings = [];
 const gutenberg = readGutenberg();
 for (const id of gutenberg.keys()) if (!workById.has(id)) warnings.push(`gutenberg.txt: no work ${id}`);
 
-// 1. Fold in what the batches declare.
+// 1. Fold in what the batches declare. Positions first: a book in one file may use one declared in another.
 for (const b of batches) {
-  for (const p of checkBatch(b, { ideas, works, lexicon }, { strict: false })) {
-    if (!/already exists in the lexicon/.test(p)) warnings.push(`${b.file}: ${p}`);  // repeats are pooled below
-  }
   for (const s of b.newStrands ?? []) {
     const idea = ideaById.get(s.idea);
     if (!idea || !s.id || !s.label) continue;
     if (!idea.strands.some((x) => x.id === s.id)) idea.strands.push({ id: s.id, label: s.label });
+  }
+}
+for (const b of batches) {
+  for (const p of checkBatch(b, { ideas, works, lexicon }, { strict: false })) {
+    if (!/already exists in the lexicon/.test(p)) warnings.push(`${b.file}: ${p}`);  // repeats are pooled below
   }
   for (const t of b.newTerms ?? []) {
     if (!t.id || !t.term || !LANGS[t.lang]) continue;

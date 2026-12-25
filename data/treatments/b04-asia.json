@@ -39,7 +39,7 @@
     {
      "idea": "god",
      "weight": 3,
-     "stance": "Brahman is the one reality, described only by negation.",
+     "stance": "Brahman is the one reality, beyond sense and speech.",
      "note": "Brahman is that from which beings are born, by which they live and into which they return. Yajnavalkya allows only 'not this, not this' as its description. The later Shvetashvatara adds a personal lord, hidden in all beings, who rules through his powers.",
      "strands": [
       "the-one",
@@ -95,7 +95,7 @@
       "vidya",
       "avidya"
      ],
-     "loci": "Mundaka 1.1.3-6; Kena 2.1-3; Isha 9-11",
+     "loci": "Mundaka 1.1.3-6; Kena 2.1-3",
      "links": []
     },
     {
@@ -167,8 +167,8 @@
     {
      "idea": "ritual",
      "weight": 2,
-     "stance": "Sacrifice is a frail boat unless turned inward.",
-     "note": "The Mundaka calls those who trust in rites fools who return to old age and death. Other passages keep the sacrifice by reinterpreting it. The sacrificial horse is the cosmos, and a human life is itself a soma rite.",
+     "stance": "Rites alone fail. Rites joined to knowledge can help.",
+     "note": "The Mundaka calls those who trust in rites fools who return to old age and death. In the Katha, Yama teaches a fire sacrifice that, done with knowledge, leads past death. Elsewhere the sacrificial horse is read as the cosmos.",
      "strands": [
       "empty",
       "sacrifice"
@@ -247,6 +247,91 @@
      ],
      "terms": [],
      "loci": "Brihadaranyaka 5.2",
+     "links": []
+    },
+    {
+     "idea": "good",
+     "weight": 2,
+     "stance": "The good is one thing, the pleasant another.",
+     "note": "Yama tells Nachiketas that the good and the pleasant have different ends and that both bind a person. The wise examine the two and choose the good. Fools choose the pleasant. Nachiketas has already refused pleasures and long life as fleeting.",
+     "strands": [
+      "end"
+     ],
+     "terms": [],
+     "loci": "Katha 1.2.1-2; 1.1.26",
+     "links": []
+    },
+    {
+     "idea": "sense",
+     "weight": 2,
+     "stance": "The senses face outward and miss the Self within.",
+     "note": "Yama says the Self-existent made the senses outgoing, so people see external things and not the inner Self. The wise turn their eyes away from externals. In the chariot image the senses are horses that a controlled mind must manage.",
+     "strands": [
+      "guard"
+     ],
+     "terms": [],
+     "loci": "Katha 1.3.3-9; 2.1.1",
+     "links": []
+    },
+    {
+     "idea": "virtue",
+     "weight": 2,
+     "stance": "No one reaches the Self without turning from evil conduct.",
+     "note": "Yama says that knowledge alone cannot win the Self for one who has not left evil conduct, controlled the senses and stilled the mind. The Kena likewise rests its sacred teaching on discipline, mastery of the senses, right action and truth.",
+     "strands": [
+      "purification"
+     ],
+     "terms": [],
+     "loci": "Katha 1.2.24; Kena 4.8",
+     "links": []
+    },
+    {
+     "idea": "way",
+     "weight": 2,
+     "stance": "The path to the Self is sharp as a razor.",
+     "note": "Yama calls his hearers to awake and learn from great teachers, because the path is hard to travel. The Katha later teaches yoga, the steady holding of the senses. The one who practices it must stay watchful, since yoga comes and goes.",
+     "strands": [
+      "path"
+     ],
+     "terms": [],
+     "loci": "Katha 1.3.14; 2.3.11",
+     "links": []
+    },
+    {
+     "idea": "wealth",
+     "weight": 2,
+     "stance": "Wealth cannot satisfy anyone and does not survive death.",
+     "note": "Nachiketas refuses Death's offers and asks whether anyone will keep wealth after seeing Death. Yama says that one deluded by wealth denies any other world and falls under his sway repeatedly. The Isa opens by telling the hearer to covet no one's wealth.",
+     "strands": [
+      "external",
+      "corrupting"
+     ],
+     "terms": [],
+     "loci": "Isa 1; Katha 1.1.27; 1.2.6",
+     "links": []
+    },
+    {
+     "idea": "duty",
+     "weight": 2,
+     "stance": "Live a full life doing righteous deeds.",
+     "note": "The Isa first tells the hearer to renounce the unreal and enjoy the Real. It then says one should wish for long life while performing righteous deeds. Lived this way, the fruits of action do not defile the doer. There is no other way.",
+     "strands": [
+      "detached"
+     ],
+     "terms": [],
+     "loci": "Isa 1-2",
+     "links": []
+    },
+    {
+     "idea": "world",
+     "weight": 1,
+     "stance": "The world is a tree rooted above in Brahman.",
+     "note": "Yama pictures the world as an ancient Aswattha tree with its root above and its branches below. The root is pure Brahman. All worlds rest in it and nothing goes beyond it. Fire, sun and gods act from fear of it.",
+     "strands": [
+      "living"
+     ],
+     "terms": [],
+     "loci": "Katha 2.3.1-3",
      "links": []
     }
    ]
@@ -350,8 +435,8 @@
     {
      "idea": "duty",
      "weight": 2,
-     "stance": "Do what is right in your station, whatever comes.",
-     "note": "Good government is the ruler being a ruler, the minister a minister, the father a father, the son a son. The gentleman understands rightness where the small man understands profit. He takes office to do his duty, knowing already that the Way will not prevail.",
+     "stance": "Fill your role rightly, and retire when you cannot.",
+     "note": "Good government is ruler, minister, father and son each filling his role. Zilu says the gentleman takes office even when right principles fail to advance. Confucius sets a limit: a great minister serves by what is right, and retires when he cannot.",
      "strands": [
       "station"
      ],
@@ -494,6 +579,105 @@
      ],
      "loci": "6.29; 11.16",
      "links": []
+    },
+    {
+     "idea": "love",
+     "weight": 2,
+     "stance": "Humaneness is to love all people.",
+     "note": "Fan Chi asks about humaneness, and Confucius answers that it is to love all people. Friends should be upright, sincere and observant, since flatterers do harm. Zizhang adds that the gentleman honors the worthy and bears with everyone.",
+     "strands": [
+      "compassion",
+      "friendship"
+     ],
+     "terms": [],
+     "loci": "12.22; 16.4; 19.3",
+     "links": []
+    },
+    {
+     "idea": "habit",
+     "weight": 2,
+     "stance": "People are alike by nature and grow apart by practice.",
+     "note": "Confucius says that people are nearly alike by nature and come to differ widely through practice. His own life shows slow formation. He sets his mind on learning at fifteen, and by seventy his desires no longer overstep what is right.",
+     "strands": [
+      "second-nature",
+      "practice"
+     ],
+     "terms": [],
+     "loci": "2.4; 17.2",
+     "links": []
+    },
+    {
+     "idea": "happiness",
+     "weight": 2,
+     "stance": "Joy survives poverty and needs no high office.",
+     "note": "Yan Hui keeps his joy in a poverty others could not endure, and Confucius admires him. When disciples state their wishes, most speak of political ambitions. Confucius sides with Zeng Xi, who wants to bathe, enjoy the breeze and go home singing.",
+     "strands": [
+      "virtue-suffices"
+     ],
+     "terms": [],
+     "loci": "6.11; 7.16; 11.26",
+     "links": []
+    },
+    {
+     "idea": "wealth",
+     "weight": 2,
+     "stance": "Wealth gained wrongly is worth nothing.",
+     "note": "Confucius finds joy in plain living and compares ill-gotten riches to a floating cloud. He ranks cheerful poverty and courteous wealth above merely avoiding flattery and pride. You Ruo opposes heavier taxes, because a ruler cannot have plenty while his people want.",
+     "strands": [
+      "external"
+     ],
+     "terms": [],
+     "loci": "1.15; 4.5; 7.16; 12.9",
+     "links": []
+    },
+    {
+     "idea": "man",
+     "weight": 2,
+     "stance": "A human being belongs among other human beings.",
+     "note": "Recluses urge withdrawal from a disordered world. Confucius answers that he cannot keep company with birds and beasts as if they were his kind. Elsewhere he says people are born for uprightness, and whoever lives without it survives by luck.",
+     "strands": [
+      "political",
+      "good-by-nature"
+     ],
+     "terms": [],
+     "loci": "6.19; 18.6",
+     "links": []
+    },
+    {
+     "idea": "prudence",
+     "weight": 2,
+     "stance": "Serve or withdraw as the times require.",
+     "note": "Confucius advises showing oneself when the state is well governed and staying hidden when it is not. He praises Ning Wu for appearing foolish at the right time. Unlike the famous recluses, he fixes no course in advance.",
+     "strands": [
+      "timing"
+     ],
+     "terms": [],
+     "loci": "5.21; 8.13; 18.8",
+     "links": []
+    },
+    {
+     "idea": "monarchy",
+     "weight": 2,
+     "stance": "The sage king rules by virtue and answers to Heaven.",
+     "note": "Confucius says that only Heaven is great and only Yao matched it. Shun governed by sitting gravely and reverently on his throne. In the last book King Tang takes the people's offenses on himself and does not lay his own on them.",
+     "strands": [
+      "sage-king"
+     ],
+     "terms": [],
+     "loci": "8.19; 15.5; 20.1",
+     "links": []
+    },
+    {
+     "idea": "art",
+     "weight": 2,
+     "stance": "Music should be good as well as beautiful.",
+     "note": "Confucius calls the Shao music perfectly beautiful and perfectly good, so he judges music by both measures. Music completes a formation that the Odes begin and ritual makes firm. Bells and drums alone are not what music means.",
+     "strands": [
+      "moral"
+     ],
+     "terms": [],
+     "loci": "3.25; 8.8; 17.11",
+     "links": []
     }
    ]
   },
@@ -616,6 +800,104 @@
       "shi-power"
      ],
      "loci": "ch. 5; ch. 11",
+     "links": []
+    },
+    {
+     "idea": "opposition",
+     "weight": 3,
+     "stance": "Opposites produce each other, and the general uses both.",
+     "note": "Direct and indirect attack lead into each other like a circle. Feigned disorder requires real discipline, and feigned weakness requires strength. The wise leader weighs advantage and disadvantage together in every plan.",
+     "strands": [
+      "complement"
+     ],
+     "terms": [],
+     "loci": "ch. 5; ch. 8",
+     "links": []
+    },
+    {
+     "idea": "sign",
+     "weight": 2,
+     "stance": "Small visible signs reveal what the enemy hides.",
+     "note": "Startled beasts betray hidden movement. High columns of dust mean chariots. Humble words with increased preparations mean the enemy will advance. Within one's own army, gongs, drums, banners and flags carry commands and focus the soldiers' attention.",
+     "strands": [
+      "natural-conventional"
+     ],
+     "terms": [],
+     "loci": "ch. 7; ch. 9",
+     "links": []
+    },
+    {
+     "idea": "necessity",
+     "weight": 2,
+     "stance": "Desperate need makes soldiers obey and cooperate without orders.",
+     "note": "Soldiers with no refuge stand firm and stay faithful unasked. Even enemies help each other when a storm catches their shared boat. The same compulsion makes a trapped enemy dangerous, so a surrounded army should be left an outlet.",
+     "strands": [
+      "compulsion"
+     ],
+     "terms": [],
+     "loci": "ch. 7; ch. 11",
+     "links": []
+    },
+    {
+     "idea": "wealth",
+     "weight": 2,
+     "stance": "Long war drains the people and the state.",
+     "note": "An army nearby drives up prices and drains the people's substance. Equipment and exactions consume the state's revenue. Raising a hundred thousand men disrupts the labor of many families. Beside this, the silver paid for intelligence is a small cost.",
+     "strands": [
+      "nations"
+     ],
+     "terms": [],
+     "loci": "ch. 2; ch. 13",
+     "links": []
+    },
+    {
+     "idea": "virtue",
+     "weight": 2,
+     "stance": "A commander needs five virtues and must avoid five faults.",
+     "note": "The commander stands for wisdom, sincerity, benevolence, courage and strictness. Five faults can ruin him: recklessness, cowardice, hot temper, touchy honor and too much worry for his men. Even managing spies requires benevolence and straightforwardness.",
+     "strands": [
+      "virtu"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 8; ch. 13",
+     "links": []
+    },
+    {
+     "idea": "duty",
+     "weight": 2,
+     "stance": "The general serves his country, even against his ruler's orders.",
+     "note": "If victory is certain, the general must fight though the ruler forbids it. He advances without seeking fame and retreats without fearing disgrace. A leader who stays ignorant of the enemy to save silver is inhumane and fails his sovereign.",
+     "strands": [
+      "conflict",
+      "conscience",
+      "station"
+     ],
+     "terms": [],
+     "loci": "ch. 8; ch. 10; ch. 13",
+     "links": []
+    },
+    {
+     "idea": "punishment",
+     "weight": 2,
+     "stance": "Punishment works only after soldiers are attached to their commander.",
+     "note": "Constancy in reward and punishment helps forecast the winner. Soldiers punished before they are attached will not submit. Soldiers attached but never punished are useless, like spoilt children. The general should begin with humanity and keep control by strict discipline.",
+     "strands": [
+      "two-handles"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 9; ch. 10",
+     "links": []
+    },
+    {
+     "idea": "truth",
+     "weight": 2,
+     "stance": "A general must deceive even his own men.",
+     "note": "The general keeps his soldiers ignorant of his plans and drives them like a flock of sheep. He shows them the task, not the design. Doomed spies are given false matter by their own side, which they carry to the enemy.",
+     "strands": [
+      "lie"
+     ],
+     "terms": [],
+     "loci": "ch. 11; ch. 13",
      "links": []
     }
    ]
@@ -1587,8 +1869,8 @@
     {
      "idea": "temperance",
      "weight": 2,
-     "stance": "Avoid both indulgence and self-torture.",
-     "note": "The first sermon opens by rejecting two extremes, devotion to sense pleasure and devotion to self-mortification, both called ignoble and unprofitable. The monk Sona, once a lute player, is taught that effort must be tuned like a string, neither too tight nor too slack.",
+     "stance": "Tame yourself, and avoid both indulgence and self-torture.",
+     "note": "The first sermon rejects both indulgence and self-mortification. The Dhammapada adds that nakedness, fasting and dirt purify no one who has not overcome desire. The wise control body, tongue and mind. Tamed mules and elephants are good, but one who tames himself is better.",
      "strands": [
       "middle-way"
      ],
@@ -1636,8 +1918,8 @@
     {
      "idea": "mind",
      "weight": 2,
-     "stance": "Consciousness arises from conditions. No same mind wanders on.",
-     "note": "The monk Sati holds that one consciousness runs through the round of rebirths. He is rebuked: consciousness is named by its condition, as fire is called a wood fire or a grass fire. The Dhammapada opens by making mind the forerunner of all states.",
+     "stance": "Thought makes us what we are, so tame it.",
+     "note": "The Dhammapada opens by saying that all we are results from our thoughts. Its third chapter calls the mind flighty and hard to hold, and says taming it brings happiness. In another discourse, Sati is rebuked for believing one consciousness passes through rebirths.",
      "strands": [
       "bundle"
      ],
@@ -1747,6 +2029,102 @@
       "khandha"
      ],
      "loci": "Sunna Sutta (SN 35.85); Phena Sutta (SN 22.95)",
+     "links": []
+    },
+    {
+     "idea": "virtue",
+     "weight": 2,
+     "stance": "Conduct, not birth, makes a person noble.",
+     "note": "The last chapter of the Dhammapada redefines the Brahmana. Platted hair, family and birth do not make one. Truth, righteousness and detachment do. An earlier chapter says one day of virtuous, reflecting life is better than a hundred years of vice.",
+     "strands": [
+      "revalued"
+     ],
+     "terms": [],
+     "loci": "Dhammapada, chapters VIII and XXVI",
+     "links": []
+    },
+    {
+     "idea": "good",
+     "weight": 2,
+     "stance": "Avoid evil, do good, and purify the mind.",
+     "note": "One verse gives this as the teaching of all the Awakened. Another says to overcome anger by love, evil by good, and the liar by truth. The final chapter describes the perfected Brahmana as above the bondage of both good and evil.",
+     "strands": [
+      "beyond"
+     ],
+     "terms": [],
+     "loci": "Dhammapada, chapters XIV, XVII and XXVI",
+     "links": []
+    },
+    {
+     "idea": "happiness",
+     "weight": 2,
+     "stance": "Nirvana is the highest happiness.",
+     "note": "The chapter on happiness ranks health as the greatest gift, contentedness as the best riches and Nirvana as the highest happiness. The contented person has given up both victory and defeat. Happiness is peace beyond greed, hatred and possession.",
+     "strands": [
+      "release"
+     ],
+     "terms": [],
+     "loci": "Dhammapada, chapter XV",
+     "links": []
+    },
+    {
+     "idea": "emotion",
+     "weight": 2,
+     "stance": "From affection come grief and fear.",
+     "note": "The Dhammapada traces grief and fear to pleasure, affection, love and greed. Whoever is free of these attachments knows neither. A later chapter compares passion to fire, hatred to a shark and folly to a snare.",
+     "strands": [
+      "disturbance"
+     ],
+     "terms": [],
+     "loci": "Dhammapada, chapters XVI and XVIII",
+     "links": []
+    },
+    {
+     "idea": "war",
+     "weight": 2,
+     "stance": "All beings fear death, so do not kill.",
+     "note": "The chapter on punishment says all tremble and fear death as you do, so neither kill nor cause slaughter. Victory breeds hatred because the conquered are unhappy. The true Brahmana bears reproach, bonds and blows, with endurance as his only force.",
+     "strands": [
+      "nonviolence"
+     ],
+     "terms": [],
+     "loci": "Dhammapada, chapters X, XV and XXVI",
+     "links": []
+    },
+    {
+     "idea": "immortality",
+     "weight": 2,
+     "stance": "Deeds shape rebirth. The desireless attain Nirvana.",
+     "note": "The Dhammapada says some people are born again, evildoers go to hell and the righteous go to heaven. Those free from worldly desires attain Nirvana. Liars, and those who deny what they have done, are named among those bound for hell.",
+     "strands": [
+      "rebirth"
+     ],
+     "terms": [],
+     "loci": "Dhammapada, chapters IX and XXII",
+     "links": []
+    },
+    {
+     "idea": "education",
+     "weight": 2,
+     "stance": "The wise shape themselves by steady practice.",
+     "note": "Well-makers lead water, fletchers bend arrows, carpenters bend wood, and the wise fashion themselves. Character fills slowly, as falling drops fill a pot, with evil or with good. Someone who recites the law but does not practice it gains no share in it.",
+     "strands": [
+      "self-cultivation"
+     ],
+     "terms": [],
+     "loci": "Dhammapada, chapters I, VI and IX",
+     "links": []
+    },
+    {
+     "idea": "life-death",
+     "weight": 2,
+     "stance": "No kin can save you from death.",
+     "note": "The chapter on the Way says sons, father and relations are no help when death comes. The wise should therefore hasten toward Nirvana. An earlier chapter calls earnestness the path of immortality and thoughtlessness the path of death.",
+     "strands": [
+      "mortality"
+     ],
+     "terms": [],
+     "loci": "Dhammapada, chapters II and XX",
      "links": []
     }
    ]
@@ -3895,8 +4273,8 @@
     {
      "idea": "revolution",
      "weight": 3,
-     "stance": "Refuse to obey unjust laws and accept the penalty.",
-     "note": "Passive resistance secures rights by personal suffering, the reverse of resistance by arms. If I refuse a law repugnant to my conscience and take the penalty, I use soul-force. The Reader's models, Mazzini and Garibaldi, would only give India new masters.",
+     "stance": "Refuse unjust laws and accept the penalty, without violence.",
+     "note": "Passive resistance secures rights by personal suffering, the reverse of resistance by arms. The Reader proposes assassination and guerrilla war on the Italian model. The Editor answers that killing is cowardly, and that those who rise by murder will not make the nation happy.",
      "strands": [
       "nonviolent"
      ],
@@ -4035,8 +4413,8 @@
     {
      "idea": "duty",
      "weight": 2,
-     "stance": "Civilization is the performance of duty.",
-     "note": "To observe morality is to gain mastery over mind and passions, and in doing so we know ourselves. The passive resister takes on chastity, poverty, truth and fearlessness. He acts from conscience and leaves the result alone, ready to die rather than strike.",
+     "stance": "True civilization is conduct that shows the path of duty.",
+     "note": "The Editor equates performing duty with observing morality, which means mastery over mind and passions. Real rights result from duties performed. In the conclusion he says each must do what he knows to be right without waiting for others, and never from retaliation.",
      "strands": [
       "conscience",
       "detached"
@@ -4079,6 +4457,93 @@
       "atmabal"
      ],
      "loci": "ch. 17",
+     "links": []
+    },
+    {
+     "idea": "love",
+     "weight": 3,
+     "stance": "Love is the force that sustains the world.",
+     "note": "The Editor identifies the force of love with the force of soul or truth. Its working is seen at every step, and without it the universe would disappear. The Foreword calls the law of love the law of life.",
+     "strands": [
+      "cosmic"
+     ],
+     "terms": [],
+     "loci": "Foreword; ch. 17; ch. 20",
+     "links": []
+    },
+    {
+     "idea": "government",
+     "weight": 2,
+     "stance": "Self-rule means the welfare of the whole people.",
+     "note": "The Reader admires the English Parliament. The Editor calls it a costly toy, its members hypocritical and selfish, moved by party and fear. Home rule is not Indians taking the reins from the English. It is the welfare and self-rule of the millions.",
+     "strands": [
+      "common-good"
+     ],
+     "terms": [],
+     "loci": "ch. 5; ch. 15",
+     "links": []
+    },
+    {
+     "idea": "suffering",
+     "weight": 2,
+     "stance": "Nations rise by suffering, not by killing others.",
+     "note": "After Partition, people saw that petitions needed a readiness to suffer behind them. Passive resistance secures rights by personal suffering and inflicts none on others. The conclusion says that even in physical warfare the true test is suffering, not killing.",
+     "strands": [
+      "redemptive"
+     ],
+     "terms": [],
+     "loci": "ch. 2; ch. 17; ch. 20",
+     "links": []
+    },
+    {
+     "idea": "medicine",
+     "weight": 2,
+     "stance": "Doctors cure the body and weaken self-mastery.",
+     "note": "A doctor's drugs remove the penalty of indulgence, so the patient indulges again. Left alone, nature would have done its work and taught self-mastery. The Editor also condemns vivisection. He asks patriotic doctors to give up medicine and mend souls.",
+     "strands": [
+      "nature-heals",
+      "soul"
+     ],
+     "terms": [],
+     "loci": "ch. 12; ch. 20",
+     "links": []
+    },
+    {
+     "idea": "temperance",
+     "weight": 2,
+     "stance": "Indulged passions grow, so indulgence must have limits.",
+     "note": "The Editor calls the mind a restless bird that wants more the more it gets. The ancestors therefore set limits to indulgence. The passive resister must observe perfect chastity, even within marriage, so that the mind gains firmness.",
+     "strands": [
+      "self-mastery",
+      "ascetic"
+     ],
+     "terms": [],
+     "loci": "ch. 12; ch. 13; ch. 17",
+     "links": []
+    },
+    {
+     "idea": "democracy",
+     "weight": 2,
+     "stance": "A majority's act does not bind a minority.",
+     "note": "The Editor says English voters take their cue from dishonest newspapers and follow powerful orators or men who give parties. Parliament mirrors them. He calls it superstition to think a majority binds a minority, since reforms begin with minorities.",
+     "strands": [
+      "mob",
+      "tyranny-majority"
+     ],
+     "terms": [],
+     "loci": "ch. 5; ch. 17",
+     "links": []
+    },
+    {
+     "idea": "language",
+     "weight": 2,
+     "stance": "A nation schooled in its rulers' language is enslaved.",
+     "note": "The Editor says the foundation of education laid by Macaulay has enslaved India. Indians should revive their own languages and share Hindi as a common tongue. In the conclusion, refusing the English language stands beside refusing machine-made goods.",
+     "strands": [
+      "power"
+     ],
+     "terms": [],
+     "loci": "ch. 18; ch. 20",
      "links": []
     }
    ]
@@ -4896,6 +5361,11 @@
    "idea": "change",
    "id": "return",
    "label": "Things return to their source"
+  },
+  {
+   "idea": "art",
+   "id": "moral",
+   "label": "Art shapes character"
   }
  ]
 }

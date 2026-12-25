@@ -877,6 +877,78 @@
      "terms": [],
      "loci": "ch. II",
      "links": []
+    },
+    {
+     "idea": "necessity",
+     "weight": 2,
+     "stance": "The bourgeoisie's fall and the proletariat's victory are inevitable.",
+     "note": "Productive forces outgrew feudal property relations and burst them. Crises of over-production show bourgeois property failing in the same way. The development of industry produces the class that will overthrow the bourgeoisie, and the authors call both outcomes equally inevitable.",
+     "strands": [
+      "natural"
+     ],
+     "terms": [],
+     "loci": "ch. I",
+     "links": []
+    },
+    {
+     "idea": "law",
+     "weight": 2,
+     "stance": "Bourgeois law is the will of one class.",
+     "note": "Answering bourgeois objections, the authors say that jurisprudence is class will made into a law for all. The economic conditions of the class determine that will. To the proletarian, law is a prejudice with bourgeois interests behind it.",
+     "strands": [
+      "instrument"
+     ],
+     "terms": [],
+     "loci": "ch. I; ch. II",
+     "links": []
+    },
+    {
+     "idea": "nature",
+     "weight": 2,
+     "stance": "Ruling classes mistake passing social forms for laws of nature.",
+     "note": "The bourgeois treats his own form of property as an eternal law of nature and reason. The authors call this a selfish misconception shared by every earlier ruling class. Such forms spring from a mode of production and pass with it.",
+     "strands": [
+      "convention"
+     ],
+     "terms": [],
+     "loci": "ch. II",
+     "links": []
+    },
+    {
+     "idea": "man",
+     "weight": 2,
+     "stance": "Man in general, belonging to no class, does not exist.",
+     "note": "The German True Socialists claim to speak for Human Nature rather than for the proletariat. The authors reply that such a man exists only in philosophical fantasy. Actual people belong to classes, and their consciousness changes with their material conditions.",
+     "strands": [
+      "historical"
+     ],
+     "terms": [],
+     "loci": "ch. II; ch. III",
+     "links": []
+    },
+    {
+     "idea": "war",
+     "weight": 2,
+     "stance": "Hostility between nations will end when class antagonism ends.",
+     "note": "Charged with wishing to abolish countries, the authors answer that working men have none. They trace hostility between nations to class exploitation. As antagonism between classes within the nation vanishes, the hostility of one nation to another will end.",
+     "strands": [
+      "social"
+     ],
+     "terms": [],
+     "loci": "ch. II",
+     "links": []
+    },
+    {
+     "idea": "aristocracy",
+     "weight": 1,
+     "stance": "Aristocratic socialism is the revenge of a defeated class.",
+     "note": "Feudal Socialists attack the bourgeoisie in the name of the workers. The people see the old feudal coats of arms on their hindquarters and desert them, laughing. The authors add that Christian Socialism merely consecrates the aristocrat's resentment.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "ch. III",
+     "links": []
     }
    ]
   },
@@ -1637,6 +1709,103 @@
        "note": "The case that rights have no sex is restated as equal protection of law."
       }
      ]
+    },
+    {
+     "idea": "truth",
+     "weight": 3,
+     "stance": "Truth has no inherent power to defeat persecution.",
+     "note": "Mill calls the belief that truth always triumphs a pleasant falsehood. History shows truths put down for centuries. Their one advantage is that they may be rediscovered. He also refuses to separate usefulness from truth, since no false belief can be really useful.",
+     "strands": [
+      "parrhesia"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": []
+    },
+    {
+     "idea": "knowledge",
+     "weight": 2,
+     "stance": "Fallible minds may trust only beliefs left open to refutation.",
+     "note": "Mill says complete liberty to contradict an opinion is what justifies acting on it. A true belief held without grounds is only one more superstition. Outside mathematics and physical science, belief becomes knowledge by passing through controversy with opponents.",
+     "strands": [
+      "limits"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": []
+    },
+    {
+     "idea": "duty",
+     "weight": 2,
+     "stance": "Society may enforce duties to others, not duties to oneself.",
+     "note": "Whoever receives society's protection owes non-injury and a fair share of common burdens. Mill includes testifying in court, common defence and saving a life. So-called duties to oneself mean prudence, self-respect or self-development, and are not socially obligatory.",
+     "strands": [
+      "others"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 4; ch. 5",
+     "links": []
+    },
+    {
+     "idea": "punishment",
+     "weight": 2,
+     "stance": "Punish harm to others, never faults that concern oneself.",
+     "note": "Self-regarding faults may bring the natural disfavour of others, but no penalty inflicted for the sake of punishing. Whoever breaks the rules protecting others must be made to suffer. Drunkenness becomes punishable in someone whom drink excites to do harm.",
+     "strands": [
+      "deterrence"
+     ],
+     "terms": [],
+     "loci": "ch. 4; ch. 5",
+     "links": []
+    },
+    {
+     "idea": "virtue",
+     "weight": 2,
+     "stance": "Human excellence needs self-assertion as well as self-denial.",
+     "note": "Mill finds received Christian morality passive, prizing innocence and obedience over energetic pursuit of good. Against the Calvinist ideal he sets Greek self-development. Strong impulses are the raw material of character. The prevailing ideal produces weak feelings and weak energies.",
+     "strands": [
+      "revalued"
+     ],
+     "terms": [],
+     "loci": "ch. 2; ch. 3",
+     "links": []
+    },
+    {
+     "idea": "citizen",
+     "weight": 2,
+     "stance": "Free peoples learn citizenship by managing common affairs themselves.",
+     "note": "Mill defends juries, local institutions and voluntary associations as the practical political education of a free people. They train citizens to act from public motives. A people able to run its own business cannot be enslaved by a bureaucracy.",
+     "strands": [
+      "ruling-ruled",
+      "civic-virtue"
+     ],
+     "terms": [],
+     "loci": "ch. 5",
+     "links": []
+    },
+    {
+     "idea": "family",
+     "weight": 2,
+     "stance": "Power over one's family is not part of one's liberty.",
+     "note": "Mill says a man should not be free to do as he likes when acting for another. The state must control power over wives and children. Having a child without the ordinary chances of a desirable existence is a crime against it.",
+     "strands": [
+      "patriarchy"
+     ],
+     "terms": [],
+     "loci": "ch. 5",
+     "links": []
+    },
+    {
+     "idea": "slavery",
+     "weight": 1,
+     "stance": "No one can be free to sell himself into slavery.",
+     "note": "Mill holds that a contract selling oneself as a slave should be void. Voluntary acts are respected for the sake of liberty. This act gives up all later liberty, so it defeats the reason for respecting it.",
+     "strands": [
+      "abolition"
+     ],
+     "terms": [],
+     "loci": "ch. 5",
+     "links": []
     }
    ]
   },
@@ -1696,8 +1865,8 @@
     {
      "idea": "good",
      "weight": 2,
-     "stance": "Right and wrong are measured by consequences.",
-     "note": "Mill opens with the old dispute over the summum bonum and holds that every moral school appeals to consequences without admitting it. The motive has nothing to do with the morality of the action, though much with the worth of the agent.",
+     "stance": "The happiness of all concerned is the standard of right.",
+     "note": "Mill opens with the unsettled dispute over the summum bonum. He argues that Kant's universal law tacitly relies on consequences. Motive does not affect the morality of an action, and a right action does not prove a virtuous character.",
      "strands": [
       "pleasure"
      ],
@@ -1835,6 +2004,92 @@
      "terms": [],
      "loci": "ch. 5",
      "links": []
+    },
+    {
+     "idea": "desire",
+     "weight": 2,
+     "stance": "Nothing is desired except as pleasant or part of happiness.",
+     "note": "Mill claims that desiring a thing and finding it pleasant are one psychological fact. Money, power and fame are first wanted as means. By association they come to be desired for themselves, and so become parts of happiness.",
+     "strands": [
+      "pleasure"
+     ],
+     "terms": [],
+     "loci": "ch. 4",
+     "links": []
+    },
+    {
+     "idea": "education",
+     "weight": 2,
+     "stance": "Education should join each person's happiness to the general good.",
+     "note": "Mill wants education and opinion to associate each person's happiness with the good of the whole. A cultivated mind also finds lasting interest in life. He warns that early impressions can train conscience toward almost anything, however absurd or mischievous.",
+     "strands": [
+      "habituation",
+      "liberal",
+      "corruption"
+     ],
+     "terms": [],
+     "loci": "ch. 2; ch. 3",
+     "links": []
+    },
+    {
+     "idea": "progress",
+     "weight": 2,
+     "stance": "Morals and institutions can improve without fixed limit.",
+     "note": "Received moral rules are not divine and admit of indefinite improvement. Advancing civilization strengthens each person's sense of unity with others. Social improvement turns supposed necessities into recognized injustices, as with hierarchies of colour, race and sex.",
+     "strands": [
+      "moral"
+     ],
+     "terms": [],
+     "loci": "ch. 2; ch. 3; ch. 5",
+     "links": []
+    },
+    {
+     "idea": "law",
+     "weight": 2,
+     "stance": "Law shaped justice but does not settle it.",
+     "note": "Mill argues from etymology that justice first meant conformity to law. Since laws can be unjust, the notion came to attach to laws that ought to exist. A right is a valid claim to society's protection, by law or by opinion.",
+     "strands": [
+      "unjust"
+     ],
+     "terms": [],
+     "loci": "ch. 5",
+     "links": []
+    },
+    {
+     "idea": "suffering",
+     "weight": 2,
+     "stance": "Most suffering can be conquered; needless sacrifice is wasted.",
+     "note": "Mill holds that poverty, disease and the other great sources of suffering can largely be overcome by human care and effort. Joining that struggle is a noble enjoyment. Renouncing one's own happiness has worth only when it serves the happiness of others.",
+     "strands": [
+      "remedy"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": []
+    },
+    {
+     "idea": "religion",
+     "weight": 1,
+     "stance": "Utility is compatible with religion and could acquire its power.",
+     "note": "Mill answers the charge of godlessness. If God desires the happiness of his creatures, utility is profoundly religious. Drawing on Comte, he adds that service to humanity could gain a religion's force without belief in Providence, though it might crush individuality.",
+     "strands": [
+      "civil"
+     ],
+     "terms": [],
+     "loci": "ch. 2; ch. 3",
+     "links": []
+    },
+    {
+     "idea": "truth",
+     "weight": 1,
+     "stance": "Truthfulness is a rule of the highest expediency.",
+     "note": "Mill answers the charge that utility excuses convenient lies. Any deviation from truth, even unintentional, weakens the trustworthiness of human assertion. The rule still admits limited exceptions, where they prevent great and unmerited evil.",
+     "strands": [
+      "pragmatic"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": []
     }
    ]
   },
@@ -1965,6 +2220,55 @@
        "note": "Liberty proclaimed at the founding is given a second birth that reaches the enslaved."
       }
      ]
+    },
+    {
+     "idea": "punishment",
+     "weight": 3,
+     "stance": "The war may be God's just penalty for slavery.",
+     "note": "Lincoln supposes that God gives the war to both North and South as the woe due for slavery. Blood drawn by the lash may be repaid by blood drawn with the sword. Even then, the judgment must be called righteous.",
+     "strands": [
+      "divine",
+      "retribution"
+     ],
+     "terms": [],
+     "loci": "Second Inaugural",
+     "links": []
+    },
+    {
+     "idea": "history",
+     "weight": 2,
+     "stance": "Providence may govern the war beyond either side's intentions.",
+     "note": "Lincoln offers a reading of the war as a supposition. American slavery is an offense that had to come in God's providence, and God now wills to remove it through war. Neither side's purposes explain the course of events.",
+     "strands": [
+      "providential"
+     ],
+     "terms": [],
+     "loci": "Second Inaugural",
+     "links": []
+    },
+    {
+     "idea": "love",
+     "weight": 2,
+     "stance": "Finish the war with charity for all, malice toward none.",
+     "note": "The Second Inaugural closes by asking for charity toward all, with no exception for the enemy. Charity is joined to firmness in the right, as God lets us see it. It guides both the finishing of the war and the healing afterward.",
+     "strands": [
+      "charity"
+     ],
+     "terms": [],
+     "loci": "Second Inaugural",
+     "links": []
+    },
+    {
+     "idea": "duty",
+     "weight": 2,
+     "stance": "The living must finish what the dead began.",
+     "note": "At Gettysburg Lincoln turns from dedicating a field to dedicating the living to unfinished work. The Second Inaugural gives further tasks: finish the war, care for those who bore the battle, and secure a just and lasting peace.",
+     "strands": [
+      "owed-dead"
+     ],
+     "terms": [],
+     "loci": "Gettysburg Address; Second Inaugural",
+     "links": []
     }
    ]
   },
@@ -2007,8 +2311,8 @@
     {
      "idea": "immortality",
      "weight": 2,
-     "stance": "This world is not conclusion, though doubt keeps gnawing.",
-     "note": "A species stands beyond, invisible as music but positive as sound. Philosophy and sagacity cannot reach it, and the pulpit's strong hallelujahs do not still the tooth that nibbles at the soul. Immortality stays a hope the poems keep testing.",
+     "stance": "A life beyond stands unseen but certain, though doubt returns.",
+     "note": "A sequel stands beyond this world, invisible as music but positive as sound. Philosophy cannot reach it. Immortality rides in Death's carriage, and daily love brings conviction of endless life. Elsewhere the speaker fears that God's hiding may prove a cruel jest.",
      "strands": [
       "postulate"
      ],
@@ -2099,6 +2403,108 @@
        "note": "Nature still instructs, but what it leaves is an inner wound, not consolation."
       }
      ]
+    },
+    {
+     "idea": "desire",
+     "weight": 3,
+     "stance": "Want shows a thing's worth, and possession dulls it.",
+     "note": "Those who never succeed count success sweetest. An apple hanging out of reach is heaven. When the hungry speaker finally enters and finds plenty, her hunger vanishes, since it belonged to persons outside windows. Bodily thirst hints at a finer want for immortality.",
+     "strands": [
+      "lack",
+      "for-god"
+     ],
+     "terms": [],
+     "loci": "Life: Success, Hunger, Forbidden Fruit; Love, second series, X",
+     "links": []
+    },
+    {
+     "idea": "love",
+     "weight": 3,
+     "stance": "Love comes before life and lasts beyond death.",
+     "note": "In \"In Vain\" the beloved outweighs heaven, and separation would be hell even for the saved. Yet the lovers must live apart. In \"Renunciation\" they trust in a new marriage after the grave. Another poem places love at the origin of creation.",
+     "strands": [
+      "cosmic",
+      "devotion"
+     ],
+     "terms": [],
+     "loci": "Love: In Vain, Renunciation, Choice; second series, XIII; third series, III",
+     "links": []
+    },
+    {
+     "idea": "god",
+     "weight": 2,
+     "stance": "God exists but hides, and his goodness is questioned.",
+     "note": "The speaker knows that God exists somewhere in silence, but asks whether his hiding is a cruel jest. She knocks everywhere for Christ and finds no help. Frost kills a flower while God approves. His table is spread too high for the starving.",
+     "strands": [
+      "hidden",
+      "theodicy"
+     ],
+     "terms": [],
+     "loci": "Life, second series, XXVI and LV; Nature: Death and Life; Time and Eternity",
+     "links": []
+    },
+    {
+     "idea": "beauty",
+     "weight": 2,
+     "stance": "Beauty is one with truth and cannot be explained.",
+     "note": "Two dead in adjoining tombs, one who died for beauty and one for truth, call themselves brethren. A bee's murmur bewitches the speaker, who cannot say why. The oriole's tune is in the hearer, not the tree. The northern lights enlarge her spirit.",
+     "strands": [
+      "good",
+      "subjective",
+      "sublime"
+     ],
+     "terms": [],
+     "loci": "Time and Eternity, first series, X; Nature: Why?, The Oriole's Secret, Aurora",
+     "links": []
+    },
+    {
+     "idea": "knowledge",
+     "weight": 2,
+     "stance": "We know things by their lack, and proof has limits.",
+     "note": "Water is taught by thirst and peace by battles told. Blind men learn the sun in the same way. The speaker is certain of heaven without having visited it, yet elsewhere a timid life of evidence keeps pleading that it does not know.",
+     "strands": [
+      "limits",
+      "revelation"
+     ],
+     "terms": [],
+     "loci": "Life, second series, LII; Time and Eternity, first series, XVII; second series",
+     "links": []
+    },
+    {
+     "idea": "liberty",
+     "weight": 2,
+     "stance": "Captivity and liberty both lie in consciousness.",
+     "note": "In \"Emancipation\" no rack can bind the soul, and only the self can become its own enemy. A nature poem imagines freedom as a bee's unpoliced wandering. It then compares this longing to the liberty that captives picture in dungeons.",
+     "strands": [
+      "inner"
+     ],
+     "terms": [],
+     "loci": "Time and Eternity, first series: Emancipation; Nature, third series, XX",
+     "links": []
+    },
+    {
+     "idea": "equality",
+     "weight": 2,
+     "stance": "Death levels every rank and gives the lowliest royal dignity.",
+     "note": "Death is the common right of toads and men, of earl and midge, so swagger has no ground. The grave stands no higher for heroes. In \"Precedence\" the humblest dead wear everlasting robes, and talk of station and preferment becomes empty.",
+     "strands": [
+      "before-god"
+     ],
+     "terms": [],
+     "loci": "Time and Eternity, second series: XVIII, Precedence; third series: XVI, LV",
+     "links": []
+    },
+    {
+     "idea": "memory",
+     "weight": 2,
+     "stance": "The past pursues us, and the dead stay painfully present.",
+     "note": "\"Remembrance\" pictures memory as a house whose deep cellar may send something in pursuit. In \"Memorials\" death gives weight to small things once hurried by. A mourner tries crowds, the sea and drugged sleep, but cannot lose the thought of a grave.",
+     "strands": [
+      "storehouse"
+     ],
+     "terms": [],
+     "loci": "Life, third series: Remembrance; Time and Eternity: Memorials, second series XXI",
+     "links": []
     }
    ]
   },
@@ -3116,6 +3522,79 @@
      "terms": [],
      "loci": "Act 3",
      "links": []
+    },
+    {
+     "idea": "truth",
+     "weight": 3,
+     "stance": "No marriage reaches understanding while it rests on concealment.",
+     "note": "Nora hides the loan because Torvald's pride could not bear owing her anything. Mrs. Linde decides that the secret must come out, since husband and wife cannot understand each other amid falsehood. Nora later says they never spoke seriously.",
+     "strands": [
+      "lie"
+     ],
+     "terms": [],
+     "loci": "Act 1; Act 3",
+     "links": []
+    },
+    {
+     "idea": "sin",
+     "weight": 2,
+     "stance": "Parents' wrongs are said to infect their children.",
+     "note": "Helmer says a home full of lies poisons the children, and he usually blames the mother. Doctor Rank suffers a disease caused by his father's excesses. He asks what justice there is in paying for another man's sin.",
+     "strands": [
+      "pollution"
+     ],
+     "terms": [],
+     "loci": "Act 1; Act 2",
+     "links": []
+    },
+    {
+     "idea": "labor",
+     "weight": 2,
+     "stance": "Work gives pleasure and agency, but needs someone to serve.",
+     "note": "Nora recalls that earning money by secret work was tiring but a pleasure, like being a man. Mrs. Linde calls work her greatest pleasure. With no one left to work for she feels empty, and she offers to join Krogstad's household.",
+     "strands": [
+      "dignity",
+      "calling"
+     ],
+     "terms": [],
+     "loci": "Act 1; Act 3",
+     "links": []
+    },
+    {
+     "idea": "wealth",
+     "weight": 2,
+     "stance": "Money promises freedom, but debt and need bind people.",
+     "note": "Helmer says no home can be free or beautiful on borrowed money. Nora, secretly in debt, expects his new post to end her worries. Mrs. Linde married for money to support her family and later calls it selling herself.",
+     "strands": [
+      "external"
+     ],
+     "terms": [],
+     "loci": "Act 1; Act 3",
+     "links": []
+    },
+    {
+     "idea": "power",
+     "weight": 2,
+     "stance": "Whoever holds a secret can compel those it threatens.",
+     "note": "Nora delights in Torvald's power over the bank's employees. Krogstad, one of his subordinates, uses her debt and secret to force her to help him. He claims that even her death would not end his hold over her reputation.",
+     "strands": [
+      "positional"
+     ],
+     "terms": [],
+     "loci": "Act 1; Act 2",
+     "links": []
+    },
+    {
+     "idea": "liberty",
+     "weight": 2,
+     "stance": "Freedom requires release from the bond, not freedom from care.",
+     "note": "In Act 1 Nora pictures freedom as having no money worries, playing with her children and keeping the house as Torvald likes. In Act 3 she ends the marriage and asks for perfect freedom on both sides, with neither partner bound.",
+     "strands": [
+      "emancipation"
+     ],
+     "terms": [],
+     "loci": "Act 1; Act 3",
+     "links": []
     }
    ]
   },
@@ -3794,6 +4273,106 @@
      "terms": [],
      "loci": "BGE §231-239",
      "links": []
+    },
+    {
+     "idea": "opposition",
+     "weight": 2,
+     "stance": "Belief in opposite values is the metaphysicians' basic prejudice.",
+     "note": "Nietzsche doubts that opposite values exist at all. Esteemed things may be tied to the evil ones, or even identical with them. He suggests that good impulses derive from bad ones. The saint's sudden conversion seems miraculous only to believers in moral opposites.",
+     "strands": [
+      "apparent"
+     ],
+     "terms": [],
+     "loci": "BGE §2; §23; §47",
+     "links": []
+    },
+    {
+     "idea": "man",
+     "weight": 2,
+     "stance": "Man is an unfinished animal who can still be shaped.",
+     "note": "Nietzsche wants to translate man back into nature and rejects claims of a higher origin. Man is the animal not yet adapted, and successful specimens are rare. Creature and creator are united in him. He may be raised higher or dwarfed into a herd animal.",
+     "strands": [
+      "animal",
+      "self-making"
+     ],
+     "terms": [],
+     "loci": "BGE §62; §203; §225; §230",
+     "links": []
+    },
+    {
+     "idea": "emotion",
+     "weight": 2,
+     "stance": "Moral systems are a sign language of the emotions.",
+     "note": "A moral system shows its author's need to justify, calm or avenge himself. Stoic and Spinozist doctrines are timid recipes against dangerous passions. The will to overcome one emotion is only the will of others. Higher culture itself draws on spiritualised cruelty.",
+     "strands": [
+      "moral-sentiment",
+      "mechanics"
+     ],
+     "terms": [],
+     "loci": "BGE §117; §187; §198; §229",
+     "links": []
+    },
+    {
+     "idea": "liberty",
+     "weight": 2,
+     "stance": "Freedom grows from long constraint and belongs to the strong.",
+     "note": "Against laisser-aller, Nietzsche says boldness, dance and mastery developed only under the tyranny of arbitrary laws. Artists feel freest when they act by necessity. Independence is for the very few. Its test is clinging to no person, country, science or virtue.",
+     "strands": [
+      "necessity"
+     ],
+     "terms": [],
+     "loci": "BGE §29; §41; §188; §213",
+     "links": []
+    },
+    {
+     "idea": "knowledge",
+     "weight": 2,
+     "stance": "Knowledge rests on a stronger will to ignorance.",
+     "note": "Nietzsche denies immediate certainty, since even \"I think\" contains unproved assumptions. The spirit simplifies, falsifies and fits new things into old arrangements in order to grow. The seeker of knowledge works against this tendency with a cruel thoroughness.",
+     "strands": [
+      "construct",
+      "skeptic"
+     ],
+     "terms": [],
+     "loci": "BGE §16; §24; §230",
+     "links": []
+    },
+    {
+     "idea": "democracy",
+     "weight": 2,
+     "stance": "Democracy inherits Christian herd morality and unintentionally breeds tyrants.",
+     "note": "Nietzsche groups democracy with socialism and anarchism as hostile to rank and privilege. In Europe it produces adaptable, levelled people fit for slavery. The same process also yields exceptionally strong individuals. It is therefore an involuntary arrangement for rearing tyrants.",
+     "strands": [
+      "equality",
+      "mob"
+     ],
+     "terms": [],
+     "loci": "BGE §202-203; §242",
+     "links": []
+    },
+    {
+     "idea": "history",
+     "weight": 2,
+     "stance": "The historical sense opens every past but is ignoble.",
+     "note": "The mixed modern European tries on past moralities and religions like costumes. His historical sense has a taste for everything and lacks measure. Nietzsche also says chance has ruled history so far. He wants new philosophers to make humanity's future depend on will.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "BGE §203; §223-224",
+     "links": []
+    },
+    {
+     "idea": "slavery",
+     "weight": 2,
+     "stance": "Slavery conditions higher culture, and slaves once inverted its values.",
+     "note": "Nietzsche calls slavery, in some form, a condition of every elevation of culture. Long obedience also disciplined the European spirit. He says the Jewish prophets began the slave revolt in morals by making the rich wicked and the poor holy. Christianity turned it against Rome.",
+     "strands": [
+      "natural"
+     ],
+     "terms": [],
+     "loci": "BGE §46; §188; §195; §239; §257",
+     "links": []
     }
    ]
   },
@@ -4067,6 +4646,104 @@
        "note": "The fantasy that the state began with a contract is dismissed."
       }
      ]
+    },
+    {
+     "idea": "virtue",
+     "weight": 2,
+     "stance": "The worth of pity and selflessness must be questioned.",
+     "note": "Against Schopenhauer, Nietzsche treats pity and self-denial as the will turning against life. He traces the value of selflessness to cruelty against oneself. The second essay proposes attaching bad conscience to unnatural ideals instead of natural instincts.",
+     "strands": [
+      "revalued",
+      "hypocrisy"
+     ],
+     "terms": [],
+     "loci": "GM Preface §5-6; I §14; II §18; II §24; III §14",
+     "links": []
+    },
+    {
+     "idea": "religion",
+     "weight": 2,
+     "stance": "Religion treats depression without knowing its bodily cause.",
+     "note": "The third essay reads religions as campaigns against a widespread physiological fatigue. The priest soothes the sick but makes them sicker. Christianity's own training in truthfulness destroyed its dogma, and must now destroy its morality.",
+     "strands": [
+      "opium"
+     ],
+     "terms": [],
+     "loci": "GM I §6; III §15-21; III §27",
+     "links": []
+    },
+    {
+     "idea": "philosophy",
+     "weight": 2,
+     "stance": "Philosophy first survived by wearing the ascetic priest's disguise.",
+     "note": "Philosophers favor ascetic ideals because poverty, humility and chastity suit their work. They affirm their own existence by this, not deny life. Early philosophy needed the priestly cloak and believed in it. Its future task is to rank values.",
+     "strands": [
+      "way-of-life"
+     ],
+     "terms": [],
+     "loci": "GM I §17 Note; III §7-10",
+     "links": []
+    },
+    {
+     "idea": "science",
+     "weight": 2,
+     "stance": "Science is the ascetic ideal's latest form, not its opponent.",
+     "note": "Science creates no values and needs a prior philosophy or faith to give it direction. For many scholars, industry hides their lack of an ideal. Since Copernicus it has made man smaller in his own eyes without defeating the ascetic ideal.",
+     "strands": [
+      "limits"
+     ],
+     "terms": [],
+     "loci": "GM III §23-25",
+     "links": []
+    },
+    {
+     "idea": "emptiness",
+     "weight": 2,
+     "stance": "Weariness of man threatens Europe with nihilism.",
+     "note": "The preface fears that the morality of pity leads to a European Buddhism. Nihilism today is being tired of man. Nausea joined with pity would breed a will to nothingness. The ascetic ideal had closed the door to suicidal nihilism.",
+     "strands": [
+      "nihilism"
+     ],
+     "terms": [],
+     "loci": "GM Preface §5; I §12; III §14; III §17; III §28",
+     "links": []
+    },
+    {
+     "idea": "memory",
+     "weight": 2,
+     "stance": "Forgetting is an active power, and health depends on it.",
+     "note": "The second essay denies that forgetting is mere inertia. It is an active power of obstruction. Memory of the will had to be bred against it so that man could promise. Strong natures forget injuries, while the resentful never do.",
+     "strands": [
+      "forgetting"
+     ],
+     "terms": [],
+     "loci": "GM I §10; II §1-3",
+     "links": []
+    },
+    {
+     "idea": "language",
+     "weight": 2,
+     "stance": "Words record the power of masters and mislead thought.",
+     "note": "Naming is presented as a right of masters, who seal things with words and so possess them. Words for good grew from words for noble rank. Grammar also deceives science and popular morality into placing a subject behind every action.",
+     "strands": [
+      "power",
+      "abuse"
+     ],
+     "terms": [],
+     "loci": "GM I §2; I §4-5; I §13",
+     "links": []
+    },
+    {
+     "idea": "beauty",
+     "weight": 2,
+     "stance": "Beauty excites the will and is not disinterested.",
+     "note": "Nietzsche faults Kant for defining beauty from the spectator's side. He prefers Stendhal, for whom beauty promises happiness. Against Schopenhauer, he suggests that sensuality is transfigured in the aesthetic state, not removed. Schopenhauer wanted escape from a torture.",
+     "strands": [
+      "desire"
+     ],
+     "terms": [],
+     "loci": "GM III §6; III §8",
+     "links": []
     }
    ]
   },
@@ -4426,8 +5103,8 @@
     {
      "idea": "power",
      "weight": 2,
-     "stance": "Unchecked power over others hollows the man out.",
-     "note": "Kurtz gets his ivory by making tribes adore him and raiding with their help. Marlow says the wilderness found him out early because he was hollow at the core. His intelligence is clear, but his soul, alone with itself, has gone mad.",
+     "stance": "Power without outside checks exposes the hollowness already within.",
+     "note": "Kurtz threatens to kill the Russian for his ivory because nothing on earth can prevent him. Marlow says the wilderness took hold because Kurtz was hollow at the core. He suspects the manager, too, has nothing within him.",
      "strands": [
       "corrupts"
      ],
@@ -4483,6 +5160,93 @@
      ],
      "terms": [],
      "loci": "Part III",
+     "links": []
+    },
+    {
+     "idea": "nature",
+     "weight": 3,
+     "stance": "The wilderness is implacable, unreadable, and will outlast its invaders.",
+     "note": "Marlow sees the forest around the station waiting for a fantastic invasion to pass away. On the river its stillness is not peace but a brooding force. Hearing of Kurtz's hold on the Russian, he finds the jungle pitiless to human weakness.",
+     "strands": [
+      "indifferent"
+     ],
+     "terms": [],
+     "loci": "Part I; Part II; Part III",
+     "links": []
+    },
+    {
+     "idea": "temperance",
+     "weight": 2,
+     "stance": "Restraint is a mystery, found where least expected.",
+     "note": "The starving cannibal crew do not eat the whites aboard, and Marlow cannot explain their restraint. Kurtz, for all his eloquence, has none. The heads on stakes show it. Marlow says the helmsman died of the same lack.",
+     "strands": [
+      "self-mastery",
+      "excess"
+     ],
+     "terms": [],
+     "loci": "Part II; Part III",
+     "links": []
+    },
+    {
+     "idea": "custom",
+     "weight": 2,
+     "stance": "Neighbors and police hold up a goodness solitude tests.",
+     "note": "Marlow tells his listeners that neighbors, police and public opinion keep them in check. In utter solitude only innate strength and faithfulness remain. The Company's accountant keeps up his dress beside the grove of death, and Marlow half ironically calls it backbone.",
+     "strands": [
+      "ritual"
+     ],
+     "terms": [],
+     "loci": "Part I; Part II",
+     "links": []
+    },
+    {
+     "idea": "judgment",
+     "weight": 2,
+     "stance": "Kurtz's last cry is a true verdict and moral victory.",
+     "note": "Marlow says Kurtz summed up and judged with his final words, the horror. He hears candor and conviction in them. He calls the cry an affirmation, paid for by defeats and terrors, and gives it as grounds for his loyalty.",
+     "strands": [
+      "practical"
+     ],
+     "terms": [],
+     "loci": "Part III",
+     "links": []
+    },
+    {
+     "idea": "life-death",
+     "weight": 2,
+     "stance": "Life is futile, but dying may bring complete knowledge.",
+     "note": "Marlow wonders whether Kurtz relived every desire and surrender in a last moment of complete knowledge. He calls life merciless logic for a futile purpose. The helmsman dies silently, frowning as if at a sign the others cannot see.",
+     "strands": [
+      "unknown",
+      "vanity"
+     ],
+     "terms": [],
+     "loci": "Part II; Part III",
+     "links": []
+    },
+    {
+     "idea": "rhetoric",
+     "weight": 2,
+     "stance": "Noble eloquence can hide a barren heart.",
+     "note": "Kurtz's report stirs Marlow with burning noble words but offers no practical hints, until the scrawled call to exterminate. As Kurtz weakens, his voice stays strong. Marlow says his magnificent eloquence survived to hide the darkness of his heart.",
+     "strands": [
+      "hollow"
+     ],
+     "terms": [],
+     "loci": "Part II; Part III",
+     "links": []
+    },
+    {
+     "idea": "gender",
+     "weight": 2,
+     "stance": "Marlow thinks women live in illusions men should protect.",
+     "note": "After his aunt praises the civilizing mission, Marlow says women are out of touch with truth. He later says men must help them stay in their beautiful world. He acts on this by lying to the Intended, whose faith he will not destroy.",
+     "strands": [
+      "hierarchy",
+      "complement"
+     ],
+     "terms": [],
+     "loci": "Part I; Part II; Part III",
      "links": []
     }
    ]
@@ -4675,6 +5439,46 @@
    "idea": "empire",
    "id": "market",
    "label": "Conquest by trade"
+  },
+  {
+   "idea": "duty",
+   "id": "others",
+   "label": "Only duties to others are enforceable"
+  },
+  {
+   "idea": "desire",
+   "id": "pleasure",
+   "label": "Desire aims at pleasure"
+  },
+  {
+   "idea": "suffering",
+   "id": "remedy",
+   "label": "Suffering can be reduced"
+  },
+  {
+   "idea": "duty",
+   "id": "owed-dead",
+   "label": "What the living owe the dead"
+  },
+  {
+   "idea": "opposition",
+   "id": "apparent",
+   "label": "Opposites are only apparent"
+  },
+  {
+   "idea": "memory",
+   "id": "forgetting",
+   "label": "Forgetting as a strength"
+  },
+  {
+   "idea": "beauty",
+   "id": "desire",
+   "label": "Beauty stirs desire"
+  },
+  {
+   "idea": "rhetoric",
+   "id": "hollow",
+   "label": "Eloquence that hides emptiness"
   }
  ]
 }

@@ -778,8 +778,8 @@
         {
           "idea": "nature",
           "weight": 3,
-          "stance": "Nature names both the bond and the appetite.",
-          "note": "Edmund takes Nature for his goddess against the plague of custom that makes him a bastard. Lear calls on nature to curse his daughters and finds the storm indifferent. The word carries both the bond between kin and the appetite that breaks it.",
+          "stance": "Nature is claimed by both the bond and its breakers.",
+          "note": "Edmund takes Nature as his goddess against custom and the bar of bastardy. Lear asks the same goddess to make Goneril barren, then bids the storm crack nature's moulds. Albany says a nature that scorns its origin has no sure bounds.",
           "strands": [
             "norm",
             "convention",
@@ -899,14 +899,116 @@
         {
           "idea": "fate",
           "weight": 1,
-          "stance": "Men blame the stars for their own doings.",
-          "note": "Gloucester blames eclipses for the breaking of bonds. Edmund mocks this as the excellent foppery of the world, that we make stars guilty of our disasters. Later Gloucester says the gods kill us for sport, like boys with flies.",
+          "stance": "Characters dispute whether stars, gods or men cause ruin.",
+          "note": "Gloucester reads eclipses as omens, and Edmund mocks blaming a star for one's own character. Blinded, Gloucester says the gods kill us for sport. Kent holds that the stars govern our conditions. Edgar answers despair by saying men must endure until ripeness.",
           "strands": [
             "character",
             "decree"
           ],
           "terms": [],
           "loci": "1.2; 4.1",
+          "links": []
+        },
+        {
+          "idea": "duty",
+          "weight": 2,
+          "stance": "True service sometimes means defying the master.",
+          "note": "Kent risks his life to rebuke Lear's folly, then serves him in disguise after banishment. Gloucester helps the King against the Dukes' command. Cornwall's servant bids his master stop the blinding, calls this his best service, and dies resisting him.",
+          "strands": [
+            "conscience",
+            "station",
+            "filial"
+          ],
+          "terms": [],
+          "loci": "1.1; 3.3; 3.7; 5.3",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "Men call the gods just, cruel or kind.",
+          "note": "Lear asks the heavens to take his part. Blinded Gloucester says the gods kill us for sport. Albany sees divine judges in Cornwall's death. Edgar stages a miracle to restore his father's faith. Lear's question over dead Cordelia gets no answer.",
+          "strands": [
+            "theodicy",
+            "many-gods"
+          ],
+          "terms": [],
+          "loci": "2.4; 4.1; 4.2; 4.6; 5.3",
+          "links": []
+        },
+        {
+          "idea": "self",
+          "weight": 2,
+          "stance": "Without his place, a man no longer knows himself.",
+          "note": "Regan says Lear has only slenderly known himself. Treated as neither king nor father, he asks who can tell him who he is, and the Fool answers that he is Lear's shadow. Hunted Edgar says that as Edgar he is nothing.",
+          "strands": [
+            "know",
+            "social"
+          ],
+          "terms": [],
+          "loci": "1.1; 1.4; 2.3",
+          "links": []
+        },
+        {
+          "idea": "recognition",
+          "weight": 2,
+          "stance": "Lear knows his daughter once he drops the king.",
+          "note": "Lear wakes in Cordelia's care and asks not to be laughed at. Speaking as a man and admitting his folly, he says he thinks this lady is his child Cordelia. He had disowned her when she would not flatter him.",
+          "strands": [
+            "scene"
+          ],
+          "terms": [],
+          "loci": "4.7",
+          "links": []
+        },
+        {
+          "idea": "punishment",
+          "weight": 2,
+          "stance": "Vengeance is called for, but Cordelia answers with forgiveness.",
+          "note": "In the storm Lear bids the gods find out hidden criminals. Albany reads Cornwall's death as swift divine vengeance. Lear later expects Cordelia to repay his wrong and says she has cause to hate him. She answers that she has no cause.",
+          "strands": [
+            "divine",
+            "forgiveness"
+          ],
+          "terms": [],
+          "loci": "3.2; 4.2; 4.7; 5.3",
+          "links": []
+        },
+        {
+          "idea": "mind",
+          "weight": 2,
+          "stance": "Grief can break reason, and sanity must feel the grief.",
+          "note": "Lear prays not to go mad. In the storm he says the tempest in his mind drowns bodily feeling. The Physician prescribes rest and herbs to heal him. Gloucester envies his madness, because a sound mind must know its own sorrows.",
+          "strands": [
+            "embodied"
+          ],
+          "terms": [],
+          "loci": "1.5; 2.4; 3.4; 4.4; 4.6",
+          "links": []
+        },
+        {
+          "idea": "wealth",
+          "weight": 2,
+          "stance": "The rich should give their excess to those without enough.",
+          "note": "Lear in the storm tells the great to feel what wretches feel and give them their surplus. Gloucester prays that distribution undo excess, so each man has enough. The Fool says fathers with money bags find their children kind.",
+          "strands": [
+            "inequality",
+            "status"
+          ],
+          "terms": [],
+          "loci": "2.4; 3.4; 4.1; 4.6",
+          "links": []
+        },
+        {
+          "idea": "chance",
+          "weight": 2,
+          "stance": "Fortune's wheel turns, but hope in it often fails.",
+          "note": "Kent in the stocks asks Fortune to turn her wheel. Edgar reasons that the lowest can only rise, then meets his blinded father. The dying Edmund says the wheel has come full circle and brought him back to where he began.",
+          "strands": [
+            "fortune"
+          ],
+          "terms": [],
+          "loci": "2.2; 4.1; 5.3",
           "links": []
         }
       ]
@@ -970,8 +1072,8 @@
         {
           "idea": "fate",
           "weight": 2,
-          "stance": "The witches foretell; Macbeth chooses the murder.",
-          "note": "The witches name Macbeth king but not murderer. He first says chance may crown him without his stir, then lets his wife persuade him. Banquo hears the same sisters and does nothing. The deed is chosen.",
+          "stance": "Macbeth chooses murder, then fights the fate he trusted.",
+          "note": "Macbeth first says chance may crown him without his stir, then chooses murder. Once king, he will not accept the crown promised to Banquo's heirs. He calls fate into the list to fight him and sends murderers against Banquo.",
           "strands": [
             "character"
           ],
@@ -1044,14 +1146,99 @@
         {
           "idea": "good",
           "weight": 2,
-          "stance": "Evil is chosen knowingly, against plain conscience.",
-          "note": "Fair is foul to the witches, but Macbeth is never confused. He lists every reason against the murder, kinship, hospitality and Duncan's virtues, and foresees judgment. He does evil knowing it as evil, which is why he cannot say Amen.",
+          "stance": "Evil blurs the signs, yet Macbeth knowingly chooses it.",
+          "note": "The witches call fair foul. Macbeth at first cannot tell whether their soliciting is ill or good. Before the murder he sees the reasons against it: kinship, hospitality and Duncan's virtue. Later he holds that bad things strengthen themselves by ill.",
           "strands": [
             "will",
             "radical"
           ],
           "terms": [],
           "loci": "1.1; 1.7; 2.2",
+          "links": []
+        },
+        {
+          "idea": "life-death",
+          "weight": 2,
+          "stance": "To the murderer, life is empty and death is rest.",
+          "note": "After Duncan's murder Macbeth says nothing is serious in mortality, feigning grief but speaking truly. Later he envies Duncan, who sleeps well after life's fever. When his wife dies, he calls life a walking shadow and a poor player.",
+          "strands": [
+            "vanity"
+          ],
+          "terms": [],
+          "loci": "2.3; 3.2; 5.5",
+          "links": []
+        },
+        {
+          "idea": "sin",
+          "weight": 2,
+          "stance": "Murder stains the doer and cuts him off from blessing.",
+          "note": "Macbeth needs blessing after killing Duncan, but Amen sticks in his throat. He asks whether all Neptune's ocean could wash his hand clean, and thinks the blood would redden the seas. Lady Macbeth later smells blood that no perfume can sweeten.",
+          "strands": [
+            "pollution"
+          ],
+          "terms": [],
+          "loci": "2.2; 5.1",
+          "links": []
+        },
+        {
+          "idea": "memory",
+          "weight": 2,
+          "stance": "A fearful mind sees what is not there.",
+          "note": "Before the murder Macbeth sees a dagger and suspects it is a false creation of his heated brain. At the banquet he sees an apparition. Lady Macbeth calls it the painting of his fear, like the dagger before it.",
+          "strands": [
+            "deceiver"
+          ],
+          "terms": [],
+          "loci": "2.1; 3.4",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Bloodshed returns upon the one who began it.",
+          "note": "Before killing Duncan, Macbeth reasons that bloody instructions return to plague their inventor, and that even-handed justice brings the poisoned cup to his own lips. After the banquet he says blood will have blood, and that stones and trees expose murderers.",
+          "strands": [
+            "retribution"
+          ],
+          "terms": [],
+          "loci": "1.7; 3.4",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "To dare beyond human limits is to lose humanity.",
+          "note": "Macbeth first says he dares all that may become a man, and that whoever dares more is none. Later he goads the hired murderers differently. Men, like dogs, come in unequal ranks, he says, and they must prove their place by deeds.",
+          "strands": [
+            "limits"
+          ],
+          "terms": [],
+          "loci": "1.7; 3.1",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "Faces hide minds, and forbidden answers mislead.",
+          "note": "Duncan says no art can read the mind in the face, having trusted a traitor. Malcolm warns that foul things wear the look of grace. Macbeth demands answers from the witches even at the cost of universal ruin, and their riddles mislead him.",
+          "strands": [
+            "limits",
+            "forbidden"
+          ],
+          "terms": [],
+          "loci": "1.4; 4.1; 4.3",
+          "links": []
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "Crime wins the crown and forfeits a life worth having.",
+          "note": "Lady Macbeth finds that a desire gained by destruction brings only doubtful joy. Near the end Macbeth lists what should accompany old age: honour, love, obedience and friends. He knows he cannot expect them and will have curses and lip-service instead.",
+          "strands": [
+            "elusive"
+          ],
+          "terms": [],
+          "loci": "3.2; 5.3",
           "links": []
         }
       ]
@@ -1081,8 +1268,8 @@
         {
           "idea": "power",
           "weight": 3,
-          "stance": "Every rule on the island rests on usurpation.",
-          "note": "Antonio took Milan from a brother lost in his books. Sebastian is tempted to kill Alonso, and Caliban plots with drunkards against Prospero, who himself took the island. Every rule in the play rests on a usurpation, attempted or achieved.",
+          "stance": "Rule is easily usurped, and mastery depends on its means.",
+          "note": "Antonio took Milan while Prospero studied, and he urges Sebastian to seize a crown. Caliban calls Prospero a usurper and says his mastery lies in his books. In the storm the Boatswain says the waves care nothing for a king.",
           "strands": [
             "might",
             "sovereign"
@@ -1107,8 +1294,8 @@
         {
           "idea": "slavery",
           "weight": 2,
-          "stance": "The master calls his slave natural; the slave dissents.",
-          "note": "Prospero calls Caliban a born slave on whose nature nurture will not stick, and rules him with cramps. Ariel serves under a promise of freedom and the threat of being pegged in an oak. Caliban's revolt only finds a new master.",
+          "stance": "The master blames the slave's nature; the slave blames conquest.",
+          "note": "Prospero calls Caliban a born devil whom nurture cannot change. Caliban answers that he was his own king until Prospero took the island. Ariel serves under promise and threat. Caliban's revolt only exchanges one master for another.",
           "strands": [
             "natural",
             "conventional"
@@ -1156,8 +1343,8 @@
         {
           "idea": "justice",
           "weight": 3,
-          "stance": "The rarer action is in virtue, not vengeance.",
-          "note": "With his enemies helpless, Prospero is moved by Ariel's pity for them. He decides that the rarer action is in virtue than in vengeance and requires only their penitence. In the epilogue he asks the audience for the same pardon.",
+          "stance": "Forgive the wrong, but restore what was taken.",
+          "note": "Moved by Ariel's pity, Prospero sides with reason against fury and judges virtue rarer than vengeance. He forgives his enemies but requires his dukedom back from Antonio. In the epilogue he asks the audience for a like pardon.",
           "strands": [
             "mercy"
           ],
@@ -1174,8 +1361,8 @@
         {
           "idea": "liberty",
           "weight": 2,
-          "stance": "Everyone on the island begs release, even the master.",
-          "note": "Ariel asks for his liberty in the second scene and gets it in the last. Caliban sings of freedom while kneeling to a drunken butler. Ferdinand takes up servitude for love, and Prospero in the epilogue begs to be set free.",
+          "stance": "Some beg for freedom. Others mistake it or yield it.",
+          "note": "Ariel claims his promised liberty, is put off, and is freed at the end. Caliban hails freedom when he has only changed masters. Ferdinand accepts prison and service for Miranda. Prospero in the epilogue asks the audience to free him.",
           "strands": [
             "emancipation",
             "licence"
@@ -1206,6 +1393,92 @@
           ],
           "terms": [],
           "loci": "1.2; 3.1; 4.1",
+          "links": []
+        },
+        {
+          "idea": "fate",
+          "weight": 2,
+          "stance": "Providence turns shipwreck and loss into restoration.",
+          "note": "Prospero credits his survival to Providence and his opportunity to Fortune. Ariel, as a harpy, says the powers delay punishment but do not forget. Gonzalo concludes that the gods guided the voyage. Antonio, by contrast, invokes destiny to urge a murder.",
+          "strands": [
+            "providence"
+          ],
+          "terms": [],
+          "loci": "1.2; 2.1; 3.3; 5.1",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Whether nature is innocent or vile remains in dispute.",
+          "note": "Gonzalo imagines nature feeding an innocent people without toil or crime. Prospero says Caliban's inborn nature defeats all teaching. Yet Gonzalo finds the strange islanders gentler than most Europeans, and Prospero agrees that some men present are worse than devils.",
+          "strands": [
+            "human-nature",
+            "state"
+          ],
+          "terms": [],
+          "loci": "1.2; 2.1; 3.3; 4.1",
+          "links": []
+        },
+        {
+          "idea": "sin",
+          "weight": 2,
+          "stance": "Only heartfelt sorrow and a changed life avert ruin.",
+          "note": "Ariel appears as a harpy to three men of sin and names their wrong against Prospero. Only sorrow and a clear life can save them. Gonzalo sees their guilt working like a delayed poison. Antonio had earlier denied feeling any conscience.",
+          "strands": [
+            "repentance"
+          ],
+          "terms": [],
+          "loci": "2.1; 3.3",
+          "links": []
+        },
+        {
+          "idea": "government",
+          "weight": 2,
+          "stance": "A ruler who neglects governing invites his own overthrow.",
+          "note": "Prospero handed the government of Milan to his brother and gave himself to secret studies. He admits that this made him a stranger to his state and woke Antonio's ambition. Antonio played the duke until he believed he was one.",
+          "strands": [
+            "art"
+          ],
+          "terms": [],
+          "loci": "1.2",
+          "links": []
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Learning betters the mind but does not secure its ends.",
+          "note": "Prospero prized the bettering of his mind above worldly business, and it cost him his dukedom. He then taught Caliban and judged the pains all lost, because nurture would not stick. Caliban says he learned only how to curse.",
+          "strands": [
+            "liberal"
+          ],
+          "terms": [],
+          "loci": "1.2; 4.1",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Feeling another's pain should move us to mercy.",
+          "note": "Miranda suffers with those she sees suffer in the wreck. Ariel, though only air, is touched by the prisoners' afflictions. Prospero reasons that he, being of their kind, should be moved more, and he sets his reason against his fury.",
+          "strands": [
+            "moral-sentiment",
+            "trained"
+          ],
+          "terms": [],
+          "loci": "1.2; 5.1",
+          "links": []
+        },
+        {
+          "idea": "prudence",
+          "weight": 2,
+          "stance": "The favorable moment must be seized or lost.",
+          "note": "Prospero says his fortunes will droop forever if he neglects the star that now favors him. Antonio uses similar reasoning on Sebastian, saying the occasion calls him to a crown. The same counsel serves restoration in one case and treachery in the other.",
+          "strands": [
+            "timing"
+          ],
+          "terms": [],
+          "loci": "1.2; 2.1",
           "links": []
         }
       ]
@@ -2036,8 +2309,8 @@
         {
           "idea": "knowledge",
           "weight": 3,
-          "stance": "Doubt everything once to find what is certain.",
-          "note": "To found anything firm in the sciences, all former opinions are overthrown once. The senses, the waking world and even arithmetic are doubted by supposing a malicious demon of the utmost power. What survives this is certain.",
+          "stance": "Doubt finds a first certainty; God secures lasting knowledge.",
+          "note": "The First Meditation doubts the senses for past errors, waking life because of dreams, and arithmetic because an omnipotent creator might deceive. The Second finds one certainty, my existence. The Fifth holds that all perfect knowledge depends on knowing the true God.",
           "strands": [
             "certainty"
           ],
@@ -2239,8 +2512,8 @@
         {
           "idea": "memory",
           "weight": 1,
-          "stance": "No sure mark divides waking from dreaming.",
-          "note": "There are no certain marks to distinguish waking from sleep, so what the senses show may be a dream. The last Meditation dismisses the doubt as laughable: waking life is connected by memory as dreams never are.",
+          "stance": "Memory connects waking life and so separates it from dreams.",
+          "note": "The First Meditation finds sleep hard to distinguish from waking. The Sixth dismisses this doubt: memory never joins dreams with the other actions of life. Replying to Hobbes, Descartes adds that a dreamer cannot really connect dreams with ideas of past things.",
           "strands": [
             "dream"
           ],
@@ -2303,6 +2576,82 @@
               "note": "The scholastic axiom that nothing gives what it lacks is applied to ideas."
             }
           ]
+        },
+        {
+          "idea": "mathematics",
+          "weight": 2,
+          "stance": "Mathematical natures are eternal and not made by me.",
+          "note": "Arithmetic and geometry treat the simplest things, whether or not these exist. A triangle has a fixed and eternal nature even if no triangle exists. Hobbes objects that only the names last. Descartes replies that names cannot replace eternal truth.",
+          "strands": [
+            "demonstration",
+            "forms"
+          ],
+          "terms": [],
+          "loci": "Med. I; Med. V; Objection XIV and Answer",
+          "links": []
+        },
+        {
+          "idea": "being",
+          "weight": 2,
+          "stance": "Substances exist of themselves; only God's essence includes existence.",
+          "note": "A stone and a mind are both substances, though one is extended and the other thinks. Sensing and imagining are modes that need a substance. Reality has degrees, from modes through finite substances to infinite substance. Only God's essence includes existence.",
+          "strands": [
+            "substance",
+            "essence-existence"
+          ],
+          "terms": [],
+          "loci": "Med. III; Med. V; Med. VI; Answers to Objections II and IX",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Man is a finite union of mind and body.",
+          "note": "Descartes places himself between God and nothing, bearing God's image yet liable to error. Pain, hunger and thirst show that his mind is blended with his body, unlike a mariner in a ship. Human nature is finite and cannot know everything.",
+          "strands": [
+            "image",
+            "microcosm"
+          ],
+          "terms": [],
+          "loci": "Med. III; Med. IV; Med. VI",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "Error and sin are privations, not God's work.",
+          "note": "The Fourth Meditation asks how a perfect God could make a being that errs. The privation lies in my misuse of free will, not in the faculty God gave. A universe with some fallible parts may be more perfect as a whole.",
+          "strands": [
+            "privation",
+            "will"
+          ],
+          "terms": [],
+          "loci": "Med. IV",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Nature is God's order, but its teachings need examination.",
+          "note": "Nature in general means God or the order God made, so its teaching holds some truth. Blind natural inclination differs from the indubitable natural light. Final causes are useless in natural philosophy, because a finite mind cannot presume to discover God's designs.",
+          "strands": [
+            "order"
+          ],
+          "terms": [],
+          "loci": "Med. III; Med. IV; Med. VI",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 1,
+          "stance": "Reasoning joins the things signified, not mere words.",
+          "note": "Hobbes suggests that reasoning only links names by the word \"is\" and tells nothing of the nature of things. Descartes replies that it joins what words signify. Speakers of different languages can reason about the same things.",
+          "strands": [
+            "calculation"
+          ],
+          "terms": [],
+          "loci": "Objection IV and Answer",
+          "links": []
         }
       ]
     },
@@ -4025,6 +4374,94 @@
           "terms": [],
           "loci": "§§95-99; §132",
           "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 2,
+          "stance": "Force without right makes a state of war.",
+          "note": "Force used without right begins a state of war, with or without a common judge. The victim may kill an aggressor when no appeal can come in time. A ruler who uses lawless force makes war on his own people.",
+          "strands": [
+            "just",
+            "social"
+          ],
+          "terms": [],
+          "loci": "ch. 3, §§19-21; §155; §207; §232",
+          "links": []
+        },
+        {
+          "idea": "monarchy",
+          "weight": 2,
+          "stance": "Absolute monarchy is inconsistent with civil society.",
+          "note": "An absolute prince shares no common judge with his subjects, so they remain in a state of nature. Early peoples chose single rulers by consent, not divine right. A king who acts without lawful authority may be resisted like any other man.",
+          "strands": [
+            "limited"
+          ],
+          "terms": [],
+          "loci": "§13; §§74-76; §§90-94; §§105-112; §§200-206; §§237-239",
+          "links": []
+        },
+        {
+          "idea": "power",
+          "weight": 2,
+          "stance": "No one can transfer more power than he has.",
+          "note": "Legislative power is only the pooled power of members, who never had arbitrary power to give. Even absolute military command is limited by its purpose and gives no right to a soldier's goods. Prerogative is legitimate only for doing good.",
+          "strands": [
+            "legitimate",
+            "for-good"
+          ],
+          "terms": [],
+          "loci": "§92; §§135-139; §§159-166; §222",
+          "links": []
+        },
+        {
+          "idea": "citizen",
+          "weight": 2,
+          "stance": "No one is born the subject of any government.",
+          "note": "A child is born under a father's care, not under a government, and chooses a society at the age of discretion. Using a country's land or roads gives tacit consent to obey its laws. Only express compact makes a member.",
+          "strands": [
+            "rights"
+          ],
+          "terms": [],
+          "loci": "§73; §§116-122",
+          "links": []
+        },
+        {
+          "idea": "empire",
+          "weight": 2,
+          "stance": "Conquest gives no title to govern a people.",
+          "note": "Conquest no more founds a government than demolishing a house builds a new one. A just conqueror gains power only over the lives of those who fought. Greek Christians, descended from the land's ancient possessors, may justly cast off Turkish rule.",
+          "strands": [
+            "decolonize",
+            "critique"
+          ],
+          "terms": [],
+          "loci": "ch. 16, §§175-196",
+          "links": []
+        },
+        {
+          "idea": "duty",
+          "weight": 2,
+          "stance": "Everyone must preserve himself and, where possible, others.",
+          "note": "People are God's property, so each must preserve himself and, when his own life is not at stake, the rest of mankind. No one may give another a right to destroy him. Grown children owe parents lasting honour, but not obedience.",
+          "strands": [
+            "divine",
+            "filial"
+          ],
+          "terms": [],
+          "loci": "§6; §66; §168",
+          "links": []
+        },
+        {
+          "idea": "history",
+          "weight": 1,
+          "stance": "What has been does not prove what ought to be.",
+          "note": "Fathers of families gradually became monarchs, but this gives fathers no natural right to rule. Records of a state of nature are scarce because government precedes writing. Rome and Venice serve as examples of governments begun by free agreement.",
+          "strands": [
+            "critique"
+          ],
+          "terms": [],
+          "loci": "§76; §§101-103; §115",
+          "links": []
         }
       ]
     },
@@ -4718,6 +5155,104 @@
               "note": "The rule that every significant name stands for an idea is denied."
             }
           ]
+        },
+        {
+          "idea": "being",
+          "weight": 3,
+          "stance": "To exist is either to perceive or to be perceived.",
+          "note": "Being names two wholly different kinds, active spirits and inert ideas, which share only the name. Existence abstracted from perceiving and being perceived is a contradiction. Real things differ from chimeras by strength, order and coherence, though both exist in a mind.",
+          "strands": [
+            "appearance",
+            "many-senses"
+          ],
+          "terms": [],
+          "loci": "PHK §§3, 33, 81, 89, 139",
+          "links": []
+        },
+        {
+          "idea": "science",
+          "weight": 2,
+          "stance": "Science finds general rules, not the producing causes of things.",
+          "note": "To explain a phenomenon is to show that it conforms to general laws of nature. The natural philosopher knows efficient causes no better than others do. He sees wider analogies and can predict. Attraction, for example, names only an observed effect.",
+          "strands": [
+            "limits"
+          ],
+          "terms": [],
+          "loci": "PHK §§58-66, 101-109",
+          "links": []
+        },
+        {
+          "idea": "mathematics",
+          "weight": 2,
+          "stance": "Arithmetic concerns signs, not abstract numbers.",
+          "note": "Arithmetic uses signs to reckon particular things, and studying it apart from use is trifling. Mathematicians deduce rigorously but share the common errors about abstraction and matter. Useful geometry stands firm when infinitesimals are given up.",
+          "strands": [
+            "convention"
+          ],
+          "terms": [],
+          "loci": "PHK Introduction §16; §§118-132",
+          "links": []
+        },
+        {
+          "idea": "infinity",
+          "weight": 2,
+          "stance": "No finite extension contains infinitely many parts.",
+          "note": "A finite extension is an idea, so it has only the parts that can be perceived. Infinite divisibility is therefore a contradiction, and infinitesimals are rejected. If matter were infinitely divisible, every unperceived body would be infinite and without shape.",
+          "strands": [
+            "paradox"
+          ],
+          "terms": [],
+          "loci": "PHK §47; §§123-132",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "Belief in matter is the main support of atheism.",
+          "note": "Atheist and irreligious systems are built on material substance and fall when it is removed. Scripture speaks of bodies only in the ordinary sense and never asserts the philosophers' matter. Objections to the Resurrection also vanish once a body's identity rests on perceived qualities.",
+          "strands": [
+            "reason"
+          ],
+          "terms": [],
+          "loci": "PHK §§82, 92-96, 133",
+          "links": []
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "False principles, not weak faculties, lead philosophers into doubt.",
+          "note": "Those who leave common sense for speculation often end in paradox and skepticism. The Introduction blames false principles, since we have \"first raised a dust\". The book therefore examines first principles, and it closes by giving God and duty first place in study.",
+          "strands": [
+            "critique",
+            "handmaid"
+          ],
+          "terms": [],
+          "loci": "PHK Introduction §§1-4, 17; §156",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Nature is no agent distinct from God.",
+          "note": "A productive Nature apart from God is called a \"vain chimera\" introduced by heathens. Nature is only the lawful series of sensations God imprints on minds. He does not need organs and mechanisms, but they serve the regular order that guides human life.",
+          "strands": [
+            "order"
+          ],
+          "terms": [],
+          "loci": "PHK §§60-66, 150-151",
+          "links": []
+        },
+        {
+          "idea": "time",
+          "weight": 1,
+          "stance": "Time is nothing apart from the succession of ideas.",
+          "note": "Abstract, uniform time cannot be conceived. The duration of a finite spirit is measured by the ideas and actions that succeed one another in its mind. It follows that the soul always thinks, since its existence cannot be separated from its thinking.",
+          "strands": [
+            "mind"
+          ],
+          "terms": [],
+          "loci": "PHK §§97-98",
+          "links": []
         }
       ]
     },
@@ -5490,6 +6025,11 @@
       "idea": "cause",
       "id": "set-aside",
       "label": "Causes set aside for measurable laws"
+    },
+    {
+      "idea": "man",
+      "id": "limits",
+      "label": "Human limits and their overstepping"
     }
   ]
 }

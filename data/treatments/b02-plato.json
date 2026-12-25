@@ -507,6 +507,67 @@
               "note": "The Apology left the fate of the soul open. Meno asserts on priestly authority that it is reborn."
             }
           ]
+        },
+        {
+          "idea": "wisdom",
+          "weight": 2,
+          "stance": "Other goods benefit us only when wisdom guides their use.",
+          "note": "Socrates argues that external goods and qualities of soul help when rightly used and harm when wrongly used. Wisdom makes the difference and leads the soul to happiness. Since virtue is profitable, he infers that it is wholly or partly wisdom.",
+          "strands": [
+            "practical"
+          ],
+          "terms": [],
+          "loci": "87d-89a",
+          "links": []
+        },
+        {
+          "idea": "government",
+          "weight": 2,
+          "stance": "Statesmen have guided cities by right opinion, not by wisdom.",
+          "note": "Socrates says Themistocles and other statesmen governed by right opinion. That is why they could not make others like themselves. He compares them to diviners. A statesman able to teach statesmanship would be a reality among shadows.",
+          "strands": [
+            "art"
+          ],
+          "terms": [],
+          "loci": "99b-100a",
+          "links": []
+        },
+        {
+          "idea": "gender",
+          "weight": 2,
+          "stance": "Women and men are good by the same virtues.",
+          "note": "Meno gives woman a separate virtue: ordering the house and obeying her husband. Socrates replies that both sexes need temperance and justice to be good. Meno agrees, and Socrates concludes that all people are good in the same way.",
+          "strands": [
+            "equal-capacity",
+            "hierarchy"
+          ],
+          "terms": [],
+          "loci": "71e-73c",
+          "links": []
+        },
+        {
+          "idea": "prophecy",
+          "weight": 1,
+          "stance": "Prophets speak many truths without knowing what they say.",
+          "note": "Socrates says diviners and prophets utter truths by divine inspiration, without understanding them. He places poets and statesmen in the same class. The comparison explains how people can speak and act rightly without knowledge.",
+          "strands": [
+            "inspired"
+          ],
+          "terms": [],
+          "loci": "99b-d",
+          "links": []
+        },
+        {
+          "idea": "wealth",
+          "weight": 1,
+          "stance": "Getting gold and silver is not in itself virtue.",
+          "note": "Meno has tied virtue to the power of getting good things. Socrates answers that gaining gold and silver is no more virtue than going without them. What counts is whether justice accompanies the gaining or the forgoing.",
+          "strands": [
+            "external"
+          ],
+          "terms": [],
+          "loci": "78c-79a",
+          "links": []
         }
       ]
     },
@@ -791,6 +852,95 @@
               "note": "Meno's friendly dialectic by agreed terms becomes a rule: only the answerer's own assent counts."
             }
           ]
+        },
+        {
+          "idea": "virtue",
+          "weight": 2,
+          "stance": "The virtue of each thing comes from its proper order.",
+          "note": "Callicles calls luxury and licence virtue when a man has the means for them. Socrates answers that virtue comes through order and art, not chance. The temperate man is therefore also just, courageous and holy, and so completely good.",
+          "strands": [
+            "unity",
+            "revalued",
+            "knowledge"
+          ],
+          "terms": [],
+          "loci": "460a-c; 491e-492e; 506c-507c",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "The good is the end of all our actions.",
+          "note": "Socrates argues with Polus that indifferent things are done for the sake of the good. Callicles later concedes that the good is the end of every action. Pleasure must then be sought for the good, not the good for pleasure.",
+          "strands": [
+            "end",
+            "unharmed"
+          ],
+          "terms": [],
+          "loci": "467e-468c; 499e-500a; 522e",
+          "links": []
+        },
+        {
+          "idea": "will",
+          "weight": 2,
+          "stance": "We will the end, not the means; none wills evil.",
+          "note": "Socrates gets Polus to agree that a man who acts for some end wills the end, not the act. Later he recalls to Callicles that all wrongdoing is involuntary. Avoiding it therefore takes power and art, not just the wish.",
+          "strands": [
+            "good-end"
+          ],
+          "terms": [],
+          "loci": "467c-468e; 509d-510a",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "A disordered soul's desires must be restrained, not fed.",
+          "note": "Callicles says the true life lets desires grow to the utmost and uses courage and intelligence to satisfy them. Socrates compares a bad soul to a sick body whose appetites need control. The good citizen reshapes the people's desires instead of gratifying them.",
+          "strands": [
+            "appetite",
+            "restless"
+          ],
+          "terms": [],
+          "loci": "491e-494a; 505a-b; 517b-c",
+          "links": []
+        },
+        {
+          "idea": "soul",
+          "weight": 2,
+          "stance": "Depravity of the soul is the greatest of evils.",
+          "note": "Socrates ranks vice in the soul above poverty and disease, which harm only estate and body. The soul should govern the body and has its own art of care, politics. After death it is laid bare, still marked by its deeds.",
+          "strands": [
+            "care",
+            "immortal"
+          ],
+          "terms": [],
+          "loci": "464b-465d; 477a-e; 524b-525a",
+          "links": []
+        },
+        {
+          "idea": "life-death",
+          "weight": 2,
+          "stance": "Living well matters more than living long.",
+          "note": "Socrates says being saved from the sea or the law courts does not profit a bad man. A true man leaves his length of life to God. Socrates also reports a saying that we are now dead and the body is our tomb.",
+          "strands": [
+            "soul-life"
+          ],
+          "terms": [],
+          "loci": "492e-493a; 511b-513a; 522e; 524b",
+          "links": []
+        },
+        {
+          "idea": "democracy",
+          "weight": 2,
+          "stance": "Winning the people's favor means becoming like them.",
+          "note": "Socrates tells Callicles that power in Athens requires true likeness to the Demus, at risk to the soul. Speakers must echo the people's own spirit. He also reports the charge that Pericles' payments made the Athenians idle, cowardly and talkative.",
+          "strands": [
+            "mob"
+          ],
+          "terms": [],
+          "loci": "512e-513c; 515e",
+          "links": []
         }
       ]
     },
@@ -1048,6 +1198,94 @@
           "terms": [],
           "loci": "108c-114c",
           "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "Pure knowledge comes to the mind alone, perhaps after death.",
+          "note": "Socrates says the purest knowledge of essences belongs to the mind working without the body. It comes after death or not at all. Simmias would sail through life on the best human theory. Socrates will not insist that his myth is exact.",
+          "strands": [
+            "forms",
+            "limits"
+          ],
+          "terms": [],
+          "loci": "65e-67b; 75e-76a; 85c-d; 114d",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 2,
+          "stance": "Blame your own lack of skill, not argument itself.",
+          "note": "After the objections of Simmias and Cebes, Socrates warns against becoming haters of argument. People trust arguments without skill, are disappointed, and then blame all reasoning. He invites his friends to resist him. At the end he still urges them to re-examine first principles.",
+          "strands": [
+            "misology"
+          ],
+          "terms": [],
+          "loci": "89c-91c; 107a-b",
+          "links": []
+        },
+        {
+          "idea": "punishment",
+          "weight": 2,
+          "stance": "Souls pay after death for the wrongs they did.",
+          "note": "In the closing myth, those who lived neither well nor ill are purified by paying for their wrongs. Grave but curable offenders return to Tartarus until their victims grant mercy. The impure soul wanders alone, without companion or guide.",
+          "strands": [
+            "divine",
+            "forgiveness"
+          ],
+          "terms": [],
+          "loci": "81d-e; 108a-c; 113d-114b",
+          "links": []
+        },
+        {
+          "idea": "courage",
+          "weight": 2,
+          "stance": "Only the philosopher faces death without being driven by fear.",
+          "note": "Socrates says ordinary people face death only because they fear something worse, so they are brave through fear. The philosopher's courage comes from care for the soul's purity. Phaedo reports that Socrates took the poison without fear or change of colour.",
+          "strands": [
+            "knowledge",
+            "endurance"
+          ],
+          "terms": [],
+          "loci": "58e; 68b-69c; 83e; 117b-c",
+          "links": []
+        },
+        {
+          "idea": "self",
+          "weight": 2,
+          "stance": "The real Socrates is the one reasoning, not the corpse.",
+          "note": "Socrates remarks that Crito takes him for the dead body he will soon see. He insists that he is the one now conversing and arguing. To say that Socrates is being buried is false speech, and false speech harms the soul.",
+          "strands": [
+            "soul"
+          ],
+          "terms": [],
+          "loci": "115c-116a",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Fear and grief at death should be calmed by reason.",
+          "note": "Cebes says a child within us fears death like a hobgoblin, and Socrates prescribes daily charming. The philosophic soul calms passion and follows reason. When his friends weep at the poison, Socrates rebukes them, and they are ashamed.",
+          "strands": [
+            "disturbance",
+            "trained"
+          ],
+          "terms": [],
+          "loci": "77e-78a; 84a-b; 117c-e",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "Bodily desires hinder truth and bind the soul to body.",
+          "note": "Socrates says the body fills us with loves, lusts and fears that disturb inquiry. Wars come from love of money, which is sought for the body's sake. A soul fascinated by bodily desires thinks only bodily things real and departs impure.",
+          "strands": [
+            "appetite"
+          ],
+          "terms": [],
+          "loci": "66b-d; 81b-e",
+          "links": []
         }
       ]
     },
@@ -1208,7 +1446,7 @@
           "idea": "temperance",
           "weight": 2,
           "stance": "True self-command is proof against beauty and wine.",
-          "note": "Alcibiades tells how he tried to trade his beauty for Socrates' wisdom and spent a night under his cloak in vain. Socrates called the offer gold for bronze. He also outdrinks everyone and is never drunk. Alcibiades calls this restraint an insult.",
+          "note": "Alcibiades tells how he offered his beauty for Socrates' wisdom and was refused. Socrates called the trade gold for bronze. Alcibiades still wondered at his temperance. Socrates could enjoy a feast and, when compelled, outdrink anyone.",
           "strands": [
             "self-mastery"
           ],
@@ -1304,6 +1542,92 @@
           ],
           "terms": [],
           "loci": "207d-208b",
+          "links": []
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "All desire happiness, and contemplating Beauty is the best life.",
+          "note": "Aristophanes says our race would be happy if each person regained his original love. Diotima says the happy are so by possessing good things, and no further reason is needed. She places the best human life in contemplating absolute beauty.",
+          "strands": [
+            "contemplation"
+          ],
+          "terms": [],
+          "loci": "193c-d; 204e-205a; 211d-212a",
+          "links": []
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Wisdom cannot be poured in; love must be guided upward.",
+          "note": "Socrates jokes to Agathon that wisdom does not flow by touch from the fuller to the emptier. Diotima describes a soul pregnant with virtue teaching a noble companion. An instructor must lead the young lover by ordered stages from one body toward wisdom.",
+          "strands": [
+            "turning"
+          ],
+          "terms": [],
+          "loci": "175d-e; 209b-c; 210a-e",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Shame and love of fame drive great deeds.",
+          "note": "Phaedrus says neither cities nor persons do good work without a sense of honor and dishonor, which love implants best. Diotima traces heroic sacrifice to hope of undying fame. Alcibiades recalls Socrates urging that the prize for valor go to him instead.",
+          "strands": [
+            "shame",
+            "glory"
+          ],
+          "terms": [],
+          "loci": "178c-179b; 208c-e; 220d-e",
+          "links": []
+        },
+        {
+          "idea": "rhetoric",
+          "weight": 2,
+          "stance": "Praise should tell the truth, not merely sound fine.",
+          "note": "After Agathon's Gorgias-like speech, Socrates objects that the speakers only appeared to praise Love. He says praise must select from what is true. Alcibiades later reports that Socrates' plain words move souls more than Pericles does and expose their self-neglect.",
+          "strands": [
+            "flattery",
+            "true"
+          ],
+          "terms": [],
+          "loci": "198b-199b; 215c-216a; 221d-222a",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "People love only what they take to be good.",
+          "note": "Diotima denies that lovers seek their own or their other half as such. They seek it only if it is good. Pausanias earlier claims that actions, love included, are neither good nor evil in themselves but become so by how they are done.",
+          "strands": [
+            "end"
+          ],
+          "terms": [],
+          "loci": "180e-181a; 205d-206a",
+          "links": []
+        },
+        {
+          "idea": "virtue",
+          "weight": 2,
+          "stance": "True virtue is born from the sight of Beauty itself.",
+          "note": "Pausanias holds that yielding to a lover is noble only for the sake of virtue. Agathon credits Love with justice, temperance, courage and wisdom. Diotima says that whoever beholds true beauty brings forth true virtue and becomes a friend of God.",
+          "strands": [
+            "cardinal"
+          ],
+          "terms": [],
+          "loci": "184c-185b; 196b-197b; 212a",
+          "links": []
+        },
+        {
+          "idea": "custom",
+          "weight": 1,
+          "stance": "Customs about love reveal the character of peoples and rulers.",
+          "note": "Pausanias compares how different cities treat love between males. In Ionia and other places under barbarian rule it is held dishonorable. He explains that such rulers want subjects poor in spirit and fear the strong bonds that love, philosophy and gymnastics breed.",
+          "strands": [
+            "relativity"
+          ],
+          "terms": [],
+          "loci": "182a-d",
           "links": []
         }
       ]
@@ -2108,6 +2432,79 @@
               "note": "Meno's rule that definition comes before other questions is applied to the composing of speeches."
             }
           ]
+        },
+        {
+          "idea": "truth",
+          "weight": 3,
+          "stance": "Only one who knows the truth can handle probability well.",
+          "note": "Teachers of rhetoric say courts care only for what is probable. Socrates answers Tisias that the probable persuades by resembling truth, so the knower of truth finds resemblances best. He also tells Phaedrus to weigh a saying's truth, not its speaker.",
+          "strands": [
+            "correspondence"
+          ],
+          "terms": [],
+          "loci": "259e-262c; 272d-273e; 275b-c",
+          "links": []
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "Temperance is reasoned opinion ruling over the desire for pleasure.",
+          "note": "Lysias' non-lover boasts of being his own master. Socrates' first speech defines temperance as reasoned opinion ruling desire. His second speech gives self-mastery to lovers: those who enslave the vicious part of the soul live in happiness and harmony.",
+          "strands": [
+            "self-mastery"
+          ],
+          "terms": [],
+          "loci": "230e-234c; 237d-238a; 256a-b",
+          "links": []
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Serious teaching writes justice and goodness in the learner's soul.",
+          "note": "The inspired lover imitates his god and leads the beloved toward the same nature. Later Socrates says only principles of justice and goodness taught orally, and written in the soul, are complete. Written works merely remind.",
+          "strands": [
+            "turning"
+          ],
+          "terms": [],
+          "loci": "252e-253b; 276e-278b",
+          "links": []
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "Wisdom belongs to God; humans can only love it.",
+          "note": "Socrates says no one can speak properly on anything without philosophy. He credits Pericles' eloquence partly to inquiry learned from Anaxagoras. Writers who know the truth and can defend their work deserve the name lovers of wisdom, not wise.",
+          "strands": [
+            "examined"
+          ],
+          "terms": [],
+          "loci": "261a; 269e-270a; 278d",
+          "links": []
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "A discourse should be composed like a living creature.",
+          "note": "Criticizing Lysias' speech, Socrates says a discourse needs a body, head and feet that fit one another and the whole. Tragedy likewise requires fitting arrangement. Those who know only the preliminary devices mistake them for the art itself.",
+          "strands": [
+            "techne"
+          ],
+          "terms": [],
+          "loci": "264c; 268c-269c",
+          "links": []
+        },
+        {
+          "idea": "prudence",
+          "weight": 2,
+          "stance": "Calculating self-interest is a poor substitute for inspired love.",
+          "note": "Lysias' speech praises the non-lover, who gives favors with his own interest in view and never regrets them. Socrates' second speech rejects this worldly prudence. It breeds vulgar qualities that the crowd praises and harms the soul after death.",
+          "strands": [
+            "self-interest",
+            "lower"
+          ],
+          "terms": [],
+          "loci": "230e-234c; 256e-257a",
+          "links": []
         }
       ]
     },
@@ -2673,6 +3070,26 @@
       "idea": "good",
       "id": "unharmed",
       "label": "The good person cannot be harmed"
+    },
+    {
+      "idea": "prophecy",
+      "id": "inspired",
+      "label": "Prophecy without understanding"
+    },
+    {
+      "idea": "will",
+      "id": "good-end",
+      "label": "Everyone wills the good"
+    },
+    {
+      "idea": "reasoning",
+      "id": "misology",
+      "label": "Distrust of argument"
+    },
+    {
+      "idea": "self",
+      "id": "soul",
+      "label": "The self is the soul"
     }
   ]
 }
