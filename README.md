@@ -72,7 +72,7 @@ four entries, and anything in an entry that does not match the sources.
 
 ## What the data is
 
-The entries were drafted by an AI model from general knowledge of the books. A model then read the 159
+About two thirds of the entries were drafted by an AI model from general knowledge of the books. A model then read the 159
 books that have a usable free text, corrected the entries those texts did not bear out and added others
 from them. Each added entry was then judged again against the text around its passages, and 78 of the
 1,202 were corrected. The quotations in `data/passages` come from that reading and were matched to the text by a
