@@ -338,9 +338,17 @@
             "disturbance",
             "trained"
           ],
-          "terms": [],
+          "terms": [
+            "humaine-condition"
+          ],
           "loci": "I.18; II.2; II.31; III.4; III.10",
-          "links": []
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "transforms",
+              "note": "Admires the Stoics and advises diversion instead of combat."
+            }
+          ]
         },
         {
           "idea": "honor",
@@ -353,7 +361,13 @@
           ],
           "terms": [],
           "loci": "I.31; I.39; I.41; I.46; II.16; III.2",
-          "links": []
+          "links": [
+            {
+              "to": "cicero",
+              "type": "rejects",
+              "note": "Attacks the love of glory in Cicero while keeping the conscience he praised."
+            }
+          ]
         },
         {
           "idea": "soul",
@@ -366,7 +380,13 @@
           ],
           "terms": [],
           "loci": "I.39; II.12; II.17; III.5; III.13",
-          "links": []
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "rejects",
+              "note": "The two halves belong together, and philosophy should not divide them."
+            }
+          ]
         },
         {
           "idea": "religion",
@@ -376,7 +396,9 @@
           "strands": [
             "inner"
           ],
-          "terms": [],
+          "terms": [
+            "fides"
+          ],
           "loci": "I.56; II.12; II.19; III.12",
           "links": []
         },
@@ -390,7 +412,13 @@
           ],
           "terms": [],
           "loci": "I.23; II.17; III.9; III.12",
-          "links": []
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "develops",
+              "note": "The evils of civil strife become a reason to distrust all innovation."
+            }
+          ]
         },
         {
           "idea": "pleasure",
@@ -402,7 +430,13 @@
           ],
           "terms": [],
           "loci": "I.20; I.30; II.20; III.5; III.13",
-          "links": []
+          "links": [
+            {
+              "to": "lucretius",
+              "type": "develops",
+              "note": "Pleasure as nature's guide is kept, with moderation as its seasoning."
+            }
+          ]
         },
         {
           "idea": "truth",
@@ -412,7 +446,9 @@
           "strands": [
             "sought"
           ],
-          "terms": [],
+          "terms": [
+            "que-sais-je"
+          ],
           "loci": "I.9; II.17; II.18; III.8; III.11",
           "links": []
         },
@@ -427,7 +463,13 @@
           ],
           "terms": [],
           "loci": "I.24; II.37; III.13",
-          "links": []
+          "links": [
+            {
+              "to": "hippocrates",
+              "type": "rejects",
+              "note": "The art's own uncertainty is a reason to leave illness to nature."
+            }
+          ]
         }
       ]
     },
@@ -448,7 +490,7 @@
           "links": [
             {
               "to": "oresteia",
-              "type": "transforms",
+              "type": "parallels",
               "note": "The son bound to avenge a father returns, with no court to end the cycle."
             }
           ]
@@ -527,8 +569,8 @@
           "links": [
             {
               "to": "aristotle-poetics",
-              "type": "develops",
-              "note": "Imitation of action restated as a mirror, then used as a trap for guilt."
+              "type": "parallels",
+              "note": "Drama is again an imitation of action, here called a mirror and then used as a trap for guilt."
             }
           ]
         },
@@ -599,7 +641,13 @@
           ],
           "terms": [],
           "loci": "1.2; 2.2; 3.2; 3.4",
-          "links": []
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "parallels",
+              "note": "Horatio is praised for a steadiness that Hamlet cannot reach."
+            }
+          ]
         },
         {
           "idea": "sin",
@@ -624,7 +672,13 @@
           ],
           "terms": [],
           "loci": "4.4; 5.2",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "The hero ready to die for honour is admired and shown fighting over nothing."
+            }
+          ]
         },
         {
           "idea": "world",
@@ -661,7 +715,13 @@
           ],
           "terms": [],
           "loci": "3.4; 5.1",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "parallels",
+              "note": "Hamlet tells his mother that practice can almost change nature."
+            }
+          ]
         },
         {
           "idea": "ritual",
@@ -673,7 +733,13 @@
           ],
           "terms": [],
           "loci": "4.5; 5.1",
-          "links": []
+          "links": [
+            {
+              "to": "antigone",
+              "type": "parallels",
+              "note": "Both show harm spreading from a death not properly mourned."
+            }
+          ]
         },
         {
           "idea": "chance",
@@ -893,7 +959,13 @@
           ],
           "terms": [],
           "loci": "I.Preface; I.47-48; II.12; II.26",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-poetics",
+              "type": "develops",
+              "note": "Keeps probability as fiction's rule and applies it to prose romances."
+            }
+          ]
         },
         {
           "idea": "justice",
@@ -920,7 +992,13 @@
           ],
           "terms": [],
           "loci": "I.20; I.36; II.6; II.32; II.42",
-          "links": []
+          "links": [
+            {
+              "to": "analects",
+              "type": "parallels",
+              "note": "Both ground nobility in conduct rather than birth, with no historical contact between them."
+            }
+          ]
         },
         {
           "idea": "desire",
@@ -931,7 +1009,9 @@
             "mimetic",
             "restless"
           ],
-          "terms": [],
+          "terms": [
+            "locura"
+          ],
           "loci": "I.24-26; I.33-35",
           "links": []
         },
@@ -946,7 +1026,13 @@
           ],
           "terms": [],
           "loci": "I.20; II.4; II.17; II.28",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "develops",
+              "note": "Quotes the mean between cowardice and rashness and leans toward rashness."
+            }
+          ]
         },
         {
           "idea": "history",
@@ -957,9 +1043,17 @@
             "exemplary",
             "particular"
           ],
-          "terms": [],
+          "terms": [
+            "desengano"
+          ],
           "loci": "I.9; I.13; I.49; II.3",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-poetics",
+              "type": "develops",
+              "note": "Repeats the distinction between history and poetry and then plays with it."
+            }
+          ]
         }
       ]
     },
@@ -1085,7 +1179,7 @@
             {
               "to": "erasmus",
               "type": "develops",
-              "note": "The licensed fool who alone tells princes the truth comes from Folly's oration."
+              "note": "The licensed fool who alone tells princes the truth is described in Folly's oration."
             }
           ]
         },
@@ -1152,7 +1246,13 @@
           ],
           "terms": [],
           "loci": "1.1; 1.4; 2.3",
-          "links": []
+          "links": [
+            {
+              "to": "oedipus",
+              "type": "parallels",
+              "note": "Both kings learn who they are by losing what they were."
+            }
+          ]
         },
         {
           "idea": "recognition",
@@ -1164,7 +1264,13 @@
           ],
           "terms": [],
           "loci": "4.7",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-poetics",
+              "type": "develops",
+              "note": "Recognition again comes with reversal, but it arrives too late to save anyone."
+            }
+          ]
         },
         {
           "idea": "punishment",
@@ -1214,7 +1320,13 @@
           ],
           "terms": [],
           "loci": "2.2; 4.1; 5.3",
-          "links": []
+          "links": [
+            {
+              "to": "chaucer",
+              "type": "parallels",
+              "note": "The wheel still turns, and the hope that it turns upward is disappointed."
+            }
+          ]
         }
       ]
     },
@@ -1371,7 +1483,13 @@
           ],
           "terms": [],
           "loci": "2.3; 3.2; 5.5",
-          "links": []
+          "links": [
+            {
+              "to": "ecclesiastes",
+              "type": "parallels",
+              "note": "Both call life empty; for Macbeth his own crimes have made it so."
+            }
+          ]
         },
         {
           "idea": "sin",
@@ -1407,7 +1525,13 @@
           ],
           "terms": [],
           "loci": "1.7; 3.4",
-          "links": []
+          "links": [
+            {
+              "to": "oresteia",
+              "type": "parallels",
+              "note": "Blood calls for blood in both; no court ends it in Scotland."
+            }
+          ]
         },
         {
           "idea": "man",
@@ -1510,7 +1634,7 @@
           "links": [
             {
               "to": "aristotle-politics",
-              "type": "develops",
+              "type": "parallels",
               "note": "Prospero's claim that nurture cannot stick restates the slave by nature."
             }
           ]
@@ -1623,7 +1747,13 @@
           ],
           "terms": [],
           "loci": "1.2; 2.1; 3.3; 4.1",
-          "links": []
+          "links": [
+            {
+              "to": "montaigne",
+              "type": "develops",
+              "note": "Gonzalo borrows the essay on cannibals; Caliban puts it in doubt."
+            }
+          ]
         },
         {
           "idea": "sin",
@@ -1934,7 +2064,9 @@
             "abuse",
             "signs"
           ],
-          "terms": [],
+          "terms": [
+            "idola"
+          ],
           "loci": "I.14; I.43; I.59-60",
           "links": []
         },
@@ -1958,9 +2090,17 @@
           "strands": [
             "distorts"
           ],
-          "terms": [],
+          "terms": [
+            "idola"
+          ],
           "loci": "Preface; I.41; I.46; I.49; I.97; II.15; II.32",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-de-anima",
+              "type": "rejects",
+              "note": "The mind does not simply receive forms; left alone it bends what it receives."
+            }
+          ]
         },
         {
           "idea": "art",
@@ -1972,7 +2112,13 @@
           ],
           "terms": [],
           "loci": "I.75; I.88; II.29; II.35; II.50",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "Aristotle's art imitates and completes nature; Bacon's can also rival and surpass it."
+            }
+          ]
         },
         {
           "idea": "religion",
@@ -2008,7 +2154,13 @@
           ],
           "terms": [],
           "loci": "I.66; II.8; II.40; II.48; II.50",
-          "links": []
+          "links": [
+            {
+              "to": "lucretius",
+              "type": "parallels",
+              "note": "Both hold that matter is never destroyed."
+            }
+          ]
         },
         {
           "idea": "astronomy",
@@ -2021,7 +2173,13 @@
           ],
           "terms": [],
           "loci": "I.45; II.5; II.35-36; II.39; II.46; II.48",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "Denies that heaven and earth move by different kinds of motion."
+            }
+          ]
         }
       ]
     },
@@ -2155,7 +2313,13 @@
           ],
           "terms": [],
           "loci": "ch. 6-8; ch. 17; Second Disquisition to Riolan; Letters I and IV",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "Keeps the maxim that nature does nothing in vain and sets it above Galen."
+            }
+          ]
         },
         {
           "idea": "knowledge",
@@ -2179,7 +2343,13 @@
           ],
           "terms": [],
           "loci": "Second Disquisition to Riolan; Letter II",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "rejects",
+              "note": "Dissection and trial outrank deductions from accepted causes."
+            }
+          ]
         },
         {
           "idea": "reasoning",
@@ -2201,7 +2371,9 @@
           "strands": [
             "body"
           ],
-          "terms": [],
+          "terms": [
+            "circulatio"
+          ],
           "loci": "Introduction; ch. 5; ch. 17; Second Disquisition to Riolan",
           "links": []
         },
@@ -2227,7 +2399,13 @@
           ],
           "terms": [],
           "loci": "ch. 12; ch. 15; Second Disquisition to Riolan",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-de-anima",
+              "type": "develops",
+              "note": "Passions are again bodily events, now observed as changes in the pulse."
+            }
+          ]
         },
         {
           "idea": "monarchy",
@@ -2431,7 +2609,9 @@
           "strands": [
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "clara-et-distincta"
+          ],
           "loci": "Part IV; Part VI",
           "links": []
         },
@@ -2443,7 +2623,9 @@
           "strands": [
             "cogito"
           ],
-          "terms": [],
+          "terms": [
+            "cogito"
+          ],
           "loci": "Part IV",
           "links": []
         },
@@ -2456,7 +2638,9 @@
             "separable",
             "machine"
           ],
-          "terms": [],
+          "terms": [
+            "bon-sens"
+          ],
           "loci": "Part IV; Part V",
           "links": []
         },
@@ -2488,7 +2672,13 @@
           ],
           "terms": [],
           "loci": "Part III",
-          "links": []
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "develops",
+              "note": "Takes over the Stoic rule to change one's desires before the order of the world."
+            }
+          ]
         },
         {
           "idea": "medicine",
@@ -2512,7 +2702,13 @@
           ],
           "terms": [],
           "loci": "Part II; Part VI",
-          "links": []
+          "links": [
+            {
+              "to": "bacon",
+              "type": "develops",
+              "note": "Knowledge again grows by shared experiment over generations."
+            }
+          ]
         },
         {
           "idea": "hypothesis",
@@ -2712,7 +2908,13 @@
           ],
           "terms": [],
           "loci": "First Day; Third Day, on accelerated motion; Fourth Day, after Theorem I",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "transforms",
+              "note": "Demonstration still makes a science, but its principles are confirmed by experiment."
+            }
+          ]
         },
         {
           "idea": "nature",
@@ -2749,7 +2951,13 @@
           ],
           "terms": [],
           "loci": "First Day; Third Day, on uniform and naturally accelerated motion",
-          "links": []
+          "links": [
+            {
+              "to": "euclid",
+              "type": "develops",
+              "note": "A definition may be freely chosen, but a science of motion must check it against nature."
+            }
+          ]
         },
         {
           "idea": "knowledge",
@@ -2762,7 +2970,13 @@
           ],
           "terms": [],
           "loci": "Fourth Day, after Proposition VII; Second Day; First Day",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "Knowing through causes still leads to new results without further experiment."
+            }
+          ]
         },
         {
           "idea": "beauty",
@@ -2774,7 +2988,13 @@
           ],
           "terms": [],
           "loci": "First Day, closing discussion of strings and musical intervals",
-          "links": []
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "Consonance still rests on number, now explained by pulses that strike the ear together."
+            }
+          ]
         },
         {
           "idea": "logic",
@@ -2786,7 +3006,13 @@
           ],
           "terms": [],
           "loci": "Second Day, after the propositions on beams",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-discourse",
+              "type": "parallels",
+              "note": "Agrees that logic checks arguments but does not find them."
+            }
+          ]
         }
       ]
     },
@@ -3076,7 +3302,13 @@
           ],
           "terms": [],
           "loci": "Med. I; Med. V; Objection XIV and Answer",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "transforms",
+              "note": "What seems remembered belongs to true natures the mind finds in itself."
+            }
+          ]
         },
         {
           "idea": "being",
@@ -3087,9 +3319,18 @@
             "substance",
             "essence-existence"
           ],
-          "terms": [],
+          "terms": [
+            "substantia",
+            "essentia"
+          ],
           "loci": "Med. III; Med. V; Med. VI; Answers to Objections II and IX",
-          "links": []
+          "links": [
+            {
+              "to": "anselm",
+              "type": "transforms",
+              "note": "Existence belongs to God's essence alone, now inside a system of independent substances."
+            }
+          ]
         },
         {
           "idea": "man",
@@ -3100,7 +3341,10 @@
             "image",
             "microcosm"
           ],
-          "terms": [],
+          "terms": [
+            "res-cogitans",
+            "res-extensa"
+          ],
           "loci": "Med. III; Med. IV; Med. VI",
           "links": []
         },
@@ -3113,9 +3357,17 @@
             "privation",
             "will"
           ],
-          "terms": [],
+          "terms": [
+            "voluntas"
+          ],
           "loci": "Med. IV",
-          "links": []
+          "links": [
+            {
+              "to": "augustine-confessions",
+              "type": "develops",
+              "note": "Error, like evil, is a lack for which God is not responsible."
+            }
+          ]
         },
         {
           "idea": "nature",
@@ -3125,7 +3377,9 @@
           "strands": [
             "order"
           ],
-          "terms": [],
+          "terms": [
+            "lumen-naturale"
+          ],
           "loci": "Med. III; Med. IV; Med. VI",
           "links": []
         },
@@ -3137,7 +3391,9 @@
           "strands": [
             "calculation"
           ],
-          "terms": [],
+          "terms": [
+            "lumen-naturale"
+          ],
           "loci": "Objection IV and Answer",
           "links": []
         }
@@ -3489,7 +3745,13 @@
           ],
           "terms": [],
           "loci": "Lev. ch. 14; ch. 21; ch. 27; ch. 29; Review and Conclusion",
-          "links": []
+          "links": [
+            {
+              "to": "cicero",
+              "type": "rejects",
+              "note": "Obedience is owed for protection and ends when protection ends."
+            }
+          ]
         },
         {
           "idea": "science",
@@ -3513,7 +3775,13 @@
           ],
           "terms": [],
           "loci": "Lev. ch. 34; ch. 45; ch. 46",
-          "links": []
+          "links": [
+            {
+              "to": "lucretius",
+              "type": "develops",
+              "note": "Again only bodies exist, now used against scholastic \"separated essences\"."
+            }
+          ]
         },
         {
           "idea": "monarchy",
@@ -3524,9 +3792,17 @@
             "best",
             "absolute"
           ],
-          "terms": [],
+          "terms": [
+            "commonwealth"
+          ],
           "loci": "Lev. ch. 18; ch. 19; ch. 20",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "rejects",
+              "note": "Kingship is preferred for joining private and public interest and not for the king's virtue."
+            }
+          ]
         },
         {
           "idea": "prophecy",
@@ -3551,7 +3827,13 @@
           ],
           "terms": [],
           "loci": "Lev. ch. 38; ch. 44",
-          "links": []
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "rejects",
+              "note": "The soul is not immortal by nature; resurrection is God's gift."
+            }
+          ]
         },
         {
           "idea": "god",
@@ -3563,7 +3845,13 @@
           ],
           "terms": [],
           "loci": "Lev. ch. 3; ch. 11; ch. 31; ch. 34; ch. 46",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-meditations",
+              "type": "rejects",
+              "note": "We have no idea of the infinite; we know only that a first cause exists."
+            }
+          ]
         },
         {
           "idea": "honor",
@@ -3575,7 +3863,13 @@
           ],
           "terms": [],
           "loci": "Lev. ch. 10; ch. 13; ch. 18",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "rejects",
+              "note": "Honour is a price set by others' need of one's power and not a prize for virtue."
+            }
+          ]
         }
       ]
     },
@@ -3839,9 +4133,17 @@
             "mercy",
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "iustitia"
+          ],
           "loci": "PL Books 3, 10 and 12",
-          "links": []
+          "links": [
+            {
+              "to": "anselm",
+              "type": "develops",
+              "note": "Justice requires satisfaction, and the Son offers to pay it."
+            }
+          ]
         },
         {
           "idea": "government",
@@ -3852,7 +4154,9 @@
             "divine",
             "by-virtue"
           ],
-          "terms": [],
+          "terms": [
+            "fides"
+          ],
           "loci": "PL Books 3, 5 and 6",
           "links": []
         },
@@ -3866,7 +4170,13 @@
           ],
           "terms": [],
           "loci": "PL Books 2, 10, 11 and 12",
-          "links": []
+          "links": [
+            {
+              "to": "romans",
+              "type": "develops",
+              "note": "Death still enters by sin, and Adam learns that it is also a release."
+            }
+          ]
         },
         {
           "idea": "religion",
@@ -3880,7 +4190,13 @@
           ],
           "terms": [],
           "loci": "PL Books 3, 11 and 12",
-          "links": []
+          "links": [
+            {
+              "to": "luther",
+              "type": "develops",
+              "note": "The inner freedom of faith is turned against any power that forces conscience."
+            }
+          ]
         },
         {
           "idea": "war",
@@ -3893,7 +4209,13 @@
           ],
           "terms": [],
           "loci": "PL Books 1, 2, 6 and 11",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "rejects",
+              "note": "Martial glory is called the false heroism of an earlier epic."
+            }
+          ]
         },
         {
           "idea": "tyranny",
@@ -3906,7 +4228,13 @@
           ],
           "terms": [],
           "loci": "PL Book 12; tyrant's plea in Book 4",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The tyrant within again comes before the tyrant outside."
+            }
+          ]
         },
         {
           "idea": "world",
@@ -3918,7 +4246,13 @@
           ],
           "terms": [],
           "loci": "PL Books 2, 3 and 7",
-          "links": []
+          "links": [
+            {
+              "to": "genesis",
+              "type": "develops",
+              "note": "Creation by the Word is kept, now working on a Chaos that comes from God."
+            }
+          ]
         },
         {
           "idea": "matter",
@@ -3930,7 +4264,13 @@
           ],
           "terms": [],
           "loci": "PL Book 5, Raphael's talk with Adam",
-          "links": []
+          "links": [
+            {
+              "to": "augustine-confessions",
+              "type": "rejects",
+              "note": "Matter comes from God himself, and spirit differs from it by degree."
+            }
+          ]
         }
       ]
     },
@@ -4211,9 +4551,17 @@
             "inner",
             "tolerance"
           ],
-          "terms": [],
+          "terms": [
+            "misere"
+          ],
           "loci": "B185, B245, B430, B435, B556",
-          "links": []
+          "links": [
+            {
+              "to": "augustine-city",
+              "type": "develops",
+              "note": "Christianity is defended as the one account that fits human greatness and misery."
+            }
+          ]
         },
         {
           "idea": "sign",
@@ -4226,7 +4574,13 @@
           ],
           "terms": [],
           "loci": "Section X, B642, B670, B677; B570; B767",
-          "links": []
+          "links": [
+            {
+              "to": "augustine-confessions",
+              "type": "develops",
+              "note": "Charity is again the one meaning to which every figure leads."
+            }
+          ]
         },
         {
           "idea": "prophecy",
@@ -4238,7 +4592,13 @@
           ],
           "terms": [],
           "loci": "Section XI, B705 to B733; B570; B761; B837",
-          "links": []
+          "links": [
+            {
+              "to": "augustine-city",
+              "type": "develops",
+              "note": "Fulfilled prophecy is again the chief proof, now addressed to a sceptic."
+            }
+          ]
         },
         {
           "idea": "desire",
@@ -4250,9 +4610,17 @@
             "restless",
             "lack"
           ],
-          "terms": [],
+          "terms": [
+            "misere"
+          ],
           "loci": "B135, B139, B425, B437",
-          "links": []
+          "links": [
+            {
+              "to": "augustine-confessions",
+              "type": "develops",
+              "note": "Restlessness is kept and measured: only an infinite object could fill the gap."
+            }
+          ]
         },
         {
           "idea": "truth",
@@ -4263,7 +4631,9 @@
             "parrhesia",
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "deus-absconditus"
+          ],
           "loci": "B100, B582, B843, B864, B920",
           "links": []
         },
@@ -4276,7 +4646,9 @@
             "complement",
             "dialectical"
           ],
-          "terms": [],
+          "terms": [
+            "misere"
+          ],
           "loci": "B394, B684, B765, B862",
           "links": []
         },
@@ -4288,7 +4660,9 @@
           "strands": [
             "vanity"
           ],
-          "terms": [],
+          "terms": [
+            "amour-propre"
+          ],
           "loci": "B147, B150, B404",
           "links": []
         },
@@ -4661,9 +5035,18 @@
             "substance",
             "essence-existence"
           ],
-          "terms": [],
+          "terms": [
+            "substantia",
+            "causa-sui"
+          ],
           "loci": "Ethics ID3; IP20; IP24; IIP7S",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-meditations",
+              "type": "transforms",
+              "note": "Takes the independence of substance strictly, so only one can exist."
+            }
+          ]
         },
         {
           "idea": "nature",
@@ -4673,9 +5056,18 @@
           "strands": [
             "order"
           ],
-          "terms": [],
+          "terms": [
+            "natura",
+            "deus-sive-natura"
+          ],
           "loci": "Ethics IP29S; I Appendix; III Preface",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "Nature has no ends and nothing in it is a defect."
+            }
+          ]
         },
         {
           "idea": "love",
@@ -4685,7 +5077,10 @@
           "strands": [
             "devotion"
           ],
-          "terms": [],
+          "terms": [
+            "amor",
+            "affectus"
+          ],
           "loci": "Ethics IIIP13S; IIIP43; III Def. of the Affects 6; IVP46S; VP19",
           "links": []
         },
@@ -4699,9 +5094,17 @@
             "rational",
             "political"
           ],
-          "terms": [],
+          "terms": [
+            "natura"
+          ],
           "loci": "Ethics IIP10C; III Preface; IVP4C; IVP18S; IVP35C1",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-meditations",
+              "type": "rejects",
+              "note": "Man is no kingdom within a kingdom; the same laws hold in him as elsewhere."
+            }
+          ]
         },
         {
           "idea": "religion",
@@ -4712,9 +5115,17 @@
             "superstition",
             "reason"
           ],
-          "terms": [],
+          "terms": [
+            "religio"
+          ],
           "loci": "Ethics I Appendix; IVP37S1; IVP63S; VP41S",
-          "links": []
+          "links": [
+            {
+              "to": "lucretius",
+              "type": "develops",
+              "note": "Fear remains the root of superstition; religion proper follows from understanding."
+            }
+          ]
         },
         {
           "idea": "pleasure",
@@ -4724,7 +5135,9 @@
           "strands": [
             "perfection"
           ],
-          "terms": [],
+          "terms": [
+            "affectus"
+          ],
           "loci": "Ethics IIIP11S; III Def. of the Affects 2-3; IVP41; IVP45S; IV Appendix 31",
           "links": []
         },
@@ -4736,9 +5149,18 @@
           "strands": [
             "extension"
           ],
-          "terms": [],
+          "terms": [
+            "res-extensa",
+            "substantia"
+          ],
           "loci": "Ethics IP15S; IIP2",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-meditations",
+              "type": "transforms",
+              "note": "Extension is no created substance but one way God is."
+            }
+          ]
         },
         {
           "idea": "universal",
@@ -4750,7 +5172,13 @@
           ],
           "terms": [],
           "loci": "Ethics IIP40S1; IIP48S; IV Preface",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "rejects",
+              "note": "Universal notions are what remains when memory cannot hold the particulars."
+            }
+          ]
         }
       ]
     },
@@ -5037,9 +5465,17 @@
           "strands": [
             "axioms"
           ],
-          "terms": [],
+          "terms": [
+            "hypotheses-non-fingo"
+          ],
           "loci": "Axioms, or Laws of Motion, with Scholium; Book III, Introduction and Prop. XIII",
-          "links": []
+          "links": [
+            {
+              "to": "euclid",
+              "type": "develops",
+              "note": "Sets out laws of motion as axioms, but takes them from experiment."
+            }
+          ]
         },
         {
           "idea": "knowledge",
@@ -5050,7 +5486,9 @@
             "limits",
             "causes"
           ],
-          "terms": [],
+          "terms": [
+            "hypotheses-non-fingo"
+          ],
           "loci": "Scholium to the Definitions; General Scholium",
           "links": []
         },
@@ -5062,9 +5500,17 @@
           "strands": [
             "order"
           ],
-          "terms": [],
+          "terms": [
+            "regulae-philosophandi"
+          ],
           "loci": "Book III, Rules of Reasoning in Philosophy, Rules I-III",
-          "links": []
+          "links": [
+            {
+              "to": "copernicus",
+              "type": "develops",
+              "note": "The simplicity of nature becomes a rule for admitting causes."
+            }
+          ]
         },
         {
           "idea": "sense",
@@ -5074,7 +5520,9 @@
           "strands": [
             "beyond"
           ],
-          "terms": [],
+          "terms": [
+            "spatium-absolutum"
+          ],
           "loci": "Scholium to the Definitions; Book III, Prop. VII, Cor. 1",
           "links": []
         },
@@ -5086,7 +5534,9 @@
           "strands": [
             "natural"
           ],
-          "terms": [],
+          "terms": [
+            "hypotheses-non-fingo"
+          ],
           "loci": "Book III, General Scholium",
           "links": []
         }
@@ -5348,9 +5798,17 @@
             "just",
             "social"
           ],
-          "terms": [],
+          "terms": [
+            "state-of-nature"
+          ],
           "loci": "ch. 3, §§19-21; §155; §207; §232",
-          "links": []
+          "links": [
+            {
+              "to": "hobbes",
+              "type": "rejects",
+              "note": "War is force without right and is distinguished from the state of nature."
+            }
+          ]
         },
         {
           "idea": "monarchy",
@@ -5362,7 +5820,13 @@
           ],
           "terms": [],
           "loci": "§13; §§74-76; §§90-94; §§105-112; §§200-206; §§237-239",
-          "links": []
+          "links": [
+            {
+              "to": "hobbes",
+              "type": "rejects",
+              "note": "A ruler under no judge is still in the state of nature toward his subjects."
+            }
+          ]
         },
         {
           "idea": "power",
@@ -5375,7 +5839,13 @@
           ],
           "terms": [],
           "loci": "§92; §§135-139; §§159-166; §222",
-          "links": []
+          "links": [
+            {
+              "to": "hobbes",
+              "type": "rejects",
+              "note": "No one can hand over an absolute power that he never had over himself."
+            }
+          ]
         },
         {
           "idea": "citizen",
@@ -5387,7 +5857,13 @@
           ],
           "terms": [],
           "loci": "§73; §§116-122",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "rejects",
+              "note": "Membership comes from consent, not from birth into a city that exists by nature."
+            }
+          ]
         },
         {
           "idea": "empire",
@@ -5400,7 +5876,13 @@
           ],
           "terms": [],
           "loci": "ch. 16, §§175-196",
-          "links": []
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "rejects",
+              "note": "Strength does not create a right to rule the conquered."
+            }
+          ]
         },
         {
           "idea": "duty",
@@ -5411,9 +5893,17 @@
             "divine",
             "filial"
           ],
-          "terms": [],
+          "terms": [
+            "lex-naturalis"
+          ],
           "loci": "§6; §66; §168",
-          "links": []
+          "links": [
+            {
+              "to": "hobbes",
+              "type": "rejects",
+              "note": "The law of nature already obliges us to spare others before any sovereign exists."
+            }
+          ]
         },
         {
           "idea": "history",
@@ -5803,7 +6293,13 @@
           ],
           "terms": [],
           "loci": "Essay IV.ii.2-7; IV.xvii.2-18",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "rejects",
+              "note": "People reasoned before the syllogism; reason's work is finding the idea that connects two others."
+            }
+          ]
         },
         {
           "idea": "truth",
@@ -5815,7 +6311,13 @@
           ],
           "terms": [],
           "loci": "Essay II.xxxii; IV.iv.3; IV.v; IV.viii",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "Truth still lies in joining and separating, now of signs."
+            }
+          ]
         },
         {
           "idea": "sense",
@@ -5828,7 +6330,13 @@
           ],
           "terms": [],
           "loci": "Essay II.i.3; IV.ii.14; IV.xi.1-9",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-meditations",
+              "type": "rejects",
+              "note": "The senses' witness to outside things is certain enough to be called knowledge."
+            }
+          ]
         },
         {
           "idea": "custom",
@@ -5839,9 +6347,17 @@
             "relativity",
             "critique"
           ],
-          "terms": [],
+          "terms": [
+            "tabula-rasa"
+          ],
           "loci": "Essay I.iii.9-26; II.xxxiii; IV.xx.9",
-          "links": []
+          "links": [
+            {
+              "to": "montaigne",
+              "type": "develops",
+              "note": "Uses the variety of customs to deny that moral rules are innate."
+            }
+          ]
         },
         {
           "idea": "law",
@@ -5867,7 +6383,13 @@
           ],
           "terms": [],
           "loci": "Essay II.i.10-19; II.xix.4; II.xxvii.25; IV.iii.6",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-meditations",
+              "type": "rejects",
+              "note": "The soul need not always think, any more than the body must always move."
+            }
+          ]
         },
         {
           "idea": "mathematics",
@@ -5879,7 +6401,13 @@
           ],
           "terms": [],
           "loci": "Essay III.xi.16; IV.ii.9-10; IV.iii.18-20; IV.iv.6-7; IV.xii.7-8",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-discourse",
+              "type": "develops",
+              "note": "Extends mathematical demonstration to morality."
+            }
+          ]
         },
         {
           "idea": "time",
@@ -5892,7 +6420,13 @@
           ],
           "terms": [],
           "loci": "Essay II.xiv",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "transforms",
+              "note": "Time still counts change, now the change of ideas in the mind."
+            }
+          ]
         }
       ]
     },
@@ -6040,7 +6574,9 @@
             "revelation",
             "forbidden"
           ],
-          "terms": [],
+          "terms": [
+            "inclinacion"
+          ],
           "loci": "Reply",
           "links": []
         },
@@ -6064,7 +6600,9 @@
           "strands": [
             "envy"
           ],
-          "terms": [],
+          "terms": [
+            "inclinacion"
+          ],
           "loci": "Reply",
           "links": []
         },
@@ -6076,7 +6614,9 @@
           "strands": [
             "essence"
           ],
-          "terms": [],
+          "terms": [
+            "inclinacion"
+          ],
           "loci": "Reply",
           "links": []
         },
@@ -6294,9 +6834,17 @@
             "appearance",
             "many-senses"
           ],
-          "terms": [],
+          "terms": [
+            "esse-est-percipi"
+          ],
           "loci": "PHK §§3, 33, 81, 89, 139",
-          "links": []
+          "links": [
+            {
+              "to": "locke-essay",
+              "type": "rejects",
+              "note": "Removes the unknown support Locke left under qualities; to exist is to perceive or be perceived."
+            }
+          ]
         },
         {
           "idea": "science",
@@ -6320,7 +6868,13 @@
           ],
           "terms": [],
           "loci": "PHK Introduction §16; §§118-132",
-          "links": []
+          "links": [
+            {
+              "to": "locke-essay",
+              "type": "rejects",
+              "note": "No abstract idea of number stands behind the signs we count with."
+            }
+          ]
         },
         {
           "idea": "infinity",
@@ -6332,7 +6886,13 @@
           ],
           "terms": [],
           "loci": "PHK §47; §§123-132",
-          "links": []
+          "links": [
+            {
+              "to": "newton",
+              "type": "rejects",
+              "note": "Finite lines contain no infinity of parts, so the new calculus rests on nothing perceived."
+            }
+          ]
         },
         {
           "idea": "religion",
@@ -6369,7 +6929,13 @@
           ],
           "terms": [],
           "loci": "PHK §§60-66, 150-151",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "Nature has no inner agency; it is the order in which God gives us ideas."
+            }
+          ]
         },
         {
           "idea": "time",
@@ -6381,7 +6947,13 @@
           ],
           "terms": [],
           "loci": "PHK §§97-98",
-          "links": []
+          "links": [
+            {
+              "to": "locke-essay",
+              "type": "develops",
+              "note": "Removes any time beyond the succession of ideas."
+            }
+          ]
         }
       ]
     },
@@ -6666,9 +7238,17 @@
           "strands": [
             "actual"
           ],
-          "terms": [],
+          "terms": [
+            "monade"
+          ],
           "loci": "§§64-67",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "Matter is not only divisible without end but actually so divided."
+            }
+          ]
         },
         {
           "idea": "truth",
@@ -6681,7 +7261,13 @@
           ],
           "terms": [],
           "loci": "§46",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-meditations",
+              "type": "rejects",
+              "note": "Eternal truths do not depend on God's choice."
+            }
+          ]
         },
         {
           "idea": "good",
@@ -6693,7 +7279,13 @@
           ],
           "terms": [],
           "loci": "§§41-42",
-          "links": []
+          "links": [
+            {
+              "to": "augustine-city",
+              "type": "develops",
+              "note": "Imperfection comes from the creature's limits and needs no evil source."
+            }
+          ]
         },
         {
           "idea": "punishment",
@@ -6716,7 +7308,9 @@
             "image",
             "rational"
           ],
-          "terms": [],
+          "terms": [
+            "monade"
+          ],
           "loci": "§§29-30; §83",
           "links": []
         },
@@ -6729,7 +7323,9 @@
             "charity",
             "devotion"
           ],
-          "terms": [],
+          "terms": [
+            "caritas"
+          ],
           "loci": "§90",
           "links": []
         }

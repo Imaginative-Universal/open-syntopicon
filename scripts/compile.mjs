@@ -30,9 +30,6 @@ for (const b of batches) {
   }
 }
 for (const b of batches) {
-  for (const p of checkBatch(b, { ideas, works, lexicon }, { strict: false })) {
-    if (!/already exists in the lexicon/.test(p)) warnings.push(`${b.file}: ${p}`);  // repeats are pooled below
-  }
   for (const t of b.newTerms ?? []) {
     if (!t.id || !t.term || !LANGS[t.lang]) continue;
     if (termById.has(t.id)) {
@@ -44,6 +41,11 @@ for (const b of batches) {
     const term = { id: t.id, term: t.term, translit: t.translit || '', lang: t.lang,
       ideas: (t.ideas ?? []).filter((i) => ideaById.has(i)), gloss: t.gloss || '' };
     lexicon.push(term); termById.set(term.id, term);
+  }
+}
+for (const b of batches) {
+  for (const p of checkBatch(b, { ideas, works, lexicon }, { strict: false })) {
+    if (!/already exists in the lexicon/.test(p)) warnings.push(`${b.file}: ${p}`);  // repeats are pooled below
   }
 }
 

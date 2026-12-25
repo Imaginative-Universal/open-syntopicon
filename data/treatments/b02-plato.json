@@ -225,9 +225,17 @@
           "strands": [
             "unknown"
           ],
-          "terms": [],
+          "terms": [
+            "psyche"
+          ],
           "loci": "29a-b; 40a-41d; 42a",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Achilles is quoted as someone who did not let death weigh against what is right."
+            }
+          ]
         },
         {
           "idea": "duty",
@@ -238,9 +246,17 @@
             "divine",
             "station"
           ],
-          "terms": [],
+          "terms": [
+            "dikaiosyne"
+          ],
           "loci": "28b-30b; 37e-38a",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Cites Achilles, but the post to be held is justice rather than vengeance."
+            }
+          ]
         },
         {
           "idea": "good",
@@ -250,7 +266,9 @@
           "strands": [
             "unharmed"
           ],
-          "terms": [],
+          "terms": [
+            "agathon"
+          ],
           "loci": "30c-d; 41c-d",
           "links": []
         },
@@ -262,7 +280,9 @@
           "strands": [
             "rule-of-law"
           ],
-          "terms": [],
+          "terms": [
+            "nomos"
+          ],
           "loci": "19a; 32a-c; 35c",
           "links": []
         },
@@ -274,9 +294,18 @@
           "strands": [
             "true"
           ],
-          "terms": [],
+          "terms": [
+            "aletheia",
+            "peitho"
+          ],
           "loci": "17a-18a; 34b-35d; 38d-e",
-          "links": []
+          "links": [
+            {
+              "to": "clouds",
+              "type": "rejects",
+              "note": "Socrates denies that he makes the weaker argument stronger."
+            }
+          ]
         },
         {
           "idea": "punishment",
@@ -286,9 +315,17 @@
           "strands": [
             "cure"
           ],
-          "terms": [],
+          "terms": [
+            "dike"
+          ],
           "loci": "25c-26a; 39c-d",
-          "links": []
+          "links": [
+            {
+              "to": "oresteia",
+              "type": "rejects",
+              "note": "Someone who does wrong unwillingly needs teaching and not suffering."
+            }
+          ]
         },
         {
           "idea": "democracy",
@@ -298,9 +335,17 @@
           "strands": [
             "mob"
           ],
-          "terms": [],
+          "terms": [
+            "demokratia"
+          ],
           "loci": "31c-32c",
-          "links": []
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "develops",
+              "note": "The danger of opposing an assembly is now told by the man it condemned."
+            }
+          ]
         },
         {
           "idea": "poetry",
@@ -310,9 +355,17 @@
           "strands": [
             "inspired"
           ],
-          "terms": [],
+          "terms": [
+            "mania"
+          ],
           "loci": "22a-c",
-          "links": []
+          "links": [
+            {
+              "to": "odyssey",
+              "type": "transforms",
+              "note": "The Muse's gift remains, now as a sign that poets do not know what they say."
+            }
+          ]
         }
       ]
     },
@@ -516,7 +569,10 @@
           "strands": [
             "practical"
           ],
-          "terms": [],
+          "terms": [
+            "phronesis",
+            "arete"
+          ],
           "loci": "87d-89a",
           "links": []
         },
@@ -528,7 +584,9 @@
           "strands": [
             "art"
           ],
-          "terms": [],
+          "terms": [
+            "doxa"
+          ],
           "loci": "99b-100a",
           "links": []
         },
@@ -541,7 +599,9 @@
             "equal-capacity",
             "hierarchy"
           ],
-          "terms": [],
+          "terms": [
+            "arete"
+          ],
           "loci": "71e-73c",
           "links": []
         },
@@ -553,7 +613,9 @@
           "strands": [
             "inspired"
           ],
-          "terms": [],
+          "terms": [
+            "mania"
+          ],
           "loci": "99b-d",
           "links": []
         },
@@ -565,7 +627,9 @@
           "strands": [
             "external"
           ],
-          "terms": [],
+          "terms": [
+            "arete"
+          ],
           "loci": "78c-79a",
           "links": []
         }
@@ -863,7 +927,11 @@
             "revalued",
             "knowledge"
           ],
-          "terms": [],
+          "terms": [
+            "arete",
+            "kosmos",
+            "sophrosyne"
+          ],
           "loci": "460a-c; 491e-492e; 506c-507c",
           "links": []
         },
@@ -876,9 +944,18 @@
             "end",
             "unharmed"
           ],
-          "terms": [],
+          "terms": [
+            "agathon",
+            "telos"
+          ],
           "loci": "467e-468c; 499e-500a; 522e",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "The claim that all pursue the good is used to show that tyrants do not do what they want."
+            }
+          ]
         },
         {
           "idea": "will",
@@ -888,7 +965,9 @@
           "strands": [
             "good-end"
           ],
-          "terms": [],
+          "terms": [
+            "agathon"
+          ],
           "loci": "467c-468e; 509d-510a",
           "links": []
         },
@@ -901,9 +980,18 @@
             "appetite",
             "restless"
           ],
-          "terms": [],
+          "terms": [
+            "epithymia",
+            "sophrosyne"
+          ],
           "loci": "491e-494a; 505a-b; 517b-c",
-          "links": []
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "rejects",
+              "note": "The craving for more is treated as a disorder, not as nature's rule."
+            }
+          ]
         },
         {
           "idea": "soul",
@@ -914,9 +1002,17 @@
             "care",
             "immortal"
           ],
-          "terms": [],
+          "terms": [
+            "psyche"
+          ],
           "loci": "464b-465d; 477a-e; 524b-525a",
-          "links": []
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "Care for the soul becomes an argument that its corruption is the worst evil."
+            }
+          ]
         },
         {
           "idea": "life-death",
@@ -926,9 +1022,17 @@
           "strands": [
             "soul-life"
           ],
-          "terms": [],
+          "terms": [
+            "psyche"
+          ],
           "loci": "492e-493a; 511b-513a; 522e; 524b",
-          "links": []
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "Not how long but how well one lives is again what matters."
+            }
+          ]
         },
         {
           "idea": "democracy",
@@ -938,9 +1042,18 @@
           "strands": [
             "mob"
           ],
-          "terms": [],
+          "terms": [
+            "kolakeia",
+            "demokratia"
+          ],
           "loci": "512e-513c; 515e",
-          "links": []
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "rejects",
+              "note": "Denies that Pericles led the people; pleasing them had made them worse."
+            }
+          ]
         }
       ]
     },
@@ -1208,9 +1321,18 @@
             "forms",
             "limits"
           ],
-          "terms": [],
+          "terms": [
+            "psyche",
+            "phronesis"
+          ],
           "loci": "65e-67b; 75e-76a; 85c-d; 114d",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "What recollection recovers can be known purely only when the soul is free of the body."
+            }
+          ]
         },
         {
           "idea": "reasoning",
@@ -1220,7 +1342,9 @@
           "strands": [
             "misology"
           ],
-          "terms": [],
+          "terms": [
+            "logos"
+          ],
           "loci": "89c-91c; 107a-b",
           "links": []
         },
@@ -1233,9 +1357,18 @@
             "divine",
             "forgiveness"
           ],
-          "terms": [],
+          "terms": [
+            "dike",
+            "psyche"
+          ],
           "loci": "81d-e; 108a-c; 113d-114b",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "Punishment after death again heals those who can be healed."
+            }
+          ]
         },
         {
           "idea": "courage",
@@ -1246,9 +1379,18 @@
             "knowledge",
             "endurance"
           ],
-          "terms": [],
+          "terms": [
+            "andreia",
+            "philosophia"
+          ],
           "loci": "58e; 68b-69c; 83e; 117b-c",
-          "links": []
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "transforms",
+              "note": "Socrates' calm before death becomes a mark of the philosopher alone."
+            }
+          ]
         },
         {
           "idea": "self",
@@ -1258,7 +1400,9 @@
           "strands": [
             "soul"
           ],
-          "terms": [],
+          "terms": [
+            "psyche"
+          ],
           "loci": "115c-116a",
           "links": []
         },
@@ -1271,7 +1415,9 @@
             "disturbance",
             "trained"
           ],
-          "terms": [],
+          "terms": [
+            "pathos"
+          ],
           "loci": "77e-78a; 84a-b; 117c-e",
           "links": []
         },
@@ -1283,7 +1429,10 @@
           "strands": [
             "appetite"
           ],
-          "terms": [],
+          "terms": [
+            "epithymia",
+            "psyche"
+          ],
           "loci": "66b-d; 81b-e",
           "links": []
         }
@@ -1552,9 +1701,18 @@
           "strands": [
             "contemplation"
           ],
-          "terms": [],
+          "terms": [
+            "eudaimonia",
+            "kalon"
+          ],
           "loci": "193c-d; 204e-205a; 211d-212a",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "Happiness is still the last end, now reached in the sight of beauty."
+            }
+          ]
         },
         {
           "idea": "education",
@@ -1564,9 +1722,18 @@
           "strands": [
             "turning"
           ],
-          "terms": [],
+          "terms": [
+            "sophia",
+            "eros"
+          ],
           "loci": "175d-e; 209b-c; 210a-e",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "Wisdom still cannot be handed over; love now supplies the motive to climb."
+            }
+          ]
         },
         {
           "idea": "honor",
@@ -1577,9 +1744,18 @@
             "shame",
             "glory"
           ],
-          "terms": [],
+          "terms": [
+            "philotimia",
+            "kleos"
+          ],
           "loci": "178c-179b; 208c-e; 220d-e",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "develops",
+              "note": "Achilles and Alcestis are cited: love of fame is one form of the wish for immortality."
+            }
+          ]
         },
         {
           "idea": "rhetoric",
@@ -1590,7 +1766,10 @@
             "flattery",
             "true"
           ],
-          "terms": [],
+          "terms": [
+            "aletheia",
+            "eros"
+          ],
           "loci": "198b-199b; 215c-216a; 221d-222a",
           "links": []
         },
@@ -1602,9 +1781,18 @@
           "strands": [
             "end"
           ],
-          "terms": [],
+          "terms": [
+            "agathon",
+            "eros"
+          ],
           "loci": "180e-181a; 205d-206a",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "What everyone wants is still the good, now as what love is for."
+            }
+          ]
         },
         {
           "idea": "virtue",
@@ -1614,9 +1802,18 @@
           "strands": [
             "cardinal"
           ],
-          "terms": [],
+          "terms": [
+            "arete",
+            "kalon"
+          ],
           "loci": "184c-185b; 196b-197b; 212a",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "True virtue again needs knowledge, now as sight of beauty itself."
+            }
+          ]
         },
         {
           "idea": "custom",
@@ -1626,9 +1823,18 @@
           "strands": [
             "relativity"
           ],
-          "terms": [],
+          "terms": [
+            "nomos",
+            "eros"
+          ],
           "loci": "182a-d",
-          "links": []
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "parallels",
+              "note": "Both read a people's character in its customs, here its rules about love."
+            }
+          ]
         }
       ]
     },
@@ -2140,9 +2346,17 @@
             "art",
             "class"
           ],
-          "terms": [],
+          "terms": [
+            "techne"
+          ],
           "loci": "I 341c-347d; VI 488a-489c; VII 519c-521b; IX 590c-d",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "The ruler, like the doctor, works for those in his care."
+            }
+          ]
         },
         {
           "idea": "philosophy",
@@ -2153,9 +2367,18 @@
             "mocked",
             "way-of-life"
           ],
-          "terms": [],
+          "terms": [
+            "philosophia",
+            "theoria"
+          ],
           "loci": "V 474b-480a; VI 484a-502c; VII 516e-517e; X 618b-619a",
-          "links": []
+          "links": [
+            {
+              "to": "clouds",
+              "type": "rejects",
+              "note": "The philosopher only looks useless to a crew that does not understand navigation."
+            }
+          ]
         },
         {
           "idea": "pleasure",
@@ -2167,9 +2390,17 @@
             "suspect",
             "proper"
           ],
-          "terms": [],
+          "terms": [
+            "hedone"
+          ],
           "loci": "VI 505c-d; VIII 561b-c; IX 580d-588a",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "Pleasure is no longer only opposed to the good; reason has the truest pleasures."
+            }
+          ]
         },
         {
           "idea": "one-many",
@@ -2181,7 +2412,10 @@
             "participation",
             "whole"
           ],
-          "terms": [],
+          "terms": [
+            "polis",
+            "hen"
+          ],
           "loci": "IV 422e-423d, 443d-e; V 462a-464d, 476a; VI 507b",
           "links": []
         },
@@ -2195,7 +2429,10 @@
             "common",
             "external"
           ],
-          "terms": [],
+          "terms": [
+            "pleonexia",
+            "oligarchia"
+          ],
           "loci": "I 329e-331b; III 416d-417b; IV 421d-422a; VIII 550c-553a",
           "links": []
         },
@@ -2207,9 +2444,17 @@
           "strands": [
             "self-mastery"
           ],
-          "terms": [],
+          "terms": [
+            "sophrosyne"
+          ],
           "loci": "III 389d-e; IV 430d-432a, 442c-d; VIII 554b-e",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "Order in the soul becomes agreement among its parts about who should rule."
+            }
+          ]
         },
         {
           "idea": "desire",
@@ -2219,9 +2464,18 @@
           "strands": [
             "appetite"
           ],
-          "terms": [],
+          "terms": [
+            "epithymia",
+            "thymos"
+          ],
           "loci": "I 329b-d; IV 437d-439d; VI 485d-e; VIII 558d-559d; IX 571a-572b",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "The unruly desires become one part of a three-part soul."
+            }
+          ]
         },
         {
           "idea": "labor",
@@ -2232,7 +2486,10 @@
             "division",
             "slavish"
           ],
-          "terms": [],
+          "terms": [
+            "ergon",
+            "physis"
+          ],
           "loci": "II 369e-374e; III 394e-398a; IV 433a-434c; VI 495d-e; IX 590c",
           "links": []
         }
@@ -2547,7 +2804,10 @@
           "strands": [
             "correspondence"
           ],
-          "terms": [],
+          "terms": [
+            "aletheia",
+            "eikos"
+          ],
           "loci": "259e-262c; 272d-273e; 275b-c",
           "links": []
         },
@@ -2559,7 +2819,10 @@
           "strands": [
             "self-mastery"
           ],
-          "terms": [],
+          "terms": [
+            "sophrosyne",
+            "epithymia"
+          ],
           "loci": "230e-234c; 237d-238a; 256a-b",
           "links": []
         },
@@ -2571,9 +2834,18 @@
           "strands": [
             "turning"
           ],
-          "terms": [],
+          "terms": [
+            "logos",
+            "psyche"
+          ],
           "loci": "252e-253b; 276e-278b",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "Teaching still turns the soul, and living speech does it better than books."
+            }
+          ]
         },
         {
           "idea": "philosophy",
@@ -2583,9 +2855,18 @@
           "strands": [
             "examined"
           ],
-          "terms": [],
+          "terms": [
+            "philosophia",
+            "sophia"
+          ],
           "loci": "261a; 269e-270a; 278d",
-          "links": []
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "develops",
+              "note": "The middle place of the lover of wisdom gives the name its modesty."
+            }
+          ]
         },
         {
           "idea": "art",
@@ -2595,7 +2876,10 @@
           "strands": [
             "techne"
           ],
-          "terms": [],
+          "terms": [
+            "logos",
+            "techne"
+          ],
           "loci": "264c; 268c-269c",
           "links": []
         },
@@ -2608,7 +2892,10 @@
             "self-interest",
             "lower"
           ],
-          "terms": [],
+          "terms": [
+            "sophrosyne",
+            "mania"
+          ],
           "loci": "230e-234c; 256e-257a",
           "links": []
         }
@@ -2899,9 +3186,18 @@
             "rebirth",
             "intellect"
           ],
-          "terms": [],
+          "terms": [
+            "nous",
+            "daimon"
+          ],
           "loci": "41d-42d; 90b-c",
-          "links": []
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "transforms",
+              "note": "Immortality is now a share won by thinking, not only by offspring and fame."
+            }
+          ]
         },
         {
           "idea": "happiness",
@@ -2911,9 +3207,18 @@
           "strands": [
             "contemplation"
           ],
-          "terms": [],
+          "terms": [
+            "eudaimonia",
+            "daimon"
+          ],
           "loci": "90b-d",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The best life still orders the soul, by copying the motions of the heavens."
+            }
+          ]
         },
         {
           "idea": "will",
@@ -2923,9 +3228,17 @@
           "strands": [
             "denied"
           ],
-          "terms": [],
+          "terms": [
+            "hekousion"
+          ],
           "loci": "86d-87b",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "That no one does wrong willingly is explained by bodily disorder and bad upbringing."
+            }
+          ]
         },
         {
           "idea": "history",
@@ -2936,7 +3249,9 @@
             "cycles",
             "memory"
           ],
-          "terms": [],
+          "terms": [
+            "mythos"
+          ],
           "loci": "21e-23c",
           "links": []
         },
@@ -2949,7 +3264,9 @@
             "deceive",
             "qualities"
           ],
-          "terms": [],
+          "terms": [
+            "aisthesis"
+          ],
           "loci": "43a-44b; 45b-46a; 64a-c",
           "links": []
         },
@@ -2962,9 +3279,19 @@
             "form",
             "good"
           ],
-          "terms": [],
+          "terms": [
+            "kalon",
+            "agathon",
+            "analogia"
+          ],
           "loci": "53e-54a; 80b; 87c-d",
-          "links": []
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "transforms",
+              "note": "Beauty is now tied to goodness and measure in a made world, not to an ascent beyond it."
+            }
+          ]
         },
         {
           "idea": "gender",
@@ -2975,9 +3302,17 @@
             "equal-capacity",
             "hierarchy"
           ],
-          "terms": [],
+          "terms": [
+            "physis"
+          ],
           "loci": "18c; 42b-c; 76d-e; 90e",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "Repeats the shared training, then makes women the rebirth of cowardly men."
+            }
+          ]
         },
         {
           "idea": "empire",
@@ -2987,9 +3322,17 @@
           "strands": [
             "hybris"
           ],
-          "terms": [],
+          "terms": [
+            "polis"
+          ],
           "loci": "24e-25c",
-          "links": []
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "parallels",
+              "note": "Atlantis, like Persia, overreaches and is beaten by a smaller, better city."
+            }
+          ]
         }
       ]
     }

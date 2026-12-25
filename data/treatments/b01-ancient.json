@@ -370,7 +370,9 @@
             "burial",
             "sacrifice"
           ],
-          "terms": [],
+          "terms": [
+            "xenia"
+          ],
           "loci": "Books 2, 7, 22, 23 and 24",
           "links": []
         },
@@ -384,7 +386,10 @@
             "retribution",
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "dike",
+            "time-honor"
+          ],
           "loci": "Books 1, 4, 9, 18, 21 and 22",
           "links": []
         },
@@ -397,7 +402,9 @@
             "love",
             "filial"
           ],
-          "terms": [],
+          "terms": [
+            "oikos"
+          ],
           "loci": "Books 4, 6, 17, 22 and 24",
           "links": []
         },
@@ -409,7 +416,9 @@
           "strands": [
             "divine-right"
           ],
-          "terms": [],
+          "terms": [
+            "basileia"
+          ],
           "loci": "Books 1, 2 and 9",
           "links": []
         },
@@ -423,7 +432,9 @@
             "timing",
             "cunning"
           ],
-          "terms": [],
+          "terms": [
+            "metis"
+          ],
           "loci": "Books 12, 18 and 23",
           "links": []
         },
@@ -435,7 +446,10 @@
           "strands": [
             "station"
           ],
-          "terms": [],
+          "terms": [
+            "time-honor",
+            "menis"
+          ],
           "loci": "Books 5, 11, 12, 13 and 14",
           "links": []
         },
@@ -447,7 +461,9 @@
           "strands": [
             "guest"
           ],
-          "terms": [],
+          "terms": [
+            "xenia"
+          ],
           "loci": "Books 6, 21 and 24",
           "links": []
         }
@@ -622,9 +638,17 @@
             "theodicy",
             "hidden"
           ],
-          "terms": [],
+          "terms": [
+            "moira"
+          ],
           "loci": "Books 1, 5, 13, 16-20, 24",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "The gods still intervene, but Zeus now disclaims much of the blame."
+            }
+          ]
         },
         {
           "idea": "temperance",
@@ -635,7 +659,9 @@
             "self-mastery",
             "excess"
           ],
-          "terms": [],
+          "terms": [
+            "thymos"
+          ],
           "loci": "Books 4, 11, 12, 17, 19, 20",
           "links": []
         },
@@ -647,7 +673,10 @@
           "strands": [
             "home"
           ],
-          "terms": [],
+          "terms": [
+            "nostos",
+            "thymos"
+          ],
           "loci": "Books 1, 5, 7, 9, 10, 12, 15, 17",
           "links": []
         },
@@ -659,9 +688,17 @@
           "strands": [
             "decree"
           ],
-          "terms": [],
+          "terms": [
+            "moira"
+          ],
           "loci": "Books 3, 4, 5, 12, 18",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Zeus now objects that mortals blame the gods for ruin they bring on themselves."
+            }
+          ]
         },
         {
           "idea": "prophecy",
@@ -685,9 +722,17 @@
           "strands": [
             "tragedy"
           ],
-          "terms": [],
+          "terms": [
+            "nostos"
+          ],
           "loci": "Books 3, 4, 8, 9, 14, 24",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "The song of Troy now makes its survivor weep."
+            }
+          ]
         },
         {
           "idea": "gender",
@@ -698,7 +743,9 @@
             "hierarchy",
             "transgressive"
           ],
-          "terms": [],
+          "terms": [
+            "metis"
+          ],
           "loci": "Books 1, 5, 7, 11, 21, 24",
           "links": []
         },
@@ -710,7 +757,9 @@
           "strands": [
             "conventional"
           ],
-          "terms": [],
+          "terms": [
+            "oikos"
+          ],
           "loci": "Books 1, 14, 15, 17, 21, 22",
           "links": []
         }
@@ -927,7 +976,9 @@
             "prophet",
             "fulfilled"
           ],
-          "terms": [],
+          "terms": [
+            "yhwh"
+          ],
           "loci": "25:23; 40:8; 41:25-32; 49; 50:24",
           "links": []
         },
@@ -941,7 +992,10 @@
             "station",
             "filial"
           ],
-          "terms": [],
+          "terms": [
+            "tzedek",
+            "berit"
+          ],
           "loci": "4:9-10; 18:19; 22:1-12; 38:8-10; 43:9",
           "links": []
         },
@@ -955,7 +1009,10 @@
             "divine",
             "forgiveness"
           ],
-          "terms": [],
+          "terms": [
+            "mishpat",
+            "hesed"
+          ],
           "loci": "9:6; 19:24-25; 42:21-22; 50:19-21",
           "links": []
         },
@@ -992,7 +1049,9 @@
           "strands": [
             "radical"
           ],
-          "terms": [],
+          "terms": [
+            "tov"
+          ],
           "loci": "6:5; 8:21; 50:20",
           "links": []
         },
@@ -1205,7 +1264,9 @@
           "strands": [
             "only-good"
           ],
-          "terms": [],
+          "terms": [
+            "tam"
+          ],
           "loci": "2:3; 27:1-6; 31:29-30",
           "links": []
         },
@@ -1219,7 +1280,9 @@
             "retribution",
             "inner"
           ],
-          "terms": [],
+          "terms": [
+            "mishpat"
+          ],
           "loci": "15:20-35; 18; 20; 21",
           "links": []
         },
@@ -1231,7 +1294,9 @@
           "strands": [
             "wretched-great"
           ],
-          "terms": [],
+          "terms": [
+            "adam"
+          ],
           "loci": "7:17-21; 40:8-14",
           "links": []
         },
@@ -1244,9 +1309,18 @@
             "station",
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "tzedek",
+            "mishpat"
+          ],
           "loci": "29:12-17; 31:13-23",
-          "links": []
+          "links": [
+            {
+              "to": "genesis",
+              "type": "develops",
+              "note": "Care for the poor is counted among what a just man owes God."
+            }
+          ]
         },
         {
           "idea": "power",
@@ -1256,7 +1330,9 @@
           "strands": [
             "sovereign"
           ],
-          "terms": [],
+          "terms": [
+            "yhwh"
+          ],
           "loci": "9:4-12; 41:1-11",
           "links": []
         },
@@ -1268,7 +1344,9 @@
           "strands": [
             "friendship"
           ],
-          "terms": [],
+          "terms": [
+            "hesed"
+          ],
           "loci": "6:14-21; 19:13-19",
           "links": []
         },
@@ -1280,7 +1358,9 @@
           "strands": [
             "original"
           ],
-          "terms": [],
+          "terms": [
+            "hattat"
+          ],
           "loci": "15:14-16; 16:17; 25:4-6",
           "links": []
         },
@@ -1292,7 +1372,9 @@
           "strands": [
             "ordered"
           ],
-          "terms": [],
+          "terms": [
+            "yhwh"
+          ],
           "loci": "26:7-14; 38:4-11",
           "links": []
         }
@@ -1492,7 +1574,9 @@
             "limits",
             "forbidden"
           ],
-          "terms": [],
+          "terms": [
+            "hokhmah"
+          ],
           "loci": "1:18; 8:16-17",
           "links": []
         },
@@ -1504,9 +1588,17 @@
           "strands": [
             "denied"
           ],
-          "terms": [],
+          "terms": [
+            "hevel"
+          ],
           "loci": "2:16; 9:5-6; 12:7",
-          "links": []
+          "links": [
+            {
+              "to": "gilgamesh",
+              "type": "parallels",
+              "note": "Both conclude that death is final and advise enjoying the present."
+            }
+          ]
         },
         {
           "idea": "duty",
@@ -1516,7 +1608,9 @@
           "strands": [
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "miqreh"
+          ],
           "loci": "12:13-14",
           "links": []
         },
@@ -1528,9 +1622,17 @@
           "strands": [
             "innocent"
           ],
-          "terms": [],
+          "terms": [
+            "amal"
+          ],
           "loci": "4:1-3",
-          "links": []
+          "links": [
+            {
+              "to": "job",
+              "type": "develops",
+              "note": "The oppressed have no comforter, and no voice from the whirlwind comes."
+            }
+          ]
         },
         {
           "idea": "temperance",
@@ -1541,9 +1643,17 @@
             "mean",
             "nothing-excess"
           ],
-          "terms": [],
+          "terms": [
+            "hokhmah"
+          ],
           "loci": "7:16-18",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "parallels",
+              "note": "Both warn against extremes; Ecclesiastes includes too much righteousness."
+            }
+          ]
         }
       ]
     },
@@ -1721,9 +1831,17 @@
             "filial",
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "dike"
+          ],
           "loci": "Ag. 205-217; Cho. 269-305, 899-930",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Obligations no longer only compete with anger; here one sacred duty forbids what another commands."
+            }
+          ]
         },
         {
           "idea": "opposition",
@@ -1733,7 +1851,10 @@
           "strands": [
             "tragic"
           ],
-          "terms": [],
+          "terms": [
+            "dike",
+            "peitho"
+          ],
           "loci": "Eum. 149-172, 211-224, 778-900",
           "links": []
         },
@@ -1758,9 +1879,17 @@
             "hidden",
             "many-gods"
           ],
-          "terms": [],
+          "terms": [
+            "dike"
+          ],
           "loci": "Ag. 160-183, 367-384, 1485-1488; Eum. 614-621",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Zeus is less a partisan than the obscure source of a justice learned through pain."
+            }
+          ]
         },
         {
           "idea": "revolution",
@@ -1770,7 +1899,9 @@
           "strands": [
             "stasis"
           ],
-          "terms": [],
+          "terms": [
+            "stasis"
+          ],
           "loci": "Eum. 858-866, 976-987",
           "links": []
         },
@@ -1783,7 +1914,10 @@
             "middle-way",
             "excess"
           ],
-          "terms": [],
+          "terms": [
+            "hybris",
+            "sophrosyne"
+          ],
           "loci": "Ag. 914-957, 1001-1016; Eum. 526-537",
           "links": []
         },
@@ -1795,7 +1929,9 @@
           "strands": [
             "external"
           ],
-          "terms": [],
+          "terms": [
+            "hybris"
+          ],
           "loci": "Ag. 374-384, 750-781",
           "links": []
         },
@@ -1808,9 +1944,18 @@
             "order",
             "burial"
           ],
-          "terms": [],
+          "terms": [
+            "miasma",
+            "dike"
+          ],
           "loci": "Cho. 84-163, 429-450; Eum. 1021-1047",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Sacrifice can now be corrupted by the hands that offer it."
+            }
+          ]
         }
       ]
     },
@@ -1971,9 +2116,18 @@
           "strands": [
             "decree"
           ],
-          "terms": [],
+          "terms": [
+            "ate",
+            "moira"
+          ],
           "loci": "582-625; 857-871; 944-987; 1337-1338",
-          "links": []
+          "links": [
+            {
+              "to": "oresteia",
+              "type": "develops",
+              "note": "The inherited curse is kept, now without a court to end it."
+            }
+          ]
         },
         {
           "idea": "state",
@@ -1983,7 +2137,9 @@
           "strands": [
             "public"
           ],
-          "terms": [],
+          "terms": [
+            "polis"
+          ],
           "loci": "182-190; 733-739",
           "links": []
         },
@@ -1995,7 +2151,10 @@
           "strands": [
             "madness"
           ],
-          "terms": [],
+          "terms": [
+            "philia",
+            "eros"
+          ],
           "loci": "522-525; 781-805",
           "links": []
         },
@@ -2007,7 +2166,9 @@
           "strands": [
             "mortality"
           ],
-          "terms": [],
+          "terms": [
+            "philia"
+          ],
           "loci": "72-76; 460-470; 806-882",
           "links": []
         },
@@ -2020,7 +2181,9 @@
             "divine",
             "retribution"
           ],
-          "terms": [],
+          "terms": [
+            "dike"
+          ],
           "loci": "773-780; 1064-1086; 1261-1276",
           "links": []
         },
@@ -2045,7 +2208,9 @@
           "strands": [
             "fortune"
           ],
-          "terms": [],
+          "terms": [
+            "tyche"
+          ],
           "loci": "1155-1171; 1347-1353",
           "links": []
         }
@@ -2217,9 +2382,17 @@
           "strands": [
             "inheritance"
           ],
-          "terms": [],
+          "terms": [
+            "miasma"
+          ],
           "loci": "Oedipus's laments after the blinding; his farewell to his daughters",
-          "links": []
+          "links": [
+            {
+              "to": "oresteia",
+              "type": "transforms",
+              "note": "The curse stays in the house, now through a kinship that is itself the crime."
+            }
+          ]
         },
         {
           "idea": "government",
@@ -2229,7 +2402,9 @@
           "strands": [
             "common-good"
           ],
-          "terms": [],
+          "terms": [
+            "tyrannis"
+          ],
           "loci": "Opening supplication; quarrel of Oedipus and Creon",
           "links": []
         },
@@ -2242,7 +2417,9 @@
             "inner",
             "retribution"
           ],
-          "terms": [],
+          "terms": [
+            "miasma"
+          ],
           "loci": "Proclamation against the murderer; Oedipus's speech after the blinding",
           "links": []
         },
@@ -2255,9 +2432,17 @@
             "natural",
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "nomos"
+          ],
           "loci": "Choral ode after Jocasta and Oedipus discuss the oracles",
-          "links": []
+          "links": [
+            {
+              "to": "antigone",
+              "type": "parallels",
+              "note": "The chorus also places the highest laws in heaven, out of any ruler's reach."
+            }
+          ]
         },
         {
           "idea": "justice",
@@ -2267,7 +2452,9 @@
           "strands": [
             "due"
           ],
-          "terms": [],
+          "terms": [
+            "dike"
+          ],
           "loci": "Creon's defence before Oedipus",
           "links": []
         },
@@ -2279,7 +2466,9 @@
           "strands": [
             "parrhesia"
           ],
-          "terms": [],
+          "terms": [
+            "aletheia"
+          ],
           "loci": "Teiresias scene; the final questioning before the discovery",
           "links": []
         }
@@ -2445,7 +2634,9 @@
           "strands": [
             "exile"
           ],
-          "terms": [],
+          "terms": [
+            "polis"
+          ],
           "loci": "First speech to the women of Corinth; ode after the quarrel with Jason",
           "links": []
         },
@@ -2457,7 +2648,10 @@
           "strands": [
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "dike",
+            "nomos"
+          ],
           "loci": "First quarrel of Medea and Jason; Chorus Leader’s plea",
           "links": []
         },
@@ -2469,9 +2663,17 @@
           "strands": [
             "cunning"
           ],
-          "terms": [],
+          "terms": [
+            "metis"
+          ],
           "loci": "Creon scene; Medea's feigned reconciliation with Jason",
-          "links": []
+          "links": [
+            {
+              "to": "odyssey",
+              "type": "develops",
+              "note": "Cunning and delay again beat strength, now turned against the household."
+            }
+          ]
         },
         {
           "idea": "fate",
@@ -2481,7 +2683,9 @@
           "strands": [
             "decree"
           ],
-          "terms": [],
+          "terms": [
+            "tyche"
+          ],
           "loci": "Medea's scene with the Attendant; closing Chorus",
           "links": []
         },
@@ -2494,7 +2698,9 @@
             "elusive",
             "fortune"
           ],
-          "terms": [],
+          "terms": [
+            "eudaimonia"
+          ],
           "loci": "Choral passage on childlessness; end of the Messenger's speech",
           "links": []
         },
@@ -2518,7 +2724,9 @@
           "strands": [
             "pollution"
           ],
-          "terms": [],
+          "terms": [
+            "miasma"
+          ],
           "loci": "Choral ode before the children's cries; Medea's final speech from the chariot",
           "links": []
         }
@@ -2664,7 +2872,10 @@
             "divine",
             "retribution"
           ],
-          "terms": [],
+          "terms": [
+            "hybris",
+            "dike"
+          ],
           "loci": "Prologue; Dionysus to the Chorus before the robing; closing scene",
           "links": []
         },
@@ -2676,7 +2887,9 @@
           "strands": [
             "severed"
           ],
-          "terms": [],
+          "terms": [
+            "mania"
+          ],
           "loci": "Second Messenger's speech; Cadmus and Agave scene; closing scene",
           "links": []
         },
@@ -2689,7 +2902,9 @@
             "beatitude",
             "release"
           ],
-          "terms": [],
+          "terms": [
+            "makarios"
+          ],
           "loci": "Parodos; choral ode after Pentheus goes in to be robed",
           "links": []
         },
@@ -2702,7 +2917,9 @@
             "revelation",
             "limits"
           ],
-          "terms": [],
+          "terms": [
+            "sophia"
+          ],
           "loci": "Pentheus examines Dionysus",
           "links": []
         },
@@ -2714,7 +2931,9 @@
           "strands": [
             "lie"
           ],
-          "terms": [],
+          "terms": [
+            "mania"
+          ],
           "loci": "Cadmus to Pentheus in the Teiresias scene; Cadmus and Agave scene",
           "links": []
         },
@@ -2726,7 +2945,9 @@
           "strands": [
             "compassion"
           ],
-          "terms": [],
+          "terms": [
+            "pathos"
+          ],
           "loci": "Second Messenger's exchange with the Leader; closing scene",
           "links": []
         },
@@ -2738,7 +2959,9 @@
           "strands": [
             "gift"
           ],
-          "terms": [],
+          "terms": [
+            "hedone"
+          ],
           "loci": "Teiresias' speech; first choral ode; end of the first Messenger's speech",
           "links": []
         }
@@ -2939,7 +3162,9 @@
           "strands": [
             "learning"
           ],
-          "terms": [],
+          "terms": [
+            "pathei-mathos"
+          ],
           "loci": "Strepsiades and the Chorus after the beating, near the end",
           "links": []
         },
@@ -2952,7 +3177,9 @@
             "discipline",
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "nomos"
+          ],
           "loci": "Socrates' lesson on lightning; the quarrel over father-beating",
           "links": []
         },
@@ -2964,7 +3191,9 @@
           "strands": [
             "rectify"
           ],
-          "terms": [],
+          "terms": [
+            "logos"
+          ],
           "loci": "Socrates' lesson on names, after the parabasis",
           "links": []
         },
@@ -2976,7 +3205,9 @@
           "strands": [
             "mechanism"
           ],
-          "terms": [],
+          "terms": [
+            "ananke"
+          ],
           "loci": "Socrates' first lesson to Strepsiades; Strepsiades' report to his son",
           "links": []
         },
@@ -2988,7 +3219,9 @@
           "strands": [
             "mob"
           ],
-          "terms": [],
+          "terms": [
+            "demokratia"
+          ],
           "loci": "Parabasis",
           "links": []
         },
@@ -3000,7 +3233,9 @@
           "strands": [
             "embodied"
           ],
-          "terms": [],
+          "terms": [
+            "phrontisterion"
+          ],
           "loci": "Socrates' entrance in the basket",
           "links": []
         },
@@ -3012,7 +3247,9 @@
           "strands": [
             "continuity"
           ],
-          "terms": [],
+          "terms": [
+            "physis"
+          ],
           "loci": "The father-beating debate",
           "links": []
         }
@@ -3274,7 +3511,9 @@
             "cunning",
             "statecraft"
           ],
-          "terms": [],
+          "terms": [
+            "metis"
+          ],
           "loci": "3.150-160; 7.10; 7.49; 7.144; 8.68-69; 8.75",
           "links": []
         },
@@ -3288,9 +3527,17 @@
             "prize",
             "shame"
           ],
-          "terms": [],
+          "terms": [
+            "kleos"
+          ],
           "loci": "7.220; 7.231; 8.26; 8.123-124; 9.71",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "develops",
+              "note": "Undying fame remains worth a life, now for whole cities."
+            }
+          ]
         },
         {
           "idea": "chance",
@@ -3300,7 +3547,9 @@
           "strands": [
             "fortune"
           ],
-          "terms": [],
+          "terms": [
+            "tyche"
+          ],
           "loci": "1.5; 1.32; 1.207; 7.49",
           "links": []
         },
@@ -3313,9 +3562,18 @@
             "battlefield",
             "endurance"
           ],
-          "terms": [],
+          "terms": [
+            "nomos",
+            "arete"
+          ],
           "loci": "6.112; 7.102-104; 7.210-226; 9.71",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Valour is no longer only a hero's; law and poverty teach it to a people."
+            }
+          ]
         },
         {
           "idea": "religion",
@@ -3325,7 +3583,9 @@
           "strands": [
             "piety"
           ],
-          "terms": [],
+          "terms": [
+            "nomos"
+          ],
           "loci": "1.157-160; 2.170-171; 3.27-29; 3.64; 8.129",
           "links": []
         },
@@ -3339,7 +3599,9 @@
             "sacrifice",
             "burial"
           ],
-          "terms": [],
+          "terms": [
+            "nomos"
+          ],
           "loci": "2.39; 2.85-86; 4.60-72; 6.58; 9.61-62",
           "links": []
         },
@@ -3351,7 +3613,10 @@
           "strands": [
             "order"
           ],
-          "terms": [],
+          "terms": [
+            "physis",
+            "phthonos"
+          ],
           "loci": "2.25; 2.35; 3.106-109; 4.47; 9.122",
           "links": []
         },
@@ -3365,7 +3630,10 @@
             "equal-capacity",
             "transgressive"
           ],
-          "terms": [],
+          "terms": [
+            "nomos",
+            "physis"
+          ],
           "loci": "2.35; 4.114-116; 7.99; 8.68; 8.88; 9.107",
           "links": []
         }
@@ -3623,9 +3891,17 @@
             "self-rule",
             "non-interference"
           ],
-          "terms": [],
+          "terms": [
+            "eleutheria"
+          ],
           "loci": "1.140-141; 2.37; 4.85-87; 5.100-112; 8.48; 8.64",
-          "links": []
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "develops",
+              "note": "The wish for independence now works against Athens itself."
+            }
+          ]
         },
         {
           "idea": "chance",
@@ -3637,9 +3913,17 @@
             "accident",
             "mastery"
           ],
-          "terms": [],
+          "terms": [
+            "tyche"
+          ],
           "loci": "1.78; 1.140; 4.3; 4.17-18; 4.62-64; 6.23",
-          "links": []
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "develops",
+              "note": "The reversals of fortune remain, now as a limit on planning in war."
+            }
+          ]
         },
         {
           "idea": "desire",
@@ -3649,7 +3933,10 @@
           "strands": [
             "restless"
           ],
-          "terms": [],
+          "terms": [
+            "pleonexia",
+            "eros"
+          ],
           "loci": "1.70; 3.45; 4.17-21; 4.41; 5.103; 6.24",
           "links": []
         },
@@ -3662,9 +3949,17 @@
             "knowledge",
             "battlefield"
           ],
-          "terms": [],
+          "terms": [
+            "andreia"
+          ],
           "loci": "2.40; 2.62; 2.87-89; 5.72; 6.72",
-          "links": []
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "develops",
+              "note": "The debate over what makes men brave is put into rival speeches."
+            }
+          ]
         },
         {
           "idea": "law",
@@ -3674,9 +3969,18 @@
           "strands": [
             "rule-of-law"
           ],
-          "terms": [],
+          "terms": [
+            "nomos",
+            "physis"
+          ],
           "loci": "1.77; 2.37; 2.53; 3.37; 3.84",
-          "links": []
+          "links": [
+            {
+              "to": "antigone",
+              "type": "transforms",
+              "note": "Laws of gods and city hold people only until fear or need removes them."
+            }
+          ]
         },
         {
           "idea": "oligarchy",
@@ -3688,7 +3992,10 @@
             "decay",
             "party"
           ],
-          "terms": [],
+          "terms": [
+            "oligarchia",
+            "stasis"
+          ],
           "loci": "6.38-39; 8.65-66; 8.89-92",
           "links": []
         },
@@ -3701,7 +4008,9 @@
             "judgment",
             "bodily"
           ],
-          "terms": [],
+          "terms": [
+            "prophasis"
+          ],
           "loci": "1.88; 2.21-22; 2.89; 3.40; 6.83; 7.71",
           "links": []
         },
@@ -3714,7 +4023,9 @@
             "fear",
             "techniques"
           ],
-          "terms": [],
+          "terms": [
+            "tyrannis"
+          ],
           "loci": "1.13; 1.17; 6.53-59; 8.66",
           "links": []
         }
@@ -3861,8 +4172,8 @@
           "links": [
             {
               "to": "herodotus",
-              "type": "develops",
-              "note": "Herodotus's remarks on soft lands and on free men's valor become a general theory of climate and regime."
+              "type": "parallels",
+              "note": "Both tie soft lands to soft men and valor to freedom. Here it is a general theory of climate and regime."
             }
           ]
         },
@@ -3928,7 +4239,10 @@
           "strands": [
             "second-nature"
           ],
-          "terms": [],
+          "terms": [
+            "ethos",
+            "physis"
+          ],
           "loci": "Regimen in Acute Diseases 9-12, 18; Appendix 18; Ancient Medicine 10",
           "links": []
         },
@@ -3940,7 +4254,9 @@
           "strands": [
             "sudden"
           ],
-          "terms": [],
+          "terms": [
+            "physis"
+          ],
           "loci": "Regimen in Acute Diseases 8-12; Airs, Waters, Places 11, 16, 23",
           "links": []
         },
@@ -3952,9 +4268,18 @@
           "strands": [
             "self-rule"
           ],
-          "terms": [],
+          "terms": [
+            "eleutheria",
+            "nomos"
+          ],
           "loci": "Airs, Waters, Places 16, 23",
-          "links": []
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "parallels",
+              "note": "Both explain brave fighting by freedom from a master."
+            }
+          ]
         },
         {
           "idea": "knowledge",
@@ -3965,7 +4290,10 @@
             "senses",
             "limits"
           ],
-          "terms": [],
+          "terms": [
+            "techne",
+            "episteme"
+          ],
           "loci": "Ancient Medicine 1, 20; Injuries of the Head 4, 14",
           "links": []
         },
@@ -3977,7 +4305,9 @@
           "strands": [
             "knowledge"
           ],
-          "terms": [],
+          "terms": [
+            "techne"
+          ],
           "loci": "Ancient Medicine 2-3, 12",
           "links": []
         },
@@ -3989,7 +4319,9 @@
           "strands": [
             "timing"
           ],
-          "terms": [],
+          "terms": [
+            "kairos"
+          ],
           "loci": "Regimen in Acute Diseases 5-6 and Appendix 22; Airs, Waters, Places 11",
           "links": []
         },
@@ -4002,7 +4334,9 @@
             "to-universal",
             "converging"
           ],
-          "terms": [],
+          "terms": [
+            "semeion"
+          ],
           "loci": "Epidemics 1, Section 3; Epidemics 3.16; Prognostics 15, 25",
           "links": []
         },
@@ -4014,9 +4348,18 @@
           "strands": [
             "climate"
           ],
-          "terms": [],
+          "terms": [
+            "nomos",
+            "physis"
+          ],
           "loci": "Airs, Waters, Places 12, 16, 23-24",
-          "links": []
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "parallels",
+              "note": "Both explain courage by land and laws; the physician adds climate and bodily constitution."
+            }
+          ]
         }
       ]
     },
@@ -4225,9 +4568,17 @@
           "strands": [
             "reductio"
           ],
-          "terms": [],
+          "terms": [
+            "hoper-edei-deixai"
+          ],
           "loci": "I.6; I.14; I.27; I.48; III.1; VI.7",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "Reduction to the impossible, described there, becomes a regular tool of proof."
+            }
+          ]
         },
         {
           "idea": "relation",
@@ -4237,9 +4588,18 @@
           "strands": [
             "category"
           ],
-          "terms": [],
+          "terms": [
+            "logos",
+            "analogia"
+          ],
           "loci": "V, Definitions 3 and 8; V.11",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "Being toward something is given exact terms for magnitudes."
+            }
+          ]
         },
         {
           "idea": "universal",
@@ -4249,7 +4609,9 @@
           "strands": [
             "law"
           ],
-          "terms": [],
+          "terms": [
+            "katholou"
+          ],
           "loci": "I.32; I.47; VI.31",
           "links": []
         }

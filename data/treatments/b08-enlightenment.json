@@ -233,7 +233,13 @@
           ],
           "terms": [],
           "loci": "I.4; I.6; II.3; III.4",
-          "links": []
+          "links": [
+            {
+              "to": "montaigne",
+              "type": "develops",
+              "note": "Turns the arbitrariness of custom into satire on wars of religion."
+            }
+          ]
         },
         {
           "idea": "education",
@@ -245,7 +251,13 @@
           ],
           "terms": [],
           "loci": "I.6; IV.8",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The Houyhnhnms, like the guardians, train both sexes alike and with little luxury."
+            }
+          ]
         },
         {
           "idea": "history",
@@ -267,7 +279,9 @@
           "strands": [
             "society"
           ],
-          "terms": [],
+          "terms": [
+            "yahoo"
+          ],
           "loci": "IV.10-12",
           "links": []
         }
@@ -557,7 +571,13 @@
           ],
           "terms": [],
           "loci": "§IV.2; §V.2; §VII.1; §IX",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-discourse",
+              "type": "rejects",
+              "note": "Belief about facts comes from custom, which no chain of reasons supplies."
+            }
+          ]
         },
         {
           "idea": "god",
@@ -570,7 +590,13 @@
           ],
           "terms": [],
           "loci": "§II; §VII.1; §VIII.2; §X.2; §XI",
-          "links": []
+          "links": [
+            {
+              "to": "locke-essay",
+              "type": "rejects",
+              "note": "No idea of God goes beyond what experience of nature supports."
+            }
+          ]
         },
         {
           "idea": "liberty",
@@ -582,7 +608,13 @@
           ],
           "terms": [],
           "loci": "§VIII",
-          "links": []
+          "links": [
+            {
+              "to": "hobbes",
+              "type": "develops",
+              "note": "Liberty remains compatible with necessity: it is acting as one wills."
+            }
+          ]
         },
         {
           "idea": "sense",
@@ -628,9 +660,17 @@
           "strands": [
             "bundle"
           ],
-          "terms": [],
+          "terms": [
+            "impressions"
+          ],
           "loci": "§I; §III; §VII.1",
-          "links": []
+          "links": [
+            {
+              "to": "locke-essay",
+              "type": "develops",
+              "note": "Continues the survey of the mind and admits that its secret springs are unknown."
+            }
+          ]
         }
       ]
     },
@@ -962,7 +1002,13 @@
           ],
           "terms": [],
           "loci": "XI.6; XXII.21-22; XXIX.1-2",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "Moderation in laws, like the mean in regimes, is the mark of a good legislator."
+            }
+          ]
         },
         {
           "idea": "equality",
@@ -973,9 +1019,17 @@
             "natural",
             "conditions"
           ],
-          "terms": [],
+          "terms": [
+            "vertu-politique"
+          ],
           "loci": "V.5; VIII.3; XV.7",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "Equality still means ruling and being ruled by one's equals, now with law above all."
+            }
+          ]
         },
         {
           "idea": "education",
@@ -986,9 +1040,17 @@
             "habituation",
             "corruption"
           ],
-          "terms": [],
+          "terms": [
+            "vertu-politique"
+          ],
           "loci": "IV.1-5",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "Education must still suit the regime, now under three principles."
+            }
+          ]
         },
         {
           "idea": "aristocracy",
@@ -1000,7 +1062,13 @@
           ],
           "terms": [],
           "loci": "II.3; III.4; V.8; VIII.5",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "Rule by a few remains a distinct regime; its principle is now moderation, not surpassing virtue."
+            }
+          ]
         },
         {
           "idea": "empire",
@@ -1013,7 +1081,13 @@
           ],
           "terms": [],
           "loci": "VIII.17; X.4; X.14; XI.19",
-          "links": []
+          "links": [
+            {
+              "to": "locke-treatise",
+              "type": "transforms",
+              "note": "Conquest gives limited rights and imposes duties toward the conquered."
+            }
+          ]
         },
         {
           "idea": "gender",
@@ -1023,9 +1097,17 @@
           "strands": [
             "hierarchy"
           ],
-          "terms": [],
+          "terms": [
+            "moeurs"
+          ],
           "loci": "VII.9; VII.17; XVI.2; XVI.9; XVI.15; XIX.15",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "transforms",
+              "note": "Rule over women varies with climate and government; reason and nature do not require it everywhere."
+            }
+          ]
         },
         {
           "idea": "history",
@@ -1035,7 +1117,9 @@
           "strands": [
             "inquiry"
           ],
-          "terms": [],
+          "terms": [
+            "esprit-general"
+          ],
           "loci": "XXVIII.3; XXX.1-24; XXXI.2; XXXI.32",
           "links": []
         },
@@ -1048,9 +1132,17 @@
             "household",
             "inheritance"
           ],
-          "terms": [],
+          "terms": [
+            "lex-naturalis"
+          ],
           "loci": "V.7; XXIII.2; XXVI.6; XXVII.1; XXXI.33",
-          "links": []
+          "links": [
+            {
+              "to": "locke-treatise",
+              "type": "develops",
+              "note": "The parents' duty is natural; what children inherit is for civil law."
+            }
+          ]
         }
       ]
     },
@@ -1321,7 +1413,13 @@
           ],
           "terms": [],
           "loci": "Part II",
-          "links": []
+          "links": [
+            {
+              "to": "locke-treatise",
+              "type": "develops",
+              "note": "Agrees that no people would choose chiefs in order to lose its liberty."
+            }
+          ]
         },
         {
           "idea": "law",
@@ -1333,7 +1431,13 @@
           ],
           "terms": [],
           "loci": "Part I; Part II",
-          "links": []
+          "links": [
+            {
+              "to": "locke-treatise",
+              "type": "rejects",
+              "note": "Laws protected property for the rich and did not secure freedom for all."
+            }
+          ]
         },
         {
           "idea": "honor",
@@ -1343,9 +1447,17 @@
           "strands": [
             "vanity"
           ],
-          "terms": [],
+          "terms": [
+            "amour-propre"
+          ],
           "loci": "Part II",
-          "links": []
+          "links": [
+            {
+              "to": "hobbes",
+              "type": "develops",
+              "note": "Accepts rivalry for esteem and dates it to life in society."
+            }
+          ]
         },
         {
           "idea": "happiness",
@@ -1357,7 +1469,13 @@
           ],
           "terms": [],
           "loci": "Part I; Part II",
-          "links": []
+          "links": [
+            {
+              "to": "hobbes",
+              "type": "rejects",
+              "note": "Restless wanting is the citizen's misery and not the nature of happiness."
+            }
+          ]
         },
         {
           "idea": "war",
@@ -1387,7 +1505,13 @@
           ],
           "terms": [],
           "loci": "Part I; Part II",
-          "links": []
+          "links": [
+            {
+              "to": "zhuangzi",
+              "type": "parallels",
+              "note": "Both date a loss of freedom from useful inventions."
+            }
+          ]
         },
         {
           "idea": "being",
@@ -1397,7 +1521,9 @@
           "strands": [
             "appearance"
           ],
-          "terms": [],
+          "terms": [
+            "amour-propre"
+          ],
           "loci": "Part II",
           "links": []
         }
@@ -1556,7 +1682,13 @@
           ],
           "terms": [],
           "loci": "ch. 4; ch. 20; ch. 22",
-          "links": []
+          "links": [
+            {
+              "to": "leibniz",
+              "type": "rejects",
+              "note": "The sum of private misfortunes does not make a general good."
+            }
+          ]
         },
         {
           "idea": "cause",
@@ -1568,7 +1700,13 @@
           ],
           "terms": [],
           "loci": "ch. 1; ch. 5; ch. 30",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "Ridicules reasoning from purposes: noses were not made for spectacles."
+            }
+          ]
         },
         {
           "idea": "god",
@@ -1581,7 +1719,13 @@
           ],
           "terms": [],
           "loci": "ch. 20; ch. 30",
-          "links": []
+          "links": [
+            {
+              "to": "job",
+              "type": "transforms",
+              "note": "The complaint against heaven returns, and the answer is only that the ship ignores the mice."
+            }
+          ]
         },
         {
           "idea": "man",
@@ -1593,7 +1737,13 @@
           ],
           "terms": [],
           "loci": "ch. 4; ch. 21; ch. 22",
-          "links": []
+          "links": [
+            {
+              "to": "rousseau-inequality",
+              "type": "rejects",
+              "note": "Martin and Candide ask whether men were ever anything but cruel."
+            }
+          ]
         },
         {
           "idea": "wealth",
@@ -1900,7 +2050,13 @@
           ],
           "terms": [],
           "loci": "I.4",
-          "links": []
+          "links": [
+            {
+              "to": "hobbes",
+              "type": "rejects",
+              "note": "War is a relation between states; private men are enemies only as soldiers."
+            }
+          ]
         },
         {
           "idea": "justice",
@@ -1911,9 +2067,17 @@
             "contract",
             "fairness"
           ],
-          "terms": [],
+          "terms": [
+            "volonte-generale"
+          ],
           "loci": "I, opening; II.4; II.6",
-          "links": []
+          "links": [
+            {
+              "to": "montesquieu",
+              "type": "rejects",
+              "note": "Universal justice without sanction is empty; laws and conventions must give it force."
+            }
+          ]
         },
         {
           "idea": "aristocracy",
@@ -1927,7 +2091,13 @@
           ],
           "terms": [],
           "loci": "III.5; III.10, note",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "The best should govern, but only as elected agents of a sovereign people."
+            }
+          ]
         },
         {
           "idea": "wealth",
@@ -1940,7 +2110,13 @@
           ],
           "terms": [],
           "loci": "I.9; II.11",
-          "links": []
+          "links": [
+            {
+              "to": "locke-treatise",
+              "type": "transforms",
+              "note": "Labour still counts toward property, but only the community's recognition makes it a right."
+            }
+          ]
         },
         {
           "idea": "tyranny",
@@ -1962,7 +2138,9 @@
           "strands": [
             "public"
           ],
-          "terms": [],
+          "terms": [
+            "moeurs"
+          ],
           "loci": "IV.7",
           "links": []
         },
@@ -2494,7 +2672,13 @@
           ],
           "terms": [],
           "loci": "grievances",
-          "links": []
+          "links": [
+            {
+              "to": "locke-treatise",
+              "type": "develops",
+              "note": "A legislature the people never consented to has no authority over them."
+            }
+          ]
         },
         {
           "idea": "race",
@@ -2724,7 +2908,13 @@
           ],
           "terms": [],
           "loci": "ch. 1-2; ch. 6-7; ch. 30; ch. 35",
-          "links": []
+          "links": [
+            {
+              "to": "cicero",
+              "type": "develops",
+              "note": "Extends the praise of public service into an account of how Rome lost it."
+            }
+          ]
         },
         {
           "idea": "cause",
@@ -2737,7 +2927,13 @@
           ],
           "terms": [],
           "loci": "ch. 15; ch. 26; ch. 30; ch. 38 (General Observations); ch. 58; ch. 71",
-          "links": []
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "develops",
+              "note": "Separates deep causes from occasions, now over a thousand years of decline."
+            }
+          ]
         },
         {
           "idea": "revolution",
@@ -3192,9 +3388,17 @@
           "strands": [
             "critique"
           ],
-          "terms": [],
+          "terms": [
+            "vernunft"
+          ],
           "loci": "A11-12/B25-26; A738-769/B766-797; A795/B823; A837-840/B865-868",
-          "links": []
+          "links": [
+            {
+              "to": "hume",
+              "type": "develops",
+              "note": "Accepts that reason must first learn its limits and seeks to prove them exactly."
+            }
+          ]
         },
         {
           "idea": "sense",
@@ -3204,9 +3408,18 @@
           "strands": [
             "intuition"
           ],
-          "terms": [],
+          "terms": [
+            "anschauung",
+            "erscheinung"
+          ],
           "loci": "A19-22/B33-36; A50-52/B74-76; A260-289/B316-346; A293/B350",
-          "links": []
+          "links": [
+            {
+              "to": "locke-essay",
+              "type": "transforms",
+              "note": "Sense still supplies objects, but under forms the mind brings to it."
+            }
+          ]
         },
         {
           "idea": "will",
@@ -3228,7 +3441,9 @@
           "strands": [
             "law-within"
           ],
-          "terms": [],
+          "terms": [
+            "vernunft"
+          ],
           "loci": "A547-548/B575-576; A806-819/B834-847",
           "links": []
         },
@@ -3240,7 +3455,9 @@
           "strands": [
             "not-end"
           ],
-          "terms": [],
+          "terms": [
+            "achtung"
+          ],
           "loci": "Canon of Pure Reason, A800/B828; A804-814/B832-842",
           "links": []
         },
@@ -3264,9 +3481,17 @@
           "strands": [
             "image"
           ],
-          "terms": [],
+          "terms": [
+            "anschauung"
+          ],
           "loci": "A78/B103; B151-152; A137-147/B176-187",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-de-anima",
+              "type": "transforms",
+              "note": "Imagination still stands between sense and thought, now as a condition of any experience."
+            }
+          ]
         },
         {
           "idea": "truth",
@@ -3278,7 +3503,13 @@
           ],
           "terms": [],
           "loci": "A57-60/B82-84; A293/B350; A750-751/B778-779; A820/B848",
-          "links": []
+          "links": [
+            {
+              "to": "aquinas",
+              "type": "develops",
+              "note": "Accepts the old definition as nominal and denies that it gives a general test."
+            }
+          ]
         }
       ]
     },
@@ -3669,9 +3900,17 @@
           "strands": [
             "moral"
           ],
-          "terms": [],
+          "terms": [
+            "autonomie"
+          ],
           "loci": "4:408-409; 4:439; 4:443",
-          "links": []
+          "links": [
+            {
+              "to": "aquinas",
+              "type": "rejects",
+              "note": "The moral law binds without being derived from God's will."
+            }
+          ]
         },
         {
           "idea": "desire",
@@ -3681,9 +3920,17 @@
           "strands": [
             "appetite"
           ],
-          "terms": [],
+          "terms": [
+            "pflicht"
+          ],
           "loci": "4:405; 4:428",
-          "links": []
+          "links": [
+            {
+              "to": "cicero",
+              "type": "develops",
+              "note": "Appetite is again ruled by reason, now by a law that takes nothing from appetite."
+            }
+          ]
         },
         {
           "idea": "judgment",
@@ -3694,9 +3941,18 @@
             "synthetic",
             "practical"
           ],
-          "terms": [],
+          "terms": [
+            "synthetisch-a-priori",
+            "kategorischer-imperativ"
+          ],
           "loci": "4:404; 4:417; 4:454",
-          "links": []
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "develops",
+              "note": "The class of synthetic a priori judgments now includes the moral ought."
+            }
+          ]
         },
         {
           "idea": "world",
@@ -3706,7 +3962,9 @@
           "strands": [
             "illusion"
           ],
-          "terms": [],
+          "terms": [
+            "ding-an-sich"
+          ],
           "loci": "4:451-453; 4:458",
           "links": []
         },
@@ -3718,9 +3976,17 @@
           "strands": [
             "illusion"
           ],
-          "terms": [],
+          "terms": [
+            "pflicht"
+          ],
           "loci": "4:405",
-          "links": []
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "develops",
+              "note": "The same tendency to argue past reason's limits is found in practical life."
+            }
+          ]
         },
         {
           "idea": "unconscious",
@@ -3730,7 +3996,9 @@
           "strands": [
             "self-deception"
           ],
-          "terms": [],
+          "terms": [
+            "pflicht"
+          ],
           "loci": "4:407; 4:419",
           "links": []
         },
@@ -3742,7 +4010,9 @@
           "strands": [
             "order"
           ],
-          "terms": [],
+          "terms": [
+            "kategorischer-imperativ"
+          ],
           "loci": "4:395; 4:421-422",
           "links": []
         }
@@ -3987,7 +4257,13 @@
           ],
           "terms": [],
           "loci": "Federalist Nos. 1, 20, 28, 47-48, 84",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "Those who flatter the people are again the ones who become its tyrants."
+            }
+          ]
         },
         {
           "idea": "experience",
@@ -4000,7 +4276,13 @@
           ],
           "terms": [],
           "loci": "Federalist Nos. 6, 18, 20, 52, 82, 85",
-          "links": []
+          "links": [
+            {
+              "to": "hume",
+              "type": "develops",
+              "note": "Experience guides politics as it guides belief about facts."
+            }
+          ]
         },
         {
           "idea": "justice",
@@ -4038,7 +4320,13 @@
           ],
           "terms": [],
           "loci": "Federalist Nos. 21, 28, 40, 46, 78",
-          "links": []
+          "links": [
+            {
+              "to": "declaration",
+              "type": "develops",
+              "note": "The right to resist is kept, with elections and states as its first instruments."
+            }
+          ]
         },
         {
           "idea": "prudence",
@@ -4063,7 +4351,13 @@
           ],
           "terms": [],
           "loci": "Federalist Nos. 22, 67, 69, 70, 75",
-          "links": []
+          "links": [
+            {
+              "to": "montesquieu",
+              "type": "develops",
+              "note": "Energy in one executive is kept, without birth or life tenure."
+            }
+          ]
         },
         {
           "idea": "slavery",
@@ -4267,7 +4561,13 @@
           ],
           "terms": [],
           "loci": "passages on the old French orders",
-          "links": []
+          "links": [
+            {
+              "to": "rousseau-contract",
+              "type": "rejects",
+              "note": "A constitution is received from ancestors, not given at one stroke by a founder."
+            }
+          ]
         },
         {
           "idea": "wealth",
@@ -4315,9 +4615,17 @@
             "natural",
             "rule-of-law"
           ],
-          "terms": [],
+          "terms": [
+            "lex-aeterna"
+          ],
           "loci": "passages on the social contract, prescription and the French judiciary",
-          "links": []
+          "links": [
+            {
+              "to": "cicero",
+              "type": "develops",
+              "note": "Quotes Cicero on the state as the work of the supreme God, and holds kings and peoples under one law."
+            }
+          ]
         },
         {
           "idea": "power",
@@ -4353,9 +4661,17 @@
           "strands": [
             "moral-sentiment"
           ],
-          "terms": [],
+          "terms": [
+            "prejudice"
+          ],
           "loci": "passages on 6 October 1789, the theatre and Dr. Price's sermon",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-poetics",
+              "type": "develops",
+              "note": "Tragic pity becomes evidence that natural feeling judges politics soundly."
+            }
+          ]
         }
       ]
     },
@@ -4552,7 +4868,13 @@
           ],
           "terms": [],
           "loci": "Dedication; ch. 2; ch. 4; ch. 5; ch. 9; ch. 12",
-          "links": []
+          "links": [
+            {
+              "to": "rousseau-inequality",
+              "type": "develops",
+              "note": "Turns his claim that dependence corrupts against the dependence of wives."
+            }
+          ]
         },
         {
           "idea": "duty",
@@ -4566,7 +4888,13 @@
           ],
           "terms": [],
           "loci": "Dedication; ch. 2; ch. 9; ch. 11; ch. 13",
-          "links": []
+          "links": [
+            {
+              "to": "locke-treatise",
+              "type": "develops",
+              "note": "Rights and duties go together, now for women as well as men."
+            }
+          ]
         },
         {
           "idea": "power",
@@ -4603,7 +4931,13 @@
           ],
           "terms": [],
           "loci": "ch. 3; ch. 5; ch. 12; ch. 13",
-          "links": []
+          "links": [
+            {
+              "to": "locke-essay",
+              "type": "develops",
+              "note": "Reason must approve what faith holds, so blind submission is no virtue."
+            }
+          ]
         },
         {
           "idea": "immortality",
@@ -5281,9 +5615,18 @@
           "strands": [
             "absolute"
           ],
-          "terms": [],
+          "terms": [
+            "geist",
+            "begriff"
+          ],
           "loci": "Preface; Introduction; VIII Absolute Knowledge",
-          "links": []
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "rejects",
+              "note": "Knowledge does not stop at appearances: spirit finally grasps itself."
+            }
+          ]
         },
         {
           "idea": "being",
@@ -5294,9 +5637,18 @@
             "becoming",
             "appearance"
           ],
-          "terms": [],
+          "terms": [
+            "geist",
+            "begriff"
+          ],
           "loci": "Preface; III Force and Understanding; Revealed Religion",
-          "links": []
+          "links": [
+            {
+              "to": "spinoza",
+              "type": "transforms",
+              "note": "Substance is kept, but it must also be grasped as a subject that develops."
+            }
+          ]
         },
         {
           "idea": "experience",
@@ -5306,9 +5658,17 @@
           "strands": [
             "source"
           ],
-          "terms": [],
+          "terms": [
+            "begriff"
+          ],
           "loci": "Preface; Introduction; II Perception; VIII Absolute Knowledge",
-          "links": []
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "transforms",
+              "note": "Experience changes its own object as consciousness tests what it took for knowledge."
+            }
+          ]
         },
         {
           "idea": "language",
@@ -5319,7 +5679,9 @@
             "power",
             "limits"
           ],
-          "terms": [],
+          "terms": [
+            "geist"
+          ],
           "loci": "I Sense-certainty; Culture; Conscience; The Abstract Work of Art",
           "links": []
         },
@@ -5333,7 +5695,13 @@
           ],
           "terms": [],
           "loci": "I Sense-certainty; The Struggle of Enlightenment with Superstition",
-          "links": []
+          "links": [
+            {
+              "to": "locke-essay",
+              "type": "rejects",
+              "note": "What is plainly sensed turns out to be the emptiest knowledge."
+            }
+          ]
         },
         {
           "idea": "good",
@@ -5343,7 +5711,9 @@
           "strands": [
             "reconciled"
           ],
-          "terms": [],
+          "terms": [
+            "geist"
+          ],
           "loci": "Conscience: Evil and Forgiveness; Revealed Religion",
           "links": []
         },
@@ -5355,7 +5725,9 @@
           "strands": [
             "self-making"
           ],
-          "terms": [],
+          "terms": [
+            "tat"
+          ],
           "loci": "Observation of Self-consciousness; Physiognomy and Phrenology",
           "links": []
         },
@@ -5367,7 +5739,9 @@
           "strands": [
             "expression"
           ],
-          "terms": [],
+          "terms": [
+            "geist"
+          ],
           "loci": "The Artificer; Religion in the Form of Art; Revealed Religion",
           "links": []
         }
@@ -5615,9 +5989,17 @@
           "strands": [
             "wretched-great"
           ],
-          "terms": [],
+          "terms": [
+            "streben"
+          ],
           "loci": "Prologue in Heaven; Part I, Night; Study; Forest and Cavern",
-          "links": []
+          "links": [
+            {
+              "to": "genesis",
+              "type": "transforms",
+              "note": "The claim to be God's image is made and then mocked by the spirit Faust calls up."
+            }
+          ]
         },
         {
           "idea": "religion",
@@ -5654,7 +6036,9 @@
             "limits",
             "writing"
           ],
-          "terms": [],
+          "terms": [
+            "tat"
+          ],
           "loci": "Part I, second Study scene; Witches' Kitchen; Street",
           "links": []
         },
@@ -6062,7 +6446,13 @@
           ],
           "terms": [],
           "loci": "ch. 1; ch. 4; ch. 12-13; ch. 18; ch. 22",
-          "links": []
+          "links": [
+            {
+              "to": "wollstonecraft",
+              "type": "develops",
+              "note": "Her argument that parents form character is shown through a maker who refuses to be one."
+            }
+          ]
         },
         {
           "idea": "love",
@@ -6087,7 +6477,13 @@
           ],
           "terms": [],
           "loci": "ch. 5; ch. 7; ch. 9-10; ch. 12; ch. 16; ch. 24",
-          "links": []
+          "links": [
+            {
+              "to": "wordsworth",
+              "type": "transforms",
+              "note": "The mountains still raise the mind, but they do not heal a guilty one."
+            }
+          ]
         },
         {
           "idea": "justice",
@@ -6124,7 +6520,13 @@
           ],
           "terms": [],
           "loci": "Letter 4; ch. 2; ch. 7; ch. 21; ch. 24",
-          "links": []
+          "links": [
+            {
+              "to": "macbeth",
+              "type": "parallels",
+              "note": "Both men call destiny what the reader has watched them choose."
+            }
+          ]
         },
         {
           "idea": "life-death",
@@ -6150,7 +6552,13 @@
           ],
           "terms": [],
           "loci": "ch. 11-12",
-          "links": []
+          "links": [
+            {
+              "to": "rousseau-inequality",
+              "type": "develops",
+              "note": "The creature learns speech by watching a family, as Rousseau's puzzle required someone to do."
+            }
+          ]
         }
       ]
     },
@@ -6438,9 +6846,18 @@
             "limits",
             "direct"
           ],
-          "terms": [],
+          "terms": [
+            "anschauung",
+            "vorstellung"
+          ],
           "loci": "§8-15; §17-21; Appendix; Supplements, ch. 7 and 18",
-          "links": []
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "develops",
+              "note": "Accepts appearances as the limit of science and puts perception before concepts."
+            }
+          ]
         },
         {
           "idea": "mind",
@@ -6452,9 +6869,17 @@
             "active",
             "distorts"
           ],
-          "terms": [],
+          "terms": [
+            "wille"
+          ],
           "loci": "§4; §27; §33; §55; Supplements, ch. 15, 19, 20 and 22",
-          "links": []
+          "links": [
+            {
+              "to": "descartes-meditations",
+              "type": "rejects",
+              "note": "Thinking is not the essence of a person; it is a tool of the will."
+            }
+          ]
         },
         {
           "idea": "necessity",
@@ -6466,9 +6891,18 @@
             "natural",
             "sufficient"
           ],
-          "terms": [],
+          "terms": [
+            "satz-vom-grunde",
+            "wille"
+          ],
           "loci": "§23; §55; §70; Appendix; Supplements, ch. 25",
-          "links": []
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "develops",
+              "note": "Keeps necessity for acts and freedom for what lies behind appearances."
+            }
+          ]
         },
         {
           "idea": "metaphysics",
@@ -6479,9 +6913,18 @@
             "renewed",
             "critique"
           ],
-          "terms": [],
+          "terms": [
+            "wille",
+            "vorstellung"
+          ],
           "loci": "Appendix; Supplements, ch. 17 and 50",
-          "links": []
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "transforms",
+              "note": "Accepts that metaphysics cannot leave experience and claims to interpret it as a whole."
+            }
+          ]
         },
         {
           "idea": "nature",
@@ -6493,9 +6936,17 @@
             "struggle",
             "indifferent"
           ],
-          "terms": [],
+          "terms": [
+            "wille"
+          ],
           "loci": "§23-28; §54; Supplements, ch. 23, 26 and 28",
-          "links": []
+          "links": [
+            {
+              "to": "spinoza",
+              "type": "rejects",
+              "note": "One power acts in everything, but it is blind and feeds on itself."
+            }
+          ]
         },
         {
           "idea": "justice",
@@ -6506,7 +6957,10 @@
             "contract",
             "retribution"
           ],
-          "terms": [],
+          "terms": [
+            "wille",
+            "maya"
+          ],
           "loci": "§60-66; Supplements, ch. 47",
           "links": []
         },
@@ -6533,7 +6987,9 @@
             "discursive",
             "practical"
           ],
-          "terms": [],
+          "terms": [
+            "vernunft"
+          ],
           "loci": "§8-16; Appendix; Supplements, ch. 5-7 and 16",
           "links": []
         }
@@ -6712,7 +7168,9 @@
             "trained",
             "disturbance"
           ],
-          "terms": [],
+          "terms": [
+            "friktion"
+          ],
           "loci": "I.1 §3; I.3; I.6; II.2 §17; IV.4; IV.10",
           "links": []
         },
@@ -6724,7 +7182,9 @@
           "strands": [
             "power"
           ],
-          "terms": [],
+          "terms": [
+            "coup-d-oeil"
+          ],
           "loci": "I.3; II.2 §27, §46",
           "links": []
         },
@@ -6738,7 +7198,9 @@
             "practical",
             "lived"
           ],
-          "terms": [],
+          "terms": [
+            "coup-d-oeil"
+          ],
           "loci": "Author's Introduction; I.7; II.2 §37; II.5-6; III.1",
           "links": []
         },
@@ -6751,7 +7213,9 @@
             "practice",
             "deadening"
           ],
-          "terms": [],
+          "terms": [
+            "friktion"
+          ],
           "loci": "I.8; II.4; III.12",
           "links": []
         },
@@ -7103,9 +7567,17 @@
             "checked",
             "corrupts"
           ],
-          "terms": [],
+          "terms": [
+            "tyranny-of-the-majority"
+          ],
           "loci": "I.i.5; I.ii.4; I.ii.7-8; II.iv.7",
-          "links": []
+          "links": [
+            {
+              "to": "montesquieu",
+              "type": "develops",
+              "note": "The need to check power is applied to the majority itself."
+            }
+          ]
         },
         {
           "idea": "constitution",
@@ -7116,9 +7588,17 @@
             "separation",
             "written"
           ],
-          "terms": [],
+          "terms": [
+            "moeurs"
+          ],
           "loci": "I.i.6; I.i.8; I.ii.9",
-          "links": []
+          "links": [
+            {
+              "to": "federalist",
+              "type": "develops",
+              "note": "Accepts divided power and adds that habits hold it up more than paper does."
+            }
+          ]
         },
         {
           "idea": "revolution",
@@ -7128,9 +7608,17 @@
           "strands": [
             "betrayed"
           ],
-          "terms": [],
+          "terms": [
+            "egalite-des-conditions"
+          ],
           "loci": "I.i.5; II.ii.3; II.iii.11; II.iii.21; II.iv.4-5",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "transforms",
+              "note": "Inequality still breeds revolt, so settled equality should make it rare."
+            }
+          ]
         },
         {
           "idea": "education",
@@ -7140,9 +7628,17 @@
           "strands": [
             "experience"
           ],
-          "terms": [],
+          "terms": [
+            "moeurs"
+          ],
           "loci": "Introduction; I.i.5; I.ii.8-9; II.iii.9",
-          "links": []
+          "links": [
+            {
+              "to": "montesquieu",
+              "type": "transforms",
+              "note": "Local self-government does the teaching that law and books cannot do."
+            }
+          ]
         },
         {
           "idea": "war",
@@ -7152,7 +7648,9 @@
           "strands": [
             "armies"
           ],
-          "terms": [],
+          "terms": [
+            "egalite-des-conditions"
+          ],
           "loci": "II.iii.22-26; II.iv.4",
           "links": []
         },
@@ -7190,9 +7688,17 @@
           "strands": [
             "class"
           ],
-          "terms": [],
+          "terms": [
+            "egalite-des-conditions"
+          ],
           "loci": "II.iii.18",
-          "links": []
+          "links": [
+            {
+              "to": "montesquieu",
+              "type": "develops",
+              "note": "Honour still belongs to ranked societies, and it weakens as ranks go."
+            }
+          ]
         }
       ]
     },
@@ -7466,9 +7972,17 @@
           "strands": [
             "state"
           ],
-          "terms": [],
+          "terms": [
+            "geist"
+          ],
           "loci": "Introduction; Part I (Egypt, Judaea); Part II, sect. I",
-          "links": []
+          "links": [
+            {
+              "to": "rousseau-inequality",
+              "type": "rejects",
+              "note": "Freedom is won by leaving nature and was never found there."
+            }
+          ]
         },
         {
           "idea": "opposition",
@@ -7478,9 +7992,17 @@
           "strands": [
             "dialectical"
           ],
-          "terms": [],
+          "terms": [
+            "geist"
+          ],
           "loci": "Introduction; Part I, sect. III (Persia); Part IV, Introduction",
-          "links": []
+          "links": [
+            {
+              "to": "hegel-phenomenology",
+              "type": "develops",
+              "note": "The struggle by which consciousness advanced is now told of nations."
+            }
+          ]
         },
         {
           "idea": "constitution",
@@ -7491,9 +8013,17 @@
             "cycle",
             "separation"
           ],
-          "terms": [],
+          "terms": [
+            "volksgeist"
+          ],
           "loci": "Introduction; Part IV, sect. I, ch. III and sect. II, ch. I; Part IV, sect. III",
-          "links": []
+          "links": [
+            {
+              "to": "montesquieu",
+              "type": "develops",
+              "note": "The fit between laws and a people becomes the expression of one national spirit."
+            }
+          ]
         },
         {
           "idea": "law",
@@ -7504,7 +8034,9 @@
             "reason",
             "self-legislation"
           ],
-          "terms": [],
+          "terms": [
+            "sittlichkeit"
+          ],
           "loci": "Part I, sect. I (China); Part III, Introduction and sect. I; Part IV, sect. III",
           "links": []
         },
@@ -7518,7 +8050,13 @@
           ],
           "terms": [],
           "loci": "Introduction; Part II, sect. II, ch. III; Part IV, sect. III, ch. III",
-          "links": []
+          "links": [
+            {
+              "to": "rousseau-contract",
+              "type": "rejects",
+              "note": "Direct democracy belonged to small Greek cities and cannot guide a modern state."
+            }
+          ]
         },
         {
           "idea": "slavery",
@@ -7531,7 +8069,13 @@
           ],
           "terms": [],
           "loci": "Introduction (Africa); Part II, sect. II, ch. III; Part III, sect. III; Part IV",
-          "links": []
+          "links": [
+            {
+              "to": "montesquieu",
+              "type": "rejects",
+              "note": "Slavery is wrong in principle, yet called a stage in learning freedom."
+            }
+          ]
         },
         {
           "idea": "philosophy",
@@ -7541,9 +8085,18 @@
           "strands": [
             "age"
           ],
-          "terms": [],
+          "terms": [
+            "geist",
+            "begriff"
+          ],
           "loci": "Introduction; Part II, sect. II (Peloponnesian War); Part IV, sect. III, ch. III",
-          "links": []
+          "links": [
+            {
+              "to": "hegel-phenomenology",
+              "type": "develops",
+              "note": "Philosophy still comes to know spirit, now after an age has begun to end."
+            }
+          ]
         },
         {
           "idea": "art",
@@ -7553,9 +8106,17 @@
           "strands": [
             "expression"
           ],
-          "terms": [],
+          "terms": [
+            "geist"
+          ],
           "loci": "Introduction; Part I, sect. III (Egypt); Part II, sect. I; Part IV",
-          "links": []
+          "links": [
+            {
+              "to": "hegel-phenomenology",
+              "type": "develops",
+              "note": "The same claim is now used to compare whole peoples by their art."
+            }
+          ]
         }
       ]
     }

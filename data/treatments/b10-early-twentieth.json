@@ -225,7 +225,9 @@
       "power",
       "origin"
      ],
-     "terms": [],
+     "terms": [
+      "traumarbeit"
+     ],
      "loci": "ch. 4; ch. 6, sections A, D, E; notes on Ferenczi and Abel",
      "links": []
     },
@@ -237,7 +239,9 @@
      "strands": [
       "logical"
      ],
-     "terms": [],
+     "terms": [
+      "traumarbeit"
+     ],
      "loci": "ch. 6, section C and absurd dreams; ch. 7, section E",
      "links": []
     },
@@ -249,7 +253,9 @@
      "strands": [
       "suspended"
      ],
-     "terms": [],
+     "terms": [
+      "traumarbeit"
+     ],
      "loci": "ch. 6, section C",
      "links": []
     },
@@ -261,7 +267,9 @@
      "strands": [
       "slave"
      ],
-     "terms": [],
+     "terms": [
+      "traumarbeit"
+     ],
      "loci": "ch. 6, sections C, E and intellectual activity in dreams; ch. 7, sections C, E",
      "links": []
     },
@@ -285,7 +293,9 @@
      "strands": [
       "overdetermined"
      ],
-     "terms": [],
+     "terms": [
+      "traumarbeit"
+     ],
      "loci": "ch. 1, section C; ch. 5, section C; ch. 6, section A",
      "links": []
     },
@@ -297,7 +307,10 @@
      "strands": [
       "bad-by-nature"
      ],
-     "terms": [],
+     "terms": [
+      "das-unbewusste",
+      "trieb"
+     ],
      "loci": "ch. 5, section D; ch. 7, section E",
      "links": []
     },
@@ -311,7 +324,13 @@
      ],
      "terms": [],
      "loci": "ch. 1, section F; ch. 7, section F",
-     "links": []
+     "links": [
+      {
+       "to": "plato-republic",
+       "type": "develops",
+       "note": "Quotes Plato that the good only dream what the wicked do."
+      }
+     ]
     }
    ]
   },
@@ -580,9 +599,17 @@
      "strands": [
       "exile"
      ],
-     "terms": [],
+     "terms": [
+      "the-veil"
+     ],
      "loci": "ch. 1; ch. 4; ch. 13",
-     "links": []
+     "links": [
+      {
+       "to": "douglass",
+       "type": "develops",
+       "note": "Douglass feared recapture; Du Bois describes an exclusion that lasts after slavery is gone."
+      }
+     ]
     },
     {
      "idea": "citizen",
@@ -593,7 +620,9 @@
       "excluded",
       "rights"
      ],
-     "terms": [],
+     "terms": [
+      "double-consciousness"
+     ],
      "loci": "ch. 3; ch. 9; ch. 14",
      "links": []
     },
@@ -605,9 +634,17 @@
      "strands": [
       "natural"
      ],
-     "terms": [],
+     "terms": [
+      "talented-tenth"
+     ],
      "loci": "ch. 5; ch. 6; ch. 9; ch. 10",
-     "links": []
+     "links": [
+      {
+       "to": "federalist",
+       "type": "parallels",
+       "note": "Trained leaders are still needed, but their task is to raise an excluded people."
+      }
+     ]
     },
     {
      "idea": "knowledge",
@@ -617,7 +654,9 @@
      "strands": [
       "limits"
      ],
-     "terms": [],
+     "terms": [
+      "the-veil"
+     ],
      "loci": "ch. 8; ch. 9; ch. 12",
      "links": []
     },
@@ -631,7 +670,13 @@
      ],
      "terms": [],
      "loci": "ch. 8; ch. 10; ch. 14",
-     "links": []
+     "links": [
+      {
+       "to": "douglass",
+       "type": "develops",
+       "note": "The broken household Douglass described is followed into freedom and debt."
+      }
+     ]
     },
     {
      "idea": "honor",
@@ -857,9 +902,17 @@
      "strands": [
       "grace"
      ],
-     "terms": [],
+     "terms": [
+      "praedestinatio"
+     ],
      "loci": "ch. 4, section A; notes to chs. 2 and 4",
-     "links": []
+     "links": [
+      {
+       "to": "calvin",
+       "type": "transforms",
+       "note": "The doctrine that no work can save produced a search for signs of being saved."
+      }
+     ]
     },
     {
      "idea": "god",
@@ -869,9 +922,17 @@
      "strands": [
       "hidden"
      ],
-     "terms": [],
+     "terms": [
+      "praedestinatio"
+     ],
      "loci": "ch. 4, section A, with notes",
-     "links": []
+     "links": [
+      {
+       "to": "calvin",
+       "type": "develops",
+       "note": "Quotes the doctrine that everything exists for God's glory, as a historian."
+      }
+     ]
     },
     {
      "idea": "desire",
@@ -893,9 +954,17 @@
      "strands": [
       "charity"
      ],
-     "terms": [],
+     "terms": [
+      "beruf"
+     ],
      "loci": "ch. 4, section A, with notes",
-     "links": []
+     "links": [
+      {
+       "to": "calvin",
+       "type": "develops",
+       "note": "Love of neighbour, done for God's glory, becomes impersonal work."
+      }
+     ]
     },
     {
      "idea": "emotion",
@@ -906,7 +975,9 @@
       "disturbance",
       "trained"
      ],
-     "terms": [],
+     "terms": [
+      "beruf"
+     ],
      "loci": "ch. 4, sections A to C",
      "links": []
     },
@@ -920,7 +991,13 @@
      ],
      "terms": [],
      "loci": "ch. 2 (opening); ch. 4 (opening); notes to ch. 4",
-     "links": []
+     "links": [
+      {
+       "to": "aristotle-organon",
+       "type": "rejects",
+       "note": "A historical concept cannot begin from genus and difference; it is assembled during the inquiry."
+      }
+     ]
     },
     {
      "idea": "liberty",
@@ -942,7 +1019,9 @@
      "strands": [
       "suspect"
      ],
-     "terms": [],
+     "terms": [
+      "innerweltliche-askese"
+     ],
      "loci": "ch. 4, section A; ch. 5, with notes",
      "links": []
     }
@@ -1174,7 +1253,13 @@
      ],
      "terms": [],
      "loci": "Lecture I; Lecture IV; Lecture V; Lecture VII; Lecture VIII",
-     "links": []
+     "links": [
+      {
+       "to": "leibniz",
+       "type": "rejects",
+       "note": "The world's goodness is not settled in advance; it depends partly on us."
+      }
+     ]
     },
     {
      "idea": "suffering",
@@ -1196,7 +1281,9 @@
      "strands": [
       "pleasure"
      ],
-     "terms": [],
+     "terms": [
+      "cash-value"
+     ],
      "loci": "Lecture II; Lecture VI; Lecture VIII",
      "links": []
     },
@@ -1208,9 +1295,17 @@
      "strands": [
       "denied"
      ],
-     "terms": [],
+     "terms": [
+      "cash-value"
+     ],
      "loci": "Lecture III",
-     "links": []
+     "links": [
+      {
+       "to": "berkeley",
+       "type": "develops",
+       "note": "Matter means the sensations we get; the live question is what it promises."
+      }
+     ]
     },
     {
      "idea": "universal",
@@ -1232,9 +1327,17 @@
      "strands": [
       "set-aside"
      ],
-     "terms": [],
+     "terms": [
+      "cash-value"
+     ],
      "loci": "Lecture III; Lecture V",
-     "links": []
+     "links": [
+      {
+       "to": "hume",
+       "type": "transforms",
+       "note": "Cause is again tested by experience, now by what believing in it changes."
+      }
+     ]
     }
    ]
   },
@@ -1442,7 +1545,9 @@
       "subjective",
       "transient"
      ],
-     "terms": [],
+     "terms": [
+      "memoire-involontaire"
+     ],
      "loci": "Combray II (the hawthorns); Place-Names: The Name (the Bois)",
      "links": []
     },
@@ -1607,7 +1712,7 @@
      "links": [
       {
        "to": "job",
-       "type": "transforms",
+       "type": "parallels",
        "note": "Job demands an answer and gets the whirlwind. Gregor never asks, and nothing answers."
       }
      ]
@@ -1632,9 +1737,17 @@
      "strands": [
       "metamorphosis"
      ],
-     "terms": [],
+     "terms": [
+      "ungeziefer"
+     ],
      "loci": "Part I (opening); Part II (the father in uniform); Part III (close)",
-     "links": []
+     "links": [
+      {
+       "to": "ovid",
+       "type": "transforms",
+       "note": "The body changes at a stroke, but no god and no reason stand behind it."
+      }
+     ]
     },
     {
      "idea": "self",
@@ -1644,7 +1757,9 @@
      "strands": [
       "social"
      ],
-     "terms": [],
+     "terms": [
+      "ungeziefer"
+     ],
      "loci": "Part I (the photograph); Part II (the furniture); Part III (Grete's argument)",
      "links": []
     },
@@ -1656,7 +1771,9 @@
      "strands": [
       "limits"
      ],
-     "terms": [],
+     "terms": [
+      "ungeziefer"
+     ],
      "loci": "Part I (the chief clerk's visit); Part II; Part III (the family's decision)",
      "links": []
     },
@@ -1680,7 +1797,9 @@
      "strands": [
       "expression"
      ],
-     "terms": [],
+     "terms": [
+      "ungeziefer"
+     ],
      "loci": "Part III (the violin)",
      "links": []
     },
@@ -1896,7 +2015,9 @@
      "strands": [
       "experiment"
      ],
-     "terms": [],
+     "terms": [
+      "relativitatsprinzip"
+     ],
      "loci": "§1; §16; §18; §27",
      "links": []
     },
@@ -1910,7 +2031,13 @@
      ],
      "terms": [],
      "loci": "§8; §§23-24",
-     "links": []
+     "links": [
+      {
+       "to": "euclid",
+       "type": "transforms",
+       "note": "Definitions of physical terms must now say how to test whether they apply."
+      }
+     ]
     },
     {
      "idea": "principle",
@@ -1920,9 +2047,17 @@
      "strands": [
       "sufficient-reason"
      ],
-     "terms": [],
+     "terms": [
+      "relativitatsprinzip"
+     ],
      "loci": "§14; §18; §21; §28",
-     "links": []
+     "links": [
+      {
+       "to": "newton",
+       "type": "develops",
+       "note": "A principle now decides which laws of motion are allowed."
+      }
+     ]
     },
     {
      "idea": "truth",
@@ -1946,7 +2081,13 @@
      ],
      "terms": [],
      "loci": "Appendix III",
-     "links": []
+     "links": [
+      {
+       "to": "bacon",
+       "type": "rejects",
+       "note": "Collecting observations alone does not make a science; theory must be built."
+      }
+     ]
     },
     {
      "idea": "world",
@@ -1968,9 +2109,17 @@
      "strands": [
       "demanded"
      ],
-     "terms": [],
+     "terms": [
+      "bezugskorper"
+     ],
      "loci": "§19; §21",
-     "links": []
+     "links": [
+      {
+       "to": "newton",
+       "type": "rejects",
+       "note": "Absolute space is refused as a cause because nothing observable answers to it."
+      }
+     ]
     }
    ]
   },
@@ -2232,7 +2381,13 @@
      ],
      "terms": [],
      "loci": "ch. 2; ch. 4; ch. 9; ch. 22; ch. 26",
-     "links": []
+     "links": [
+      {
+       "to": "descartes-meditations",
+       "type": "rejects",
+       "note": "The self is not given before action and company; it takes shape in them."
+      }
+     ]
     },
     {
      "idea": "progress",
@@ -2245,7 +2400,13 @@
      ],
      "terms": [],
      "loci": "ch. 2; ch. 5; ch. 6; ch. 17; ch. 22",
-     "links": []
+     "links": [
+      {
+       "to": "hegel-history",
+       "type": "rejects",
+       "note": "Growth has no final goal toward which it is moving."
+      }
+     ]
     },
     {
      "idea": "good",
@@ -2258,7 +2419,13 @@
      ],
      "terms": [],
      "loci": "ch. 1; ch. 18",
-     "links": []
+     "links": [
+      {
+       "to": "aristotle-ethics",
+       "type": "rejects",
+       "note": "No single end stands above all others; worth is judged where a choice must be made."
+      }
+     ]
     },
     {
      "idea": "state",
@@ -2299,7 +2466,13 @@
      ],
      "terms": [],
      "loci": "ch. 2; ch. 3; ch. 6; ch. 7; ch. 20; ch. 22",
-     "links": []
+     "links": [
+      {
+       "to": "mill-liberty",
+       "type": "develops",
+       "note": "Custom must be open to criticism, and schools are where that happens."
+      }
+     ]
     },
     {
      "idea": "art",
@@ -2324,7 +2497,13 @@
      ],
      "terms": [],
      "loci": "ch. 3; ch. 11; ch. 12; ch. 20",
-     "links": []
+     "links": [
+      {
+       "to": "james-pragmatism",
+       "type": "develops",
+       "note": "Ideas remain instruments, now as plans tested in a pupil's own activity."
+      }
+     ]
     }
    ]
   },
@@ -2509,9 +2688,17 @@
       "ascetic",
       "self-mastery"
      ],
-     "terms": [],
+     "terms": [
+      "datta-dayadhvam-damyata"
+     ],
      "loci": "III. The Fire Sermon, close, with Eliot's note; V. What the Thunder Said",
-     "links": []
+     "links": [
+      {
+       "to": "upanishads",
+       "type": "develops",
+       "note": "\"Restrain yourselves\", one word of the thunder, becomes the hope that ends the poem."
+      }
+     ]
     },
     {
      "idea": "gender",
@@ -2523,7 +2710,13 @@
      ],
      "terms": [],
      "loci": "II. A Game of Chess; III. The Fire Sermon; Eliot's note on Tiresias",
-     "links": []
+     "links": [
+      {
+       "to": "ovid",
+       "type": "develops",
+       "note": "Tiresias, who has been both sexes, returns as the one who sees all the others."
+      }
+     ]
     },
     {
      "idea": "religion",
@@ -2816,7 +3009,13 @@
      ],
      "terms": [],
      "loci": "Telemachus; Scylla and Charybdis; Oxen of the Sun",
-     "links": []
+     "links": [
+      {
+       "to": "proust",
+       "type": "parallels",
+       "note": "Life again becomes material for art, here through the theory of Shakespeare's wound."
+      }
+     ]
     },
     {
      "idea": "race",
@@ -2843,7 +3042,13 @@
      ],
      "terms": [],
      "loci": "Telemachus; Aeolus; Wandering Rocks; Cyclops; Circe; Eumaeus",
-     "links": []
+     "links": [
+      {
+       "to": "heart-of-darkness",
+       "type": "parallels",
+       "note": "The idea said to redeem conquest is mocked by people living under it."
+      }
+     ]
     },
     {
      "idea": "memory",
@@ -2855,7 +3060,13 @@
      ],
      "terms": [],
      "loci": "Telemachus; Lestrygonians; Oxen of the Sun; Ithaca; Penelope",
-     "links": []
+     "links": [
+      {
+       "to": "proust",
+       "type": "parallels",
+       "note": "The past again returns without being called, more often as reproach."
+      }
+     ]
     },
     {
      "idea": "desire",
@@ -3126,7 +3337,13 @@
      ],
      "terms": [],
      "loci": "II.8; III.3; III.8; III.11",
-     "links": []
+     "links": [
+      {
+       "to": "proust",
+       "type": "develops",
+       "note": "Lost people return through things and places, and through painting them."
+      }
+     ]
     },
     {
      "idea": "immortality",
@@ -3933,9 +4150,18 @@
      "strands": [
       "critique"
      ],
-     "terms": [],
+     "terms": [
+      "es-ich",
+      "schuldgefuhl"
+     ],
      "loci": "ch. 7; ch. 8",
-     "links": []
+     "links": [
+      {
+       "to": "nietzsche-genealogy",
+       "type": "develops",
+       "note": "Conscience is again aggression turned inward, now explained by the child's fear of authority."
+      }
+     ]
     },
     {
      "idea": "liberty",
@@ -3945,9 +4171,18 @@
      "strands": [
       "curbed"
      ],
-     "terms": [],
+     "terms": [
+      "kultur",
+      "trieb"
+     ],
      "loci": "ch. 3",
-     "links": []
+     "links": [
+      {
+       "to": "rousseau-contract",
+       "type": "rejects",
+       "note": "Civilization does not give liberty; it restricts one that had little value without it."
+      }
+     ]
     },
     {
      "idea": "opposition",
@@ -3958,7 +4193,10 @@
       "tragic",
       "strife"
      ],
-     "terms": [],
+     "terms": [
+      "eros",
+      "todestrieb"
+     ],
      "loci": "ch. 3; ch. 6; ch. 8",
      "links": []
     },
@@ -3970,7 +4208,9 @@
      "strands": [
       "remedy"
      ],
-     "terms": [],
+     "terms": [
+      "unbehagen"
+     ],
      "loci": "ch. 2; ch. 3",
      "links": []
     },
@@ -3983,9 +4223,17 @@
       "patriarchy",
       "blood-city"
      ],
-     "terms": [],
+     "terms": [
+      "schuldgefuhl"
+     ],
      "loci": "ch. 4; ch. 7",
-     "links": []
+     "links": [
+      {
+       "to": "freud-dreams",
+       "type": "develops",
+       "note": "The son's rivalry with the father is moved back to the origin of society."
+      }
+     ]
     },
     {
      "idea": "god",
@@ -3997,7 +4245,13 @@
      ],
      "terms": [],
      "loci": "ch. 2; ch. 3",
-     "links": []
+     "links": [
+      {
+       "to": "nietzsche-genealogy",
+       "type": "develops",
+       "note": "God again grows from the relation to a forefather, now through the child's helplessness."
+      }
+     ]
     },
     {
      "idea": "wealth",
@@ -4009,7 +4263,13 @@
      ],
      "terms": [],
      "loci": "ch. 5; ch. 8",
-     "links": []
+     "links": [
+      {
+       "to": "manifesto",
+       "type": "rejects",
+       "note": "Abolishing private property removes one tool of aggression and not aggression itself."
+      }
+     ]
     }
    ]
   },

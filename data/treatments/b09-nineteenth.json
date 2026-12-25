@@ -267,7 +267,13 @@
      ],
      "terms": [],
      "loci": "Experience; History",
-     "links": []
+     "links": [
+      {
+       "to": "kant-pure",
+       "type": "transforms",
+       "note": "The conditions of experience become moods that colour whatever we see."
+      }
+     ]
     },
     {
      "idea": "virtue",
@@ -279,7 +285,9 @@
       "revalued",
       "unity"
      ],
-     "terms": [],
+     "terms": [
+      "self-reliance"
+     ],
      "loci": "Self-Reliance; Spiritual Laws; Circles; Character",
      "links": []
     },
@@ -307,9 +315,17 @@
       "experience",
       "self-cultivation"
      ],
-     "terms": [],
+     "terms": [
+      "self-reliance"
+     ],
      "loci": "Self-Reliance; Spiritual Laws; Intellect; New England Reformers",
-     "links": []
+     "links": [
+      {
+       "to": "plato-meno",
+       "type": "develops",
+       "note": "Teaching draws out what is there, now called native genius."
+      }
+     ]
     },
     {
      "idea": "progress",
@@ -516,7 +532,9 @@
      "strands": [
       "meaning"
      ],
-     "terms": [],
+     "terms": [
+      "angst"
+     ],
      "loci": "Preliminary Expectoration",
      "links": []
     },
@@ -528,7 +546,9 @@
      "strands": [
       "inward"
      ],
-     "terms": [],
+     "terms": [
+      "den-enkelte"
+     ],
      "loci": "Preliminary Expectoration",
      "links": []
     },
@@ -540,7 +560,9 @@
      "strands": [
       "beatitude"
      ],
-     "terms": [],
+     "terms": [
+      "troens-ridder"
+     ],
      "loci": "Eulogy on Abraham; Preliminary Expectoration",
      "links": []
     },
@@ -564,7 +586,9 @@
      "strands": [
       "folly"
      ],
-     "terms": [],
+     "terms": [
+      "troens-ridder"
+     ],
      "loci": "Eulogy on Abraham",
      "links": []
     },
@@ -745,7 +769,13 @@
      ],
      "terms": [],
      "loci": "ch. 2; ch. 10-11",
-     "links": []
+     "links": [
+      {
+       "to": "locke-treatise",
+       "type": "parallels",
+       "note": "A man's earnings are his own by right, whatever a master may claim."
+      }
+     ]
     },
     {
      "idea": "law",
@@ -781,7 +811,13 @@
      ],
      "terms": [],
      "loci": "ch. 3-4; ch. 10",
-     "links": []
+     "links": [
+      {
+       "to": "montesquieu",
+       "type": "parallels",
+       "note": "Fear is again the principle of the rule, now seen by someone under the whip."
+      }
+     ]
     },
     {
      "idea": "love",
@@ -817,7 +853,13 @@
      ],
      "terms": [],
      "loci": "ch. 11",
-     "links": []
+     "links": [
+      {
+       "to": "medea",
+       "type": "parallels",
+       "note": "Both lose the safety of a home; Douglass has escaped to free soil and still cannot trust anyone."
+      }
+     ]
     }
    ]
   },
@@ -1066,7 +1108,9 @@
      "strands": [
       "natural"
      ],
-     "terms": [],
+     "terms": [
+      "klassenkampf"
+     ],
      "loci": "ch. I",
      "links": []
     },
@@ -1078,9 +1122,17 @@
      "strands": [
       "instrument"
      ],
-     "terms": [],
+     "terms": [
+      "klassenkampf"
+     ],
      "loci": "ch. I; ch. II",
-     "links": []
+     "links": [
+      {
+       "to": "rousseau-contract",
+       "type": "rejects",
+       "note": "Law expresses the will of a class and not of the whole people."
+      }
+     ]
     },
     {
      "idea": "nature",
@@ -1102,7 +1154,9 @@
      "strands": [
       "historical"
      ],
-     "terms": [],
+     "terms": [
+      "klassenkampf"
+     ],
      "loci": "ch. II; ch. III",
      "links": []
     },
@@ -1114,7 +1168,9 @@
      "strands": [
       "social"
      ],
-     "terms": [],
+     "terms": [
+      "klassenkampf"
+     ],
      "loci": "ch. II",
      "links": []
     },
@@ -1126,9 +1182,17 @@
      "strands": [
       "critique"
      ],
-     "terms": [],
+     "terms": [
+      "klassenkampf"
+     ],
      "loci": "ch. III",
-     "links": []
+     "links": [
+      {
+       "to": "burke",
+       "type": "rejects",
+       "note": "What Burke mourns as ornament, Marx and Engels read as a beaten class defending its interest."
+      }
+     ]
     }
    ]
   },
@@ -1408,7 +1472,13 @@
      ],
      "terms": [],
      "loci": "ch. 19; ch. 117; ch. 134; ch. 135",
-     "links": []
+     "links": [
+      {
+       "to": "macbeth",
+       "type": "develops",
+       "note": "Fedallah's riddles deceive Ahab the way the witches' riddles deceive Macbeth."
+      }
+     ]
     },
     {
      "idea": "life-death",
@@ -1576,7 +1646,13 @@
      ],
      "terms": [],
      "loci": "Song of Myself §5; For You, O Democracy; The Base of All Metaphysics",
-     "links": []
+     "links": [
+      {
+       "to": "plato-symposium",
+       "type": "parallels",
+       "note": "Both expect love between comrades to hold a free city together."
+      }
+     ]
     },
     {
      "idea": "war",
@@ -1642,7 +1718,13 @@
      ],
      "terms": [],
      "loci": "Song of Myself §24; A Woman Waits for Me; Spontaneous Me; Native Moments",
-     "links": []
+     "links": [
+      {
+       "to": "plato-phaedo",
+       "type": "rejects",
+       "note": "The body's desires are holy and are not a prison for the soul."
+      }
+     ]
     },
     {
      "idea": "good",
@@ -1951,7 +2033,13 @@
      ],
      "terms": [],
      "loci": "ch. 6, Summary; ch. 13, Morphology; ch. 14",
-     "links": []
+     "links": [
+      {
+       "to": "aristotle-physics",
+       "type": "rejects",
+       "note": "The common plan of a class records descent, not a form that nature aims at."
+      }
+     ]
     },
     {
      "idea": "history",
@@ -1987,7 +2075,13 @@
      ],
      "terms": [],
      "loci": "ch. 4, Divergence of Character; ch. 7",
-     "links": []
+     "links": [
+      {
+       "to": "smith",
+       "type": "develops",
+       "note": "Borrows the division of labour from political economy for species and the parts of organisms."
+      }
+     ]
     },
     {
      "idea": "beauty",
@@ -1999,7 +2093,13 @@
      ],
      "terms": [],
      "loci": "ch. 4, Sexual Selection; ch. 6; ch. 14, close",
-     "links": []
+     "links": [
+      {
+       "to": "plato-timaeus",
+       "type": "rejects",
+       "note": "Beauty in living things comes from selection, not from a design meant to please."
+      }
+     ]
     }
    ]
   },
@@ -2176,8 +2276,8 @@
      "links": [
       {
        "to": "wollstonecraft",
-       "type": "develops",
-       "note": "The case that rights have no sex is restated as equal protection of law."
+       "type": "parallels",
+       "note": "Both claim for women the same rights and the same protection of law as men."
       }
      ]
     },
@@ -2213,9 +2313,17 @@
      "strands": [
       "others"
      ],
-     "terms": [],
+     "terms": [
+      "harm-principle"
+     ],
      "loci": "ch. 1; ch. 4; ch. 5",
-     "links": []
+     "links": [
+      {
+       "to": "kant-groundwork",
+       "type": "rejects",
+       "note": "Duties to oneself are not society's business."
+      }
+     ]
     },
     {
      "idea": "punishment",
@@ -2225,9 +2333,17 @@
      "strands": [
       "deterrence"
      ],
-     "terms": [],
+     "terms": [
+      "harm-principle"
+     ],
      "loci": "ch. 4; ch. 5",
-     "links": []
+     "links": [
+      {
+       "to": "locke-treatise",
+       "type": "develops",
+       "note": "Punishment is again limited to acts that injure others."
+      }
+     ]
     },
     {
      "idea": "virtue",
@@ -2252,7 +2368,13 @@
      ],
      "terms": [],
      "loci": "ch. 5",
-     "links": []
+     "links": [
+      {
+       "to": "tocqueville",
+       "type": "develops",
+       "note": "Takes over the claim that managing local affairs trains free citizens."
+      }
+     ]
     },
     {
      "idea": "family",
@@ -2262,9 +2384,17 @@
      "strands": [
       "patriarchy"
      ],
-     "terms": [],
+     "terms": [
+      "harm-principle"
+     ],
      "loci": "ch. 5",
-     "links": []
+     "links": [
+      {
+       "to": "wollstonecraft",
+       "type": "parallels",
+       "note": "A husband's power is no private matter when it is power over another person."
+      }
+     ]
     },
     {
      "idea": "slavery",
@@ -2276,7 +2406,13 @@
      ],
      "terms": [],
      "loci": "ch. 5",
-     "links": []
+     "links": [
+      {
+       "to": "rousseau-contract",
+       "type": "develops",
+       "note": "Agrees that no one can give away his freedom, since the act would end what justifies it."
+      }
+     ]
     }
    ]
   },
@@ -2500,7 +2636,13 @@
      ],
      "terms": [],
      "loci": "ch. 2; ch. 3",
-     "links": []
+     "links": [
+      {
+       "to": "aristotle-ethics",
+       "type": "develops",
+       "note": "Early training still attaches pleasure to the right things, now to the general good."
+      }
+     ]
     },
     {
      "idea": "progress",
@@ -2713,9 +2855,17 @@
      "strands": [
       "providential"
      ],
-     "terms": [],
+     "terms": [
+      "providentia"
+     ],
      "loci": "Second Inaugural",
-     "links": []
+     "links": [
+      {
+       "to": "augustine-city",
+       "type": "parallels",
+       "note": "God's purpose in events is affirmed, and neither side may claim to know it."
+      }
+     ]
     },
     {
      "idea": "love",
@@ -2727,7 +2877,13 @@
      ],
      "terms": [],
      "loci": "Second Inaugural",
-     "links": []
+     "links": [
+      {
+       "to": "matthew",
+       "type": "develops",
+       "note": "The command to love enemies becomes a policy toward a defeated South."
+      }
+     ]
     },
     {
      "idea": "duty",
@@ -2886,7 +3042,13 @@
      ],
      "terms": [],
      "loci": "Life: Success, Hunger, Forbidden Fruit; Love, second series, X",
-     "links": []
+     "links": [
+      {
+       "to": "plato-symposium",
+       "type": "parallels",
+       "note": "Both hold that lack shows what a thing is worth; she adds that having it dulls it."
+      }
+     ]
     },
     {
      "idea": "love",
@@ -2912,7 +3074,13 @@
      ],
      "terms": [],
      "loci": "Life, second series, XXVI and LV; Nature: Death and Life; Time and Eternity",
-     "links": []
+     "links": [
+      {
+       "to": "job",
+       "type": "parallels",
+       "note": "Both address a hidden God and question his goodness."
+      }
+     ]
     },
     {
      "idea": "beauty",
@@ -2926,7 +3094,13 @@
      ],
      "terms": [],
      "loci": "Time and Eternity, first series, X; Nature: Why?, The Oriole's Secret, Aurora",
-     "links": []
+     "links": [
+      {
+       "to": "plato-timaeus",
+       "type": "parallels",
+       "note": "Beauty again keeps company with truth, but the poem offers no account of why."
+      }
+     ]
     },
     {
      "idea": "knowledge",
@@ -2951,7 +3125,13 @@
      ],
      "terms": [],
      "loci": "Time and Eternity, first series: Emancipation; Nature, third series, XX",
-     "links": []
+     "links": [
+      {
+       "to": "epictetus",
+       "type": "parallels",
+       "note": "Both place captivity and freedom in the mind."
+      }
+     ]
     },
     {
      "idea": "equality",
@@ -3165,7 +3345,13 @@
      ],
      "terms": [],
      "loci": "III.6; IV.4; V.4; Epilogue II",
-     "links": []
+     "links": [
+      {
+       "to": "plato-gorgias",
+       "type": "parallels",
+       "note": "Both show the one who seizes power over others as its first victim."
+      }
+     ]
     },
     {
      "idea": "will",
@@ -3193,7 +3379,13 @@
      ],
      "terms": [],
      "loci": "I.2; II.7; IV.4; V.5; VI.2",
-     "links": []
+     "links": [
+      {
+       "to": "john",
+       "type": "develops",
+       "note": "Sonya reads the raising of Lazarus as the answer to despair."
+      }
+     ]
     },
     {
      "idea": "family",
@@ -3528,9 +3720,17 @@
       "emancipation",
       "under-law"
      ],
-     "terms": [],
+     "terms": [
+      "arbeitskraft"
+     ],
      "loci": "ch. 1 §4; ch. 6; ch. 10 §7; ch. 23; ch. 26",
-     "links": []
+     "links": [
+      {
+       "to": "locke-treatise",
+       "type": "transforms",
+       "note": "The worker does own himself, and that ownership leaves him only himself to sell."
+      }
+     ]
     },
     {
      "idea": "opposition",
@@ -3541,9 +3741,17 @@
       "dialectical",
       "class"
      ],
-     "terms": [],
+     "terms": [
+      "klassenkampf"
+     ],
      "loci": "ch. 1 §3; ch. 3 §2; ch. 10 §1; ch. 13; ch. 21",
-     "links": []
+     "links": [
+      {
+       "to": "manifesto",
+       "type": "develops",
+       "note": "The conflict of two classes is traced to the way value is produced."
+      }
+     ]
     },
     {
      "idea": "relation",
@@ -3554,7 +3762,9 @@
       "social",
       "internal"
      ],
-     "terms": [],
+     "terms": [
+      "arbeitskraft"
+     ],
      "loci": "ch. 1 §3 and notes; ch. 16; ch. 30; ch. 33",
      "links": []
     },
@@ -3569,7 +3779,13 @@
      ],
      "terms": [],
      "loci": "ch. 14 §5; ch. 15 §9-10; ch. 24 §3; ch. 25 §5; ch. 32",
-     "links": []
+     "links": [
+      {
+       "to": "manifesto",
+       "type": "develops",
+       "note": "Capitalism still prepares what will replace it, now shown in the factory's own development."
+      }
+     ]
     },
     {
      "idea": "science",
@@ -3604,7 +3820,9 @@
       "in-concert",
       "disciplinary"
      ],
-     "terms": [],
+     "terms": [
+      "arbeitskraft"
+     ],
      "loci": "ch. 11; ch. 13; ch. 15 §4; ch. 25 §3",
      "links": []
     },
@@ -3618,7 +3836,13 @@
      ],
      "terms": [],
      "loci": "ch. 1 §2-4 and notes; ch. 6; ch. 15 §10; ch. 16; ch. 31",
-     "links": []
+     "links": [
+      {
+       "to": "smith",
+       "type": "rejects",
+       "note": "What economists call natural laws belong to one period of production."
+      }
+     ]
     }
    ]
   },
@@ -3887,7 +4111,13 @@
      ],
      "terms": [],
      "loci": "Vol. III pt. 1 ch. 1; Vol. III pt. 3 ch. 1, 26; Vol. IV pt. 2 ch. 1",
-     "links": []
+     "links": [
+      {
+       "to": "gibbon",
+       "type": "rejects",
+       "note": "No list of causes is ever enough; historians should look for laws."
+      }
+     ]
     },
     {
      "idea": "liberty",
@@ -3900,7 +4130,13 @@
      ],
      "terms": [],
      "loci": "Vol. II pt. 2 ch. 15; Vol. IV pt. 2 ch. 12, 14; Vol. IV pt. 4 ch. 12",
-     "links": []
+     "links": [
+      {
+       "to": "epictetus",
+       "type": "parallels",
+       "note": "Pierre, a prisoner, finds that no one can hold his soul captive."
+      }
+     ]
     },
     {
      "idea": "good",
@@ -3937,7 +4173,13 @@
      ],
      "terms": [],
      "loci": "Vol. I pt. 2 ch. 19-21; Vol. III pt. 1 ch. 14-15; Vol. III pt. 2 ch. 31",
-     "links": []
+     "links": [
+      {
+       "to": "iliad",
+       "type": "rejects",
+       "note": "The brave man is not the one in front of all, but the unnoticed one at his post."
+      }
+     ]
     },
     {
      "idea": "duty",
@@ -4169,7 +4411,13 @@
      ],
      "terms": [],
      "loci": "ch. 42; ch. 58; ch. 74-75; ch. 81; Finale",
-     "links": []
+     "links": [
+      {
+       "to": "austen",
+       "type": "develops",
+       "note": "Begins where Austen's novels end, with what marriage does afterwards."
+      }
+     ]
     },
     {
      "idea": "self",
@@ -4283,8 +4531,8 @@
      "links": [
       {
        "to": "wollstonecraft",
-       "type": "develops",
-       "note": "Woman kept as a pleasing toy, the Vindication's complaint, is given a door to walk through."
+       "type": "parallels",
+       "note": "The Vindication complains that woman is kept as a pleasing toy. Here the toy walks out of the door."
       }
      ]
     },
@@ -4823,7 +5071,13 @@
      ],
      "terms": [],
      "loci": "II.4; V.3; XII.4; XII.10",
-     "links": []
+     "links": [
+      {
+       "to": "pascal",
+       "type": "parallels",
+       "note": "Both hold that the heart reaches a conviction which proof cannot give."
+      }
+     ]
     },
     {
      "idea": "judgment",
@@ -4847,7 +5101,13 @@
      ],
      "terms": [],
      "loci": "II.5; V.5",
-     "links": []
+     "links": [
+      {
+       "to": "augustine-city",
+       "type": "develops",
+       "note": "Ivan and the monks argue about the two cities as rival plans for Russia."
+      }
+     ]
     }
    ]
   },
@@ -5020,7 +5280,13 @@
      ],
      "terms": [],
      "loci": "ch. 5-6; ch. 16; ch. 23; ch. 27-28",
-     "links": []
+     "links": [
+      {
+       "to": "douglass",
+       "type": "parallels",
+       "note": "The separation of slave families returns as Jim's motive for escape."
+      }
+     ]
     },
     {
      "idea": "honor",
@@ -5046,7 +5312,13 @@
      ],
      "terms": [],
      "loci": "ch. 7-8; ch. 11; ch. 19; ch. 26; ch. 36",
-     "links": []
+     "links": [
+      {
+       "to": "odyssey",
+       "type": "parallels",
+       "note": "Both survive by disguise and invented life stories."
+      }
+     ]
     },
     {
      "idea": "courage",
@@ -5367,9 +5639,17 @@
      "strands": [
       "apparent"
      ],
-     "terms": [],
+     "terms": [
+      "wille-zur-macht"
+     ],
      "loci": "BGE §2; §23; §47",
-     "links": []
+     "links": [
+      {
+       "to": "hegel-phenomenology",
+       "type": "rejects",
+       "note": "Opposites are not overcome; most were only differences of degree."
+      }
+     ]
     },
     {
      "idea": "man",
@@ -5380,7 +5660,9 @@
       "animal",
       "self-making"
      ],
-     "terms": [],
+     "terms": [
+      "wille-zur-macht"
+     ],
      "loci": "BGE §62; §203; §225; §230",
      "links": []
     },
@@ -5405,9 +5687,17 @@
      "strands": [
       "necessity"
      ],
-     "terms": [],
+     "terms": [
+      "wille-zur-macht"
+     ],
      "loci": "BGE §29; §41; §188; §213",
-     "links": []
+     "links": [
+      {
+       "to": "mill-liberty",
+       "type": "rejects",
+       "note": "Strong people are made by long constraint and not by letting everyone alone."
+      }
+     ]
     },
     {
      "idea": "knowledge",
@@ -5418,9 +5708,17 @@
       "construct",
       "skeptic"
      ],
-     "terms": [],
+     "terms": [
+      "wille-zur-macht"
+     ],
      "loci": "BGE §16; §24; §230",
-     "links": []
+     "links": [
+      {
+       "to": "plato-republic",
+       "type": "rejects",
+       "note": "The will to truth is itself put in question as a refined will to ignorance."
+      }
+     ]
     },
     {
      "idea": "democracy",
@@ -5431,9 +5729,17 @@
       "equality",
       "mob"
      ],
-     "terms": [],
+     "terms": [
+      "herrenmoral"
+     ],
      "loci": "BGE §202-203; §242",
-     "links": []
+     "links": [
+      {
+       "to": "tocqueville",
+       "type": "parallels",
+       "note": "Shares the fear of levelling and traces it to Christian morality."
+      }
+     ]
     },
     {
      "idea": "history",
@@ -5455,9 +5761,17 @@
      "strands": [
       "natural"
      ],
-     "terms": [],
+     "terms": [
+      "herrenmoral"
+     ],
      "loci": "BGE §46; §188; §195; §239; §257",
-     "links": []
+     "links": [
+      {
+       "to": "rousseau-contract",
+       "type": "rejects",
+       "note": "Every higher culture is said to have needed some kind of slavery."
+      }
+     ]
     }
    ]
   },
@@ -5741,9 +6055,17 @@
       "revalued",
       "hypocrisy"
      ],
-     "terms": [],
+     "terms": [
+      "mitleid"
+     ],
      "loci": "GM Preface §5-6; I §14; II §18; II §24; III §14",
-     "links": []
+     "links": [
+      {
+       "to": "schopenhauer",
+       "type": "rejects",
+       "note": "Pity, which Schopenhauer made the root of virtue, is itself put in question."
+      }
+     ]
     },
     {
      "idea": "religion",
@@ -5753,7 +6075,9 @@
      "strands": [
       "opium"
      ],
-     "terms": [],
+     "terms": [
+      "ressentiment"
+     ],
      "loci": "GM I §6; III §15-21; III §27",
      "links": []
     },
@@ -5765,7 +6089,9 @@
      "strands": [
       "way-of-life"
      ],
-     "terms": [],
+     "terms": [
+      "ressentiment"
+     ],
      "loci": "GM I §17 Note; III §7-10",
      "links": []
     },
@@ -5789,7 +6115,9 @@
      "strands": [
       "nihilism"
      ],
-     "terms": [],
+     "terms": [
+      "ressentiment"
+     ],
      "loci": "GM Preface §5; I §12; III §14; III §17; III §28",
      "links": []
     },
@@ -5801,7 +6129,9 @@
      "strands": [
       "forgetting"
      ],
-     "terms": [],
+     "terms": [
+      "schuld"
+     ],
      "loci": "GM I §10; II §1-3",
      "links": []
     },
@@ -5814,7 +6144,9 @@
       "power",
       "abuse"
      ],
-     "terms": [],
+     "terms": [
+      "herrenmoral"
+     ],
      "loci": "GM I §2; I §4-5; I §13",
      "links": []
     },
@@ -5826,9 +6158,17 @@
      "strands": [
       "desire"
      ],
-     "terms": [],
+     "terms": [
+      "wille"
+     ],
      "loci": "GM III §6; III §8",
-     "links": []
+     "links": [
+      {
+       "to": "schopenhauer",
+       "type": "rejects",
+       "note": "Rejects the claim that beauty quiets the will: it excites interest."
+      }
+     ]
     }
    ]
   },
@@ -6122,7 +6462,13 @@
      ],
      "terms": [],
      "loci": "Principles ch. XX",
-     "links": []
+     "links": [
+      {
+       "to": "kant-pure",
+       "type": "rejects",
+       "note": "Space is felt in sensation itself and not supplied by the mind."
+      }
+     ]
     },
     {
      "idea": "being",
@@ -6159,7 +6505,13 @@
      ],
      "terms": [],
      "loci": "Principles ch. IX; ch. XVII; ch. XX",
-     "links": []
+     "links": [
+      {
+       "to": "hume",
+       "type": "rejects",
+       "note": "Relations are felt in experience and are not only added by comparing ideas."
+      }
+     ]
     },
     {
      "idea": "same-other",
@@ -6170,7 +6522,9 @@
       "identity",
       "analogy"
      ],
-     "terms": [],
+     "terms": [
+      "stream-of-thought"
+     ],
      "loci": "Principles ch. IX; ch. X; ch. XII; ch. XIII",
      "links": []
     },
@@ -6184,9 +6538,17 @@
       "abuse",
       "origin"
      ],
-     "terms": [],
+     "terms": [
+      "stream-of-thought"
+     ],
      "loci": "Principles ch. VII; ch. IX; ch. XXII",
-     "links": []
+     "links": [
+      {
+       "to": "berkeley",
+       "type": "develops",
+       "note": "Suspicion of words is kept: they make us overlook thoughts that have no name."
+      }
+     ]
     },
     {
      "idea": "education",
@@ -6199,7 +6561,13 @@
      ],
      "terms": [],
      "loci": "Principles ch. IV; ch. XI; ch. XVI; ch. XXIV",
-     "links": []
+     "links": [
+      {
+       "to": "aristotle-ethics",
+       "type": "develops",
+       "note": "Habit formed by repeated acts gets a physiological account and practical rules."
+      }
+     ]
     },
     {
      "idea": "pleasure",
@@ -6211,7 +6579,13 @@
      ],
      "terms": [],
      "loci": "Principles ch. XXVI, Pleasure and Pain as Springs of Action; ch. V",
-     "links": []
+     "links": [
+      {
+       "to": "mill-utilitarianism",
+       "type": "rejects",
+       "note": "Pleasure and pain do not explain every action; ideas and impulses move us by themselves."
+      }
+     ]
     }
    ]
   },

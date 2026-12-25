@@ -263,7 +263,10 @@
           "strands": [
             "contraries"
           ],
-          "terms": [],
+          "terms": [
+            "ousia",
+            "enantion"
+          ],
           "loci": "Cat. 5; Cat. 10; Cat. 14",
           "links": []
         },
@@ -275,7 +278,10 @@
           "strands": [
             "correspondence"
           ],
-          "terms": [],
+          "terms": [
+            "aletheia",
+            "logos"
+          ],
           "loci": "Cat. 5; Cat. 10; Cat. 12",
           "links": []
         },
@@ -287,7 +293,9 @@
           "strands": [
             "virtue"
           ],
-          "terms": [],
+          "terms": [
+            "hexis"
+          ],
           "loci": "Cat. 8; Cat. 10",
           "links": []
         },
@@ -299,7 +307,9 @@
           "strands": [
             "signs"
           ],
-          "terms": [],
+          "terms": [
+            "logos"
+          ],
           "loci": "Cat. 1; Cat. 4; Cat. 7; Cat. 15",
           "links": []
         },
@@ -311,7 +321,10 @@
           "strands": [
             "proposition"
           ],
-          "terms": [],
+          "terms": [
+            "logos",
+            "aletheia"
+          ],
           "loci": "Cat. 4; Cat. 10",
           "links": []
         }
@@ -650,7 +663,9 @@
             "first",
             "origin"
           ],
-          "terms": [],
+          "terms": [
+            "arche"
+          ],
           "loci": "I.2; I.5-7; VIII.1; VIII.3",
           "links": []
         },
@@ -662,9 +677,19 @@
           "strands": [
             "immanent"
           ],
-          "terms": [],
+          "terms": [
+            "eidos",
+            "hyle",
+            "physis"
+          ],
           "loci": "II.1-2; III.2",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "Form is still what a thing is, but it is found in the thing."
+            }
+          ]
         },
         {
           "idea": "being",
@@ -676,9 +701,19 @@
             "many-senses",
             "nothing"
           ],
-          "terms": [],
+          "terms": [
+            "to-on",
+            "ousia",
+            "hypokeimenon"
+          ],
           "loci": "I.2-3; I.7-8; III.1; V.1",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "The priority of substance is kept and used against those who say all is one."
+            }
+          ]
         },
         {
           "idea": "knowledge",
@@ -689,9 +724,18 @@
             "causes",
             "use"
           ],
-          "terms": [],
+          "terms": [
+            "aitia",
+            "arche"
+          ],
           "loci": "I.1; II.3; VII.3; VIII.4",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "The requirement to know through causes is applied to nature."
+            }
+          ]
         },
         {
           "idea": "astronomy",
@@ -701,9 +745,17 @@
           "strands": [
             "spheres"
           ],
-          "terms": [],
+          "terms": [
+            "kinesis"
+          ],
           "loci": "IV.14; VIII.8-10",
-          "links": []
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "Circular motion stays supreme, and is now argued from continuity rather than from the maker's design."
+            }
+          ]
         },
         {
           "idea": "one-many",
@@ -713,7 +765,10 @@
           "strands": [
             "whole"
           ],
-          "terms": [],
+          "terms": [
+            "hen",
+            "to-on"
+          ],
           "loci": "I.2; III.6; V.3-4",
           "links": []
         },
@@ -725,9 +780,18 @@
           "strands": [
             "abstraction"
           ],
-          "terms": [],
+          "terms": [
+            "aphairesis",
+            "arithmos"
+          ],
           "loci": "II.2; III.7",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "rejects",
+              "note": "Mathematical things need no separate existence; thought separates them."
+            }
+          ]
         },
         {
           "idea": "same-other",
@@ -738,7 +802,9 @@
             "identity",
             "analogy"
           ],
-          "terms": [],
+          "terms": [
+            "kinesis"
+          ],
           "loci": "III.3; IV.11; VII.4",
           "links": []
         }
@@ -975,7 +1041,10 @@
             "due",
             "natural"
           ],
-          "terms": [],
+          "terms": [
+            "epieikeia",
+            "dikaiosyne"
+          ],
           "loci": "I.9; I.12-14; II.23",
           "links": []
         },
@@ -987,7 +1056,10 @@
           "strands": [
             "benefit"
           ],
-          "terms": [],
+          "terms": [
+            "arete",
+            "dynamis"
+          ],
           "loci": "I.9; III.16",
           "links": []
         },
@@ -999,7 +1071,10 @@
           "strands": [
             "return"
           ],
-          "terms": [],
+          "terms": [
+            "hedone",
+            "kinesis"
+          ],
           "loci": "I.11; II.2",
           "links": []
         },
@@ -1011,7 +1086,10 @@
           "strands": [
             "end"
           ],
-          "terms": [],
+          "terms": [
+            "agathon",
+            "telos"
+          ],
           "loci": "I.6-7; II.13",
           "links": []
         },
@@ -1023,7 +1101,10 @@
           "strands": [
             "practical"
           ],
-          "terms": [],
+          "terms": [
+            "pathos",
+            "pistis"
+          ],
           "loci": "I.1; II.1; II.18",
           "links": []
         },
@@ -1035,9 +1116,17 @@
           "strands": [
             "techne"
           ],
-          "terms": [],
+          "terms": [
+            "techne"
+          ],
           "loci": "I.1; III.2; III.7",
-          "links": []
+          "links": [
+            {
+              "to": "plato-phaedrus",
+              "type": "transforms",
+              "note": "Keeps the demand for a real art of speech and adds that its craft must stay unnoticed."
+            }
+          ]
         },
         {
           "idea": "knowledge",
@@ -1059,7 +1148,9 @@
           "strands": [
             "choice"
           ],
-          "terms": [],
+          "terms": [
+            "prohairesis"
+          ],
           "loci": "I.4; I.10; I.13",
           "links": []
         }
@@ -1278,9 +1369,18 @@
           "strands": [
             "plot"
           ],
-          "terms": [],
+          "terms": [
+            "ananke",
+            "eikos"
+          ],
           "loci": "9; 15",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "transforms",
+              "note": "Necessity becomes a rule for how one event follows another in a plot."
+            }
+          ]
         },
         {
           "idea": "one-many",
@@ -1290,7 +1390,10 @@
           "strands": [
             "whole"
           ],
-          "terms": [],
+          "terms": [
+            "hen",
+            "mythos"
+          ],
           "loci": "8; 18; 23",
           "links": []
         },
@@ -1302,7 +1405,10 @@
           "strands": [
             "proper"
           ],
-          "terms": [],
+          "terms": [
+            "hedone",
+            "katharsis"
+          ],
           "loci": "14; 26",
           "links": []
         },
@@ -1314,7 +1420,9 @@
           "strands": [
             "poetic"
           ],
-          "terms": [],
+          "terms": [
+            "mimesis"
+          ],
           "loci": "24-25",
           "links": []
         },
@@ -1326,7 +1434,9 @@
           "strands": [
             "art"
           ],
-          "terms": [],
+          "terms": [
+            "dianoia"
+          ],
           "loci": "19",
           "links": []
         },
@@ -1338,9 +1448,17 @@
           "strands": [
             "hierarchy"
           ],
-          "terms": [],
+          "terms": [
+            "arete"
+          ],
           "loci": "15",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "rejects",
+              "note": "A woman can be good, but her goodness ranks below a man's."
+            }
+          ]
         }
       ]
     },
@@ -1577,9 +1695,19 @@
             "four-causes",
             "final"
           ],
-          "terms": [],
+          "terms": [
+            "aitia",
+            "psyche",
+            "telos"
+          ],
           "loci": "II.4; II.8; III.12",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "Three of the four causes are found together in the soul of a living body."
+            }
+          ]
         },
         {
           "idea": "change",
@@ -1589,9 +1717,19 @@
           "strands": [
             "potency-act"
           ],
-          "terms": [],
+          "terms": [
+            "aisthesis",
+            "energeia",
+            "dynamis"
+          ],
           "loci": "II.5; II.11; III.2; III.7",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "Applies potential and actual to perceiving, which completes a power rather than destroying it."
+            }
+          ]
         },
         {
           "idea": "form",
@@ -1601,9 +1739,19 @@
           "strands": [
             "immanent"
           ],
-          "terms": [],
+          "terms": [
+            "eidos",
+            "entelecheia",
+            "hyle"
+          ],
           "loci": "II.1-2; III.4; III.8",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "Form as actuality is now used to define the soul."
+            }
+          ]
         },
         {
           "idea": "element",
@@ -1613,9 +1761,18 @@
           "strands": [
             "four"
           ],
-          "terms": [],
+          "terms": [
+            "stoicheion",
+            "psyche"
+          ],
           "loci": "I.2; I.5; III.13",
-          "links": []
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "rejects",
+              "note": "The soul need not be made of the elements in order to know them."
+            }
+          ]
         },
         {
           "idea": "reasoning",
@@ -1625,7 +1782,10 @@
           "strands": [
             "practical"
           ],
-          "terms": [],
+          "terms": [
+            "logos",
+            "orexis"
+          ],
           "loci": "III.7; III.10-11",
           "links": []
         },
@@ -1637,7 +1797,10 @@
           "strands": [
             "sensed"
           ],
-          "terms": [],
+          "terms": [
+            "hedone",
+            "aisthesis"
+          ],
           "loci": "II.2; III.2; III.7; III.11",
           "links": []
         },
@@ -1649,7 +1812,10 @@
           "strands": [
             "whole"
           ],
-          "terms": [],
+          "terms": [
+            "hen",
+            "psyche"
+          ],
           "loci": "I.5; II.1; III.2",
           "links": []
         }
@@ -1980,7 +2146,7 @@
           "links": [
             {
               "to": "hippocrates",
-              "type": "develops",
+              "type": "parallels",
               "note": "The physician's case, what helped Callias and Socrates, illustrates how art's universal grows from experience."
             }
           ]
@@ -2025,9 +2191,18 @@
           "strands": [
             "causes"
           ],
-          "terms": [],
+          "terms": [
+            "aitia",
+            "sophia"
+          ],
           "loci": "I.1; II.2; III.6; VII.1; XIII.10",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "Knowing through causes is now the measure that sets wisdom above experience."
+            }
+          ]
         },
         {
           "idea": "good",
@@ -2037,9 +2212,19 @@
           "strands": [
             "end"
           ],
-          "terms": [],
+          "terms": [
+            "agathon",
+            "arche",
+            "telos"
+          ],
           "loci": "I.2; II.2; IX.9; XII.10; XIV.4",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "The good remains a principle, now as the end that moves the heavens."
+            }
+          ]
         },
         {
           "idea": "dialectic",
@@ -2050,9 +2235,17 @@
             "elenchus",
             "probable"
           ],
-          "terms": [],
+          "terms": [
+            "aporia"
+          ],
           "loci": "III.1; IV.2; IV.4-5; XI.5",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "Perplexity is still the way in, now as a listed set of difficulties to work through."
+            }
+          ]
         },
         {
           "idea": "necessity",
@@ -2064,9 +2257,17 @@
             "contingent",
             "logical"
           ],
-          "terms": [],
+          "terms": [
+            "ananke"
+          ],
           "loci": "V.5; VI.2-3; IX.3; XI.8; XII.7",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "Sorts the senses of \"necessary\" and derives them from what cannot be otherwise."
+            }
+          ]
         },
         {
           "idea": "chance",
@@ -2076,9 +2277,17 @@
           "strands": [
             "accident"
           ],
-          "terms": [],
+          "terms": [
+            "automaton"
+          ],
           "loci": "V.30; VI.2-3; XI.8",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "The accidental is given a reason: not everything happens always or for the most part."
+            }
+          ]
         },
         {
           "idea": "soul",
@@ -2088,9 +2297,19 @@
           "strands": [
             "form-of-body"
           ],
-          "terms": [],
+          "terms": [
+            "psyche",
+            "ousia",
+            "eidos"
+          ],
           "loci": "V.8; VII.10-11; VIII.3; VIII.6; XII.3",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-de-anima",
+              "type": "develops",
+              "note": "Uses soul as the clearest example of form as substance."
+            }
+          ]
         },
         {
           "idea": "art",
@@ -2100,9 +2319,18 @@
           "strands": [
             "techne"
           ],
-          "terms": [],
+          "terms": [
+            "techne",
+            "eidos"
+          ],
           "loci": "VII.7; IX.2; XII.3",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "Art still knows its reason; that reason is now a form in the maker's soul."
+            }
+          ]
         },
         {
           "idea": "same-other",
@@ -2114,7 +2342,9 @@
             "identity",
             "analogy"
           ],
-          "terms": [],
+          "terms": [
+            "enantion"
+          ],
           "loci": "V.9; VII.8; X.3; X.8-9",
           "links": []
         }
@@ -2593,7 +2823,11 @@
           "strands": [
             "natural"
           ],
-          "terms": [],
+          "terms": [
+            "polis",
+            "koinonia",
+            "agathon"
+          ],
           "loci": "I.2; V.5; VIII.1; VIII.9; IX.6; X.9",
           "links": []
         },
@@ -2605,9 +2839,19 @@
           "strands": [
             "appetite"
           ],
-          "terms": [],
+          "terms": [
+            "orexis",
+            "epithymia",
+            "logos"
+          ],
           "loci": "I.13; III.11-12; VII.3; VII.9",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "Desire can listen to reason and be trained, not only be held down."
+            }
+          ]
         },
         {
           "idea": "knowledge",
@@ -2617,9 +2861,18 @@
           "strands": [
             "use"
           ],
-          "terms": [],
+          "terms": [
+            "episteme",
+            "akrasia"
+          ],
           "loci": "III.1; VII.2-3",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "transforms",
+              "note": "Someone can have knowledge and fail to use it, which explains acting against it."
+            }
+          ]
         },
         {
           "idea": "self",
@@ -2630,9 +2883,17 @@
             "true-self",
             "divided"
           ],
-          "terms": [],
+          "terms": [
+            "nous"
+          ],
           "loci": "IX.4; IX.8; X.7",
-          "links": []
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "Each of us is still what thinks in us, now in a life shared with friends."
+            }
+          ]
         },
         {
           "idea": "principle",
@@ -2643,9 +2904,19 @@
             "first",
             "practical"
           ],
-          "terms": [],
+          "terms": [
+            "arche",
+            "nous",
+            "epagoge"
+          ],
           "loci": "I.4; I.7; VI.5-6; VII.8",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "First principles are again not proved; in ethics good upbringing helps us see them."
+            }
+          ]
         },
         {
           "idea": "experience",
@@ -2655,9 +2926,18 @@
           "strands": [
             "practical"
           ],
-          "terms": [],
+          "terms": [
+            "empeiria",
+            "phronesis"
+          ],
           "loci": "I.3; VI.8; VI.11; X.8",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-metaphysics",
+              "type": "develops",
+              "note": "Experience of particulars, short of science, is what practical wisdom requires."
+            }
+          ]
         },
         {
           "idea": "family",
@@ -2669,9 +2949,18 @@
             "marriage",
             "patriarchy"
           ],
-          "terms": [],
+          "terms": [
+            "philia",
+            "oikos"
+          ],
           "loci": "VIII.7; VIII.10; VIII.12; VIII.14",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "rejects",
+              "note": "Affection depends on knowing one's own, so it cannot be shared out to a whole class."
+            }
+          ]
         },
         {
           "idea": "constitution",
@@ -2682,9 +2971,19 @@
             "regime",
             "cycle"
           ],
-          "terms": [],
+          "terms": [
+            "politeia",
+            "basileia",
+            "tyrannis"
+          ],
           "loci": "VIII.10-11",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "Keeps the idea that regimes decay and pairs each sound form with its corruption."
+            }
+          ]
         }
       ]
     },
@@ -3119,9 +3418,18 @@
             "activity",
             "contemplation"
           ],
-          "terms": [],
+          "terms": [
+            "eudaimonia",
+            "arete"
+          ],
           "loci": "IV.11; VII.1-3; VII.13; VIII.3",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "develops",
+              "note": "The definition is carried over from the person to the city."
+            }
+          ]
         },
         {
           "idea": "virtue",
@@ -3131,9 +3439,18 @@
           "strands": [
             "teachable"
           ],
-          "terms": [],
+          "terms": [
+            "arete",
+            "ethos"
+          ],
           "loci": "I.13; III.4; VII.13; VIII.5",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "rejects",
+              "note": "Virtue is not one and the same for ruler and ruled."
+            }
+          ]
         },
         {
           "idea": "nature",
@@ -3145,9 +3462,18 @@
             "order",
             "norm"
           ],
-          "terms": [],
+          "terms": [
+            "physis",
+            "telos"
+          ],
           "loci": "I.2; I.5; I.8",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "Nature as an end is applied to the household and the city."
+            }
+          ]
         },
         {
           "idea": "aristocracy",
@@ -3158,7 +3484,9 @@
             "rule-of-best",
             "decay"
           ],
-          "terms": [],
+          "terms": [
+            "arete"
+          ],
           "loci": "II.11; IV.7; V.7",
           "links": []
         },
@@ -3172,7 +3500,10 @@
             "licence",
             "self-rule"
           ],
-          "terms": [],
+          "terms": [
+            "eleutheria",
+            "politeia"
+          ],
           "loci": "V.9; VI.2; VI.4",
           "links": []
         },
@@ -3184,9 +3515,17 @@
           "strands": [
             "mean"
           ],
-          "terms": [],
+          "terms": [
+            "mesotes"
+          ],
           "loci": "II.6-7; IV.11; V.9; VIII.7",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "develops",
+              "note": "The mean is carried from the person to the constitution."
+            }
+          ]
         },
         {
           "idea": "art",
@@ -3198,9 +3537,19 @@
             "useful-fine",
             "completes"
           ],
-          "terms": [],
+          "terms": [
+            "mimesis",
+            "ethos",
+            "katharsis"
+          ],
           "loci": "VII.17; VIII.3; VIII.5-7",
-          "links": []
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "Music still shapes character, but arousing emotion can be a harmless release."
+            }
+          ]
         },
         {
           "idea": "empire",
@@ -3211,9 +3560,17 @@
             "critique",
             "hybris"
           ],
-          "terms": [],
+          "terms": [
+            "arche"
+          ],
           "loci": "VII.2; VII.14",
-          "links": []
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "rejects",
+              "note": "Ruling over neighbours is not what a city is for."
+            }
+          ]
         }
       ]
     }

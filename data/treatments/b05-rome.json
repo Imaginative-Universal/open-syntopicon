@@ -331,9 +331,17 @@
             "therapy",
             "way-of-life"
           ],
-          "terms": [],
+          "terms": [
+            "ratio"
+          ],
           "loci": "DRN 2.1-61; 3.1-93; 5.1-54; 6.1-42",
-          "links": []
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "transforms",
+              "note": "Philosophy still frees us from the fear of death, by teaching that the soul dies."
+            }
+          ]
         },
         {
           "idea": "desire",
@@ -344,7 +352,10 @@
             "restless",
             "lack"
           ],
-          "terms": [],
+          "terms": [
+            "cupiditas",
+            "voluptas"
+          ],
           "loci": "DRN 3.931-1084; 4.1084-1120; 5.1412-1435",
           "links": []
         },
@@ -358,9 +369,17 @@
             "selection",
             "struggle"
           ],
-          "terms": [],
+          "terms": [
+            "natura"
+          ],
           "loci": "DRN 5.783-924; 1.584-598",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "The unfit perished and the fit remained, with no purpose needed."
+            }
+          ]
         },
         {
           "idea": "infinity",
@@ -370,9 +389,18 @@
           "strands": [
             "universe"
           ],
-          "terms": [],
+          "terms": [
+            "inane",
+            "primordia"
+          ],
           "loci": "DRN 1.599-634; 1.951-1113; 2.522-568; 2.1048-1089; 6.647-679",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "The universe has no edge, and division stops at the atom."
+            }
+          ]
         },
         {
           "idea": "astronomy",
@@ -382,9 +410,17 @@
           "strands": [
             "natural"
           ],
-          "terms": [],
+          "terms": [
+            "natura"
+          ],
           "loci": "DRN 5.509-770",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "No eternal circular motion is needed; ordinary bodies and several possible causes will do."
+            }
+          ]
         },
         {
           "idea": "quality",
@@ -395,9 +431,17 @@
             "primary-secondary",
             "quantified"
           ],
-          "terms": [],
+          "terms": [
+            "primordia"
+          ],
           "loci": "DRN 1.449-482; 2.730-864; 4.633-672",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "rejects",
+              "note": "Colour and taste are not basic features of things but results of atoms' shapes and order."
+            }
+          ]
         },
         {
           "idea": "justice",
@@ -407,9 +451,17 @@
           "strands": [
             "contract"
           ],
-          "terms": [],
+          "terms": [
+            "iustitia"
+          ],
           "loci": "DRN 5.1019-1027; 5.1136-1160",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "rejects",
+              "note": "Justice began as an agreement for safety and not as a gift of nature."
+            }
+          ]
         },
         {
           "idea": "language",
@@ -419,7 +471,9 @@
           "strands": [
             "origin"
           ],
-          "terms": [],
+          "terms": [
+            "natura"
+          ],
           "loci": "DRN 5.1028-1090; 1.136-145",
           "links": []
         }
@@ -757,7 +811,10 @@
           "strands": [
             "norm"
           ],
-          "terms": [],
+          "terms": [
+            "natura",
+            "ratio"
+          ],
           "loci": "Off. 1.100; 1.110; 1.126-129; 3.13; 3.35; 3.46-47; 3.72",
           "links": []
         },
@@ -769,7 +826,9 @@
           "strands": [
             "appetite"
           ],
-          "terms": [],
+          "terms": [
+            "ratio"
+          ],
           "loci": "Off. 1.25-26; 1.64; 1.101-102; 1.132; 1.141",
           "links": []
         },
@@ -781,9 +840,18 @@
           "strands": [
             "suspect"
           ],
-          "terms": [],
+          "terms": [
+            "voluptas",
+            "honestum"
+          ],
           "loci": "Off. 1.5; 1.105-106; 3.116-120",
-          "links": []
+          "links": [
+            {
+              "to": "lucretius",
+              "type": "rejects",
+              "note": "Bodily pleasure is shared with cattle and cannot be the human good."
+            }
+          ]
         },
         {
           "idea": "self",
@@ -793,7 +861,10 @@
           "strands": [
             "know"
           ],
-          "terms": [],
+          "terms": [
+            "persona",
+            "natura"
+          ],
           "loci": "Off. 1.107-117; 1.146",
           "links": []
         },
@@ -807,9 +878,18 @@
             "true",
             "political"
           ],
-          "terms": [],
+          "terms": [
+            "officium",
+            "utile"
+          ],
           "loci": "Off. 1.132-134; 1.156; 2.48-51; 2.66",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "rejects",
+              "note": "Speaking well is an honourable service, used above all to defend the accused."
+            }
+          ]
         },
         {
           "idea": "love",
@@ -819,9 +899,18 @@
           "strands": [
             "friendship"
           ],
-          "terms": [],
+          "terms": [
+            "amor",
+            "virtus"
+          ],
           "loci": "Off. 1.55-56; 2.30-32; 3.43-46; 3.118",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "develops",
+              "note": "Keeps friendship of the good at the top and counts it among the bonds of society."
+            }
+          ]
         },
         {
           "idea": "labor",
@@ -832,9 +921,17 @@
             "slavish",
             "dignity"
           ],
-          "terms": [],
+          "terms": [
+            "officium"
+          ],
           "loci": "Off. 1.150-151; 2.12-15",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "Repeats the low rank of wage labour and praises agriculture."
+            }
+          ]
         }
       ]
     },
@@ -1084,9 +1181,17 @@
             "sacrifice",
             "order"
           ],
-          "terms": [],
+          "terms": [
+            "pietas"
+          ],
           "loci": "Books 3, 5, 6, 10 and 11: Polydorus, Anchises' games, Misenus, Palinurus",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "develops",
+              "note": "The unburied dead still wait, now at a river they may not cross."
+            }
+          ]
         },
         {
           "idea": "honor",
@@ -1097,9 +1202,17 @@
             "glory",
             "shame"
           ],
-          "terms": [],
+          "terms": [
+            "gloria"
+          ],
           "loci": "Books 5, 9, 10, 11 and 12: Entellus, Nisus and Euryalus, Pallas, Turnus",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "develops",
+              "note": "Jupiter tells Hercules that brave deeds are the one answer to a short life."
+            }
+          ]
         },
         {
           "idea": "justice",
@@ -1110,9 +1223,18 @@
             "divine",
             "retribution"
           ],
-          "terms": [],
+          "terms": [
+            "furor",
+            "pietas"
+          ],
           "loci": "Books 2, 6, 10 and 12: Priam's death, Tartarus, Magus, the final duel",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Pity for the beaten enemy is felt again, and this time it loses."
+            }
+          ]
         },
         {
           "idea": "courage",
@@ -1123,9 +1245,18 @@
             "battlefield",
             "endurance"
           ],
-          "terms": [],
+          "terms": [
+            "virtus",
+            "pietas"
+          ],
           "loci": "Books 1, 2, 6 and 10: the shipwreck, the fall of Troy, the Sibyl, Pallas' rally",
-          "links": []
+          "links": [
+            {
+              "to": "odyssey",
+              "type": "develops",
+              "note": "The enduring hero returns, now enduring for a people not yet founded."
+            }
+          ]
         },
         {
           "idea": "history",
@@ -1135,7 +1266,9 @@
           "strands": [
             "providential"
           ],
-          "terms": [],
+          "terms": [
+            "fatum"
+          ],
           "loci": "Books 1, 6 and 8: the proem, the parade of heroes, Evander's settlement",
           "links": []
         },
@@ -1147,7 +1280,9 @@
           "strands": [
             "omens"
           ],
-          "terms": [],
+          "terms": [
+            "fatum"
+          ],
           "loci": "Books 2, 5, 9 and 12: Iulus' flame, Acestes' arrow, the ships, Tolumnius",
           "links": []
         },
@@ -1160,7 +1295,10 @@
             "fortune",
             "mastery"
           ],
-          "terms": [],
+          "terms": [
+            "fortuna",
+            "fatum"
+          ],
           "loci": "Books 5, 10 and 11: Nautes' counsel, Turnus at the shore, Pallas' belt",
           "links": []
         },
@@ -1173,7 +1311,9 @@
             "hierarchy",
             "transgressive"
           ],
-          "terms": [],
+          "terms": [
+            "virtus"
+          ],
           "loci": "Books 4, 7 and 11: Mercury's rebuke, Turnus and Allecto, Camilla in battle",
           "links": []
         }
@@ -1375,9 +1515,18 @@
           "strands": [
             "tragic"
           ],
-          "terms": [],
+          "terms": [
+            "furor",
+            "amor"
+          ],
           "loci": "Met. 6.581-674; 7.9-73; 7.796-862; 13.382-398; 13.533-575",
-          "links": []
+          "links": [
+            {
+              "to": "medea",
+              "type": "develops",
+              "note": "Medea returns, now arguing with herself before giving way."
+            }
+          ]
         },
         {
           "idea": "alienation",
@@ -1387,7 +1536,10 @@
           "strands": [
             "metamorphosis"
           ],
-          "terms": [],
+          "terms": [
+            "forma",
+            "mens"
+          ],
           "loci": "Met. 1.635-650; 2.476-495; 3.198-252; 14.59-67",
           "links": []
         },
@@ -1399,7 +1551,9 @@
           "strands": [
             "limits"
           ],
-          "terms": [],
+          "terms": [
+            "forma"
+          ],
           "loci": "Met. 2.31-328; 6.1-145; 8.183-235; 8.391-402",
           "links": []
         },
@@ -1411,9 +1565,17 @@
           "strands": [
             "decree"
           ],
-          "terms": [],
+          "terms": [
+            "fatum"
+          ],
           "loci": "Met. 5.530-532; 9.418-438; 10.202-203; 15.779-815",
-          "links": []
+          "links": [
+            {
+              "to": "aeneid",
+              "type": "develops",
+              "note": "Jupiter still cannot change the decrees, which are now kept like public records."
+            }
+          ]
         },
         {
           "idea": "duty",
@@ -1424,9 +1586,17 @@
             "conflict",
             "filial"
           ],
-          "terms": [],
+          "terms": [
+            "pietas"
+          ],
           "loci": "Met. 6.619-635; 7.297-349; 8.445-532; 12.24-38",
-          "links": []
+          "links": [
+            {
+              "to": "oresteia",
+              "type": "transforms",
+              "note": "The conflict of kin duties is kept and made a paradox of pious crime."
+            }
+          ]
         },
         {
           "idea": "religion",
@@ -1436,7 +1606,9 @@
           "strands": [
             "piety"
           ],
-          "terms": [],
+          "terms": [
+            "pietas"
+          ],
           "loci": "Met. 3.511-733; 7.587-603; 8.611-724; 10.681-704",
           "links": []
         },
@@ -1448,7 +1620,9 @@
           "strands": [
             "divine-right"
           ],
-          "terms": [],
+          "terms": [
+            "principatus"
+          ],
           "loci": "Met. 1.199-205; 15.565-621; 15.745-870",
           "links": []
         }
@@ -1554,8 +1728,8 @@
           "links": [
             {
               "to": "plato-republic",
-              "type": "transforms",
-              "note": "Dikaiosyne is no longer the soul's achieved inner order. It is a standing God grants to the ungodly."
+              "type": "parallels",
+              "note": "The same Greek word, dikaiosyne: for Plato the soul's achieved inner order, for Paul a standing God grants the ungodly."
             },
             {
               "to": "job",
@@ -1586,8 +1760,8 @@
             },
             {
               "to": "aristotle-ethics",
-              "type": "transforms",
-              "note": "Akrasia is no lapse that habit can cure. The whole self is captive and needs deliverance."
+              "type": "parallels",
+              "note": "Both describe knowing the good and failing to do it. For Paul no habit cures it, only deliverance."
             }
           ]
         },
@@ -1706,9 +1880,18 @@
             "theodicy",
             "love"
           ],
-          "terms": [],
+          "terms": [
+            "charis",
+            "agape"
+          ],
           "loci": "Rom. 1.20; 9.14-24; 11.32-36",
-          "links": []
+          "links": [
+            {
+              "to": "genesis",
+              "type": "develops",
+              "note": "God's free choice of Jacob becomes the pattern of mercy."
+            }
+          ]
         },
         {
           "idea": "self",
@@ -1718,7 +1901,10 @@
           "strands": [
             "divided"
           ],
-          "terms": [],
+          "terms": [
+            "sarx",
+            "nous"
+          ],
           "loci": "Rom. 7.14-25",
           "links": []
         },
@@ -1730,7 +1916,9 @@
           "strands": [
             "last"
           ],
-          "terms": [],
+          "terms": [
+            "dikaiosyne"
+          ],
           "loci": "Rom. 2.5-11; 14.10-13",
           "links": []
         },
@@ -1742,7 +1930,10 @@
           "strands": [
             "relativity"
           ],
-          "terms": [],
+          "terms": [
+            "nomos",
+            "pistis"
+          ],
           "loci": "Rom. 14.1-13",
           "links": []
         },
@@ -1778,7 +1969,9 @@
           "strands": [
             "sacrament"
           ],
-          "terms": [],
+          "terms": [
+            "pistis"
+          ],
           "loci": "Rom. 2.25-29; 6.3-5",
           "links": []
         },
@@ -1790,7 +1983,9 @@
           "strands": [
             "participation"
           ],
-          "terms": [],
+          "terms": [
+            "pneuma"
+          ],
           "loci": "Rom. 12.4-5",
           "links": []
         }
@@ -2011,7 +2206,9 @@
           "strands": [
             "resurrection"
           ],
-          "terms": [],
+          "terms": [
+            "basileia"
+          ],
           "loci": "Matt. 22.30-32; 28",
           "links": []
         },
@@ -2040,7 +2237,13 @@
           ],
           "terms": [],
           "loci": "Matt. 5; 10; 12; 19.6",
-          "links": []
+          "links": [
+            {
+              "to": "genesis",
+              "type": "transforms",
+              "note": "Marriage is argued from Genesis, while the promise no longer runs through blood."
+            }
+          ]
         },
         {
           "idea": "virtue",
@@ -2051,7 +2254,9 @@
             "revalued",
             "hypocrisy"
           ],
-          "terms": [],
+          "terms": [
+            "makarios"
+          ],
           "loci": "Matt. 7; 18.3-4; 23.27-28",
           "links": []
         },
@@ -2064,7 +2269,9 @@
             "empty",
             "sacrament"
           ],
-          "terms": [],
+          "terms": [
+            "basileia"
+          ],
           "loci": "Matt. 9; 21.13; 26 (the last supper)",
           "links": []
         },
@@ -2076,7 +2283,9 @@
           "strands": [
             "nonviolence"
           ],
-          "terms": [],
+          "terms": [
+            "agape"
+          ],
           "loci": "Matt. 5; 26 (the arrest)",
           "links": []
         },
@@ -2089,9 +2298,17 @@
             "providence",
             "predestination"
           ],
-          "terms": [],
+          "terms": [
+            "basileia"
+          ],
           "loci": "Matt. 6; 10; 22.14; 26",
-          "links": []
+          "links": [
+            {
+              "to": "oedipus",
+              "type": "parallels",
+              "note": "Both hold that a foretold deed still leaves the doer guilty."
+            }
+          ]
         },
         {
           "idea": "knowledge",
@@ -2353,9 +2570,17 @@
           "strands": [
             "resurrection"
           ],
-          "terms": [],
+          "terms": [
+            "zoe"
+          ],
           "loci": "John 5.28-29; 11.23-26; 14.1-3",
-          "links": []
+          "links": [
+            {
+              "to": "matthew",
+              "type": "develops",
+              "note": "The resurrection remains, and eternal life is said to begin already in belief."
+            }
+          ]
         },
         {
           "idea": "liberation",
@@ -2365,9 +2590,17 @@
           "strands": [
             "grace"
           ],
-          "terms": [],
+          "terms": [
+            "pneuma"
+          ],
           "loci": "John 3.3-8; 3.16-17; 15.1-8",
-          "links": []
+          "links": [
+            {
+              "to": "romans",
+              "type": "develops",
+              "note": "New life by the Spirit replaces fleshly birth as the way into the kingdom."
+            }
+          ]
         },
         {
           "idea": "sin",
@@ -2377,9 +2610,17 @@
           "strands": [
             "grace"
           ],
-          "terms": [],
+          "terms": [
+            "hamartia"
+          ],
           "loci": "John 1.29; 9.39-41; 15.22-24; 20.23",
-          "links": []
+          "links": [
+            {
+              "to": "romans",
+              "type": "transforms",
+              "note": "Sin is less a power over all than the refusal of a light that has come."
+            }
+          ]
         },
         {
           "idea": "fate",
@@ -2391,7 +2632,13 @@
           ],
           "terms": [],
           "loci": "John 6.44, 65; 12.37-40; 15.16",
-          "links": []
+          "links": [
+            {
+              "to": "romans",
+              "type": "develops",
+              "note": "God's prior choice is kept, as the Father drawing those who come."
+            }
+          ]
         },
         {
           "idea": "desire",
@@ -2402,7 +2649,9 @@
             "for-god",
             "lack"
           ],
-          "terms": [],
+          "terms": [
+            "zoe"
+          ],
           "loci": "John 4.13-14; 6.27; 7.37-39",
           "links": []
         },
@@ -2414,9 +2663,17 @@
           "strands": [
             "revalued"
           ],
-          "terms": [],
+          "terms": [
+            "agape"
+          ],
           "loci": "John 13.1-17",
-          "links": []
+          "links": [
+            {
+              "to": "matthew",
+              "type": "develops",
+              "note": "The greatest as servant is now shown by the washing of feet."
+            }
+          ]
         },
         {
           "idea": "law",
@@ -2427,7 +2684,9 @@
             "spirit-letter",
             "rule-of-law"
           ],
-          "terms": [],
+          "terms": [
+            "nomos"
+          ],
           "loci": "John 7.19-24; 7.50-51; 8.1-11",
           "links": []
         },
@@ -2441,7 +2700,13 @@
           ],
           "terms": [],
           "loci": "John 5.39-47; 11.49-52; 12.37-41",
-          "links": []
+          "links": [
+            {
+              "to": "matthew",
+              "type": "develops",
+              "note": "The scriptures are again fulfilled in Jesus, who is now said to be their subject."
+            }
+          ]
         }
       ]
     },
@@ -2698,9 +2963,17 @@
             "art",
             "common-good"
           ],
-          "terms": [],
+          "terms": [
+            "ethos"
+          ],
           "loci": "Numa; Pericles; Phocion, opening; Agis, opening; Aratus",
-          "links": []
+          "links": [
+            {
+              "to": "analects",
+              "type": "parallels",
+              "note": "Both hold that a ruler's example does more than command."
+            }
+          ]
         },
         {
           "idea": "prudence",
@@ -2712,7 +2985,9 @@
             "statecraft",
             "cunning"
           ],
-          "terms": [],
+          "terms": [
+            "kairos"
+          ],
           "loci": "Fabius; Lucullus; Nicias; Pompey; Caesar; Comparison of Pompey and Agesilaus",
           "links": []
         },
@@ -2726,9 +3001,18 @@
             "moral",
             "battlefield"
           ],
-          "terms": [],
+          "terms": [
+            "andreia",
+            "logos"
+          ],
           "loci": "Pelopidas, opening; Cleomenes; Fabius; Marius",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "develops",
+              "note": "Courage still serves the noble and obeys reason, now shown in particular lives."
+            }
+          ]
         },
         {
           "idea": "justice",
@@ -2739,7 +3023,9 @@
             "fairness",
             "stronger"
           ],
-          "terms": [],
+          "terms": [
+            "dikaiosyne"
+          ],
           "loci": "Aristides; Camillus; Cato the Younger; Agesilaus",
           "links": []
         },
@@ -2752,7 +3038,9 @@
             "tragedy",
             "just"
           ],
-          "terms": [],
+          "terms": [
+            "stasis"
+          ],
           "loci": "Flamininus; Agesilaus; Otho; Camillus; Cato the Younger",
           "links": []
         },
@@ -2765,7 +3053,10 @@
             "self-mastery",
             "excess"
           ],
-          "terms": [],
+          "terms": [
+            "sophrosyne",
+            "philautia"
+          ],
           "loci": "Alexander; Pericles, end; Cleomenes; Antony; Lucullus",
           "links": []
         },
@@ -2779,7 +3070,9 @@
             "inner",
             "licence"
           ],
-          "terms": [],
+          "terms": [
+            "eleutheria"
+          ],
           "loci": "Cato the Younger, end; Brutus; Flamininus; Dion; Timoleon",
           "links": []
         },
@@ -2793,9 +3086,18 @@
             "political",
             "flattery"
           ],
-          "terms": [],
+          "terms": [
+            "peitho",
+            "psychagogia"
+          ],
           "loci": "Pericles; Demosthenes; Cicero; Antony; Brutus; Phocion; Caius Gracchus",
-          "links": []
+          "links": [
+            {
+              "to": "plato-phaedrus",
+              "type": "develops",
+              "note": "Quotes Plato on leading souls to explain how Pericles governed."
+            }
+          ]
         }
       ]
     },
@@ -3045,9 +3347,17 @@
             "habituation",
             "self-cultivation"
           ],
-          "terms": [],
+          "terms": [
+            "kathekon"
+          ],
           "loci": "Disc. 1.2; 1.22; 2.1; 2.9; 4.4; Ench. 51",
-          "links": []
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "Education remains self-examination, now practised on particular impressions."
+            }
+          ]
         },
         {
           "idea": "man",
@@ -3059,9 +3369,17 @@
             "political",
             "microcosm"
           ],
-          "terms": [],
+          "terms": [
+            "logos"
+          ],
           "loci": "Disc. 1.3; 1.6; 1.28; 2.5; 2.9; 4.5",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "The part exists for the whole, now a world and not a city."
+            }
+          ]
         },
         {
           "idea": "desire",
@@ -3072,9 +3390,18 @@
             "appetite",
             "restless"
           ],
-          "terms": [],
+          "terms": [
+            "orexis",
+            "prohairesis"
+          ],
           "loci": "Disc. 3.2; 4.1; Ench. 2; 48",
-          "links": []
+          "links": [
+            {
+              "to": "buddha",
+              "type": "parallels",
+              "note": "Both seek freedom by ending craving rather than by meeting it."
+            }
+          ]
         },
         {
           "idea": "suffering",
@@ -3085,7 +3412,9 @@
             "learning",
             "meaning"
           ],
-          "terms": [],
+          "terms": [
+            "ergon"
+          ],
           "loci": "Disc. 1.6; 1.24; 3.10; 3.24",
           "links": []
         },
@@ -3097,9 +3426,18 @@
           "strands": [
             "virtue-suffices"
           ],
-          "terms": [],
+          "terms": [
+            "eudaimonia",
+            "prohairesis"
+          ],
           "loci": "Disc. 1.4; 3.22; 3.24; 4.4; Ench. 12; 19",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "transforms",
+              "note": "Virtue is now enough, because goods of fortune are not goods."
+            }
+          ]
         },
         {
           "idea": "religion",
@@ -3109,7 +3447,9 @@
           "strands": [
             "piety"
           ],
-          "terms": [],
+          "terms": [
+            "pronoia"
+          ],
           "loci": "Disc. 1.22; Ench. 31",
           "links": []
         },
@@ -3122,9 +3462,17 @@
             "knowledge",
             "endurance"
           ],
-          "terms": [],
+          "terms": [
+            "prohairesis"
+          ],
           "loci": "Disc. 1.6; 2.1; 4.7",
-          "links": []
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "Socrates' attitude to death becomes a general rule for what is not in our power."
+            }
+          ]
         },
         {
           "idea": "honor",
@@ -3135,9 +3483,17 @@
             "vanity",
             "true"
           ],
-          "terms": [],
+          "terms": [
+            "prohairesis"
+          ],
           "loci": "Disc. 1.21; 3.26; 4.6; 4.7; Ench. 24",
-          "links": []
+          "links": [
+            {
+              "to": "iliad",
+              "type": "rejects",
+              "note": "Nobody else can honour or disgrace you, so nobody else can take honour away."
+            }
+          ]
         }
       ]
     },
@@ -3372,7 +3728,9 @@
             "empire",
             "art"
           ],
-          "terms": [],
+          "terms": [
+            "gloria"
+          ],
           "loci": "Ann. 1.48-51; 1.61-62; 2.21; 2.26; 4.49-50",
           "links": []
         },
@@ -3385,7 +3743,9 @@
             "stasis",
             "right"
           ],
-          "terms": [],
+          "terms": [
+            "imperium"
+          ],
           "loci": "Ann. 1.16-49; 3.40-46",
           "links": []
         },
@@ -3397,7 +3757,9 @@
           "strands": [
             "hypocrisy"
           ],
-          "terms": [],
+          "terms": [
+            "virtus"
+          ],
           "loci": "Ann. 2.72-73; 3.2-3; 4.33; 6.20; 6.51",
           "links": []
         },
@@ -3411,7 +3773,9 @@
             "statecraft",
             "timing"
           ],
-          "terms": [],
+          "terms": [
+            "prudentia"
+          ],
           "loci": "Ann. 1.7; 1.28; 2.26; 4.33; 6.10",
           "links": []
         },
@@ -3424,7 +3788,9 @@
             "transgressive",
             "hierarchy"
           ],
-          "terms": [],
+          "terms": [
+            "imperium"
+          ],
           "loci": "Ann. 1.69; 2.55; 3.33-34; 6.25",
           "links": []
         },
@@ -3438,7 +3804,9 @@
             "vanity",
             "spring"
           ],
-          "terms": [],
+          "terms": [
+            "memoria"
+          ],
           "loci": "Ann. 2.9; 2.63; 4.37-38",
           "links": []
         },
@@ -3451,7 +3819,10 @@
             "decree",
             "historical"
           ],
-          "terms": [],
+          "terms": [
+            "fatum",
+            "fortuna"
+          ],
           "loci": "Ann. 4.58; 6.21-22",
           "links": []
         },
@@ -3464,7 +3835,9 @@
             "marriage",
             "inheritance"
           ],
-          "terms": [],
+          "terms": [
+            "principatus"
+          ],
           "loci": "Ann. 1.3; 4.39-40; 4.60; 6.23-24",
           "links": []
         }
@@ -3651,7 +4024,9 @@
           "strands": [
             "limits"
           ],
-          "terms": [],
+          "terms": [
+            "phainomena"
+          ],
           "loci": "Alm. I.1; II.6; III.1; V.11; IX.1-2; XIII.2",
           "links": []
         },
@@ -3663,7 +4038,9 @@
           "strands": [
             "knowledge"
           ],
-          "terms": [],
+          "terms": [
+            "phainomena"
+          ],
           "loci": "Alm. I.1; IV.2; IV.9; VII.1; VII.3; XII.9; XIII.11",
           "links": []
         },
@@ -3675,7 +4052,10 @@
           "strands": [
             "deceive"
           ],
-          "terms": [],
+          "terms": [
+            "phainomena",
+            "aisthesis"
+          ],
           "loci": "Alm. III.1; IV.1; V.11; V.14; VIII.6; IX.2; XIII.4",
           "links": []
         },
@@ -3688,7 +4068,9 @@
             "method",
             "demonstration"
           ],
-          "terms": [],
+          "terms": [
+            "apodeixis"
+          ],
           "loci": "Alm. III.1; VI.6; X.7; XI.1; XI.5",
           "links": []
         },
@@ -3700,7 +4082,9 @@
           "strands": [
             "laws"
           ],
-          "terms": [],
+          "terms": [
+            "phainomena"
+          ],
           "loci": "Alm. III.1; VII.1-4",
           "links": []
         },
@@ -3712,7 +4096,9 @@
           "strands": [
             "sought"
           ],
-          "terms": [],
+          "terms": [
+            "phainomena"
+          ],
           "loci": "Alm. III.1; IV.9; VI.7",
           "links": []
         },
@@ -3724,7 +4110,10 @@
           "strands": [
             "science"
           ],
-          "terms": [],
+          "terms": [
+            "theoria",
+            "philosophia"
+          ],
           "loci": "Alm. I.1; IX.2",
           "links": []
         },
@@ -3736,9 +4125,17 @@
           "strands": [
             "everlasting"
           ],
-          "terms": [],
+          "terms": [
+            "phainomena"
+          ],
           "loci": "Alm. I.1; I.8; III.3; IX.2; XIII.2",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "The eternity of the heavens becomes the reason to seek perfectly regular motions."
+            }
+          ]
         }
       ]
     },
@@ -4012,9 +4409,18 @@
             "knowledge",
             "unharmed"
           ],
-          "terms": [],
+          "terms": [
+            "agathon",
+            "prohairesis"
+          ],
           "loci": "Med. 2.1; 2.11; 4.39; 6.41; 7.26; 11.18",
-          "links": []
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "develops",
+              "note": "Repeats that good and evil lie only in the will, as advice to himself."
+            }
+          ]
         },
         {
           "idea": "duty",
@@ -4024,9 +4430,18 @@
           "strands": [
             "station"
           ],
-          "terms": [],
+          "terms": [
+            "ergon",
+            "logos"
+          ],
           "loci": "Med. 2.5; 5.1; 7.5; 9.23; 9.31",
-          "links": []
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "develops",
+              "note": "Duty is still read from our place in the whole, now by an emperor addressing himself."
+            }
+          ]
         },
         {
           "idea": "happiness",
@@ -4037,9 +4452,17 @@
             "virtue-suffices",
             "activity"
           ],
-          "terms": [],
+          "terms": [
+            "eudaimonia"
+          ],
           "loci": "Med. 3.12; 4.49; 7.67; 8.1; 11.16",
-          "links": []
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "develops",
+              "note": "Keeps happiness wholly within one's own acts, even for an emperor at court."
+            }
+          ]
         },
         {
           "idea": "will",
@@ -4049,9 +4472,18 @@
           "strands": [
             "assent"
           ],
-          "terms": [],
+          "terms": [
+            "prohairesis",
+            "hegemonikon"
+          ],
           "loci": "Med. 5.20; 6.50; 8.7; 8.32; 11.36-37",
-          "links": []
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "develops",
+              "note": "What is outside our power becomes material for what is in it."
+            }
+          ]
         },
         {
           "idea": "virtue",
@@ -4061,7 +4493,9 @@
           "strands": [
             "only-good"
           ],
-          "terms": [],
+          "terms": [
+            "arete"
+          ],
           "loci": "Med. 5.6; 6.30; 7.73; 9.42; 11.18",
           "links": []
         },
@@ -4074,9 +4508,18 @@
             "within",
             "theodicy"
           ],
-          "terms": [],
+          "terms": [
+            "pronoia",
+            "logos"
+          ],
           "loci": "Med. 2.11; 5.27; 10.8; 12.5; 12.28",
-          "links": []
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "develops",
+              "note": "The gods' care is affirmed again and weighed against a world of mere atoms."
+            }
+          ]
         },
         {
           "idea": "justice",
@@ -4087,9 +4530,18 @@
             "natural",
             "divine"
           ],
-          "terms": [],
+          "terms": [
+            "dikaiosyne",
+            "physis"
+          ],
           "loci": "Med. 4.10; 9.1",
-          "links": []
+          "links": [
+            {
+              "to": "cicero",
+              "type": "parallels",
+              "note": "Both make injustice an offence against the nature that joins all human beings."
+            }
+          ]
         },
         {
           "idea": "soul",
@@ -4099,7 +4551,10 @@
           "strands": [
             "tripartite"
           ],
-          "terms": [],
+          "terms": [
+            "hegemonikon",
+            "pneuma"
+          ],
           "loci": "Med. 2.2; 11.1; 12.3; 12.19",
           "links": []
         }
@@ -4514,9 +4969,17 @@
             "forms",
             "direct"
           ],
-          "terms": [],
+          "terms": [
+            "nous"
+          ],
           "loci": "Enn. V.3.5-8; V.3.17; V.5.1-2; VI.7.34-36; VI.9.4",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-de-anima",
+              "type": "develops",
+              "note": "The identity of mind and object in thinking becomes the model of all true knowledge."
+            }
+          ]
         },
         {
           "idea": "liberty",
@@ -4527,9 +4990,18 @@
             "inner",
             "autonomy"
           ],
-          "terms": [],
+          "terms": [
+            "nous",
+            "agathon"
+          ],
           "loci": "Enn. III.1.9-10; VI.8.1-7; VI.8.13-20",
-          "links": []
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "transforms",
+              "note": "Freedom is again inward, now as the soul's turn toward the Good."
+            }
+          ]
         },
         {
           "idea": "nature",
@@ -4540,9 +5012,18 @@
             "inner-principle",
             "order"
           ],
-          "terms": [],
+          "terms": [
+            "physis",
+            "theoria"
+          ],
           "loci": "Enn. III.8.1-4; IV.4.11-13",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "transforms",
+              "note": "Nature is still an inner source of motion, now by a silent kind of contemplation."
+            }
+          ]
         },
         {
           "idea": "fate",
@@ -4554,9 +5035,18 @@
             "character",
             "karma"
           ],
-          "terms": [],
+          "terms": [
+            "pronoia",
+            "logos"
+          ],
           "loci": "Enn. III.1.7-10; III.2.9-17; III.3.1-5",
-          "links": []
+          "links": [
+            {
+              "to": "marcus",
+              "type": "transforms",
+              "note": "Providence still orders the whole, but the soul is a cause and not only a part."
+            }
+          ]
         },
         {
           "idea": "sense",
@@ -4567,9 +5057,18 @@
             "reception",
             "deceive"
           ],
-          "terms": [],
+          "terms": [
+            "aisthesis",
+            "psyche"
+          ],
           "loci": "Enn. III.6.1; III.6.6; IV.4.23; IV.5; IV.6.1-2",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-de-anima",
+              "type": "rejects",
+              "note": "Perceiving is an act of judgment, not a seal pressed in wax."
+            }
+          ]
         },
         {
           "idea": "memory",
@@ -4580,9 +5079,18 @@
             "image",
             "forgetting"
           ],
-          "terms": [],
+          "terms": [
+            "anamnesis",
+            "psyche"
+          ],
           "loci": "Enn. IV.3.25-32; IV.4.1-8; IV.6.3",
-          "links": []
+          "links": [
+            {
+              "to": "plato-phaedrus",
+              "type": "transforms",
+              "note": "Memory belongs to a soul in time; the soul above has nothing to recall."
+            }
+          ]
         },
         {
           "idea": "reasoning",
@@ -4592,9 +5100,18 @@
           "strands": [
             "discursive"
           ],
-          "terms": [],
+          "terms": [
+            "dianoia",
+            "nous"
+          ],
           "loci": "Enn. IV.3.18; IV.4.6-12; V.3.17; V.8.6-7; VI.7.1-3",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "transforms",
+              "note": "Step-by-step reasoning is ranked below an intellect that already has its object."
+            }
+          ]
         },
         {
           "idea": "astronomy",
@@ -4605,9 +5122,17 @@
             "heavens-declare",
             "spheres"
           ],
-          "terms": [],
+          "terms": [
+            "semeion"
+          ],
           "loci": "Enn. II.2; II.3.1-9; II.9.8; II.9.13; III.1.5-6; IV.4.30-39",
-          "links": []
+          "links": [
+            {
+              "to": "ptolemy",
+              "type": "rejects",
+              "note": "The stars may signify, but they are not the causes astrologers take them to be."
+            }
+          ]
         }
       ]
     },
@@ -4987,9 +5512,18 @@
             "limits",
             "skeptic"
           ],
-          "terms": [],
+          "terms": [
+            "veritas",
+            "verbum"
+          ],
           "loci": "Conf. 4.15; 5.10; 6.4-5; 7.17; 9.4; 10.10; 13.16",
-          "links": []
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "transforms",
+              "note": "What seemed to be recollection is explained by an inner light from God."
+            }
+          ]
         },
         {
           "idea": "truth",
@@ -5000,7 +5534,9 @@
             "divine",
             "unchanging"
           ],
-          "terms": [],
+          "terms": [
+            "veritas"
+          ],
           "loci": "Conf. 7.10; 11.3; 12.25; 13.25",
           "links": []
         },
@@ -5013,9 +5549,17 @@
             "ascetic",
             "self-mastery"
           ],
-          "terms": [],
+          "terms": [
+            "gratia"
+          ],
           "loci": "Conf. 6.11; 8.11; 10.29-37; 13.21",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "transforms",
+              "note": "Self-control is still wholeness of soul, but it cannot be achieved without God's gift."
+            }
+          ]
         },
         {
           "idea": "habit",
@@ -5026,9 +5570,17 @@
             "second-nature",
             "deadening"
           ],
-          "terms": [],
+          "terms": [
+            "voluntas"
+          ],
           "loci": "Conf. 6.12; 7.17; 8.5; 9.8; 9.12; 10.40",
-          "links": []
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "transforms",
+              "note": "Repeated acts still form a second nature, felt now as a chain on the will."
+            }
+          ]
         },
         {
           "idea": "fate",
@@ -5039,7 +5591,9 @@
             "providence",
             "defied"
           ],
-          "terms": [],
+          "terms": [
+            "providentia"
+          ],
           "loci": "Conf. 4.3; 5.7-9; 7.6",
           "links": []
         },
@@ -5052,9 +5606,17 @@
             "permanence",
             "god-as-being"
           ],
-          "terms": [],
+          "terms": [
+            "esse"
+          ],
           "loci": "Conf. 1.6; 4.10-11; 7.11; 9.4; 12.7; 13.38",
-          "links": []
+          "links": [
+            {
+              "to": "plotinus",
+              "type": "develops",
+              "note": "True being is still the unchanging, now identified with the God who says \"I am\"."
+            }
+          ]
         },
         {
           "idea": "matter",
@@ -5064,9 +5626,17 @@
           "strands": [
             "potency"
           ],
-          "terms": [],
+          "terms": [
+            "creatio-ex-nihilo"
+          ],
           "loci": "Conf. 7.1; 12.3-8; 12.29; 13.33",
-          "links": []
+          "links": [
+            {
+              "to": "plotinus",
+              "type": "transforms",
+              "note": "Matter is still nearly nothing, but God made it and it is good."
+            }
+          ]
         },
         {
           "idea": "rhetoric",
@@ -5077,9 +5647,17 @@
             "sophistry",
             "eloquence"
           ],
-          "terms": [],
+          "terms": [
+            "verbum"
+          ],
           "loci": "Conf. 2.3; 5.6; 5.13-14; 9.2",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "Fine speech is again no sign of truth, nor of falsehood."
+            }
+          ]
         }
       ]
     },
@@ -5482,9 +6060,17 @@
             "unity",
             "theodicy"
           ],
-          "terms": [],
+          "terms": [
+            "providentia"
+          ],
           "loci": "Civ. Dei 4.31; 7.5; 7.30; 11.10; 11.17; 11.24; 22.1",
-          "links": []
+          "links": [
+            {
+              "to": "aeneid",
+              "type": "rejects",
+              "note": "Rome's gods did nothing for it; one God gave and took its empire."
+            }
+          ]
         },
         {
           "idea": "good",
@@ -5496,9 +6082,18 @@
             "will",
             "end"
           ],
-          "terms": [],
+          "terms": [
+            "privatio-boni",
+            "natura"
+          ],
           "loci": "Civ. Dei 10.3; 11.9; 11.22; 12.3-8; 19.11-13; 19.27",
-          "links": []
+          "links": [
+            {
+              "to": "augustine-confessions",
+              "type": "develops",
+              "note": "The account of evil as loss is applied to the fall of the angels."
+            }
+          ]
         },
         {
           "idea": "virtue",
@@ -5509,9 +6104,18 @@
             "theological",
             "hypocrisy"
           ],
-          "terms": [],
+          "terms": [
+            "virtus",
+            "fides"
+          ],
           "loci": "Civ. Dei 1.16-18; 5.12-20; 19.4; 19.25",
-          "links": []
+          "links": [
+            {
+              "to": "cicero",
+              "type": "rejects",
+              "note": "The Romans' virtues, not directed to God, were closer to vices."
+            }
+          ]
         },
         {
           "idea": "liberation",
@@ -5521,9 +6125,17 @@
           "strands": [
             "grace"
           ],
-          "terms": [],
+          "terms": [
+            "gratia"
+          ],
           "loci": "Civ. Dei 9.15-17; 10.9-10; 10.22-32; 14.26; 22.22",
-          "links": []
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "rejects",
+              "note": "Philosophy sees the goal and cannot free the soul; only a mediator can."
+            }
+          ]
         },
         {
           "idea": "religion",
@@ -5535,7 +6147,9 @@
             "civil",
             "superstition"
           ],
-          "terms": [],
+          "terms": [
+            "religio"
+          ],
           "loci": "Civ. Dei 2.4-13; 3.17-31; 4.31-32; 8.27; 10.3-6; 22.10",
           "links": []
         },
@@ -5549,9 +6163,17 @@
             "retribution",
             "cure"
           ],
-          "terms": [],
+          "terms": [
+            "iustitia"
+          ],
           "loci": "Civ. Dei 19.28; 20.25; 21.3-13; 21.16-17; 21.23-27",
-          "links": []
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "rejects",
+              "note": "Rejects the view that every penalty after death is for purification."
+            }
+          ]
         },
         {
           "idea": "prophecy",
@@ -5562,9 +6184,17 @@
             "fulfilled",
             "prophet"
           ],
-          "terms": [],
+          "terms": [
+            "providentia"
+          ],
           "loci": "Civ. Dei 9.22; 10.32; 16-17; 18.27-44; 20.30",
-          "links": []
+          "links": [
+            {
+              "to": "matthew",
+              "type": "develops",
+              "note": "Fulfilled prophecy becomes evidence for pagans, kept safe in the books of the Jews."
+            }
+          ]
         },
         {
           "idea": "emotion",
@@ -5575,9 +6205,17 @@
             "trained",
             "judgment"
           ],
-          "terms": [],
+          "terms": [
+            "ordo-amoris"
+          ],
           "loci": "Civ. Dei 9.4-5; 14.6-9; 19.8",
-          "links": []
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "rejects",
+              "note": "Rejects freedom from emotion: the citizens of God rightly fear, desire and grieve."
+            }
+          ]
         }
       ]
     },
@@ -5854,7 +6492,9 @@
           "strands": [
             "only-good"
           ],
-          "terms": [],
+          "terms": [
+            "virtus"
+          ],
           "loci": "Cons. 4.2-3; 4.6; 5.6",
           "links": []
         },
@@ -5866,7 +6506,9 @@
           "strands": [
             "know"
           ],
-          "terms": [],
+          "terms": [
+            "memoria"
+          ],
           "loci": "Cons. 1.2; 1.6; 2.5",
           "links": []
         },
@@ -5878,9 +6520,17 @@
           "strands": [
             "for-good"
           ],
-          "terms": [],
+          "terms": [
+            "potentia"
+          ],
           "loci": "Cons. 2.6; 3.5; 4.2",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "The wicked cannot do what they want, so they have no real power."
+            }
+          ]
         },
         {
           "idea": "liberty",
@@ -5890,9 +6540,18 @@
           "strands": [
             "inner"
           ],
-          "terms": [],
+          "terms": [
+            "libertas",
+            "liberum-arbitrium"
+          ],
           "loci": "Cons. 1.m4; 1.5; 2.6; 4.6; 5.2",
-          "links": []
+          "links": [
+            {
+              "to": "plotinus",
+              "type": "develops",
+              "note": "The soul is freer the closer it stays to the divine mind."
+            }
+          ]
         },
         {
           "idea": "punishment",
@@ -5903,9 +6562,17 @@
             "cure",
             "retribution"
           ],
-          "terms": [],
+          "terms": [
+            "iustitia"
+          ],
           "loci": "Cons. 4.4; 5.6",
-          "links": []
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "The unpunished wrongdoer is again the more wretched."
+            }
+          ]
         },
         {
           "idea": "honor",
@@ -5916,9 +6583,17 @@
             "vanity",
             "true"
           ],
-          "terms": [],
+          "terms": [
+            "gloria"
+          ],
           "loci": "Cons. 2.6-7; 3.4; 3.6",
-          "links": []
+          "links": [
+            {
+              "to": "cicero",
+              "type": "develops",
+              "note": "Cites another of Cicero's books to show how small a space any fame can fill."
+            }
+          ]
         },
         {
           "idea": "wealth",
@@ -5929,7 +6604,9 @@
             "external",
             "corrupting"
           ],
-          "terms": [],
+          "terms": [
+            "fortuna"
+          ],
           "loci": "Cons. 2.2; 2.5; 2.m5; 3.3",
           "links": []
         },
@@ -5941,7 +6618,10 @@
           "strands": [
             "order"
           ],
-          "terms": [],
+          "terms": [
+            "natura",
+            "ratio"
+          ],
           "loci": "Cons. 1.m5; 3.m2; 3.11",
           "links": []
         }
