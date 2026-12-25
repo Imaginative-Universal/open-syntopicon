@@ -1,0 +1,403 @@
+{
+ "entries": [
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    30,
+    127,
+    160,
+    166,
+    205,
+    224
+   ]
+  },
+  {
+   "idea": "chance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    41,
+    42,
+    43,
+    70
+   ]
+  },
+  {
+   "idea": "change",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    24,
+    36,
+    46,
+    66,
+    89
+   ]
+  },
+  {
+   "idea": "element",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    23,
+    25,
+    26,
+    56,
+    67
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    53,
+    72,
+    148,
+    183,
+    204,
+    208
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    95,
+    96,
+    97,
+    98
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    132,
+    133,
+    134,
+    135
+   ]
+  },
+  {
+   "idea": "matter",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    10,
+    11,
+    14,
+    17,
+    221
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    18,
+    39,
+    72,
+    144,
+    150,
+    151
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    33,
+    178,
+    194,
+    200
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    105
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    174,
+    175,
+    178,
+    180,
+    182,
+    187,
+    190,
+    199
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    5,
+    28,
+    183,
+    184,
+    185
+   ]
+  },
+  {
+   "idea": "sense",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    108,
+    111,
+    112,
+    114,
+    115
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "partly",
+   "problem": "It spreads both mind and spirit through the limbs, but the mind has its own fixed place in the body and only the spirit is diffused.",
+   "stance": "The soul is bodily and dies with the body.",
+   "note": "Mind and spirit are bodily, since they move the body and suffer its wounds. The mind has a fixed seat, while the spirit runs through the frame. Both grow, sicken and age with the body, and disperse like smoke at death.",
+   "evidence": [
+    79,
+    85,
+    86,
+    87,
+    90,
+    147
+   ]
+  },
+  {
+   "idea": "space",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    14,
+    22,
+    29
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    43,
+    44,
+    45
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    71,
+    73,
+    74,
+    150,
+    153
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "philosophy",
+   "weight": 3,
+   "stance": "Understanding nature heals the mind of fear and craving.",
+   "note": "Lucretius praises Epicurus for bringing life out of storm into calm. Daylight cannot scatter the mind's terrors, but the study of nature can. His master purged human breasts with true words and set limits to desire and fear.",
+   "positions": [
+    "therapy",
+    "way-of-life"
+   ],
+   "where": "DRN 2.1-61; 3.1-93; 5.1-54; 6.1-42",
+   "evidence": [
+    33,
+    35,
+    75,
+    103,
+    140,
+    142,
+    200,
+    202
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 3,
+   "stance": "Craving without limit wastes life and is never filled.",
+   "note": "Nature rebukes an old man who always wanted what was absent and scorned what he had. Erotic desire burns more the more it gets, unlike hunger or thirst. Ignorance of pleasure's limit drives people on to care and war.",
+   "positions": [
+    "restless",
+    "lack"
+   ],
+   "where": "DRN 3.931-1084; 4.1084-1120; 5.1412-1435",
+   "evidence": [
+    97,
+    104,
+    133,
+    195,
+    196
+   ]
+  },
+  {
+   "idea": "evolution",
+   "weight": 3,
+   "stance": "Earth bore many kinds without design, and the unfit perished.",
+   "note": "The young earth put forth plants, then animals. It also bore malformed creatures that could not feed, mature or breed. Surviving kinds had cunning, courage, speed or usefulness to humans. Each kind keeps its fixed nature, so Centaurs never existed.",
+   "positions": [
+    "no-design",
+    "selection",
+    "struggle"
+   ],
+   "where": "DRN 5.783-924; 1.584-598",
+   "evidence": [
+    18,
+    169,
+    171,
+    172,
+    173
+   ]
+  },
+  {
+   "idea": "infinity",
+   "weight": 3,
+   "stance": "The universe is boundless, but matter is not endlessly divisible.",
+   "note": "Nothing lies outside the sum of things to limit it, so space has no edge or centre. Atoms are numberless, and our sky is a tiny part of the whole. Division, however, stops at partless minimums.",
+   "positions": [
+    "universe"
+   ],
+   "where": "DRN 1.599-634; 1.951-1113; 2.522-568; 2.1048-1089; 6.647-679",
+   "evidence": [
+    19,
+    29,
+    31,
+    51,
+    69,
+    213
+   ]
+  },
+  {
+   "idea": "astronomy",
+   "weight": 2,
+   "stance": "Heavenly motions have natural causes, though several explanations may fit.",
+   "note": "Book 5 explains stars, sun, moon and eclipses without divine guidance. Lucretius lists several possible causes and declines to choose where evidence cannot decide. He favours Democritus on the sky's whirl and holds that the sun is about the size it looks.",
+   "positions": [],
+   "where": "DRN 5.509-770",
+   "evidence": [
+    163,
+    164,
+    165,
+    167,
+    168
+   ]
+  },
+  {
+   "idea": "quality",
+   "weight": 2,
+   "stance": "Atoms lack colour; sensible qualities arise from their arrangements.",
+   "note": "Colour comes from the shapes, positions and motions of colourless atoms. The same food tastes sweet to one and bitter to another because particles fit their pores differently. Inseparable properties differ from accidents such as slavery and wealth, which come and go.",
+   "positions": [
+    "primary-secondary",
+    "quantified"
+   ],
+   "where": "DRN 1.449-482; 2.730-864; 4.633-672",
+   "evidence": [
+    15,
+    57,
+    58,
+    120,
+    222
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Justice began as agreement not to harm or be harmed.",
+   "note": "Early neighbours made pacts to do no wrong and suffer none, with pity for the weak. After kings fell and mobs fought, people weary of violence accepted magistrates and laws. Fear of discovery still denies the wrongdoer a peaceful life.",
+   "positions": [
+    "contract"
+   ],
+   "where": "DRN 5.1019-1027; 5.1136-1160",
+   "evidence": [
+    177,
+    180,
+    181
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Speech arose from nature and need, not one inventor.",
+   "note": "Nature moved humans to utter sounds, and use shaped the names of things. Animals likewise voice their different feelings. No single person assigned all the words. Lucretius also says that Latin is poor and needs new terms for Greek discoveries.",
+   "positions": [
+    "origin"
+   ],
+   "where": "DRN 5.1028-1090; 1.136-145",
+   "evidence": [
+    4,
+    182
+   ]
+  }
+ ]
+}

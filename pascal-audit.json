@@ -1,0 +1,339 @@
+{
+ "entries": [
+  {
+   "idea": "chance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    67,
+    83,
+    86
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    37,
+    38,
+    84,
+    92
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    70,
+    82,
+    89,
+    191,
+    194
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    50,
+    52,
+    56,
+    65
+   ]
+  },
+  {
+   "idea": "infinity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    20,
+    74,
+    80
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    106,
+    110,
+    306
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    98,
+    135,
+    151,
+    153
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    64,
+    65,
+    76,
+    77
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    278,
+    279
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    55,
+    123,
+    127,
+    152
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "partly",
+   "problem": "The last sentence implies that the geometer can derive in order what intuition sees, but Pascal says matters of intuition mostly cannot be demonstrated that way.",
+   "stance": "The heart knows first principles that reason cannot prove.",
+   "note": "The heart feels first principles such as space, time and number. Reason can neither prove nor overturn them. Matters of intuition must be seen at one glance. Mathematicians who treat them by definitions and axioms make themselves ridiculous.",
+   "evidence": [
+    1,
+    2,
+    3,
+    5,
+    102
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "partly",
+   "problem": "The closing phrase is misapplied: Pascal calls composing the machine ridiculous, useless and uncertain, while the remark about an hour's trouble concerns philosophy as a whole.",
+   "stance": "Natural science cannot console us or replace knowledge of man.",
+   "note": "Physical science will not console him for ignorance of morality in affliction. Pascal grants that nature works by figure and motion. He calls it ridiculous to specify these and compose the machine. Abstract sciences led him away from man's own condition.",
+   "evidence": [
+    18,
+    29,
+    57
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    59,
+    115,
+    161
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    145,
+    154,
+    159,
+    196
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "religion",
+   "weight": 3,
+   "stance": "True religion explains and heals both greatness and wretchedness.",
+   "note": "Pascal tests religions by whether they explain man's greatness and wretchedness. Christianity teaches a fall and a Redeemer, and so answers both pride and despair. Reason and custom prepare belief, but only inspiration gives saving faith. Force plants terror, not religion.",
+   "positions": [
+    "inner",
+    "tolerance"
+   ],
+   "where": "B185, B245, B430, B435, B556",
+   "evidence": [
+    68,
+    90,
+    144,
+    156,
+    189,
+    208
+   ]
+  },
+  {
+   "idea": "sign",
+   "weight": 3,
+   "stance": "Scripture is a cipher whose hidden meaning is charity.",
+   "note": "Pascal reads the Old Testament as a cipher with a double meaning. Its contradictions show that a spiritual sense lies under the carnal one. Joseph prefigures Christ. Whatever does not lead expressly to charity is a figure.",
+   "positions": [
+    "scripture",
+    "allegory"
+   ],
+   "where": "Section X, B642, B670, B677; B570; B767",
+   "evidence": [
+    199,
+    222,
+    232,
+    237,
+    273
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "weight": 3,
+   "stance": "Fulfilled prophecy is the strongest proof of Jesus Christ.",
+   "note": "For four thousand years a succession of men foretold one event. The conversion of the Gentiles fulfilled it at the time announced. The Jews kept the prophetic books yet rejected Christ, which makes them unsuspected witnesses. Fulfilled prophecy is a lasting miracle.",
+   "positions": [
+    "fulfilled"
+   ],
+   "where": "Section XI, B705 to B733; B570; B761; B837",
+   "evidence": [
+    200,
+    251,
+    252,
+    254,
+    271,
+    290
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 3,
+   "stance": "Only an infinite God can fill human desire.",
+   "note": "Men seek the chase and not the quarry, and possession never satisfies them. Pascal reads this unfilled longing as the trace of a lost happiness. The infinite abyss can be filled only by an infinite and immutable object, God himself.",
+   "positions": [
+    "for-god",
+    "restless",
+    "lack"
+   ],
+   "where": "B135, B139, B425, B437",
+   "evidence": [
+    46,
+    52,
+    143,
+    157
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "Truth is veiled, and only those who love it know it.",
+   "note": "Truth wanders unknown among men, covered by a veil. Self-love hates it, and princes seldom hear it. Truth without charity becomes an idol. Against the Jesuits and Rome's censure, Pascal says that the saints were never silent.",
+   "positions": [
+    "parrhesia",
+    "divine"
+   ],
+   "where": "B100, B582, B843, B864, B920",
+   "evidence": [
+    40,
+    41,
+    203,
+    291,
+    301,
+    321,
+    325
+   ]
+  },
+  {
+   "idea": "opposition",
+   "weight": 2,
+   "stance": "Opposite truths must be held together; error excludes one.",
+   "note": "Sceptics, Stoics and atheists each start from a true principle. Their conclusions fail because the opposite principles are also true. Heresy likewise keeps one truth of faith and denies another. Scripture's contraries are reconciled in Christ, who has two natures.",
+   "positions": [
+    "complement",
+    "dialectical"
+   ],
+   "where": "B394, B684, B765, B862",
+   "evidence": [
+    140,
+    241,
+    272,
+    299
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "The craving for esteem shows both baseness and excellence.",
+   "note": "Soldiers, cooks and porters all want admirers, and so do philosophers who write against glory. Pascal includes himself. We neglect our real being to adorn an imaginary one in other minds. Yet this craving also shows how highly we value human reason.",
+   "positions": [
+    "vanity"
+   ],
+   "where": "B147, B150, B404",
+   "evidence": [
+    59,
+    60,
+    138
+   ]
+  },
+  {
+   "idea": "immortality",
+   "weight": 2,
+   "stance": "Whether the soul is immortal must govern how we live.",
+   "note": "Pascal calls indifference to the soul's immortality monstrous, since all conduct depends on the answer. Philosophers wrongly built ethics apart from it. The doubter has a duty to seek. Resurrection, he argues, is no harder to believe than birth.",
+   "positions": [
+    "resurrection"
+   ],
+   "where": "B194, B219, B222",
+   "evidence": [
+    71,
+    73,
+    78,
+    79
+   ]
+  }
+ ]
+}

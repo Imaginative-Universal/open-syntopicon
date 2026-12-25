@@ -1,0 +1,2947 @@
+{
+ "parts": 20,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "notes": [
+  {
+   "idea": "alienation",
+   "where": "Proem, The Reed-Flute, 1031",
+   "quote": "Who’s from his home snatched far away, Longs to return some future day.",
+   "stance": "Through the reed flute torn from its reed-bed, the poet presents life as exile from an origin to which one longs to return.",
+   "position": "exile",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Proem, The Reed-Flute, 1031",
+   "quote": "They fancy they can read my heart; Grief’s secrets I to none impart.",
+   "stance": "The flute says listeners catch its sound but not its inner secret, which outward hearing cannot grasp.",
+   "position": "limits",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Proem, The Reed-Flute, 1031",
+   "quote": "The flame of love, ’tis, prompts the flute, Wine’s ferment, love; its tongue not mute.",
+   "stance": "The poet holds that love is the fire and ferment that moves the flute's song, and that whoever lacks this flame is as good as dead.",
+   "position": "devotion",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Proem, The Reed-Flute, 1031",
+   "quote": "Cast off lust’s bonds; stand free from all. Slave not for pelf; be not greed’s thrall.",
+   "stance": "The poet urges freedom from lust and greed, since appetite is never filled and only a heart wounded by love is kept from it.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Proem, The Reed-Flute, 1031",
+   "quote": "Through love, this earthly frame ascends To heaven; a hill, to skip pretends.",
+   "stance": "The poet claims that love lifts earthly bodies to heaven and set even Mount Sinai trembling at God's descent.",
+   "position": "cosmic",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Proem, The Reed-Flute, 1031",
+   "quote": "Thou cure of pride and shame in me; Old Galen’s skill was nought to thee!",
+   "stance": "The poet hails love as a physician of the soul that cures pride beyond anything Galen's art could do.",
+   "position": "soul",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Proem, The Reed-Flute, 1031",
+   "quote": "His love was all; himself, a note. His love, alive; himself, dead mote.",
+   "stance": "The poet holds that the beloved is everything and alive, while the lover's own self is a dead speck apart from that love.",
+   "position": "no-self",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Proem, The Reed-Flute, 1031",
+   "quote": "A mirror best portrays when bright; Begrimed with rust, its gleam grows slight.",
+   "stance": "The poet likens the heart to a mirror that must be cleansed of rust and alloy before it can reflect the light.",
+   "position": "care",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "I, The Prince and the Handmaid, 1038",
+   "quote": "Through pride, “God willing” said they not, I trow. Man’s nothingness, in them the Lord would show.",
+   "stance": "The narrator says the physicians' confidence without sincerely deferring to God's will was pride, which God exposed by letting their cures fail.",
+   "position": "surrender",
+   "weight": 2,
+   "part": 7,
+   "found": false
+  },
+  {
+   "idea": "medicine",
+   "where": "I, The Prince and the Handmaid, 1039",
+   "quote": "With oxymel, through fate, did bile increase; E’en almond oil ran dry where rubbed as grease.",
+   "stance": "The narrator shows remedies producing the opposite of their usual effects, so that medical art is powerless when God does not grant healing.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "I, The Prince and the Handmaid, 1040",
+   "quote": "Who know’st each secret wish, why need I pray? Our refuge art Thou in our every need",
+   "stance": "The prince prays that God already knows every secret wish yet commands people to approach him with words, and is their refuge when they err.",
+   "position": "love",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "I, The Prince and the Handmaid, 1042",
+   "quote": "But visions, such as blessed saints entrance, Reflections are from heaven’s inhabitants.",
+   "stance": "The narrator distinguishes the delusive fancies that rule most people's wars and pride from the saints' visions, which reflect heavenly realities.",
+   "position": "dream",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "I, The Prince and the Handmaid, 1043",
+   "quote": "The prince: “Would thou’dst my soul enslaved; not she! But here below effect a cause must see.",
+   "stance": "The prince tells the heaven-sent guest that in this lower world effects come through causes, so the guest serves as the means of the cure.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "I, The Prince and the Handmaid, 1041",
+   "quote": "A heav’n-sent stranger, versed in healing art, In him have faith; he’s true in speech and heart.",
+   "stance": "A voice in the prince's dream foretells a heaven-sent healer whose cure will come from God's power and not from magic.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "I, The Prince and the Handmaid, 1045",
+   "quote": "That food’s a gift from Heaven is clearly said, In Jesu’s prayer: “Give us our daily bread.”",
+   "stance": "The narrator teaches that sustenance is God's free gift, withdrawn when people greedily and distrustfully demand more, as under Moses and Jesus.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "I, The Prince and the Handmaid, 1046",
+   "quote": "Whatever grief and sorrow’s on us sent, Of wickedness and guilt’s a punishment.",
+   "stance": "The narrator holds that drought, plague and every grief are punishments for human wickedness.",
+   "position": "divine",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "I, The Prince and the Handmaid, 1047",
+   "quote": "The sun’s eclipse is but a check to pride; E’en Satan’s fall presumption caused to tide.",
+   "stance": "The narrator contrasts the obedient heavens and angels with presumption, which brought about Satan's fall.",
+   "position": "pride",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "I, The Prince and the Handmaid, 1048",
+   "quote": "Patience at first is bitter; but at length Its fruit is sweet. It gives us heart’s content.",
+   "stance": "The narrator commends patience as bitter at first but its own reward, yielding contentment in the end.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "I. The Prince and the Handmaid, [1052]",
+   "quote": "Let love proceed from this or other cause, It matters not; heavenward it mortals draws.",
+   "stance": "The narrator holds that love, whatever its source, draws mortals heavenward, a probe that sounds the divine depths of hearts.",
+   "position": "eros",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "I. The Prince and the Handmaid, [1052]",
+   "quote": "Words make most matters plain and manifest; But love unspoken speaks whole volumes best.",
+   "stance": "The narrator says words clarify most things but fail before love, which only love itself can explain.",
+   "position": "limits",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "I. The Prince and the Handmaid, [1053]",
+   "quote": "On heart unless the soul-sun cast a ray, No thought, no picture can its sheen portray.",
+   "stance": "The narrator holds that God, the sun of the soul, exceeds comprehension and can be pictured only by His own illumination.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "I. The Prince and the Handmaid, [1060]-[1062]",
+   "quote": "If thorn in foot is thus a task to find, Judge what must be a rankling pang of mind.",
+   "stance": "The narrator presents healing a troubled mind as subtler than bodily surgery, needing reason, tact and gentle questioning to draw out the hidden wound.",
+   "position": "soul",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "I. The Prince and the Handmaid, [1070]",
+   "quote": "All love that’s built on outer skin-deep charms, Is not true love.",
+   "stance": "The narrator judges that love resting on bodily beauty is false and fades with the beauty, ending in shame.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "I. The Prince and the Handmaid, [1073]",
+   "quote": "One Living is there, death that never knows; Love Him! The life from Him alone still flows.",
+   "stance": "The narrator urges that love be given to the undying God rather than to the dead, and that His grace admits the seeker.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "I. The Prince and the Handmaid, [1074]-[1075]",
+   "quote": "A saint that acts on Heaven’s high behest, Can never do amiss; ’tis always best.",
+   "stance": "The narrator defends the killing of the goldsmith as obedience to divine inspiration, not lust, so that the saint acting at God's command does no wrong.",
+   "position": "divine",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "I. The Prince and the Handmaid, [1075]",
+   "quote": "A child may tremble at the lancet’s smart; His mother knows there’s healing in the dart.",
+   "stance": "The narrator argues that apparent evils can be God's mercy, and that people misjudge by judging from appearances.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "III. Note: II. The Oilman and the Parrot, [1086]",
+   "quote": "Whatever men practise, apes will copy still; Our actions they mimic; of thought they know _nil_.",
+   "stance": "The narrator holds that apes imitate without reason while humans act from reason, making apes an image of hypocrites.",
+   "position": "difference",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "II. The Oilman and the Parrot, [1086]-[1088]",
+   "quote": "The hypocrite worships",
+   "stance": "The narrator distinguishes true believers from hypocrites whose identical rites are mere form, to be separated at the judgment.",
+   "position": "inner",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "II. The Oilman and the Parrot, [1083]-[1084]",
+   "quote": "The wasp and the bee eat and drink from the fields; The one stings, the other sweet honey still yields.",
+   "stance": "The narrator rejects the view that saints are merely human like others because they eat and sleep; outward likeness hides immense inner difference.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "II. The Oilman and the Parrot, [1088]",
+   "quote": "The word’s but a vase; ’tis its sense is the wine; The sense of a book in the title may shine.",
+   "stance": "The narrator holds that a word's force lies not in its sound but in the meaning it carries.",
+   "position": "signs",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "II. The Oilman and the Parrot, [1090]-[1091]",
+   "quote": "The health of the soul’s through a waste of the flesh, But after much searching it builds up afresh.",
+   "stance": "The narrator teaches that the soul is healed through suffering and self-ruin for God's sake, which rebuilds what it destroys on a better footing.",
+   "position": "redemptive",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "III. The Jewish King, [1098]-[1099]",
+   "quote": "From passion’s mists our reason ever blinded lies. The heart its clouds sends up; the mind’s eye’s vision flies.",
+   "stance": "Through the squint-eyed slave, the narrator holds that anger and desire distort perception so that one sees falsely and cannot discern right.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "III. The Jewish King, [1104]",
+   "quote": "If saved from one, another tempts; we thither stray; Like hawks and eagles, heinous sins make us their prey.",
+   "stance": "The narrator confesses that humans fall from snare to snare and resist God's will, so that only God's shielding grace saves them.",
+   "position": "grace",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "III. The Jewish King, [1108]-[1112]",
+   "quote": "Each night the soul is like a bird from cage set free, To wander.",
+   "stance": "The narrator holds that sleep frees the soul from the body's cage, levelling prince and prisoner, though it stays tethered and must return to its cares.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "III. The Jewish King, [1109]",
+   "quote": "Asleep to all the things of earth by night, by day, As pen in writer’s hand he doth his guide obey.",
+   "stance": "The narrator describes the mystic knower as dead to worldly concerns even awake, moved by God as a pen by the writer's hand.",
+   "position": "no-self",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "III. The Jewish King, [1114]",
+   "quote": "Our souls, if not awake to God’s most holy truth, Are not awake.",
+   "stance": "The narrator holds that ordinary wakefulness absorbed in gain and fancy is really sleep, and only awareness of God is waking.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "III. The Jewish King, [1117]",
+   "quote": "Without their guidance venture not to thread this maze; Like Ab’ram answer: “Fading things do not me please!”",
+   "stance": "The narrator counsels clinging to God's saints, His shadows on earth, as necessary guides past phantoms through life.",
+   "position": "path",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "III. The Jewish King, [1118]-[1119]",
+   "quote": "The flesh a hot-bed is of envy and of strife. These soil the soul; for envy’s bane of mortal life.",
+   "stance": "The narrator condemns envy, Satan's own sin that drives the Vazīr to self-mutilation, and prescribes prayer and humility before holy men.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Tale of the Jewish King and his Vazīr [1129]",
+   "quote": "Wouldst thou escape his honey and his poison too, Forsake thou not the holy word of scripture true.",
+   "stance": "The narrator holds that the Vazīr's mutually contradictory doctrines are a snare, and that holding to true scripture is the safeguard against them.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Tale of the Jewish King and his Vazīr [1132]",
+   "quote": "The earth, a faithful trustee, gives back what we sow, No fraud, embezzlement, in its trust do we know.",
+   "stance": "The narrator sees the earth's faithful fertility as a gift of divine bounty and justice, which the returning season makes manifest.",
+   "position": "order",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Tale of the Jewish King and his Vazīr [1134]",
+   "quote": "In His existence let my being sink, quite lost. To be, is to be blind and blear-eyed at the most.",
+   "stance": "The poet holds that separate selfhood blinds, and longs for his own being to be lost in God's existence.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Tale of the Jewish King and his Vazīr [1136]",
+   "quote": "The world is finite; He is infinite. Confide! Earth’s forms and qualities God’s essence from us hide.",
+   "stance": "The narrator holds that the world, vast as it seems, is a finite prison for the soul that veils the infinite God.",
+   "position": "divine",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Tale of the Jewish King and his Vazīr [1137]",
+   "quote": "Dead heart of stone if He but touch with love’s live coal, A magnet straight becomes, no longer quits the pole.",
+   "stance": "The narrator says divine love quickens a dead heart and holds it fast to God, and that whoever would not die for God is a mere block.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Tale of the Jewish King and his Vazīr [1139]",
+   "quote": "Thy soul it is must lift thee to heaven’s highest home; The flesh can but consign thee deep to hell’s dark dome.",
+   "stance": "The narrator holds that man, envied by angels, is divided between a soul that can raise him and a flesh that degrades him.",
+   "position": "wretched-great",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Tale of the Jewish King and his Vazīr [1142]",
+   "quote": "Such crafty wiles as these He changes into weal; As poisons by His power receive the gift to heal.",
+   "stance": "The narrator holds that God overrules human plots and turns harm into good, hatred into love and fear of death into peace.",
+   "position": "theodicy",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Tale of the Jewish King and his Vazīr [1145]",
+   "quote": "All outward sense discard; all thought, reflection flee; And straight you’ll hear, within, God’s voice: ‘Come unto Me.’",
+   "stance": "The Vazīr, deceitfully voicing Sufi teaching, says God is known inwardly once outward sense, speech and reflection are stilled.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Tale of the Jewish King and his Vazīr [1146]",
+   "quote": "Who ’d give, in lieu of mother’s milk, to infants, bread, Would kill them with improper food before them spread.",
+   "stance": "The disciples argue that teaching must be fitted to the learner's maturity, and that the unready still need their master's nurture.",
+   "position": "nature",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Tale of the Jewish King and his Vazīr [1148]",
+   "quote": "We’re lions, true; but stand on vanes of weathercocks, Our twists and twirls, our starts, our jumps, are from wind’s shocks.",
+   "stance": "The disciples say that creatures have no motion or being of their own, since an unseen Almighty moves all that is visibly done.",
+   "position": "first-cause",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Tale of the Jewish King and his Vazīr [1149]",
+   "quote": "All our complaints of our felt needs are indices. If shame we feel, of our freewill a sign it is.",
+   "stance": "The narrator argues that though God can compel all, shame, regret and reproof show that human beings choose freely.",
+   "position": "free",
+   "weight": 3,
+   "part": 9,
+   "found": false
+  },
+  {
+   "idea": "suffering",
+   "where": "Tale of the Jewish King and his Vazīr [1149]",
+   "quote": "By this thou seest that sickness is not all an ill. ’Tis but a time for waking conscience good to will.",
+   "stance": "The narrator holds that sickness is partly a good, because it awakens conscience, repentance and resolve to amend.",
+   "position": "learning",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Tale of the Jewish King and his Vazīr [1150]",
+   "quote": "In every act to which thou inclination hast, Thou know’st thyself free agent: what thou willst, thou dost.",
+   "stance": "The narrator says people plead compulsion only when a duty crosses their wishes, while knowing themselves free in what they desire.",
+   "position": "free",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Tale of the Jewish King and his Vazīr [1157]",
+   "quote": "A prophet’s one with God; not two. Think well! Reflect! They are not two; they’re one.",
+   "stance": "The narrator corrects himself to assert that the prophet is not a substitute for God but one with him, a form manifesting him.",
+   "position": "prophet",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Tale of the Jewish King and his Vazīr [1158]",
+   "quote": "Their powers combine in one, to brighten that retreat; Distinction now there’s none; one light alone we meet.",
+   "stance": "The narrator holds that spiritual realities, like the light of many candles, are one and admit no number or division, though bodies are many.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Tale of the Jewish King and his Vazīr [1159]",
+   "quote": "If thou the body vex not,--bring not low betimes, The flesh will thee destroy, my friend, in fiery flames.",
+   "stance": "The narrator urges mortifying the flesh, since otherwise it will destroy the person, and behind it God's unity is found.",
+   "position": "ascetic",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Tale of the Jewish King and his Vazīr [1160]",
+   "quote": "We simple were; one essence was the source of all. Nor head, nor foot had we; one pristine lot did fall.",
+   "stance": "The narrator holds that souls were originally one simple essence, divided only on taking fleshly form, and can be reunited by levelling the body.",
+   "position": "emanation",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Tale of the Jewish King and his Vazīr [1163]",
+   "quote": "The seeds of discord sown by that knave’s treacherous hand, Had now produced their harvest, fatal to the land.",
+   "stance": "The narrator shows rival claims to religious succession, engineered by deceit, ending in mutual slaughter.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Tale of the Jewish King and his Vazīr [1164]",
+   "quote": "Thou fool, materialist! Think closer: look to sense. The spirit ’tis gives value; words are mere pretence.",
+   "stance": "The narrator holds that the worth of speech lies in its meaning and spirit, not in the outward words.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": false
+  },
+  {
+   "idea": "love",
+   "where": "Tale of the Jewish King and his Vazīr [1167]",
+   "quote": "Thou wast a very rock, a worthless pebble stone; By saints’ communion fined, a pearl of price thou’st shone.",
+   "stance": "The narrator teaches that love and company of the saints refine a worthless soul and lead it to piety and God's favour.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "IV. Another Jewish King, Persecutor of Christians [1171]",
+   "quote": "The introducer of a rule that tends to ill, Draws on his head deep curses, morn and even, still.",
+   "stance": "The narrator holds that whoever founds an evil practice bears lasting curses as others follow it, while good examples endure as guides.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "IV. Another Jewish King, Persecutor of Christians [1174]",
+   "quote": "The man whose soul is influenced by one of those, Like meteors, still shall drive away the spirit’s foes.",
+   "stance": "The narrator grants that planets shape temperament, but holds that souls lit by higher, divine stars are free of their sway.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "IV. Another Jewish King, Persecutor of Christians [1178]",
+   "quote": "In which of these two seas our streamlets may subside, They but return into the source from whence their tide.",
+   "stance": "The narrator holds that both good and evil qualities flow back to the source from which they came, as torrents run to the sea.",
+   "position": "return",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "IV. Another Jewish King, Persecutor of Christians [1180]",
+   "quote": "The mother of all idols is our fleshly pride. They’re dragons; this, the egg of cockatrice’s bride.",
+   "stance": "The narrator holds that pride of the flesh is the root idol from which outward idolatry and blasphemy spring, and that it is hard to quench.",
+   "position": "pride",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "The Jewish king, 1182",
+   "quote": "To smash an idol, too, quite easy may appear; Not easy to root out the flesh; too hard, I fear.",
+   "stance": "The narrator holds that the fleshly self is a harder idol to destroy than any image of stone.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "The Jewish king, 1185",
+   "quote": "Alas! that world, you see, is but a second womb. Joy, comfort, happiness, are found beyond the tomb.",
+   "stance": "The martyred infant, speaking from the flames, tells its mother that earthly life is a womb and true joy lies past death.",
+   "position": "soul",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "The Jewish king, 1186",
+   "quote": "No force was needed;--no compulsion;--all was love; For bitterness is sweet to all whom love doth move.",
+   "stance": "The narrator says love of God moves the believers to embrace the fire freely and turns bitterness sweet.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "The Jewish king, 1190",
+   "quote": "How blessed are the eyes that smart with sorrow’s brine! How blessed is the heart inflamed with love divine!",
+   "stance": "The narrator blesses contrite weeping, which purifies the heart and draws grace as water makes fields green.",
+   "position": "redemptive",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "The Jewish king, 1192",
+   "quote": "My nature, as my substance, has not suffered change. Outside my nature’s limit I’ve no power to range.",
+   "stance": "The fire answers the king that its nature is unchanged and it serves its Lord, sparing or burning at God's will like a guard dog.",
+   "position": "order",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "The Jewish king, 1194",
+   "quote": "Fire, air, earth, water, all are servants of their God. I, thou, them lifeless deem. He knows they live and plod.",
+   "stance": "The narrator holds that the elements, though seeming lifeless, are living servants that carry out God's will.",
+   "position": "order",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "The Jewish king, 1195",
+   "quote": "One means comes from another means; and cause from cause. Without a means or cause, no means from self e’er rose.",
+   "stance": "The narrator teaches that earthly causes depend on higher hidden causes, known only to prophets, which empower and sometimes counteract them.",
+   "position": "first-cause",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "The Jewish king, 1196",
+   "quote": "The ropes by means of which results are seen to steer, In this our world, deem not they’re moved by star or sphere;",
+   "stance": "The narrator denies that the causes governing worldly events are moved by the stars or spheres.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "The Jewish king, 1204",
+   "quote": "The Jewish race is hellish; many proofs are shown. Parts are they of a whole accursed; as is well known.",
+   "stance": "The narrator condemns Jews as a people hellish by nature and born to damnation.",
+   "position": "dehumanize",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "The Jewish king, 1206",
+   "quote": "So, too, our breath, in manner like, steals soul away, By little and by little, from this house of clay,",
+   "stance": "The narrator says that breath spent in praise gradually carries the soul from its clay body back up to God.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "The Jewish king, 1208",
+   "quote": "Things needs must be assigned unto a common class, If aught they have in common; two will form a race.",
+   "stance": "The narrator holds that attraction and pleasure arise from real kinship, and that mere resemblance of shape gives only passing delight.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "V. The Lion and the Beasts, 1216",
+   "quote": "Put trust in Providence; and God thy maw will fill. Strive not with Providence, however strong thou be;",
+   "stance": "The beasts urge the lion to abandon caution and submit passively to God's decree.",
+   "position": "decree",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "V. The Lion and the Beasts, 1217",
+   "quote": "To trust in God, and yet put forth our utmost skill, The surest method is, to work His holy will.",
+   "stance": "The lion argues that trust in God must be joined to one's own effort, citing the Prophet's advice to tie the camel.",
+   "position": "calling",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "V. The Lion and the Beasts, 1219",
+   "quote": "Step after step we have to mount unto the roof. Th’ idea of compulsion’s quite devoid of proof.",
+   "stance": "The lion rejects compulsion, arguing that God's gift of hands and feet shows that humans can act and are responsible.",
+   "position": "free",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "V. The Lion and the Beasts, 1220",
+   "quote": "Except the lot decreed by Providence of yore, By hunting or by toiling none can swell his store.",
+   "stance": "The beasts answer that human schemes are futile and no toil can add to the lot Providence has decreed.",
+   "position": "predestination",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "V. The Lion and the Beasts, 1226",
+   "quote": "So thou, good reader, understand, the things of earth ’Tis God ordains. Reflect. ’Twas written ere his birth.",
+   "stance": "After the tale of the man who fled the angel of death to Hindustan, the narrator concludes that no one can escape what God has ordained.",
+   "position": "decree",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "V. The Lion and the Beasts, 1227",
+   "quote": "Exertion’s not a struggle against Providence. ’Twas Providence enjoined it,--made it our defence.",
+   "stance": "The lion reconciles effort with Providence: God himself commands exertion, as the prophets' striving shows.",
+   "position": "providence",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "V. The Lion and the Beasts, 1227",
+   "quote": "What is the world? Unmindful of our God to be; Not gold or silver, wife or children, things we see.",
+   "stance": "The lion holds that worldliness is forgetting God, not owning goods, and that wealth held in God's service is blessed if the heart stays poor.",
+   "position": "external",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "V. The Lion and the Beasts, 1233",
+   "quote": "The learning of external sense a muzzle lies,— The milk of truth sublime’s denied to all its cries.",
+   "stance": "The hare says that sense-bound learning, like Satan's, muzzles the soul from sublime truth, while God inspires even small creatures.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "V. The Lion and the Beasts, 1233",
+   "quote": "Did human form alone suffice a man to make, Ahmed and Abū-Jahl were one in grade, in stake.",
+   "stance": "The hare argues that what makes a human is soul and God-given inner wisdom, not outward shape.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "V. The Lion and the Beasts, 1235",
+   "quote": "Wisdom’s the seal by which great Solomon did rule. The whole world’s but a frame, and wisdom is its soul.",
+   "stance": "The narrator praises wisdom as the soul of the world and the source of human mastery over beasts and spirits.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "V. The Lion and the Beasts, 1237",
+   "quote": "Deliberation’s ever wisdom’s truest friend; Two heads than one are better,--lead to safer end.",
+   "stance": "The beasts urge the hare to take counsel before acting.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "V. The Lion and the Beasts, 1238",
+   "quote": "On matters three, allow not oft thy lips to speak: First, going; gold, next; third, the path thou hast to seek.",
+   "stance": "The hare holds that plans must be kept secret and counsel sought only covertly, as the Prophet did.",
+   "position": "cunning",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "V. The Lion and the Beasts, 1243",
+   "quote": "Man’s mind declares, as Gabriel to Ahmed there, “One step beyond due limit leaves me ashes sere.",
+   "stance": "The narrator says reason can lead a pupil to mastery but must halt short of the direct vision of God.",
+   "position": "limits",
+   "weight": 2,
+   "part": 10,
+   "found": false
+  },
+  {
+   "idea": "sign",
+   "where": "V. The Lion and the Beasts, 1246",
+   "quote": "The virgin text of God explain not thou away; Reform thyself; deform not what the Lord doth say.",
+   "stance": "The narrator rebukes those who bend the Qur'an's meaning to suit their lusts, likening them to a fly that takes a puddle for a sea.",
+   "position": "scripture",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "V. The Lion and the Beasts, 1251",
+   "quote": "Such words are merely shell; th’ intent their kernel is;— Or coloured portraiture of man; no life is his.",
+   "stance": "The narrator holds that words are shells whose worth lies in their intent, and deceitful words are bubbles that soon burst.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "The hare and the lion [1257]",
+   "quote": "A shoreless ocean is the subtle mind of man A fearless diver sounds its depths; as who else can?",
+   "stance": "The poet holds that mind is a boundless ocean on which our bodies float like bowls, sinking into it once they are full.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "The hare and the lion [1261]",
+   "quote": "The light that lights the heart’s the light that comes of God, Which lies beyond the reach of sense and reason",
+   "stance": "The poet teaches that the eye's sight derives from the heart's light, and that from God, who is beyond sense and reason.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "The hare and the lion [1262]",
+   "quote": "Occult things, thus, by converse, grow apparent, all. Since God has no converse, apparent He can’t fall.",
+   "stance": "The poet argues that things become known through their contraries, so God, who has no contrary, remains hidden from sight.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "The hare and the lion [1263]",
+   "quote": "From realm of formlessness, existence doth take form; And fades again therein: “To Him we must return.”",
+   "stance": "The poet holds that words and all existing forms rise from a formless sea and sink back into it.",
+   "position": "formless",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "The hare and the lion [1264]",
+   "quote": "The world’s renewed each moment, though we still remain In ignorance that permanence can change sustain.",
+   "stance": "The poet holds that the world is created anew at every instant, and its apparent continuity comes from the speed of the renewal.",
+   "position": "flux",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "The birds and Solomon [1280]",
+   "quote": "A synglottist is then a man’s another self; But syncardism, than synglottism’s much closer, elf.",
+   "stance": "The poet says a shared language makes another a second self, but a shared heart binds more closely and speaks without words.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "The hoopoe and the crow [1290]",
+   "quote": "By God’s decree our reason ceases clear to see, As moon, when darkened all, can hide the sun from me.",
+   "stance": "Through the hoopoe's tale and Adam's fall, the poet holds that God's decree can blind reason, so that even the knowing walk into snares.",
+   "position": "decree",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Adam and the names [1292]",
+   "quote": "The name of everything, with us, is what it seems; With God, the name of everything, what He it deems.",
+   "stance": "The poet distinguishes human names, which follow present appearance, from God's true names, which express each thing's final end.",
+   "position": "names",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Adam and the names [1294]",
+   "quote": "He asked: “Was prohibition laid, joy to prevent; Or can, by gloss, evasion unto it be lent?”",
+   "stance": "The poet presents Adam's fall as appetite winning once he had interpreted God's single prohibition away, followed by his confession of sin.",
+   "position": "disobedience",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Adam and the names [1296]",
+   "quote": "Should God’s decree encompass thee with blackest night, The same decree will readily help set thee right.",
+   "stance": "The poet teaches that the Providence which darkens and threatens a life is the same one that rescues and preserves it.",
+   "position": "providence",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "The hare and the lion [1299]",
+   "quote": "Life springs from concord of th’ ingredient opposites. And death results when discord their pact disunites.",
+   "stance": "The hare argues that living bodies are a temporary truce of opposed elements, so that everything partial is subject to change and death.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "The hare and the lion [1304]",
+   "quote": "Iniquity’s a pit into which tyrants fall. Such is the firm conviction of our wise men all.",
+   "stance": "The poet holds that the tyrant digs his own pit, since injustice recoils on its doer and God answers the cry of the weak.",
+   "position": "divine",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "The hare and the lion [1307]",
+   "quote": "In thy own acts thou seest not the sin thou work’st; Or otherwise thy own self’s foe thou’dst be from first.",
+   "stance": "The poet teaches that the faults we hate in others are our own reflected back, as the lion attacked his own image in the well.",
+   "position": "know",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "The hare and the lion [1314]",
+   "quote": "Our souls, shut up in prison in our frames of clay, So break forth into raptures when they’re called away.",
+   "stance": "The poet says souls imprisoned in bodies dance with joy and love of God when they are released.",
+   "position": "ascent",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "VI. The Greater (Spiritual) Warfare [1326]",
+   "quote": "To rout an armed foe is nothing very fresh; A lion true is he who conquers his own flesh.",
+   "stance": "The poet, following the Prophet, ranks the struggle against one's own fleshly self as far greater than outward warfare, and won only with God's aid.",
+   "position": "inner",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "VI. The Greater (Spiritual) Warfare [1324]",
+   "quote": "Our flesh, a hell; that hell a fiery dragon is. Whole oceans can’t extinguish those fierce flames of his.",
+   "stance": "The poet depicts fleshly appetite as an insatiable part of hell that only God can quell.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "VI. The Greater (Spiritual) Warfare [1327]",
+   "quote": "The people answered: “Thou’lt no Caliph’s palace find, Our Caliph’s sole pavilion’s his enlightened mind.",
+   "stance": "The people of Madīna tell Caesar's ambassador that the Caliph's greatness lies in his enlightened mind, while he lives in a hut like the poor.",
+   "position": "by-virtue",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "VI. The Greater (Spiritual) Warfare [1328]",
+   "quote": "Whoever shall his heart cleanse from all passions’ bale, Will soon perceive therein a court and presence hale.",
+   "stance": "The poet teaches that a heart purged of passion and evil thought perceives God everywhere, while vice covers the eyes like fingertips.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "VI. The Greater (Spiritual) Warfare [1333]",
+   "quote": "A ghostly awe is this; it’s not a mortal fear. Most certainly it’s not a dread of this man here.",
+   "stance": "The ambassador concludes that the trembling and delight he feels before the sleeping, unarmed ‘Umer is a holy awe unlike battlefield fear.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "VI. The Greater (Spiritual) Warfare [1337]",
+   "quote": "Saint’s ecstasy springs from a glimpse of God, his pride. His station’s that of intimate. He’s bridegroom; God is bride.",
+   "stance": "The poet likens the saint's intimacy with God to a bridegroom alone seeing his bride unveiled, a presence few Gnostics reach.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book I, VI, ¶1341",
+   "quote": "Those words, addressed to nothings without eyes or ears, Set them in motion. Like a ferment, fruit it bears.",
+   "stance": "‘Umer teaches that God's creative word calls nothings into existence, returns them to nothing, and continually transforms all things.",
+   "position": "creator",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book I, VI, ¶1342",
+   "quote": "Election and compulsion, fancies both, in thee; But when by saints they’re viewed, God’s glory may they be.",
+   "stance": "‘Umer holds that for lovers of God compulsion is no browbeating but union with the divine, beyond the ordinary quarrel over free choice.",
+   "position": "freedom",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, VI, ¶1342",
+   "quote": "On table transubstantiation takes not place; The soul it is transforms it, nourished by God’s grace.",
+   "stance": "‘Umer holds that the soul, empowered by God, turns lifeless matter into life and gives a frame of flesh power beyond bodily strength.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": false
+  },
+  {
+   "idea": "cause",
+   "where": "Book I, VI, ¶1343",
+   "quote": "God’s act it is through which those deeds of ours arise; Our acts are but the sequels of God’s agencies.",
+   "stance": "The narrator affirms that human deeds really exist and are answerable, yet arise through God's act.",
+   "position": null,
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book I, VI, ¶1345",
+   "quote": "His trespass Adam owned: “Against ourselves we’ve sinned.” God’s act he, like as we, then left not out of mind.",
+   "stance": "Where Satan blamed God for tempting him, Adam knew God's agency yet reverently took the blame on himself and was rewarded.",
+   "position": "repentance",
+   "weight": 2,
+   "part": 12,
+   "found": false
+  },
+  {
+   "idea": "will",
+   "where": "Book I, VI, ¶1346",
+   "quote": "“There is a hand that shakes from palsy or from fear. Another hand also thou shakest when thou’rt near.",
+   "stance": "The narrator argues that though God creates both movements, chosen action differs from compelled action, as our regret for the former shows.",
+   "position": "free",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, VI, ¶1348",
+   "quote": "In sense and reason Abū-Jahl a master was; But as to soul, in ignorance he fell, alas!",
+   "stance": "The narrator ranks the soul's enlightenment above sense, causal reasoning and school logic, which cannot silence it.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, VI, ¶1351",
+   "quote": "A sense, a spirit, by the letter paraphrased. The free, the jocund spirit prisoner thou’st made;",
+   "stance": "‘Umer answers that spirit is enclosed in flesh as meaning is enclosed in words, for a purpose, though words never fully hold it.",
+   "position": "limits",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, VI, ¶1357",
+   "quote": "Respect of mortal man a heavy fetter is; Within religion’s path the gravest bond is this.",
+   "stance": "The narrator holds that craving others' esteem is the heaviest chain on the religious path.",
+   "position": "vanity",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book I, VII, ¶1362",
+   "quote": "The ills you inflict out of spite and disdain Are sweet to your lover, he does not complain.",
+   "stance": "The caged parrot's message holds that a true lover cherishes the beloved's wrath and blows as much as grace.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, VII, ¶1366",
+   "quote": "The tongue, by itself, acts just like flint and steel. A word from it, fire-like, we scathing can feel.",
+   "stance": "The narrator warns that a rash word can set a whole world ablaze, since words have godlike power to kill or revive.",
+   "position": "power",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, VII, ¶1370",
+   "quote": "Whatever as cause acts, as cause counted is; A perfect man’s blasphemy’s pure faith, my quiz.",
+   "stance": "The narrator holds that the perfected saint turns all he touches to good, while the imperfect person spoils even wisdom, and so must not imitate him.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book I, VII, ¶1373",
+   "quote": "Since, then, we must listen, before we can speak, Lend ear to thy teachers, to guide thee who seek.",
+   "stance": "The narrator holds that, as infants learn speech by hearing, all but God must learn from others and should listen to teachers before speaking.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book I, VII, ¶1375",
+   "quote": "Thy stomach make void of foul greed’s lust for bread. Thy heart thou’lt find filled with deep love for Godhead.",
+   "stance": "The narrator urges weeping repentance and weaning the soul from greed so that love of God may fill the heart.",
+   "position": "ascetic",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book I, VII, ¶1376",
+   "quote": "The morsel that brings a pure light to the soul Is earned by endeavour; not begged with a bowl.",
+   "stance": "The narrator holds that only honestly earned food breeds wisdom, tenderness and good works, unlike what is begged.",
+   "position": "dignity",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book I, VII, ¶1380",
+   "quote": "The work of one Maker ’s this universe all. Our acts’ consequences to our accounts fall.",
+   "stance": "The narrator holds that an act's remote effects are God's work yet are charged to the person who set them going.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Book I, VII, ¶1382",
+   "quote": "Earth’s lords have dominion o’er bodies of clay. Enlightened saints rule hold o’er hearts;--their own sway.",
+   "stance": "The narrator holds that saints have God-given power over hearts, memory and even cause and effect, greater than worldly rulers' power over bodies.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, VII, ¶1384",
+   "quote": "We see, thus, that all things revert to their source. Parts ever must go shares in whole’s intercourse.",
+   "stance": "The narrator infers from thoughts returning on waking that all things go back to their source.",
+   "position": "return",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book I, VII, ¶1389",
+   "quote": "If thirst seeks for water in this wide domain, The water, on its side, the thirst courts again.",
+   "stance": "The narrator holds that lover and beloved are relative and reciprocal, each seeking the other throughout the world.",
+   "position": "cosmic",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book I, VII, ¶1390",
+   "quote": "Man merged in God, most entirely is drowned As wave of a sea, soul but goes a set round.",
+   "stance": "The narrator holds that the self wholly merged in God no longer chooses between joy and sorrow, and that the lover's life is self-sacrifice.",
+   "position": "no-self",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book I, VII, ¶1392",
+   "quote": "He’s soul. The two worlds His august body form. The body, through soul must receive good or harm.",
+   "stance": "The narrator pictures God as the soul and both worlds as His body, with all jealousy deriving from His.",
+   "position": "living",
+   "weight": 1,
+   "part": 12,
+   "found": false
+  },
+  {
+   "idea": "suffering",
+   "where": "Book I, VII, ¶1393",
+   "quote": "I love all my anguish; I dote on my pain, So long as it pleases my heart’s treasured swain.",
+   "stance": "The narrator, speaking as God's lover, embraces pain and lament because the divine Beloved delights to hear them.",
+   "position": "meaning",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book I, VII, ¶1394",
+   "quote": "When “I” and when “we” shall unite both in One, Absorbed they’ll be in Thy essence alone.",
+   "stance": "The narrator prays that God is the One in whom all units are summed, and that I and we are ordained for praise until absorbed in Him.",
+   "position": "monism",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "The Merchant and the Parrot, [1395]",
+   "quote": "Love’s far above these evanescent two states; Without spring and autumn, its verdant estates.",
+   "stance": "The poet holds that divine love surpasses both joy and grief and does not depend on their changing seasons.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "The Merchant and the Parrot, [1396]",
+   "quote": "With me wine gets drunk; I get not drunk with it. From me body grows; I spring thence not one bit.",
+   "stance": "Speaking in an ecstatic voice, the poet claims that the spirit is the source of the body and its intoxications, not their product.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "The Merchant and the Parrot, [1397]",
+   "quote": "Therefore thou, my dear son, thyself still exert Until thy last breath. Seek not toil to avert.",
+   "stance": "The poet counsels unceasing spiritual effort, since God's favour may come at the last moment for all one has done.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "The Merchant and the Parrot, [1401]",
+   "quote": "His beauty whoever may offer for sale, Invites many troubles his heart to assail.",
+   "stance": "The poet draws from the parrot's escape that displaying one's gifts invites envy and captivity, so one should hide them and take refuge in God.",
+   "position": "dangerous",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "The Merchant and the Parrot, [1403]",
+   "quote": "The body’s a cage and a thorn to the soul. Hence, seldom are body and soul wholly whole.",
+   "stance": "The poet presents the body as the soul's prison, tempting it with flattery while the two pull against each other.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "The Merchant and the Parrot, [1404]",
+   "quote": "The bait of gross flattery is always found sweet. Therewith be not caught. Lurid fire’s ’neath its greet.",
+   "stance": "The poet warns that praise secretly breeds pride and corrupts the soul, as the sting felt at being lampooned reveals.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "The Merchant and the Parrot, [1406]",
+   "quote": "The flesh, with praise pampered, a Pharaoh becomes. The flesh, mortified, due submission assumes.",
+   "stance": "The poet urges mortifying the fleshly self and serving others, because pampering makes it tyrannical.",
+   "position": "ascetic",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "The Merchant and the Parrot, [1408]",
+   "quote": "Without grace of God, holy aid from His saints, Best “record” of man must be blots and complaints.",
+   "stance": "The poet holds that without God's grace and the saints' aid, even man's best efforts are worthless.",
+   "position": "grace",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "The Merchant and the Parrot, [1409]",
+   "quote": "Each moment, from naught fresh creations still come, In flocks and in crowds. ’Tis Thou makest them a home.",
+   "stance": "The poet holds that God continually creates from nothing and can recall whatever has been dissolved.",
+   "position": "created",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "The Merchant and the Parrot, [1414]",
+   "quote": "The parrot had death simulated, as prayer. Do thou to pride die; thou mayest so live for e’er.",
+   "stance": "The poet reads the parrot's feigned death as the lesson that dying to pride and becoming humble as earth brings lasting life.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "VIII. The Harper, [1418]",
+   "quote": "The prophets, likewise, all, musicians are on hearts. Disciples hence expire with joy by fits and starts.",
+   "stance": "The poet likens prophets to musicians whose inner song, unheard by outward ears, moves the hearts of disciples.",
+   "position": "prophet",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "VIII. The Harper, [1422]",
+   "quote": "The saints are Isrāfīls of this our passing time. The spiritually dead through them live life sublime.",
+   "stance": "The poet holds that ordinary souls are dead in their bodies and that the saint's voice, carrying God's, raises them now.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "VIII. The Harper, [1423]",
+   "quote": "God said to him: “Thy tongue, thy eye, thy ear, I am; All thy contentment, anger, thoughts, ’tis I undam.",
+   "stance": "The poet teaches that God so indwells the Prophet and the devoted servant that He hears, sees and speaks through them.",
+   "position": "within",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "VIII. The Harper, [1425]",
+   "quote": "The light diffused by teachers in these latter days, No other is than what was shown by earlier rays.",
+   "stance": "The poet holds that spiritual light passed from the Prophet through successive teachers is undiminished and the same, like lamp lit from lamp.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "VIII. The Harper, [1428]",
+   "quote": "The troubles we endure are all for morsel’s sake. Be Luqmān. Thou’lt extract the thorn that makes thee ache.",
+   "stance": "The poet holds that greed for fleshly morsels causes our troubles and blocks spiritual openings.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "VIII. The Harper, [1431]",
+   "quote": "That Soul is far above sex, accident, and mood. That Soul is not man’s darling, made of flesh and blood.",
+   "stance": "The poet explains that the Soul addressed under a woman's name is beyond sex, accident and bodily life.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "VIII. The Harper, [1433]",
+   "quote": "Man’s finite reason disbelieves love’s potent sway. Himself he yet esteems endowed with head to-day.",
+   "stance": "The poet holds that finite reason, proud of its cleverness, cannot grasp love until the self becomes nothing.",
+   "position": "limits",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "VIII. The Harper, [1435]",
+   "quote": "E’en blasphemy is wisdom with th’ Omnipotent; Attributed to mortals, mortal sin patent.",
+   "stance": "The poet holds that what is fault in creatures is not fault with God, and that blemishes can serve to support truths.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": false
+  },
+  {
+   "idea": "immortality",
+   "where": "VIII. The Harper, [1436]",
+   "quote": "The body goes to earth; is soon reduced to clay; The soul endures like salt, and suffers no decay.",
+   "stance": "The poet affirms that the body, enemy of spiritual life, perishes while the soul endures.",
+   "position": "soul",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "VIII. The Harper, [1438]",
+   "quote": "With tongue-shaped leaves and finger-twigs they us address; From inmost heart of earth they publish mysteries.",
+   "stance": "The poet reads trees dying in winter and reviving in spring as God's signs of resurrection, against atheists who call them mere eternal alternation.",
+   "position": "nature-book",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "VIII. The Harper, [1444]–[1445]",
+   "quote": "The whole class, ignorant of application’s call, The mountain have discerned; its mines they have missed, all.",
+   "stance": "The poet faults traditionists for stopping at the Prophet's literal words, whose autumn chill and spring breeze signify lust and spirit.",
+   "position": "allegory",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "VIII. The Harper, [1446]",
+   "quote": "Reproaches, admonitions, life will bring at last If faith they but confirm, flesh in subjection cast.",
+   "stance": "The poet counsels hearing a perfected teacher's reproaches as well as praise, since they give life and restrain from evil.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "VIII. The Harper, [1449]",
+   "quote": "The prop of this wide world is heedlessness, my son; And thoughtfulness on earth below’s a curse, when won.",
+   "stance": "The poet holds that worldly order rests on heedlessness and greed, and that only trickles of higher awareness keep it from ruin.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "VIII. The Harper, [1452]",
+   "quote": "What is there beautiful that goes not to decay? Where is the roof that will not ruin be one day?",
+   "stance": "The poet, seeing the minstrel's voice ruined by age, holds that all beauty decays except the word that comes from God.",
+   "position": "transient",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "VIII. The Harper, [1458]",
+   "quote": "God’s voice the real source is of every cry and sound; The only voice, in fact; all other’s echo found.",
+   "stance": "The poet holds that every sound echoes God's one voice, which all peoples and even rocks and trees understand and answer.",
+   "position": "logos",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Story of the Harper, [1462]",
+   "quote": "That post was forthwith buried, like a corpse of clay, In hopes of resurrection at the judgment day.",
+   "stance": "The narrator tells how the moaning pillar chose what never decays over earthly fruitfulness, shaming heedless people who have less sense than a post.",
+   "position": "resurrection",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Story of the Harper, [1464]",
+   "quote": "Conformity with them is founded on surmise, And all their heart and conscience quieted with lies.",
+   "stance": "The narrator holds that faith resting on mere conformity is only surmise, open to Satan's doubts and no real faith at all.",
+   "position": "vs-knowledge",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Story of the Harper, [1465]",
+   "quote": "Mere reasoners are cripples, propped on wooden leg; And, like such cripple, often falling as they beg.",
+   "stance": "The narrator holds that discursive reason is a blind man's staff, far weaker than the steadfast sight of faith, and often turned into a weapon of quarrelling.",
+   "position": "discursive",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Story of the Harper, [1470]",
+   "quote": "Not Venus will convince a sophist in debate; But true religion speaks, confutes his postulate.",
+   "stance": "The narrator holds that sophistry cannot be beaten by argument alone, but revealed religion and the witness of one's own soul and body refute it.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Story of the Harper, [1481]",
+   "quote": "Thou’st barred me from heaven’s path, as highwaymen who kill. My blood thou’st sucked these seventy years",
+   "stance": "The repentant harper smashes his harp, condemning his music as what kept him from God and made him forget death.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Story of the Harper, [1482]",
+   "quote": "The value of each moment’s great, so near death’s brink. I’ve spent my life, not thinking how the moments fly.",
+   "stance": "Life is God's gift and each moment precious, which the harper laments having squandered without thought of death.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Story of the Harper, [1482]",
+   "quote": "Just like as when a man is telling gold with thee. Alone it thou considerest,--self thou dost not see.",
+   "stance": "The harper finds that the self is an obstacle that hides from its owner, and he begs God for protection from it.",
+   "position": "divided",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Story of the Harper, [1483]",
+   "quote": "The past and future both are curtains hiding God. Set fire to both of them!",
+   "stance": "'Umer tells the harper that even sober contrition over the past must be left behind, since past and future veil God.",
+   "position": "now",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Story of the Harper, [1484]",
+   "quote": "Ecstatic trance then followed, earth and sky flew hence.",
+   "stance": "Enlightened by 'Umer's words, the harper passes beyond grief and joy into total, inexpressible immersion in God's radiance.",
+   "position": "ascent",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Story of the Harper, [1485]",
+   "quote": "Our partial wisdom’s not part of omniscience, Until God’s promptings come its promptings to enhance.",
+   "stance": "The narrator holds that human partial wisdom shares in divine knowledge only when God's promptings move the soul.",
+   "position": "gift",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Story of the Harper, [1490]",
+   "quote": "How many hoardings better than dispensings are! Save in God’s service, wealth of God spend not.",
+   "stance": "The narrator holds that wealth belongs to God and generosity is repaid only when spent in God's service, since lavishness for wrong ends is worthless.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Story of the Harper, [1494]",
+   "quote": "This world’s a negative; the positive seek thou. All outward forms are cyphers; search, the sense to know.",
+   "stance": "The narrator holds that the world's outward forms are empty ciphers and that one should seek the meaning behind them, giving up this life for an unending one.",
+   "position": "illusion",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1500]",
+   "quote": "He has no hope of God, nor any good to show, Though more than Seth or Adam he pretend to know.",
+   "stance": "The discourse warns that a false spiritual guide, borrowing Gnostic terms, dupes disciples and wastes their lives, though a rare gifted pupil may still profit.",
+   "position": "corruption",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1506]",
+   "quote": "Our ev’ry suffering, here, a portion is of death. This part of death, then, drive away whilst thou hast breath.",
+   "stance": "The husband teaches that every care is a portion and herald of death, and that one who learns to find it sweet will find death sweet too.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1507]",
+   "quote": "A pair should ever be conformable in aim. A pair of shoes examine; pair of boots, the same.",
+   "stance": "The husband argues that husband and wife must be of one mind, matched like a pair of boots, or their common work fails.",
+   "position": "marriage",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1508]",
+   "quote": "Where didst thou learn contentment’s rule to make thy pride? Has thy contentment taught thee shame from men to hide?",
+   "stance": "The wife scorns her husband's preaching of contentment as empty pretension in the face of real hunger and rags.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1509]",
+   "quote": "The charmer first is caught in toils of greed and lust. And sees not ’tis the snake has charmed him",
+   "stance": "The wife argues that one who uses God's name to catch others is himself first captured by his greed and will suffer for it.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1514]",
+   "quote": "‘My poverty’s my pride’ is not an empty word, Therein are hid a thousand blessings well assured.",
+   "stance": "The husband defends dervish poverty as a crown holding true riches and contentment, while wealth is only a cloak that hides its owner's vices.",
+   "position": "poverty",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1513]",
+   "quote": "Our God is just. When had it happened that the just Have acted with injustice towards the poor who trust?",
+   "stance": "The husband holds that God is just in giving luxury to one and trials to another by his uncontrolled will, and that doubting this earns torment.",
+   "position": "divine",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1516]",
+   "quote": "Said Ahmed then: ‘A mirror am I, polished bright. Both Turk and Hindū see in me reflection’s light.’",
+   "stance": "In the husband's parable the Prophet affirms two contrary judgments of himself, since each speaker sees his own nature reflected in him.",
+   "position": "perspective",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1518]",
+   "quote": "If but the hearer listen, hang upon his lips, The speaker, though a corpse, grows eloquent, ne’er trips.",
+   "stance": "The husband holds that speech flows from the soul only when a loving and attentive hearer draws it out.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1525]",
+   "quote": "The Prophet hath declared that woman, over sage, Despotic power e’er wields, and over men of age;",
+   "stance": "The narrator holds that though a husband outwardly rules his wife, wise and humane men yield to women, and only harsh, bestial fools master them.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1525]",
+   "quote": "Fair woman is a ray from out the sun of Truth; Not loved? A creator; not created, forsooth.",
+   "stance": "The narrator sees womanly beauty as a radiance of divine Truth, creative rather than merely created.",
+   "position": "good",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "IX. The Poor Scenite Arab and his Wife, [1526]",
+   "quote": "When God decrees an ill, man’s judgment falls asleep. And perspicacity knows not which way to leap.",
+   "stance": "The narrator holds that when God decrees misfortune human judgment is blinded until the blow has fallen and regret follows.",
+   "position": "decree",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Book I, ¶1529",
+   "quote": "Commandest Thou me to flourish? As cornfield I’m green. Decreest Thou me to wither? Straight I’m sallow seen.",
+   "stance": "Pharaoh, praying secretly at night, holds that his flourishing and withering, even his enmity to Moses, follow from God's decree.",
+   "position": "predestination",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book I, ¶1529",
+   "quote": "Th’ uncoloured being stained with colour’s various tinge, One Moses ’gainst another’s certain to impinge.",
+   "stance": "Conflict arises when colourless unity takes on differing colours, and Pharaoh and Moses would be at peace if that undifferentiated state returned.",
+   "position": "monism",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Book I, ¶1531",
+   "quote": "Nonentity is shamed with entity’s false show! Not entity ’tis calls for aid. It is the void",
+   "stance": "The poet reverses common sense, treating apparent existence as false show and nonexistence as the hidden treasure that recoils from our self-building.",
+   "position": "useful",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book I, ¶1534",
+   "quote": "On all sides equal poised, it’s kept from all divorce. Just as an iron ball would centrally be hung,",
+   "stance": "A wise man explains that the earth hangs at the centre of the heavenly spheres by equal attraction, which a caviller then recasts as equal repulsion.",
+   "position": "spheres",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, ¶1539",
+   "quote": "A prophet ’s sole and solitary in the world. Sole; but within him bears a thousand systems furled.",
+   "stance": "The prophet, though seeming a single weak man, contains whole worlds within himself and makes the universe revolve around him.",
+   "position": "microcosm",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ¶1541",
+   "quote": "The soul to Sālih’s like; his camel is the flesh; The soul communes with God; the flesh pines in want’s mesh.",
+   "stance": "A saint's soul is distinct from his body and beyond injury, though God joins it to flesh so that trials may show who harms it.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book I, ¶1540",
+   "quote": "God’s vengeance, as pursuer, sought from that vile crew The price of her shed blood, a country’s whole space through.",
+   "stance": "God exacts retribution on Sālih's whole people for hamstringing the sacred camel that stands for the saint's body.",
+   "position": "divine",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book I, ¶1549",
+   "quote": "His conscience smote him sore: “Why weepest thou, man of sense? Are they of tears fit objects,--men of violence?",
+   "stance": "Sālih questions whether his compassion for the destroyed wrongdoers has any fit object, even as the pity goes on welling up without motive.",
+   "position": "judgment",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book I, ¶1550",
+   "quote": "That show of fierce collision’s made by matter’s form; In truth, the spirits ’tis that compacts make, or storm.",
+   "stance": "The blessed and damned are mixed yet divided by a barrier, and their visible clashes of matter really come from peace or war among spirits.",
+   "position": "strife",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book I, ¶1551",
+   "quote": "How many seeming pleasures, fair, as sugar sweet, Have poison lurking in them, death to all they meet!",
+   "stance": "Many sweet pleasures hide a poison that the discerning detect at once and others pay for later, even after death.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book I, ¶1554",
+   "quote": "If saint a poison swallow, wholesome it will prove; But if disciple taste it, death will him remove.",
+   "stance": "The same thing can be healing or deadly according to its stage and the spiritual state of the one who receives it.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Book I, ¶1554",
+   "quote": "He saw a thousand dangers in the sway conferred; Saw that earth’s empire is a snare to be abhorred;",
+   "stance": "Solomon asked that none after him receive such rule, not from envy but because worldly dominion endangers life, faith and self without his wisdom.",
+   "position": "corrupts",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ¶1556",
+   "quote": "The wife the flesh is; man’s the soul; he’s wisdom, too; They’re emblems also of all good and evil, true.",
+   "stance": "The quarrel of husband and wife is a parable of the constant war between the soul, which seeks love of God, and the demanding flesh.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book I, ¶1557",
+   "quote": "The gifts and little presents interchanged by friends, Are not their love’s pure essence. Signs they are, not ends.",
+   "stance": "Fasting and worship are outward witnesses to love of God, not its essence, and like any witness they may be false.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book I, ¶1559",
+   "quote": "No sign of love does it require to seek for, there; For love is love’s own sign, giv’n from the highest sphere.",
+   "stance": "Love of God kindled in the heart is self-evident and needs no outward effect to prove it.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book I, ¶1565",
+   "quote": "On earth, in heaven, above the heavens, I am not held. This know, then, thou also, My friend",
+   "stance": "Citing the Prophet, the poet holds that God, whom earth and heavens cannot contain, is contained in the believer's heart and found among his servants.",
+   "position": "within",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Book I, ¶1566",
+   "quote": "O Adam! Now it’s clear! My love was mere instinct; In that the earth material gave for thee, succinct!",
+   "stance": "The angels, made of light, confess that Adam's knowledge and spirit surpass them and that their honour came through him.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, ¶1573",
+   "quote": "Thus, likewise, are our intellects, our thoughts, our sense; A drop compared with God’s boundless omniscience!",
+   "stance": "Human intellect is like the desert Arab's pot of water beside the Tigris, a drop compared with God's knowledge.",
+   "position": "limits",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book I, ¶1575",
+   "quote": "Or, having heard thereof as tales from men of old, Knows them as names alone, in storybooks oft told;",
+   "stance": "One who has not tasted spiritual rapture knows only its names, as a desert dweller cannot know sweet rivers.",
+   "position": "lived",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, ¶1580",
+   "quote": "Whoe’er adopts God’s poverty, without false show, Secures the prize of God’s rich pleasure here below!",
+   "stance": "True poverty toward God wins God's favour, while the beggar who shams it in order to get money deserves nothing.",
+   "position": "poverty",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book I, ¶1581",
+   "quote": "He loves his God, if but his God will grant him wealth; But nothing cares for God’s mere grace",
+   "stance": "Whoever loves God for gain, or loves his own fancy of God, is no true lover of God.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book I, ¶1586",
+   "quote": "Without an object none will toil on earth, you see, Save true and godly lovers. They’re from motives free!",
+   "stance": "The Arab says that every striving is driven by some want, such as bread, except that of God's true lovers, who act without motive.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book I, Tale of the Arab and the Caliph, 1587",
+   "quote": "Th’ Infinite’s lovers finite’s worshippers are not. Who seek the finite lose th’ Infinite, as we wot.",
+   "stance": "The narrator holds that love fixed on finite things forfeits the Infinite, since the finite beloved soon returns to its source.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book I, Tale of the Arab and the Caliph, 1591",
+   "quote": "A king’s a reservoir; his servants are his mains, Through whom his bounty flows, to swell his subjects’ veins.",
+   "stance": "The narrator teaches that a ruler's goodness or foulness flows through his servants to his subjects, who become as he is.",
+   "position": "by-virtue",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, Tale of the Arab and the Caliph, 1595",
+   "quote": "Our little learning is the Arab’s water-pot. In Caliph, of God’s wisdom we’ve an emblem got.",
+   "stance": "The narrator holds that all human learning, grammar, law and art, is a tiny pot of water beside the river of God's wisdom.",
+   "position": "limits",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book I, Tale of the Arab and the Caliph, 1594",
+   "quote": "So soon as thou’lt be dead to every human art To thee eternity its secrets will impart.",
+   "stance": "In the tale of the grammarian and the boatman, self-effacement rather than scholastic learning is what saves and opens eternal secrets.",
+   "position": "unknowing",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book I, Tale of the Arab and the Caliph, 1598",
+   "quote": "this world’s one mighty water-pot, With wisdom and with beauty teeming; as all wot. One drop, however, ’tis",
+   "stance": "The narrator says the world, full of wisdom and beauty, is only one drop overflowing from the ocean of God's grace, the once latent treasure.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book I, Tale of the Arab and the Caliph, 1601",
+   "quote": "Dost hunger? What art thou, then, but a dog? Fierce, ill-affected, raging; lusts thy vitals clog!",
+   "stance": "The narrator holds that both hunger and satiety debase a person, so the dog of appetite must not be fed if virtue is to advance.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book I, Tale of the Arab and the Caliph, 1604",
+   "quote": "If form-entrapped thou be, idolater thou art! Eschew mere form; attend to essence, as thy part.",
+   "stance": "The narrator urges that outward form be disregarded for essence, as an idol's gold is pure once its corrupting shape is destroyed.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book I, Tale of the Arab and the Caliph, 1604",
+   "quote": "A negro findest thou one with thee in faith and creed? Him deem a white;--thy brother is he",
+   "stance": "The narrator says shared faith and a pure heart make a brother regardless of skin, though he expresses this by calling such a Black man white.",
+   "position": "before-god",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book I, Tale of the Arab and the Caliph, 1607",
+   "quote": "Our Arab, know, ’s the mind; his wife, our lusts and greed. These two are tenebrous;",
+   "stance": "The narrator reads his own tale allegorically, its figures standing for mind and appetite within ourselves.",
+   "position": "allegory",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book I, Tale of the Arab and the Caliph, 1613",
+   "quote": "The flowers blow and fade; the fruit begins to swell. So, when our bodies die, our souls in glory dwell.",
+   "stance": "The narrator holds that the body must perish like a blossom so that the soul, the true fruit, may appear.",
+   "position": "soul",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book I, Section X, 1617",
+   "quote": "Write down the qualities by which a Teacher’s known. Select thy Teacher first; then, follow all he’s shown.",
+   "stance": "The narrator holds that the spiritual road is perilous without a chosen teacher, who must be obeyed without question, as Moses was told to follow his guide.",
+   "position": null,
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book I, Section X, 1620",
+   "quote": "Know’st not the way? Observe which path thy beast would take, And follow the reverse.",
+   "stance": "The narrator advises doing the opposite of what lust and fancy urge, with holy company as the best curb on them.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book I, Section X, 1621",
+   "quote": "Trust not too much, however, to thy courage, sole; Confide, much rather, on God’s arm to keep thee whole.",
+   "stance": "The Prophet, as the narrator reports him, tells the heroic ‘Ali to rely on God and a guide rather than on his own valour.",
+   "position": "faith",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book I, Section X, 1622",
+   "quote": "For every buffet, see thou do not umbrage take: How can a mirror polished be, unless it bear a shake?",
+   "stance": "The narrator holds that the disciple must bear the teacher's blows without resentment, since they polish the soul, as the tattoo tale then illustrates.",
+   "position": "learning",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book I, Section X, 1629",
+   "quote": "Annihilate thy darksome self,--thy being’s pall. Let thy existence in God’s essence be enrolled, As copper in alchemist’s bath",
+   "stance": "The narrator teaches that one must quit 'I' and 'We' and let one's existence be transmuted into God's.",
+   "position": "true-self",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, Section XI, 1636",
+   "quote": "The riches of the world are smiles of Providence; They make men proud, and lead them to their fate prepense.",
+   "stance": "The narrator warns that riches are a trap baited with pride, which poverty and suffering may help one escape.",
+   "position": "corrupting",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book I, Section XI, 1641",
+   "quote": "’Tis fire matures the crude. Let absence be the fire, Shall purge thee of thyself, burn out all selfish mire.",
+   "stance": "In the tale, the friend tells the self-asserting visitor that the pain of separation must ripen him and burn away his selfhood.",
+   "position": "learning",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book I, Section XI, 1643",
+   "quote": "He answered: “Thy own second self;--though all too poor.” The invitation followed: “Let myself walk in.",
+   "stance": "In the tale, the friend admits the lover only when he no longer claims a separate self, for love has no room for two.",
+   "position": "devotion",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book I, Section XI, 1647",
+   "quote": "Each prophet, every saint, has his especial rite; But, as all tend to God, they’re one, multipartite.",
+   "stance": "The narrator holds that differing prophetic rites are one in aim, like two bleachers who seem opposed but cooperate.",
+   "position": "tolerance",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book I, Section XI, 1648",
+   "quote": "Plurality and composition are the cause; Our senses these alone can comprehend, and pause. Beyond our senses lies the world of unity.",
+   "stance": "The narrator holds that plurality belongs to the narrow world of sense and form, while unity is reached only beyond the senses.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Book I, Section XI, 1653",
+   "quote": "So have we heard God’s judgments wrought in ages past On people of the eld;--set forth as mountains fast, That we may learn",
+   "stance": "The narrator holds that God's judgments on ancient peoples are recorded so that later generations may take warning and shed pride.",
+   "position": "exemplary",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book I, Section XI, 1654",
+   "quote": "I am not I. The breath I breathe is God’s own breath. Whoe’er gainsays this word, blasphemes",
+   "stance": "Noah, as the narrator voices him, declares that with his self sacrificed God is his breath, mind and sight, so to scorn him is to defy God.",
+   "position": "within",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Section preceding XII, para 1657",
+   "quote": "God hath no envy, wish, desire for creatures’ ruths; And blessed is he who takes to heart this truth",
+   "stance": "The poet holds that God is pure spirit who needs no praise and desires nothing from creatures, but bestows all goods on His servants.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Section preceding XII, para 1657",
+   "quote": "Whoever hath a breast cleansed from all thoughts of guile, His breast a mirror is, where heavenly truths will smile.",
+   "stance": "The poet teaches that a heart purified of guile becomes a mirror that receives heavenly truths.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "XII. Joseph and the Mirror, para 1662",
+   "quote": "A lion with a chain around his lordly neck, Is still the lord of them who forged the chain as check.",
+   "stance": "Joseph says bondage does not disgrace a noble nature, which stays superior to its captors and accepts God's decree.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "XII. Joseph and the Mirror, para 1663",
+   "quote": "Then, grains of wheat are cast into the lowly earth; But golden ears thence spring, a source of glee and mirth.",
+   "stance": "The poet argues through pearls, wheat and bread that being crushed and brought low raises a thing to higher worth, up to the soul tried by love.",
+   "position": "redemptive",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "XII. Joseph and the Mirror, para 1666",
+   "quote": "And when thou ’scapest from dark and narrow prison there, Then mayst thou soar from earth beyond the realms of air.",
+   "stance": "The poet teaches that by eating and sleeping less and seeking pardon, the soul leaves its narrow prison for God's spacious land.",
+   "position": "ascent",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "XII. Joseph and the Mirror, para 1669",
+   "quote": "In non-existence mirrored, being we may see; As wealthy men their wealth may show by beggars’ glee.",
+   "stance": "The poet holds that non-existence is the mirror in which being shows itself, as want reveals fullness.",
+   "position": "nothing",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "XII. Joseph and the Mirror, para 1671",
+   "quote": "By contrast does each opposite its fellow show, Sweet honey by sharp vinegar we best can know.",
+   "stance": "The poet holds that each thing is known through its opposite, so defect is the mirror in which perfection is seen.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "XII. Joseph and the Mirror, para 1672",
+   "quote": "The malady of Satan,--self-conceit:—“I’m best,” Exists in germ in every panting human breast.",
+   "stance": "The poet names self-conceit the worst disease of the mind, Satan's own, latent in everyone even beneath apparent mortification.",
+   "position": "pride",
+   "weight": 3,
+   "part": 17,
+   "found": false
+  },
+  {
+   "idea": "education",
+   "where": "XII. Joseph and the Mirror, para 1673",
+   "quote": "Our greatest teacher is endowed with fair device. He digs a conduit in the very soil of vice.",
+   "stance": "The poet holds that the soul cannot cure its own vice and needs a skilled spiritual teacher to apply the remedy.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1682",
+   "quote": "Each wall, each gate, may cry amain: “I shine! I shine! I have no need of other’s light.",
+   "stance": "The poet teaches that the self's lights, like the scribe's inspiration or the body's beauty, are borrowed from a higher source and wrongly claimed as its own.",
+   "position": null,
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1683",
+   "quote": "But stay till I depart: then straightway thou shalt see. Thy lovers then shall loathe thy charms, adored before.",
+   "stance": "The spirit tells the proud body that its beauty and powers are only reflections of the spirit and vanish when it departs.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1685",
+   "quote": "Philosophers who will deny God’s saving grace, Are strangers to the powers of saints’ inspired race.",
+   "stance": "The poet attacks philosophers as blinded by pride, deniers of what saints perceive, and warns that the doubting philosopher lurks in every believer.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1690",
+   "quote": "Their blood may lawfully be shed for needs of man; Because they lack th’ ennobling spark of reason’s scan.",
+   "stance": "The poet holds that brutes may be killed for human need because they lack reason, and that a human who renounces reason's Lord becomes a brute.",
+   "position": "difference",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1692",
+   "quote": "To inward idea’s power the outward sign must yield. That power, ’tis, makes revolve the heavens’ vast starry field.",
+   "stance": "The poet holds that all outward motion, of heavens, tides and bodies, comes from invisible spirit, whose ultimate source is God.",
+   "position": "first-cause",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1693",
+   "quote": "The strata of the heavens and earth, with all therein, Are merely straws afloat on waves where powers begin.",
+   "stance": "The poet holds that everything in heaven and earth moves or rests only as divine power decrees.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1695",
+   "quote": "The chastity that decks your spirit-nature now, Reflection is of purity that lights My brow.",
+   "stance": "God tells the angels that their purity is a quality held from Him and no ground for scorning sinful humans.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1697",
+   "quote": "At heart they’re sinners still, despite the show they make. Alas! Hypocrisy for righteousness they take!",
+   "stance": "Through the deaf man's sick visit the poet warns that outwardly pious acts done in self-satisfied ignorance can harm and are no true worship.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1700",
+   "quote": "The Lord replied: “’Tis not a question of descent. Pre-eminence is here the prize of righteous bent.",
+   "stance": "God answers Satan's boast of nobler origin that rank before Him rests on righteousness and the heart's qualities, not ancestry.",
+   "position": "before-god",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1701",
+   "quote": "But, when the sun shines,--when God’s temple’s clearly seen, No doubt remains which way to turn one’s face",
+   "stance": "The poet holds that personal judgment and analogy are for when the truth is hidden, and must give way where revelation is clear.",
+   "position": "discursive",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "XIII. The Prophet’s First Amanuensis, para 1702",
+   "quote": "The language of the bird you learn, as to its notes; But clean destroy its sense; as sure as fancy dotes.",
+   "stance": "The poet holds that one may learn the words of saints and scripture while wholly missing their meaning by literalism and guesswork.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "XIV. The Chinese and Roman Artists, para 1712",
+   "quote": "The wisdom of the heart sustains and elevates; But knowledge sensuously acquired as burden rates.",
+   "stance": "The poet sets the saints' heart-knowledge, direct from God, above worldly science gained through the senses, which is a burden that does not last.",
+   "position": "revelation",
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "XIV. The Chinese and Roman Artists, para 1713",
+   "quote": "Discharge thyself of every particle of self; So shalt thou see thyself pure, free from soil of pelf.",
+   "stance": "The poet teaches that by emptying and polishing the self one sees one's pure nature and finds the saints' wisdom within, without books.",
+   "position": "true-self",
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "XIV. The Chinese and Roman Artists, para 1713",
+   "quote": "Hast thou pronounced a name? Straightway the thing ensue. The moon seek in the sky;--not in lake-waters, blue.",
+   "stance": "The poet says names point to real things and one must pass through the word to the reality itself.",
+   "position": "signs",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "XIV. The Chinese and Roman Artists, para 1708",
+   "quote": "So are all people children, round the saints of God; None adults are, save they who’ve cast off passion’s clod.",
+   "stance": "The poet holds that people ruled by passion are children whose quarrels and ambitions are play, and only the passionless are grown.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": false
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chinese and Roman painters, [1719]",
+   "quote": "Those Romans are our mystics;--know, my worthy friend; No art, no learning; study, none;--but gain their end.",
+   "stance": "The narrator holds that mystics reach truth not by study but by polishing the heart clean of lust and self until it mirrors reality.",
+   "position": "direct",
+   "weight": 3,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chinese and Roman painters, [1721]",
+   "quote": "Here, reason stands aghast, O erring child of sense; The heart’s with God,--the heart is God,--boundless, immense!",
+   "stance": "The narrator identifies the purified heart with God, boundless beyond what reason can grasp.",
+   "position": "true-self",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chinese and Roman painters, [1722]",
+   "quote": "Death, that dread thing of which all mankind stand in fear, Is laughed and mocked at by the saints, when it draws near.",
+   "stance": "The narrator holds that saints are untroubled by death, since it can injure only the shell and never the pearl within.",
+   "position": null,
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "XV, Zeyd’s Inspiration, [1725]",
+   "quote": "The past eternity and future join in one; Though reason cannot compass how the marvel’s done.",
+   "stance": "Zeyd testifies that in love's view past and future eternity are one and ages equal an instant, beyond reason's grasp.",
+   "position": "timeless",
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "XV, Zeyd’s Inspiration, [1727]",
+   "quote": "The wretch is he conceived for wretchedness’ sad thirst. Each soul is marked for future bliss or woe, at first.",
+   "stance": "The narrator holds that each soul's blessedness or damnation is marked from the womb and visible to saints.",
+   "position": "predestination",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "XV, Zeyd’s Inspiration, [1727]",
+   "quote": "The body, as a mother, bears within a soul. Death’s but the throes that launch the spirit to its goal.",
+   "stance": "The narrator likens death to labour pains by which the body delivers the soul into another life.",
+   "position": "soul",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "XV, Zeyd’s Inspiration, [1729]",
+   "quote": "A mirror and a balance never facts conceal, Although some one be hurt by what they do reveal!",
+   "stance": "The Prophet, checking and then answering Zeyd, affirms that truth like a mirror or balance must not be hidden out of deference or to spare hurt.",
+   "position": "parrhesia",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "XV, Zeyd’s Inspiration, [1731]",
+   "quote": "Each of the senses five acts thus but as a spout, To bring unto the mind that which it cares about.",
+   "stance": "The Prophet teaches that the heart sovereignly directs senses, faculties and limbs, which only serve what it chooses to attend to.",
+   "position": "active",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "XV, Zeyd’s Inspiration, [1731]",
+   "quote": "But should a demon carry off thy seal, perchance, Thy reign is o’er; thy fortune loses all advance.",
+   "stance": "The heart is a Solomon who must stay upright and renounce selfishness or lose its rule over the body to demonic impulse.",
+   "position": "self-mastery",
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "XV, Luqmān, [1734]",
+   "quote": "What mates soever for thyself thou choose at last, Their habits and their qualities acquire thou fast.",
+   "stance": "The narrator warns that one quickly takes on the habits and qualities of chosen companions.",
+   "position": null,
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "XV, Zeyd’s Inspiration, [1735]",
+   "quote": "God wishes that His peace should light upon us all; That His salvation should embrace good, bad, great, small.",
+   "stance": "The narrator holds that God wills salvation for all and so keeps deeds veiled, lest sinners despair and cease to worship.",
+   "position": "love",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "XV, Zeyd’s Inspiration, [1736]",
+   "quote": "’Tis through uncertainty that hope and fear invade. But tear away that veil; where then are hope and fear?",
+   "stance": "The narrator holds that hope and fear live only on uncertainty and would vanish if the hidden were unveiled.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "XV, Zeyd’s Inspiration, [1738]",
+   "quote": "Conjecture’s potent when the subject’s hid from view. Let it be visible; no surmise can we brew.",
+   "stance": "The narrator holds that opinion and surmise serve only where knowledge fails and end when the thing is seen.",
+   "position": "vs-knowledge",
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "XV, Zeyd’s Inspiration, [1740]",
+   "quote": "More merit’s in a little secret service given, Than in much more performed when by an eye it’s driven.",
+   "stance": "The narrator holds that faithfulness and service done unseen are worth far more than what is done under observation.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "XV, Zeyd’s Inspiration, [1743]",
+   "quote": "Just like the grades that mark the various human minds, Do differences vast exist in angels’ kinds.",
+   "stance": "The narrator teaches that angels reflect God's light to weaker beings in graded ranks, each person's companion angel matching the person.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "XV, Zeyd’s Inspiration, [1744]",
+   "quote": "Like you, I had been darksome, as within, without. But revelation gave me sunlight, shade to rout.",
+   "stance": "The Prophet, as moon to God's sun, says revelation alone lifts him above other men, tempering divine light so they can bear it.",
+   "position": "prophet",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "XV, Zeyd’s Inspiration, [1749]",
+   "quote": "All else but love of God, the Truest and the Best, Though sweet to thought, is but a snare to break thy rest.",
+   "stance": "The narrator holds that every attachment other than love of God is a snare.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "XV, Zeyd’s Inspiration, [1753]",
+   "quote": "The lust of man’s desires cannot be driven forth; But may resisted be, reduced to what it’s worth.",
+   "stance": "The narrator holds that lust is a hell-born fire that cannot be expelled, only starved by piety and quenched by religion's light.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "XV, the conflagration under ‘Umer, [1756]",
+   "quote": "’Twas pride and ostentation led to your display; Not charity, not pity, sense of duty, say.",
+   "stance": "The Caliph ‘Umer tells the people that almsgiving from custom and ostentation, not love of God, is no true charity.",
+   "position": "hypocrisy",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "XVI, ‘Alī’s Forbearance, [1763]",
+   "quote": "To twist a term, and so deny gift’s incidence, Is to invent a cloak to change the word’s true sense.",
+   "stance": "The narrator rejects forced reinterpretation of God's words, urging readers to doubt their own reason rather than alter the plain sense.",
+   "position": "scripture",
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "XVI, ‘Alī’s Forbearance, [1768]",
+   "quote": "The planets seven o’er every unborn babe keep watch, Each for a stated period, ere its birth’s despatch.",
+   "stance": "The converted warrior holds that the sun gives the embryo life and the planets shape it through hidden channels linking heaven and earth.",
+   "position": null,
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "XVI, ‘Alī’s Forbearance, [1770]",
+   "quote": "God is the Archer. I’m His bow;--and arrow, too. He is the Smiter. I’m the weapon;--sword, bamboo.",
+   "stance": "‘Alī declares that he has banished thought of self and acts only as God's instrument, which is why personal anger could not move him to kill.",
+   "position": "surrender",
+   "weight": 3,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "XVI, ‘Alī’s Forbearance, [1770]",
+   "quote": "Their anger rules e’en kings. My anger is my slave. My wrath I’ve bridled;--bitted;--leave, it aye must crave.",
+   "stance": "‘Alī contrasts kings who are ruled by anger with his own mastery, in which wrath is his slave.",
+   "position": "inner",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "XVI, ‘Alī’s Forbearance, [1771]",
+   "quote": "For God’s sake do I love. Such is my fame with men. My hate’s in Truth’s sole cause.",
+   "stance": "‘Alī says his love, hate, giving and withholding are all solely for God's sake.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "XVI, [1773]",
+   "quote": "The slave to passion bondsman is, in sight of God. He’s lower than the captive ’neath taskmaster’s rod.",
+   "stance": "ʿAlī holds that enslavement to passion is worse than legal bondage, since an owner can free a slave but only God's grace can free the lust-bound.",
+   "position": "inner",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "XVI, [1773]",
+   "quote": "He’s fallen into a pit, unfathomed, bottomless. His own sin this. Compulsion ’tis not, fate, nor cess.",
+   "stance": "ʿAlī holds that the slave of passion fell by his own sin and cannot blame compulsion or fate.",
+   "position": "free",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "XVI, [1777]",
+   "quote": "The Lord can far remove our state of deep despair, Our sin can change to righteousness; foulness to fair.",
+   "stance": "ʿAlī tells his assailant that God's grace can turn even a grave sin into the occasion of conversion and righteousness, defeating Satan.",
+   "position": "grace",
+   "weight": 3,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "XVI, [1778]",
+   "quote": "On him who injured me I benefits bestow; My head I lay before the feet of friends, below",
+   "stance": "ʿAlī answers injury with favour and declares forgiven even the one who seeks to shed his blood.",
+   "position": "forgiveness",
+   "weight": 2,
+   "part": 19,
+   "found": false
+  },
+  {
+   "idea": "fate",
+   "where": "XVI, [1779]",
+   "quote": "I hold thee not responsible for deed so foul. Thou’rt but the instrument, ’tis God that strikes the blow!",
+   "stance": "ʿAlī holds that his destined killer is only God's instrument, so the decree cannot be averted and he bears the man no grudge.",
+   "position": "decree",
+   "weight": 3,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "XVI, [1782]",
+   "quote": "By contraries are contraries brought forth to view, From out of darkness was the light created new.",
+   "stance": "The poem holds that contraries produce and reveal one another: light from darkness, peace from the Prophet's wars, growth from pruning.",
+   "position": "complement",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "XVI, [1782]",
+   "quote": "The Prophet’s wars have brought about the peace that reigns; These tranquil latter days the fruits are of his pains.",
+   "stance": "The poem justifies the Prophet's wars as the pruning that brought peace to the faithful.",
+   "position": "just",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "XVI, [1786]",
+   "quote": "If thy brute nature will not practise abstinence, Administer the remedy. Bring it to sense.",
+   "stance": "The poet urges restraining appetite for food and, where abstinence has broken, turning to God who heals fractures.",
+   "position": "self-mastery",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "XVI, [1787]",
+   "quote": "Had He not set a punishment for each offence, Or had not said: “_Lex talionis_ is life’s fence,”",
+   "stance": "The poet holds that only God's command of retaliation gives anyone the right to put a killer to death.",
+   "position": "divine",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "XVI, [1788]",
+   "quote": "His self-esteem, his egotistic pride him drove, With smile sarcastical, the cursed imp to reprove.",
+   "stance": "Through God's rebuke of Adam, the poem teaches that proud scorn even of a demon offends God, who can ruin the righteous and convert the wicked.",
+   "position": "pride",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "XVI, [1790]",
+   "quote": "More bitter is there naught than severance from Thee. Without Thy shelter, naught but anguish can we see.",
+   "stance": "The poet prays that the soul's deepest need is union with God, without which life is death.",
+   "position": "for-god",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "XVI, [1791]",
+   "quote": "He who makes all things grow, can make them wither, too. For He can all repair, as He can ruin woo.",
+   "stance": "The poet holds that God alone creates, destroys and restores all things, while creatures have no power to create.",
+   "position": "creator",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "XVI, [1796]",
+   "quote": "Then slay me, O my trusty friends, without reproach. My death is life eternal. Let it, then, approach.",
+   "stance": "ʿAlī welcomes death as eternal life and reunion with the Beloved, though God forbids throwing life away.",
+   "position": "sacrifice",
+   "weight": 3,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "XVI, [1796]",
+   "quote": "’Tis only he returns, who comes back to his home. Our true return’s from severance to union’s dome.",
+   "stance": "ʿAlī holds that death is the soul's homecoming from separation to union with God.",
+   "position": "ascent",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "XVI, [1798]",
+   "quote": "He strove, ’tis evident, upon the judgment seat, To set a good example to all future great",
+   "stance": "The poet says ʿAlī, free of greed for empire, modelled a righteous spirit for later rulers to follow.",
+   "position": "by-virtue",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "XVI, [1799]",
+   "quote": "Suspicion such as this springs from a jaundiced mind. It judges by itself;--all, tinged as self must find.",
+   "stance": "The poet holds that imputing greed to the Prophet reveals the judge's own vice, which colours what he sees like green spectacles.",
+   "position": null,
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "XVI, [1804]",
+   "quote": "Half warmed with zeal for God, half stirred with anger’s fire, Unholy partnership was formed ’twixt truth and ire.",
+   "stance": "ʿAlī explains he spared his foe because personal anger had mixed with zeal for God, and a killing must be done purely for God.",
+   "position": "purification",
+   "weight": 3,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "XVI, [1806]",
+   "quote": "The sword of wisdom’s sharper than the finest steel; Its words more efficacious than an army’s wheel.",
+   "stance": "The poet concludes that ʿAlī's wise forbearance won converts and saved lives more effectively than armed force.",
+   "position": "practical",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "XVII, [1809]",
+   "quote": "Alas! By one poor morsel, tasted through a sin, The fount of thought’s congealed; heart’s blood diluted thin.",
+   "stance": "The poet laments that one sinful morsel clouds thought, unlike the spiritual bread of life that gives power.",
+   "position": null,
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "XVII, [1812]",
+   "quote": "Words are most foully mixed with troubling thoughts of earth. The water’s muddy. Close the spring whence it comes forth.",
+   "stance": "The poet holds that words turned material become hard and muddied, so he falls silent until God purifies the source.",
+   "position": "limits",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  }
+ ]
+}

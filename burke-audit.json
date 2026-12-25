@@ -1,0 +1,299 @@
+{
+ "entries": [
+  {
+   "idea": "aristocracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    60,
+    82,
+    161
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    38,
+    85,
+    101,
+    102
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    108,
+    147,
+    291
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    54,
+    55,
+    64,
+    215
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    37,
+    39,
+    51,
+    59,
+    230
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    64,
+    66,
+    69
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    10,
+    11,
+    36,
+    37,
+    282
+   ]
+  },
+  {
+   "idea": "prudence",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    67,
+    181,
+    197
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    103,
+    104,
+    107,
+    120
+   ]
+  },
+  {
+   "idea": "revolution",
+   "verdict": "partly",
+   "problem": "Confiscation and paper money are listed as foreseen outcomes, but Burke attacks them as measures already taken; what he predicts is the rule of a popular general.",
+   "stance": "Reform should preserve the state; revolution is a last resort.",
+   "note": "The Revolution of 1688 preserved ancient laws and gave no right to cashier kings. France destroyed what it could have reformed. Burke condemns the confiscation and paper money already imposed, and predicts that a popular general will become master of the republic.",
+   "evidence": [
+    30,
+    32,
+    35,
+    128,
+    143,
+    151,
+    252
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    110,
+    114,
+    115
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "constitution",
+   "weight": 3,
+   "stance": "A good constitution is inherited, mixed and balanced.",
+   "note": "Britain keeps church, monarchy, aristocracy and democracy, each in its existing measure. Opposed interests check one another and force compromise. Old establishments grew from necessity and experience, and theories were drawn from them later. The National Assembly has no external control.",
+   "positions": [
+    "mixed",
+    "separation"
+   ],
+   "where": "passages on the old French orders, the English establishments and the National Assembly; conclusion",
+   "evidence": [
+    37,
+    41,
+    105,
+    146,
+    202,
+    232,
+    286
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 3,
+   "stance": "Property must be secure, and it is by nature unequal.",
+   "note": "Great estates form a rampart around lesser holdings. The seizure of Church lands therefore endangers every owner. The assignats, paper money secured on those lands, infect landed property with speculation. Burke holds that no state ever enriched itself by confiscating from its citizens.",
+   "positions": [
+    "property",
+    "capital"
+   ],
+   "where": "passages on representation of property, Church confiscation and the assignats",
+   "evidence": [
+    58,
+    132,
+    140,
+    143,
+    176,
+    222,
+    273
+   ]
+  },
+  {
+   "idea": "change",
+   "weight": 3,
+   "stance": "A state must be able to change to survive.",
+   "note": "Conservation requires correction, so only the damaged part should be renewed through the parts still sound. Rage pulls down in half an hour what foresight builds in a century. Burke would alter only to preserve, repairing in the style of the old building.",
+   "positions": [
+    "development"
+   ],
+   "where": "discussion of the Restoration and 1688; passages on reform; conclusion",
+   "evidence": [
+    24,
+    181,
+    196,
+    197,
+    287
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 3,
+   "stance": "All have equal rights, but not to equal things.",
+   "note": "Men have real rights to justice and the fruits of their industry. The citizen's claim to property comes before that of the state's creditor. Burke therefore condemns robbing the clergy to pay the public debt. Justice is itself the standing policy of civil society.",
+   "positions": [
+    "due"
+   ],
+   "where": "passages on the real rights of men and on Church confiscation",
+   "evidence": [
+    64,
+    131,
+    139,
+    179,
+    272
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 3,
+   "stance": "Human will is subject to an eternal, immutable law.",
+   "note": "Each state's contract is a clause in the primeval contract of eternal society. Jurisprudence is the collected reason of ages, and prescription belongs to natural law. Burke wants judges independent of the supreme power, as in the old parlements, not sworn to the Assembly's changing orders.",
+   "positions": [
+    "natural",
+    "rule-of-law"
+   ],
+   "where": "passages on the social contract, prescription and the French judiciary",
+   "evidence": [
+    109,
+    111,
+    115,
+    175,
+    239,
+    243
+   ]
+  },
+  {
+   "idea": "power",
+   "weight": 2,
+   "stance": "Power is a trust and must be restrained.",
+   "note": "Liberty, when men act in bodies, is power, so its use must be watched. Even sovereign will is morally bound by permanent reason. The National Assembly has no fundamental law or usage to restrain it. Sudden supremacy intoxicates the obscure lawyers who fill it.",
+   "positions": [
+    "legitimate",
+    "checked",
+    "corrupts"
+   ],
+   "where": "opening on French liberty; discussion of 1688; passages on the National Assembly",
+   "evidence": [
+    11,
+    22,
+    48,
+    50,
+    70,
+    107
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "weight": 2,
+   "stance": "Destroying old restraints opens the way to despotism.",
+   "note": "The Assembly seizes the property of whole classes unheard and untried, under the name of the rights of men. Once fealty is destroyed, kings rule by preventive murder and confiscation. With the orders abolished, a restored monarchy could be the most arbitrary power yet seen.",
+   "positions": [
+    "techniques"
+   ],
+   "where": "passages on the end of chivalry, Church confiscation and the abolition of orders",
+   "evidence": [
+    89,
+    128,
+    141,
+    180,
+    217
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 2,
+   "stance": "Natural feelings instruct reason and support public order.",
+   "note": "Pity and terror at the fall of the French royal family teach moral lessons. Burke says a theatre audience would reject the excuses made for such crimes. Theorists of rights harden the heart. Laws need public affections, and a country must be lovely to be loved.",
+   "positions": [
+    "moral-sentiment"
+   ],
+   "where": "passages on 6 October 1789, the theatre and Dr. Price's sermon",
+   "evidence": [
+    74,
+    80,
+    87,
+    88,
+    95,
+    96
+   ]
+  }
+ ]
+}

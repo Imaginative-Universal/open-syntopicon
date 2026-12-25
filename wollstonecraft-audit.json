@@ -1,0 +1,336 @@
+{
+ "entries": [
+  {
+   "idea": "aristocracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    24,
+    26,
+    27,
+    36,
+    86,
+    87,
+    88,
+    212
+   ]
+  },
+  {
+   "idea": "beauty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    41,
+    66,
+    82
+   ]
+  },
+  {
+   "idea": "citizen",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    216,
+    217,
+    219,
+    241
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    68,
+    166,
+    167,
+    225
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    232,
+    239,
+    247,
+    248,
+    257
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    90,
+    91,
+    102,
+    120,
+    271
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    12,
+    57,
+    207,
+    289
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    221,
+    224,
+    228,
+    231,
+    263
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "partly",
+   "problem": "The flat contrast of education with nature omits her repeated concession that men are in general naturally stronger in body, an inferiority she says men have increased.",
+   "stance": "Education, far more than nature, makes women weak.",
+   "note": "Wollstonecraft grants men greater natural bodily strength. She argues that false education, confinement and flattery increase women's weakness and create their supposed sexual character. Against Rousseau she explains girls' love of dress by habit. Soldiers, similarly taught, show similar faults.",
+   "evidence": [
+    8,
+    9,
+    30,
+    36,
+    51,
+    57,
+    60,
+    62,
+    64,
+    174
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    44,
+    74,
+    108,
+    109,
+    153,
+    178
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    15,
+    21,
+    22
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    29,
+    33,
+    39,
+    50,
+    52,
+    75
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "liberty",
+   "weight": 3,
+   "stance": "Virtue cannot grow without independence.",
+   "note": "The dedication calls independence the basis of every virtue. Chapter 2 calls liberty the mother of virtue. Independence means earning one's own subsistence. Answering Rousseau, Wollstonecraft wants women to have power over themselves, not over men.",
+   "positions": [
+    "emancipation",
+    "autonomy"
+   ],
+   "where": "Dedication; ch. 2; ch. 4; ch. 5; ch. 9; ch. 12",
+   "evidence": [
+    1,
+    53,
+    92,
+    127,
+    208,
+    260
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 3,
+   "stance": "Duties bind only through reason and bring rights with them.",
+   "note": "A woman's first duty is to herself as a rational creature. Her next is as a citizen, which includes motherhood. Parents who neglect their duties forfeit their rights. If women have no rights, they can owe no duties.",
+   "positions": [
+    "station",
+    "conscience",
+    "filial"
+   ],
+   "where": "Dedication; ch. 2; ch. 9; ch. 11; ch. 13",
+   "evidence": [
+    3,
+    38,
+    214,
+    224,
+    229,
+    289
+   ]
+  },
+  {
+   "idea": "power",
+   "weight": 2,
+   "stance": "Unreasoned power corrupts both its holders and its subjects.",
+   "note": "Absolute power degrades whoever holds it. Kings, husbands and parents demand blind obedience and fear the scrutiny of reason. Women denied rights gain an illicit sway through beauty and weakness. Wollstonecraft compares it to the power of despots.",
+   "positions": [
+    "corrupts"
+   ],
+   "where": "ch. 1; ch. 2; ch. 3; ch. 10; ch. 12; ch. 13",
+   "evidence": [
+    25,
+    34,
+    37,
+    58,
+    67,
+    221,
+    245,
+    287
+   ]
+  },
+  {
+   "idea": "slavery",
+   "weight": 2,
+   "stance": "Women's civil subjection is slavery and degrades both sexes.",
+   "note": "Wollstonecraft calls women slaves in a political and civil sense. Fordyce's submissive wife is a domestic drudge. Girls' blind obedience to parents prepares them for the slavery of marriage. Dependence breeds cunning and debases master and dependent alike.",
+   "positions": [],
+   "where": "Dedication; ch. 5; ch. 11; ch. 12",
+   "evidence": [
+    5,
+    121,
+    142,
+    228,
+    240,
+    245
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "True religion is reasoned love of a just God.",
+   "note": "Worship should rest on God's wisdom and goodness, not on blind submission to power. Wollstonecraft condemns compulsory school and college worship as empty ceremony. She calls eternal damnation blasphemous. Religion improves morals only when it is founded on reason.",
+   "positions": [
+    "reason",
+    "inner"
+   ],
+   "where": "ch. 3; ch. 5; ch. 12; ch. 13",
+   "evidence": [
+    69,
+    70,
+    170,
+    234,
+    236,
+    269,
+    270
+   ]
+  },
+  {
+   "idea": "immortality",
+   "weight": 2,
+   "stance": "An immortal soul must improve its understanding, in either sex.",
+   "note": "Wollstonecraft grounds immortality on the perfectibility of human reason. This life is an education for another. If woman has an immortal soul, she too must improve her understanding. Were we mortal, cautious prudence and present pleasure would be the wiser course.",
+   "positions": [
+    "soul"
+   ],
+   "where": "ch. 2; ch. 4; ch. 5",
+   "evidence": [
+    47,
+    78,
+    94,
+    110,
+    161,
+    162
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "Modesty and chastity bind men as much as women.",
+   "note": "Chapter 7 describes modesty as purity of mind in cultivated people, not ignorance or coyness. Appetite is natural to both sexes and must be governed by reason. Chapter 8 names want of chastity in men as the grand cause of female weakness and depravity.",
+   "positions": [
+    "self-mastery",
+    "excess"
+   ],
+   "where": "ch. 5; ch. 7; ch. 8; ch. 13",
+   "evidence": [
+    120,
+    181,
+    183,
+    186,
+    189,
+    201,
+    286
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Guarding reputation is not the same as being virtuous.",
+   "note": "Women are taught to protect their reputation for chastity rather than chastity itself. A fallen woman cannot regain respect, while men keep theirs. Wollstonecraft rejects the honour in Richardson's Clarissa that can be lost without consent. God's view is the true standard.",
+   "positions": [
+    "vanity",
+    "true"
+   ],
+   "where": "ch. 4; ch. 8",
+   "evidence": [
+    106,
+    193,
+    194,
+    195,
+    196,
+    197
+   ]
+  }
+ ]
+}

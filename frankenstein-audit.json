@@ -1,0 +1,298 @@
+{
+ "entries": [
+  {
+   "idea": "alienation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    85,
+    92,
+    108,
+    109,
+    127,
+    136,
+    149,
+    173,
+    218
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    81,
+    87,
+    130,
+    139,
+    159,
+    163,
+    207
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "partly",
+   "problem": "The last sentence says history and society teach him only his exclusion, but his reading also shows him human greatness and vice and stirs a love of virtue.",
+   "stance": "A mind forms itself from sensation, watching and books.",
+   "note": "The creature's mind moves from confused sensations to distinct ideas. He learns fire by trial and speech by watching the cottagers. Plutarch, Milton and Werter stir love of virtue, ecstasy and dejection. What he learns also shows him he is an outcast.",
+   "evidence": [
+    88,
+    90,
+    91,
+    98,
+    103,
+    106,
+    115,
+    117,
+    120
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    83,
+    118,
+    119,
+    129,
+    218
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    8,
+    13,
+    37,
+    107,
+    197
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    82,
+    97,
+    132,
+    137,
+    141
+   ]
+  },
+  {
+   "idea": "recognition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    92,
+    121,
+    123,
+    125,
+    217
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    40,
+    41,
+    43,
+    53,
+    60,
+    156,
+    198
+   ]
+  },
+  {
+   "idea": "technology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    36,
+    47,
+    48,
+    59,
+    84,
+    119,
+    145,
+    158,
+    159
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "family",
+   "weight": 3,
+   "stance": "Parental care and household affection shape a being's happiness.",
+   "note": "Victor says his parents held his happiness or misery in their hands. The creature watches the De Laceys' mutual love and respect. He then recalls that no father watched his infancy and no mother blessed him, and cannot say what he is.",
+   "positions": [
+    "love",
+    "household"
+   ],
+   "where": "ch. 1; ch. 4; ch. 12-13; ch. 18; ch. 22",
+   "evidence": [
+    18,
+    43,
+    94,
+    109,
+    144,
+    161,
+    178
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 3,
+   "stance": "Without a sympathetic companion, a person remains incomplete and suffers.",
+   "note": "Walton longs for a friend whose eyes would reply to his. Victor answers that we are half made up without a better friend, and credits Clerval with reviving him. The creature asks for a mate who shares his defects and will not refuse him.",
+   "positions": [
+    "friendship"
+   ],
+   "where": "Letters 2 and 4; ch. 6; ch. 16; Walton's continuation, August 26th",
+   "evidence": [
+    4,
+    11,
+    53,
+    136,
+    201
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 3,
+   "stance": "Grand scenery consoles the troubled mind but cannot cure it.",
+   "note": "The lake, the storm and the Alps lift Victor after William's death, though his grief remains. Spring revives gentleness in the creature. After the cottagers reject him, the stars seem to mock him. Later he uses the northern ice to torment Victor.",
+   "positions": [
+    "sublime",
+    "indifferent"
+   ],
+   "where": "ch. 5; ch. 7; ch. 9-10; ch. 12; ch. 16; ch. 24",
+   "evidence": [
+    50,
+    55,
+    57,
+    77,
+    78,
+    101,
+    126,
+    131,
+    193
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Courts and society condemn the innocent and excuse their own wrongs.",
+   "note": "Justine is condemned for a murder she did not commit. Safie's father is sentenced for his religion and wealth. The creature demands justice from his maker, and at the end asks why he alone is criminal when all humankind sinned against him.",
+   "positions": [
+    "denied",
+    "due"
+   ],
+   "where": "ch. 8; ch. 14; ch. 16-17; Walton's journal, September 12th",
+   "evidence": [
+    62,
+    67,
+    73,
+    110,
+    129,
+    142,
+    216
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Remorse punishes the guilty more than any sentence.",
+   "note": "At Justine's trial Victor says her tortures did not equal his, since innocence sustained her. No court accuses him, yet guilt becomes a hell he carries. Over Victor's body the creature says his own remorse will sting until death.",
+   "positions": [
+    "inner"
+   ],
+   "where": "ch. 8-9; ch. 22; Walton's journal, September 12th",
+   "evidence": [
+    65,
+    72,
+    74,
+    179,
+    220
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "Victor believes an unalterable destiny decreed his ruin.",
+   "note": "Victor tells Walton that nothing can alter his destiny. Looking back on his youth, he says immutable laws decreed his destruction. In prison he feels kept alive to fulfil a horrible fate. He later calls his pursuit a task enjoined by heaven.",
+   "positions": [
+    "decree"
+   ],
+   "where": "Letter 4; ch. 2; ch. 7; ch. 21; ch. 24",
+   "evidence": [
+    14,
+    28,
+    56,
+    169,
+    191
+   ]
+  },
+  {
+   "idea": "life-death",
+   "weight": 2,
+   "stance": "Life's cause is sought in death, and death becomes rest.",
+   "note": "Victor studies anatomy and decay to find the principle of life, then animates lifeless matter. After his losses he marvels that life clings where it is most hated. The creature, torn by remorse, asks where he can find rest but in death.",
+   "positions": [
+    "mechanism"
+   ],
+   "where": "ch. 4; ch. 20-21; ch. 23; Walton's journal, September 12th",
+   "evidence": [
+    35,
+    36,
+    164,
+    168,
+    183,
+    222
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Speech conveys feeling and offers the outcast hope of fellowship.",
+   "note": "The creature's first sounds are inarticulate and frighten him. He finds that the cottagers share experience and feelings through articulate sounds, and he studies to master their language. He hopes that speech will make them overlook his deformity.",
+   "positions": [
+    "signs",
+    "power",
+    "origin"
+   ],
+   "where": "ch. 11-12",
+   "evidence": [
+    89,
+    98,
+    99
+   ]
+  }
+ ]
+}

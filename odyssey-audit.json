@@ -1,0 +1,322 @@
+{
+ "entries": [
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    69,
+    128,
+    173,
+    216,
+    241,
+    262,
+    263
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    28,
+    77,
+    81,
+    113,
+    116,
+    117,
+    177,
+    188,
+    239
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    67,
+    68,
+    79,
+    109,
+    305,
+    307
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "partly",
+   "problem": "It makes survival and homecoming the source of fame, but the poem repeatedly ties renown to death in battle, a burial mound and avenging a father.",
+   "stance": "Fame outlasts death, but vanishing unknown brings none.",
+   "note": "Telemachus says a death at Troy would have left him his father's renown. Odysseus, facing drowning, wishes he had died there. Orestes wins fame by avenging Agamemnon. Achilles' name survives his death in battle, and Penelope's constancy earns undying song.",
+   "evidence": [
+    9,
+    10,
+    32,
+    71,
+    123,
+    187,
+    311,
+    314
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    67,
+    90,
+    134,
+    143,
+    148,
+    151,
+    310
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    180,
+    276,
+    287,
+    288,
+    296,
+    319,
+    324,
+    329
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    92,
+    101,
+    103,
+    147,
+    157,
+    166,
+    233,
+    292
+   ]
+  },
+  {
+   "idea": "prudence",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    119,
+    120,
+    121,
+    172,
+    216,
+    250,
+    312
+   ]
+  },
+  {
+   "idea": "recognition",
+   "verdict": "partly",
+   "problem": "Not every scene turns on a token, since Argos knows his master without one and Telemachus accepts his father's word after fearing a divine trick.",
+   "stance": "Identity is best proved by signs and memories intimates share.",
+   "note": "Argos knows his disguised master without any token. Telemachus first fears a god's deception, then accepts his father's word. The scar convinces Euryclea and the herdsmen. Laertes is shown the scar and the orchard trees. Penelope yields only to the secret of the bed.",
+   "evidence": [
+    214,
+    227,
+    257,
+    278,
+    301,
+    305,
+    318
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "god",
+   "weight": 3,
+   "stance": "Gods steer human lives, yet mortals cause much of their ruin.",
+   "note": "Jove says men blame the gods for their own folly, citing Aegisthus. Neptune torments Odysseus and Minerva protects him, often in disguise. She also goads the suitors to insolence. Euryclea and Philoetius complain that Jove shows good men no mercy.",
+   "positions": [
+    "many-gods",
+    "theodicy",
+    "hidden"
+   ],
+   "where": "Books 1, 5, 13, 16-20, 24",
+   "evidence": [
+    2,
+    5,
+    64,
+    136,
+    174,
+    213,
+    232,
+    245,
+    255,
+    269,
+    319
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 3,
+   "stance": "Those who cannot restrain themselves do not get home.",
+   "note": "Teiresias makes the homecoming depend on leaving the Sun's cattle alone. The starving crew eat them and die. Elpenor blames his death partly on drunkenness. Odysseus holds the men silent in the wooden horse and hides his tears before Penelope.",
+   "positions": [
+    "self-mastery",
+    "excess"
+   ],
+   "where": "Books 4, 11, 12, 17, 19, 20",
+   "evidence": [
+    48,
+    137,
+    139,
+    162,
+    164,
+    241,
+    251,
+    263
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "Longing for home competes with hunger, greed and forgetful pleasure.",
+   "note": "Odysseus weeps by the sea though he shares Calypso's bed. The lotus makes his men stop wanting home. Greed makes them open the sack of Aeolus within sight of Ithaca. He says repeatedly that the hungry belly overrides grief and shame.",
+   "positions": [],
+   "where": "Books 1, 5, 7, 9, 10, 12, 15, 17",
+   "evidence": [
+    4,
+    66,
+    88,
+    112,
+    127,
+    162,
+    200,
+    226
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "Heaven sets some ends, while others depend on human conduct.",
+   "note": "Jove decrees that Odysseus will return. Minerva says even gods cannot save a man at his appointed hour, and she dooms Amphinomus despite his unease. Yet Circe makes the crew's destruction depend on whether they harm the Sun's herds.",
+   "positions": [
+    "decree"
+   ],
+   "where": "Books 3, 4, 5, 12, 18",
+   "evidence": [
+    33,
+    52,
+    62,
+    73,
+    165,
+    237
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "weight": 2,
+   "stance": "True warnings are given, and the foolish ignore them.",
+   "note": "Halitherses reads the eagles as the suitors' doom, and Eurymachus scoffs. Theoclymenus sees blood on the walls, and the suitors laugh. Polyphemus and Alcinous recognize old prophecies coming true. Teiresias foretells Odysseus' trials and a gentle death in old age.",
+   "positions": [
+    "oracle",
+    "ignored",
+    "fulfilled"
+   ],
+   "where": "Books 2, 9, 11, 13, 17, 20, 23, 24",
+   "evidence": [
+    22,
+    23,
+    124,
+    140,
+    141,
+    169,
+    223,
+    275,
+    308,
+    323
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 2,
+   "stance": "Even victors remember war as loss, and feuds must end.",
+   "note": "Nestor and Menelaus recall Troy with grief for the dead. Odysseus weeps at the song of its fall like a widow dragged into slavery. He also sacks a town without apology. At the end Jove and Minerva stop the fighting in Ithaca.",
+   "positions": [
+    "tragedy"
+   ],
+   "where": "Books 3, 4, 8, 9, 14, 24",
+   "evidence": [
+    29,
+    43,
+    103,
+    110,
+    179,
+    325,
+    328
+   ]
+  },
+  {
+   "idea": "gender",
+   "weight": 2,
+   "stance": "Men claim command, yet women's judgment and loyalty decide much.",
+   "note": "Telemachus twice sends Penelope back to her loom, claiming speech and the bow for men. Arete settles men's disputes. Calypso protests that gods begrudge goddesses their mortal lovers. Agamemnon's ghost says Clytemnestra shames all women, but he praises Penelope.",
+   "positions": [
+    "hierarchy",
+    "transgressive"
+   ],
+   "where": "Books 1, 5, 7, 11, 21, 24",
+   "evidence": [
+    14,
+    65,
+    84,
+    149,
+    285,
+    314,
+    315
+   ]
+  },
+  {
+   "idea": "slavery",
+   "weight": 2,
+   "stance": "Misfortune can enslave anyone, and slaves are judged by loyalty.",
+   "note": "Eumaeus was a king's son, kidnapped and sold as a child. He says Jove takes half a man's goodness when he is enslaved. Odysseus promises loyal herdsmen wives and houses. The women who slept with the suitors are put to a degrading death.",
+   "positions": [
+    "conventional"
+   ],
+   "where": "Books 1, 14, 15, 17, 21, 22",
+   "evidence": [
+    17,
+    178,
+    201,
+    204,
+    228,
+    279,
+    297
+   ]
+  }
+ ]
+}

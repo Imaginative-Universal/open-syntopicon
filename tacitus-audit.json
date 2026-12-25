@@ -1,0 +1,329 @@
+{
+ "entries": [
+  {
+   "idea": "chance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    128,
+    205
+   ]
+  },
+  {
+   "idea": "constitution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    162,
+    163
+   ]
+  },
+  {
+   "idea": "courage",
+   "verdict": "unsettled",
+   "problem": "The notes stop at Book VI, so the deaths of Seneca, Thrasea and Epicharis cannot be checked, though the suicides of Nerva and Arruntius fit the claim.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    213,
+    219
+   ]
+  },
+  {
+   "idea": "empire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    53,
+    54,
+    74,
+    78,
+    118,
+    179
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    150,
+    161
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    62,
+    129,
+    130,
+    131,
+    132
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    3,
+    9,
+    151
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    5,
+    6,
+    10,
+    13,
+    15,
+    17,
+    147
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    218,
+    220,
+    221
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "unsettled",
+   "problem": "The notes stop at Book VI and do not cover the debate over the murdered prefect's slaves.",
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "religion",
+   "verdict": "unsettled",
+   "problem": "The notes stop at Book VI and do not cover the fire of Rome or Nero's punishment of the Christians.",
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    62,
+    116,
+    165,
+    166,
+    167,
+    168,
+    169
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "partly",
+   "problem": "The stance says suspicion tortures the tyrant, but the passage on the tyrant's soul blames his own cruelty and lust.",
+   "stance": "The tyrant rules by fear and is tortured by his crimes.",
+   "note": "Tiberius hides his mind, turns the treason law on words and lets informers thrive. Spies record his kin's words and silences. His own letter confesses torment. Tacitus, citing Socrates, says a tyrant's heart laid open would show wounds from cruelty and lust.",
+   "evidence": [
+    18,
+    19,
+    62,
+    63,
+    65,
+    187,
+    195,
+    196,
+    210,
+    221
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "war",
+   "weight": 2,
+   "stance": "War brings glory abroad and horror to those who fight.",
+   "note": "Germanicus's army finds the bleached bones of Varus's legions and buries them. Mutineers slaughter their own comrades in camp. The Marsians are massacred without regard to sex or age. Tiberius prefers policy to battle and leaves the Germans to their own feuds.",
+   "positions": [
+    "tragedy",
+    "empire",
+    "art"
+   ],
+   "where": "Ann. 1.48-51; 1.61-62; 2.21; 2.26; 4.49-50",
+   "evidence": [
+    46,
+    48,
+    56,
+    57,
+    79,
+    80,
+    83,
+    106,
+    180
+   ]
+  },
+  {
+   "idea": "revolution",
+   "weight": 2,
+   "stance": "Soldiers mutiny once they know the empire rests on them.",
+   "note": "At the change of rulers the legions in Pannonia and Germany revolt. Percennius inflames the crowd, and Vibulenus invents a murdered brother. The German legions boast that Rome's fate is in their hands. Later Florus and Sacrovir raise Gaul against tribute and debt.",
+   "positions": [
+    "stasis",
+    "right"
+   ],
+   "where": "Ann. 1.16-49; 3.40-46",
+   "evidence": [
+    23,
+    24,
+    27,
+    33,
+    34,
+    50,
+    139
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 2,
+   "stance": "Under the principate apparent virtue is often a mask.",
+   "note": "Tiberius feigns virtue while Germanicus and Drusus live, then follows his own nature. His mourning for Germanicus hides joy. Caligula covers savagery with modesty. Germanicus is the contrast, joining high rank with humanity. Real virtue makes enemies because it exposes vice.",
+   "positions": [
+    "hypocrisy"
+   ],
+   "where": "Ann. 2.72-73; 3.2-3; 4.33; 6.20; 6.51",
+   "evidence": [
+    71,
+    109,
+    110,
+    120,
+    164,
+    203,
+    220
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Under one ruler, survival and power depend on calculation.",
+   "note": "Tiberius speaks obscurely to test the great men and stores up grounds for vengeance. Drusus uses an eclipse to divide the mutineers. Lucius Piso avoids servility and moderates it in others. Tacitus says most people learn sound conduct from what befalls others.",
+   "positions": [
+    "cunning",
+    "statecraft",
+    "timing"
+   ],
+   "where": "Ann. 1.7; 1.28; 2.26; 4.33; 6.10",
+   "evidence": [
+    11,
+    30,
+    83,
+    94,
+    163,
+    197
+   ]
+  },
+  {
+   "idea": "gender",
+   "weight": 2,
+   "stance": "Women who take up power are both admired and feared.",
+   "note": "Agrippina does a general's work on the Rhine, and Tiberius resents it. Plancina is blamed for attending cavalry exercises. Caecina proposes keeping governors' wives in Italy as greedy for authority. Messalinus replies that wives are natural partners and husbands answer for their faults.",
+   "positions": [
+    "transgressive",
+    "hierarchy"
+   ],
+   "where": "Ann. 1.69; 2.55; 3.33-34; 6.25",
+   "evidence": [
+    7,
+    60,
+    101,
+    137,
+    138,
+    212
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Lasting honor lives in memory, not in titles or temples.",
+   "note": "Tiberius declines divine worship and wants his temples in people's hearts. His critics answer that scorning fame means scorning virtue. Arminius mocks Roman military decorations as wages of servitude. Maroboduus loses his renown by clinging to life in exile.",
+   "positions": [
+    "glory",
+    "vanity",
+    "spring"
+   ],
+   "where": "Ann. 2.9; 2.63; 4.37-38",
+   "evidence": [
+    73,
+    105,
+    171,
+    173,
+    174
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "Whether fate or chance rules human life stays undecided.",
+   "note": "Thrasyllus convinces Tiberius of his art by reading his own danger in the stars. Tacitus then sets out rival schools. Some say the gods ignore us. Others say we choose freely but consequences follow. Most people believe the future is fixed at birth.",
+   "positions": [
+    "decree",
+    "historical"
+   ],
+   "where": "Ann. 4.58; 6.21-22",
+   "evidence": [
+    186,
+    204,
+    205,
+    206,
+    207
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "In the ruling house, kinship is an instrument of power.",
+   "note": "Augustus secures the succession through marriages and adoptions. Tiberius refuses Sejanus's marriage to Livia because it would split the Caesars into parties. Agrippina's son Nero is spied on even by his wife. Drusus, starved in prison, curses Tiberius for murdering his kin.",
+   "positions": [
+    "marriage",
+    "inheritance"
+   ],
+   "where": "Ann. 1.3; 4.39-40; 4.60; 6.23-24",
+   "evidence": [
+    5,
+    176,
+    187,
+    210,
+    211
+   ]
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "entries": [
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    228,
+    233,
+    235,
+    237,
+    238
+   ]
+  },
+  {
+   "idea": "change",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    194,
+    195,
+    198,
+    203
+   ]
+  },
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    163,
+    164,
+    165,
+    166,
+    171
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    46,
+    57,
+    59,
+    98,
+    179,
+    200
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    7,
+    8,
+    9,
+    27,
+    41
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    66,
+    67,
+    74,
+    75
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "partly",
+   "problem": "The account of friendship is sound, but it stands for the whole idea and leaves out the essay Love, where private passion ascends to an impersonal love of virtue and wisdom.",
+   "stance": "Personal love and friendship lead toward a love beyond persons.",
+   "note": "Love follows passion from one beautiful person to all souls and to God. Marriage becomes a lifelong mutual purification. Friendship rests on truth and tenderness. Friends must remain distinct before a deeper identity can unite them.",
+   "evidence": [
+    120,
+    126,
+    128,
+    129,
+    135,
+    137,
+    138,
+    139
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    44,
+    175,
+    183,
+    213,
+    223
+   ]
+  },
+  {
+   "idea": "prudence",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    143,
+    144,
+    146
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    46,
+    186,
+    187,
+    192
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    35,
+    38,
+    61
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    174,
+    176,
+    178,
+    179,
+    186
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "poetry",
+   "weight": 3,
+   "stance": "Poets free us by giving new thoughts living form.",
+   "note": "The Poet holds that a living thought makes a poem, not skill in metre. Poets are called liberating gods because their symbols release minds from routine. History adds that universal nature writes through the bard's hand.",
+   "positions": [
+    "prophetic",
+    "inspired"
+   ],
+   "where": "The Poet; History; Circles",
+   "evidence": [
+    23,
+    202,
+    242,
+    243,
+    256,
+    257
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 3,
+   "stance": "Nature is one lawful order that embodies mind.",
+   "note": "History finds a few laws repeated in endless variation. Compensation shows every excess bringing a defect. The essay Nature calls the world mind precipitated, and finds in the landscape a sanctity that judges religions, heroes and artificial life.",
+   "positions": [
+    "order",
+    "norm"
+   ],
+   "where": "Nature; History; Compensation; Spiritual Laws",
+   "evidence": [
+    13,
+    69,
+    95,
+    335,
+    343,
+    352,
+    353
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 3,
+   "stance": "All things are one, yet nature insists on particulars.",
+   "note": "Self-Reliance resolves all things into one, and Compensation finds the universe in every particle. Nominalist and Realist answers that nature resents generalizing. She makes her whole by balancing many partial persons, none of them complete.",
+   "positions": [
+    "monism",
+    "participation",
+    "plural"
+   ],
+   "where": "Self-Reliance; Compensation; The Over-Soul; Nominalist and Realist",
+   "evidence": [
+    11,
+    51,
+    72,
+    176,
+    222,
+    370,
+    379
+   ]
+  },
+  {
+   "idea": "experience",
+   "weight": 3,
+   "stance": "Life is a train of moods that color everything seen.",
+   "note": "Experience compares moods to colored beads through which we see the world. Even grief for his son gave Emerson no contact with reality. We cannot correct our lenses, so he counsels filling the present hour and holding to self-trust.",
+   "positions": [
+    "stream",
+    "lived"
+   ],
+   "where": "Experience; History",
+   "evidence": [
+    9,
+    262,
+    263,
+    264,
+    272,
+    284,
+    288
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "Virtue is spontaneous character, not penance or a list of deeds.",
+   "note": "Self-Reliance rejects good works done as apology for living. Spiritual Laws prefers goodness that is impulsive and unaware of itself. Character describes a reserved force acting by mere presence. Circles adds that no virtue is final.",
+   "positions": [
+    "potency",
+    "revalued",
+    "unity"
+   ],
+   "where": "Self-Reliance; Spiritual Laws; Circles; Character",
+   "evidence": [
+    34,
+    93,
+    182,
+    203,
+    291,
+    297,
+    302
+   ]
+  },
+  {
+   "idea": "government",
+   "weight": 2,
+   "stance": "The less government we have, the better.",
+   "note": "Politics treats statutes as memoranda of the people's living character. Directing others by force is usurpation. The State exists to educate the wise man and expires when he appears. Force will last only while men remain selfish.",
+   "positions": [
+    "limited",
+    "by-virtue",
+    "necessity"
+   ],
+   "where": "Politics; New England Reformers; Character",
+   "evidence": [
+    292,
+    356,
+    357,
+    365,
+    366,
+    368,
+    390
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 2,
+   "stance": "Education should draw out native genius, not impose words.",
+   "note": "Spiritual Laws says formal schooling often thwarts the mind's natural selection of what belongs to it. New England Reformers complains of years spent on words and compulsory Latin and Greek. It asks for practical learning and faith in the pupil.",
+   "positions": [
+    "nature",
+    "experience",
+    "self-cultivation"
+   ],
+   "where": "Self-Reliance; Spiritual Laws; Intellect; New England Reformers",
+   "evidence": [
+    61,
+    92,
+    109,
+    225,
+    393,
+    394,
+    402
+   ]
+  },
+  {
+   "idea": "progress",
+   "weight": 2,
+   "stance": "Society never advances; only renewed individuals can renew it.",
+   "note": "Self-Reliance says society loses on one side what it gains on the other. The civilized man has a coach but loses the use of his feet. New England Reformers holds that reform fails when the reformer is not himself renewed.",
+   "positions": [
+    "doubted",
+    "moral"
+   ],
+   "where": "Self-Reliance; Nature; New England Reformers",
+   "evidence": [
+    62,
+    63,
+    354,
+    396
+   ]
+  }
+ ]
+}

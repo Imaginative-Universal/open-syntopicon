@@ -1,0 +1,2881 @@
+{
+ "parts": 14,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "notes": [
+  {
+   "idea": "cause",
+   "where": "Part I, Definitions, I, para 9",
+   "quote": "By that which is self--caused, I mean that of which the essence involves existence",
+   "stance": "Spinoza opens by defining self-causation as an essence that involves existence, so that the thing can only be conceived as existing.",
+   "position": "first-cause",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Part I, Definitions, III, para 11",
+   "quote": "By substance, I mean that which is in itself, and is conceived through itself",
+   "stance": "Spinoza defines substance as what exists in itself and is conceived independently, over against modes, which exist in something else.",
+   "position": "substance",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Part I, Definitions, VII, para 17",
+   "quote": "That thing is called free, which exists solely by the necessity of its own nature",
+   "stance": "Spinoza defines freedom as self-determination from one's own nature, opposed to being constrained by something external, not opposed to necessity.",
+   "position": "necessity",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Part I, Definitions, VIII, Explanation, para 19",
+   "quote": "cannot be explained by means of continuance or time, though continuance may be conceived without a beginning or end",
+   "stance": "Spinoza holds that eternity is necessary existence, like an eternal truth, and differs from even endless duration.",
+   "position": "timeless",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part I, Axioms, III, para 23",
+   "quote": "From a given definite cause an effect necessarily follows",
+   "stance": "Spinoza takes it as axiomatic that causes necessitate their effects and that nothing follows without a cause.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part I, Axioms, IV, para 24",
+   "quote": "The knowledge of an effect depends on and involves the knowledge of a cause.",
+   "stance": "Spinoza makes knowing an effect depend on knowing its cause.",
+   "position": "causes",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Part I, Axioms, VI, para 26",
+   "quote": "A true idea must correspond with its ideate or object.",
+   "stance": "Spinoza lays down as an axiom that a true idea agrees with its object.",
+   "position": "correspondence",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Part I, Prop. VIII, Note II, paras 48-49",
+   "quote": "The true definition of a thing neither involves nor expresses anything beyond the nature of the thing defined.",
+   "stance": "Spinoza argues that a true definition expresses only the thing's nature and so implies no particular number of individuals.",
+   "position": "essence",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part I, Prop. XI, Another proof, para 60",
+   "quote": "Of everything whatsoever a cause or reason must be assigned, either for its existence, or for its non--existence",
+   "stance": "Spinoza holds that both existence and non-existence require a cause or reason, and uses this to prove that God exists.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part I, Prop. XI, paras 58-66",
+   "quote": "God, or substance, consisting of infinite attributes, of which each expresses eternal and infinite essentiality, necessarily exists.",
+   "stance": "Spinoza demonstrates by several proofs that God, the absolutely infinite substance, necessarily exists because nothing within or outside his nature could prevent it.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Part I, Prop. XIV, Corollary I, para 75",
+   "quote": "God is one, that is (by Def. vi.) only one substance can be granted in the universe",
+   "stance": "Spinoza concludes that there is only one substance, absolutely infinite, so that all plurality belongs to its attributes and modes.",
+   "position": "monism",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part I, Prop. XV, para 77",
+   "quote": "Whatsoever is, is in God, and without God nothing can be, or be conceived.",
+   "stance": "Spinoza holds that everything exists in God as a mode of the one substance.",
+   "position": "nature",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Part I, Prop. XV, Note, paras 79-87",
+   "quote": "Hence we drew the conclusion that extended substance is one of the infinite attributes of God.",
+   "stance": "Spinoza argues against those who hold matter created and unworthy of God that extended substance is a divine attribute, indivisible as substance.",
+   "position": "extension",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Part I, Prop. XV, Note, para 84",
+   "quote": "infinite quantity is not measurable, and cannot be composed of finite parts.",
+   "stance": "Spinoza answers the paradoxes of infinite quantity by saying they arise only from treating the infinite as measurable and made of finite parts.",
+   "position": "paradox",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Part I, Prop. XV, Note, para 85",
+   "quote": "there does not exist a vacuum in nature (of which anon), but all parts are bound to come together",
+   "stance": "Spinoza denies a vacuum and infers that the parts of extended substance are not really distinct or separable.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Part I, Prop. XV, Note, para 86",
+   "quote": "if we regard quantity as it is represented in our imagination, which we often and more easily do, we shall find that it is finite",
+   "stance": "Spinoza contrasts imagination, which pictures quantity as finite and divisible, with intellect, which grasps it as infinite, one and indivisible.",
+   "position": "deceiver",
+   "weight": 2,
+   "part": 1,
+   "found": false
+  },
+  {
+   "idea": "necessity",
+   "where": "Part I, Prop. XVI, para 88",
+   "quote": "From the necessity of the divine nature must follow an infinite number of things in infinite ways",
+   "stance": "Spinoza holds that all things follow necessarily from God's nature, as properties follow from a definition.",
+   "position": "natural",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part I, Prop. XVII, Corollary II, para 96",
+   "quote": "It follows: 2. That God is the sole free cause.",
+   "stance": "Spinoza argues that God alone is free, acting only from the necessity of his own nature, not from any indifferent choice.",
+   "position": "nature",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part I, Prop. XVII, Note, para 98",
+   "quote": "I will show below, without the aid of this proposition, that neither intellect nor will appertain to God's nature.",
+   "stance": "Spinoza rejects the view that God creates by an indifferent free will, holding that omnipotence means everything has flowed necessarily from his nature.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part I, Prop. XVII, Note, para 99",
+   "quote": "there would be about as much correspondence between the two as there is between the Dog, the heavenly constellation, and a dog",
+   "stance": "Spinoza argues that any intellect or will constituting God's essence would share only the name with human intellect and will, since it causes things rather than following them.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Part I, Prop. XVII, Note, [100]",
+   "quote": "the intellect of God in so far as it is conceived to constitute the divine essence, differs from our intellect both in respect to essence",
+   "stance": "Spinoza holds that God's intellect and ours differ in essence and existence and agree only in name, since one causes the other.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part I, Prop. XVIII, [101]",
+   "quote": "God is the indwelling and not the transient cause of all things.",
+   "stance": "Spinoza holds that God causes all things from within, since everything is in God and nothing lies outside him.",
+   "position": "nature",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Part I, Prop. XIX, Proof, [104]",
+   "quote": "Now eternity appertains to the nature of substance (as I have already shown in Prop. vii.); therefore, eternity must appertain to each of the attributes",
+   "stance": "Spinoza holds that God and all his attributes are eternal because existence follows from the very nature of substance.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Part I, Prop. XX, Proof, [107]",
+   "quote": "that which constitutes God's essence constitutes at the same time his existence. Wherefore God's existence and God's essence are one and the same.",
+   "stance": "Spinoza holds that in God essence and existence are identical, so God is unchangeable.",
+   "position": "god-as-being",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Part I, Prop. XXIV, [119]",
+   "quote": "The essence of things produced by God does not involve existence.",
+   "stance": "Spinoza distinguishes produced things, whose essence does not include existence, from the self-caused, so God causes their continuing to be.",
+   "position": "essence-existence",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Part I, Prop. XXV, Corollary, [125]",
+   "quote": "Individual things are nothing but modifications of the attributes of God, or modes by which the attributes of God are expressed",
+   "stance": "Spinoza holds that the many particular things are only determinate expressions of the one substance's attributes.",
+   "position": "monism",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part I, Prop. XXVIII, [130]",
+   "quote": "cannot exist or be conditioned to act, unless it be conditioned for existence and action by a cause other than itself, which also is finite",
+   "stance": "Spinoza holds that every finite thing is determined by another finite cause, and that by another, without end.",
+   "position": "mechanism",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Part I, Prop. XXIX, [134]",
+   "quote": "Nothing in the universe is contingent, but all things are conditioned to exist and operate in a particular manner by the necessity",
+   "stance": "Spinoza holds that there is no contingency: all things exist and act as the divine nature necessitates.",
+   "position": "natural",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Part I, Prop. XXIX, Note, [136]",
+   "quote": "by nature viewed as active we should understand that which is in itself, and is conceived through itself",
+   "stance": "Spinoza distinguishes active nature, which is God as free cause, from passive nature, the modes that follow necessarily from him.",
+   "position": "order",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part I, Prop. XXXI, Proof and Note, [141]",
+   "quote": "By the intellect we do not (obviously) mean absolute thought, but only a certain mode of thinking",
+   "stance": "Spinoza holds that intellect, even if infinite, is a mode belonging to produced nature, not to God's active nature, and is always actual understanding.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part I, Prop. XXXII, [143]",
+   "quote": "Will cannot be called a free cause, but only a necessary cause.",
+   "stance": "Spinoza holds that every volition, finite or infinite, is a caused mode, so not even God acts from free will.",
+   "position": "denied",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Part I, Prop. XXXIII, Note II, [152]",
+   "quote": "things have been brought into being by God in the highest perfection, inasmuch as they have necessarily followed from a most perfect nature",
+   "stance": "Spinoza holds that the world could not have been otherwise and is of the highest perfection because it follows from a perfect nature.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Part I, Prop. XXXIII, Note I, [150]",
+   "quote": "a thing can in no respect be called contingent, save in relation to the imperfection of our knowledge.",
+   "stance": "Spinoza holds that things are necessary or impossible by essence or cause, and contingency only reflects our ignorance of them.",
+   "position": "natural",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Part I, Prop. XXXIII, Note II, [156]",
+   "quote": "This is only another name for subjecting God to the dominion of destiny, an utter absurdity in respect to God",
+   "stance": "Spinoza rejects the view that God acts for a good outside himself, which would subject him to destiny, since God is the only free cause.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part I, Prop. XXXIV, [157]",
+   "quote": "God's power is identical with his essence.",
+   "stance": "Spinoza holds that God's power is nothing but his essence, by which he and all things necessarily are and act.",
+   "position": "nature",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part I, Appendix, [166]",
+   "quote": "nature has no particular goal in view, and that final causes are mere human figments.",
+   "stance": "Spinoza rejects final causes as human inventions that invert cause and effect, since all proceeds by necessity.",
+   "position": "mechanism",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part I, Appendix, [165]",
+   "quote": "men think themselves free inasmuch as they are conscious of their volitions and desires, and never even dream, in their ignorance, of the causes",
+   "stance": "Spinoza holds that the belief in free will arises from awareness of our desires joined to ignorance of their causes.",
+   "position": "denied",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Part I, Appendix, [165]",
+   "quote": "Thus the prejudice developed into superstition, and took deep root in the human mind",
+   "stance": "Spinoza holds that worship aimed at winning divine favour grows from projecting human purposes onto nature and hardens into superstition.",
+   "position": "superstition",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Part I, Appendix, [165]",
+   "quote": "if mathematics had not furnished another standard of verity in considering solely the essence and properties of figures without regard to their final causes.",
+   "stance": "Spinoza credits mathematics with offering a standard of truth free of final causes that can rescue humanity from prejudice.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part I, Appendix, [167]",
+   "quote": "if God acts for an object, he necessarily desires something which he lacks.",
+   "stance": "Spinoza argues that ascribing purposes to God destroys his perfection by making him lack and desire something.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Part I, Appendix, [168]",
+   "quote": "So they will pursue their questions from cause to cause, till at last you take refuge in the will of God",
+   "stance": "Spinoza mocks those who explain a fatal coincidence by divine purpose, taking refuge in ignorance instead of tracing the chain of natural causes.",
+   "position": "denied",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part I, Appendix, 170",
+   "quote": "they were bound to form abstract notions for the explanation of the nature of things, such as goodness, badness, order, confusion",
+   "stance": "Spinoza holds that notions like good and bad arose from the human belief that everything was created for our sake and is to be judged by its usefulness to us.",
+   "position": "relative",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Part I, Appendix, 172",
+   "quote": "if the motion which objects we see communicate to our nerves be conducive to health, the objects causing it are styled beautiful",
+   "stance": "Beauty and ugliness are not qualities in things but names for how objects affect our nerves and health.",
+   "position": "subjective",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Part I, Appendix, 172",
+   "quote": "men prefer order to confusion--as though there were any order in nature, except in relation to our imagination",
+   "stance": "Spinoza denies that order and confusion belong to nature itself; they reflect how easily we can imagine things.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Part I, Appendix, 174",
+   "quote": "men judge of things according to their mental disposition, and rather imagine than understand",
+   "stance": "Disagreement and even skepticism arise because people take the imaginings of their differing brains for the things themselves, rather than understanding them.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part I, Appendix, 176",
+   "quote": "the perfection of things is to be reckoned only from their own nature and power; things are not more or less perfect, according as they delight or offend human senses",
+   "stance": "Spinoza answers the objection from evil and imperfection by saying perfection is measured by a thing's own nature, not by its effect on humans.",
+   "position": "relative",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Part I, Appendix, 176",
+   "quote": "because the laws of his nature are so vast, as to suffice for the production of everything conceivable by an infinite intelligence",
+   "stance": "Every degree of perfection, highest to lowest, exists because God's nature necessarily produces everything conceivable.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Part II, Definition IV, 187-188",
+   "quote": "an idea which, in so far as it is considered in itself, without relation to the object, has all the properties or intrinsic marks of a true idea",
+   "stance": "Spinoza defines adequacy by the intrinsic marks of truth, setting aside the extrinsic mark of agreement between idea and object.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Part II, Definition III, 185-186",
+   "quote": "the word perception seems to imply that the mind is passive in respect to the object; whereas conception seems to express an activity",
+   "stance": "An idea is an active conception formed by the mind as a thinking thing, not a passive perception.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part II, Prop. III, note, 208",
+   "quote": "it is as impossible for us to conceive God as not acting, as to conceive him as non--existent",
+   "stance": "God acts from the necessity of the divine nature, not by a free will like a king's, and the popular picture of divine power makes God human.",
+   "position": "nature",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part II, Prop. II, 204",
+   "quote": "Extension is an attribute of God, or God is an extended thing.",
+   "stance": "Spinoza holds that God is extended as well as thinking, so that corporeal nature expresses a divine attribute.",
+   "position": "nature",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Part II, Prop. VII, note, 219",
+   "quote": "substance thinking and substance extended are one and the same substance, comprehended now through one attribute, now through the other",
+   "stance": "There is a single substance, grasped under different attributes, so that a mode of extension and its idea are one thing expressed two ways.",
+   "position": "substance",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part II, Prop. VII, note, 220",
+   "quote": "so long as we consider things as modes of thinking, we must explain the order of the whole of nature, or the whole chain of causes, through the attribute of thought only",
+   "stance": "Causal explanation stays within one attribute: thoughts are explained by thoughts and bodies by bodies, though the order is the same.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part II, Prop. X, corollary, 233",
+   "quote": "the essence of man is constituted by certain modifications of the attributes of God",
+   "stance": "Man is not a substance but a mode that expresses God's nature and cannot be conceived without God.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Part II, Prop. X, note, 235",
+   "quote": "The nature of God, which should be reflected on first, inasmuch as it is prior both in the order of knowledge and the order of nature",
+   "stance": "Confusion comes from failing to philosophize in the proper order, which begins with God's nature rather than with objects of sense.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part II, Prop. XI, corollary, 239",
+   "quote": "the human mind is part of the infinite intellect of God",
+   "stance": "The human mind is part of God's infinite intellect, and perceives inadequately when God's idea involves more than that mind alone.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Part II, Prop. XIII and note, 244-246",
+   "quote": "We thus comprehend, not only that the human mind is united to the body, but also the nature of the union between mind and body.",
+   "stance": "The human mind is the idea of the actually existing body, and this is what their union consists in.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Part II, Prop. XIII, note, 246",
+   "quote": "applying not more to men than to other individual things, all of which, though in different degrees, are animated.",
+   "stance": "All individual things are animated in some degree, so man differs from them in degree of excellence and reality.",
+   "position": "continuity",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part II, Prop. XIII, note, 248",
+   "quote": "in proportion as any given body is more fitted than others for doing many actions or receiving many impressions at once, so also is the mind",
+   "stance": "A mind's powers of perception and distinct comprehension correspond to the capacities and independence of its body.",
+   "position": "embodied",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Part II, Lemma III, corollary, 257",
+   "quote": "a body in motion keeps in motion, until it is determined to a state of rest by some other body",
+   "stance": "Spinoza states inertia as self-evident: any change between motion and rest must come from an external cause.",
+   "position": "inertia",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Part II, after Axiom II on bodies, Definition, 261",
+   "quote": "so that their mutual movements should preserve among themselves a certain fixed relation, we say that such bodies are in union",
+   "stance": "Many bodies make up one individual when they preserve a fixed relation of motion among themselves.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Part II, Lemma IV, Proof, par. 264",
+   "quote": "this union, although there is a continual change of bodies, will (by our hypothesis) be maintained; the individual, therefore, will retain its nature",
+   "stance": "Spinoza holds that a composite individual stays the same through replacement of its parts so long as their union persists.",
+   "position": "identity",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Part II, Lemma VII, Note, par. 271",
+   "quote": "conceive the whole of nature as one individual, whose parts, that is, all bodies, vary in infinite ways, without any change",
+   "stance": "Spinoza holds that all of nature can be conceived as a single individual that stays unchanged while its parts vary endlessly.",
+   "position": "living",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part II, Prop. XIV, par. 279",
+   "quote": "The human mind is capable of perceiving a great number of things, and is so in proportion as its body is capable",
+   "stance": "Spinoza holds that the mind's power to perceive grows with the body's capacity to receive impressions.",
+   "position": "embodied",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part II, Prop. XV, par. 281",
+   "quote": "The idea, which constitutes the actual being of the human mind, is not simple, but compounded of a great number of ideas.",
+   "stance": "Spinoza holds that the mind is no simple unit but a composite idea answering to the many parts of the body.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Part II, Prop. XVI, Corollary II, par. 286",
+   "quote": "the ideas, which we have of external bodies, indicate rather the constitution of our own body than the nature of external bodies",
+   "stance": "Spinoza holds that perception of outside things reveals more about the perceiver's body than about the things.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Part II, Prop. XVII, Note, par. 291",
+   "quote": "the imaginations of the mind, looked at in themselves, do not contain error. The mind does not err in the mere act of imagining",
+   "stance": "Spinoza holds that imagining is no error in itself and is a power when the mind knows the imagined thing is absent.",
+   "position": "image",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Part II, Prop. XVIII, Note, par. 294",
+   "quote": "It is simply a certain association of ideas involving the nature of things outside the human body",
+   "stance": "Spinoza defines memory as an association of ideas following the order of bodily modifications, distinct from the order of the intellect.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Part II, Prop. XVIII, Note, par. 294",
+   "quote": "every man will follow this or that train of thought, according as he has been in the habit of conjoining and associating",
+   "stance": "Spinoza holds that habit orders each person's train of thought, so that soldier and farmer pass from the same image to different ideas.",
+   "position": "association",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Part II, Prop. XVIII, Note, par. 294",
+   "quote": "the thought of the fruit apple, which has no similitude with the articulate sound in question, nor anything in common with it",
+   "stance": "Spinoza holds that a word calls up its thing only through habitual bodily association, not through any likeness between them.",
+   "position": "names",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Part II, Prop. XXIII, par. 304",
+   "quote": "The mind does not know itself, except in so far as it perceives the ideas of the modifications of the body.",
+   "stance": "Spinoza denies the mind any direct self-knowledge apart from its awareness of how the body is affected.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Part II, Prop. XXI, Note, par. 301",
+   "quote": "mind and body (II. xiii.), are one and the same individual conceived now under the attribute of thought, now under the attribute of extension",
+   "stance": "Spinoza holds that mind and body are one individual conceived under two attributes.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part II, Prop. XXIX, Corollary and Note, par. 322",
+   "quote": "the mind has not an adequate but only a confused knowledge of itself, its own body, and of external bodies, whenever it perceives",
+   "stance": "Spinoza holds that perception determined by chance encounters is confused, while the mind determined from within to compare things knows clearly.",
+   "position": "limits",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Part II, Prop. XXXI, Corollary, par. 327",
+   "quote": "all particular things are contingent and perishable. For we can have no adequate idea of their duration",
+   "stance": "Spinoza holds that contingency means only our inadequate knowledge of how long things last, since otherwise nothing is contingent.",
+   "position": "natural",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Part II, Prop. XXXII, Proof, par. 329",
+   "quote": "All ideas which are in God agree in every respect with their objects (II. vii. Coroll.), therefore (I. Ax. vi.) they are all true.",
+   "stance": "Spinoza holds that every idea as referred to God agrees with its object and so is true.",
+   "position": "correspondence",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Part II, Prop. XXXV, par. 334",
+   "quote": "Falsity consists in the privation of knowledge, which inadequate, fragmentary, or confused ideas involve.",
+   "stance": "Spinoza holds that falsehood is nothing positive but a lack of knowledge in partial and confused ideas.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part II, Prop. XXXV, Note, par. 336",
+   "quote": "men are mistaken in thinking themselves free; their opinion is made up of consciousness of their own actions, and ignorance of the causes",
+   "stance": "Spinoza holds that belief in free will is an illusion born of knowing our actions but not their causes.",
+   "position": "denied",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part II, Prop. XXXVIII, Corollary, par. 343",
+   "quote": "there are certain ideas or notions common to all men; for (by Lemma ii.) all bodies agree in certain respects",
+   "stance": "Spinoza holds that properties shared by all bodies give all people common notions that are necessarily adequate and ground reasoning.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Part II, Prop. XL, Note I, par. 349",
+   "quote": "All may be reduced to this, that these terms represent ideas in the highest degree confused.",
+   "stance": "Spinoza holds that transcendental terms such as Being and Thing arise when too many images blur together and are highly confused.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Part II, Prop. XL, Note I, par. 349",
+   "quote": "these general notions are not formed by all men in the same way, but vary in each individual",
+   "stance": "Spinoza holds that general notions like man or horse are confused composite images that differ with each person's bodily history.",
+   "position": "names",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part II, Prop. XL, Note II, par. 353",
+   "quote": "This kind of knowledge proceeds from an adequate idea of the absolute essence of certain attributes of God to the adequate knowledge",
+   "stance": "Spinoza distinguishes three kinds of knowledge: imagination or opinion, reason, and an intuition that proceeds from God's attributes to the essence of things.",
+   "position": "direct",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Part II, Prop. XLI, par. 355",
+   "quote": "Knowledge of the first kind is the only source of falsity, knowledge of the second and third kinds is necessarily true.",
+   "stance": "Spinoza holds that opinion or imagination is the sole source of error, while reason and intuition are necessarily true.",
+   "position": "vs-knowledge",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Part II, Prop. XLIII, Note, par. 361",
+   "quote": "Even as light displays both itself and darkness, so is truth a standard both of itself and of falsity.",
+   "stance": "Spinoza holds that a true idea carries its own certainty and needs no outside criterion.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Part II, Prop. XLIII, Note, par. 361",
+   "quote": "unless he thinks that an idea is something lifeless, like a picture on a panel, and not a mode of thinking",
+   "stance": "Spinoza holds that an idea is no mute picture but the very act of understanding.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Part II, Prop. XLIV, Cor. I, par. 365",
+   "quote": "it is only through our imagination that we consider things, whether in respect to the future or the past, as contingent.",
+   "stance": "Spinoza holds that reason sees things as necessary and that contingency arises only from imagination.",
+   "position": "natural",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Part II, Prop. XLIV, Note, par. 366",
+   "quote": "no one doubts that we imagine time, from the fact that we imagine bodies to be moved some more slowly than others",
+   "stance": "Spinoza treats time as something imagined from the comparison of motions and from associated memories, whose wavering makes things seem contingent.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Part II, Prop. XLIV, Cor. II, par. 367",
+   "quote": "It is in the nature of reason to perceive things under a certain form of eternity",
+   "stance": "Spinoza holds that reason grasps things without relation to time, as following from the necessity of God's eternal nature.",
+   "position": "timeless",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part II, Prop. XLVII, Note, par. 376",
+   "quote": "Hence we see, that the infinite essence and the eternity of God are known to all.",
+   "stance": "Spinoza holds that every mind adequately knows God's essence, though it is obscured because people attach God's name to images.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Part II, Prop. XLVII, Note, par. 376",
+   "quote": "Very many controversies have arisen from the fact, that men do not rightly explain their meaning",
+   "stance": "Spinoza traces many supposed errors and disputes to misapplied names and misread meanings rather than to real differences of thought.",
+   "position": "abuse",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part II, Prop. XLVIII, par. 377",
+   "quote": "In the mind there is no absolute or free will; but the mind is determined to wish this or that by a cause",
+   "stance": "Spinoza denies free will, holding every volition to be determined by an infinite chain of causes.",
+   "position": "denied",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Part II, Prop. XLVIII, Note, par. 379",
+   "quote": "these and similar faculties are either entirely fictitious, or are merely abstract and general terms",
+   "stance": "Spinoza holds that faculties such as will and intellect are only general terms abstracted from particular volitions and ideas.",
+   "position": "names",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Part II, Prop. XLIX, Cor., par. 381-383",
+   "quote": "There is in the mind no volition or affirmation and negation, save that which an idea, inasmuch as it is an idea, involves.",
+   "stance": "Spinoza holds that affirming and denying belong to ideas themselves, so will and understanding are one and the same.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Part II, Prop. XLIX, Note, par. 386",
+   "quote": "The essence of words and images is put together by bodily motions, which in no wise involve the conception of thought.",
+   "stance": "Spinoza insists that ideas must not be confused with words or images, which are bodily.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Part II, Prop. XLIX, Note, par. 391",
+   "quote": "Suspension of judgment is, therefore, strictly speaking, a perception, and not free will.",
+   "stance": "Spinoza denies a free power to suspend judgment, which is only perceiving that one's grasp is inadequate.",
+   "position": "suspend",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Part II, Prop. XLIX, Note, par. 397",
+   "quote": "our highest happiness or blessedness is, namely, solely in the knowledge of God",
+   "stance": "Spinoza holds that blessedness lies in knowing God, and that virtue is itself happiness and freedom, not a service awaiting reward.",
+   "position": "beatitude",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Part II, Prop. XLIX, Note, par. 398",
+   "quote": "we should await and endure fortune's smiles or frowns with an equal mind, seeing that all things follow from the eternal decree",
+   "stance": "Spinoza teaches that knowing all follows necessarily from God lets us bear fortune with equanimity.",
+   "position": "accept",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Part II, Prop. XLIX, Note, par. 400",
+   "quote": "it teaches how citizens should be governed and led, not so as to become slaves",
+   "stance": "Spinoza holds that his doctrine shows how citizens may be led to do what is best freely rather than as slaves.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part III, Preface, par. 404",
+   "quote": "They appear to conceive man to be situated in nature as a kingdom within a kingdom",
+   "stance": "Spinoza rejects the view that man stands outside nature's order as a self-determining exception.",
+   "position": "animal",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Part III, Preface, par. 405",
+   "quote": "Nothing comes to pass in nature, which can be set down to a flaw therein; for nature is always the same",
+   "stance": "Spinoza holds that nature's laws are everywhere the same and that nothing, human vice included, is a defect in it.",
+   "position": "order",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Preface, par. 405",
+   "quote": "I shall consider human actions and desires in exactly the same manner, as though I were concerned with lines, planes, and solids.",
+   "stance": "Spinoza proposes to understand the passions geometrically, as natural effects with definite causes, instead of deriding them.",
+   "position": "mechanics",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Def. III, par. 409",
+   "quote": "By emotion I mean the modifications of the body, whereby the active power of the said body is increased or diminished",
+   "stance": "Spinoza defines emotion as a bodily modification, with its idea, that raises or lowers the body's power of activity, making it a matter for natural science.",
+   "position": "mechanics",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part III, Prop. I, par. 415",
+   "quote": "In so far as it has adequate ideas it is necessarily active, and in so far as it has inadequate ideas, it is necessarily passive.",
+   "stance": "The mind is active or passive according to whether its ideas are adequate or inadequate.",
+   "position": "active",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part III, Prop. II, Note, par. 420",
+   "quote": "mind and body are one and the same thing, conceived first under the attribute of thought, secondly, under the attribute of extension.",
+   "stance": "Mind and body are one thing under two attributes, so neither acts on the other and their activity and passivity run together.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Part III, Prop. II, Note, par. 421",
+   "quote": "many actions are observed in the lower animals, which far transcend human sagacity, and that somnambulists do many things in their sleep",
+   "stance": "Animal behaviour and sleepwalking show that bodily nature alone can do things the mind marvels at.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Part III, Prop. II, Note, par. 424",
+   "quote": "the mechanism of the human body, which far surpasses in complexity all that has been put together by human art",
+   "stance": "Against those who say only mind can explain works of art, Spinoza answers that the body's natural mechanism surpasses human artifice and its limits are unknown.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part III, Prop. II, Note, par. 424",
+   "quote": "men believe themselves to be free, simply because they are conscious of their actions, and unconscious of the causes whereby those actions are determined",
+   "stance": "Belief in free will is an illusion born of knowing our actions but not their causes.",
+   "position": "denied",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "unconscious",
+   "where": "Part III, Prop. II, Note, par. 424",
+   "quote": "an infant believes that of its own free will it desires milk, an angry child believes that it freely desires vengeance",
+   "stance": "People take themselves to choose freely while impulses whose causes they do not know are driving them.",
+   "position": "self-deception",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part III, Prop. II, Note, par. 425",
+   "quote": "the decision of the mind, which is believed to be free, is not distinguishable from the imagination or memory",
+   "stance": "A mental decision is only the affirmation an idea involves, arising as necessarily as any other idea.",
+   "position": "denied",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Part III, Prop. VI, par. 433",
+   "quote": "Everything, in so far as it is in itself, endeavours to persist in its own being.",
+   "stance": "Every individual thing, expressing God's power, strives to persevere in existing.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Part III, Prop. IX, Note, par. 441",
+   "quote": "it is, in fact, nothing else but man's essence, from the nature of which necessarily follow all those results which tend to its preservation",
+   "stance": "Appetite, or desire when conscious, is the very essence of man as striving to preserve himself.",
+   "position": "essence",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part III, Prop. IX, Note, par. 442",
+   "quote": "we deem a thing to be good, because we strive for it, wish for it, long for it, or desire it.",
+   "stance": "Desire does not follow a judgment of goodness; rather we call things good because we desire them.",
+   "position": "relative",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Part III, Prop. X, Proof, par. 444",
+   "quote": "the first and chief endeavour of our mind is the endeavour to affirm the existence of our body",
+   "stance": "The mind's primary striving affirms the body's existence, so any idea excluding that existence is contrary to the mind.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Part III, Prop. XI, Note, par. 447",
+   "quote": "By pleasure therefore in the following propositions I shall signify a passive state wherein the mind passes to a greater perfection.",
+   "stance": "Pleasure and pain are passive transitions of the mind to greater or lesser perfection.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Prop. XI, Note, par. 447",
+   "quote": "beyond these three I recognize no other primary emotion; I will show as I proceed, that all other emotions arise from these three.",
+   "stance": "Desire, pleasure and pain are the only primary emotions, from which all others are derived.",
+   "position": "mechanics",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part III, Prop. XIII, Note, par. 453",
+   "quote": "Love is nothing else but pleasure accompanied by the idea of an external cause",
+   "stance": "Love is pleasure joined to the idea of its external cause, and the lover strives to keep its object present.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Prop. XV, Note, par. 460",
+   "quote": "we love or hate a thing without any cause for our emotion being known to us; merely, as a phrase is, from sympathy or antipathy.",
+   "stance": "Seemingly groundless likes and dislikes arise from accidental association and resemblance, not occult qualities.",
+   "position": "mechanics",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Part III, Prop. XVII, Note, par. 465",
+   "quote": "This disposition of the mind, which arises from two contrary emotions, is called vacillation",
+   "stance": "One object can rouse contrary emotions, because the complex body is affected in many ways, leaving the mind vacillating.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Part III, Prop. XVIII, par. 466",
+   "quote": "A man is as much affected pleasurably or painfully by the image of a thing past or future as by the image of a thing present.",
+   "stance": "An image moves us the same way whether referred to past, present or future.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Prop. XVIII, Note II, par. 469",
+   "quote": "Hope is nothing else but an inconstant pleasure, arising from the image of something future or past, whereof we do not yet know the issue.",
+   "stance": "Hope, fear, confidence, despair, joy and disappointment are forms of pleasure and pain varying with doubt about an outcome.",
+   "position": "mechanics",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Prop. XXII, Note, par. 479",
+   "quote": "Pity, which we may define as pain arising from another's hurt.",
+   "stance": "We share the pleasures and pains of those we love, and pity is pain at another's harm.",
+   "position": "mechanics",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Prop. XXIV, note, 486",
+   "quote": "envy, which, accordingly, is nothing else but hatred, in so far as it is regarded as disposing a man to rejoice",
+   "stance": "Spinoza defines envy as hatred that disposes a person to rejoice at another's hurt and grieve at another's advantage.",
+   "position": "mechanics",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Part III, Prop. XXV, 487",
+   "quote": "We endeavour to affirm, concerning ourselves, and concerning what we love, everything that we can conceive to affect pleasurably",
+   "stance": "Spinoza holds that affirming and denying are bent by the affects, since we strive to affirm what pleases us or what we love and to deny what pains them.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Part III, Prop. XXVI, note, 491",
+   "quote": "pride... is a species of madness, wherein a man dreams with his eyes open, thinking that he can accomplish all things",
+   "stance": "Spinoza holds that overestimating oneself or those one loves is a waking delusion that lasts as long as nothing excluding the imagined powers is conceived.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Prop. XXVII, 493",
+   "quote": "from the fact of conceiving a thing like ourselves to be affected with any emotion, we are ourselves affected with a like emotion",
+   "stance": "Spinoza demonstrates that we imitate the affects of those like us, because imagining their bodily states modifies our own body similarly.",
+   "position": "mechanics",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part III, Prop. XXVII, note II, 501",
+   "quote": "is called benevolence, and is nothing else but desire arising from compassion",
+   "stance": "Spinoza holds that the will to do good to others springs from pity, our sharing in the pain of something like ourselves.",
+   "position": "compassion",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part III, Prop. XXVIII, proof, 503",
+   "quote": "the mind's power of thought, is equal to, and simultaneous with, the endeavour of the body, or the body's power of action",
+   "stance": "Spinoza holds that the mind's striving and power of thinking are equal to and simultaneous with the body's striving and power of acting.",
+   "position": "embodied",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Part III, Prop. XXIX, note, 507",
+   "quote": "This endeavour to do a thing or leave it undone, solely in order to please men, we call ambition",
+   "stance": "Spinoza explains ambition as the striving to please others, which, when eager to please the crowd, leads to acts harmful to oneself or others.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Part III, Prop. XXX, note, 510",
+   "quote": "it may easily come to pass that a vain man may be proud and may imagine that he is pleasing to all",
+   "stance": "Spinoza defines honour and shame as pleasure and pain from believing oneself praised or blamed, a belief that may be purely imaginary and vain.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Part III, Prop. XXXI, note, 519",
+   "quote": "everyone stands in everyone else's way, and in wishing to be loved or praised by all, all become mutually hateful",
+   "stance": "Spinoza holds that each person's desire that others live by his own temperament naturally sets people against one another.",
+   "position": "class",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part III, Prop. XXXII, note, 522",
+   "quote": "from the same property of human nature, whence it follows that men are merciful, it follows also that they are envious and ambitious",
+   "stance": "Spinoza argues that mercy, envy and ambition all arise from one property of human nature, the imitation of others' affects, as children plainly show.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part III, Prop. XXXV, note, 529",
+   "quote": "Jealousy, which accordingly is nothing else but a wavering of the disposition arising from combined love and hatred",
+   "stance": "Spinoza analyses jealousy as love and hatred of the beloved wavering together, joined with envy of a rival.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part III, Prop. XXXIX, note, 543",
+   "quote": "we in no case desire a thing because we deem it good, but, contrariwise, we deem a thing good because we desire it",
+   "stance": "Spinoza holds that good and evil are judged from each person's desires and affects, not perceived beforehand as the reason for desiring.",
+   "position": "relative",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Part III, Prop. XXXVII, proof, 537",
+   "quote": "all the endeavours of a man affected by pain are directed to removing that pain",
+   "stance": "Spinoza derives the strength of desire from the striving to persist in one's being: greater pain or pleasure yields proportionally greater desire.",
+   "position": "essence",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part III, Prop. XLI, note, 553",
+   "quote": "It thus appears that men are much more prone to take vengeance than to return benefits.",
+   "stance": "Spinoza concludes from the mechanics of the affects that people are readier to avenge injuries than to repay benefits.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part III, Prop. XLIII, 558",
+   "quote": "Hatred is increased by being reciprocated, and can on the other hand be destroyed by love.",
+   "stance": "Spinoza demonstrates that returning hatred feeds it, while love, if strong enough, overcomes and banishes it.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Part III, Prop. XLIV, note, 562",
+   "quote": "everyone will always endeavour to persist in his being, and to ward off pain as far as he can",
+   "stance": "Spinoza argues that no one can seek pain or hatred for the sake of a greater later pleasure, since each strives to persist in being.",
+   "position": "essence",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Part III, Prop. XLVI, 565",
+   "quote": "will feel love or hatred, not only to the individual stranger, but also to the whole class or nation whereto he belongs",
+   "stance": "Spinoza holds that affects caused by one stranger, taken as a member of a class or nation, naturally spread to the whole group.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Part III, Prop. XLVII, note, 569",
+   "quote": "This is the cause of men's pleasure in recalling past evils, and delight in narrating dangers from which they have escaped.",
+   "stance": "Spinoza holds that remembered images affect us as if present, so that recalling escaped danger renews fear and then the joy of its being checked.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Part III, Prop. XLIX, 572",
+   "quote": "Love or hatred towards a thing, which we conceive to be free, must... be greater than if it were felt towards a thing",
+   "stance": "Spinoza asserts that love and hatred are stronger toward what we imagine to be free than toward what we conceive as acting by necessity.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Part III, Prop. XLIX, Note, 574",
+   "quote": "men, thinking themselves to be free, feel more love or hatred towards one another than towards anything else",
+   "stance": "Spinoza holds that belief in our own freedom intensifies love and hatred, since a cause thought necessary is seen as only one cause among many.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Part III, Prop. L, Note, 577",
+   "quote": "we are naturally so constituted as to believe readily in that which we hope for, and with difficulty in that which we fear",
+   "stance": "Spinoza traces superstition to the natural credulity of hope and fear, which makes people treat accidental causes as good or evil omens.",
+   "position": "superstition",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part III, Prop. LI, Note, 580",
+   "quote": "as everyone judges according to his emotions what is good, what bad, what better, and what worse",
+   "stance": "Spinoza holds that judgments of good and bad follow each person's emotions and so vary as widely as they do.",
+   "position": "relative",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Part III, Prop. LI, Note, 580",
+   "quote": "I shall call a man intrepid, if he despises an evil which I am accustomed to fear",
+   "stance": "Spinoza holds that the names intrepid, daring, timid and cowardly are judgments relative to the fears of the one who applies them.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Prop. LVI, 601",
+   "quote": "the nature of every passive state must necessarily be so explained, that the nature of the object whereby we are affected be expressed",
+   "stance": "Spinoza holds that emotions can be deduced systematically and differ in kind according to the objects that cause them.",
+   "position": "mechanics",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Part III, Prop. LVI, Note, 603",
+   "quote": "temperance, sobriety, and chastity, which we are wont to oppose to luxury, drunkenness, and lust, are not emotions or passive states",
+   "stance": "Spinoza holds that temperance and its kin are not contrary passions but a power of the mind that moderates immoderate loves.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Part III, Prop. LVII, Note, 607",
+   "quote": "Horse and man are alike carried away by the desire of procreation; but the desire of the former is equine",
+   "stance": "Spinoza holds that so-called irrational animals certainly feel, and their emotions differ from ours only as their natures differ from ours.",
+   "position": "continuity",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part III, Prop. LIX, Note, 612",
+   "quote": "By courage I mean the desire whereby every man strives to preserve his own being in accordance solely with the dictates of reason.",
+   "stance": "Spinoza defines strength of character as active desire under reason, divided into courage for one's own good and highmindedness for the good of others.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Prop. LIX, Note, 613",
+   "quote": "we are in many ways driven about by external causes, and that like waves of the sea driven by contrary winds we toss",
+   "stance": "Spinoza concludes that the passions leave us driven by external causes, wavering and ignorant of our fate.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Part III, Definitions of the Emotions I, 615",
+   "quote": "Desire is the actual essence of man, in so far as it is conceived, as determined to a particular activity",
+   "stance": "Spinoza defines desire as the very essence of man, covering every endeavour, impulse, appetite and volition toward self-persistence.",
+   "position": "essence",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Part III, Definitions of the Emotions III, Explanation, 619",
+   "quote": "I say transition: for pleasure is not perfection itself.",
+   "stance": "Spinoza holds that pleasure and pain are not states of perfection or its lack but transitions toward greater or lesser power of action.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Part III, Definitions of the Emotions II–III, 619",
+   "quote": "pain consists in the transition to a less perfection, and not in the less perfection itself",
+   "stance": "Spinoza defines pleasure and pain as the mind's passage to greater or lesser perfection, a positive activity rather than a mere absence.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part III, Definitions of the Emotions VI, Explanation, 627",
+   "quote": "the definition given by those authors who say that love is the lover's wish to unite himself to the loved object expresses a property",
+   "stance": "Spinoza defines love as pleasure with the idea of an external cause, treating the wish for union as only a property of it.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Part III, Prop. LIII, Proof, 588",
+   "quote": "A man does not know himself except through the modifications of his body, and the ideas thereof",
+   "stance": "Spinoza holds that self-knowledge comes only through ideas of the body's affections, and that clearly conceiving one's own power brings pleasure.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part III, Prop. LV, Note, 596",
+   "quote": "It is thus apparent that men are naturally prone to hatred and envy, which latter is fostered by their education.",
+   "stance": "Spinoza holds that people are naturally envious, rejoicing in their equals' shortcomings and pained by their virtues.",
+   "position": "bad-by-nature",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Part III, Prop. LV, Note, 596",
+   "quote": "parents are accustomed to incite their children to virtue solely by the spur of honour and envy",
+   "stance": "Spinoza observes that parents' use of honour and envy to spur virtue feeds children's natural envy.",
+   "position": "corruption",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Part III, Prop. LV, Corollary and Proof, 598",
+   "quote": "he can envy his equal, who is assumed to have the same nature as himself",
+   "stance": "Spinoza argues that envy arises only between those taken to be equals in nature, never toward a virtue thought foreign to one's own.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part III, Definitions of the Emotions VI, Explanation, 627",
+   "quote": "I do not here mean by wish consent, or conclusion, or a free decision of the mind",
+   "stance": "Spinoza rejects a free decision of the mind as a fiction, even in the lover's wish to be united with the beloved.",
+   "position": "denied",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Part III, Definitions of the Emotions XX, Explanation, 648",
+   "quote": "my purpose is to explain, not the meaning of words, but the nature of things",
+   "stance": "Spinoza says his definitions aim at the nature of things rather than ordinary word meanings, while avoiding violent departures from usage.",
+   "position": "essence",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Part III, Prop. LIX, Note, 613",
+   "quote": "the body, from the act of enjoyment, acquires a new disposition, whereby it is determined in another way",
+   "stance": "Spinoza explains satiety as the body's new disposition during enjoyment turning a longed-for object into an odious one.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Part III, Definitions of the Emotions XXVII, Explanation, par. 660",
+   "quote": "For custom and religion are not the same among all men, but that which some consider sacred others consider profane",
+   "stance": "Spinoza holds that what counts as sacred or honourable varies among people, so that repentance or pride in a deed depends on upbringing.",
+   "position": "relativity",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Part III, Definitions of the Emotions XXVII, Explanation, par. 660",
+   "quote": "Parents, by reprobating the former class of actions, and by frequently chiding their children because of them",
+   "stance": "Spinoza argues that the pain and pleasure attached to wrong and right actions come largely from parents' blame and praise.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part III, Definitions of the Emotions XXIX, Explanation, par. 664",
+   "quote": "those, who are believed to be most self--abased and humble, are generally in reality the most ambitious and envious.",
+   "stance": "Spinoza holds that true humility is very rare, since human nature strives against it, and that apparent humility usually hides ambition and envy.",
+   "position": "hypocrisy",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Part III, Definitions of the Emotions XLIV, Explanation, par. 688",
+   "quote": "Even philosophers, when they write a book contemning honour, sign their names thereto",
+   "stance": "Spinoza, citing Cicero, holds that the desire for honour binds even the best people, including those who profess to despise it.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Part III, Definitions of the Emotions XLVIII, Explanation, par. 694",
+   "quote": "temperance, sobriety, and chastity indicate rather a power than a passivity of the mind.",
+   "stance": "Spinoza holds that temperance is a power of the mind, and that mere abstention forced by another passion does not remove the appetite.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, Definitions of the Emotions XLVIII, Explanation, par. 695",
+   "quote": "they all spring from desire, pleasure, or pain, or, rather, that there is nothing besides these three",
+   "stance": "Spinoza reduces every emotion to combinations and relations of three primitives: desire, pleasure and pain.",
+   "position": "mechanics",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part III, General Definition of the Emotions, par. 697",
+   "quote": "Emotion, which is called a passivity of the soul, is a confused idea, whereby the mind affirms concerning its body",
+   "stance": "Spinoza defines a passion as a confused idea affirming a greater or lesser force of existence in the body.",
+   "position": "judgment",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part III, General Definition of the Emotions, par. 699",
+   "quote": "the essence of mind consists in the fact (II. xi., xiii.), that it affirms the actual existence of its own body",
+   "stance": "Spinoza holds that the mind's essence is to affirm its body's existence, so its perfection rises and falls with what it affirms of the body.",
+   "position": "embodied",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Part IV, Preface, par. 704",
+   "quote": "when a man is a prey to his emotions, he is not his own master, but lies at the mercy of fortune",
+   "stance": "Spinoza names human weakness in moderating the emotions bondage, a loss of self-mastery in which one often sees the better and follows the worse.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Part IV, Preface, par. 706",
+   "quote": "men are wont to style natural phenomena perfect or imperfect rather from their own prejudices, than from true knowledge",
+   "stance": "Spinoza argues that general types are human preconceptions which people wrongly treat as models that Nature aims at and sometimes misses.",
+   "position": "names",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part IV, Preface, par. 707",
+   "quote": "a cause which is called final is nothing else but human desire, in so far as it is considered as the origin",
+   "stance": "Spinoza denies purposes in nature and reduces so-called final causes to human desire acting as an efficient cause.",
+   "position": "mechanism",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part IV, Preface, par. 707",
+   "quote": "the eternal and infinite Being, which we call God or Nature, acts by the same necessity as that whereby it exists.",
+   "stance": "Spinoza identifies God with Nature, which exists and acts from one necessity and for no end.",
+   "position": "nature",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "unconscious",
+   "where": "Part IV, Preface, par. 707",
+   "quote": "conscious of their own actions and appetites, but ignorant of the causes whereby they are determined to any particular desire.",
+   "stance": "Spinoza holds that people are aware of their desires but not of the causes that determine them.",
+   "position": "self-deception",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part IV, Preface, par. 708",
+   "quote": "As for the terms good and bad, they indicate no positive quality in things regarded in themselves",
+   "stance": "Spinoza holds that good and bad are modes of thinking formed by comparison, the same thing being good, bad or indifferent to different people.",
+   "position": "relative",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part IV, Preface, pars. 709–710",
+   "quote": "we desire to form an idea of man as a type of human nature which we may hold in view",
+   "stance": "Spinoza keeps the words good and bad as measuring what helps or hinders approach to a model of human nature that we set before ourselves.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part IV, Definition VIII, par. 722",
+   "quote": "By virtue (virtus) and power I mean the same thing",
+   "stance": "Spinoza identifies virtue with power: a person's nature insofar as it can bring about what follows from its own laws alone.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Part IV, Proposition I, Note, par. 728",
+   "quote": "imaginations do not vanish at the presence of the truth, in virtue of its being true, but because other imaginations, stronger",
+   "stance": "Spinoza holds that truth as such does not dispel an imagination, as the sun still looks near after we know its distance.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part IV, Proposition IV, Corollary, par. 735",
+   "quote": "man is necessarily always a prey to his passions, that he follows and obeys the general order of nature",
+   "stance": "Spinoza argues that humans are a limited part of Nature, outmatched by external causes, and therefore necessarily subject to passions.",
+   "position": "animal",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part IV, Proposition VII, par. 740",
+   "quote": "An emotion can only be controlled or destroyed by another emotion contrary thereto, and with more power",
+   "stance": "Spinoza holds that only a stronger contrary emotion can restrain or remove an emotion.",
+   "position": "mechanics",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part IV, Proposition VIII, par. 743",
+   "quote": "The knowledge of good and evil is nothing else but the emotions of pleasure or pain",
+   "stance": "Spinoza holds that knowing good and evil is being conscious of pleasure or pain, which register increase or loss of our power to persist.",
+   "position": "pleasure",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part IV, Prop. IX, par. 745",
+   "quote": "An emotion, whereof we conceive the cause to be with us at the present time, is stronger",
+   "stance": "Spinoza holds that an emotion's strength depends on how vividly its cause is conceived as present, so it can be analysed lawfully.",
+   "position": "mechanics",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Part IV, Prop. X, par. 749",
+   "quote": "Towards something future, which we conceive as close at hand, we are affected more intensely",
+   "stance": "Spinoza holds that nearness in time, past or future, strengthens our feeling, while very remote dates affect us equally faintly.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Part IV, Prop. XI, par. 752",
+   "quote": "An emotion towards that which we conceive as necessary is, when other conditions are equal, more intense",
+   "stance": "Spinoza argues that things conceived as necessary move us more than things conceived as possible or contingent, since we affirm their existence.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part IV, Prop. XIV, par. 760",
+   "quote": "A true knowledge of good and evil cannot check any emotion by virtue of being true",
+   "stance": "Spinoza holds that truth as such has no power over passion; knowledge restrains only insofar as it is itself a stronger emotion.",
+   "position": "limits",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Part IV, Prop. XV, par. 763",
+   "quote": "the desires arising from like emotions may be more vehement, than the desire which arises from a true knowledge of good and evil",
+   "stance": "Spinoza argues that desires driven by external causes can overpower and quench the desire born of true knowledge.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part IV, Prop. XVII, Note, par. 768",
+   "quote": "why it is that the true knowledge of good and evil stirs up conflicts in the soul, and often yields",
+   "stance": "Spinoza explains seeing the better and following the worse by the greater force of passions over true reason.",
+   "position": "weakness",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Part IV, Prop. XVII, Note, par. 770",
+   "quote": "it is necessary to know the power and the infirmity of our nature, before we can determine what reason can do",
+   "stance": "Spinoza denies that ignorance is better than knowledge and insists that human weakness must be understood to gauge reason's power.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Part IV, Prop. XVIII, Note, par. 774",
+   "quote": "As reason makes no demands contrary to nature, it demands, that every man should love himself",
+   "stance": "Spinoza holds that reason's dictates agree with nature, requiring self-love and the pursuit of one's real advantage.",
+   "position": "norm",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part IV, Prop. XVIII, Note, par. 776",
+   "quote": "to man there is nothing more useful than man",
+   "stance": "Spinoza holds that rational people seeking their own good would unite as if in one mind and body, desiring nothing for themselves they do not desire for others.",
+   "position": "political",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Part IV, Prop. XX, Note, par. 783",
+   "quote": "that a man, from the necessity of his own nature, should endeavour to become non--existent, is as impossible",
+   "stance": "Spinoza argues that no one kills himself from his own nature but only under the compulsion of external causes.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part IV, Prop. XXII, Corollary, par. 788",
+   "quote": "The effort for self--preservation is the first and only foundation of virtue.",
+   "stance": "Spinoza grounds all virtue in the striving to preserve one's being, identifying virtue with human power.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part IV, Prop. XXIV, par. 791",
+   "quote": "To act absolutely in obedience to virtue is in us the same thing as to act, to live",
+   "stance": "Spinoza equates virtuous action with living under the guidance of reason while seeking what is useful to oneself.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Part IV, Prop. XXVI, par. 795",
+   "quote": "Whatsoever we endeavour in obedience to reason is nothing further than to understand",
+   "stance": "Spinoza holds that reason aims only at understanding, sought for its own sake, and counts as useful only what serves it.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part IV, Prop. XXVIII, par. 799",
+   "quote": "The mind's highest good is the knowledge of God, and the mind's highest virtue is to know God.",
+   "stance": "Spinoza holds that God, the absolutely infinite being, is the highest object of understanding and so the mind's supreme good.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part IV, Prop. XXXI, par. 805",
+   "quote": "In so far as a thing is in harmony with our nature, it is necessarily good.",
+   "stance": "Spinoza defines good and bad relative to human nature: what agrees with it is useful and what is contrary to it is bad.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Part IV, Prop. XXXIV, Note, par. 815",
+   "quote": "all other causes of hatred depend solely on differences, and not on the agreement between men's natures.",
+   "stance": "Spinoza argues that conflict arises from the ways people differ through passion, never from what their natures share, even when they love the same thing.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part IV, Prop. XXXV, Corollary I, par. 818",
+   "quote": "among individual things nothing is more useful to man, than a man who lives in obedience to reason.",
+   "stance": "Spinoza holds that people guided by reason necessarily agree in nature and are supremely useful to one another, unlike people ruled by passion.",
+   "position": "rational",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Part IV, Prop. XXXV, Note, par. 820",
+   "quote": "men can provide for their wants much more easily by mutual help, and that only by uniting their forces",
+   "stance": "Spinoza, against satirists, theologians and misanthropes, affirms that social life brings far more good than harm despite human envy.",
+   "position": "natural",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Part IV, Prop. XXXVI, par. 821",
+   "quote": "The highest good of those who follow virtue is common to all, and therefore all can equally rejoice therein.",
+   "stance": "Spinoza holds that the highest good, knowing God, is non-rival and can be enjoyed equally by all, as it belongs to the mind's essence.",
+   "position": "contemplation",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part IV, Prop. XXXVII, par. 824",
+   "quote": "The good which every man, who follows after virtue, desires for himself he will also desire for other men",
+   "stance": "Spinoza argues that the virtuous wish their own good of understanding for others, the more so the more they know God.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Part IV, Prop. XXXVII, Note I, [827]",
+   "quote": "whatsoever we desire and do, whereof we are the cause in so far as we possess the idea of God, or know God, I set down to Religion.",
+   "stance": "Spinoza defines religion as whatever we desire and do as adequate causes through knowing God, and piety as the rationally engendered desire to do well.",
+   "position": "reason",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part IV, Prop. XXXVII, Note I, [827]",
+   "quote": "true virtue is nothing else but living in accordance with reason; while infirmity is nothing else but man's allowing himself to be led",
+   "stance": "Virtue is living by reason, and weakness is being determined by external things rather than by one's own nature.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Part IV, Prop. XXXVII, Note I, [829]",
+   "quote": "Still I do not deny that beasts feel: what I deny is, that we may not consult our own advantage and use them as we please",
+   "stance": "Beasts feel but differ from us in nature, so humans owe them no fellowship and may use them for human advantage.",
+   "position": "difference",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Part IV, Prop. XXXVII, Note II, [833]",
+   "quote": "Such a society established with laws and the power of preserving itself is called a State, while those who live under its protection are called citizens.",
+   "stance": "The State arises when society takes over each person's right to avenge and judge, securing harmony by laws backed by threats.",
+   "position": "contract",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Part IV, Prop. XXXVII, Note II, [833]",
+   "quote": "to pass laws sanctioned, not by reason, which is powerless in restraining emotion, but by threats",
+   "stance": "Civil law gets its force from threats, because reason alone cannot restrain the emotions.",
+   "position": "command",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Part IV, Prop. XXXVII, Note II, [832]",
+   "quote": "Every man exists by sovereign natural right, and, consequently, by sovereign natural right performs those actions which follow from the necessity of his own nature",
+   "stance": "In the state of nature each has a sovereign right to act, judge good and bad, and take revenge according to his own nature.",
+   "position": "state",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Part IV, Prop. XXXVII, Note II, [835]",
+   "quote": "there is nothing in the state of nature answering to justice and injustice. Such ideas are only possible in a social state",
+   "stance": "Justice and injustice exist only where common consent has settled what belongs to whom; they are extrinsic notions, not natural attributes.",
+   "position": "contract",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Part IV, Prop. XXXVII, Note II, [834]",
+   "quote": "Sin, then, is nothing else but disobedience, which is therefore punished by the right of the State only.",
+   "stance": "Sin is inconceivable in nature and is simply disobedience to the State's common determination of good and evil.",
+   "position": "disobedience",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Part IV, Prop. XXXIX, Note, [841]",
+   "quote": "I consider that a body undergoes death, when the proportion of motion and rest which obtained mutually among its several parts is changed.",
+   "stance": "Death is a change in the body's proportion of motion and rest, which may happen without the body becoming a corpse.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Part IV, Prop. XLI, [844]",
+   "quote": "Pleasure in itself is not bad but good: contrariwise, pain in itself is bad.",
+   "stance": "Pleasure, as an increase of the body's power, is good in itself and pain bad, though localized stimulation can be excessive and some pain can usefully check it.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Part IV, Prop. XLV, Note, [858]",
+   "quote": "to make use of what comes in our way, and to enjoy it as much as possible (not to the point of satiety",
+   "stance": "The wise man enjoys food, beauty, music and theatre moderately to nourish body and mind, against gloomy superstitious austerity.",
+   "position": "mean",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part IV, Prop. XLIV, Note, [852]",
+   "quote": "But, in reality, Avarice, Ambition, Lust, &c., are species of madness, though they may not be reckoned among diseases.",
+   "stance": "An emotion that fixes the mind obstinately on one object is a kind of madness, even when society does not call it so.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part IV, Prop. XLVI, Note, [861]",
+   "quote": "he, who strives to conquer hatred with love, fights his battle in joy and confidence",
+   "stance": "The rational person repays hatred with love, which quenches hatred and wins others by increasing their power.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part IV, Prop. XLVII, Note, [864]",
+   "quote": "these emotions show defective knowledge and an absence of power in the mind",
+   "stance": "Hope and fear are not good in themselves, and reason seeks to free us from them and to master fortune.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part IV, Prop. L, [869]",
+   "quote": "Pity, in a man who lives under the guidance of reason, is in itself bad and useless.",
+   "stance": "Pity is a pain that reason does not need in order to help others, though one moved neither by reason nor pity is inhuman.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Part IV, Prop. L, Note, [871]",
+   "quote": "all things follow from the necessity of the divine nature, and come to pass in accordance with the eternal laws and rules of nature",
+   "stance": "Understanding that all things follow necessarily removes grounds for hatred, contempt or pity and leaves one to do well and rejoice.",
+   "position": "natural",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Part IV, Prop. LII, Note, [878]",
+   "quote": "Self--approval is in reality the highest object for which we can hope.",
+   "stance": "The highest thing we can hope for is the self-approval that arises from rationally contemplating our own power of action.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part IV, Prop. LIII–LIV, [879]",
+   "quote": "Humility is not a virtue, or does not arise from reason.",
+   "stance": "Humility and repentance are not virtues, since they are pains arising from weakness rather than from understanding.",
+   "position": "revalued",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Part IV, Prop. LIV, Note, [884]",
+   "quote": "the prophets, who consulted the good, not of a few, but of all, so strenuously commended Humility, Repentance, and Reverence.",
+   "stance": "The prophets commended humility and repentance for their social usefulness in restraining the crowd and leading people toward reason.",
+   "position": "social",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Part IV, Prop. LVI, [888]",
+   "quote": "He, therefore, who is ignorant of himself, is ignorant of the foundation of all virtues, and consequently of all virtues.",
+   "stance": "Extreme pride or dejection shows ignorance of oneself and therefore great weakness of spirit.",
+   "position": "know",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part IV, Prop. LVII, Note, [894]",
+   "quote": "The laws of nature have regard to nature's general order, whereof man is but a part.",
+   "stance": "Man is only a part of nature, and human emotions are natural phenomena to be studied like any other, bad only relative to human use.",
+   "position": "animal",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Part IV, Prop. LVIII, Note, [897]",
+   "quote": "This sort of honour, then, is really empty, being nothing.",
+   "stance": "Honour may arise from reason, but honour resting on the fickle crowd's opinion breeds anxious rivalry and is empty.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Part IV, Prop. LIX, [900]",
+   "quote": "To all the actions, whereto we are determined by emotion wherein the mind is passive; we can be determined without emotion by reason.",
+   "stance": "Reason can move us to every action that passion does, so passive desires would be needless if people lived by reason.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part IV, Prop. LIX, Another Proof, [903]",
+   "quote": "no action, considered in itself alone, is either good or bad",
+   "stance": "An action is good or bad not in itself but according to the emotion or reason from which it arises.",
+   "position": "relative",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Part IV, Prop. LXII, note [912]",
+   "quote": "we can have but a very inadequate knowledge of the duration of things (II. xxxi.); and the periods of their existence",
+   "stance": "Because we know duration only through imagination, rational knowledge of future good is abstract and easily overpowered by desire for present things.",
+   "position": "limits",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Part IV, Prop. LXIII, note [915]",
+   "quote": "who strive not to guide men by reason, but so to restrain them that they would rather escape evil than love virtue",
+   "stance": "Spinoza condemns superstitious moralists who rule by fear instead of teaching virtue, and so make others as wretched as themselves.",
+   "position": "superstition",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Part IV, Prop. LXIII, note [918]",
+   "quote": "a judge, who condemns a criminal to death, not from hatred or anger but from love of the public well--being",
+   "stance": "A judge guided solely by reason may condemn to death out of concern for the public good, without hatred or anger.",
+   "position": "deterrence",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part IV, Prop. LXIV, corollary [921]",
+   "quote": "if the human mind possessed only adequate ideas, it would form no conception of evil.",
+   "stance": "Knowledge of evil is inadequate knowledge, so a mind with only adequate ideas would have no notion of evil.",
+   "position": "privation",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Part IV, Prop. LXVI, note [929]",
+   "quote": "wherefore I call the former a slave, and the latter a free man",
+   "stance": "The slave is one led by emotion or opinion, acting in ignorance, whereas the free man is led by reason and is his own master.",
+   "position": "inner",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Part IV, Prop. LXVI, note [929]",
+   "quote": "the latter is his own master and only performs such actions, as he knows are of primary importance in life",
+   "stance": "Freedom is self-mastery under reason, doing what one knows to matter most rather than being driven unknowingly by emotion.",
+   "position": "inner",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Part IV, Prop. LXVII [930]",
+   "quote": "A free man thinks of death least of all things; and his wisdom is a meditation not of death but of life.",
+   "stance": "The rational, free person does not dwell on death, since he directly seeks to live and preserve his being.",
+   "position": null,
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Part IV, Prop. LXVIII, note [935]",
+   "quote": "God forbade man, being free, to eat of the tree of the knowledge of good and evil",
+   "stance": "Spinoza reads the Fall as man's loss of freedom through imitating the emotions of beasts and acquiring fear and the knowledge of evil.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Part IV, Prop. LXIX, corollary [938]",
+   "quote": "The free man is as courageous in timely retreat as in combat",
+   "stance": "Courage shows itself as much in prudently avoiding danger as in overcoming it, since checking daring takes as much firmness as checking fear.",
+   "position": "mean",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Part IV, Prop. LXXI, note [945]",
+   "quote": "He who, by reason of his folly, knows not how to return benefits, is not ungrateful",
+   "stance": "True gratitude belongs to free men; refusing to be bought by gifts that serve vice shows constancy, not ingratitude.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Part IV, Prop. LXXII, proof [947]",
+   "quote": "if reason persuaded him to act thus, it would persuade all men to act in a similar manner",
+   "stance": "The free man keeps faith even to escape death, because a rational licence to deceive would universally destroy agreements and common laws.",
+   "position": "law-within",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Part IV, Prop. LXXIII [948]",
+   "quote": "The man, who is guided by reason, is more free in a State, where he lives under a general system of law",
+   "stance": "A rational person is freer living under common law in a state than independent in solitude.",
+   "position": "under-law",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Part IV, Prop. LXXIII, note [950]",
+   "quote": "the strong man has ever first in his thoughts, that all things follow from the necessity of the divine nature",
+   "stance": "Understanding that all follows from divine necessity shows that apparent evil and injustice come from our confused view, and frees us from hatred and anger.",
+   "position": "freedom",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Part IV, Appendix IV [956]",
+   "quote": "blessedness is nothing else but the contentment of spirit, which arises from the intuitive knowledge of God",
+   "stance": "Man's highest happiness lies in perfecting the understanding, which is to know God and what follows from his nature.",
+   "position": "contemplation",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part IV, Appendix VII [959]",
+   "quote": "It is impossible, that man should not be a part of nature, or that he should not follow her general order",
+   "stance": "Man is inescapably a part of nature, subject to its order and to external causes.",
+   "position": "animal",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Part IV, Appendix XVII [969]",
+   "quote": "providing for the poor is a duty, which falls on the State as a whole, and has regard only to the general advantage.",
+   "stance": "Relief of the poor exceeds any private person's means and is the responsibility of the whole state.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Part IV, Appendix XX [972]",
+   "quote": "it is certain that this is in harmony with reason, if the desire for physical union be not engendered solely by bodily beauty",
+   "stance": "Marriage accords with reason when grounded also in the wish to raise children wisely and in both partners' freedom of soul.",
+   "position": "marriage",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part IV, Appendix XIX [971]",
+   "quote": "every sort of love, which owns anything save freedom of soul as its cause, readily passes into hate",
+   "stance": "Lust and love not founded on freedom of soul easily turn into hatred or madness and breed discord.",
+   "position": "madness",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Part IV, Appendix IX [961]",
+   "quote": "for man in the preservation of his being and the enjoyment of the rational life there is nothing more useful than his fellow--man",
+   "stance": "Nothing is more useful to a person than others led by reason, so the best use of one's skill is to train people to live by their own reason.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Part IV, Appendix XXVI [978]",
+   "quote": "whatsoever there be in nature besides man, a regard for our advantage does not call on us to preserve",
+   "stance": "We can have no fellowship with non-human things, so we may preserve, destroy or adapt them for our own advantage.",
+   "position": "difference",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Part IV, Appendix XXIX [981]",
+   "quote": "they who know the true use of money, and who fix the measure of wealth solely with regard to their actual needs",
+   "stance": "Those who understand money's true use measure wealth by need and live content with little, unlike those who pursue gain for splendour.",
+   "position": "external",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Part IV, Appendix XXXI [983]",
+   "quote": "no pleasure can ever be evil, which is regulated by a true regard for our advantage.",
+   "stance": "Against superstition, pleasure that reason regulates is never evil, since it raises us to greater perfection and share in the divine nature.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Part IV, Appendix XXXII [984]",
+   "quote": "we shall bear with an equal mind all that happens to us in contravention to the claims of our own advantage",
+   "stance": "Knowing we are part of nature and have limited power, our understanding can calmly acquiesce in what necessarily befalls us.",
+   "position": "accept",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part V, Preface [988]",
+   "quote": "Yet the Stoics have thought, that the emotions depended absolutely on our will, and that we could absolutely govern them.",
+   "stance": "Spinoza rejects the Stoic and Cartesian claim of absolute dominion over the passions and seeks their remedies in the mind's knowledge alone.",
+   "position": "mechanics",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part V, Preface [988]",
+   "quote": "What clear and distinct conception has he got of thought in most intimate union with a certain particle of extended matter?",
+   "stance": "Spinoza attacks Descartes' pineal-gland union of mind and body as an obscure hypothesis, there being no common measure between volition and motion.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part V, Prop. I, par. 994",
+   "quote": "Even as thoughts and the ideas of things are arranged and associated in the mind, so are the modifications of body",
+   "stance": "Spinoza holds that the order of ideas in the mind and the order of affections in the body correspond exactly.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Part V, Prop. III, par. 998",
+   "quote": "An emotion, which is a passion, ceases to be a passion, as soon as we form a clear and distinct idea thereof.",
+   "stance": "Spinoza holds that clear understanding of a passion transforms it and lessens the mind's passivity to it.",
+   "position": "disturbance",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Part V, Prop. IV, Note, par. 1004",
+   "quote": "everyone has the power of clearly and distinctly understanding himself and his emotions, if not absolutely, at any rate in part",
+   "stance": "Spinoza holds that everyone can at least partly know himself and his emotions, and so become less subject to them.",
+   "position": "know",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Part V, Prop. IV, Note, par. 1004",
+   "quote": "the appetite through which a man is said to be active, and that through which he is said to be passive is one and the same",
+   "stance": "Spinoza holds that one and the same appetite is a passion under inadequate ideas and a virtue under adequate ones.",
+   "position": "essence",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Part V, Prop. VI, par. 1007",
+   "quote": "The mind has greater power over the emotions and is less subject thereto, in so far as it understands all things as necessary.",
+   "stance": "Spinoza holds that the mind gains power over its passions by understanding that all things are necessary.",
+   "position": "necessity",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Part V, Prop. VI, Note, par. 1009",
+   "quote": "the pain arising from the loss of any good is mitigated, as soon as the man who has lost it perceives",
+   "stance": "Spinoza holds that seeing a loss or condition as necessary softens the grief or pity it would otherwise arouse.",
+   "position": "natural",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Part V, Prop. VII, par. 1010",
+   "quote": "Emotions which are aroused or spring from reason, if we take account of time, are stronger than those",
+   "stance": "Spinoza holds that emotions born of reason outlast and finally outweigh those tied to absent particular objects, since reason's objects are always present.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Part V, Prop. X, Note, par. 1019",
+   "quote": "frame a system of right conduct, or fixed practical precepts, to commit it to memory, and to apply it",
+   "stance": "Spinoza advises that, lacking perfect knowledge of the emotions, we rehearse fixed rules of life until imagination is steeped in them and they are ready at need.",
+   "position": "practice",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Part V, Prop. X, Note, par. 1019",
+   "quote": "those, who cry out the loudest against the misuse of honour and the vanity of the world, are those who most greedily covet it",
+   "stance": "Spinoza holds that loud denunciation of honour betrays a frustrated craving for it, and that one should instead consider its right use.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part V, Prop. XVII and Corollary, par. 1035",
+   "quote": "Strictly speaking, God does not love or hate anyone. For God (by the foregoing Prop.) is not affected by any emotion",
+   "stance": "Spinoza holds that God is without passions, pleasure or pain, and so neither loves nor hates anyone.",
+   "position": "nature",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Part V, Prop. XVIII, Note, par. 1039",
+   "quote": "in so far as we understand the causes of pain, it to that extent (V. iii.) ceases to be a passion",
+   "stance": "Spinoza answers that knowing God to be the cause of pain does not warrant hating him, since understanding pain's causes turns it into pleasure.",
+   "position": "consolation",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part V, Prop. XIX, par. 1040",
+   "quote": "He, who loves God, cannot endeavour that God should love him in return.",
+   "stance": "Spinoza holds that true love of God seeks no love in return, for that would be wishing God not to be God.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Part V, Prop. XX, par. 1043",
+   "quote": "This love towards God is the highest good which we can seek for under the guidance of reason",
+   "stance": "Spinoza holds that love of God is the highest good, common to all, and grows rather than breeding envy as more share it.",
+   "position": "end",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part V, Prop. XX, Note, par. 1052",
+   "quote": "Now the power of the mind is defined by knowledge only, and its infirmity or passion is defined by the privation of knowledge only",
+   "stance": "Spinoza holds that the mind is active and strong in proportion to its adequate ideas, and passive in proportion to its ignorance.",
+   "position": "power",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Part V, Prop. XX, Note, par. 1052",
+   "quote": "spiritual unhealthiness and misfortunes can generally be traced to excessive love for something which is subject to many variations",
+   "stance": "Spinoza traces unhappiness to loving changeable things that no one can master, and finds the remedy in love of what is eternal.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Part V, Prop. XXI, par. 1055",
+   "quote": "The mind can only imagine anything, or remember what is past, while the body endures.",
+   "stance": "Spinoza holds that imagination and memory depend on the body and do not survive it.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Part V, Prop. XXIII, par. 1059",
+   "quote": "The human mind cannot be absolutely destroyed with the body, but there remains of it something which is eternal.",
+   "stance": "Spinoza holds that something of the mind, the idea of the body's essence in God, is eternal though the body perishes.",
+   "position": "intellect",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Part V, Prop. XXIII, Note, par. 1061",
+   "quote": "neither can eternity be defined in terms of time, or have any relation to time. But, notwithstanding, we feel and know that we are eternal.",
+   "stance": "Spinoza holds that eternity is not duration, and that the mind knows itself eternal through demonstration rather than memory.",
+   "position": "timeless",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part V, Prop. XXV, par. 1064",
+   "quote": "The highest endeavour of the mind, and the highest virtue is to understand things by the third kind of knowledge.",
+   "stance": "Spinoza holds that the mind's highest virtue is intuitive understanding of things from God's attributes.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Part V, Prop. XXVII, par. 1069",
+   "quote": "he who knows things by this kind of knowledge passes to the summit of human perfection, and is therefore",
+   "stance": "Spinoza holds that intuitive knowledge of God brings the highest perfection and the greatest peace of mind possible.",
+   "position": "contemplation",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Part V, Prop. XXIX, Note, par. 1074",
+   "quote": "Whatsoever we conceive in this second way as true or real, we conceive under the form of eternity",
+   "stance": "Spinoza holds that to conceive things as true is to conceive them as contained in God and necessary, under the form of eternity, not as located in time.",
+   "position": "unchanging",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part V, Prop. XXXII, Corollary, par. 1082",
+   "quote": "From the third kind of knowledge necessarily arises the intellectual love of God.",
+   "stance": "Spinoza holds that intuitive knowledge necessarily yields an intellectual love of God, understood as eternal rather than imagined as present.",
+   "position": "devotion",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Part V, Prop. XXXIV, Note [1089]",
+   "quote": "they confuse eternity with duration, and ascribe it to the imagination or the memory which they believe to remain after death.",
+   "stance": "Spinoza holds that people rightly sense the mind's eternity but mistake it for endless duration of imagination and memory.",
+   "position": "timeless",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Part V, Prop. XXXIV, Note [1089]",
+   "quote": "they are indeed conscious of the eternity of their mind, but that they confuse eternity with duration",
+   "stance": "Spinoza denies personal survival of memory and imagination after death while affirming an eternity of the mind.",
+   "position": "intellect",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Part V, Prop. XXXVI [1092]",
+   "quote": "the intellectual love of the mind towards God is part of the infinite love wherewith God loves himself.",
+   "stance": "Spinoza holds that the mind's intellectual love of God is part of God's own self-love, so God's love of men and men's love of God are identical.",
+   "position": "devotion",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part V, Prop. XXXV [1090]",
+   "quote": "God loves himself with an infinite intellectual love.",
+   "stance": "Spinoza holds that God, infinitely perfect, rejoices in himself with the idea of himself as cause, and in so loving himself loves man.",
+   "position": "nature",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Part V, Prop. XXXVI, Note [1095]",
+   "quote": "wherein our salvation, or blessedness, or freedom, consists: namely, in the constant and eternal love towards God",
+   "stance": "Spinoza locates salvation, blessedness and freedom in the constant and eternal intellectual love of God.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part V, Prop. XXXVI, Note [1096]",
+   "quote": "is potent, and more powerful than the universal knowledge, which I have styled knowledge of the second kind.",
+   "stance": "Spinoza holds that intuitive knowledge of particular things as depending on God moves the mind more than general demonstration does.",
+   "position": "direct",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Part V, Prop. XXXVIII, Note [1102]",
+   "quote": "death becomes less hurtful, in proportion as the mind's clear and distinct knowledge is greater",
+   "stance": "Spinoza holds that fear of death diminishes as understanding and love of God enlarge the enduring part of the mind.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part V, Prop. XL, Corollary and Note [1109]",
+   "quote": "the eternal part of the mind (V. xxiii. xxix.) is the understanding, through which alone we are said to act",
+   "stance": "Spinoza holds that the understanding is the active, eternal part of the mind, while the imagination is passive and perishes.",
+   "position": "intellect",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part V, Prop. XL, Note [1110]",
+   "quote": "so that all taken together at once constitute the eternal and infinite intellect of God.",
+   "stance": "Spinoza holds that minds, insofar as they understand, are eternal modes of thinking that together make up God's infinite intellect.",
+   "position": "cosmic",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Part V, Prop. XXXIX, Note [1106]",
+   "quote": "we primarily endeavour to bring it about, that the body of a child... may be changed into something else capable of very many activities",
+   "stance": "Spinoza holds that our first aim in life is to develop the child's body and mind so that intellect outweighs imagination and memory.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Part V, Prop. XLI, Note [1113]",
+   "quote": "it is not only by this hope, but also, and chiefly, by the fear of being horribly punished after death",
+   "stance": "Spinoza criticizes the multitude's piety as a burden borne only from hope of reward and fear of punishment after death.",
+   "position": "superstition",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part V, Prop. XLI, Proof [1112]",
+   "quote": "The first and only foundation of virtue, or the rule of right living is",
+   "stance": "Spinoza holds that virtue rests on seeking one's true interest by reason, and binds even without knowledge of the mind's eternity.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Part V, Prop. XLII [1115]",
+   "quote": "Blessedness is not the reward of virtue, but virtue itself",
+   "stance": "Spinoza holds that blessedness is virtue itself, and that rejoicing in it is what gives power to control lusts.",
+   "position": "beatitude",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Part V, Prop. XLII [1115]",
+   "quote": "neither do we rejoice therein, because we control our lusts, but, contrariwise, because we rejoice therein, we are able to control our lusts.",
+   "stance": "Spinoza holds that mastery of lust flows from joy in the love of God rather than earning it.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Part V, Prop. XLII, Note [1118]",
+   "quote": "the wise man, in so far as he is regarded as such, is scarcely at all disturbed in spirit",
+   "stance": "Spinoza contrasts the ignorant man, driven by lusts, with the wise man, who is conscious of self, God and things and enjoys lasting peace.",
+   "position": "sage",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Part V, Prop. XLII, Note [1119]",
+   "quote": "But all things excellent are as difficult as they are rare.",
+   "stance": "Spinoza concludes that the way to salvation is very hard and rarely found, yet it can be discovered.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  }
+ ]
+}

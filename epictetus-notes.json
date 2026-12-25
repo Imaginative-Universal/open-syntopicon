@@ -1,0 +1,2458 @@
+{
+ "parts": 11,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "notes": [
+  {
+   "idea": "mind",
+   "where": "Of the things which are in our power, par. 22",
+   "quote": "The rational faculty; for this is the only faculty that we have received which examines itself, what it is, and what power it has",
+   "stance": "Epictetus holds that reason alone examines itself and all other faculties, judging appearances and when each should be used.",
+   "position": "intellect",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Of the things which are in our power, par. 23",
+   "quote": "You may fetter my leg, but my will not even Zeus himself can overpower.",
+   "stance": "Epictetus holds that the will is in our own power and that no external force, not even God, can compel it.",
+   "position": "assent",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Of the things which are in our power, par. 23",
+   "quote": "What is mine, and what is not mine; and what is permitted to me, and what is not permitted to me.",
+   "stance": "Epictetus teaches that by knowing what is one's own, a person can meet death, chains and exile cheerfully and unhindered.",
+   "position": "inner",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "How a man on every occasion can maintain his proper character, par. 26",
+   "quote": "To the rational animal only is the irrational intolerable; but that which is rational is tolerable.",
+   "stance": "Epictetus holds that humans, as rational animals, can bear anything they judge reasonable and are pained most by the irrational.",
+   "position": "rational",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "How a man on every occasion can maintain his proper character, par. 27",
+   "quote": "nor, in a word, do we neglect looking after anything because we despair of reaching the highest degree.",
+   "stance": "Epictetus argues that natural dullness or inability to equal Socrates is no excuse for neglecting to improve oneself.",
+   "position": "self-cultivation",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "God being the father of all men, par. 29",
+   "quote": "body in common with the animals, and reason and intelligence in common with the gods, many incline to this kinship",
+   "stance": "Epictetus holds that humans are a mixture of animal body and divine reason, and that knowing descent from God forbids mean thoughts of oneself.",
+   "position": "microcosm",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "God being the father of all men, par. 30",
+   "quote": "some of us inclining to it become like wolves, faithless and treacherous and mischievous; some become like lions",
+   "stance": "Epictetus warns that those who incline to their bodily kinship degenerate into something like wolves, lions or foxes.",
+   "position": "beast-within",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Of progress or improvement, par. 33-34",
+   "quote": "Where then is progress? If any of you, withdrawing himself from externals, turns to his own will",
+   "stance": "Epictetus holds that real progress lies not in mastering books but in training one's will, desire, aversion and assent to conform to nature.",
+   "position": "moral",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Of progress or improvement, par. 33",
+   "quote": "What is the product of virtue? Tranquillity.",
+   "stance": "Epictetus holds that virtue yields tranquillity and happiness, which come only from not desiring or avoiding what lies outside the will.",
+   "position": "virtue-suffices",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Of progress or improvement, par. 34",
+   "quote": "For what else is tragedy than the perturbations ([Greek: pathae]) of men who value externals exhibited in this kind of poetry?",
+   "stance": "Epictetus reads tragedy as a display of the passions suffered by those who value external things, a fiction that can teach their unimportance.",
+   "position": "teaches",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Against the Academics, par. 37-38",
+   "quote": "when the man, though he has been confuted, is hardened like a stone, how shall we then be able to deal with him by argument?",
+   "stance": "Epictetus holds that argument cannot move one who refuses evident truths, a deadening of understanding and shame worse than bodily mortification.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Of providence, par. 40",
+   "quote": "Who is it then who has fitted this to that and that to this?",
+   "stance": "Epictetus argues that the fitting together of colour, sight and light shows a providential maker behind the world.",
+   "position": "ordered",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Of providence, par. 41",
+   "quote": "God had need of irrational animals to make use of appearances, but of us to understand the use of appearances.",
+   "stance": "Epictetus holds that animals merely use appearances while humans understand their use, and so have a different end.",
+   "position": "difference",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Of providence, par. 41",
+   "quote": "God has introduced man to be a spectator of God and of his works; and not only a spectator of them, but an interpreter.",
+   "stance": "Epictetus holds that the human end is to contemplate and interpret God's works and to live conformably to nature.",
+   "position": "rational",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Of providence, par. 42-43",
+   "quote": "Have you not received greatness of soul? Have you not received manliness? Have you not received endurance?",
+   "stance": "Epictetus holds that God has given us powers of endurance and greatness of soul to bear whatever happens without lamenting or blaming the gods.",
+   "position": "endurance",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Of providence, par. 43",
+   "quote": "He has given us these faculties free from hindrance, subject to no compulsion, unimpeded, and has put them entirely in our own power",
+   "stance": "Epictetus holds that God has placed our faculties wholly in our own power, reserving none to hinder them.",
+   "position": "free",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Akin to God, par. 45",
+   "quote": "Friends, wait for God: when he shall give the signal and release you from this service, then go to him",
+   "stance": "Epictetus answers students who would cast off the body that they must not depart life without reason but endure their post until God releases them.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Of contentment, par. 49",
+   "quote": "For he is free to whom everything happens according to his will, and whom no man can hinder.",
+   "stance": "Epictetus holds that freedom is not getting whatever one fancies but learning to wish that things happen as they do.",
+   "position": "necessity",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Of contentment, par. 49-51",
+   "quote": "to be instructed is this, to learn to wish that everything may happen as it does.",
+   "stance": "Epictetus teaches willing acceptance of what the divine disposer and the Fates have ordained, the part yielding to the whole.",
+   "position": "accept",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Of contentment, par. 47-49",
+   "quote": "The wise and good man then, after considering all these things, submits his own mind to him who administers the whole",
+   "stance": "Epictetus surveys views on whether gods exist and care for us, and has the wise man submit to a providential administrator of the whole.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "How everything may be done acceptably to the gods, par. 53",
+   "quote": "Slave yourself, will you not bear with your own brother, who has Zeus for his progenitor",
+   "stance": "Epictetus tells a master that his slave is his brother by descent from Zeus, and that purchase rests on the wretched laws of dead men.",
+   "position": "conventional",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "What philosophy promises, par. 55",
+   "quote": "For as the carpenter's material is wood, and that of the statuary is copper, so the matter of the art of living is each man's life.",
+   "stance": "Epictetus holds that philosophy is an art of living that secures no external thing but keeps one's governing part conformable to nature.",
+   "position": "way-of-life",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Not to be angry with the errors of others, par. 59",
+   "quote": "should we not destroy him? If you speak thus you will see how inhuman this is",
+   "stance": "Epictetus holds that wrongdoers are blinded about good and bad and should be pitied rather than destroyed or hated.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Not to be angry with the errors of others, par. 59",
+   "quote": "The thief does not know wherein man's good consists, but he thinks that it consist in having fine clothes",
+   "stance": "Epictetus holds that wrongdoing comes from mistaking where the good lies, a mistake the angry victim shares.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Discourses, chapter before 'How We Should Behave to Tyrants', par. 60",
+   "quote": "What then will he not chain and not take away? The will. This is why the ancients taught the maxim, Know thyself.",
+   "stance": "Epictetus reads 'Know thyself' as recognising that the will is the one thing in us a tyrant cannot chain or take away.",
+   "position": "know",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "How We Should Behave to Tyrants, par. 63",
+   "quote": "It is not possible that what is by nature free can be disturbed by anything else, or hindered by any other thing than by itself.",
+   "stance": "Epictetus holds that the will is free by nature, so that only its own opinions, never a tyrant, can disturb or hinder it.",
+   "position": "inner",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Against Those Who Wish to Be Admired, par. 68",
+   "quote": "Are they not those of whom you are used to say that they are mad? Well, then, do you wish to be admired by madmen?",
+   "stance": "Epictetus mocks the wish to be admired, since it seeks esteem from people the seeker himself calls mad.",
+   "position": "vanity",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "On Praecognitions, par. 70",
+   "quote": "Praecognitions are common to all men, and praecognition is not contradictory to praecognition.",
+   "stance": "Epictetus holds that all people share consistent basic notions of good and right, and that disputes arise only in applying them to particular cases.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "On Praecognitions, par. 71",
+   "quote": "Education is the learning how to adapt the natural praecognitions to the particular things conformably to nature",
+   "stance": "Epictetus defines education as learning to apply natural notions to particulars and to distinguish what is in our power from what is not.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "On Praecognitions, par. 72",
+   "quote": "what is he to me if he allows me to be in the condition in which I am? I now begin to hate him.",
+   "stance": "Epictetus argues that placing the good in externals would turn piety into resentment, since Zeus would seem to neglect those who suffer loss.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "How We Should Struggle with Circumstances, par. 75",
+   "quote": "God, like a trainer of wrestlers, has matched you with a rough young man. For what purpose?",
+   "stance": "Epictetus teaches that difficulties are God's training, which show what a person is and can make him a victor.",
+   "position": "learning",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "On the Same, par. 79",
+   "quote": "Has he not given to you what is your own free from hindrance and free from impediment",
+   "stance": "Epictetus holds that Zeus has already given sufficient directions by making our own things unhindered and bidding us not desire what belongs to others.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "On the Same, par. 80",
+   "quote": "If I have set my admiration on the poor body, I have given myself up to be a slave",
+   "stance": "Epictetus holds that whoever prizes body or possessions enslaves himself, since a master can seize him by whatever he guards.",
+   "position": "inner",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "On the Same, par. 81",
+   "quote": "it is we who squeeze ourselves, who put ourselves in straits; that is, our opinions squeeze us and put us in straits.",
+   "stance": "Epictetus holds that our distress and sense of insult come from our own opinions, not from outside events or revilers.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "In How Many Ways Appearances Exist, par. 84",
+   "quote": "What aid, then, can we find against habit? The contrary habit.",
+   "stance": "Epictetus advises combating a troubling habit of judgment with the opposite habit and with disciplined reason.",
+   "position": "practice",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "In How Many Ways Appearances Exist, par. 85",
+   "quote": "I cannot escape from death. Shall I not escape from the fear of death, but shall I die lamenting and trembling?",
+   "stance": "Epictetus argues that since death cannot be avoided, what we can and should escape is the fear of it.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "That We Ought Not to Be Angry with Men, par. 89",
+   "quote": "She thought that to indulge her passion and take vengeance on her husband was more profitable than to spare her children.",
+   "stance": "Epictetus holds that Medea's passion was a mistaken judgment about what was profitable, which would cease if she were shown the error.",
+   "position": "judgment",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "That We Ought Not to Be Angry with Men, par. 90",
+   "quote": "whoever remembers this will not be angry with any man, will not be vexed at any man, will not revile or blame any man",
+   "stance": "Epictetus holds that wrongdoers act on deceptive appearances and harm themselves, so they merit pity rather than anger or blame.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "That We Ought Not to Be Angry with Men, par. 92",
+   "quote": "see if it is not in social community, in fidelity, in modesty, in steadfastness, in intelligence.",
+   "stance": "Epictetus holds that humans differ from storks not in body or dwellings but in understanding and moral character, whose destruction destroys the man.",
+   "position": "rational",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "On Constancy (or Firmness), par. 94",
+   "quote": "The being (nature) of the good is a certain will; the being of the bad is a certain kind of will.",
+   "stance": "Epictetus locates good and evil in the will, with externals only the material on which it works through right or perverse opinions.",
+   "position": "will",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "On Constancy (or Firmness), par. 96",
+   "quote": "\"Anytus and Melitus can kill me, but they cannot hurt me.\"",
+   "stance": "Epictetus cites Socrates to show that stronger men can destroy the body but cannot harm the good person.",
+   "position": "unharmed",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "On Constancy (or Firmness), par. 98",
+   "quote": "A man who shall apply them, one who by his acts shall bear testimony to his words.",
+   "stance": "Epictetus says what is wanted is not more Stoic arguments but someone who proves them by how he acts.",
+   "position": "way-of-life",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "That Confidence (Courage) Is Not Inconsistent with Caution, par. 105",
+   "quote": "Confidence (courage) then ought to be employed against death, and caution against the fear of death.",
+   "stance": "Epictetus teaches that we should be confident about things outside the will and cautious about the will's own acts, the reverse of common practice.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "That Confidence (Courage) Is Not Inconsistent with Caution, par. 106",
+   "quote": "we should rather believe the philosophers who say that the educated only are free.",
+   "stance": "Epictetus holds that freedom is release from error, fear and sorrow, which legal manumission cannot give and only education can.",
+   "position": "inner",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Of Tranquillity, par. 108",
+   "quote": "If you choose not to be restrained or compelled, who shall compel you to desire what you think that you ought not to desire?",
+   "stance": "Epictetus holds that whoever keeps to what is in his own power is naturally free, and no one can compel his desires or aversions.",
+   "position": "inner",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Of Tranquillity, par. 110",
+   "quote": "when you have subjected to externals what is your own, then be a slave and do not resist",
+   "stance": "Epictetus says that whoever subjects what is his own to externals such as body and property makes himself a slave.",
+   "position": "inner",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "How Magnanimity Is Consistent with Care, par. 113",
+   "quote": "Where shall I seek the good and the bad? Within, in the things which are my own.",
+   "stance": "Epictetus locates good and bad only in what is in the will's power, holding externals to be indifferent though their use is not.",
+   "position": "will",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "How Magnanimity Is Consistent with Care, par. 113",
+   "quote": "But to use carefully and dexterously the cast of the dice, this is my business.",
+   "stance": "Epictetus compares life to dice: what falls to us is not ours to decide, but skilful use of it is.",
+   "position": "mastery",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "How Magnanimity Is Consistent with Care, par. 114",
+   "quote": "knowing that what has been produced must also perish: for I am not an immortal being, but a man, a part of the whole",
+   "stance": "Epictetus holds that one should meet death without fear or blame, as a mortal part of the whole whose manner of passing is indifferent.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "How Magnanimity Is Consistent with Care, par. 115",
+   "quote": "as a foot is no longer a foot if it is detached from the body, so you are no longer a man",
+   "stance": "Epictetus holds that a man is essentially part of the city of gods and men, so sickness, danger and death may be accepted for the sake of the whole.",
+   "position": "political",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Of Indifference, par. 118",
+   "quote": "if I knew that it was fated (in the order of things) for me to be sick, I would even move towards it",
+   "stance": "Epictetus quotes Chrysippus with approval: we choose what suits our nature while the future is unknown, but would willingly go toward what we knew was fated.",
+   "position": "accept",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "How We Ought to Use Divination, par. 120",
+   "quote": "Have I not within me a diviner who has told me the nature of good and of evil",
+   "stance": "Epictetus holds that diviners can foretell only external events, while duty and the knowledge of good and evil need no divination.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "How We Ought to Use Divination, par. 122",
+   "quote": "you are a portion separated from the Deity; you have in yourself a certain portion of him.",
+   "stance": "Epictetus teaches that each human being carries God within, who sees and hears all and is polluted by impure thoughts and deeds.",
+   "position": "within",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "That When We Cannot Fulfil That Which the Character of a Man Promises, par. 127",
+   "quote": "Then by the rational faculty from whom are we separated? From wild beasts. And from what others? From sheep",
+   "stance": "Epictetus holds that reason separates humans from beasts, and that by gluttony, lewdness or violence a person sinks to the level of sheep or wild beasts.",
+   "position": "difference",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "That When We Cannot Fulfil That Which the Character of a Man Promises, par. 127",
+   "quote": "Thus modest actions preserve the modest man, and immodest actions destroy him",
+   "stance": "Epictetus holds that each character is preserved and strengthened by acts of its own kind and destroyed by contrary acts.",
+   "position": "virtue",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "That When We Cannot Fulfil That Which the Character of a Man Promises, par. 128",
+   "quote": "philosophers admonish us not to be satisfied with learning only, but also to add study, and then practice.",
+   "stance": "Epictetus argues that doctrines merely learned and recited are useless unless practised and digested into conduct against contrary habits.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "How We May Discover the Duties of Life from Names, par. 130",
+   "quote": "you are a citizen of the world, and a part of it, not one of the subservient (serving), but one of the principal (ruling) parts",
+   "stance": "Epictetus holds that a rational being is a citizen of the world who deliberates never as detached but always with reference to the whole.",
+   "position": "cosmopolitan",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "How We May Discover the Duties of Life from Names, par. 132",
+   "quote": "for each of such names, if it comes to be examined, marks out the proper duties.",
+   "stance": "Epictetus derives duties from one's names and roles, such as man, son, brother, senator, youth or old man.",
+   "position": "station",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "How We May Discover the Duties of Life from Names, par. 131",
+   "quote": "To consider that everything which is the son's belongs to the father, to obey him in all things",
+   "stance": "Epictetus holds that a son owes his father obedience and a brother owes concessions, giving up externals to gain goodness of disposition.",
+   "position": "filial",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "How We May Discover the Duties of Life from Names, par. 133",
+   "quote": "since that man has hurt himself by doing an unjust act to me, shall I not hurt myself by doing some unjust act to him?",
+   "stance": "Epictetus rejects returning injury for injury, since the wrongdoer harms his own will and retaliation would harm one's own.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "What the Beginning of Philosophy Is, par. 135",
+   "quote": "as to good and evil, and beautiful and ugly, and becoming and unbecoming, and happiness and misfortune",
+   "stance": "Epictetus holds that everyone has innate preconceptions of good and evil, unlike technical notions, but errs through conceit in applying them to particulars.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "What the Beginning of Philosophy Is, par. 136",
+   "quote": "this is the beginning of philosophy, a perception of the disagreement of men with one another, and an inquiry into the cause",
+   "stance": "Epictetus says philosophy begins in awareness of one's weakness and of human disagreement, and seeks a rule superior to mere seeming.",
+   "position": "examined",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "What the Beginning of Philosophy Is, par. 137",
+   "quote": "Is then pleasure anything secure? No. Take it then and throw it out of the scale",
+   "stance": "Epictetus argues that pleasure cannot be the good because it is insecure and not worthy of confidence or elation.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Of Disputation or Discussion, par. 139",
+   "quote": "Do you also show the illiterate man the truth, and you will see that he follows.",
+   "stance": "Epictetus holds that a disputant should guide the unlearned to truth as one guides a lost traveller, without abuse, after the example of Socrates.",
+   "position": "elenchus",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "On Anxiety, par. 143",
+   "quote": "If he did not want something which is not in his power, how could he be anxious?",
+   "stance": "Epictetus holds that anxiety and fear arise from disordered desire and aversion toward things outside our power.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book 2, ch. 13 (On anxiety), 146",
+   "quote": "Because no good man laments or groans or weeps, no good man is pale and trembles",
+   "stance": "Epictetus holds that anxiety and lamentation show a man is not yet good, since they come from caring about what belongs to others.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book 2, To Naso, 149",
+   "quote": "May it not then in philosophy also not be sufficient to wish to be wise and good",
+   "stance": "Epictetus argues that, as in any art, becoming wise and good requires learning definite things and not merely wishing it.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book 2, To Naso, 149",
+   "quote": "we ought first to learn that there is a God and that he provides for all things",
+   "stance": "Epictetus reports the philosophers' teaching that a provident God knows our thoughts and that whoever would obey the gods must imitate their faithfulness, freedom and beneficence.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book 2, To Naso, 148",
+   "quote": "he must adapt his wish ([Greek: boulaesin]) to what is going on",
+   "stance": "Epictetus defines the philosopher's work as fitting one's wishes to events so as to live without fear or perturbation while keeping one's relations to others.",
+   "position": "way-of-life",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book 2, To those who persist in what they have determined, 151",
+   "quote": "We ought to keep not to all our determinations, but to those which are right",
+   "stance": "Epictetus holds that firmness of will is a virtue only when the judgment beneath it is sound; otherwise it is the tone of madness.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book 2, That we do not strive to use our opinions about good and evil, 154",
+   "quote": "Where is the good? In the will. Where is the evil? In the will.",
+   "stance": "Epictetus places good and evil solely in the will and counts everything independent of it as neither.",
+   "position": "will",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book 2, That we do not strive to use our opinions about good and evil, 154",
+   "quote": "if in the cases which you have studied, in those you have improved; but in those which you have not studied",
+   "stance": "Epictetus says people stay like the crowd wherever they have not practised, having drilled sophisms or performance but not their judgments about good and evil.",
+   "position": "practice",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book 2, That we do not strive to use our opinions about good and evil, 155",
+   "quote": "What then happens when we think the things, which are coming on us, to be evils?",
+   "stance": "Epictetus holds that fear and anxiety follow necessarily from judging externals to be evils.",
+   "position": "judgment",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book 2, That we do not strive to use our opinions about good and evil, 156",
+   "quote": "To keep a man's own, not to claim that which belongs to others, but to use what is given",
+   "stance": "Epictetus states the divine law as keeping to one's own, using what is given and surrendering it readily and thankfully when it is taken.",
+   "position": "divine",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book 2, How we must adapt preconceptions to particular cases, 161",
+   "quote": "it is impossible for a man to begin to learn that which he thinks that he knows",
+   "stance": "Epictetus makes casting off self-conceit the first business of the philosopher.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book 2, How we must adapt preconceptions to particular cases, 161",
+   "quote": "it is not possible to adapt preconceptions to their correspondent objects if we have not distinguished (analyzed) them",
+   "stance": "Against Theopompus, Epictetus argues that natural preconceptions of good or health cannot be applied to cases until they are analysed.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book 2, How we should struggle against appearances, 163",
+   "quote": "Every habit and faculty is maintained and increased by the corresponding actions",
+   "stance": "Epictetus holds that habits grow by acting and weaken by abstaining, so each angry or greedy response hardens a disease of the soul until patient practice destroys it.",
+   "position": "practice",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book 2, How we should struggle against appearances, 167",
+   "quote": "Appearances, wait for me a little; let me see who you are, and what you are about",
+   "stance": "Epictetus counsels delaying assent to vivid appearances and testing them before they carry one away.",
+   "position": "suspend",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book 2, How we should struggle against appearances, 168",
+   "quote": "For take away the fear of death, and suppose as many thunders and lightnings as you please",
+   "stance": "Epictetus holds that a storm is terrifying only as an appearance, and without fear of death the ruling faculty stays calm.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book 2, Of inconsistency, 172",
+   "quote": "in the case of most errors for this reason chiefly they are induced to confess them",
+   "stance": "Epictetus observes that people confess faults they imagine involuntary, such as timidity, but never injustice, because they are confused about good and evil.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book 2, On friendship, 175",
+   "quote": "To love, then, is only in the power of the wise.",
+   "stance": "Epictetus argues that only one who can tell good from bad is able to love, since we love what we earnestly take to be good.",
+   "position": "friendship",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book 2, On friendship, 176",
+   "quote": "every animal is attached to nothing so much as to its own interests",
+   "stance": "Epictetus holds that every animal will turn against kin and even gods when they seem to obstruct its interest, so interest must be placed where virtue is.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book 2, On friendship, 177",
+   "quote": "If then I am there where my will is, then only shall I be a friend such as I ought to be",
+   "stance": "Epictetus holds that only if one identifies the I with the will, not flesh or externals, can one keep faith as friend, son and father.",
+   "position": "true-self",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book 2, On friendship, 178",
+   "quote": "there was cast between them (as between dogs) a bit of meat, a handsome woman",
+   "stance": "Epictetus traces the Trojan and other wars to the same error of placing one's interest in external things.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book 2, On friendship, 179",
+   "quote": "But a necklace came between them: and what is a necklace? It is the opinion about such things.",
+   "stance": "Epictetus holds that marriage and kinship give no security of affection while opinions about externals can break them, as with Eriphyle.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book 2, On friendship, 179",
+   "quote": "being well convinced of Plato's doctrine that every mind is deprived of truth unwillingly",
+   "stance": "Epictetus says one should be gentle and forgiving toward those unlike oneself, since their error about the greatest things is unwilling ignorance.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book 2, On the power of speaking, 181",
+   "quote": "We must not say then that there is no faculty of expression",
+   "stance": "Epictetus affirms that eloquence is a real gift of God, which only the impious or timid would deny, though it is not the highest.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book 2, On the power of speaking, 182",
+   "quote": "What faculty is it which opens and closes the eyes, and turns them away from objects",
+   "stance": "Epictetus argues that the will is the supreme faculty, which uses and judges all the others, including sense and speech.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Discourses, on the faculty of speaking, 183",
+   "quote": "For it is this which uses the other (the power of speaking), and all the other faculties both small and great.",
+   "stance": "Epictetus holds that the rightly ordered will is the most excellent thing, governing every other faculty and deciding whether a person is good or bad, happy or unhappy.",
+   "position": "assent",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Discourses, on the faculty of speaking, 184",
+   "quote": "some persons captivated by these very things abide in them, one captivated by the expression, another by syllogisms, another again by sophisms",
+   "stance": "Epictetus warns that eloquence and logic are only inns on the road, and that lingering in them forfeits philosophy's purpose of purging the will and living one's civic and family life.",
+   "position": "way-of-life",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Discourses, That logic is necessary, 192",
+   "quote": "you yourself are admitting that logic is necessary, if without it you cannot know so much as this",
+   "stance": "Epictetus argues that logic is necessary because without it one cannot even judge an argument about whether logic is necessary.",
+   "position": "organon",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Discourses, Of finery in dress, 194",
+   "quote": "What then makes a man beautiful? Is it not the possession of the excellence of a man?",
+   "stance": "Epictetus teaches the young rhetorician that each kind is beautiful by its own natural excellence, so human beauty is virtue, not adornment.",
+   "position": "good",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Discourses, In what a man ought to be exercised, 196",
+   "quote": "an affect is produced in no other way than by a failing to obtain that which a man desires or falling into that which a man would wish to avoid",
+   "stance": "Epictetus makes the training of desire and aversion the most urgent study, since every perturbation comes from their frustration.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Discourses, In what a man ought to be exercised, 196",
+   "quote": "I ought to maintain the relations ([Greek: scheseis]) natural and acquired, as a pious man, as a son, as a father, as a citizen.",
+   "stance": "Epictetus holds that freedom from passion must not make one a statue: one must fulfil the duties of one's natural and acquired relations.",
+   "position": "station",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Discourses, In what a man ought to be exercised, 198",
+   "quote": "But when the vessel is sinking, you come to me and hoist the sails.",
+   "stance": "Epictetus rebukes students who pursue sophistical puzzles and reputation for learning before they have mastered their own passions.",
+   "position": "way-of-life",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Discourses, What is the matter on which a good man should be employed, 200",
+   "quote": "the soul will never reject the manifest appearance of the good, any more than persons will reject Caesar's coin",
+   "stance": "Epictetus holds that the soul by nature is drawn to whatever manifestly appears good, as it assents to what appears true, and that this moves both men and God.",
+   "position": "end",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Discourses, What is the matter on which a good man should be employed, 203",
+   "quote": "For what is weeping and lamenting? Opinion. What is bad fortune? Opinion.",
+   "stance": "Epictetus holds that grief, misfortune, strife and impiety are nothing but opinions that wrongly treat things outside the will as good or bad.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Discourses, How we must exercise ourselves against appearances, 211",
+   "quote": "Affliction is a thing which depends on the will: it is an evil.",
+   "stance": "Epictetus holds that events outside the will are not evils, while distress at them is a voluntary judgment added to the bare fact and can be trained away.",
+   "position": "judgment",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Discourses, How we must exercise ourselves against appearances, 211",
+   "quote": "because he has taken from that which befalls you the power of being evils? because it is in your power to be happy",
+   "stance": "Epictetus defends Zeus against complaint, since God gave humans endurance and made external misfortunes incapable of being evils.",
+   "position": "theodicy",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Discourses, To the administrator who was an Epicurean, 208",
+   "quote": "there must first exist a certain substance or nature ([Greek: ousia]) of good, by obtaining which we shall have pleasure in the soul",
+   "stance": "Epictetus argues against the Epicurean that pleasure of soul presupposes a prior good, which on Epicurean terms could only be bodily.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Discourses, To the administrator who was an Epicurean, 209",
+   "quote": "Free, noble, modest; for what other animal blushes? what other is capable of receiving the appearance (the impression) of shame?",
+   "stance": "Epictetus holds that humans are by nature free, noble and modest, with pleasure meant to serve activity in accord with that nature.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Discourses, To a certain rhetorician who was going up to Rome, 214",
+   "quote": "For to every man the cause of his acting is opinion.",
+   "stance": "Epictetus holds that opinions cause all actions and determine how one fares, so they must be examined rather than merely trusted.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Discourses, To a certain rhetorician who was going up to Rome, 215",
+   "quote": "if you possess many things you have need of others: whether you choose or not, you are poorer than I am.",
+   "stance": "Epictetus claims that the man with firm mind and few needs is richer than the owner of many possessions.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Discourses, To a certain rhetorician who was going up to Rome, 215",
+   "quote": "Let us examine one another: if I have any bad opinion, take it away; if you have any, show it.",
+   "stance": "Epictetus holds that truly meeting a philosopher means mutual examination and refutation of opinions, not a sightseeing visit.",
+   "position": "elenchus",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Discourses, In what manner we ought to bear sickness, 220",
+   "quote": "It was for this that I exercised myself, for this I disciplined myself.",
+   "stance": "Epictetus holds that fever, hunger and pain are the test of philosophical training, to be borne well without blaming God or man.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Discourses, In what manner we ought to bear sickness, 221",
+   "quote": "is it that you are near the severance of the soul and the body? what harm is there in this?",
+   "stance": "Epictetus holds that death is no harm and should be awaited nobly, since it will come sooner or later in any case.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Discourses, In what manner we ought to bear sickness, 221",
+   "quote": "except the will nothing is good nor bad; and that we ought not to lead events, but to follow them.",
+   "stance": "Epictetus lays down that good and evil lie only in the will, and that events are to be followed rather than directed.",
+   "position": "assent",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Discourses, About exercise, 223",
+   "quote": "we ought to oppose to this habit a contrary habit, and where there is great slipperiness in the appearances",
+   "stance": "Epictetus holds that entrenched habits of desire must be overcome by constant practice of contrary habits, without showy feats.",
+   "position": "practice",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Discourses, What solitude is, 225",
+   "quote": "to be able to be sufficient for himself and to be his own companion.",
+   "stance": "Epictetus holds that though humans are naturally social, one should, like Zeus, be able to converse with oneself and review one's own progress.",
+   "position": "reliance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Discourses, What solitude is, 225",
+   "quote": "Zeus dwells with himself, and is tranquil by himself, and thinks of his own administration and of its nature",
+   "stance": "Epictetus presents Zeus, alone at the world conflagration, as tranquilly self-sufficient in thought and a model for the solitary person.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "On solitude, ¶230 (Certain Miscellaneous Matters)",
+   "quote": "Man, if you are anything, both walk alone and talk to yourself, and do not hide yourself in the chorus.",
+   "stance": "Epictetus urges each person to stand alone and examine himself so as to know who he is, not hiding in the crowd.",
+   "position": "know",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Certain Miscellaneous Matters, ¶232",
+   "quote": "Is there not modesty ([Greek: aidos]), fidelity, justice? Show yourself superior in these, that you may be superior as a man.",
+   "stance": "Epictetus holds that human superiority lies not in rank or possessions but in the excellences proper to a human being: modesty, fidelity and justice.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "That we ought to proceed with circumspection to everything, ¶234",
+   "quote": "In every act consider what precedes and what follows, and then proceed to the act.",
+   "stance": "Epictetus teaches that one must weigh the antecedents, consequences and costs of an undertaking before beginning, or else abandon it basely.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "That we ought to proceed with circumspection to everything, ¶235",
+   "quote": "if you would gain in exchange for these things freedom from perturbations, liberty, tranquillity.",
+   "stance": "Epictetus presents philosophy as a whole way of life that demands giving up rank and comforts in exchange for tranquillity and freedom.",
+   "position": "way-of-life",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "That we ought with caution to enter into familiar intercourse with men, ¶239",
+   "quote": "every day like wax in the sun there will be melted away whatever you inscribe on your minds in the school.",
+   "stance": "Epictetus warns that old habits and common company undo fragile new convictions, so beginners must withdraw and practise different habits.",
+   "position": "practice",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "That we ought with caution to enter into familiar intercourse with men, ¶239",
+   "quote": "Because they utter these useless words from their real opinions; but you utter your elegant words only from your lips",
+   "stance": "Epictetus says the vulgar prevail over students because a sincerely held judgment is strong, while borrowed philosophical talk is lifeless.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "On Providence, ¶241",
+   "quote": "this is a law of nature, that the superior has an advantage over the inferior in that in which he is superior",
+   "stance": "Epictetus defends Providence by arguing that each gets the advantage in what he excels at, and the virtuous receive the better goods.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "On Providence, ¶242",
+   "quote": "we must not get rid of poverty, but of the opinion about poverty, and then we shall be happy.",
+   "stance": "Epictetus holds that calling a misfortune an evil is a judgment added from outside, and removing that judgment brings happiness.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "About Cynicism, ¶247",
+   "quote": "he is sent a messenger from Zeus to men about good and bad things, to show them that they have wandered",
+   "stance": "Epictetus describes the true Cynic as a divinely sent messenger and scout who reports to humanity where good and evil really lie.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "About Cynicism, ¶245",
+   "quote": "But the Cynic instead of all these things must use modesty as his protection",
+   "stance": "Epictetus requires the Cynic to live with nothing to hide, with modesty serving as his only house and door.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "About Cynicism, ¶248",
+   "quote": "you seek for prosperity and happiness where they are not, and if another shows you where they are, you do not believe him.",
+   "stance": "Epictetus, voicing the Cynic, holds that happiness is not found in the body, possessions, office or royal power.",
+   "position": "virtue-suffices",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "About Cynicism, ¶253",
+   "quote": "who is able to compel you to assent to that which appears false? No man.",
+   "stance": "Epictetus argues that the body is a slave to every stronger thing, but assent, desire and impulse are naturally free.",
+   "position": "inner",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "That we ought not to be moved by a desire of those things which are not in our power, ¶255",
+   "quote": "God has made all men to be happy, to be free from perturbations. For this purpose he has given means to them",
+   "stance": "Epictetus holds that God cares for humans like a father and made them for happiness, so unhappiness is their own fault.",
+   "position": "love",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "That we ought not to be moved by a desire of those things which are not in our power, ¶256",
+   "quote": "the sorrow of another is another's sorrow; but my sorrow is my own.",
+   "stance": "Epictetus holds that one should end one's own grief by every means but relieve another's only so far as does not fight God's order.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "That we ought not to be moved by a desire of those things which are not in our power, ¶257",
+   "quote": "every man's life is a kind of warfare, and it is long and diversified. You must observe the duty of a soldier",
+   "stance": "Epictetus teaches that each person must keep his assigned post and obey God as a soldier obeys a general.",
+   "position": "divine",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "That we ought not to be moved by a desire of those things which are not in our power, ¶257",
+   "quote": "Do you seek a reward for a good man greater than doing what is good and just?",
+   "stance": "Epictetus holds that a good man acts for the sake of doing right, which is its own reward.",
+   "position": "only-good",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "That we ought not to be moved by a desire of those things which are not in our power, ¶258",
+   "quote": "remind yourself in like manner, that he whom you love is mortal, and that what you love is nothing of your own",
+   "stance": "Epictetus counsels restraining affection by remembering that loved ones are mortal and only lent for a season.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "That we ought not to be moved by a desire of those things which are not in our power, ¶258",
+   "quote": "You will not exist, but you will be something else, of which the world now has need",
+   "stance": "Epictetus holds that death is not destruction but a natural change into something else within the world's economy.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "That we ought not to be moved by a desire of those things which are not in our power, ¶259",
+   "quote": "contend against it by the aid of reason, conquer it: do not allow it to gain strength",
+   "stance": "Epictetus teaches that the first painful appearance cannot be prevented, but reason must stop it from growing through imagined pictures.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "That we ought not to be moved by a desire of those things which are not in our power, ¶260",
+   "quote": "he does this for the purpose of exercising me and making use of me as a witness to others.",
+   "stance": "Epictetus holds that God sends poverty, sickness and exile not from hatred or neglect but to train his servant and make him a witness.",
+   "position": "meaning",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "To those who fall off from their purpose, ¶263",
+   "quote": "we must not shrink when we are engaged in the greatest combat, but we must even take blows.",
+   "stance": "Epictetus urges those who have lapsed to renew the struggle for happiness as often as needed.",
+   "position": "moral",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "To those who fear want, ¶265",
+   "quote": "And what fugitive slave ever died of hunger? But you are afraid lest necessary things should fail you",
+   "stance": "Epictetus shames the fear of want: even runaway slaves get by, and the worst that want can bring is death.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "To those who fear want, ¶267",
+   "quote": "Is that shameful to you which is not your own act, that of which you are not the cause",
+   "stance": "Epictetus holds that only one's own blameworthy acts are shameful, not poverty, illness or a parent's conduct.",
+   "position": "true",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "About Freedom, 270",
+   "quote": "He is free who lives as he wishes to live; who is neither subject to compulsion nor to hindrance, nor to force",
+   "stance": "Epictetus defines freedom as living unhindered as one wishes, and concludes that no bad man, living in error, fear and frustration, is free.",
+   "position": "inner",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "About Freedom, 271",
+   "quote": "but if you hear him saying from his heart and with feeling, \"Master,\" even if the twelve fasces precede him (as consul), call him a slave.",
+   "stance": "Epictetus holds that real slavery lies in one's opinions and subjection to externals, not in birth, purchase or rank.",
+   "position": "inner",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "About Freedom, 272",
+   "quote": "What then is it in playing the lute? The science of playing the lute. Therefore in life also it is the science of life.",
+   "stance": "Epictetus argues that only a science of living, like the arts of writing or music, can make a person unhindered.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "About Freedom, 273",
+   "quote": "Is any man able to make you assent to that which is false? No man. In the matter of assent then you are free",
+   "stance": "Epictetus argues that assent cannot be forced, and that even threats move us only if we do not despise death.",
+   "position": "assent",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "About Freedom, 274",
+   "quote": "for fear comes from what you expect, but grief from that which is present.",
+   "stance": "Epictetus holds that fear and grief vanish when desire is confined to what is within the power of the will.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "About Freedom, 275",
+   "quote": "But the solemnity is ended; go away like a grateful and modest man; make room for others",
+   "stance": "Epictetus likens life to a festival God invites us to, which we should leave with thanks when led out so that others may be born.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "About Freedom, 275",
+   "quote": "did not he introduce you as subject to death, and as one to live on the earth with a little flesh, and to observe his administration",
+   "stance": "Epictetus presents God as giver and lender of all we have, who brought us into the world to observe and celebrate his administration.",
+   "position": "creator",
+   "weight": 2,
+   "part": 7,
+   "found": false
+  },
+  {
+   "idea": "liberty",
+   "where": "About Freedom, 276",
+   "quote": "Diogenes was free. How was he free? Not because he was born of free parents, but because he was himself free",
+   "stance": "Epictetus holds up Diogenes as free because he had cast off every attachment by which anyone could enslave him, taking law as everything.",
+   "position": "inner",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "About Freedom, 276",
+   "quote": "he remembered that everything which is done comes from thence and is done on behalf of that country",
+   "stance": "Epictetus says Diogenes counted the universe as his true country, administered by God, and served it in all he did.",
+   "position": "cosmopolitan",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "About Freedom, 277",
+   "quote": "freedom is acquired not by the full possession of the things which are desired, but by removing the desire.",
+   "stance": "Epictetus argues that obtaining desired things leaves the same restlessness, so freedom comes only from removing desire.",
+   "position": "restless",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "On Familiar Intimacy, 279",
+   "quote": "that you be never so closely connected with any of your former intimates or friends as to come down to the same acts",
+   "stance": "Epictetus warns that keeping old companions on their terms will ruin one's progress, so one must choose between their affection and being better.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "What Things We Should Exchange for Other Things, 281",
+   "quote": "if you only fall a nodding a little, all that you have up to this time collected is gone.",
+   "stance": "Epictetus insists on constant watch over appearances, since a small lapse from reason can lose modesty, constancy and freedom.",
+   "position": "self-mastery",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "To Those Who Are Desirous of Passing Life in Tranquillity, 283",
+   "quote": "whatever the external thing may be, the value which we set upon it places us in subjection to others.",
+   "stance": "Epictetus holds that valuing any external, even leisure, travel or learning, subjects us to others.",
+   "position": "inner",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "To Those Who Are Desirous of Passing Life in Tranquillity, 284",
+   "quote": "if we read what is written about action (efforts, [Greek: hormae]), not that we may see what is said about action, but that we may act well",
+   "stance": "Epictetus says study should aim at right action and use of appearances, not at expounding texts or solving syllogisms.",
+   "position": "self-cultivation",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "To Those Who Are Desirous of Passing Life in Tranquillity, 285",
+   "quote": "There is only one way to happiness, and let this rule be ready both in the morning and during the day",
+   "stance": "Epictetus teaches that the sole way to happiness is to disregard what is outside the will and give it up to the Divinity.",
+   "position": "virtue-suffices",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Against the Quarrelsome and Ferocious, 288",
+   "quote": "neither then is the nose enough and the eyes to make the man, but he must have the opinions of a man.",
+   "stance": "Epictetus holds that humanity lies not in bodily shape but in gentle, sociable, rational opinions, without which one is a beast.",
+   "position": "rational",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Against the Quarrelsome and Ferocious, 288",
+   "quote": "If you are like a wolf, you must bite in return, and throw more stones.",
+   "stance": "Epictetus argues that revenge and ferocity reduce a person to a wild beast, while man is by endowment tame and made for mutual affection.",
+   "position": "beast-within",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Against the Quarrelsome and Ferocious, 290",
+   "quote": "nothing else than his opinions makes a man's soul impregnable.",
+   "stance": "Epictetus holds that sound opinions are the soul's only secure fortification, and that opinions alone hurt or overturn a person.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Against the Quarrelsome and Ferocious, 290",
+   "quote": "a man's opinions about each thing, is that which hurts him, is that which overturns him; this is fighting, this is civil discord, this is war",
+   "stance": "Epictetus traces strife, including that of Eteocles and Polynices, to false opinions that externals are good and evil.",
+   "position": "inner",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Against the Quarrelsome and Ferocious, 290",
+   "quote": "if the will ([Greek: proairesis], the purpose, the intention) being what it ought to be, is the only good",
+   "stance": "Epictetus argues that all seek the good, and only if good and evil lie solely in the will can kin and neighbours be free of enmity.",
+   "position": "will",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Against Those Who Lament over Being Pitied, 293",
+   "quote": "For another man then to have an opinion about you, of what kind is it? It is a thing independent of the will",
+   "stance": "Epictetus holds that others' pity or esteem is nothing to us, and that staging wealth and rank to win regard is silly and mean.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Discourses, On Freedom from Fear, par. 296",
+   "quote": "no man has power over me. I have been made free; I know his commands, no man can now lead me as a slave.",
+   "stance": "Epictetus holds that one who has examined body, property and exile and follows God's commands is free, beyond any tyrant's power.",
+   "position": "inner",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Discourses, On Freedom from Fear, par. 295",
+   "quote": "If then any man neither wishing to die nor to live by all means, but only as it may be permitted, approaches the tyrant",
+   "stance": "Epictetus argues that fearlessness before a tyrant comes from not clinging to life, property or family, and needs no madness if reason has grasped this.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Discourses, On Freedom from Fear, par. 297",
+   "quote": "for I think that what God chooses is better than what I choose. I will attach myself as a minister and follower to him",
+   "stance": "Epictetus says he makes his will one with God's and follows him, so that nothing can shut him out.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Discourses, On Freedom from Fear, par. 297",
+   "quote": "A man scatters dried figs and nuts: the children seize them, and fight with one another; men do not",
+   "stance": "Epictetus likens offices and Caesar's favours to figs thrown to children, not worth scrambling or flattery.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Discourses, What Things We Ought to Despise, par. 302",
+   "quote": "And the nature of good and of evil, is it not in the things which are within the power of the will?",
+   "stance": "Epictetus holds that good and evil lie only in what the will controls, so any event can be turned to good.",
+   "position": "will",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Discourses, What Things We Ought to Despise, par. 302",
+   "quote": "I, for my part, would wish to be found doing something which belongs to a man, beneficent, suitable to the general interest, noble.",
+   "stance": "Epictetus says death must find us doing something, and one should be found doing noble work or at least correcting oneself, ready to return life to God with thanks.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Discourses, About Purity, par. 304",
+   "quote": "if man is distinguished from other animals by anything, he is distinguished by this.",
+   "stance": "Epictetus holds that love of cleanliness marks humans off from animals and comes from the gods through reason.",
+   "position": "difference",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Discourses, About Purity, par. 305",
+   "quote": "the impurity of the soul is the soul's bad opinions; and the purification of the soul is the planting in it of proper opinions",
+   "stance": "Epictetus locates the soul's pollution wholly in bad judgments and its purification in right opinions.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Discourses, About Purity, par. 306",
+   "quote": "you must know then that it (is produced) grows in that part of you where you have the rational faculty",
+   "stance": "Epictetus would tell a well-groomed youth that true beauty lies in the rational faculty, while the care for bodily beauty is a starting point toward it.",
+   "position": "ascent",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Discourses, On Attention, par. 308",
+   "quote": "a habit of not attending is formed in you; then a habit of deferring your attention.",
+   "stance": "Epictetus warns that each lapse of attention forms a habit that worsens one's condition and drives off happiness.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Discourses, On Attention, par. 310",
+   "quote": "It is not possible; but this is possible, to direct your efforts incessantly to being faultless.",
+   "stance": "Epictetus holds that faultlessness is out of reach but unremitting attention, begun today, can escape at least some errors.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Discourses, On Attention, par. 309",
+   "quote": "to endeavor to direct our duties towards the character (nature) of our several relations (in life)",
+   "stance": "Epictetus teaches that we must remember who we are and fit our conduct to our several relationships and the occasion.",
+   "position": "station",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Discourses, To Those Who Readily Tell Their Own Affairs, par. 314",
+   "quote": "It is just the same as if I had a cask which is water-tight, and you one with a hole in it",
+   "stance": "Epictetus argues that no fairness requires returning confidences; one should confide only in the faithful, modest and steady.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Handbook I, par. 319",
+   "quote": "Of things some are in our power, and others are not. In our power are opinion",
+   "stance": "Epictetus holds that opinion, impulse, desire and aversion are ours and by nature unhindered, while body, property, reputation and office are not.",
+   "position": "assent",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Handbook II, par. 322",
+   "quote": "destroy desire completely for the present. For if you desire anything which is not in our power, you must be unfortunate",
+   "stance": "Epictetus advises the learner to suspend desire and turn aversion only to what is contrary to nature within one's power.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Handbook V, par. 328",
+   "quote": "Men are disturbed not by the things which happen, but by the opinions about the things",
+   "stance": "Epictetus teaches that disturbance comes from our judgments about events, so we should blame our opinions rather than others.",
+   "position": "judgment",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Handbook VIII, par. 334",
+   "quote": "Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are",
+   "stance": "Epictetus counsels willing events as they happen in order to live tranquilly.",
+   "position": "accept",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Handbook III, par. 324",
+   "quote": "If you are kissing your child or wife, say that it is a human being whom you are kissing",
+   "stance": "Epictetus advises remembering the mortality of wife and child even while embracing them, so their death will not disturb.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Handbook XV, par. 348",
+   "quote": "Remember that in life you ought to behave as at a banquet.",
+   "stance": "Epictetus counsels taking goods with decency when they come, not grasping after them, and says refusing them altogether is higher still.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Handbook XVII, par. 352",
+   "quote": "For this is your duty, to act well the part that is given to you; but to select the part, belongs to another.",
+   "stance": "Epictetus compares life to a play in which God assigns the role and our duty is to act it well.",
+   "position": "station",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Handbook XIV, par. 346",
+   "quote": "Whoever then wishes to be free let him neither wish for anything nor avoid anything which depends on others",
+   "stance": "Epictetus holds that whoever controls what a person wants or shuns is that person's master, so dependence on externals is slavery.",
+   "position": "inner",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Handbook XVI, par. 350",
+   "quote": "So far as words then do not be unwilling to show him sympathy",
+   "stance": "Epictetus says the mourner is afflicted by his opinion, so one may lament with him outwardly but not inwardly.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Handbook XII, par. 342",
+   "quote": "it is better to die of hunger and so to be released from grief and fear than to live in abundance with perturbation",
+   "stance": "Epictetus ranks tranquillity above abundance, treating small losses as its price.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Handbook XXII, par. 362",
+   "quote": "If you desire philosophy, prepare yourself from the beginning to be ridiculed",
+   "stance": "Epictetus warns that the aspiring philosopher will be mocked and must hold to his post as appointed by God.",
+   "position": "mocked",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Handbook XIX, par. 356",
+   "quote": "You can be invincible, if you enter into no contest in which it is not in your power to conquer.",
+   "stance": "Epictetus says the honoured and powerful are not to be thought happy, since the good lies in what is in our power.",
+   "position": "virtue-suffices",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Handbook XXIV, 366",
+   "quote": "And how will you be nobody nowhere, when you ought to be somebody in those things only which are in your power",
+   "stance": "Epictetus holds that lacking public rank is no dishonor, since one's worth lies only in what is in one's own power.",
+   "position": "true",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Handbook XXIV, 366",
+   "quote": "if you provided it with another citizen faithful and modest, would you not be useful to it?",
+   "stance": "Epictetus argues that one serves the city best by doing one's own work and being a faithful, modest citizen, not by lavish benefactions.",
+   "position": "civic-virtue",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Handbook XXIV, 366",
+   "quote": "if you ask me to lose the things which are good and my own, in order that you may gain the things which are not good",
+   "stance": "Epictetus says money is not a true good and must not be gained for friends at the cost of fidelity and modesty.",
+   "position": "external",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Handbook XXV, 368",
+   "quote": "You will be unjust then and insatiable, if you do not part with the price, in return for which those things are sold",
+   "stance": "Epictetus holds it unjust to expect external favors without paying their price in flattery and attendance.",
+   "position": "due",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Handbook XXVI, 370",
+   "quote": "We may learn the wish (will) of nature from the things in which we do not differ from one another",
+   "stance": "Epictetus teaches that nature's will is seen in our common judgment of others' losses, which we should apply to our own, even the death of wife or child.",
+   "position": "norm",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Handbook XXVII, 372",
+   "quote": "As a mark is not set up for the purpose of missing the aim, so neither does the nature of evil exist in the world.",
+   "stance": "Epictetus denies that evil has any nature of its own in the world's design.",
+   "position": "privation",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Handbook XXIX, 376",
+   "quote": "You must either cultivate your own ruling faculty, or external things.",
+   "stance": "Epictetus holds that philosophy is a demanding, whole-life discipline whose price must be weighed, and cannot be mixed with worldly pursuits.",
+   "position": "way-of-life",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Handbook XXX, 378",
+   "quote": "Duties are universally measured by relations ([Greek: tais schsesi]). Is a man a father?",
+   "stance": "Epictetus holds that duties follow from one's relations as son, brother, neighbor or citizen, whatever the other party does.",
+   "position": "station",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Handbook XXXI, 380",
+   "quote": "to have right opinions about them, to think that they exist, and that they administer the All well and justly",
+   "stance": "Epictetus makes piety chiefly right belief in just gods and willing assent to events, with customary offerings also owed.",
+   "position": "piety",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Handbook XXXI, 380",
+   "quote": "by placing the good and the evil only in those things which are in our power",
+   "stance": "Epictetus holds that good and evil lie only in what is in our power, without which piety is impossible.",
+   "position": "will",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Handbook XXXII, 382",
+   "quote": "even with these risks, we should share the dangers of our friend, and of our country",
+   "stance": "Epictetus says divination is for outcomes reason cannot know, approached without desire or fear, and never to decide whether to do one's duty.",
+   "position": "oracle",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Handbook XXXIII, 389",
+   "quote": "Take (apply) the things which relate to the body as far as the bare use",
+   "stance": "Epictetus counsels limiting bodily goods to bare need and excluding show and luxury.",
+   "position": "self-mastery",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Handbook XXXIV, 398",
+   "quote": "think of both times, of the time when you will enjoy the pleasure, and of the time after the enjoyment",
+   "stance": "Epictetus advises delaying before a pleasure, weighing later regret against the satisfaction of having conquered it.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Handbook XXXV, 400",
+   "quote": "never avoid being seen doing it, though the many shall form an unfavorable opinion about it",
+   "stance": "Epictetus holds that right action should be done openly regardless of the many's disapproval.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Handbook XXXIX, 408",
+   "quote": "there is no limit to that which has once passed the true measure",
+   "stance": "Epictetus makes the body's need the measure of property, beyond which desire runs without limit.",
+   "position": "nothing-excess",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Handbook XL, 410",
+   "quote": "they may know that they are valued (by men) for nothing else than appearing (being) decent and modest and discreet",
+   "stance": "Epictetus says girls turn to adornment because men prize them only sexually, and should learn that they are valued for modesty and discretion.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Handbook XLII, 414",
+   "quote": "he does this or says this because he thinks that it is his duty",
+   "stance": "Epictetus holds that one who wrongs us acts on what seems right to him and, if mistaken, harms himself, so we should be mild.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Handbook XLIV, 418",
+   "quote": "But you are neither possession nor speech.",
+   "stance": "Epictetus denies that wealth or eloquence makes one person better, since a person is not identical with these.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Handbook XLV, 420",
+   "quote": "before you shall have determined the opinion how do you know whether he is acting wrong?",
+   "stance": "Epictetus counsels describing others' acts without calling them bad until their governing judgment is known.",
+   "position": "suspend",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Handbook XLVIII, 426",
+   "quote": "he expects all advantage and all harm from himself",
+   "stance": "Epictetus marks the philosopher and the one progressing by self-responsibility, indifference to praise and blame, and watchfulness over himself.",
+   "position": "practical",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Handbook XLIX, 428",
+   "quote": "what else have I been made unless a grammarian instead of a philosopher?",
+   "stance": "Epictetus holds that understanding Chrysippus is worthless unless one practises the precepts.",
+   "position": "way-of-life",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Handbook L, 430",
+   "quote": "now is the contest, now are the Olympic games, and they cannot be deferred",
+   "stance": "Epictetus urges that moral progress is kept or lost in each present act and must not be postponed, with Socrates as the model.",
+   "position": "moral",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Handbook LI, 432",
+   "quote": "The third part (topic) is necessary on account of the second, and the second on account of the first",
+   "stance": "Epictetus ranks demonstration and logical analysis below the practical use of precepts, which they serve.",
+   "position": "organon",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Handbook LII, 435-436",
+   "quote": "To follow I am ready. If I choose not, I make myself a wretch, and still must follow.",
+   "stance": "Epictetus commends to memory verses teaching that Destiny must be followed and that the wise yield to it willingly.",
+   "position": "accept",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Enchiridion I, 506",
+   "quote": "the things within our power are by nature free, unrestricted, unhindered; but those beyond our power are weak, dependent, restricted, alien.",
+   "stance": "Epictetus holds that freedom belongs only to what is in our power, and whoever takes only that as his own cannot be compelled or harmed.",
+   "position": "inner",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Enchiridion I, 505",
+   "quote": "Within our power are opinion, aim, desire, aversion, and, in one word, whatever affairs are our own.",
+   "stance": "Epictetus divides things into those up to us, our judgments and strivings, and those not up to us, such as body, property and office.",
+   "position": "assent",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Enchiridion II, 510",
+   "quote": "for if you desire any of the things not within our own power, you must necessarily be disappointed",
+   "stance": "Epictetus counsels the learner to restrain desire altogether for now and to direct aversion only at things within his control.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Enchiridion V, 516",
+   "quote": "Men are disturbed not by things, but by the views which they take of things.",
+   "stance": "Epictetus holds that disturbance and grief come from our own judgments about events, so we should blame neither others nor things.",
+   "position": "judgment",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Enchiridion V, 516",
+   "quote": "Thus death is nothing terrible, else it would have appeared so to Socrates. But the terror consists in our notion of death",
+   "stance": "Epictetus holds that death is not itself terrible and that the terror lies only in our opinion of it.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Enchiridion VIII, 522",
+   "quote": "Demand not that events should happen as you wish; but wish them to happen as they do happen",
+   "stance": "Epictetus teaches that one goes well by willing events as they actually occur.",
+   "position": "accept",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Enchiridion XI, 528",
+   "quote": "Has your child died? It is restored. Has your wife died? She is restored.",
+   "stance": "Epictetus holds that children, spouse and estate are loans to be held as not our own and given back without complaint.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Enchiridion XII, 530",
+   "quote": "it were better to die of hunger, exempt from grief and fear, than to live in affluence with perturbation",
+   "stance": "Epictetus ranks tranquility above material security and counts small losses as the price paid for peace.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Enchiridion XIV, 535",
+   "quote": "A man’s master is he who is able to confer or remove whatever that man seeks or shuns.",
+   "stance": "Epictetus holds that wanting or fearing what depends on others makes a person their slave.",
+   "position": "inner",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Enchiridion XV, 537",
+   "quote": "Is anything brought round to you? Put out your hand and take a moderate share. Does it pass by you? Do not stop it.",
+   "stance": "Epictetus likens life to a banquet where one takes moderately what comes, and ranks still higher the power to forgo it.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Enchiridion XVII, 541",
+   "quote": "For this is your business—to act well the given part, but to choose it belongs to another.",
+   "stance": "Epictetus likens life to a drama whose Author assigns each role, our task being only to play it well.",
+   "position": "station",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Enchiridion XVIII, 543",
+   "quote": "But to _me_ all portents are lucky if I will. For whatsoever happens, it belongs to me to derive advantage",
+   "stance": "Epictetus holds that no omen can portend harm to the self, since any event can be turned to advantage.",
+   "position": "omens",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Enchiridion XXIV, 555",
+   "quote": "if discredit be an evil, you can no more be involved in evil through another than in baseness.",
+   "stance": "Epictetus denies that lacking office or invitations is disgrace, since one's consequence lies in what is in one's own power and in keeping fidelity and self-respect.",
+   "position": "true",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Enchiridion XXIV, 555",
+   "quote": "were you to supply it with another faithful and honorable citizen, would not he be of use to it?",
+   "stance": "Epictetus answers that the philosopher serves his country by being a faithful and honorable citizen, not by providing buildings or holding rank.",
+   "position": "civic-virtue",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Enchiridion XXVII, 561",
+   "quote": "As a mark is not set up for the sake of missing the aim, so neither does the nature of evil exist",
+   "stance": "Epictetus denies that evil has any nature of its own in the world, which is not ordered so as to fail of its aim.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Enchiridion XXIX, 565",
+   "quote": "You must cultivate either your own reason or else externals; apply yourself either to things within or without you",
+   "stance": "Epictetus holds that philosophy demands total and costly commitment, weighed in advance, and cannot be combined with pursuit of externals.",
+   "position": "way-of-life",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Enchiridion XXX, 567",
+   "quote": "Duties are universally measured by relations. Is a certain man your father? In this are implied taking care of him",
+   "stance": "Epictetus derives duties from one's relations, which bind whether or not the other party behaves well.",
+   "position": "station",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Enchiridion XXXI, 569",
+   "quote": "the essence of piety toward the gods lies in this—to form right opinions concerning them, as existing and as governing the universe justly",
+   "stance": "Epictetus makes piety consist in right belief and willing obedience to the gods, with customary offerings made purely and moderately.",
+   "position": "piety",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Enchiridion XXXI, 569",
+   "quote": "by making good or evil to consist only in those which are.",
+   "stance": "Epictetus holds that good and evil lie only in what is in our power, or else we will inevitably blame gods and men.",
+   "position": "will",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Enchiridion XXXII, 571",
+   "quote": "we ought not to consult the oracle as to whether we shall share it with them or not.",
+   "stance": "Epictetus allows divination only where reason cannot decide, never to settle whether to do a duty such as defending friend or country.",
+   "position": "oracle",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Enchiridion XXXI, 569",
+   "quote": "to offer libations and sacrifices and first fruits, according to the customs of his country, purely",
+   "stance": "Epictetus holds that one should worship according to ancestral custom, without negligence or extravagance.",
+   "position": "tradition",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Enchiridion XXXIII, 578",
+   "quote": "Provide things relating to the body no further than absolute need requires, as meat, drink, clothing, house, retinue.",
+   "stance": "Epictetus prescribes limiting bodily goods to need, cutting off luxury, and restraint in speech, laughter and sex.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Handbook XXXIV, 587",
+   "quote": "If you are dazzled by the semblance of any promised pleasure, guard yourself against being bewildered by it",
+   "stance": "Epictetus advises delaying before a tempting pleasure and weighing later regret against the greater victory of abstaining.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Handbook XXXV, 589",
+   "quote": "When you do anything from a clear judgment that it ought to be done, never shrink from being seen to do it",
+   "stance": "Epictetus holds that right action should be done openly whatever others think, since censure is no reason to fear it.",
+   "position": "conscience",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Handbook XXXIX, 597",
+   "quote": "The body is to everyone the proper measure of its possessions, as the foot is of the shoe.",
+   "stance": "Epictetus holds that bodily need sets the measure of possessions, and that once it is exceeded desire has no limit.",
+   "position": "mean",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Handbook XL, 599",
+   "quote": "perceiving that they are regarded only as qualified to give men pleasure, they begin to adorn themselves",
+   "stance": "Epictetus says men's flattery teaches girls to stake everything on adornment, and they should instead see themselves honored for modest virtue.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Handbook XLI, 601",
+   "quote": "These things should be done incidentally and our main strength be applied to our reason.",
+   "stance": "Epictetus holds that bodily functions deserve only incidental attention, and that reason should receive our chief effort.",
+   "position": "intellect",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Handbook XLII, 603",
+   "quote": "remember that he acts or speaks from an impression that it is right for him to do so",
+   "stance": "Epictetus says to bear insults meekly, since the wrongdoer follows what seems right to him and, if mistaken, harms only himself.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Handbook XLII, 603",
+   "quote": "Therefore, if he judges from false appearances, he is the person hurt, since he, too, is the person deceived.",
+   "stance": "Epictetus holds that wrongdoing springs from deception by false appearances and injures the one deceived.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Handbook XLIII, 605",
+   "quote": "do not lay hold on the affair by the handle of his injustice, for by that it cannot be borne",
+   "stance": "Epictetus says an unjust brother should be borne by remembering the bond of brotherhood and shared upbringing, not the injustice.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Handbook XLIV, 607",
+   "quote": "But you, after all, consist neither in property nor in style.",
+   "stance": "Epictetus denies that wealth or eloquence makes anyone superior, because the self is not identical with either.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Handbook XLV, 609",
+   "quote": "For unless you perfectly understand his motives, how should you know if he acts ill?",
+   "stance": "Epictetus says to describe others' conduct without condemning it, assenting only to appearances one fully comprehends.",
+   "position": "suspend",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Handbook XLVI, 611",
+   "quote": "Never proclaim yourself a philosopher, nor make much talk among the ignorant about your principles, but show them by actions.",
+   "stance": "Epictetus holds that philosophy is shown in digested conduct, not in professing or displaying principles.",
+   "position": "way-of-life",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Handbook XLVIII, 615",
+   "quote": "The condition and characteristic of a philosopher is that he looks to himself for all help or harm.",
+   "stance": "Epictetus marks off the philosopher from the vulgar by his seeking all help and harm in himself and watching himself as an enemy.",
+   "position": "examined",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Handbook XLVIII, 615",
+   "quote": "He restrains desire; he transfers his aversion to those things only which thwart the proper use of our own will",
+   "stance": "Epictetus says the one making progress restrains desire and confines aversion to what obstructs the right use of his own will.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Handbook XLIX, 617",
+   "quote": "And when I find an interpreter, what remains is to make use of his instructions. This alone is the valuable thing.",
+   "stance": "Epictetus holds that interpreting Chrysippus is worthless pride unless one's actions agree with the teaching and follow nature.",
+   "position": "practical",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Handbook L, 619",
+   "quote": "You are no longer a boy but a grown man. If, therefore, you will be negligent and slothful",
+   "stance": "Epictetus urges the grown student to stop postponing self-reformation and to treat each trial now as the Olympic contest.",
+   "position": "self-cultivation",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Handbook L, 619",
+   "quote": "Whatever rules you have adopted, abide by them as laws, and as if you would be impious to transgress them",
+   "stance": "Epictetus says one's adopted principles and the judgments of reason should bind like inviolable law.",
+   "position": "self-legislation",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Handbook LI, 621",
+   "quote": "The first and most necessary topic in philosophy is the practical application of principles, as, _We ought not to lie_",
+   "stance": "Epictetus ranks practice above proof and logic and faults students for reversing that order.",
+   "position": "way-of-life",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Handbook LI, 623",
+   "quote": "I follow cheerfully; and, did I not, Wicked and wretched, I must follow still.",
+   "stance": "Epictetus adopts Cleanthes' prayer: what destiny decrees must be followed, so the wise follow it willingly.",
+   "position": "accept",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Handbook LI, 627",
+   "quote": "“Anytus and Melitus may kill me indeed; but hurt me they cannot.”",
+   "stance": "Epictetus offers Socrates' saying as a maxim: accusers can kill a good man but cannot harm him.",
+   "position": "unharmed",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  }
+ ]
+}

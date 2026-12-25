@@ -1,0 +1,399 @@
+{
+ "entries": [
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    36,
+    41,
+    170
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    109,
+    110,
+    111,
+    132,
+    149
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    99,
+    100,
+    101,
+    114,
+    151,
+    165
+   ]
+  },
+  {
+   "idea": "eternity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    87,
+    265,
+    266,
+    271,
+    278
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    11,
+    12,
+    18,
+    19,
+    40,
+    50,
+    171
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    42,
+    111,
+    173,
+    174,
+    194
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    237,
+    268,
+    270,
+    273,
+    275,
+    283
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    78,
+    81,
+    82,
+    267,
+    276
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    228,
+    229,
+    250,
+    253
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    230,
+    277
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    52,
+    57,
+    72,
+    103,
+    249
+   ]
+  },
+  {
+   "idea": "necessity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    28,
+    32,
+    33,
+    85
+   ]
+  },
+  {
+   "idea": "one-many",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    11,
+    12,
+    17,
+    26
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    100,
+    266
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    168,
+    185,
+    228
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    203,
+    205,
+    206,
+    207
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    83
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    175,
+    190,
+    191,
+    193,
+    201,
+    283
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    37,
+    77,
+    90,
+    92,
+    106
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "being",
+   "weight": 3,
+   "stance": "Substance exists in itself and is conceived through itself.",
+   "note": "Part I defines substance as what is in itself and conceived through itself. Modes exist in something else. In God essence and existence are the same. The essence of things God produces does not involve existence, so they depend on him to continue.",
+   "positions": [
+    "substance",
+    "essence-existence"
+   ],
+   "where": "Ethics ID3; IP20; IP24; IIP7S",
+   "evidence": [
+    2,
+    24,
+    25,
+    52
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 3,
+   "stance": "Nature is everywhere the same and contains no flaw.",
+   "note": "Active nature is God as free cause. Passive nature is the modes that follow from him. The Preface to Part III says nothing in nature is a defect, human vice included. Order and confusion exist only in relation to our imagination.",
+   "positions": [
+    "order"
+   ],
+   "where": "Ethics IP29S; I Appendix; III Preface",
+   "evidence": [
+    29,
+    44,
+    99
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 3,
+   "stance": "Love is pleasure joined to the idea of its cause.",
+   "note": "Love is pleasure with the idea of an external cause. The wish for union is only a property of it. Returned hatred grows, but love can destroy it. Whoever loves God cannot strive to be loved by God in return.",
+   "positions": [
+    "devotion"
+   ],
+   "where": "Ethics IIIP13S; IIIP43; III Def. of the Affects 6; IVP46S; VP19",
+   "evidence": [
+    115,
+    135,
+    152,
+    212,
+    260
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 3,
+   "stance": "Man is a part of nature, not an exception.",
+   "note": "Spinoza rejects the view of man as a kingdom within a kingdom. Man is a mode, outmatched by external causes and always subject to passions. Yet people guided by reason agree in nature, and nothing is more useful to man than such people.",
+   "positions": [
+    "animal",
+    "rational",
+    "political"
+   ],
+   "where": "Ethics IIP10C; III Preface; IVP4C; IVP18S; IVP35C1",
+   "evidence": [
+    54,
+    98,
+    177,
+    188,
+    196,
+    238
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "True religion follows from knowing God, not from fear.",
+   "note": "The Appendix to Part I traces superstition to projecting human purposes onto nature. Part IV defines religion as what we desire and do through knowing God. Part V criticizes the multitude, who bear piety as a burden from fear of punishment after death.",
+   "positions": [
+    "superstition",
+    "reason"
+   ],
+   "where": "Ethics I Appendix; IVP37S1; IVP63S; VP41S",
+   "evidence": [
+    38,
+    200,
+    225,
+    281
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "weight": 2,
+   "stance": "Pleasure is in itself good, and pain in itself bad.",
+   "note": "Pleasure is the passage to greater perfection, not perfection itself. Localized pleasure can be excessive, and some pain can check it. Against gloomy superstition, the wise man enjoys food, beauty, music and theatre in moderation.",
+   "positions": [],
+   "where": "Ethics IIIP11S; III Def. of the Affects 2-3; IVP41; IVP45S; IV Appendix 31",
+   "evidence": [
+    113,
+    150,
+    151,
+    209,
+    210,
+    245
+   ]
+  },
+  {
+   "idea": "matter",
+   "weight": 2,
+   "stance": "Extension is an attribute of God.",
+   "note": "Spinoza argues against those who think matter is created and unworthy of God. Extended substance is one of God's infinite attributes and is indivisible as substance. Part II repeats that God is an extended thing as well as a thinking one.",
+   "positions": [
+    "extension"
+   ],
+   "where": "Ethics IP15S; IIP2",
+   "evidence": [
+    13,
+    15,
+    51
+   ]
+  },
+  {
+   "idea": "universal",
+   "weight": 2,
+   "stance": "General notions are confused images that vary between people.",
+   "note": "Notions such as man or horse are composite images shaped by each person's bodily history. Will and intellect as faculties are only general terms abstracted from particular volitions and ideas. People wrongly treat such types as models that nature aims at.",
+   "positions": [
+    "names"
+   ],
+   "where": "Ethics IIP40S1; IIP48S; IV Preface",
+   "evidence": [
+    80,
+    91,
+    169
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3073 @@
+{
+ "parts": 16,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "notes": [
+  {
+   "idea": "state",
+   "where": "Book I, Chapter I, para 46",
+   "quote": "every city is a society, and every society Ed. is established for some good purpose",
+   "stance": "Aristotle holds that the city is a society aiming at the highest good, the most excellent of societies, comprehending all the rest.",
+   "position": "natural",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book I, Chapter I, para 46",
+   "quote": "for an apparent [Bekker 1252a] good is the spring of all human actions",
+   "stance": "Aristotle holds that all human action, and so every society, is moved by some apparent good.",
+   "position": "end",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book I, Chapter I, para 46",
+   "quote": "those who think that the principles of a political, a regal, a family, and a herile government are the same are mistaken",
+   "stance": "Aristotle denies that political, royal, household and master's rule differ only in the number ruled; they differ in kind.",
+   "position": "forms",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book I, Chapter I, para 46",
+   "quote": "it is necessary to separate the different parts of which it is compounded, till we arrive at their first elements",
+   "stance": "Aristotle proposes to understand the city, like any subject, by resolving it into its most elementary parts.",
+   "position": "method",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "That society then which nature has established for daily support is the domestic",
+   "stance": "Aristotle holds that the household, joined by nature for propagation and daily needs, is the first society, from which village and city grow.",
+   "position": "household",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "a being who is endowed with a mind capable of reflection and forethought is by nature the superior and governor",
+   "stance": "Aristotle holds that some are by nature masters and others, excelling only bodily, slaves, and that the relation benefits both.",
+   "position": "natural",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "there is a natural difference between a female and a slave: for nature is not like the artists",
+   "stance": "Aristotle holds that nature makes woman and slave for distinct purposes, and that only barbarians treat them as level.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "it is proper for the Greeks to govern the barbarians, as if a barbarian and a slave were by nature one",
+   "stance": "Aristotle cites the poets with approval to hold that barbarians, lacking natural rulers, are fit to be governed by Greeks.",
+   "position": "barbarian",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "cities were originally governed by kings, as the barbarian states now are",
+   "stance": "Aristotle traces early kingship to the rule of the eldest in the household and village, which also led men to imagine the gods under a king.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "as they imagined themselves to be made in the likeness of the gods, so they supposed their manner of life",
+   "stance": "Aristotle suggests that the belief in a king of the gods arises from men projecting their own political life onto the divine.",
+   "position": "projection",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "For what every being is in its most perfect state, that certainly is the nature of that being",
+   "stance": "Aristotle identifies a thing's nature with its completed end, so that the city, the end of earlier societies, exists by nature.",
+   "position": "inner-principle",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "first founded that we might live, but continued that we may live happily",
+   "stance": "Aristotle holds that the city arises for life but exists for the sake of living well.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "a city is a natural production, and that man is naturally a political animal",
+   "stance": "Aristotle holds that man is by nature political, and one naturally without a city is either below or above man.",
+   "position": "political",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "it is by speech that we are enabled to express what is useful for us, and what is hurtful",
+   "stance": "Aristotle holds that speech, unlike animal voice, expresses the useful and the just, and shared perception of these forms household and city.",
+   "position": "signs",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "man differs from other animals, that he alone has a perception of good and evil, of just and unjust",
+   "stance": "Aristotle holds that speech and moral perception set humans apart from animals, which share only the sense of pleasure and pain.",
+   "position": "difference",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "the notion of a city naturally precedes that of a family or an individual, for the whole must necessarily be prior",
+   "stance": "Aristotle holds that the city as a whole is prior by nature to household and individual, who are not self-sufficient.",
+   "position": "unity-of-city",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "as by the completion of it man is the most excellent of all living beings, so without law and justice",
+   "stance": "Aristotle holds that man perfected in society is the best of animals, but without law and justice the worst.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book I, Chapter II, para 48",
+   "quote": "for justice is a political virtue, by the rules of it the state is regulated",
+   "stance": "Aristotle holds that justice belongs to the political community, ordering the state and serving as the criterion of right.",
+   "position": "harmony",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book I, Chapter III, 50",
+   "quote": "others think that herile government is contrary to nature, and that it is the law which makes one man a slave and another free",
+   "stance": "Aristotle reports the opposing view that slavery rests on law and force, not nature, and so cannot be just.",
+   "position": "conventional",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book I, Chapter IV, 52",
+   "quote": "that being who by nature is nothing of himself, but totally another's, and is a man, is a slave by nature",
+   "stance": "Aristotle defines the natural slave as a human being who wholly belongs to another, a living instrument for use.",
+   "position": "natural",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, Chapter V, 54",
+   "quote": "Every living thing in the first place is composed of soul and body, of these the one is by nature the governor",
+   "stance": "Aristotle holds that soul naturally rules body and reason rules appetite, a pattern seen best in well-formed beings.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book I, Chapter V, 54",
+   "quote": "so is it naturally with the male and the female; the one is superior, the other inferior; the one governs",
+   "stance": "Aristotle asserts that the male is by nature superior and ruler, the female inferior and ruled.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book I, Chapter V, 54",
+   "quote": "for other animals have no perception of reason, but are entirely guided by appetite",
+   "stance": "Aristotle separates humans from other animals by the perception of reason, which even the natural slave shares.",
+   "position": "difference",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book I, Chapter VI, 58",
+   "quote": "a mutual utility and friendship may subsist between the master and the slave, I mean when they are placed by nature",
+   "stance": "Aristotle concludes that natural slavery is just and mutually useful, while slavery by law or conquest alone lacks that common interest.",
+   "position": "natural",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book I, Chapter VI, 56",
+   "quote": "this law is a certain compact, by which whatsoever is taken in battle is adjudged to be the property of the conquerors",
+   "stance": "Aristotle weighs the dispute over enslaving war captives, noting that the war may be unjust and the captive unworthy of slavery.",
+   "position": "war",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book I, Chapter VII, 60",
+   "quote": "Domestic government is a monarchy, for that is what prevails in every house; but a political state is the government of free men and equals.",
+   "stance": "Aristotle denies that all rule is alike, distinguishing mastery, household monarchy and political rule among free equals.",
+   "position": "forms",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, Chapter VIII, 62",
+   "quote": "As nature therefore makes nothing either imperfect or in vain, it necessarily follows that she has made all these things for men",
+   "stance": "Aristotle argues that nature acts purposefully, making plants for animals and animals for human use.",
+   "position": "order",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book I, Chapter VIII, 62",
+   "quote": "those men who being intended by nature for slavery are unwilling to submit to it, on which occasion such a. war is by nature just",
+   "stance": "Aristotle holds that war to subdue natural slaves who resist is naturally just, like hunting.",
+   "position": "just",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, Chapter VIII, 62",
+   "quote": "the acquisition of those possessions which are necessary for a happy life is not infinite",
+   "stance": "Aristotle holds, against Solon, that true riches are instruments for household and city and therefore have a limit.",
+   "position": "external",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, Chapter IX, 67",
+   "quote": "he who abounds in money often wants necessary food; and it is impossible to say that any person is in good circumstances",
+   "stance": "Aristotle argues that money is not the same as real wealth, since one rich in coin may starve like Midas.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, Chapter IX, 68",
+   "quote": "they are intent upon living, but not upon living well; and this desire being boundless in its extent",
+   "stance": "Aristotle traces limitless money-getting to mistaking mere life or sensual enjoyment for living well.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, Chapter X, 72",
+   "quote": "usury is money bred of money. Whence of all forms of money-making it is most against nature.",
+   "stance": "Aristotle condemns usury as the most unnatural acquisition because it breeds money from money instead of serving exchange.",
+   "position": "usury",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book I, Chapter XI, 76",
+   "quote": "those are the meanest which deprave the body, those the most servile in which bodily strength alone is chiefly wanted",
+   "stance": "Aristotle ranks occupations, counting bodily and unskilled work as the most servile and illiberal.",
+   "position": "slavish",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book I, Chapter XI, 76",
+   "quote": "convinced them that it was easy for philosophers to be rich if they chose it, but that that was not what they aimed at",
+   "stance": "Aristotle relates how Thales answered mockery of philosophy by profiting from an olive-press monopoly while aiming at other things.",
+   "position": "mocked",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book I, Chapter XII, 78",
+   "quote": "the wife should be treated as a citizen of a free state, the children should be under kingly power",
+   "stance": "Aristotle holds that a husband rules his wife politically and a father rules children as a king, from affection and seniority.",
+   "position": "patriarchy",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, Chapter XIII, 80",
+   "quote": "although moral virtue is common to all those we have spoken of, yet the temperance of a man and a woman are not the same",
+   "stance": "Aristotle holds, against Socrates, that virtues differ according to one's natural role as ruler or ruled.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book I, Chapter XIII, 80",
+   "quote": "for the courage of the man consists in commanding, the woman's in obeying; and the same is true in other particulars",
+   "stance": "Aristotle holds that women have a weak power of deliberation and a virtue of obedience distinct from men's virtue of command.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book I, Chapter XIII, 80",
+   "quote": "those who use general terms deceive themselves when they say, that virtue consists in a good disposition of mind",
+   "stance": "Aristotle prefers enumerating the particular virtues, as Gorgias did, to defining virtue in general terms.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, final chapter, par. 82",
+   "quote": "as near therefore as the artificer approaches to the situation of a slave, just so much ought he to have of the virtues",
+   "stance": "Aristotle holds that the virtue required of each person is relative to their station and, for child and slave, referred to another who is complete or master.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book I, final chapter, par. 82",
+   "quote": "Those therefore are in the wrong who would deprive slaves of reason, and say that they have only to follow their orders",
+   "stance": "Aristotle holds that a slave, who is such by nature, should be trained by his master in the virtues of his station and reasoned with more than children.",
+   "position": "natural",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book I, final chapter, par. 82",
+   "quote": "every family is part of a city, and each of those individuals is part of a family, and the virtue of the parts ought to correspond",
+   "stance": "Aristotle holds that wives and children must be educated to fit the constitution, because the household is part of the city and its virtue affects the state's.",
+   "position": "household",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book II, ch. II, par. 87",
+   "quote": "if it is contracted too much, it will be no longer a city, for that necessarily supposes a multitude",
+   "stance": "Against Socrates, Aristotle argues that excessive unity destroys a city, which needs a multitude of different kinds of people.",
+   "position": "unity-of-city",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book II, ch. II, par. 87",
+   "quote": "let those who are their equals by turns submit to those who are at that time magistrates",
+   "stance": "Aristotle holds that where citizens are equals it is just for all to share in office by rotation, ruling and being ruled in turn.",
+   "position": "ruling-ruled",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book II, ch. III, par. 89",
+   "quote": "Let each citizen then in the state have a thousand children, but let none of them be considered as the children of that individual",
+   "stance": "Aristotle argues that holding children in common would dilute parental care until all are neglected.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book II, ch. IV, par. 91",
+   "quote": "we think that friendship is the greatest good which can happen to any city, as nothing so much prevents seditions",
+   "stance": "Aristotle holds that friendship is the city's greatest good and that communism of wives and children would water it down to weakness.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, ch. V, par. 95",
+   "quote": "It is evident then that it is best to have property private, but to make the use of it common",
+   "stance": "Aristotle holds that private ownership with shared use, fostered by the legislator, is better than common property because it increases care and industry and lessens complaint.",
+   "position": "property",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book II, ch. V, par. 95",
+   "quote": "for we mean by that, not one that simply loves himself, but one that loves himself more than he ought",
+   "stance": "Aristotle holds that self-affection is natural and good, and only excessive self-love is to be blamed.",
+   "position": "self-love",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, ch. V, par. 95",
+   "quote": "liberality, which depends upon private property, for without that no one can appear liberal, or do any generous action",
+   "stance": "Aristotle argues that community of wives and goods removes the occasion for exercising temperance toward women and liberality with possessions.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book II, ch. V, par. 96",
+   "quote": "none of which arise from properties being private, but from the vices of mankind",
+   "stance": "Aristotle holds that the disputes and frauds blamed on private property really spring from human vice.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II, ch. V, par. 98",
+   "quote": "the people ought to be made one, and a community, as I have already said, by education",
+   "stance": "Aristotle holds that a city is rightly unified by education, manners, philosophy and laws rather than by abolishing private things.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book II, ch. V, par. 98",
+   "quote": "he should consult the experience of many years, which would plainly enough inform him whether such a scheme is useful",
+   "stance": "Aristotle holds that a proposed reform should be tested against long experience, since almost everything has already been discovered.",
+   "position": "practical",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book II, ch. V, par. 99",
+   "quote": "in one city there must of necessity be two, and those contrary to each other",
+   "stance": "Aristotle argues that Plato's separation of guardians from producers would split the city into two hostile cities.",
+   "position": "class",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book II, ch. V, par. 101",
+   "quote": "he would have persons of the same rank always in office, which becomes the cause of sedition",
+   "stance": "Aristotle holds that permanently excluding some from office breeds sedition, especially among the spirited and warlike.",
+   "position": "stasis",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book II, ch. V, par. 101",
+   "quote": "happiness cannot be thus added together, but must exist in every individual",
+   "stance": "Against Socrates, Aristotle holds that a city cannot be happy unless its members, including the guardians, are happy.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book II, ch. VI, par. 106",
+   "quote": "Every one, it is true, may frame an hypothesis as he pleases, but yet it ought to be possible.",
+   "stance": "Aristotle holds that an imagined constitution may assume what it likes but not the impossible.",
+   "position": "suppose",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book II, ch. VI, par. 107",
+   "quote": "he had therefore better have proposed, that they should live both moderately and liberally",
+   "stance": "Aristotle holds that the measure of property should join moderation with liberality, to avoid both luxury and wretchedness.",
+   "position": "mean",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book II, ch. VI, par. 108",
+   "quote": "to take care that the increase of the people should not exceed a certain number",
+   "stance": "Aristotle holds that limiting population is even more necessary than regulating property, since neglect brings poverty and then sedition.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book II, ch. VI, par. 110",
+   "quote": "those propose what is much better who blend many governments together; for the most perfect is that which is formed of many parts",
+   "stance": "Aristotle prefers a constitution blended from many forms and rejects the mix of democracy and tyranny proposed in Plato's Laws.",
+   "position": "mixed",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "oligarchy",
+   "where": "Book II, ch. VI, par. 110",
+   "quote": "the endeavouring that the greater part of the rich may be in office, and that the rank of their appointments may correspond with their fortunes",
+   "stance": "Aristotle argues that the Laws' electoral rules favouring the propertied tilt its supposedly mixed regime toward oligarchy.",
+   "position": "wealth-rule",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, chapter VII, paragraph 116",
+   "quote": "it is not proper for the legislator to establish an equality of circumstances, but to fix a proper medium.",
+   "stance": "Against Phaleas, Aristotle holds that the lawgiver should aim at a moderate measure of property rather than strict equality.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II, chapter VII, paragraph 116",
+   "quote": "it is of more consequence that the citizen should entertain a similarity of sentiments than an equality of circumstances",
+   "stance": "Aristotle holds that shared sentiments, attainable only through the right education under law, matter more than equal property.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book II, chapter VII, paragraph 116",
+   "quote": "for the vulgar will be seditious if there be an inequality of goods, by those of more elevated sentiments, if there is an equality of honours.",
+   "stance": "Aristotle argues that sedition springs both from unequal goods among the many and from equal honours among the superior.",
+   "position": "stasis",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book II, chapter VII, paragraph 118",
+   "quote": "second to prevent stealing to procure the luxuries of life, temperance be enjoined",
+   "stance": "Aristotle prescribes different remedies for crime: subsistence for need, temperance for craving luxuries, and philosophy for those seeking pure pleasure.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book II, chapter VII, paragraph 120",
+   "quote": "for it is the nature of our desires to be boundless, and many live only to gratify them.",
+   "stance": "Aristotle holds that desire is by nature limitless, so lawgivers must restrain wanting more than merely equalise fortunes.",
+   "position": "restless",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book II, chapter VII, paragraph 119",
+   "quote": "for the considerations of the military establishment should take place in planning every government, that it may not be unprovided in case of a war",
+   "stance": "Aristotle holds that a constitution and its property arrangements must provide for defence against neighbours and foreigners.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, chapter VIII, paragraph 126",
+   "quote": "for when we commit anything to writing we must use general terms, but in every action there is something particular to itself",
+   "stance": "Aristotle argues that written laws, being general, cannot cover every particular and so must sometimes be altered.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book II, chapter VIII, paragraph 126",
+   "quote": "For a law derives all its strength from custom, and this requires long time to establish",
+   "stance": "Aristotle warns that readily changing laws weakens them, since their force rests on long habit, so trifling improvements should be forgone.",
+   "position": "tradition",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book II, chapter VIII, paragraph 126",
+   "quote": "all persons ought to endeavour to follow what is right, and not what is established",
+   "stance": "Aristotle grants that arts and laws improve on the crude practices of early people, though he later qualifies the analogy between arts and law.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book II, chapter IX, paragraph 128",
+   "quote": "if you are remiss in your discipline they grow insolent, and think themselves upon an equality with their masters",
+   "stance": "Aristotle observes that serf populations are hard to manage, since leniency breeds insolence and harshness breeds hatred and plotting.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book II, chapter IX, paragraph 130",
+   "quote": "In whatever city then the women are not under good regulations, we must look upon one half of it as not under the restraint of law",
+   "stance": "Aristotle holds that Sparta's failure to regulate its women left half the city lawless, fostering luxury, love of money and female rule.",
+   "position": "hierarchy",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, chapter IX, paragraph 131",
+   "quote": "some will have far too much, others too little; by which means the land will come into few hands",
+   "stance": "Aristotle faults Sparta's laws on gift, bequest and heiresses for concentrating land and leaving the city short of men.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, chapter IX, paragraph 133",
+   "quote": "it is necessary that every member of the state should endeavour that each part of the government should be preserved",
+   "stance": "Aristotle holds that a constitution endures when every class has a share that gives it reason to preserve it, as the ephorate does for the Spartan people.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, chapter IX, paragraph 133",
+   "quote": "it is not right that they should determine according to their own opinion, but by a written law or established custom.",
+   "stance": "Aristotle holds that magistrates of uncertain quality should judge by law or custom rather than private discretion.",
+   "position": "rule-of-law",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, chapter IX, paragraph 133",
+   "quote": "for every person, whether he chooses it or not, ought to execute any office he is fit for.",
+   "stance": "Aristotle rejects canvassing for office, holding that the fit should serve whether they wish to or not and that ambition breeds crime.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book II, chapter IX, paragraph 135",
+   "quote": "The destruction of it commenced with their victories: for they knew not how to be idle",
+   "stance": "Aristotle, following Plato, faults Sparta for organising its whole constitution for war, which left it unfit for peace and ruined by success.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, chapter IX, paragraph 135",
+   "quote": "those things which are the objects of contention amongst mankind are better procured by virtue than vice, yet they wrongfully preferred the things themselves to virtue.",
+   "stance": "Aristotle holds that the Spartans erred in valuing external goods above the virtue by which they sought to win them.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book II, chapter X, paragraph 140",
+   "quote": "as all are eligible, the whole community have a share in the highest honours, and therefore all desire to preserve the state",
+   "stance": "Aristotle prefers the Spartan ephorate to the Cretan kosmoi because opening office to all gives every citizen a stake in the city.",
+   "position": "ruling-ruled",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book II, chapter X, paragraph 140",
+   "quote": "if a state is dissolved at once by such violent means, or if it gradually so alters in process of time",
+   "stance": "Aristotle judges that Cretan factional violence is lawless force that dissolves the constitution as surely as gradual alteration would.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book II, Chapter XI, 143",
+   "quote": "their mixed form of government, composed of an aristocracy and democracy, some incline to produce a democracy, others an oligarchy",
+   "stance": "Aristotle judges Carthage a mixed constitution whose particular institutions each pull it toward democracy, oligarchy or aristocracy.",
+   "position": "mixed",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Book II, Chapter XI, 144",
+   "quote": "if once you are obliged to look among the wealthy, that you may have men at leisure to serve you, your greatest offices",
+   "stance": "Aristotle holds that an aristocracy decays into venal oligarchy when wealth is required for office, so the legislator should instead secure leisure for the ablest.",
+   "position": "decay",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, Chapter XI, 144",
+   "quote": "riches will be more honourable than virtue and a love of money be the ruling principle in the city",
+   "stance": "Aristotle warns that when offices go to the rich, the whole city learns to honour money above virtue.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book II, Chapter XI, 145",
+   "quote": "for one business is best done by one person; and it is the duty of the legislator to look to this",
+   "stance": "Aristotle holds that each task, public office included, is done better when one person has only that task.",
+   "position": "division",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book II, Chapter XII, 148",
+   "quote": "by trying all causes whatsoever before the people, who were chosen by lot to determine them, it was necessary to flatter a tyrannical populace",
+   "stance": "Aristotle reports critics who blame Solon's popular courts for upsetting the balance of powers and leading to pure democracy.",
+   "position": "mob",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book II, Chapter XII, 149",
+   "quote": "the power of calling them to account; for without that they must have been slaves and enemies to the other citizens",
+   "stance": "Aristotle reports that Solon rightly gave the people the power to elect magistrates and call them to account, while reserving office to the propertied.",
+   "position": "rights",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book II, Chapter XII, 152",
+   "quote": "he paid no consideration to the excuse which drunkenness might claim, but regarded only the common benefit",
+   "stance": "Pittacus, as Aristotle reports, punished drunken assault more heavily than sober, putting the common good above the offender's excuse.",
+   "position": "deterrence",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book III, Chapter I, 156",
+   "quote": "There is nothing that more characterises a complete citizen than having a share in the judicial and executive part of the government.",
+   "stance": "Aristotle defines the citizen not by residence or legal rights but by a share in judging and holding office.",
+   "position": "ruling-ruled",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book III, Chapter I, 159",
+   "quote": "a city, in one word, is a collective body of such persons sufficient in themselves to all the purposes of life.",
+   "stance": "Aristotle defines the city as a self-sufficient body of citizens.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book III, Chapter III, 165",
+   "quote": "when we speak of a city as being the same we refer to the government there established",
+   "stance": "Aristotle holds that a city's identity lies in its form of government rather than in its walls, name or inhabitants.",
+   "position": "identity",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, Chapter IV, 167",
+   "quote": "from whence it follows, that an excellent citizen does not possess that virtue which constitutes a good man.",
+   "stance": "Aristotle argues that civic virtue is relative to the regime and so differs from the complete virtue of the good man.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book III, Chapter IV, 167",
+   "quote": "as a city is composed of all these and many other very different parts, it necessarily follows that the virtue of all the citizens cannot be the same",
+   "stance": "Aristotle holds that the city is a unity of dissimilar parts, like a living being or a household, each with its own excellence.",
+   "position": "unity-of-city",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book III, Chapter IV, 170",
+   "quote": "for well is it said, no one knows how to command who has not himself been under command of another.",
+   "stance": "Aristotle holds that in political rule among free equals the good citizen learns both to obey and to command, and does both well.",
+   "position": "ruling-ruled",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book III, Chapter IV, 170",
+   "quote": "it is not therefore proper for any man of honour, or any citizen, or any one who engages in public affairs, to learn these servile employments",
+   "stance": "Aristotle holds that manual trades are servile and unfit for citizens to learn except for their own use.",
+   "position": "slavish",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book III, Chapter IV, 170",
+   "quote": "a man would appear a coward who had only that courage which would be graceful in a woman",
+   "stance": "Aristotle holds that temperance and courage differ in kind between man and woman, as between ruler and ruled.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book III, Chapter IV, 171",
+   "quote": "direction and knowledge of public affairs is a virtue peculiar to those who govern, while all others seem to be equally requisite",
+   "stance": "Aristotle reserves practical wisdom in public affairs to rulers, leaving the ruled only right opinion.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book III, Chapter V, 173",
+   "quote": "it is impossible for one who lives the life of a mechanic or hired servant to acquire the practice of virtue.",
+   "stance": "Aristotle holds that the best states exclude mechanics and hired labourers from citizenship, though other regimes may need to admit them.",
+   "position": "excluded",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book III, Chapter VI, 177",
+   "quote": "The form of government is the ordering and regulating of the city, and all the offices in it",
+   "stance": "Aristotle defines the constitution as the arrangement of offices, above all the supreme one, so that regimes differ by who holds power.",
+   "position": "regime",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book III, Chapter VI, 178",
+   "quote": "man is an animal naturally formed for society, and that therefore, when he does not want any foreign assistance",
+   "stance": "Aristotle holds that humans by nature desire to live together, even apart from need, though advantage also draws them.",
+   "position": "political",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book III, Chapter VI, 178",
+   "quote": "men will endure many calamities for the sake of living, as being something naturally sweet and desirable.",
+   "stance": "Aristotle observes that bare life is naturally sweet, so people form and keep civil society even to preserve it.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book III, Chapter VI, 178",
+   "quote": "but its particular object is the benefit of the governed, as we see in other arts",
+   "stance": "Aristotle distinguishes mastery, which serves the master, from household and political rule, which aim at the good of the ruled or of all.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book III, Chapter VI, 179",
+   "quote": "all those governments which have a common good in view are rightly established and strictly just",
+   "stance": "Aristotle holds that governments aiming at the common good are just, while those serving only the rulers are wrongly founded, a mastery over slaves unfit for freemen.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book III, Chapter VII, 182",
+   "quote": "this supreme power must necessarily be in the hands of one person, or a few, or many",
+   "stance": "Aristotle classifies regimes by whether one, few or many rule, and by whether they rule for the common good or their own interest.",
+   "position": "forms",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book III, Chapter VII, 182",
+   "quote": "if there is one common to a whole nation it is valour; for this is created and supported by numbers",
+   "stance": "Aristotle holds that military valour is the one virtue a multitude can share, so arms-bearers have the chief part in popular government.",
+   "position": "battlefield",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book III, Chapter VII, 183",
+   "quote": "a kingdom may degenerate into a tyranny, an aristocracy into an oligarchy, and a state into a democracy",
+   "stance": "Aristotle holds that each sound regime has a corrupt counterpart that serves one man, the rich or the poor instead of all.",
+   "position": "regime",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "oligarchy",
+   "where": "Book III, Chapter VIII, 185",
+   "quote": "an oligarchy and democracy differ in this from each other, in the poverty of those who govern in the one",
+   "stance": "Aristotle argues that wealth and poverty, not the number of rulers, are what really distinguish oligarchy from democracy.",
+   "position": "wealth-rule",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book III, Chapter IX, 187",
+   "quote": "what is equal appears just, and is so; but not to all; only among those who are equals",
+   "stance": "Aristotle holds that justice gives equal shares to equals and unequal shares to unequals, and that each faction misjudges this in its own cause.",
+   "position": "proportional",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book III, Chapter IX, 189",
+   "quote": "Nor was civil society founded merely to preserve the lives of its members; but that they might live well",
+   "stance": "Aristotle denies that the city is a mere pact for survival, trade or defence; it exists for the good life and must care for its citizens' virtue.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book III, Chapter IX, 190",
+   "quote": "it is a community of families and villages for the sake of a perfect independent life",
+   "stance": "Aristotle defines the city as a community of households and villages whose end is a self-sufficient, happy and noble life, not mere cohabitation.",
+   "position": "natural",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, Chapter X, 192",
+   "quote": "it is wrong to let man have the supreme power and not the law, as his soul is subject to so many passions",
+   "stance": "Aristotle raises the case for law over human rulers on account of passion, but notes that law itself may be framed in a partisan interest.",
+   "position": "rule-of-law",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book III, Chapter XI, 194",
+   "quote": "though not one individual of the many may himself be fit for the supreme power, yet when these many are joined together",
+   "stance": "Aristotle argues that the many, pooling their shares of virtue and wisdom, may judge better collectively than a few superior individuals.",
+   "position": "popular-sovereignty",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book III, Chapter XI, 194",
+   "quote": "fine pictures excel any natural objects, by collecting the several beautiful parts which were dispersed among different originals into one",
+   "stance": "Aristotle remarks that painting surpasses natural originals by gathering their scattered beauties into a single whole.",
+   "position": "completes",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book III, Chapter XI, 195",
+   "quote": "it is dangerous to allow them no power or share in the government",
+   "stance": "Aristotle concludes that poor freemen should vote, judge and audit officials, though not hold high office alone, lest the city be full of enemies.",
+   "position": "ruling-ruled",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book III, Chapter XI, 197",
+   "quote": "he who builds a house is not the only judge of it, for the master of the family who inhabits it is a better",
+   "stance": "Against the claim that only experts can judge, Aristotle answers that the user of a work often judges it better than its maker.",
+   "position": "practical",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, Chapter XI, 198",
+   "quote": "the supreme power should be lodged in laws duly made",
+   "stance": "Aristotle holds that good laws should be sovereign, with magistrates deciding only particulars the laws cannot cover, and that laws take their quality from the constitution.",
+   "position": "rule-of-law",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, Chapter XII, 201",
+   "quote": "a pretension to the offices of the state should be founded on a superiority in those qualifications which are useful to it",
+   "stance": "Aristotle argues, by analogy with giving the best flute to the best player, that offices are due according to merit relevant to the city's work, not any superiority.",
+   "position": "due",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Book III, Chapter XIII, 204",
+   "quote": "the descendants of men of worth will be men of worth themselves; for noble birth is the fountain of virtue",
+   "stance": "Aristotle sets out the claim of the well-born to precedence, that good descent is honoured and likely to pass on worth.",
+   "position": "birth",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book III, Chapter XIII, 209",
+   "quote": "a citizen is one who both shares in the government and also in his turn submits to be governed",
+   "stance": "Aristotle defines the citizen by sharing in rule and being ruled, in the best state with a view to a life of virtue.",
+   "position": "ruling-ruled",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, Chapter XIII, 209",
+   "quote": "Such men, therefore, are not the object of law; for they are themselves a law",
+   "stance": "Aristotle holds that a person of godlike pre-eminence in virtue cannot be bound by laws made for equals.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book III, Chapter XIII, 209",
+   "quote": "democratic states have established the ostracism; for an equality seems the principal object of their government",
+   "stance": "Aristotle explains ostracism as a levelling device that removes the over-powerful, one that every kind of regime practises in some form.",
+   "position": "levelling",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book III, Chapter XIII, 211",
+   "quote": "for all persons quietly to submit to the government of those who are thus eminently virtuous, and let them be perpetually kings",
+   "stance": "Aristotle concludes that a man of surpassing virtue should neither be banished nor ruled but willingly obeyed as king.",
+   "position": "best",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book III, Chapter XIV, para 215",
+   "quote": "the barbarians are by nature more prone to slavery than the Greeks, and those in Asia more than those in Europe",
+   "stance": "Aristotle holds that some peoples are by nature more servile and therefore endure despotic government without complaint.",
+   "position": "natural",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book III, Chapter XIV, para 215",
+   "quote": "The one commands, in the manner the law directs, those who willingly obey; the other, arbitrarily, those who consent not.",
+   "stance": "Aristotle separates king from tyrant by rule according to law over willing subjects, as against arbitrary rule over the unwilling.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book III, Chapter XIV, para 217",
+   "quote": "those who were at first of benefit to mankind, either in arts or arms, or by collecting them into civil society",
+   "stance": "Aristotle traces heroic kingship to benefactors whom a willing people made hereditary rulers, with powers marked out by law and custom.",
+   "position": "limited",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, Chapter XV, para 222",
+   "quote": "whether it is best to be governed by a good man, or by good laws?",
+   "stance": "Aristotle weighs the case that general laws cannot fit particulars against the reply that law, unlike the human soul, is free from passion.",
+   "position": "reason",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book III, Chapter XV, para 222",
+   "quote": "one individual, be he who he will, will be found, upon comparison, inferior to a whole people taken collectively",
+   "stance": "Aristotle argues that the assembled multitude judges many matters better and is less corruptible than any single person.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book III, Chapter XV, para 223",
+   "quote": "they made wealth meritorious, and the honours of government were reserved for the rich: and these afterwards turned to tyrannies",
+   "stance": "Aristotle sketches a probable historical succession from monarchy through free state, oligarchy and tyranny to democracy as virtue and wealth shifted.",
+   "position": "cycle",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book III, Chapter XV, para 223",
+   "quote": "sufficient to make the king superior to any one person or even a large part of the community, but inferior to the whole",
+   "stance": "Aristotle holds that a law-governed king needs armed force enough to guard the law but less than that of the whole community.",
+   "position": "limited",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book III, Chapter XVI, para 225",
+   "quote": "nature requires that the same right and the same rank should necessarily take place amongst all those who are equal by nature",
+   "stance": "Aristotle reports the widely held view that among equals one man's total rule is unnatural and offices should rotate.",
+   "position": "proportional",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, Chapter XVI, para 225",
+   "quote": "he who entrusts man with it, gives it to a wild beast, for such his appetites sometimes make him",
+   "stance": "The case against absolute kingship holds that law should rule rather than any man, because law is reason without desire.",
+   "position": "rule-of-law",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, Chapter XVI, para 226",
+   "quote": "the moral law is far superior and conversant with far superior objects than the written law",
+   "stance": "Aristotle argues that law is an impartial mean and that unwritten moral law ranks above written law.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book III, Chapter XVI, para 227",
+   "quote": "it is better to have many than one; for though every one who decides according to the principles of the law decides justly",
+   "stance": "The objectors to kingship argue that cases the law cannot settle are better decided by many than by one, since even monarchs share their power.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book III, Chapter XVII, para 229",
+   "quote": "if it is an individual who does so, that he should be king and lord of all",
+   "stance": "Aristotle concludes that a person or family surpassing all others in virtue should hold permanent supreme power rather than be ostracised or ruled in turn.",
+   "position": "best",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book III, Chapter XVII, para 229",
+   "quote": "some men are by nature formed to be under the government of a master; others, of a king; others, to be the citizens",
+   "stance": "Aristotle holds that different peoples are naturally suited to different forms of rule, while tyranny and perverted forms are contrary to nature.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book III, Chapter XVIII, para 231",
+   "quote": "education and morals that are almost the whole which go to make a good man, and the same qualities will make a good citizen",
+   "stance": "Aristotle holds that in the best state the same education and morals form the good man, citizen and king.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 7,
+   "found": false
+  },
+  {
+   "idea": "government",
+   "where": "Book IV, Chapter I, para 235",
+   "quote": "ought to be acquainted not only with that which is most perfect imaginable, but also that which is the best suited to any given circumstances",
+   "stance": "Aristotle makes political science an art that must know the ideal regime, the practicable one, and how to preserve and reform existing ones.",
+   "position": "art",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book IV, Chapter I, para 235",
+   "quote": "all laws are, and ought to be, framed agreeable to the state that is to be governed by them, and not the state to the laws",
+   "stance": "Aristotle holds that laws must be fitted to the constitution, which is distinct from them as the ordering of offices and ends.",
+   "position": "spirit",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book IV, Chapter II, para 237",
+   "quote": "from whence tyranny will arise, the worst excess imaginable, a government the most contrary possible to a free state",
+   "stance": "Aristotle ranks tyranny as the worst perversion because it corrupts the best form, with oligarchy next and democracy least bad.",
+   "position": "worst",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book IV, Chapter III, para 241",
+   "quote": "government is the ordering of the magistracies of the state; and these the community share between themselves",
+   "stance": "Aristotle holds that there are many constitutions because offices are distributed according to the differing parts and ranks of a city.",
+   "position": "regime",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book IV, Chapter IV, para 244",
+   "quote": "a democracy is a state where the freemen and the poor, being the majority, are invested with the power of the state",
+   "stance": "Aristotle defines democracy and oligarchy by the class that rules, free poor or rich well-born, and not by mere numbers.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "oligarchy",
+   "where": "Book IV, Chapter IV, para 243",
+   "quote": "an oligarchy, when it is in the hands of the rich: it happens indeed that in the one case the many will possess it",
+   "stance": "Aristotle holds that wealth, not fewness, is what makes an oligarchy, the small number of rulers being incidental.",
+   "position": "wealth-rule",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book IV, Chapter IV, para 245",
+   "quote": "the number of the combinations of all these must necessarily make up the different species of animals",
+   "stance": "Aristotle proposes classifying animal species by the combinations of their necessary organs, as a model for classifying constitutions.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book IV, Chapter IV, para 246",
+   "quote": "as if a city was established for necessity, and not happiness, or as if a shoe-maker and a husbandman were equally useful",
+   "stance": "Aristotle faults Socrates' account in the Republic, holding that a self-sufficient city exists for happiness and needs soldiers, judges and counsellors more than bare necessities.",
+   "position": "natural",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book IV, ch. 4, para 247",
+   "quote": "the same person cannot at once be poor and rich: for which reason the most obvious division of the city is into two parts",
+   "stance": "Aristotle holds that rich and poor are the most contrary parts of a city, and whichever prevails determines whether it is oligarchy or democracy.",
+   "position": "class",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book IV, ch. 4, para 249",
+   "quote": "The most pure democracy is that which is so called principally from that equality which prevails in it",
+   "stance": "Aristotle describes the purest democracy as one where rich and poor share supreme power equally and every office is open to all.",
+   "position": "equality",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book IV, ch. 4, para 250",
+   "quote": "Nor is there any difference between such a people and monarchs in a tyranny: for their manners are the same",
+   "stance": "Aristotle holds that a people ruling by decree above the law, led by demagogues, is a collective tyrant over better persons.",
+   "position": "tyranny-majority",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book IV, ch. 4, para 251",
+   "quote": "where the government is not in the laws, then there is no free state, for the law ought to be supreme over all things",
+   "stance": "Aristotle holds that law must be supreme, with magistrates deciding only particular cases, or there is no true constitution.",
+   "position": "rule-of-law",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book IV, ch. 5, para 254",
+   "quote": "for the people do not easily change, but love their own ancient customs; and it is by small degrees only",
+   "stance": "Aristotle observes that established customs can make a regime operate differently from its laws, since people change their ways only gradually.",
+   "position": "second-nature",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "oligarchy",
+   "where": "Book IV, ch. 6, para 257",
+   "quote": "by means of their increasing wealth and powerful connections, they extend still further their oppression, a monarchical dynasty will directly succeed",
+   "stance": "Aristotle traces how oligarchy hardens as property concentrates in fewer hands, passing from rule of law to a lawless hereditary dynasty.",
+   "position": "decay",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Book IV, ch. 7, para 260",
+   "quote": "a state governed by the best men, upon the most virtuous principles, and not upon any hypothesis",
+   "stance": "Aristotle holds that only rule by the best on principles of absolute virtue strictly deserves the name aristocracy, though mixed forms share it.",
+   "position": "rule-of-best",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book IV, ch. 7, para 260",
+   "quote": "it is there only that a man is at once a good man and a good citizen; while in other states men are good only relative",
+   "stance": "Aristotle holds that the good man and the good citizen coincide only in the truly best state.",
+   "position": "civic-virtue",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book IV, ch. 8, para 263",
+   "quote": "a free state is indeed nothing more than a mixture of them",
+   "stance": "Aristotle defines the polity as a mixture of oligarchy and democracy, blending the claims of rich and poor.",
+   "position": "mixed",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book IV, ch. 8, para 264",
+   "quote": "nor is a government well constituted because the laws are, without at the same time care is taken that they are observed",
+   "stance": "Aristotle holds that good government requires both good laws, suited to those under them, and obedience to those laws.",
+   "position": "rule-of-law",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book IV, ch. 9, para 268",
+   "quote": "the best proof of a happy mixture of a democracy and an oligarchy is this, when a person may properly call the same state",
+   "stance": "Aristotle holds that a well-blended constitution, like Sparta's, resembles both parents and neither, and survives because no part wishes it changed.",
+   "position": "mixed",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book IV, ch. 10, para 270",
+   "quote": "the government of one who rules over his equals and superiors without being accountable for his conduct, and whose object is his own advantage",
+   "stance": "Aristotle holds that tyranny in the fullest sense is unaccountable, self-interested rule by compulsion that no free person willingly accepts.",
+   "position": "worst",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book IV, ch. 11, para 273",
+   "quote": "a happy life must arise from an uninterrupted course of virtue; and if virtue consists in a certain medium, the middle life",
+   "stance": "Aristotle argues that since happiness is unimpeded virtue and virtue a mean, the middle way of life is happiest and attainable.",
+   "position": "activity",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book IV, ch. 11, para 273",
+   "quote": "If this is universally admitted, that the mean is best, it is evident that even in point of fortune mediocrity is to be preferred",
+   "stance": "Aristotle extends the mean to fortune, since excess or want of wealth, strength or birth makes people unwilling to obey reason.",
+   "position": "mean",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IV, ch. 11, para 274",
+   "quote": "for community supposes affection; for we do not even on the road associate with our enemies",
+   "stance": "Aristotle holds that political community depends on friendship, which a city split into envious poor and contemptuous rich cannot have.",
+   "position": "friendship",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book IV, ch. 11, para 274",
+   "quote": "It is also the genius of a city to be composed as much as possible of equals",
+   "stance": "Aristotle holds that a city should consist as far as possible of equals, which is best achieved by a large middle class.",
+   "position": "conditions",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book IV, ch. 11, para 274",
+   "quote": "the most perfect political community must be amongst those who are in the middle rank",
+   "stance": "Aristotle holds that the best-founded city is one where the middle class is large enough to outweigh either extreme.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book IV, ch. 11, para 275",
+   "quote": "The middle state is therefore best, as being least liable to those seditions and insurrections which disturb the community",
+   "stance": "Aristotle argues that a large middle class protects a state from faction, while extremes of wealth breed upheaval and tyranny.",
+   "position": "stasis",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book IV, ch. 12, para 280",
+   "quote": "that party which desires to support the actual administration of the state ought always to be superior to that which would alter it",
+   "stance": "Aristotle lays down that a regime lasts only if its supporters outweigh its opponents in quality and number, so legislators should secure the middle class.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "oligarchy",
+   "where": "Book IV, ch. 13, para 283",
+   "quote": "the rich craftily endeavour to undermine the rights of the people",
+   "stance": "Aristotle exposes oligarchic devices, fining only the rich for absence from civic duties, that quietly keep the poor out of public life.",
+   "position": "wealth-rule",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book IV, ch. 13, para 284",
+   "quote": "The citizens of a free state ought to consist of those only who bear arms",
+   "stance": "Aristotle holds that a polity's citizen body should be those who bear arms, with a property qualification set as broadly as possible.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": false
+  },
+  {
+   "idea": "history",
+   "where": "Book IV, ch. 13, para 285",
+   "quote": "when cities grew larger, and they depended more on their foot, greater numbers partook of the freedom of the city",
+   "stance": "Aristotle explains the historical widening of political participation by changes in military organisation and the growth of cities.",
+   "position": "material",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book IV, ch. XIV, par. 288",
+   "quote": "there are three things in all states which a careful legislator ought well to consider, which are of great consequence to all",
+   "stance": "Aristotle divides every government into a deliberative assembly, magistracies and a judiciary, and holds that states differ as these are arranged.",
+   "position": "separation",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book IV, ch. XIV, par. 289",
+   "quote": "to entrust all to all is in the spirit of a democracy, for the people aim at equality.",
+   "stance": "Aristotle holds that giving every deliberative power to all citizens expresses democracy's aim of equality, with its purest form deciding everything in assembly.",
+   "position": "equality",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book IV, ch. XIV, par. 290",
+   "quote": "their counsels will be best when all advise with each other, the citizens with the nobles, the nobles with the citizens.",
+   "stance": "Aristotle advises that deliberation is best when the classes consult together, using pay, fines, equal numbers or lot to balance rich and poor.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "oligarchy",
+   "where": "Book IV, ch. XIV, par. 290",
+   "quote": "When those who have the deliberative power elect each other, and the son succeeds to the father, and when they can supersede the laws",
+   "stance": "Aristotle grades oligarchies from a moderate, law-abiding form to a strict one that is self-electing, hereditary and above the laws.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book IV, ch. XIV, par. 291",
+   "quote": "the people would have a place in the administration of public affairs, without having it in their power to occasion any disorder",
+   "stance": "Aristotle advises oligarchies to give the people a limited share in deliberation so as to include them without risking disorder.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book IV, ch. XV, par. 295",
+   "quote": "everything is better done which has the whole attention of one person, than when that [1299b] attention is divided amongst many",
+   "stance": "Aristotle holds that one office per person is best in large states, though small states must combine offices.",
+   "position": "division",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book IV, ch. XV, par. 296",
+   "quote": "for who can forbid the wives of the poor from appearing in public?",
+   "stance": "Aristotle holds that supervising women's conduct suits aristocracy, being unworkable for the poor in a democracy and resisted by the women of an oligarchy.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, ch. I, par. 302",
+   "quote": "democracies have arisen from supposing that those who are equal in one thing are so in every other circumstance",
+   "stance": "Aristotle holds that democrats and oligarchs each grasp justice partially, wrongly extending equality or inequality in one respect to all respects.",
+   "position": "fairness",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book V, ch. I, par. 302",
+   "quote": "Equality is twofold, either in number or value. Equality in number is when two things contain the same parts",
+   "stance": "Aristotle distinguishes numerical from proportional equality and holds that a state should use each in its proper place.",
+   "position": "proportional",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Book V, ch. I, par. 302",
+   "quote": "those who of all others have the greatest right to be so are the last that are; namely, those who excel in virtue",
+   "stance": "Aristotle holds that the virtuous have the best claim to superiority yet are the least likely to raise sedition.",
+   "position": "rule-of-best",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book V, ch. I, par. 302",
+   "quote": "to establish a government entirely upon either of these equalities is wrong, and this the example of those so established makes evident",
+   "stance": "Aristotle holds that constitutions built wholly on one kind of equality are unstable, so numerical and proportional equality must be combined.",
+   "position": "mixed",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book V, ch. I, par. 302",
+   "quote": "a democracy is safer and less liable to sedition than an oligarchy",
+   "stance": "Aristotle judges democracy more stable than oligarchy because the few can quarrel among themselves but the people do not rise against themselves.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book V, ch. II, par. 304",
+   "quote": "those who aim at equality will be ever ready for sedition, if they see those whom they esteem their equals possess more",
+   "stance": "Aristotle finds the chief cause of sedition in the desire for equality or superiority, with profit and honour as its objects.",
+   "position": "stasis",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book V, ch. III, par. 306",
+   "quote": "those who are themselves unhonoured while they see others honoured, will be ready for any disturbance",
+   "stance": "Aristotle holds that honours given or withheld contrary to desert, or raised to excess, provoke sedition.",
+   "position": "spring",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book V, ch. III, par. 306",
+   "quote": "for as the body consists of many parts, it ought to increase proportion-ably to preserve its symmetry",
+   "stance": "Aristotle likens the city to a body whose form is changed when one part, such as the poor, grows out of proportion.",
+   "position": "organism",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, ch. III, par. 306",
+   "quote": "very often great alterations silently take place in the form of government from people's overlooking small matters",
+   "stance": "Aristotle holds that a constitution can be transformed gradually and unnoticed through the neglect of small changes.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book V, ch. III, par. 306",
+   "quote": "That state also is liable to seditions which is composed of different nations, till their differences are blended together",
+   "stance": "Aristotle holds that a city cannot be made from just any multitude at once, and that mixed peoples are prone to strife until they blend.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book V, ch. IV, par. 308",
+   "quote": "seditions in government do not arise for little things, but from them; for their immediate cause is something of moment.",
+   "stance": "Aristotle distinguishes the trifling occasions of revolution, such as love affairs and inheritances, from the weighty matters at stake in them.",
+   "position": "historical",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book V, ch. IV, par. 308",
+   "quote": "when those parts of it which seem to be opposite to each other approach to an [1304b] equality, as the rich and the common people",
+   "stance": "Aristotle holds that commotions threaten when rich and poor are evenly matched and there is little or no middle part between them.",
+   "position": "class",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book V, ch. IV, par. 308",
+   "quote": "revolutions therein are brought about in two ways, either by violence or fraud",
+   "stance": "Aristotle holds that all changes of government are effected by force or by deception, sometimes followed by compulsion.",
+   "position": "stasis",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book V, Chapter V, [310]",
+   "quote": "Democracies will be most subject to revolutions from the dishonesty of their demagogues",
+   "stance": "Aristotle holds that democracies chiefly fall through demagogues who attack the propertied and drive them to combine against the popular state.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book V, Chapter V, [310]",
+   "quote": "now the art of oratory is cultivated, the able speakers are at present the demagogues",
+   "stance": "Aristotle observes that oratory has replaced military command as the demagogue's source of power, so able speakers now lead the people but rarely become tyrants.",
+   "position": "political",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book V, Chapter V, [310]",
+   "quote": "will endeavour with all their power to make the people superior even to the laws",
+   "stance": "Aristotle warns that office-seeking demagogues set the people above the laws, and recommends election by tribes to check this.",
+   "position": "rule-of-law",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book V, Chapter VI, [312]",
+   "quote": "one is, when the people are ill used, for then every individual is ripe for",
+   "stance": "Aristotle holds that oligarchies are overthrown both by popular resentment at ill treatment and by quarrels and exclusions among the rich themselves.",
+   "position": "stasis",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "oligarchy",
+   "where": "Book V, Chapter VI, [312]",
+   "quote": "if the members of an oligarchy agree among themselves the state is not very easily destroyed without some external force",
+   "stance": "Aristotle holds that an oligarchy's stability depends chiefly on concord among its members, since rivalry, extravagance and narrowing of the circle undo it.",
+   "position": "decay",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Book V, Chapter VII, [314]",
+   "quote": "that state which inclines most to an oligarchy is called an aristocracy, and that which inclines most to a democracy",
+   "stance": "Aristotle holds that aristocracy is near oligarchy, being rule by few, and falls through a poor mixture of democratic and oligarchic parts and of virtue with power.",
+   "position": "decay",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book V, Chapter VII, [314]",
+   "quote": "for the wider the foundation the securer the building, and it is ever best to live where equality prevails",
+   "stance": "Aristotle holds that a mixed constitution is stable when well blended, and that the one leaning to the many is safer than the one leaning to the few.",
+   "position": "mixed",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, Chapter VII, [314]",
+   "quote": "The only firm state is that where every one enjoys that equality he has a right to",
+   "stance": "Aristotle holds that a state is firm only where each has the equality due to him and securely possesses his own.",
+   "position": "due",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, Chapter VII, [314]",
+   "quote": "something else, and this of a little more consequence, will be more easily altered, until the whole fabric of government is entirely subverted",
+   "stance": "Aristotle holds that constitutions can be transformed gradually, as contempt for small rules opens the way to overturning the whole.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book V, Chapter VIII, [316]",
+   "quote": "nothing be done contrary to law: and this ought chiefly to be attended to in matters of small consequence",
+   "stance": "Aristotle holds that preserving a government requires guarding against even small illegalities, which accumulate unnoticed like small household expenses.",
+   "position": "rule-of-law",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book V, Chapter VIII, [316]",
+   "quote": "it is necessary for those who have the guardianship of the constitution to be able to awaken the fears of the people",
+   "stance": "Aristotle advises that guardians of a constitution preserve it through prudent conduct, vigilance, and making distant dangers seem near.",
+   "position": "art",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book V, Chapter VIII, [316]",
+   "quote": "to increase the numbers of those who are in the middle rank; and this will prevent those seditions",
+   "stance": "Aristotle holds that blending rich and poor and enlarging the middle rank prevents the sedition that inequality of condition breeds.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book V, Chapter VIII, [316]",
+   "quote": "it is necessary, both by the laws and every other method possible, to prevent those who are employed by the public from being venal",
+   "stance": "Aristotle holds that public office must not be a source of profit, which would reconcile the many to exclusion and blend democracy with aristocracy.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book V, Chapter IX, [318]",
+   "quote": "an affection for the established constitution; second place, abilities every way completely equal to the business of their office; in the third, virtue and justice",
+   "stance": "Aristotle holds that high officials need loyalty, ability and virtue suited to the regime, their relative weight depending on the office.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book V, Chapter IX, [318]",
+   "quote": "Above all things that ought not to be forgotten which many governments now corrupted neglect; namely, to preserve a mean.",
+   "stance": "Aristotle holds that democracies and oligarchies destroy themselves by pushing their own principle to excess, and survive only by keeping a mean.",
+   "position": "mean",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book V, Chapter IX, [318]",
+   "quote": "that which contributes most to preserve the state is, what is now most despised, to educate your children for the state",
+   "stance": "Aristotle holds that the chief safeguard of a constitution is bringing up citizens in its principles, since good laws are useless without this.",
+   "position": "habituation",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book V, Chapter IX, [318]",
+   "quote": "no one ought to think it slavery to live in subjection to government, but protection",
+   "stance": "Aristotle rejects the extreme democratic definition of freedom as doing as one likes, holding that living under the constitution is protection, not slavery.",
+   "position": "under-law",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book V, Chapter X, [320]",
+   "quote": "a kingdom is formed to protect the better sort of people against the multitude",
+   "stance": "Aristotle distinguishes kingship, bestowed for worth to guard the better sort, from tyranny, raised from the populace against the nobles.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book V, Chapter X, [320]",
+   "quote": "a tyrant, as has been often said, has no regard to the common good, except for his own advantage",
+   "stance": "Aristotle holds that the tyrant seeks his own pleasure and wealth, guarded by foreigners, where a king seeks virtue and honour and protects his people.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book V, Chapter X, [321]",
+   "quote": "That a tyranny contains all that is bad both in a democracy and an oligarchy is evident",
+   "stance": "Aristotle holds that tyranny combines the vices of oligarchy and democracy: greed, disarming and persecuting the people, and destroying the eminent.",
+   "position": "worst",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book V, Chapter X, [321]",
+   "quote": "of all species of injustice, injurious contempt has most influence on them for that purpose",
+   "stance": "Aristotle holds that conspiracies against monarchs spring from injustice, fear and contempt, with insult rousing anger that seeks revenge rather than advancement.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book V, Chapter X, 322",
+   "quote": "engage in this as they would in any other noble action, that they may be illustrious and distinguished, and destroy a tyrant",
+   "stance": "Aristotle holds that a few conspire against tyrants purely for glory, seeking renown rather than the tyrant's wealth or throne and disregarding their own safety.",
+   "position": "glory",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book V, Chapter X, 322",
+   "quote": "hatred is more powerful than anger; for anger is accompanied with grief, which prevents the entrance of reason",
+   "stance": "Aristotle distinguishes anger, which pain makes unreasoning and impetuous, from hatred, which is free of pain and so the stronger force against tyrants.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book V, Chapter X, 323",
+   "quote": "for a king exists but while the people are willing to obey, as their submission to him is voluntary",
+   "stance": "Aristotle holds that kingship rests on willing obedience, while rule imposed on the unwilling by force or fraud is tyranny.",
+   "position": "consent",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book V, Chapter XI, 325",
+   "quote": "the stability of a kingdom will depend upon the power of the king's being kept within moderate bounds",
+   "stance": "Aristotle argues that the less extensive a king's power, the longer his rule lasts, since he is less despotic and less envied.",
+   "position": "limited",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book V, Chapter XI, 326",
+   "quote": "to allow no public meals, no clubs, no education, nothing at all, but to guard against everything that gives rise to high spirits",
+   "stance": "Aristotle describes the repressive way of preserving tyranny: cut down the eminent, forbid association and learning, spy on subjects and set them against each other.",
+   "position": "techniques",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book V, Chapter XI, 326",
+   "quote": "all those who are under it should be oppressed with poverty, that they may not be able to compose a guard",
+   "stance": "Aristotle reports that tyrants keep subjects poor through public works and taxes, so that they lack the means and leisure to conspire.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book V, Chapter XI, 326",
+   "quote": "the demagogue in the democracy, for he is the proper flatterer of the people",
+   "stance": "Aristotle likens the demagogue to the tyrant's courtier: each flatters a despotic master, and free-spirited people will not do so.",
+   "position": "flattery",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book V, Chapter XI, 326",
+   "quote": "all their tyrannical plans tend to promote one of these three ends, that their people may neither have mutual confidence, power, nor spirit",
+   "stance": "Aristotle reduces the tyrant's methods to three aims: making subjects abject, mutually distrustful and powerless.",
+   "position": "techniques",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book V, Chapter XI, 326",
+   "quote": "the safety of a tyranny consists in making the government nearly kingly; preserving only one thing, namely power",
+   "stance": "Aristotle advises that a tyrant can best secure himself by acting and appearing as a king, a guardian of the public, while keeping force in his hands.",
+   "position": "statecraft",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book V, Chapter XI, 326",
+   "quote": "always to seem particularly attentive to the worship of the gods; for from persons of such a character men entertain less fears",
+   "stance": "Aristotle advises the tyrant to display piety, because subjects then fear lawlessness less and hesitate to plot against one the gods seem to protect.",
+   "position": "civil",
+   "weight": 1,
+   "part": 11,
+   "found": false
+  },
+  {
+   "idea": "temperance",
+   "where": "Book V, Chapter XI, 326",
+   "quote": "it is not the sober man who is exposed either to plots or contempt, but the drunkard; not the early riser",
+   "stance": "Aristotle advises the ruler to be moderate in bodily pleasures, or at least seem so, since indulgence invites contempt and conspiracy.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book V, Chapter XI, 326",
+   "quote": "at least let half of them be so, that he may not be altogether wicked, but only so in part",
+   "stance": "Aristotle holds that a reformed tyrant's rule is nobler and more lasting if his character is virtuous, or at least only half wicked.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book V, Chapter XII, 329",
+   "quote": "when governments alter, they alter into the contrary species to what they before were, and not into one like their former",
+   "stance": "Aristotle rejects Plato's fixed cycle of regimes, arguing that constitutions can change in many directions and from many causes.",
+   "position": "cycle",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book V, Chapter XII, 329",
+   "quote": "it is certain that there are some persons whom it is impossible by any education to make good men",
+   "stance": "Aristotle concedes to Plato's Socrates that some natures cannot be made good by any education.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book V, Chapter XII, 329",
+   "quote": "if they share not in the honours of the state, or if they are ill-used and insulted, they will endeavour to raise seditions",
+   "stance": "Aristotle argues against Plato that sedition arises not only from squandered fortunes but also from exclusion from honours and from insult.",
+   "position": "stasis",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book VI, Chapter II, 336",
+   "quote": "to live as every one likes; for this, they say, is a right which liberty gives, since he is a slave",
+   "stance": "Aristotle reports the democrats' view that liberty means living as one likes and being ruled by no one, or only by turns.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book VI, Chapter II, 336",
+   "quote": "one part of liberty is to govern and be governed alternately",
+   "stance": "Aristotle states that democratic liberty includes each citizen ruling and being ruled in turn, with offices open to all, short and chosen by lot.",
+   "position": "ruling-ruled",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book VI, Chapter II, 336",
+   "quote": "according to democratical justice, equality is measured by numbers, and not by worth",
+   "stance": "Aristotle sets out democracy's principle: liberty and numerical equality, so that the majority, which means the poor, is sovereign.",
+   "position": "equality",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book VI, Chapter III, 338",
+   "quote": "Both the propositions are unjust; for if we agree with what the few propose we erect a tyranny",
+   "stance": "Aristotle argues that neither rule by wealth nor bare majority rule is just, and proposes weighing the agreement of rich and poor by combined property assessments.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Book VI, Chapter III, 338",
+   "quote": "the weak always desire what is equal and just, but the powerful pay no regard thereunto",
+   "stance": "Aristotle observes that finding what is equal and just is easier than persuading those able to take more to abide by it.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book VI, Chapter IV, par. 340",
+   "quote": "The best is that which is composed of those first in order, as we have already said",
+   "stance": "Aristotle holds that the best democracy is one of farmers, too busy to meet often, who elect and audit magistrates while leaving offices to the best.",
+   "position": null,
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book VI, Chapter IV, par. 340",
+   "quote": "for the major part of mankind are rather desirous of riches than honour",
+   "stance": "Aristotle claims most people prefer gain to honour, and so put up with being shut out of office if left to their work.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Book VI, Chapter IV, par. 340",
+   "quote": "for with such a liberty there would be no check to that evil particle there is in every one",
+   "stance": "Aristotle argues that officeholders must be answerable to others, because unchecked licence lets the evil in everyone loose.",
+   "position": "checked",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book VI, Chapter IV, par. 340",
+   "quote": "for their lives are wretched nor have they any business with virtue in anything they do",
+   "stance": "Aristotle ranks mechanics, traders and hired servants far below farmers and herdsmen, as doing work that has nothing to do with virtue.",
+   "position": "slavish",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book VI, Chapter IV, par. 340",
+   "quote": "for it is more agreeable to many to live without any control than as prudence would direct",
+   "stance": "Aristotle observes that extreme democracy gains support by letting everyone live as they choose, since many prefer licence to prudence.",
+   "position": "licence",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book VI, Chapter V, par. 342",
+   "quote": "nor to suppose that that is useful either for a democratic or an oligarchic form of government which contributes to make them more purely so",
+   "stance": "Aristotle holds that legislators should aim at a regime's durability, not at making it more purely democratic or oligarchic.",
+   "position": "art",
+   "weight": 2,
+   "part": 12,
+   "found": false
+  },
+  {
+   "idea": "wealth",
+   "where": "Book VI, Chapter V, par. 342",
+   "quote": "the true patriot in a democracy ought to take care that the majority of the community are not too poor",
+   "stance": "Aristotle holds that mass poverty breeds rapacity, so surplus should be used to set the poor up with land or a trade rather than doled out.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "oligarchy",
+   "where": "Book VI, Chapter VI, par. 345",
+   "quote": "the preservation of an oligarchy depends upon the due regulation of the different orders in the society",
+   "stance": "Aristotle holds that the best oligarchy resembles a free state, and that the worst, near tyranny, survives only through careful ordering of ranks.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book VI, Chapter VII, par. 347",
+   "quote": "so that for an oligarchy to form a body of troops from these is to form it against itself",
+   "stance": "Aristotle ties regimes to military arms: cavalry and heavy infantry favour oligarchy, while light troops and sailors strengthen democracy.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book VI, Chapter VIII, par. 349",
+   "quote": "it is of no service to pass judgment in any cause without that judgment is carried into execution",
+   "stance": "Aristotle holds that human society cannot subsist unless legal judgments are enforced, and so the odium of enforcement should be divided among officers.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book VI, Chapter VIII, par. 349",
+   "quote": "for without necessary magistrates no state can exist, nor without those which contribute to its dignity and good order can exist happily",
+   "stance": "Aristotle holds that a state needs certain offices merely to exist and further ones to exist happily, and lists them by function.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VII, Chapter I, par. 352",
+   "quote": "every one enjoys as much happiness as he possesses virtue and wisdom, and acts according to their dictates",
+   "stance": "Aristotle argues that happiness is proportioned to virtue and wisdom in action, not to fortune or external abundance.",
+   "position": "activity",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book VII, Chapter I, par. 352",
+   "quote": "for whatsoever is external has its boundary, as a machine, and whatsoever is useful in its excess is either necessarily hurtful",
+   "stance": "Aristotle holds that external goods are instruments with a limit, desirable for the soul's sake, unlike goods of the soul which improve without limit.",
+   "position": "external",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VII, Chapter I, par. 352",
+   "quote": "GOD Himself, _who is completely happy, not from any external good, but in Himself, and because such is His nature_",
+   "stance": "Aristotle cites God's self-sufficient happiness as evidence that happiness does not come from external goods.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VII, Chapter I, par. 353",
+   "quote": "a man's happiest life, both as an individual and as a citizen, is a life of virtue",
+   "stance": "Aristotle concludes that the best life for individual and city alike is virtue furnished with the enjoyments that accompany it.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book VII, Chapter II, par. 355",
+   "quote": "government must be the best which is so established, that every one therein may have it in his power to act virtuously and live happily",
+   "stance": "Aristotle holds that the best regime is the one that enables everyone in it to act virtuously and live happily.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book VII, Chapter II, par. 355",
+   "quote": "which is preferable a public life of active virtue, or one entirely disengaged from what is without and spent in contemplation",
+   "stance": "Aristotle poses as an open dispute whether the virtuous should choose political action or the detached contemplation some call the philosopher's only life.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Book VII, Chapter II, par. 355",
+   "quote": "many seem to think a despotic government is a political one, and what they would not allow to be just or proper",
+   "stance": "Aristotle rejects conquest and domination of neighbours as a legislator's aim, since people inflict on others what they would not accept themselves.",
+   "position": null,
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book VII, Chapter II, par. 355",
+   "quote": "a despotic power is absurd, except only where nature has framed the one party for dominion, the other for subordination",
+   "stance": "Aristotle holds that despotic rule is legitimate only over those nature has fitted to be subordinate, not over people in general.",
+   "position": "natural",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book VII, chapter II, [356]",
+   "quote": "the business of war is to be considered as commendable, not as a final end, but as the means of procuring it.",
+   "stance": "Aristotle holds that war is praiseworthy only as a means to the good life, never as the final end of a well-governed city.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VII, chapter III, [358]",
+   "quote": "To prefer doing of nothing to virtuous activity is also wrong, for happiness consists in action",
+   "stance": "Aristotle argues that happiness is virtuous activity, so the active life is best for both city and individual.",
+   "position": "activity",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book VII, chapter III, [358]",
+   "quote": "for amongst equals whatever is fair and just ought to be reciprocal; for this is equal and right",
+   "stance": "Aristotle holds that equals should share rule reciprocally, and only someone superior in virtue and ability deserves to be obeyed.",
+   "position": "proportional",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book VII, chapter III, [358]",
+   "quote": "for those are much more so whose final object is in themselves, and to improve the judgment and understanding",
+   "stance": "Aristotle argues that thought pursued for its own sake is more truly active and practical than study aimed at directing others.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book VII, chapter IV, [360]",
+   "quote": "the best boundary for a city is that wherein the numbers are the greatest possible",
+   "stance": "Aristotle holds that a city has a natural limit of size: large enough to be self-sufficient, small enough to be overseen and governed.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book VII, chapter IV, [360]",
+   "quote": "for as law is a certain order, so good law is of course a certain good order",
+   "stance": "Aristotle identifies law with order, which too vast a multitude cannot receive except from divine power.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book VII, chapter IV, [360]",
+   "quote": "as quantity and variety are usually essential to beauty, the perfection of a city consists in the largeness of it",
+   "stance": "Aristotle holds that beauty and perfection need magnitude, but only within the limits that order allows.",
+   "position": "form",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book VII, chapter VI, [364]",
+   "quote": "a city ought to traffic to supply its own wants, and not the wants of others",
+   "stance": "Aristotle approves trade to meet the city's needs but rejects commerce carried on for gain.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Book VII, chapter VII, [366]",
+   "quote": "the Grecians, placed as it were between these two boundaries, so partake of them both",
+   "stance": "Aristotle claims that climate leaves northerners spirited but unintelligent and Asians clever but servile, while Greeks combine both and could rule all.",
+   "position": "barbarian",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book VII, chapter VII, [366]",
+   "quote": "The spirit of freedom and command also is what all inherit who are of this disposition for courage is commanding and invincible.",
+   "stance": "Aristotle holds that spirited courage is the source of affection, freedom and command, though it should not make anyone harsh to strangers.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book VII, chapter VIII, [368]",
+   "quote": "a city is a community of equals, for the purpose of enjoying the best life possible",
+   "stance": "Aristotle defines the city by its end, the best life, and distinguishes its true parts from things merely necessary to it, such as property.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book VII, chapter IX, [371]",
+   "quote": "for no mechanic ought to be admitted to the rights of a citizen, nor any other sort of people whose employment is not entirely noble",
+   "stance": "Aristotle excludes mechanics, traders and farmers from citizenship in the best city because virtue requires leisure.",
+   "position": "excluded",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book VII, chapter IX, [371]",
+   "quote": "none of them should be permitted to exercise any mechanic employment or follow merchandise, as being ignoble and destructive to virtue",
+   "stance": "Aristotle holds that manual and commercial work is ignoble and incompatible with the virtue and leisure of citizens.",
+   "position": "slavish",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book VII, chapter IX, [371]",
+   "quote": "what requires courage to the young, what requires judgment to the old; for with the young is courage",
+   "stance": "Aristotle assigns arms to the young and deliberation to the old, so that the same citizens hold each office in turn of life.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book VII, chapter IX, [371]",
+   "quote": "for reverence to the gods is highly becoming every state",
+   "stance": "Aristotle makes public worship a necessary office of the city, entrusted to elderly citizens rather than farmers or mechanics.",
+   "position": "civil",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book VII, chapter X, [373]",
+   "quote": "want would make us first invent that which was necessary, and, when that was obtained, then those things which were requisite",
+   "stance": "Aristotle holds that inventions and institutions have been discovered over boundless time, necessities first and refinements afterwards.",
+   "position": "knowledge",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book VII, chapter X, [373]",
+   "quote": "we by no means hold that property ought to be common, as some persons have said",
+   "stance": "Aristotle rejects common ownership, dividing land into public and private portions while letting friendship ensure no citizen lacks subsistence.",
+   "position": "property",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book VII, chapter X, [373]",
+   "quote": "the husbandmen should by all means be slaves, not of the same nation, or men of any spirit",
+   "stance": "Aristotle recommends that the land be worked by spiritless foreign slaves, who should nevertheless be offered freedom as a reward.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book VII, chapter XI, [375]",
+   "quote": "what we chiefly and most frequently use for the support of the body must principally influence the health of it",
+   "stance": "Aristotle makes health the first consideration in siting a city, since air and water chiefly govern the body's condition.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Book VII, chapter XI, [375]",
+   "quote": "so should those who are upon the defensive employ all the means already known, and such new ones as philosophy can invent",
+   "stance": "Aristotle argues that new siege engines require walls and newly invented defences, against those who think courage makes walls needless.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VII, chapter XII, [377]",
+   "quote": "for having them before their eyes would greatly inspire true modesty and ingenuous fear",
+   "stance": "Aristotle holds that the presence of magistrates at exercises forms modesty and proper fear in the young.",
+   "position": "habituation",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book VII, chapter XII, [377]",
+   "quote": "for the theory is the child of our wishes, but the practical part must depend upon fortune",
+   "stance": "Aristotle observes that planning the ideal city is easy, but realizing it depends on fortune.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VII, Chapter XIII, par. 379",
+   "quote": "happiness consists in the energy and perfect practice of virtue; and this not relatively, but simply",
+   "stance": "Aristotle holds that happiness is the complete active exercise of virtue, valued in itself and not merely as a response to necessity.",
+   "position": "activity",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book VII, Chapter XIII, par. 379",
+   "quote": "as if any one should suppose that the playing well upon the lyre was owing to the instrument, and not to the art",
+   "stance": "Aristotle rejects the view that external goods cause happiness, since they are only instruments that virtue uses.",
+   "position": "external",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book VII, Chapter XIII, par. 379",
+   "quote": "for a state to be worthy and great is not only the work of fortune but of knowledge and judgment also",
+   "stance": "Aristotle grants fortune mastery over external supplies but holds that a city's excellence depends on knowledge and choice.",
+   "position": "mastery",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VII, Chapter XIII, par. 379",
+   "quote": "Men are worthy and good three ways; by nature, by custom, by reason.",
+   "stance": "Aristotle holds that goodness arises from nature, habit and reason, which must be brought into harmony through education.",
+   "position": "teachable",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book VII, Chapter XIII, par. 379",
+   "quote": "but man lives according to reason also, which he alone is endowed with",
+   "stance": "Aristotle distinguishes humans from other animals by reason, which can lead them to act against nature and custom.",
+   "position": "rational",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book VII, Chapter XIV, par. 381",
+   "quote": "it is necessary that all in their turns should both govern and be governed: for it is just that those who are equal",
+   "stance": "Aristotle argues that among equals citizens should share rule by turns, the young obeying and the older commanding.",
+   "position": "ruling-ruled",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book VII, Chapter XIV, par. 381",
+   "quote": "The soul of man may be divided into two parts; that which has reason in itself, and that which hath not",
+   "stance": "Aristotle divides the soul into a rational part and a part able to obey reason, the lower existing for the higher.",
+   "position": "tripartite",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book VII, Chapter XIV, par. 383",
+   "quote": "that they may enslave their inferiors ought not to be the care of the legislator; but that they may not themselves be reduced to slavery",
+   "stance": "Aristotle holds that military training should serve defence and peace, not conquest, though he allows enslaving those fit only to be slaves.",
+   "position": "peace-order",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Book VII, Chapter XIV, par. 382",
+   "quote": "neither should a city be thought happy, nor should a legislator be commended, because he has so trained the people as to conquer their neighbours",
+   "stance": "Aristotle condemns the Spartan ideal of conquest, which also teaches ambitious citizens to seize power at home.",
+   "position": "hybris",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book VII, Chapter XIV, par. 383",
+   "quote": "in the third place, that those only are slaves who are fit to be only so",
+   "stance": "Aristotle limits legitimate enslavement by war to those who are fit only to be slaves.",
+   "position": "natural",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book VII, Chapter XV, par. 385",
+   "quote": "war obliges men to be just and temperate; but the enjoyment of pleasure, with the rest of peace, is more apt to produce insolence",
+   "stance": "Aristotle argues that temperance, justice and philosophy are needed most in peace and prosperity.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VII, Chapter XV, par. 385",
+   "quote": "The body, therefore, necessarily demands our care before the soul; next the appetites for the sake of the mind",
+   "stance": "Aristotle orders education as body, then appetite, then reason, following development but aiming at the higher.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book VII, Chapter XVI, par. 387",
+   "quote": "his first attention ought to be given to matrimony; at what time and in what situation it is proper",
+   "stance": "Aristotle holds that the legislator should regulate marriage ages and procreation for the sake of healthy children and household harmony.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book VII, Chapter XVI, par. 387",
+   "quote": "let it be a law, that nothing imperfect or maimed shall be brought up",
+   "stance": "Aristotle proposes a law that deformed infants not be reared.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VII, Chapter XVII, par. 389",
+   "quote": "and to take care that they are never in the company of slaves",
+   "stance": "Aristotle wants young children shielded from slaves, obscene speech, images and comedies, since first impressions shape character.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book VII, Chapter XVII, par. 389",
+   "quote": "It should also be illegal for young persons to be present either at iambics or comedies",
+   "stance": "Aristotle would bar the young from iambics and comedy, and have officials choose the tales they hear.",
+   "position": "banished",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book VII, Chapter XVII, par. 389",
+   "quote": "for every art and every instruction is intended to complete what nature has left defective",
+   "stance": "Aristotle holds that art and education complete what nature leaves unfinished.",
+   "position": "completes",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VIII, Chapter I, par. 392",
+   "quote": "education ought to be one and the same in each; and that this should be a common care, and not the individual's",
+   "stance": "Aristotle argues that education should be public, uniform and suited to the constitution it preserves.",
+   "position": null,
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book VIII, Chapter I, par. 392",
+   "quote": "no one ought to think that any citizen belongs to him in particular, but to the state in general",
+   "stance": "Aristotle holds that each citizen is a part of the city and must regard the good of the whole.",
+   "position": "organism",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book VIII, Chapter II, par. 394",
+   "quote": "all those employments which are exercised for gain; for they take off from the freedom of the mind and render it sordid",
+   "stance": "Aristotle holds that paid and body-deforming work is mean and unfits freemen for virtue.",
+   "position": "slavish",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VIII, Chapter III, par. 396",
+   "quote": "we should not only be properly employed, but to be able to enjoy leisure honourably: for this",
+   "stance": "Aristotle holds that noble leisure, not work or play, is the chief aim and that education must prepare for it.",
+   "position": "contemplation",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book VIII, Chapter III, par. 402",
+   "quote": "there is a certain education in which a child may be instructed, not as useful nor as necessary, but as noble and liberal",
+   "stance": "Aristotle holds that music, and drawing for its eye for beauty, belong to liberal education beyond mere utility.",
+   "position": "useful-fine",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book VIII, Chapter III, par. 396",
+   "quote": "the best man proposes the best pleasure, and that which arises from the noblest actions",
+   "stance": "Aristotle holds that happiness is attended with pleasure, and that the best pleasure is the best person's, from noble actions.",
+   "position": "ranked",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book VIII, Chapter IV, para. 404",
+   "quote": "for it is not a wolf, nor any other wild beast, which will brave any noble danger, but rather a good man.",
+   "stance": "Aristotle holds that true courage faces danger for what is noble, and that training children to be fierce and cruel, as Sparta did, does not produce it.",
+   "position": "questioned",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VIII, Chapter IV, para. 404",
+   "quote": "render them mean and vile, accomplished only in one duty of a citizen, and in every other respect, as reason evinces, good for nothing.",
+   "stance": "Aristotle argues that one-sided athletic and military drill that neglects necessary instruction miseducates the young and unfits them for most of citizenship.",
+   "position": "corruption",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VIII, Chapter IV, para. 404",
+   "quote": "it is impossible for the mind and body both to labour at the same time, as they are productive of contrary evils",
+   "stance": "Aristotle holds that hard bodily training and intellectual study should be assigned to different periods of youth, since each hinders the other.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VIII, Chapter V, para. 406",
+   "quote": "a happy life must be an honourable one, and a pleasant one too, since happiness consists in both these",
+   "stance": "Aristotle holds that happiness joins the honourable with the pleasant, which is why music, a great source of harmless joy, has a place in it.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book VIII, Chapter V, para. 406",
+   "quote": "pleasures like these are sought for, not on account of what follows them, but on account of what has gone before them, as labour and grief",
+   "stance": "Aristotle says people mistake the relaxing pleasure of amusement for the final end of life because it resembles an end, though it is really relief from past toil.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VIII, Chapter V, para. 406",
+   "quote": "as virtue itself consists in rightly enjoying, loving, and hating, it is evident that we ought not to learn or accustom ourselves",
+   "stance": "Aristotle holds that virtue consists in feeling rightly, so the young must above all be accustomed to judge well and rejoice in noble character and action.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book VIII, Chapter V, para. 406",
+   "quote": "anger and mildness, courage and modesty, and their contraries, as well as all other dispositions of the mind, are most naturally imitated by music and poetry",
+   "stance": "Aristotle maintains that music and poetry imitate states of character directly, far more than the objects of the other senses do.",
+   "position": "imitation",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book VIII, Chapter V, para. 406",
+   "quote": "he who is affected either with joy or grief by the imitation of any objects, is in very nearly the same situation",
+   "stance": "Aristotle holds that emotions aroused by imitation are nearly the same as those aroused by real things, so imitative music can train the feelings.",
+   "position": "trained",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book VIII, Chapter V, para. 406",
+   "quote": "statues and paintings are not properly imitations of manners, but rather signs and marks which show the body is affected by some passion.",
+   "stance": "Aristotle holds that visual art only signals character through bodily marks of passion, whereas music imitates character itself.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book VIII, Chapter V, para. 406",
+   "quote": "some wise men held the soul itself to be harmony; others, that it contains it.",
+   "stance": "Aristotle reports, to explain the soul's affinity with music, the views that the soul is a harmony or that it contains harmony.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VIII, Chapter VI, para. 408",
+   "quote": "it is a thing very difficult, if not impossible, for a man to be a good judge of what he himself cannot do.",
+   "stance": "Aristotle argues that children should learn to perform music in youth so that as adults they can judge it, leaving off performance later.",
+   "position": "experience",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book VIII, Chapter VI, para. 408",
+   "quote": "we think the practice of it unfit for freemen; but then it should be confined to those who are paid for doing it",
+   "stance": "Aristotle holds that professional-level performance for others' pleasure and for pay is sordid work unfit for free people.",
+   "position": "slavish",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book VIII, Chapter VII, para. 410",
+   "quote": "by the application of sacred music to soothe their mind, rendered as sedate and composed as if they had employed the art of the physician",
+   "stance": "Aristotle holds that music arousing pity, fear and enthusiasm can purge those overpowered by them, restoring calm with harmless pleasure.",
+   "position": "catharsis",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book VIII, Chapter VII, para. 410",
+   "quote": "music should not be applied to one purpose only, but many; both for instruction and purifying the soul",
+   "stance": "Aristotle holds that music serves several ends (instruction, purification and leisured relaxation), each calling for its own kind of harmony.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book VIII, Chapter VII, para. 410",
+   "quote": "there must be some music and some spectacles to please and soothe them; for as their minds are as it were perverted",
+   "stance": "Aristotle allows theatre performers to offer overwrought music to vulgar audiences, whose taste matches their distorted nature, while excluding it from education.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book VIII, Chapter VII, para. 410",
+   "quote": "as we always commend the middle as being between the two extremes, and the Doric has this relation with respect to other harmonies",
+   "stance": "Aristotle prefers the Doric mode for the young because it is a mean between extremes, steady and fit to inspire courage.",
+   "position": "mean",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VIII, Chapter VII, para. 410",
+   "quote": "These then are as it were the three boundaries of education, moderation, possibility, and decorum.",
+   "stance": "Aristotle concludes that education should be governed by the mean, by what is possible, and by what suits the learner's age.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "entries": [
+  {
+   "idea": "animal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    106,
+    186,
+    192,
+    308,
+    317,
+    361
+   ]
+  },
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    54,
+    72,
+    73,
+    213
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    153,
+    155,
+    165,
+    208,
+    324
+   ]
+  },
+  {
+   "idea": "chance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    75,
+    108,
+    109,
+    140,
+    147
+   ]
+  },
+  {
+   "idea": "change",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    160,
+    172,
+    231,
+    356,
+    381
+   ]
+  },
+  {
+   "idea": "definition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    43,
+    44,
+    45,
+    354,
+    370
+   ]
+  },
+  {
+   "idea": "evolution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    53,
+    95,
+    104,
+    107,
+    314,
+    379
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    298,
+    303,
+    337,
+    377,
+    381
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    141,
+    157,
+    294,
+    304,
+    340
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "partly",
+   "problem": "The closing prediction is right, but the claim that the book says almost nothing about humans overlooks its use of man as an example of increase, climatic tolerance and shared bone structure.",
+   "stance": "Man falls under the same laws as other living things.",
+   "note": "Darwin does not treat human origins at length. He includes man under geometrical increase and compares the human hand with the bat's wing. The conclusion predicts that psychology will rest on gradually acquired mental powers, throwing light on man's origin.",
+   "evidence": [
+    58,
+    118,
+    361,
+    376
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    55,
+    56,
+    170,
+    380
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    74,
+    169,
+    239,
+    269,
+    378
+   ]
+  },
+  {
+   "idea": "quantity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    57,
+    58,
+    249,
+    351,
+    379
+   ]
+  },
+  {
+   "idea": "same-other",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    310,
+    314,
+    318,
+    360
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    22,
+    26,
+    219,
+    227,
+    353
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    223,
+    225,
+    262,
+    348,
+    363
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "We are deeply ignorant of life's laws, relations and past.",
+   "note": "Darwin admits that the laws of variation, the checks on increase and past means of dispersal are mostly unknown. Fossil collections cover little of the earth. He argues that such ignorance weakens objections to his theory and forbids dogmatic claims.",
+   "positions": [
+    "limits"
+   ],
+   "where": "Introduction; ch. 3; ch. 5-6; ch. 9; ch. 12; ch. 14",
+   "evidence": [
+    9,
+    59,
+    68,
+    137,
+    163,
+    227,
+    233,
+    305,
+    349
+   ]
+  },
+  {
+   "idea": "relation",
+   "weight": 3,
+   "stance": "Relations with other organisms matter most to each living being.",
+   "note": "A web of relations binds remote plants and animals. Cats may affect the abundance of flowers through mice and bees. Each being's structure is related to its competitors, prey and predators, and these relations matter more than climate.",
+   "positions": [
+    "internal"
+   ],
+   "where": "ch. 3; ch. 6; ch. 11-12",
+   "evidence": [
+    60,
+    63,
+    67,
+    145,
+    268,
+    301
+   ]
+  },
+  {
+   "idea": "form",
+   "weight": 2,
+   "stance": "Unity of type is explained by unity of descent.",
+   "note": "Members of a class share one pattern of parts, however different their uses. Darwin treats the archetype of mammals as an actual ancestor. Selection altered the size and shape of its limb bones but kept their order of connection.",
+   "positions": [],
+   "where": "ch. 6, Summary; ch. 13, Morphology; ch. 14",
+   "evidence": [
+    173,
+    323,
+    324,
+    325,
+    361
+   ]
+  },
+  {
+   "idea": "history",
+   "weight": 2,
+   "stance": "Living things and rocks must be read as histories.",
+   "note": "Darwin compares the geological record to a history imperfectly kept, in a changing dialect, with only the last volume surviving. Apparent leaps are gaps in it. The conclusion says every production of nature should be regarded as having a history.",
+   "positions": [],
+   "where": "ch. 9, close; ch. 10; ch. 14",
+   "evidence": [
+    238,
+    241,
+    256,
+    372
+   ]
+  },
+  {
+   "idea": "habit",
+   "weight": 2,
+   "stance": "Habit modifies living things but is subordinate to selection.",
+   "note": "Darwin holds that effects of use and disuse are inherited, as in the udders of milked cows and in flightless birds. Yet sterile worker ants leave no offspring, so inherited habit cannot explain their instincts. Selection can.",
+   "positions": [
+    "second-nature"
+   ],
+   "where": "ch. 1; ch. 5; ch. 7",
+   "evidence": [
+    12,
+    112,
+    116,
+    176,
+    177,
+    181,
+    198,
+    358
+   ]
+  },
+  {
+   "idea": "labor",
+   "weight": 1,
+   "stance": "Division of labour benefits organisms, regions and insect communities.",
+   "note": "Darwin compares diversity among a region's inhabitants to the division of labour among a body's organs. More diverse forms can support more life. Sterile ant castes serve their community as divided labour serves civilised man, and selection produced them.",
+   "positions": [
+    "division"
+   ],
+   "where": "ch. 4, Divergence of Character; ch. 7",
+   "evidence": [
+    96,
+    98,
+    197
+   ]
+  },
+  {
+   "idea": "beauty",
+   "weight": 1,
+   "stance": "Beauty in creatures was not made for human eyes.",
+   "note": "Darwin says that structures created for beauty in man's eyes would be fatal to his theory. Female birds choose males by their own standard, which shapes song and plumage. The closing passage calls the evolved forms of life most beautiful.",
+   "positions": [
+    "subjective"
+   ],
+   "where": "ch. 4, Sexual Selection; ch. 6; ch. 14, close",
+   "evidence": [
+    77,
+    164,
+    381
+   ]
+  }
+ ]
+}

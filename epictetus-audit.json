@@ -1,0 +1,343 @@
+{
+ "entries": [
+  {
+   "idea": "citizen",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    50,
+    57,
+    142
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    58,
+    94,
+    166,
+    187,
+    220
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    37,
+    73,
+    98,
+    138,
+    170,
+    207,
+    208
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    171,
+    174,
+    203,
+    209,
+    214,
+    243
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    21,
+    53
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    40,
+    41,
+    47,
+    60,
+    71,
+    232,
+    244
+   ]
+  },
+  {
+   "idea": "habit",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    35,
+    55,
+    77,
+    108
+   ]
+  },
+  {
+   "idea": "judgment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    78,
+    198,
+    235
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    45,
+    134,
+    135,
+    141,
+    143,
+    175,
+    204
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    127,
+    139,
+    172,
+    208,
+    210
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    22,
+    42,
+    90,
+    200,
+    236,
+    239
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    33,
+    135,
+    175,
+    212
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    16,
+    83,
+    88,
+    168,
+    205
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "education",
+   "weight": 3,
+   "stance": "Education is learning to apply natural notions to particular cases.",
+   "note": "Everyone shares basic notions of good and right, but people quarrel over applying them. Education teaches their right application and what is in our power. Learning must be followed by study and practice. Only the educated are free, whatever legal manumission says.",
+   "positions": [
+    "habituation",
+    "self-cultivation"
+   ],
+   "where": "Disc. 1.2; 1.22; 2.1; 2.9; 4.4; Ench. 51",
+   "evidence": [
+    5,
+    28,
+    29,
+    44,
+    56,
+    147,
+    240
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 3,
+   "stance": "A human is a rational part of a larger whole.",
+   "note": "Humans share body with animals and reason with the gods. They are born to contemplate and interpret God's works. A foot cut off from the body is no longer a foot, and a person detached from the whole is no longer human.",
+   "positions": [
+    "rational",
+    "political",
+    "microcosm"
+   ],
+   "where": "Disc. 1.3; 1.6; 1.28; 2.5; 2.9; 4.5",
+   "evidence": [
+    6,
+    14,
+    39,
+    50,
+    54,
+    149
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 3,
+   "stance": "Freedom comes from removing desire, not from satisfying it.",
+   "note": "Every perturbation comes from missing what one desires or meeting what one shuns. Training desire and aversion is therefore the most urgent study. The Handbook tells the beginner to suspend desire for now and avoid only what lies within his control.",
+   "positions": [
+    "appetite",
+    "restless"
+   ],
+   "where": "Disc. 3.2; 4.1; Ench. 2; 48",
+   "evidence": [
+    93,
+    143,
+    169,
+    206,
+    238
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 2,
+   "stance": "Hardship is training sent by God.",
+   "note": "God, like a wrestling trainer, matches us with a rough opponent. Poverty, sickness and exile come not from hatred but to exercise a person and make him a witness to others. Fever and hunger test what philosophical training has achieved.",
+   "positions": [
+    "learning",
+    "meaning"
+   ],
+   "where": "Disc. 1.6; 1.24; 3.10; 3.24",
+   "evidence": [
+    15,
+    31,
+    99,
+    105,
+    130
+   ]
+  },
+  {
+   "idea": "happiness",
+   "weight": 2,
+   "stance": "Happiness comes from giving up what lies outside the will.",
+   "note": "The product of virtue is tranquillity. The Cynic tells people that they seek happiness wrongly in body, possessions, office and royal power. God made everyone to be happy and gave the means. Dying of hunger without fear is better than troubled abundance.",
+   "positions": [
+    "virtue-suffices"
+   ],
+   "where": "Disc. 1.4; 3.22; 3.24; 4.4; Ench. 12; 19",
+   "evidence": [
+    9,
+    121,
+    123,
+    148,
+    177,
+    179,
+    211
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "Piety is right belief about the gods and willing obedience.",
+   "note": "The Handbook says to believe that the gods exist and govern justly, and to accept events willingly. Ancestral offerings are also owed. Whoever places good in externals will blame the gods for every loss, so piety depends on placing good within our power.",
+   "positions": [
+    "piety"
+   ],
+   "where": "Disc. 1.22; Ench. 31",
+   "evidence": [
+    30,
+    188,
+    189,
+    221,
+    222,
+    224
+   ]
+  },
+  {
+   "idea": "courage",
+   "weight": 2,
+   "stance": "Be confident toward death, cautious toward the fear of it.",
+   "note": "Most people reverse the right order, fearing externals and acting carelessly in matters of will. Confidence belongs to what lies outside the will, caution to its own acts. Someone who does not cling to life or property can face a tyrant without fear.",
+   "positions": [
+    "knowledge",
+    "endurance"
+   ],
+   "where": "Disc. 1.6; 2.1; 4.7",
+   "evidence": [
+    15,
+    43,
+    156
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Only your own acts can honor or disgrace you.",
+   "note": "Other people's esteem or pity lies outside the will. Offices and Caesar's favours are like figs and nuts scattered for children to fight over. Poverty and lack of rank bring no shame. One's worth lies in what is in one's own power.",
+   "positions": [
+    "vanity",
+    "true"
+   ],
+   "where": "Disc. 1.21; 3.26; 4.6; 4.7; Ench. 24",
+   "evidence": [
+    27,
+    133,
+    154,
+    158,
+    180,
+    216
+   ]
+  }
+ ]
+}

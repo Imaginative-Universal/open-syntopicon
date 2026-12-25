@@ -1,0 +1,2402 @@
+{
+ "parts": 15,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "notes": [
+  {
+   "idea": "knowledge",
+   "where": "Preface, 13",
+   "quote": "held a more prudent mean, between the arrogance of dogmatism, and the despair of scepticism",
+   "stance": "Bacon praises a middle way between dogmatism and scepticism: put the possibility of knowledge to the test of experience rather than dispute it.",
+   "position": "limits",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Preface, 14",
+   "quote": "Our only remaining hope and salvation is to begin the whole labor of the mind again; not leaving it to itself",
+   "stance": "Bacon holds that the mind must start over and be guided at every step by a method that works like mechanical aid.",
+   "position": "method",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Preface, 17",
+   "quote": "not to overcome his adversaries in disputes, but nature by labor",
+   "stance": "Bacon separates a method for discovering sciences, which aims to master nature and know with certainty, from one for cultivating received learning.",
+   "position": "utility",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, aphorism I, 23",
+   "quote": "Man, as the minister and interpreter of nature, does and understands as much as his observations on the order of nature",
+   "stance": "Man is nature's servant and interpreter, whose power and understanding reach only as far as his observation of nature's order.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, aphorism III, 25",
+   "quote": "Knowledge and human power are synonymous, since the ignorance of the cause frustrates the effect; for nature is only subdued by submission",
+   "stance": "Knowledge of causes is the same as power to produce effects, and nature is mastered only by obeying it.",
+   "position": "power",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Book I, aphorism II, 24",
+   "quote": "Effects are produced by the means of instruments and helps, which the understanding requires no less than the hand",
+   "stance": "Both hand and mind are weak unaided and achieve effects only through instruments and helps.",
+   "position": "mastery",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book I, aphorisms XI-XIV, 36",
+   "quote": "The syllogism consists of propositions; propositions of words; words are the signs of notions.",
+   "stance": "Syllogistic logic cannot discover sciences because it rests on confused notions, so the only hope lies in true induction.",
+   "position": "new-method",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book I, aphorism XIX, 41",
+   "quote": "constructs its axioms from the senses and particulars, by ascending continually and gradually, till it finally arrives at the most general axioms",
+   "stance": "The true and untried way to truth climbs gradually from particulars to the most general axioms instead of leaping to them.",
+   "position": "tables",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book I, aphorism XXV, 47",
+   "quote": "The axioms now in use are derived from a scanty handful, as it were, of experience",
+   "stance": "Current axioms rest on too little experience and are rescued by frivolous distinctions when they ought to be amended by new instances.",
+   "position": "experiment",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book I, aphorism XXXI, 53",
+   "quote": "An instauration must be made from the very foundations, if we do not wish to revolve forever in a circle",
+   "stance": "The sciences cannot advance much by grafting new things onto old; they must be rebuilt from the foundations.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, aphorism XXXVII, 59",
+   "quote": "their next step, however, is to destroy the authority of the senses and understanding, while we invent and supply them with assistance",
+   "stance": "Bacon agrees with the sceptics that present methods know little, but answers by giving sense and understanding aids instead of rejecting them.",
+   "position": "limits",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, aphorism XLI, 63",
+   "quote": "the human mind resembles those uneven mirrors which impart their own properties to different objects",
+   "stance": "The Idols of the Tribe show that human sense and mind are no measure of things, since they distort what they reflect according to human nature.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, aphorism XLIII, 65",
+   "quote": "words still manifestly force the understanding, throw everything into confusion, and lead mankind into vain and innumerable controversies",
+   "stance": "Badly formed common words obstruct the mind and breed empty controversies, the Idols of the Market.",
+   "position": "abuse",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book I, aphorism XLIV, 66",
+   "quote": "all the systems of philosophy hitherto received or imagined, as so many plays brought out and performed",
+   "stance": "Received philosophical systems are Idols of the Theatre, fictitious worlds staged like plays.",
+   "position": "critique",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book I, aphorism XLV, 67",
+   "quote": "Hence the fiction, that all celestial bodies move in perfect circles, thus rejecting entirely spiral and serpentine lines",
+   "stance": "Perfect celestial circles are a fiction born of the mind's habit of supposing more order in nature than it finds.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book I, aphorism XLVI, 68",
+   "quote": "in establishing any true axiom the negative instance is the most powerful",
+   "stance": "The mind clings to its first conclusions and favours confirming cases, though negative instances carry the most force.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book I, aphorism XLVI, 68",
+   "quote": "All superstition is much the same, whether it be that of astrology, dreams, omens, retributive judgment, or the like",
+   "stance": "Superstition lives by counting the fulfilled cases and ignoring the far commoner failures.",
+   "position": "superstition",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book I, aphorism XLVIII, 70",
+   "quote": "it falls back to what is actually less advanced, namely, final causes; for they are clearly more allied to man’s own nature",
+   "stance": "Final causes arise from the restless mind projecting human nature onto the universe and have corrupted philosophy.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book I, aphorism XLIX, 71",
+   "quote": "The human understanding resembles not a dry light, but admits a tincture of the will and passions",
+   "stance": "Will and feeling corrupt the understanding, since people more readily believe what they prefer.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book I, aphorism L, 72",
+   "quote": "the senses only judge of the experiment, the experiment of nature and the thing itself",
+   "stance": "The senses are dull and err, so they should judge only experiments, which in turn judge nature.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book I, aphorism LI, 73",
+   "quote": "forms are a mere fiction of the human mind, unless you will call the laws of action by that name",
+   "stance": "Abstract forms are fictions; one should dissect matter and study the laws of its action, which alone may be called forms.",
+   "position": "rejected",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book I, aphorism LVI, 78",
+   "quote": "Truth is not to be sought in the good fortune of any particular conjuncture of time",
+   "stance": "Truth is to be sought in the enduring light of nature and experience, not by siding with either ancients or moderns.",
+   "position": "unchanging",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book I, aphorism LIX, 81",
+   "quote": "Such definitions, however, cannot remedy the evil in natural and material objects, because they consist themselves of words",
+   "stance": "Definitions cannot cure verbal confusion about natural things; one must go back to particular instances.",
+   "position": "limits",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, Aphorism LX [82]",
+   "quote": "They are either the names of things which have no existence",
+   "stance": "Bacon holds that words breed idols by naming nonexistent things or by naming real things with confused, hastily abstracted notions.",
+   "position": "abuse",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book I, Aphorism LXI [85]",
+   "quote": "Our method of discovering the sciences is such as to leave little to the acuteness and strength of wit",
+   "stance": "Bacon offers a new method of discovery that works like a ruler or compass and levels differences of natural talent.",
+   "position": "new-method",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book I, Aphorism LXII [89]",
+   "quote": "There are, therefore, three sources of error and three species of false philosophy; the sophistic, empiric, and superstitious.",
+   "stance": "Bacon divides false philosophy into the sophistic, the empiric and the superstitious, each resting on too narrow or corrupted a basis.",
+   "position": "critique",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book I, Aphorism LXIII [90]",
+   "quote": "he drags experiment along as a captive constrained to accommodate herself to his decisions",
+   "stance": "Bacon charges that Aristotle decided his axioms before consulting experience and then forced experiment to fit them.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Book I, Aphorism LXV [93]",
+   "quote": "It is therefore most wise soberly to render unto faith the things that are faith’s.",
+   "stance": "Bacon insists that natural philosophy must not be built on Scripture, since mixing divine and human matters yields fantastic philosophy and heresy.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book I, Aphorism LXVI [94]",
+   "quote": "Hence the fiction of elements, and their co-operation in forming natural bodies.",
+   "stance": "Bacon calls the doctrine of elements a fiction drawn by false analogy from how the mechanical arts compose and separate bodies.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, Aphorism LXVI [95]",
+   "quote": "they merely suggest how far, and not how or whence.",
+   "stance": "Bacon rejects the received kinds of motion, including natural and violent, as popular distinctions that never reach the processes by which bodies change.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book I, Aphorism LXVI [97]",
+   "quote": "men cease not to abstract nature till they arrive at potential and shapeless matter",
+   "stance": "Bacon holds that pressing on to formless matter or atoms is of little use, since the power to act lies in intermediate things.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book I, Aphorism LXVII [99]",
+   "quote": "The former subdues, the latter enervates the understanding.",
+   "stance": "Bacon warns that both hasty dogmatic decision and unbounded scepticism are intemperances of assent that fix idols in the mind.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, Aphorism LXVII [100]",
+   "quote": "we are not to deny the authority of the human senses and understanding, although weak, but rather to furnish them with assistance.",
+   "stance": "Against the Academic sceptics, Bacon holds that despair of truth makes inquiry languish and that the weak faculties should instead be aided.",
+   "position": "limits",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book I, Aphorism LXIX [102]",
+   "quote": "it determines the principles of sciences by simple enumeration, without adopting exclusions and resolutions, or just separations of nature.",
+   "stance": "Bacon rejects induction by simple enumeration and the leap to general propositions, requiring induction that proceeds by exclusions.",
+   "position": "tables",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book I, Aphorism LXX [104]",
+   "quote": "seek for experiments which may afford light rather than profit.",
+   "stance": "Bacon holds that inquiry must first seek causes and true axioms by experiment, which will later yield abundant practical effects, rather than rush to profit.",
+   "position": "experimental",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Book I, Aphorism LXXI [105]",
+   "quote": "for time, like a river, bears down to us that which is light and inflated, and sinks that which is heavy and solid.",
+   "stance": "Bacon holds that transmission through time favours showy, popular doctrines and lets weightier ones sink.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book I, Aphorism LXXI [105]",
+   "quote": "their wisdom being loquacious and unproductive of effects.",
+   "stance": "Bacon judges Greek wisdom, Plato and Aristotle included, to be professorial, disputatious and childish, talking much and producing nothing.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book I, Aphorism LXXIII [107]",
+   "quote": "the fruits and effects are the sureties and vouchers, as it were, for the truth of philosophy.",
+   "stance": "Bacon holds that the surest sign of a philosophy's truth is its fruits, and that unproductive doctrine is futile.",
+   "position": "pragmatic",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book I, Aphorism LXXIV [109]",
+   "quote": "those which are founded on nature grow and increase, while those which are founded on opinion change and increase not.",
+   "stance": "Bacon contrasts the stagnant received sciences with the mechanical arts, which grow and improve because founded on nature and experience.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book I, Aphorism LXXV [110]",
+   "quote": "so as to prevent men from expecting the generation or transformation of natural bodies by art.",
+   "stance": "Bacon attacks as a source of despair the doctrine that human art cannot do what nature does, such as transforming natural bodies.",
+   "position": "completes",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book I, Aphorism LXXVII [112]",
+   "quote": "For there is no worse augury in intellectual matters than that derived from unanimity",
+   "stance": "Bacon holds that agreement in intellectual matters, usually born of prejudice and authority, is a presumption against a doctrine rather than for it.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book I, Aphorism LXXVIII [113]",
+   "quote": "scarcely six can be set apart and selected as fertile in science and favorable to its progress.",
+   "stance": "Bacon explains the slow advance of science first by how few centuries of recorded history have favoured it.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book I, Aphorism LXXX, ¶116",
+   "quote": "let no one expect any great progress in the sciences (especially their operative part), unless natural philosophy be applied to particular sciences",
+   "stance": "Bacon holds that natural philosophy is the root of the sciences, which stay shallow when cut off from it.",
+   "position": "hierarchy",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book I, Aphorism LXXXI, ¶117",
+   "quote": "the real and legitimate goal of the sciences is the endowment of human life with new inventions and riches.",
+   "stance": "Bacon holds that the true end of science is to benefit human life through discoveries, and that mistaking this end has stalled it.",
+   "position": "utility",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book I, Aphorism LXXXII, ¶120",
+   "quote": "the real order of experience begins by setting up a light, and then shows the road by it, commencing with a regulated and digested",
+   "stance": "Bacon rejects groping at random and holds that experience must be ordered experiment that yields axioms, which in turn yield new experiments.",
+   "position": "experiment",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book I, Aphorism LXXXII, ¶119",
+   "quote": "the discoveries of logic are not discoveries of principles and leading axioms, but only of what appears to accord with them.",
+   "stance": "Bacon holds that the received logic cannot discover first principles and only draws out what agrees with them.",
+   "position": "new-method",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, Aphorism LXXXIII, ¶122",
+   "quote": "the dignity of the human mind is lowered by long and frequent intercourse with experiments and particulars, which are the objects of sense",
+   "stance": "Bacon condemns as vain and harmful the conceit that dealing with sensible particulars is beneath the mind.",
+   "position": "senses",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book I, Aphorism LXXXIV, ¶124",
+   "quote": "we have reason to expect much greater things of our own age (if it knew but its strength and would essay and exert it) than from antiquity",
+   "stance": "Bacon argues that the present is the true old age of the world and, with its accumulated experience, should far surpass the ancients.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book I, Aphorism LXXXIV, ¶126",
+   "quote": "For truth is rightly named the daughter of time, not of authority.",
+   "stance": "Bacon holds that truth emerges through time and should not be settled by the authority of particular authors.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book I, Aphorism LXXXV, ¶127",
+   "quote": "the manufacture of clocks is delicate and accurate, and appears to imitate the heavenly bodies in its wheels",
+   "stance": "Bacon holds that the admired mechanical arts rest on very few axioms of nature, so their refinement hides how poor our knowledge is.",
+   "position": "techne",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, Aphorism LXXXVI, ¶134",
+   "quote": "lay up for use, into aphorisms, or short scattered sentences unconnected by any method, and without pretending or professing to comprehend any entire art.",
+   "stance": "Bacon judges that the ancient aphoristic form was more honest than systematic treatises, which make incomplete sciences look finished.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book I, Aphorism LXXXVIII, ¶137",
+   "quote": "whatever it in their hands fails to effect, they pronounce to be physically impossible. But how can the art ever be condemned",
+   "stance": "Bacon rejects doctrines that pass off the weakness of an art as a limit set by nature and so circumscribe human power over nature.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book I, Aphorism LXXXVIII, ¶137",
+   "quote": "Now it is the greatest proof of want of skill, to investigate the nature of any object in itself alone",
+   "stance": "Bacon holds that a nature hidden in one instance must be studied through other instances where it is plainly manifest.",
+   "position": "tables",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book I, Aphorism LXXXIX, ¶143",
+   "quote": "natural philosophy to be, after the Word of God, the surest remedy against superstition, and the most approved support of faith.",
+   "stance": "Bacon argues that religion should welcome inquiry into nature, which shows God's power as scripture shows his will, and that zeal against it is ignorance.",
+   "position": "reason",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Book I, Aphorism LXXXIX, ¶142",
+   "quote": "in these mixtures of divinity and philosophy the received doctrines of the latter are alone included, and any novelty",
+   "stance": "Bacon objects that mixing theology with philosophy confounds things divine and human and shuts out new discoveries.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book I, Aphorism XC, ¶144",
+   "quote": "the lectures and exercises are so ordered, that anything out of the common track can scarcely enter the thoughts",
+   "stance": "Bacon charges that schools and universities chain learning to set authors and punish dissent, obstructing the sciences.",
+   "position": "corruption",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book I, Aphorism XC, ¶144",
+   "quote": "civil government is supported by authority, unanimity, fame, and public opinion, and not by demonstration.",
+   "stance": "Bacon holds that novelty is dangerous in civil affairs, which rest on authority and opinion, though it is needed in arts and sciences.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book I, Aphorism XCII, ¶146",
+   "quote": "by far the greatest obstacle to the advancement of the sciences, and the undertaking of any new attempt or department, is to be found in men’s despair",
+   "stance": "Bacon holds that despair, including the belief that learning only ebbs and flows, is the chief barrier to advance, and that reasoned hope must answer it.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Book I, Aphorism XCIII, ¶148",
+   "quote": "thus plainly hinting and suggesting that fate (which is Providence) would cause the complete circuit of the globe",
+   "stance": "Bacon reads Daniel's prophecy as foretelling that Providence would join world voyages and the increase of learning in one age.",
+   "position": "fulfilled",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book I, Aphorism XCV, ¶150",
+   "quote": "The bee, a mean between both, extracts matter from the flowers of the garden and the field, but works and fashions it",
+   "stance": "Bacon holds that philosophy must neither merely collect like empiric ants nor spin from itself like dogmatic spiders, but digest experience by understanding.",
+   "position": "science",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book I, Aphorism XCVI, ¶151",
+   "quote": "is impure and corrupted--by logic in the school of Aristotle, by natural theology in that of Plato",
+   "stance": "Bacon holds that natural philosophy must be freed from logic, theology and mathematics, the last of which should complete it rather than generate it.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book I, Aphorism XCVII, ¶152",
+   "quote": "the task of entirely abolishing common theories and notions, and applying the mind afresh, when thus cleared and levelled, to particular researches",
+   "stance": "Bacon holds that reason is cluttered with credulity and childish notions and must be cleared before beginning again from particulars.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book I, Aphorism XCVIII, ¶156",
+   "quote": "The foundations of experience (our sole resource) have hitherto failed completely or have been very weak",
+   "stance": "Bacon holds that experience is the only resource for philosophy, and that it has so far been gathered without the care or verification needed to support it.",
+   "position": "experiment",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, Aphorism XCVIII, ¶156",
+   "quote": "so the secrets of nature betray themselves more readily when tormented by art than when left to their own course",
+   "stance": "Bacon holds that nature reveals itself better under the constraint of mechanical experiment than when merely observed in its free course.",
+   "position": "mastered",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book I, Aphorism XCIX, ¶157",
+   "quote": "numerous experiments shall be received and collected into natural history, which, though of no use in themselves, assist materially in the discovery of causes and axioms",
+   "stance": "Bacon argues that science progresses through enlightening experiments that reveal causes, rather than only those that bring immediate profit.",
+   "position": "experimental",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book I, Aphorism CI, ¶159",
+   "quote": "the understanding is as incapable of acting on such materials of itself, with the aid of memory alone",
+   "stance": "Bacon holds that unaided memory cannot manage the materials of natural history, so discovery must proceed in writing.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book I, Aphorism CIV, ¶162",
+   "quote": "the assent shall proceed by a true scale and successive steps, without interruption or breach, from particulars to the lesser axioms",
+   "stance": "Bacon holds that reasoning must climb gradually from particulars through intermediate axioms to general ones, not leap to first principles.",
+   "position": "method",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, Aphorism CIV, ¶162",
+   "quote": "the highest and most general (as they are esteemed at present), are notional, abstract, and of no real weight",
+   "stance": "Bacon rejects the accepted most general principles as empty abstractions and locates solid, fruitful truth in intermediate axioms.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book I, Aphorism CV, ¶164",
+   "quote": "a really useful induction for the discovery and demonstration of the arts and sciences, should separate nature by proper rejections and exclusions",
+   "stance": "Bacon rejects induction by simple enumeration as puerile and proposes induction by rejection and exclusion, applied to axioms and notions alike.",
+   "position": "tables",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book I, Aphorism CVI, ¶165",
+   "quote": "whether it confirm its own extent and generality by giving surety, as it were, in pointing out new particulars",
+   "stance": "Bacon requires that an axiom wider than its source instances be confirmed by pointing to new particulars.",
+   "position": "test",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book I, Aphorism CIX, ¶172",
+   "quote": "many excellent and useful matters are yet treasured up in the bosom of nature, bearing no relation or analogy to our actual discoveries",
+   "stance": "Bacon argues that past unforeseeable inventions give good hope of many more, which his method can bring about far faster than chance.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book I, Aphorism CVIII, ¶167",
+   "quote": "We may, therefore, hope for further, better, and more frequent results from man’s reason, industry, method, and application, than from chance",
+   "stance": "Bacon holds that inventions have so far come from chance, and that orderly investigation can surpass it.",
+   "position": "mastery",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Book I, Aphorism CX, ¶173",
+   "quote": "this most beautiful invention (which assists so materially the propagation of learning) remained unknown for so many ages",
+   "stance": "Bacon uses printing to show that even inventions resting on nearly obvious contrivances can be overlooked for ages through inattention.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book I, Aphorism CXIII, ¶177",
+   "quote": "men will then only begin to know their own power, when each performs a separate part, instead of undertaking in crowds the same work",
+   "stance": "Bacon holds that science should be a cooperative enterprise across ages, with labour divided, especially in collecting experiments.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, Aphorism CXVI, ¶183",
+   "quote": "whether we can lay a firmer foundation, and extend to a greater distance the boundaries of human power and dignity",
+   "stance": "Bacon declares that his aim is not a theoretical sect but a foundation of knowledge that enlarges human power and dignity.",
+   "position": "power",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book I, Aphorism CXVII, ¶184",
+   "quote": "to deduce causes and axioms from effects and experiments; and new effects and experiments from those causes and axioms",
+   "stance": "Bacon holds that the interpreter of nature ascends from effects to causes and then descends to new effects, unlike the empirics.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book I, Aphorism CXIX, ¶191",
+   "quote": "familiar and frequent objects do not arrest and detain men’s contemplation, but are carelessly admitted, and their causes never inquired after",
+   "stance": "Bacon insists that the causes of common things must be discovered before anything rare or new can be judged.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, Aphorism CXX, ¶192",
+   "quote": "For that which is deserving of existence is deserving of knowledge, the image of existence.",
+   "stance": "Bacon holds that mean and filthy things are as worthy of study as splendid ones, since knowledge should mirror all that exists.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, Aphorism CXXI, ¶196",
+   "quote": "the empire of nature can neither be obtained nor administered by one who refuses to pay attention to such matters",
+   "stance": "Bacon holds that mastery over nature depends on attending to humble and minute particulars.",
+   "position": "mastered",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book I, Aphorism CXXII, ¶200",
+   "quote": "our method of discovering the sciences merely levels men’s wits, and leaves but little to their superiority",
+   "stance": "Bacon claims his method, like a ruler or compass, achieves by certain rules what unaided talent cannot, making differences of wit matter little.",
+   "position": "method",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book I, Aphorism CXXIV, ¶202",
+   "quote": "Truth, therefore, and utility, are here perfectly identical, and the effects are of more value as pledges of truth",
+   "stance": "Bacon holds that truth and utility coincide, and that effects matter more as guarantees of truth than as benefits.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Book I, Aphorism CXXIV, ¶202",
+   "quote": "the difference that exists between the idols of the human mind and the ideas of the divine mind",
+   "stance": "Bacon contrasts the human mind's arbitrary abstractions with divine ideas, which are the Creator's true marks imprinted on matter.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book I, Aphorism CXXIV, ¶202",
+   "quote": "we are founding a real model of the world in the understanding, such as it is found to be",
+   "stance": "Bacon holds that philosophy should build in the mind a model of the world as it is, by dissecting it rather than inventing systems.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, Aphorism 126, par. 204",
+   "quote": "But our object is not uncertainty but fitting certainty, for we derogate not from the senses but assist them",
+   "stance": "Bacon holds that withholding hasty conclusions aims not at doubt but at proper certainty, reached by aiding the senses and directing the understanding.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book I, Aphorism 127, par. 205",
+   "quote": "as common logic, which regulates matters by syllogisms, is applied not only to natural, but also to every other science, so our inductive method likewise comprehends them all",
+   "stance": "Bacon claims that his inductive method extends beyond natural philosophy to logic, ethics, politics and every other science.",
+   "position": "tables",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book I, Aphorism 127, par. 205",
+   "quote": "does not content itself with examining the operations and disquisitions of the mind like common logic, but also inspects the nature of things",
+   "stance": "Bacon sets his method of interpretation apart from common logic because it regulates the mind by attending to the nature of things.",
+   "position": "new-method",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book I, Aphorism 128, par. 206",
+   "quote": "no great progress can be made by the present methods in the theory or contemplation of science, and that they cannot be made to produce any very abundant effects",
+   "stance": "Bacon grants the received sciences their use in discourse and common life but denies that their methods can advance theory or yield abundant works.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, Aphorism 129, par. 208",
+   "quote": "they assigned divine honors to the authors of inventions, but only heroic honors to those who displayed civil merit",
+   "stance": "Bacon endorses the ancients' ranking of inventors above founders and legislators, since inventions benefit all mankind forever and without violence.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Book I, Aphorism 129, par. 213",
+   "quote": "printing, gunpowder, and the compass. For these three have changed the appearance and state of the whole world",
+   "stance": "Bacon holds that mechanical discoveries have influenced human affairs more than any empire, sect or star.",
+   "position": "mastery",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book I, Aphorism 129, par. 212",
+   "quote": "man may be said to be a god unto man, not only on account of mutual aid and benefits, but from their comparative states",
+   "stance": "Bacon argues that the vast gap between polished and barbarous ways of life comes from the arts, not from soil or climate.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, Aphorism 129, par. 214",
+   "quote": "the empire of man over things is founded on the arts and sciences alone, for nature is only to be commanded by obeying her",
+   "stance": "Bacon holds that humanity can master nature only through arts and sciences that obey her, and calls this the noblest ambition.",
+   "position": "mastered",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book I, Aphorism 129, par. 215",
+   "quote": "the contemplation of things as they are, free from superstition or imposture, error or confusion, much more dignified in itself",
+   "stance": "Bacon ranks the undistorted contemplation of things above all the practical advantages that discoveries bring.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book I, Aphorism 129, par. 216",
+   "quote": "Only let mankind regain their rights over nature, assigned to them by the gift of God, and obtain that power",
+   "stance": "Bacon answers fears of misused arts by saying any good can be abused, and that God-given power over nature will be governed by reason and religion.",
+   "position": "utility",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book I, Aphorism 130, par. 217",
+   "quote": "For interpretation is the true and natural act of the mind, when all obstacles are removed",
+   "stance": "Bacon holds that a mind freed of received notions and hasty generalization would interpret nature rightly even without his art, though his precepts help.",
+   "position": "method",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book I, Aphorism 130, par. 218",
+   "quote": "we ought to be persuaded that the art of invention can be made to grow with the inventions themselves",
+   "stance": "Bacon holds that his method is not final, since the art of discovery can improve as discoveries accumulate.",
+   "position": "knowledge",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Book II, Aphorism I, para 301",
+   "quote": "To generate and superinduce a new nature or new natures, upon a given body, is the labor and aim of human power",
+   "stance": "Bacon sets the aim of human power as producing new natures in bodies, and the aim of knowledge as discovering their forms.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, Aphorism II, para 302",
+   "quote": "Of these, however, the latter is so far from being beneficial, that it even corrupts the sciences",
+   "stance": "Bacon accepts the fourfold division of causes but holds that final causes corrupt the sciences except in dealings among human beings.",
+   "position": "set-aside",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, Aphorism II, para 302",
+   "quote": "This law, therefore, and its parallel in each science, is what we understand by the term form",
+   "stance": "Bacon redefines form as the law according to which individual bodies, the only things existing in nature, produce their effects.",
+   "position": "immanent",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, Aphorism III, para 303",
+   "quote": "he who is acquainted with forms, comprehends the unity of nature in substances apparently most distinct from each other",
+   "stance": "Knowing only efficient and material causes is imperfect, while knowing forms reveals nature's unity and yields both true theory and free practice.",
+   "position": "causes",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, Aphorism IV, para 304",
+   "quote": "there is a most intimate connection, and almost an identity between the ways of human power and human knowledge",
+   "stance": "Bacon holds that knowledge and power nearly coincide, so the sciences should be built up from foundations tied to practice and not from abstractions.",
+   "position": "power",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book II, Aphorism IV, para 306",
+   "quote": "these two rules, the practical and theoretical, are in fact the same, and that which is most useful in practice is most correct in theory",
+   "stance": "Bacon identifies the most useful practical rule with the most correct theoretical axiom.",
+   "position": "pragmatic",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book II, Aphorism IV, para 306",
+   "quote": "that a nature be found convertible with a given nature, and yet such as to limit the more known nature, in the manner of a real genus",
+   "stance": "A true form must be convertible with the nature it explains and be a limitation of a better-known nature, as a species limits a genus.",
+   "position": "genus",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, Aphorism V, para 307",
+   "quote": "will consider and contrive how to unite them in any body, so as to transform it into gold",
+   "stance": "Bacon holds that bodies can be transformed, even into gold, by knowing the forms of their simple natures and uniting these in one body.",
+   "position": "metamorphosis",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book II, Aphorism V, para 310",
+   "quote": "let no one hope to determine the question whether the earth or heaven revolve in the diurnal motion, unless he have first comprehended",
+   "stance": "Questions about the heavens, such as whether the earth rotates, must be settled through universal axioms about simple natures like rotation and attraction.",
+   "position": "celestial-terrestrial",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, Aphorism VI, para 313",
+   "quote": "every natural act is brought about by the smallest efforts, or at least such as are too small to strike our senses",
+   "stance": "Nature works through processes too minute for the senses, and these must be understood before nature can be directed or changed.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism VII, para 316",
+   "quote": "A separation and solution of bodies, therefore, is to be effected, not by fire indeed, but rather by reasoning and true induction",
+   "stance": "The inner structure of bodies is to be uncovered by induction aided by experiment and comparison, since fire alone distorts and confuses it.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book II, Aphorism VIII, para 318",
+   "quote": "This method will not bring us to atoms, which takes for granted the vacuum, and immutability of matter",
+   "stance": "Bacon rejects atoms, with their assumption of void and unchanging matter, in favour of the real particles that inquiry actually discovers.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book II, Aphorism VIII, para 318",
+   "quote": "The investigation of nature is best conducted when mathematics are applied to physics.",
+   "stance": "Bacon holds that reducing things to simple natures makes them commensurable and that nature is best investigated by applying mathematics.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Book II, Aphorism IX, para 319",
+   "quote": "Let the investigation of forms, which (in reasoning at least, and after their own laws), are eternal and immutable, constitute metaphysics",
+   "stance": "Bacon redefines metaphysics as the study of eternal forms, with physics studying efficient and material processes, and magic and mechanics as their practical arms.",
+   "position": "renewed",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book II, Aphorism X, para 321",
+   "quote": "we must first prepare as a foundation for the whole, a complete and accurate natural and experimental history",
+   "stance": "All interpretation must rest on a complete natural and experimental history that discovers nature's acts rather than inventing them.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book II, Aphorism X, para 323",
+   "quote": "the understanding, left to itself and to its own operation, is incompetent and unfit to construct its axioms without direction and support",
+   "stance": "Unaided understanding cannot form axioms even from ordered data; it needs true induction as the key of interpretation.",
+   "position": "method",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book II, Aphorism XI, para 324",
+   "quote": "we must first present to the understanding all the known instances which agree in the same nature",
+   "stance": "The search for a form begins by collecting, without premature theorizing, all instances in which the nature, such as heat, is present.",
+   "position": "tables",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book II, Aphorism XII, para 356",
+   "quote": "We must next present to the understanding instances which do not admit of the given nature",
+   "stance": "Induction must also tabulate instances closely related to the positive ones where the nature is absent, since a form must be absent when its nature is.",
+   "position": "tables",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, Aphorism XII, [361]",
+   "quote": "there may be many operations of the solar rays, relating, too, to the nature of heat, which are not proportioned to our touch",
+   "stance": "Bacon holds that natural operations may fall outside the range of human touch, yet show their effect on other bodies.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism XII, [376]",
+   "quote": "It is necessary, however, that the air should be inclosed in a vessel of such materials as would not imbue it with heat or cold",
+   "stance": "Bacon holds that the true nature of a thing such as air must be tested by an experiment that shuts out outside influences.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, Aphorism XII, [383]",
+   "quote": "The heat, therefore, appears to be occasioned by the struggle which takes place when these strong dissolvents penetrate, dig into, and tear asunder the parts",
+   "stance": "Bacon explains the heat of dissolving metals by the mechanical struggle between the penetrating solvent and the resisting parts.",
+   "position": "mechanism",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, Aphorism XIII, [391]",
+   "quote": "since the form of a thing is its very essence, and the thing only differs from its form as the apparent from the actual object",
+   "stance": "Bacon holds that form is a thing's essence, so no nature can be its true form unless it increases and decreases with it.",
+   "position": "immanent",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book II, Aphorism XIII, [391]",
+   "quote": "the exterior from the interior, or that which is considered with relation to man from that which is considered with relation to the universe",
+   "stance": "Bacon distinguishes things as they appear in relation to man from their reality, the form, considered in relation to the universe.",
+   "position": "appearance",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, Aphorism XIII, [432]",
+   "quote": "The sensibility of the air with regard to heat or cold is so delicate and exquisite, that it far exceeds the human touch",
+   "stance": "Bacon holds that an instrument such as the air thermometer registers heat and cold far more finely than human touch.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Book II, Aphorism XIII, [435]",
+   "quote": "Heat with regard to the human senses and touch is various and relative, so that lukewarm water appears hot if the hand be cold",
+   "stance": "Bacon holds that heat as felt is relative to the condition of the one who touches.",
+   "position": "sensible",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book II, Aphorism XIV, [436]",
+   "quote": "we are often forced to subjoin, “Let the experiment be tried--Let further inquiry be made.”",
+   "stance": "Bacon admits that the existing record of experience is poor, mixed with report and tradition, and must be filled by deliberate experiment.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book II, Aphorism XV, [437]",
+   "quote": "a nature is to be found, such as always to be present and absent with the given nature, to increase and decrease with it",
+   "stance": "Bacon holds that after reviewing the tables of presence, absence and degree, induction must find the nature that varies exactly with the one studied.",
+   "position": "tables",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book II, Aphorism XV, [437]",
+   "quote": "there will spring up phantoms, mere theories and ill-defined notions, with axioms requiring daily correction",
+   "stance": "Bacon holds that the mind left to itself leaps to affirmations and so breeds ill-founded theories.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, Aphorism XV, [437]",
+   "quote": "man, at lest, is unable to do so, and is only allowed to proceed first by negatives, and then to conclude with affirmatives",
+   "stance": "Bacon holds that man cannot intuit forms at a glance and must reach them only through exclusion.",
+   "position": "limits",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Book II, Aphorism XV, [437]",
+   "quote": "it is only for God (the bestower and creator of forms), and perhaps for angels and intelligences, at once to recognize forms affirmatively",
+   "stance": "Bacon suggests that angels and intelligences may, like God, know forms immediately, as humans cannot.",
+   "position": "intelligences",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book II, Aphorism XVI, [438]",
+   "quote": "The first work of legitimate induction, in the discovery of forms, is rejection, or the exclusive instances of individual natures",
+   "stance": "Bacon holds that true induction begins by excluding natures, leaving a solid affirmative form as the residue.",
+   "position": "tables",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, Aphorism XVII, [440]",
+   "quote": "when we speak of forms, we mean nothing else than those laws and regulations of simple action which arrange and constitute any simple nature",
+   "stance": "Bacon rejects abstract forms or ideas and redefines form as the law of action that constitutes a simple nature in matter.",
+   "position": "immanent",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, Aphorism XVII, [440]",
+   "quote": "Nor do we ever abstract or withdraw ourselves from things, and the operative branch of philosophy.",
+   "stance": "Bacon holds that knowing a form is at once knowing how man can produce or remove the nature in bodies.",
+   "position": "power",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, Aphorism 17, par. 441",
+   "quote": "however heterogeneous and distinct, they agree in the form or law which regulates heat, redness, or death",
+   "stance": "Bacon holds that outwardly unlike things share one form, a law governing the common nature, which only habit and appearances keep us from seeing.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, Aphorism 17, par. 441",
+   "quote": "human power cannot be emancipated and freed from the common course of nature, and expanded and exalted to new efficients and new modes of operation",
+   "stance": "Bacon holds that human power over nature can be enlarged only by discovering forms.",
+   "position": "power",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book II, Aphorism 19, par. 460",
+   "quote": "In the exclusive table are laid the foundations of true induction, which is not, however, completed until the affirmative be attained.",
+   "stance": "Bacon holds that true induction begins by methodically excluding natures and is completed only when an affirmative form is reached.",
+   "position": "tables",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book II, Aphorism 20, par. 461",
+   "quote": "truth emerges more readily from error than confusion",
+   "stance": "Bacon holds that a provisional affirmative interpretation is worth attempting, since even error leads to truth sooner than confusion does.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book II, Aphorism 20, par. 461",
+   "quote": "we consider it useful to leave the understanding at liberty to exert itself and attempt the interpretation of nature in the affirmative",
+   "stance": "Bacon permits a provisional affirmative conjecture, the first vintage, once the tables of instances have been drawn up and weighed.",
+   "position": "test",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, Aphorism 20, par. 465",
+   "quote": "the very essence of heat, or the substantial self of heat, is motion and nothing else, limited, however, by certain differences",
+   "stance": "Bacon concludes that heat is essentially a kind of motion, not something that merely produces or follows motion.",
+   "position": "laws",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, Aphorism 20, par. 466",
+   "quote": "Sensible heat is relative, and regards man, not universe; and is rightly held to be merely the effect of heat on animal spirit.",
+   "stance": "Bacon distinguishes heat as felt, which is relative to the perceiver, from the form of heat in nature.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book II, Aphorism 20, par. 495",
+   "quote": "Heat is an expansive motion restrained, and striving to exert itself in the smaller particles.",
+   "stance": "Bacon states the form or true definition of heat as a genus, motion, limited by specific differences and referred to the universe rather than sense.",
+   "position": "genus",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism 20, par. 496",
+   "quote": "so to repress that motion and force it on itself as not to allow the expansion to proceed equally",
+   "stance": "Bacon holds that knowing a form yields an operative rule, by which one can certainly produce the nature in any suitable body.",
+   "position": "utility",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, Aphorism 23, par. 502",
+   "quote": "lest they should refer the form too much to its efficient cause",
+   "stance": "Bacon warns that the efficient cause is only a vehicle of the form and must not be mistaken for it.",
+   "position": "four-causes",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Book II, Aphorism 22, par. 501",
+   "quote": "color has not much to do with the intrinsic natures of any body, but depends only on the coarser and as it were mechanical arrangement",
+   "stance": "Bacon infers that colour arises from the mechanical arrangement of a body's parts, not from its intrinsic nature.",
+   "position": "quantified",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book II, Aphorism 25, par. 510",
+   "quote": "the terms liquid and consistent are merely vulgar notions adapted to the sense",
+   "stance": "Bacon holds that the common distinction of liquid and solid reflects sense only, since all bodies tend to resist a breach of continuity.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book II, Aphorism 26, par. 513",
+   "quote": "the human understanding do not at once rest satisfied, without preparing for the investigation of the great or leading form",
+   "stance": "Bacon warns that the mind must not stop at partial forms and assume nature is divided at its root, but seek a further unity.",
+   "position": "method",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book II, Aphorism 26, par. 514",
+   "quote": "if he have any preconceived notion, this infinity is separated off, and the range of his memory is brought within closer limits",
+   "stance": "Bacon analyses aids to memory into six kinds, chiefly narrowing the search, linking thought to sense, strong passion and repeated recall.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book II, Aphorism 26, [517]",
+   "quote": "they materially assist the definitions (especially in detail) and the divisions or partitions of natures",
+   "stance": "Bacon holds that constitutive instances greatly help to define and divide natures, and he endorses Plato's praise of one who can do both.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, Aphorism 27, [519]",
+   "quote": "in the former, animal spirit is added to the arrangement of the body, in the latter it is wanting",
+   "stance": "Bacon argues that sensing and inanimate bodies undergo like motions and differ, where they agree, only by the presence of animal spirit that makes the motion felt.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book II, Aphorism 27, [522]",
+   "quote": "the difference of the sexes appears to differ only as to the one being internal and the other external",
+   "stance": "Bacon holds that male and female organs are the same formation, turned outward or retained according to greater or weaker heat.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism 27, [526]",
+   "quote": "Our labor must therefore be directed toward inquiring into and observing resemblances and analogies, both in the whole and its parts",
+   "stance": "Bacon demands that natural history stop cataloguing variety and seek the resemblances that unite nature and found the sciences.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book II, Aphorism 27, [527]",
+   "quote": "we only consider as similar and proportionate instances, those which (as we first observed) point out physical resemblances",
+   "stance": "Bacon admits only real, deeply founded physical likenesses and rejects the superficial sympathies invented by writers on natural magic.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, Aphorism 28, [532]",
+   "quote": "all irregularity or singularity may be found to depend on some common form; and the miracle only consists in accurate differences",
+   "stance": "Bacon holds that nature's seeming marvels are not lawless exceptions and must be traced to a common form or certain law.",
+   "position": "order",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book II, Aphorism 28, [533]",
+   "quote": "they excite and keep alive inquiry, and correct an understanding depraved by habit and the common course of things",
+   "stance": "Bacon holds that habit and the ordinary run of things corrupt the understanding, and singular instances correct it.",
+   "position": "deadening",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, Aphorism 29, [535]",
+   "quote": "if nature be once seized in her variations, and the cause be manifest, it will be easy to lead her by art",
+   "stance": "Bacon holds that knowing the causes of nature's deviations lets human art produce them deliberately and open further ones.",
+   "position": "completes",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Book II, Aphorism 31, [540]",
+   "quote": "since our principal object is to make nature subservient to the state and wants of man",
+   "stance": "Bacon declares that the chief aim is to subject nature to human needs, so the masterpieces of each art should be catalogued and extended.",
+   "position": "mastery",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, Aphorism 31, [543]",
+   "quote": "all really efficient power depends, and is really to be deduced from the sources of forms, none of which have yet been discovered",
+   "stance": "Bacon holds that real power over nature comes only from knowledge of forms, not from the methods so far stumbled upon.",
+   "position": "power",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book II, Aphorism 31, [545]",
+   "quote": "all the most noble discoveries have (if you observe) come to light, not by any gradual improvement and extension of the arts, but merely by chance",
+   "stance": "Bacon claims that great inventions have so far come by chance, which only the discovery of forms can anticipate and surpass.",
+   "position": "mastery",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, Aphorism 31, [549]",
+   "quote": "we should certainly prefer those which approach the nearest to an imitation of nature, or, on the other hand, powerfully govern and change her course",
+   "stance": "Bacon values most those artificial works, such as paper, that closely imitate nature or powerfully alter her course.",
+   "position": "completes",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism 31, [551]",
+   "quote": "some investigation should be made, to see if there be really any latent natural operation in them",
+   "stance": "Bacon holds that magic and superstition, though full of fables, should be examined for any hidden natural operation.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book II, Aphorism 32, [552]",
+   "quote": "it is necessarily imbued, corrupted, perverted and distorted by daily and habitual impressions",
+   "stance": "Bacon holds that the understanding is distorted by habitual impressions and must be purified before it can receive true notions.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book II, Aphorism 33, [556]",
+   "quote": "The use of accompanying instances is to narrow the affirmative of form",
+   "stance": "Bacon reaches forms methodically by narrowing the candidates through instances where a nature is always present or always excluded.",
+   "position": "tables",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, Aphorism 35, [562]",
+   "quote": "the difference of the natures is not real nor essential, but a mere modification of a common nature",
+   "stance": "Bacon holds that instances of alliance dissolve received divisions between supposedly heterogeneous natures and lead the mind up to genera.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, Aphorism 35, [564]",
+   "quote": "would attempt, or equal, or perhaps sometimes surpass the effect of the sun, by the heat of fire",
+   "stance": "Bacon argues that fire, properly moderated, can equal or surpass the sun, so artificial and natural heat share one nature.",
+   "position": "completes",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book II, Aphorism 35, [566]-[568]",
+   "quote": "it is clear that the motion of revolution is not confined to the celestial bodies, but is shared, also, by air and water",
+   "stance": "Bacon questions the division between heavenly circular motion and earthly motion, conditionally on the sea revolving, citing comets and air.",
+   "position": "celestial-terrestrial",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book II, Aphorism 35, [570]",
+   "quote": "the notion of there being any determinate place is absurd and puerile",
+   "stance": "Bacon rejects natural places, holding that a mathematical centre cannot affect bodies because a body is acted on only by a body.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, Aphorism 35, [571]",
+   "quote": "there are some instances of the actions of brutes which seem to show that they, too, can syllogize",
+   "stance": "Bacon suggests that the accepted division between human reason and animal instinct is shaken by cases like the crow raising water with pebbles.",
+   "position": "continuity",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book II, Aphorism 36, [573]",
+   "quote": "the instances of the cross show that the union of one nature with the required nature is firm and indissoluble",
+   "stance": "Bacon holds that crucial instances, usually sought deliberately, decide between rival causes by showing which is inseparable from the nature studied.",
+   "position": "tables",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book II, Aphorism XXXVI, paragraph 576",
+   "quote": "then assuredly, from this decisive instance, we must reject the assertion, that the flood and ebb of the sea",
+   "stance": "Bacon holds that a rival explanation can be decisively eliminated by deducing what it requires and then observing whether that occurs, as with the tides.",
+   "position": "test",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book II, Aphorism XXXVI, paragraph 579",
+   "quote": "then the diurnal motion should certainly be considered as real in the heavens, and that of the earth must be rejected",
+   "stance": "Bacon treats the earth's daily rotation as an open question to be settled by terrestrial and celestial observations, looking for one graded motion running from the heavens down to the ocean.",
+   "position": "celestial-terrestrial",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book II, Aphorism XXXVI, paragraph 580",
+   "quote": "or it be rather a fiction and hypothesis for abridging and facilitating calculation, and for promoting that fine notion",
+   "stance": "Bacon suspects that the west-to-east motion assigned to planets, and by Copernicus to the earth, may be only a calculating fiction serving the ideal of perfect circles.",
+   "position": "saving",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, Aphorism XXXVI, paragraph 580",
+   "quote": "the fictions of astronomers and the school, who are wont undeservedly to attack the senses in many respects, and to affect obscurity",
+   "stance": "Bacon defends the ordinary testimony of the senses against the unwarranted attacks of astronomers and scholastics.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book II, Aphorism XXXVI, paragraph 582",
+   "quote": "the nearer bodies approach to the earth, the more powerfully and rapidly they must be borne toward it",
+   "stance": "Bacon reasons that if weight is attraction by the earth's mass, it must weaken with distance and cease beyond a certain range.",
+   "position": "gravitation",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism XXXVI, paragraph 583",
+   "quote": "let the clock moved by weights be placed on the top of a very high church, and the other be kept below",
+   "stance": "Bacon proposes a controlled comparison of weight-driven and spring clocks at heights and depths to decide the cause of gravity.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book II, Aphorism XXXVI, paragraph 587",
+   "quote": "Nor can it be doubted that the air has some effect, yet the other motion is without doubt real",
+   "stance": "Against the prevailing view that air carries projectiles, Bacon argues that motion also arises from the body's own parts relieving the impressed pressure.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, Aphorism XXXVI, paragraph 588",
+   "quote": "the generation of these exploding flames and fiery blasts arises from the conflict of two bodies of a decidedly opposite nature",
+   "stance": "Bacon rejects the scholastic explanation of explosion by the form of fire and traces it to the physical conflict of sulphur and the spirit of nitre.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book II, Aphorism XXXVI, paragraph 594",
+   "quote": "to judge of nature by these instances, and enlightening experiments, and not by probable reasons",
+   "stance": "Bacon insists that questions about nature be decided by illuminating experiments rather than by plausible argument.",
+   "position": "experiment",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book II, Aphorism XXXVII, paragraph 595",
+   "quote": "They are of use in exposing false forms, and dissipating hasty theories derived from obvious facts",
+   "stance": "Bacon holds that cases where commonly joined natures come apart check hasty generalization and help exclude false forms.",
+   "position": "tables",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book II, Aphorism XXXVII, paragraph 597",
+   "quote": "it may be taken as a proof of essence and substance being separate and incorporeal, even by those who philosophize according to the senses",
+   "stance": "Bacon argues that if magnetic action can exist in space without any body, this nearly proves that action may originate from an incorporeal substance.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, Aphorism XXXVIII, paragraph 598",
+   "quote": "every interpretation of nature sets out from the senses, and leads, by a regular fixed and well-established road",
+   "stance": "Bacon holds that interpreting nature begins with the senses and proceeds methodically to axioms, so better sensory information improves all that follows.",
+   "position": "origin",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Book II, Aphorism XXXIX, paragraph 601",
+   "quote": "the lately invented microscopes, which exhibit the latent and invisible minutiæ of substances, and their hidden formation and motion",
+   "stance": "Bacon welcomes the microscope as an aid that reveals nature's hidden structure, though its usefulness is still limited to minute objects.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, Aphorism XXXIX, paragraph 601",
+   "quote": "which only means that the tissue of nature is much more delicate than that of art",
+   "stance": "Bacon reads the microscope's exposure of irregularity in human work as showing that nature's texture is far finer than art's.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book II, Aphorism XXXIX, paragraph 602",
+   "quote": "by the assistance of which a nearer intercourse may be opened (as by boats or vessels) between ourselves and the heavenly objects",
+   "stance": "Bacon praises Galileo's telescope for its noble discoveries, while remaining wary because no further findings of the same kind have followed.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book II, Aphorism XL, paragraph 609",
+   "quote": "every tangible body with which we are acquainted contains an invisible and intangible spirit, over which it is drawn",
+   "stance": "Bacon holds that all tangible bodies contain a subtle spirit whose retention or escape explains drying, softening and organization, and is known through visible effects.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book II, Aphorism XL, paragraph 612",
+   "quote": "when the spirit is neither entirely retained nor emitted, but only strives and exercises itself, within its limits",
+   "stance": "Bacon explains organic bodies and vital action as the work of a confined, striving spirit moulding pliant parts under mild heat.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, Aphorism XL, paragraph 613",
+   "quote": "the first of which is that of all inanimate substances, the second of vegetables, and the third of animals",
+   "stance": "Bacon distinguishes lifeless things, plants and animals by the structure of the spirit within them: unconnected, branching, or branching and cellular.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book II, Aphorism XL, paragraph 615",
+   "quote": "nothing proceeds from nothing and that nothing is reduced to nothing, but that the quantum, or sum total of matter, is constant",
+   "stance": "Bacon holds that the total quantity of matter is constant, and that bodies differ in density by how much of it fills a given space.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book II, Aphorism XL, paragraph 617",
+   "quote": "The accumulation of matter, however, and its relative quantity, are rendered sensible by weight; for weight is proportionate to the quantity of matter",
+   "stance": "Bacon holds that quantity of matter can be calculated in proportions and measured by weight in tangible bodies, though not in spirit.",
+   "position": "measure",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism XL, paragraph 621",
+   "quote": "their methods being mere guesses and blind attempts, and more industrious than intelligent; and what is worst of all, without any imitation or rivalry of nature",
+   "stance": "Bacon faults current distillation as blind and violent, destroying delicate structure and mistaking qualities produced by fire for original constituents.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, Aphorism XL, paragraph 627",
+   "quote": "which makes them define objects in their relation to man, and not in their relation to the universe",
+   "stance": "Bacon holds that the senses' great deception is to measure things by man, and that only universal reasoning and philosophy correct it.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism XLI, paragraph 628",
+   "quote": "consulting nature in a desultory manner, and at periodic intervals, when bodies have been regularly finished and completed, and not during her work",
+   "stance": "Bacon urges that nature be watched continuously in her processes, as one watches a craftsman at work, not only in her finished products.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book II, Aphorism XLII, paragraph 631",
+   "quote": "Substitution by analogy is useful, but less sure, and therefore to be adopted with some judgment.",
+   "stance": "Bacon allows that imperceptible things may be studied through similar perceptible ones, though such analogy is less certain and needs judgment.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, Aphorism XLIII, paragraph 634",
+   "quote": "They are such as warn the understanding of the admirable and exquisite subtilty of nature, so that it becomes roused and awakened",
+   "stance": "Bacon holds that nature's exquisite subtlety, shown in ink, scent, sound, light and magnetism, should rouse the understanding to inquiry.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, Aphorism XLIV, paragraph 636",
+   "quote": "for information begins from the senses. But our whole labor terminates in practice",
+   "stance": "Bacon holds that knowledge begins with the senses and finds its end in practical works.",
+   "position": "senses",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism XLIV, paragraph 636",
+   "quote": "if these four circumstances be not well and diligently considered, the sciences may indeed be beautiful in theory, but are of no effect in practice",
+   "stance": "Bacon holds that science must measure the limits of bodies' powers in space, time, quantity and strength, or it yields no practical effect.",
+   "position": "utility",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book II, Aphorism XLV, paragraph 641",
+   "quote": "if there be any magnetic force which acts by sympathy between the globe of the earth and heavy bodies, or between that of the moon and the waters",
+   "stance": "Bacon conjectures that magnet-like forces may act across great distances to draw heavy bodies, tides and planets.",
+   "position": "gravitation",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book II, Aphorism XLVI, paragraph 651",
+   "quote": "all motion or natural action takes place in time, more or less rapidly, but still in determined moments well ascertained by nature",
+   "stance": "Bacon holds that every natural action, however sudden it seems, takes a definite, measurable time.",
+   "position": "number",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book II, Aphorism XLVI, paragraph 654",
+   "quote": "whether there is not (with regard to the visible appearance of the heavenly bodies) a true and apparent time, as well as a true and apparent place",
+   "stance": "Bacon raises the doubt that starlight takes time to arrive, but concludes there can be no great gap between true and apparent time.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book II, Aphorism XLVI, paragraph 655",
+   "quote": "He has, however, imagined this on data which cannot be granted (namely, the earth’s motion)",
+   "stance": "Bacon rejects Galileo's account of the tides because it assumes the earth moves and does not explain the six-hour period.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book II, Aphorism XLVI [656]",
+   "quote": "the motion of the expansion of the gunpowder is much more rapid than that of gravity,[149] which would resist it",
+   "stance": "Bacon holds that relative speed decides contests of forces, so a swift small power can overcome a great but slower resistance.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book II, Aphorism XLVII [659]",
+   "quote": "They are such as measure the powers by the quantity of bodies, and point out the effect of the quantity in the degree of power.",
+   "stance": "Bacon makes the dose or quantity of a body a key to its powers, since how much there is changes what it does.",
+   "position": "measure",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism XLVII [660]",
+   "quote": "The measure, therefore, must be determined by experiment, and not by probability or conjecture.",
+   "stance": "Bacon insists that the exact ratio between quantity and power must be found experimentally, because assumed simple proportionality is often false.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book II, Aphorism XLVIII [662]",
+   "quote": "They are such as point out the predominance and submission of powers compared with each other",
+   "stance": "Bacon treats natural effects as contests among active powers whose relative strength can be ranked by instances of predominance.",
+   "position": "strife",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book II, Aphorism XLVIII [663]",
+   "quote": "no conflagration, weight, pressure, violence, or length of time can reduce even the smallest portion of matter to nothing",
+   "stance": "Bacon holds that every particle of matter resists annihilation and always occupies some place, however it is forced to change.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, Aphorism XLVIII [663]",
+   "quote": "the schools (which generally name and define everything by its effects and inconveniences rather than by its inherent cause)",
+   "stance": "Bacon faults the scholastics for naming natural motions by their effects and by what they prevent instead of by their inherent causes.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book II, Aphorism XLVIII [666]",
+   "quote": "the violent motion which we call mechanical, and Democritus",
+   "stance": "Bacon argues that so-called violent or mechanical motion is only the tendency of compressed parts to free themselves, not a separate motion of a blow.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, Aphorism XLVIII [666]",
+   "quote": "is nothing more than a desire of bodies to preserve their specific density (or, if it be preferred, their form)",
+   "stance": "Bacon ascribes to bodies an internal striving to keep their own density or form and to change only by degrees.",
+   "position": "inner-principle",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book II, Aphorism XLVIII [671]",
+   "quote": "The schools termed this natural motion, by a superficial consideration of it, because produced by no external visible agent",
+   "stance": "Bacon rejects the scholastic privileging of natural motion, arguing that the tendency toward like masses is weak, yields to other motions and is poorly understood.",
+   "position": "natural-violent",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book II, Aphorism XLVIII [673]",
+   "quote": "it is as if one were to define man to be that which sows wheat and plants vineyards",
+   "stance": "Bacon endorses Gilbert's ridicule of the Peripatetic definition of heat, since a definition drawn from partial effects does not say what a thing is.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, Aphorism XLVIII [675]",
+   "quote": "the decomposition of the original form, which is itself the union of the homogeneous parts, precedes the putrefaction",
+   "stance": "Bacon explains corruption and generation as the regrouping of like parts, which dissolves one form and prepares another.",
+   "position": "atoms",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, Aphorism XLVIII [681]",
+   "quote": "homogeneous bodies convert those which are allied to them, or at least well disposed and prepared, into their own substance and nature",
+   "stance": "Bacon holds, against Paracelsus's account of nutrition as mere separation, that animate and inanimate bodies really transform other matter into their own nature.",
+   "position": "metamorphosis",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book II, Aphorism XLVIII [683]",
+   "quote": "by exciting the parts of the heated body to that motion which is the form of heat",
+   "stance": "Bacon identifies the form of heat with a particular motion of a body's parts, which is aroused rather than handed over from the heating body.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, Aphorism XLVIII [685]",
+   "quote": "There are, indeed, some ultimate and self-existing phenomena in nature, but those which we have just mentioned are not to be referred to that class",
+   "stance": "Bacon allows that some phenomena are ultimate but denies that the direction and poles of heavenly rotation are, attributing them to an unobserved harmony of the universe.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book II, Aphorism XLVIII [682]",
+   "quote": "should be diligently investigated, because they are connected with the revival of old age",
+   "stance": "Bacon holds that inquiry into assimilation and union in bodies bears on the possibility of renewing old age.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, Aphorism XLVIII, par. 687",
+   "quote": "the predominant and governing parts of any body check, subdue, reduce, and regulate the others, and force them to unite, separate, stand still",
+   "stance": "Bacon holds that in bodies, above all in animal spirits, a ruling part governs the motions of the others as in a civil government.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book II, Aphorism XLVIII, par. 688",
+   "quote": "There exists, however, with regard to this, a considerable dispute between some of the ancients as well as moderns, who have attributed a motion of revolution to the earth.",
+   "stance": "Bacon reports the dispute over the earth's rotation without endorsing it, and thinks it more reasonable to ask whether celestial revolution extends to air and water.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism XLVIII, par. 691",
+   "quote": "unless they terminate in matter and construction, according to true definitions, they are speculative, and of little use.",
+   "stance": "Bacon holds that abstract classifications of motion by their ends, even if just, are of little use unless they issue in material construction.",
+   "position": "utility",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book II, Aphorism XLVIII, par. 693",
+   "quote": "there is clearly a folding of matter, by which it wraps and unwraps itself in space within certain limits, without the intervention of a vacuum.",
+   "stance": "Bacon rejects the atomists' argument for a void from rarefaction and condensation, while leaving open whether any vacuum exists.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, Aphorism XLVIII, par. 695",
+   "quote": "in the bodies with which we are acquainted, there is no real but an apparent rest, either in the whole or in parts.",
+   "stance": "Bacon holds that apparent rest comes from equilibrium or the predominance of one motion over others, not from true stillness.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book II, Aphorism XLVIII, par. 696",
+   "quote": "the desire of a private good does not in general prevail against that of a public one, except where the quantities are small.",
+   "stance": "Bacon holds that in nature the motion toward a public good generally overrules the private, and wishes civil affairs did the same.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, Aphorism XLIX, par. 697",
+   "quote": "bare power and knowledge in themselves exalt rather than enrich human nature. We must, therefore, select from the general store such things as are most useful",
+   "stance": "Bacon holds that knowledge and power must be turned to what is useful to mankind if they are to enrich human life.",
+   "position": "power",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book II, Aphorism L, par. 701",
+   "quote": "profound alterations take place in bodies, when art prevents the loss or escape of any portion, while nature prevents their annihilation.",
+   "stance": "Bacon holds that nature never annihilates matter, so the experimenter who seals bodies can keep their quantity whole while transforming them.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Book II, Aphorism L, par. 702",
+   "quote": "it would be no small advantage, if bodies could be endued with fixed and constant natures by violence.",
+   "stance": "Bacon urges experiments in permanently transforming bodies by mechanical force, since man commands violent motions better than any other means.",
+   "position": "mastery",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book II, Aphorism L, par. 702",
+   "quote": "For it is probable (or, at least, worth making the experiment) that this might have happened, or might happen",
+   "stance": "Bacon insists that conjectures about lasting condensation be put to trial by designed experiments, pursued with further means if the first fail.",
+   "position": "experiment",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, Aphorism L, par. 707",
+   "quote": "man will then appear to have really augmented his power, when the works of nature can be imitated in species, perfected in power, and varied in quantity",
+   "stance": "Bacon holds that human art should imitate nature's gentle operations and then surpass them in power, variety and speed.",
+   "position": "completes",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism L, par. 708",
+   "quote": "When we have determined upon our models, we may seek, apply, and arrange our instruments.",
+   "stance": "Bacon holds that knowledge of forms and structures of bodies must come before the choice of practical means for operating on them.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, Aphorism L, par. 709",
+   "quote": "the internal motion then commences to betray and exert itself when the external and adventitious is removed.",
+   "stance": "Bacon holds that bodies left undisturbed over time reveal their own internal motions, producing effects finer than fire can force.",
+   "position": "inner-principle",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, Aphorism L, par. 711",
+   "quote": "these occult and specific properties (as they are termed), the sympathies and antipathies, are for the most part but a corruption of philosophy.",
+   "stance": "Bacon dismisses appeals to occult sympathies, holding that real harmony is only a symmetry of forms and structures yet to be discovered.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book II, Aphorism L, par. 712",
+   "quote": "the chemists have well observed, that in their trial of first principles sulphur and mercury, as it were, pervade the universe",
+   "stance": "Bacon accepts the chemists' sulphur and mercury as marking two great natural families of bodies but rejects salt as a principle.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book II, Aphorism L, 715",
+   "quote": "There remains, then, but a scanty supply of such species of harmony as has borne the test of experiment",
+   "stance": "Bacon holds that alleged sympathies and antipathies in nature are mostly false or fabulous, and only those tested by experiment should stand.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, Aphorism L, 715",
+   "quote": "there is a sufficient reason for it in the succulent and absorbent nature of each plant, so that the one defrauds the other",
+   "stance": "Bacon rejects an occult enmity between vine and cabbage and explains their failure together by each plant drawing nourishment from the other.",
+   "position": "mechanism",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book II, Aphorism L, 715",
+   "quote": "through tradition, and faithful and honest reports, but without rashness and credulity, with an anxious and, as it were, hesitating degree of reliance",
+   "stance": "Bacon advises gathering reports of hidden harmonies while giving them only cautious, hesitant assent.",
+   "position": "suspend",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, Aphorism LI, 717",
+   "quote": "What she will do when her whole store is thrown open, and after the discovery of forms, processes, and conformation, will appear hereafter.",
+   "stance": "Bacon expects that discovering forms and hidden processes will let nature yield effects that now seem magical, great results from small causes.",
+   "position": "utility",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, Aphorism LI, 717",
+   "quote": "so as to enable art to effect, in a short time, that which nature works out by divers expedients",
+   "stance": "Bacon leaves open whether art could transform bodies quickly where nature works by many steps, saying there is as yet no sign how.",
+   "position": "completes",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book II, Aphorism LI, 717",
+   "quote": "as we aspire to the extremest and highest results in that which is solid and true, so do we ever detest",
+   "stance": "Bacon joins the highest ambition for real results to a rejection of everything empty and vain.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Book II, Aphorism LII, 718",
+   "quote": "our logic instructs and informs the understanding, in order that it may not, with the small hooks, as it were, of the mind, catch at, and grasp mere abstractions",
+   "stance": "Bacon presents his organ as a new logic that leads the understanding past abstractions into the real properties and laws of bodies.",
+   "position": "new-method",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, Aphorism LII, 718",
+   "quote": "so that this science of ours springs from the nature of things, as well as from that of the mind",
+   "stance": "Bacon holds that sound method must be drawn from the nature of things as well as of the mind, and so is illustrated by experiments.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book II, Aphorism LII, 718",
+   "quote": "the understanding, either by expediting the exclusive mode of arriving at the form, as in solitary instances, or by confining, and more immediately indicating the affirmative",
+   "stance": "Bacon holds that privileged instances speed induction toward forms by exclusion and affirmation, correct the understanding, and guide practice.",
+   "position": "tables",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book II, Aphorism LII, 719",
+   "quote": "are like the soul amid the vulgar crowd of instances, and (as we from the first observed) a few of them are worth a multitude",
+   "stance": "Bacon holds that induction depends on the quality of instances, so privileged ones must be zealously sought and set in the tables.",
+   "position": "tables",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book II, Aphorism LII, 719",
+   "quote": "we may yield up their fortune to mankind upon the emancipation and majority of their understanding",
+   "stance": "Bacon foresees humanity's understanding coming of age through his method, with a consequent improvement of its estate and power.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, Aphorism LII, 719",
+   "quote": "must necessarily follow an improvement of their estate, and an increase of their power over nature",
+   "stance": "Bacon makes increased human power over nature the necessary fruit of a reformed understanding.",
+   "position": "mastered",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book II, Aphorism LII, 719",
+   "quote": "For man, by the fall, lost at once his state of innocence, and his empire over creation, both of which can be partially recovered",
+   "stance": "Bacon holds that the Fall's losses can be partly repaired in this life, innocence by religion and faith, dominion by arts and sciences.",
+   "position": null,
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book II, Aphorism LII, 719",
+   "quote": "she is compelled by our labors (not assuredly by our disputes or magical ceremonies), at length, to afford mankind in some degree his bread",
+   "stance": "Bacon holds that under the curse creation still yields to human labor, not to disputation or magic, and supplies daily wants.",
+   "position": "curse",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  }
+ ]
+}

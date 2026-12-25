@@ -1,0 +1,218 @@
+{
+ "entries": [
+  {
+   "idea": "courage",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "duty",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "education",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    15,
+    18
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    18
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    5,
+    11,
+    21,
+    23
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "man",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "mind",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    13,
+    20
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "revolution",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    18
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    20
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "wealth",
+   "weight": 3,
+   "stance": "People need a secure livelihood before they can practice virtue.",
+   "note": "Mencius tells King Xuan to regulate the people's livelihood so they can serve their parents. People struggling to escape death have no leisure for propriety and rightness. Only the educated keep a fixed heart without secure means.",
+   "positions": [
+    "external"
+   ],
+   "where": "1A3; 1A7",
+   "evidence": [
+    7,
+    21,
+    23
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "weight": 2,
+   "stance": "A ruler enjoys his pleasures only by sharing them.",
+   "note": "Mencius speaks to King Hui about parks and animals. King Wen shared his pleasures with his people, and so could enjoy them. The tyrant Jie had a tower, pond, birds and animals, but his people wished him dead.",
+   "positions": [],
+   "where": "1A2",
+   "evidence": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Punishing crimes that want has caused is entrapment.",
+   "note": "Mencius tells King Xuan that ordinary people without a secure livelihood lose their moral bearings and fall into crime. To punish them afterward is to entrap them. He also advises King Hui to use punishments and fines sparingly.",
+   "positions": [],
+   "where": "1A5; 1A7",
+   "evidence": [
+    11,
+    21,
+    22
+   ]
+  },
+  {
+   "idea": "will",
+   "weight": 2,
+   "stance": "The king does not act, though he is able.",
+   "note": "King Xuan pitied an ox but does not extend that kindness to his people. Mencius says he fails to become a true king because he does not act, not because he cannot. He urges the king to weigh his own mind.",
+   "positions": [],
+   "where": "1A7",
+   "evidence": [
+    14,
+    17,
+    19
+   ]
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "entries": [
+  {
+   "idea": "citizen",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    114,
+    115
+   ]
+  },
+  {
+   "idea": "constitution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    54,
+    55,
+    56,
+    57
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    71,
+    135
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    81,
+    84,
+    110,
+    117
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    33,
+    44,
+    65,
+    66
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    73,
+    74,
+    80,
+    119,
+    121,
+    122
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    43,
+    51,
+    53
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    27,
+    29,
+    46
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    159,
+    162,
+    164,
+    165,
+    166
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    15,
+    16,
+    17,
+    19
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    24
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    39,
+    54,
+    125
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "monarchy",
+   "weight": 2,
+   "stance": "Monarchy is the most vigorous government and serves private will.",
+   "note": "No government has more force, and in none does the particular will hold more sway. Kings gain by a weak people. Courts raise petty intriguers, while the public seldom chooses badly. Machiavelli's Prince is read as a book for republicans.",
+   "positions": [
+    "fall"
+   ],
+   "where": "III.6",
+   "evidence": [
+    87,
+    88,
+    89,
+    90,
+    91
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 2,
+   "stance": "War is a relation between states, not between men.",
+   "note": "Individuals are enemies only by accident, as soldiers. Once they lay down their arms they become merely men again, and no one may kill them. Conquest therefore gives no right to enslave. It leaves master and slave still at war.",
+   "positions": [
+    "social",
+    "just"
+   ],
+   "where": "I.4",
+   "evidence": [
+    17,
+    18,
+    20
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Justice among men needs conventions, laws and equal rights.",
+   "note": "Rousseau sets out to join justice with utility. He grants a universal justice from God and reason, but finds it ineffective among men without laws. Equal rights rest on self-preference, since each person voting for all also decides for himself.",
+   "positions": [
+    "contract",
+    "fairness"
+   ],
+   "where": "I, opening; II.4; II.6",
+   "evidence": [
+    1,
+    42,
+    50
+   ]
+  },
+  {
+   "idea": "aristocracy",
+   "weight": 2,
+   "stance": "Elective aristocracy is best, and hereditary aristocracy is worst.",
+   "note": "Rousseau names three sorts of aristocracy: natural, elective and hereditary. It is best that the wisest govern the many, if they govern for the people's profit. He warns that their corporate interest can weaken the direction given by the general will.",
+   "positions": [
+    "rule-of-best",
+    "natural",
+    "birth"
+   ],
+   "where": "III.5; III.10, note",
+   "evidence": [
+    85,
+    86,
+    106
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "The community turns possession into property and keeps superior right.",
+   "note": "First occupancy holds only for unclaimed land, limited to need and worked by labour. Each owner's right stays subordinate to the community's right over all. The social state benefits men only when all have something and none has too much.",
+   "positions": [
+    "property",
+    "inequality"
+   ],
+   "where": "I.9; II.11",
+   "evidence": [
+    30,
+    32,
+    34,
+    68
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "weight": 2,
+   "stance": "The tyrant usurps royal authority; the despot usurps sovereignty.",
+   "note": "The tyrant seizes power against the laws but governs by them. The despot sets himself above the laws. Usurpers use public terror to pass destructive laws. When government usurps sovereignty, the compact is broken and citizens are forced, but not bound, to obey.",
+   "positions": [
+    "techniques"
+   ],
+   "where": "II.10; III.8; III.10",
+   "evidence": [
+    63,
+    98,
+    104,
+    105
+   ]
+  },
+  {
+   "idea": "opinion",
+   "weight": 1,
+   "stance": "Public opinion judges morals, and the censor only declares it.",
+   "note": "As law declares the general will, the censorship declares the public judgment. The censor applies that judgment to particular cases and cannot overrule it. Honour takes its law from opinion. Censorship may preserve morality but can never restore it once lost.",
+   "positions": [
+    "public"
+   ],
+   "where": "IV.7",
+   "evidence": [
+    146,
+    147,
+    148
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 1,
+   "stance": "The state may execute only those too dangerous to spare.",
+   "note": "The malefactor breaks the social treaty and is put to death less as a citizen than as an enemy. Yet no one may be killed merely as an example if he can safely live. Frequent punishments are a sign of weak government.",
+   "positions": [
+    "deterrence"
+   ],
+   "where": "II.5",
+   "evidence": [
+    48,
+    49
+   ]
+  }
+ ]
+}

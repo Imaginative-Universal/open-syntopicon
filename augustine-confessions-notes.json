@@ -1,0 +1,3654 @@
+{
+ "parts": 17,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "notes": [
+  {
+   "idea": "desire",
+   "where": "Book I, 8",
+   "quote": "Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+   "stance": "Augustine holds that the human heart was made for God and stays restless until it rests in him.",
+   "position": "for-god",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, 8",
+   "quote": "who can call on Thee, not knowing Thee? for he that knoweth Thee not, may call on Thee as other than Thou art.",
+   "stance": "Augustine asks whether knowing God must precede calling on him, and answers that he will seek God by calling on him in the faith given through preaching.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book I, 9",
+   "quote": "I could not be then, O my God, could not be at all, wert Thou not in me",
+   "stance": "Augustine argues that nothing could exist unless God were in it and it in God, so God cannot be called in from elsewhere.",
+   "position": "creator",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book I, 10",
+   "quote": "art Thou wholly every where, while nothing contains Thee wholly?",
+   "stance": "Augustine probes how God fills all things without being contained or divided by them, suggesting he is wholly everywhere and held by nothing.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book I, 11",
+   "quote": "most hidden, yet most present; most beautiful, yet most strong, stable, yet incomprehensible; unchangeable, yet all-changing",
+   "stance": "Augustine describes God through paired opposites as incomprehensible and unchanging, yet acting in all things, so that all speech of him falls short.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, 11",
+   "quote": "Yet woe to him that speaketh not, since mute are even the most eloquent.",
+   "stance": "Augustine holds that no words are adequate to God, yet one must not keep silent about him.",
+   "position": "limits",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book I, 17",
+   "quote": "since Thy years fail not, Thy years are one to-day.",
+   "stance": "Augustine holds that God's eternity is a single unpassing today in which all past and future days are contained and receive their measure.",
+   "position": "timeless",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book I, 17",
+   "quote": "can there elsewhere be derived any vein, which may stream essence and life into us, save from thee, O Lord",
+   "stance": "Augustine holds that God is supreme Being and Life, in whom the two are one, and the only source of any creature's being.",
+   "position": "god-as-being",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book I, 18",
+   "quote": "in Thy sight none is pure from sin, not even the infant whose life is but a day upon the earth.",
+   "stance": "Augustine holds that even infants are not free of sin, as their jealousy and angry demands show.",
+   "position": "original",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, 18",
+   "quote": "The weakness then of infant limbs, not its will, is its innocence.",
+   "stance": "Augustine argues from a baby's envy that infants are harmless only through weakness, not through good will.",
+   "position": "bad-by-nature",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, 20",
+   "quote": "they called what they would point out by the name they uttered. And that they meant this thing and no other was plain",
+   "stance": "Augustine recounts that he learned speech by watching elders name and point, gesture serving as a natural language, until words became signs of his will.",
+   "position": "signs",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book I, 26",
+   "quote": "Thou hast commanded, and so it is, that every inordinate affection should be its own punishment.",
+   "stance": "Augustine holds that God justly punishes disordered desire through the desire itself, and uses others' errors for the sinner's good.",
+   "position": "inner",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book I, 28",
+   "quote": "weeping the death of Dido for love to Aeneas, but weeping not his own death for want of love to Thee",
+   "stance": "Augustine condemns his boyhood tears over Dido as a madness that drew him away from grieving his own soul's death.",
+   "position": "banished",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book I, 29",
+   "quote": "I sinned, then, when as a boy I preferred those empty to those more profitable studies",
+   "stance": "Augustine judges plain reading, writing and arithmetic better and more certain than the study of poetic fictions.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book I, 30",
+   "quote": "a free curiosity has more force in our learning these things, than a frightful enforcement.",
+   "stance": "Augustine argues from learning Latin and Greek that free curiosity teaches better than threats, though God's law uses compulsion to restrain wayward freedom.",
+   "position": "experience",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book I, 32",
+   "quote": "woe is thee, thou torrent of human custom! Who shall stand against thee?",
+   "stance": "Augustine attacks the custom of schooling boys in tales of divine adultery as a flood that sweeps people into vice.",
+   "position": "critique",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book I, 32",
+   "quote": "attributing a divine nature to wicked men, that crimes might be no longer crimes",
+   "stance": "Augustine holds that Homer's tales of the gods license vice by making crimes seem an imitation of heaven.",
+   "position": "banished",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, 38",
+   "quote": "Not that I blame the words, being, as it were, choice and precious vessels; but that wine of error",
+   "stance": "Augustine distinguishes words, which are good vessels, from the corrupting error that teachers pour through them.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book I, 42",
+   "quote": "For it is not by our feet, or change of place, that men leave Thee, or return unto Thee.",
+   "stance": "Augustine holds that distance from God is not spatial but lies in darkened, lustful affections.",
+   "position": "within",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book I, 43",
+   "quote": "no science of letters can be so innate as the record of conscience",
+   "stance": "Augustine holds that the law of not doing to others what one would not suffer is written in conscience more deeply than any human convention of grammar.",
+   "position": "natural",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book I, 43",
+   "quote": "carefully the sons of men observe the covenanted rules of letters and syllables",
+   "stance": "Augustine contrasts people's scruple over inherited rules of speech with their neglect of God's eternal covenant and the duty not to hate.",
+   "position": "critique",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, 44",
+   "quote": "these very sins are transferred from tutors and masters, from nuts and balls and sparrows, to magistrates and kings",
+   "stance": "Augustine denies the innocence of boyhood, since its cheating, theft and love of preeminence are the same vices adults practise on a larger scale.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book I, par. 45",
+   "quote": "But all are gifts of my God: it was not I who gave them me; and good these are, and these together are myself.",
+   "stance": "Augustine holds that the powers that make up his self are good gifts of God rather than his own making.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book I, par. 45",
+   "quote": "For it was my sin, that not in Him, but in His creatures-myself and others--I sought for pleasures, sublimities, truths",
+   "stance": "Augustine locates his sin in seeking pleasure and truth in creatures instead of in their Creator, which led to sorrow and error.",
+   "position": "disorder",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Book II, par. 47",
+   "quote": "wherein I was torn piecemeal, while turned from Thee, the One Good, I lost myself among a multiplicity of things.",
+   "stance": "Augustine says turning from the one God scattered his self among many things, and God gathers it again.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book II, par. 48",
+   "quote": "I kept not the measure of love, of mind to mind, friendship's bright boundary: but out of the muddy concupiscence of the flesh",
+   "stance": "Augustine distinguishes the clear love of friendship, which keeps a measure between minds, from the fog of lust that overcame him.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book II, par. 49",
+   "quote": "so the tides of my youth might have cast themselves upon the marriage shore, if they could not be calmed",
+   "stance": "Augustine holds that marriage and procreation could have bounded his lust, though the unmarried state devoted to God is happier.",
+   "position": "marriage",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book II, par. 50",
+   "quote": "save in Thee, O Lord, who teachest by sorrow, and woundest us, to heal; and killest us, lest we die from Thee.",
+   "stance": "Augustine holds that God mercifully embittered his unlawful pleasures, using sorrow to teach and heal.",
+   "position": "learning",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II, par. 51",
+   "quote": "had no concern how I grew towards Thee, or how chaste I were; so that I were but copious in speech",
+   "stance": "Augustine faults his father and society for cultivating his eloquence at great cost while neglecting his character and soul.",
+   "position": "corruption",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book II, par. 53",
+   "quote": "And whose but Thine were these words which by my mother, Thy faithful one, Thou sangest in my ears?",
+   "stance": "Augustine holds that God was not silent while he strayed but spoke through his mother's warnings, which he despised.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book II, par. 53",
+   "quote": "I made myself worse than I was, that I might not be dispraised",
+   "stance": "Augustine shows that shame before his peers and desire for their praise drove him to commit and even invent vices.",
+   "position": "vanity",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, par. 55",
+   "quote": "Theft is punished by Thy law, O Lord, and the law written in the hearts of men, which iniquity itself effaces not.",
+   "stance": "Augustine holds that the prohibition of theft is God's law, written in human hearts so that even a thief recognises it.",
+   "position": "natural",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book II, par. 55",
+   "quote": "that I should be gratuitously evil, having no temptation to ill, but the ill itself. It was foul, and I loved it",
+   "stance": "Augustine confesses that in the pear theft his will chose evil for its own sake, loving the fault itself.",
+   "position": "free",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book II, par. 56",
+   "quote": "through an immoderate inclination towards these goods of the lowest order, the better and higher are forsaken",
+   "stance": "Augustine holds that created things are real goods, and sin lies in loving the lower immoderately while forsaking the higher.",
+   "position": "will",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book II, par. 57",
+   "quote": "unless it appear that there might have been some desire of obtaining some of those which we called lower goods",
+   "stance": "Augustine argues that even crimes such as murder are done for the sake of some apparent good, desired or feared lost, as with Catiline.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book II, par. 59-60",
+   "quote": "Thus all pervertedly imitate Thee, who remove far from Thee, and lift themselves up against Thee.",
+   "stance": "Augustine holds that every vice, including his theft, is a perverse imitation of some divine perfection by a soul turned from God.",
+   "position": "pride",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book II, par. 60",
+   "quote": "I might mimic a maimed liberty by doing with impunity things unpermitted me, a darkened likeness of Thy Omnipotency",
+   "stance": "Augustine suggests his transgression sought a counterfeit freedom, a shadow of God's omnipotence, by a servant fleeing his Lord.",
+   "position": "licence",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book II, par. 61",
+   "quote": "To Thy grace I ascribe also whatsoever I have not done of evil; for what might I not have done",
+   "stance": "Augustine attributes both the forgiveness of his sins and his avoidance of others to God's grace, not to human strength.",
+   "position": "grace",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book II, par. 63",
+   "quote": "O friendship too unfriendly! thou incomprehensible inveigler of the soul, thou greediness to do mischief out of mirth and wantonness",
+   "stance": "Augustine concludes that he would never have stolen alone, and that bad companionship seduced him through shared mirth and shame.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book III, par. 66",
+   "quote": "For within me was a famine of that inward food, Thyself, my God; yet, through that famine I was not hungered",
+   "stance": "Augustine interprets his restless craving for love and sensation as an unrecognised hunger for God.",
+   "position": "for-god",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book III, par. 67-69",
+   "quote": "he desires as a spectator to feel sorrow at them, and this very sorrow is his pleasure. What is this but a miserable madness?",
+   "stance": "Augustine condemns stage tragedy for feeding a diseased pleasure in feigned grief that moves spectators without calling them to help.",
+   "position": "tragedy",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book III, par. 68",
+   "quote": "Some sorrow may then be allowed, none loved.",
+   "stance": "Augustine holds that compassion is not to be put away, but grief should never be loved for itself, and truer mercy wishes no one miserable.",
+   "position": "trained",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book III, par. 72-73",
+   "quote": "to love, and seek, and obtain, and hold, and embrace not this or that sect, but wisdom itself whatever it were",
+   "stance": "Augustine says Cicero's Hortensius turned him from vain hopes to love wisdom itself and toward God, though it lacked Christ's name.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book III, par. 74",
+   "quote": "lowly in access, in its recesses lofty, and veiled with mysteries; and I was not such as could enter into it",
+   "stance": "Augustine holds that Scripture opens only to the humble, and that his pride made him scorn its plain style beside Cicero's.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book III, par. 75",
+   "quote": "those were corporeal fantasies, false bodies, than which these true bodies, celestial or terrestrial, which with our fleshly sight we behold, are far more certain",
+   "stance": "Augustine ranks imagined fantasies of nonexistent bodies, such as the Manichees offered, below images of real bodies and the bodies themselves.",
+   "position": "deceiver",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book III, par. 75-76",
+   "quote": "But Thou wert more inward to me than my most inward part; and higher than my highest.",
+   "stance": "Augustine holds that God is no body, seen or imagined, nor even the soul, but the life of souls, at once inmost and highest.",
+   "position": "within",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book III, par. 76",
+   "quote": "For verses and poems I can turn to true food, and \"Medea flying,\" though I did sing, I maintained not",
+   "stance": "Augustine judges poets' fables less harmful than Manichaean myths, because fiction was not believed as truth.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book III, par. 77",
+   "quote": "I knew not that evil was nothing but a privation of good, until at last a thing ceases altogether to be",
+   "stance": "Augustine holds that evil is only a privation of good, which he could not see while he conceived nothing but bodies.",
+   "position": "privation",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book III, par. 77",
+   "quote": "And I knew not God to be a Spirit, not one who hath parts extended in length and breadth, or whose being was bulk",
+   "stance": "Augustine holds that God is Spirit, wholly everywhere, and not an extended bulk as he had then imagined.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, par. 78",
+   "quote": "Is justice therefore various or mutable? No, but the times, over which it presides, flow not evenly, because they are times.",
+   "stance": "Augustine argues that God's law of righteousness is one and unchanging, though it rightly commands different things in different times and places.",
+   "position": "divine",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book III, par. 80",
+   "quote": "those actions which are offences against the customs of men, are to be avoided according to the customs severally prevailing",
+   "stance": "Augustine holds that local custom and compact bind natives and strangers alike, but give way when God commands otherwise.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, par. 80",
+   "quote": "Therefore are those foul offences which be against nature, to be every where and at all times detested and punished",
+   "stance": "Augustine holds that offences against nature are wrong for all nations by God's law, whatever their customs permit.",
+   "position": "natural",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, par. 80",
+   "quote": "For as among the powers in man's society, the greater authority is obeyed in preference to the lesser, so must God above all.",
+   "stance": "Augustine argues that as subjects owe obedience to a king's new commands, all the more must God be obeyed above every human custom or power.",
+   "position": "divine",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book III, par. 81",
+   "quote": "these things are done when Thou art forsaken, O Fountain of Life",
+   "stance": "Augustine holds that sin cannot harm God but corrupts the sinner, arising when proud self-will forsakes God and loves a part or private good instead.",
+   "position": "disorder",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book III, par. 82",
+   "quote": "the show of the action, and the mind of the doer, and the unknown exigency of the period, severally vary",
+   "stance": "Augustine holds that human judgment of deeds often errs against God's, since outward act, intention and circumstance differ.",
+   "position": "practical",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Book III, par. 84-85",
+   "quote": "by which a joy to the holy woman, to be fulfilled so long after, was, for the consolation of her present anguish, so long before foresignified",
+   "stance": "Augustine takes his mother's dream as God's answer to her prayers, foretelling his conversion long before it happened.",
+   "position": "fulfilled",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book III, par. 86",
+   "quote": "let him alone a while\" (saith he), \"only pray God for him, he will of himself by reading find what that error is",
+   "stance": "A bishop tells Monica that her son, puffed up with novelty, is not yet teachable and will discover his error by his own reading.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book IV, par. 89",
+   "quote": "what difference there is betwixt the self-restraint of the marriage-covenant, for the sake of issue, and the bargain of a lustful love",
+   "stance": "Augustine contrasts marriage, contracted for children, with his faithful but lustful union, where unwanted children nonetheless compel love.",
+   "position": "marriage",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Book IV, par. 91",
+   "quote": "that man, forsooth, flesh and blood, and proud corruption, might be blameless; while the Creator and Ordainer of heaven and the stars is to bear the blame",
+   "stance": "Augustine rejects astrological determinism because it excuses the sinner and lays the blame on God.",
+   "position": "defied",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book IV, par. 92",
+   "quote": "the force of chance, diffused throughout the whole order of things, brought this about",
+   "stance": "An old physician tells Augustine that astrologers' true predictions come by chance, like apt verses found by opening a poet at random, and not by art.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IV, par. 94",
+   "quote": "true it cannot be, unless in such as Thou cementest together, cleaving unto Thee, by that love which is shed abroad in our hearts",
+   "stance": "Augustine holds that friendship is true only when God binds friends who cleave to him through the Holy Spirit.",
+   "position": "charity",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book IV, par. 95",
+   "quote": "presuming that his soul would retain rather what it had received of me, not what was wrought on his unconscious body",
+   "stance": "Augustine reports that baptism given to his unconscious friend took hold of him, against Augustine's expectation that it would mean nothing.",
+   "position": "sacrament",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book IV, par. 97",
+   "quote": "Whence then is sweet fruit gathered from the bitterness of life, from groaning, tears, sighs, and complaints?",
+   "stance": "Augustine asks why weeping is sweet to the miserable, weighing hope that God hears against the loss of joy, without settling it.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book IV, par. 98",
+   "quote": "at once I loathed exceedingly to live and feared to die",
+   "stance": "Augustine recounts how his friend's death made life a horror to him and death a cruel enemy that would soon take all men.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IV, par. 98-99",
+   "quote": "I felt that my soul and his soul were \"one soul in two bodies\": and therefore was my life a horror to me",
+   "stance": "Augustine recalls feeling the friend as half his soul, then judges it madness not to love men as mortal men.",
+   "position": "friendship",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book IV, par. 99",
+   "quote": "For whither should my heart flee from my heart? Whither should I flee from myself?",
+   "stance": "Augustine finds that in grief he was an unhappy place to himself, unable either to rest there or escape.",
+   "position": "divided",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book IV, par. 100",
+   "quote": "Times lose no time; nor do they roll idly by; through our senses they work strange operations on the mind.",
+   "stance": "Augustine observes that passing days work on the mind, bringing new images and memories that gradually wear away grief.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IV, par. 101",
+   "quote": "Blessed whoso loveth Thee, and his friend in Thee, and his enemy for Thee. For he alone loses none dear to him",
+   "stance": "Augustine holds that only one who loves friends in God is safe from losing them.",
+   "position": "charity",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book IV, par. 102",
+   "quote": "They rise, and set; and by rising, they begin as it were to be; they grow, that they may be perfected",
+   "stance": "Augustine holds that created things exist by passing and succeeding one another, so the soul that clings to them is torn.",
+   "position": "impermanence",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book IV, par. 104-105",
+   "quote": "these things pass away, that others may replace them, and so this lower universe be completed by all his parts",
+   "stance": "Augustine contrasts passing things with the abiding Word, in whom alone is rest, and who neither passes nor is succeeded.",
+   "position": "permanence",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book IV, par. 105",
+   "quote": "Whatever by her thou hast sense of, is in part; and the whole, whereof these are parts, thou knowest not",
+   "stance": "Augustine holds that the bodily senses grasp only successive parts and cannot comprehend the whole that would please more.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IV, 106",
+   "quote": "If souls please thee, be they loved in God: for they too are mutable, but in Him are they firmly stablished",
+   "stance": "Augustine holds that bodies and souls are rightly loved only in and through God, since loved apart from him they pass away and turn bitter.",
+   "position": "charity",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book IV, 106",
+   "quote": "Ye seek a blessed life in the land of death; it is not there.",
+   "stance": "Augustine says the blessed life cannot be found among mortal things, because rest is only in the God who made them.",
+   "position": "beatitude",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book IV, 107",
+   "quote": "Descend, that ye may ascend, and ascend to God. For ye have fallen, by ascending against Him.",
+   "stance": "Augustine presents the fall as self-exaltation against God, reversed only by humbling oneself after the example of the descending Life.",
+   "position": "pride",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book IV, 108",
+   "quote": "in bodies themselves, there was a beauty, from their forming a sort of whole, and again, another from apt and mutual correspondence",
+   "stance": "The young Augustine, in his lost book, held that we love only the beautiful and distinguished the beauty of a whole from the fitness of correspondence.",
+   "position": "form",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book IV, 110",
+   "quote": "Man himself is a great deep, whose very hairs Thou numberest, O Lord",
+   "stance": "Augustine finds the human heart unfathomable, its conflicting loves and feelings harder to number than the hairs of the head.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book IV, 111",
+   "quote": "Just as the gales of tongues blow from the breast of the opinionative, so is it carried this way and that",
+   "stance": "Augustine says a soul not yet grounded in truth takes its admiration and judgments from other people's praise and blame.",
+   "position": "vs-knowledge",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book IV, 112",
+   "quote": "For I had not known or learned that neither was evil a substance, nor our soul that chief and unchangeable good.",
+   "stance": "Augustine rejects his earlier dualist belief that evil is a living substance not derived from God.",
+   "position": "privation",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book IV, 113",
+   "quote": "it must be enlightened by another light, that it may be partaker of truth, seeing itself is not that nature of truth",
+   "stance": "Augustine holds that the rational soul is not itself truth and can know only when illumined by God.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book IV, 114",
+   "quote": "rather than confess that my changeable substance had gone astray voluntarily, and now, in punishment, lay in error",
+   "stance": "Augustine says the soul errs by its own will and suffers error as punishment, against his Manichaean claim that God's substance erred under constraint.",
+   "position": "free",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book IV, 117",
+   "quote": "whereas Thou Thyself art Thy greatness and beauty; but a body is not great or fair in that it is a body",
+   "stance": "Augustine argues that God cannot be grasped through Aristotle's categories, since God is not a subject bearing qualities but is his own greatness and beauty.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book IV, 118",
+   "quote": "For I had my back to the light, and my face to the things enlightened",
+   "stance": "Augustine judges that mastering the liberal arts harmed him, because he neither knew the source of their truth nor put his gifts to good use.",
+   "position": "corruption",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book IV, 119",
+   "quote": "Or what hindrance was a far slower wit to Thy little ones, since they departed not far from Thee",
+   "stance": "Augustine holds that slow-witted believers nourished by sound faith are better off than a brilliant mind that errs about God.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book V, 122",
+   "quote": "And behold, the universe with them is fair, though they are foul.",
+   "stance": "Augustine holds that the wicked who flee God neither escape his presence nor spoil the beauty and justice of his ordered whole.",
+   "position": "ordered",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, 124",
+   "quote": "foretold, many years before, eclipses of those luminaries, the sun and moon,--what day and hour, and how many digits",
+   "stance": "Augustine affirms that astronomers' calculations truly predict the heavens, yet their pride keeps them from seeing their own eclipse from God's light.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book V, 125",
+   "quote": "They discourse many things truly concerning the creature; but Truth, Artificer of the creature, they seek not piously",
+   "stance": "Augustine grants that philosophers learn real truths about creation but says that without piety and Christ they miss its Maker and worship creatures.",
+   "position": "limits",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book V, 127",
+   "quote": "Surely unhappy is he who knoweth all these, and knoweth not Thee: but happy whoso knoweth Thee",
+   "stance": "Augustine holds that happiness comes from knowing and thanking God, and that knowledge of nature adds nothing to it.",
+   "position": "beatitude",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book V, 129",
+   "quote": "nor do I see that any ignorance as to the position or character of the corporeal creation can injure him",
+   "stance": "Augustine holds that error about nature does not harm faith unless one asserts it stubbornly as part of religious doctrine or believes something unworthy of God.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book V, 130",
+   "quote": "neither ought any thing to seem to be spoken truly, because eloquently; nor therefore falsely, because the utterance of the lips is inharmonious",
+   "stance": "Augustine concludes that eloquence is no mark of truth or falsehood, being only the vessel in which wholesome or unwholesome food is served.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book V, 132",
+   "quote": "For he was not altogether ignorant of his own ignorance, nor would he rashly be entangled in a dispute",
+   "stance": "Augustine prizes Faustus's candid admission of ignorance above the astronomical knowledge he had hoped to get from him.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Book V, 133",
+   "quote": "For Thy hands, O my God, in the secret purpose of Thy providence, did not forsake my soul",
+   "stance": "Augustine reads his disappointment with Faustus and his move to Rome as God's providence working through unwitting and perverse human agents.",
+   "position": "providence",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book V, 134",
+   "quote": "they think they do it unpunished, whereas they are punished with the very blindness whereby they do it",
+   "stance": "Augustine says the unruly students of Carthage are punished by the very blindness of their wrongdoing, which harms them more than their victims.",
+   "position": "inner",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book V, 134",
+   "quote": "that custom evincing them to be the more miserable, in that they now do as lawful what by Thy eternal law",
+   "stance": "Augustine holds that custom may shield outrages from human penalty but cannot make lawful what God's eternal law forbids.",
+   "position": "natural",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book V, 135",
+   "quote": "regardest not what she then asked, that Thou mightest make me what she ever asked",
+   "stance": "Augustine says God refused Monica's immediate prayer to keep him from sailing in order to grant her deeper and lasting desire for his conversion.",
+   "position": "love",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book V, paragraph 136",
+   "quote": "carrying all the sins which I had committed, both against Thee, and myself, and others, many and grievous, over and above that bond of original sin",
+   "stance": "Augustine holds that he stood under both his own sins and the original sin by which all die in Adam, unforgiven apart from Christ's cross.",
+   "position": "original",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Book V, paragraph 137",
+   "quote": "Thou wert at hand, and wert hearing and doing, in that order wherein Thou hadst determined before that it should be done.",
+   "stance": "Augustine holds that God answered Monica's prayers within an order determined beforehand, so that providence works through petition.",
+   "position": "providence",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book V, paragraph 138",
+   "quote": "it delighted my pride, to be free from blame; and when I had done any evil, not to confess I had done any",
+   "stance": "Augustine judges that the Manichean belief that another nature sins in us fed his pride and made his sin harder to cure.",
+   "position": "pride",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book V, paragraph 138",
+   "quote": "But in truth it was wholly I, and mine impiety had divided me against myself",
+   "stance": "Augustine rejects the idea of an alien nature within and holds that the whole divided self is his own and responsible.",
+   "position": "divided",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book V, paragraph 139",
+   "quote": "they held men ought to doubt everything, and laid down that no truth can be comprehended by man",
+   "stance": "Augustine reports that in his disillusion he half came to think the Academic doubters, as commonly understood, wiser than other philosophers.",
+   "position": "skeptic",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book V, paragraph 140",
+   "quote": "For hence I believed Evil also to be some such kind of substance, and to have its own foul and hideous bulk",
+   "stance": "Augustine confesses as error his former view that evil was a bodily substance opposed to and limiting the good God, born of inability to conceive anything incorporeal.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book V, paragraph 142",
+   "quote": "loving these fleeting mockeries of things temporal, and filthy lucre, which fouls the hand that grasps it",
+   "stance": "Augustine condemns students who cheat their teacher for money, holding that learning should be preferred to money and God to learning.",
+   "position": "corrupting",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book V, paragraph 144",
+   "quote": "while I opened my heart to admit \"how eloquently he spake,\" there also entered \"how truly he spake\"; but this by degrees.",
+   "stance": "Augustine found that attending only to Ambrose's eloquence let the truth of the matter enter with the words, since the two could not be separated.",
+   "position": "eloquence",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book V, paragraph 145",
+   "quote": "for that they were without the saving Name of Christ, I utterly refused to commit the cure of my sick soul.",
+   "stance": "Augustine preferred some philosophers' account of nature to the Manichees' but would not trust philosophy without Christ to heal his soul.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book VI, paragraph 148",
+   "quote": "for a basket filled with fruits of the earth, she had learned to bring to the Churches of the martyrs a breast filled with more purified petitions",
+   "stance": "Monica, obeying Ambrose, gives up food offerings at martyrs' shrines, which risked drunkenness and resembled pagan rites, for prayer and alms.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VI, paragraph 150",
+   "quote": "Who hast not limbs some larger, some smaller, but art wholly every where, and no where in space",
+   "stance": "Augustine affirms that God is not bodily or bounded but wholly present everywhere and located nowhere, though man is made in his image.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book VI, paragraph 152",
+   "quote": "The letter killeth, but the Spirit giveth life; whilst he drew aside the mystic veil, laying open spiritually",
+   "stance": "Ambrose teaches that Scripture passages which seem unsound literally must be opened spiritually, which removes Augustine's offence.",
+   "position": "allegory",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VI, paragraph 152",
+   "quote": "For I wished to be as assured of the things I saw not, as I was that seven and three are ten.",
+   "stance": "Augustine says his demand for mathematical certainty about unseen things kept him from the belief that could have cleared his soul's sight.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book VI, paragraph 153",
+   "quote": "considering what innumerable things I believed, which I saw not, nor was present while they were done",
+   "stance": "Augustine concludes that life depends on trusting testimony about history, places and parentage, so believing what is not demonstrated is reasonable.",
+   "position": "probable",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book VI, paragraph 154",
+   "quote": "Since then we were too weak by abstract reasonings to find out truth: and for this very cause needed the authority of Holy Writ",
+   "stance": "Augustine holds that unaided reasoning is too weak to find the truth about God and needs scriptural authority.",
+   "position": "limits",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book VI, paragraph 154",
+   "quote": "stooping to all in the great plainness of its words and lowliness of its style, yet calling forth the intensest application",
+   "stance": "Augustine holds that Scripture's plain style receives everyone while its depths reserve mysteries for serious inquirers.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VI, paragraph 155",
+   "quote": "we yet looked to arrive only at that very joyousness whither that beggar-man had arrived before us",
+   "stance": "Augustine sees that his anxious ambition sought only the temporary joy a drunken beggar already had, neither being true joy.",
+   "position": "elusive",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book VI, paragraph 155",
+   "quote": "I panted after honours, gains, marriage; and thou deridedst me. In these desires I underwent most bitter crosses",
+   "stance": "Augustine holds that God embittered his worldly desires so that he would turn to the only thing that could satisfy him.",
+   "position": "for-god",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book VI, paragraph 156",
+   "quote": "What glory, Lord? That which is not in Thee. For even as his was no true joy, so was that no true glory",
+   "stance": "Augustine judges the glory he sought through lying praise no truer than a drunkard's joy, since true glory is only in God.",
+   "position": "true",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VI, paragraph 158",
+   "quote": "that right-minded youth took as a ground of being offended at himself, and loving me more fervently",
+   "stance": "Alypius is cured of his passion for the Circus by an unintended gibe in a lecture, which God used and a well-disposed student took to heart.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book VI, paragraph 158",
+   "quote": "he shook his mind with a strong self-command; whereupon all the filths of the Circensian pastimes flew off from him",
+   "stance": "Augustine presents Alypius breaking his addiction by strong self-command, while attributing the amendment to God working through an unknowing teacher.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VI, paragraph 158",
+   "quote": "readily beguiled with the surface of what was but a shadowy and counterfeit virtue",
+   "stance": "Augustine judges the Manichees' show of continence a counterfeit virtue that ensnares those not yet able to discern real virtue.",
+   "position": "hypocrisy",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book VI, 159",
+   "quote": "For so soon as he saw that blood, he therewith drunk down savageness; nor turned away, but fixed his eye",
+   "stance": "Augustine narrates that Alypius was seized and transformed by the crowd's bloodlust at the gladiatorial games, a passion entering through curiosity and the senses.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book VI, 159",
+   "quote": "bold rather than resolute, and the weaker, in that it had presumed on itself, which ought to have relied on Thee",
+   "stance": "Augustine holds that Alypius's resolve failed because he trusted his own strength of will instead of relying on God.",
+   "position": "weakness",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book VI, 160",
+   "quote": "that in judging of causes, man was not readily to be condemned by man out of a rash credulity.",
+   "stance": "Augustine reads Alypius's false arrest as God's lesson that a judge must not condemn on hasty appearances.",
+   "position": "practical",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book VI, 162",
+   "quote": "esteeming equity whereby he was hindered more gainful than the power whereby he were allowed.",
+   "stance": "Augustine praises Alypius as an official who resisted bribes, threats and petty privilege, preferring equity to what power would permit him.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VI, 164",
+   "quote": "O you great men, ye Academicians, it is true then, that no certainty can be attained for the ordering of life!",
+   "stance": "Augustine recalls being tempted by Academic skepticism and then urging himself not to despair but to search more diligently.",
+   "position": "skeptic",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book VI, 165",
+   "quote": "Never would such and so great things be by God wrought for us, if with the death of the body the life of the soul came to an end.",
+   "stance": "The wavering Augustine argues that the worldwide authority of the Christian faith is evidence that the soul survives the body's death.",
+   "position": "soul",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VI, 166",
+   "quote": "Loving a happy life, I feared it in its own abode, and sought it, by fleeing from it.",
+   "stance": "Augustine holds that the happy life lies in God, and that he fled it by clinging to sensual and worldly goods.",
+   "position": "beatitude",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book VI, 166",
+   "quote": "I supposed it to be in our own power (though in myself I did not find that power)",
+   "stance": "Augustine holds that continence is not within unaided human power but is given by God to those who ask in faith.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book VI, 167",
+   "quote": "I opposed him with the examples of those who as married men had cherished wisdom, and served God acceptably",
+   "stance": "Alypius argues that marriage would prevent a shared life in pursuit of wisdom, while Augustine, bound by desire, answers that married men have also been wise.",
+   "position": "marriage",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book VI, 168",
+   "quote": "he began also to desire to be married; not as overcome with desire of such pleasure, but out of curiosity.",
+   "stance": "Augustine observes that Alypius caught a desire for marriage from wondering at Augustine's own bondage to it.",
+   "position": "mimetic",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book VI, 168",
+   "quote": "the habit of satisfying an insatiable appetite tormented, while it held me captive",
+   "stance": "Augustine holds that habitual indulgence of appetite enslaves and torments the one who has it.",
+   "position": "deadening",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book VI, 170",
+   "quote": "make one household of all; so that through the truth of our friendship nothing should belong especially to any",
+   "stance": "Augustine and his friends planned a community of goods for a life of leisure, which collapsed on the question of whether wives would allow it.",
+   "position": "common",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book VI, 171",
+   "quote": "so that by the servitude of an enduring custom, the disease of my soul might be kept up",
+   "stance": "Augustine confesses that taking a new mistress showed him a slave to lust, his sin sustained and worsened by custom.",
+   "position": "disorder",
+   "weight": 1,
+   "part": 6,
+   "found": false
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book VI, 172",
+   "quote": "Epicurus had in my mind won the palm, had I not believed that after death there remained a life for the soul",
+   "stance": "Augustine says only belief in judgment after death kept him from Epicurus, and judges perpetual bodily pleasure to be misery because it blinds one to a higher beauty.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book VI, 172",
+   "quote": "And yet these friends I loved for themselves only, and I felt that I was beloved of them again for myself only.",
+   "stance": "Augustine holds that even amid abundant carnal pleasure he could not be happy without friends loved for their own sake.",
+   "position": "friendship",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book VII, 175-176",
+   "quote": "whatsoever I conceived, deprived of this space, seemed to me nothing, yea altogether nothing",
+   "stance": "Augustine recounts the error of being unable to conceive any substance, even God, except as extended in space, which wrongly made larger things hold more of God.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book VII, 176",
+   "quote": "this same notion of the mind, whereby I formed those very images, was not of this sort",
+   "stance": "Augustine argues that the mind's power to form spatial images is not itself spatial, though he did not then see it.",
+   "position": "separable",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VII, 177",
+   "quote": "should they affirm Thee, whatsoever Thou art, that is, Thy Substance whereby Thou art, to be incorruptible, then were all these sayings false",
+   "stance": "Nebridius's dilemma, which Augustine endorses, refutes the Manichees: an incorruptible God could not be harmed and so had no reason to fight a realm of darkness.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book VII, 179",
+   "quote": "when then I did will or nill any thing, I was most sure that no other than myself did will and nill",
+   "stance": "Augustine finds in his certainty of having a will that the cause of his sin lies in himself, while what befalls him against his will is punishment.",
+   "position": "free",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Book VII, 179",
+   "quote": "whence, again, came in him that evil will whereby he became a devil, seeing the whole nature of angels was made",
+   "stance": "Augustine asks how an angel created wholly good could by perverse will become the devil, showing that blaming the devil does not explain evil's origin.",
+   "position": "fallen",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VII, 180",
+   "quote": "never soul was, nor shall be, able to conceive any thing which may be better than Thou",
+   "stance": "Augustine argues that God, than whom nothing better can be conceived, must be incorruptible, and that his will and power are identical with himself.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book VII, 181",
+   "quote": "Where is evil then, and whence, and how crept it in hither? What is its root, and what its seed?",
+   "stance": "Augustine poses the problem of how evil can exist, in matter, fear or otherwise, if an almighty and good God made all things good.",
+   "position": "problem",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VII, 181",
+   "quote": "one only boundless sea, and it contained within it some sponge, huge, but bounded",
+   "stance": "Augustine recalls imagining the infinite God as a boundless sea permeating a finite creation like a sponge.",
+   "position": "divine",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Book VII, 182",
+   "quote": "there was no such art whereby to foresee things to come, but that men's conjectures were a sort of lottery",
+   "stance": "Nebridius holds, and Augustine comes to agree, that astrologers' true predictions are lucky hits among many guesses.",
+   "position": "natural",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Book VII, 182",
+   "quote": "Firminus, born in a high estate in his parents' house, ran his course through the gilded paths of life",
+   "stance": "Firminus's account of a master's son and a slave born at the same instant with unlike lives counts against the stars determining destiny.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book VII, 183",
+   "quote": "whatever, upon consideration of the constellations, was spoken truly, was spoken not out of art, but chance",
+   "stance": "Augustine concludes that astrologers' true predictions come by chance, not by any art of reading the stars.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Book VII, 184",
+   "quote": "dost by Thy hidden inspiration effect that the consulter should hear what, according to the hidden deservings of souls, he ought to hear",
+   "stance": "Augustine holds that the twins case refutes astrology and that what a consulter hears is governed by God's hidden and just judgment.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book VII, 191",
+   "quote": "So long therefore as they are, they are good: therefore whatsoever is, is good. That evil then which I sought",
+   "stance": "Augustine argues that corruption is loss of good, so whatever exists is good and evil is not a substance.",
+   "position": "privation",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book VII, 192",
+   "quote": "there is nothing without, which may break in, and corrupt that order which Thou hast appointed it",
+   "stance": "Augustine holds that creation as a whole is a good order, where things seeming evil in isolation harmonise with others and the whole is better than the higher parts alone.",
+   "position": "ordered",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book VII, 195",
+   "quote": "found it to be no substance, but the perversion of the will, turned aside from Thee, O God",
+   "stance": "Augustine defines iniquity as no substance but the will's turning from God toward lower things.",
+   "position": "disorder",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book VII, 190",
+   "quote": "they are, since they are from Thee, but are not, because they are not what Thou art.",
+   "stance": "Augustine holds that only what remains unchangeably truly is, while creatures both are and are not.",
+   "position": "permanence",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book VII, 190",
+   "quote": "O Truth Who art Eternity! and Love Who art Truth! and Eternity Who art Love!",
+   "stance": "Augustine identifies the unchangeable light he sees within with God, who is Truth, Eternity and Love.",
+   "position": "divine",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book VII, 190",
+   "quote": "being thence admonished to return to myself, I entered even into my inward self, Thou being my Guide",
+   "stance": "Augustine finds God by turning inward and then looking above his own mind.",
+   "position": "inward",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VII, 196",
+   "quote": "by degrees I passed from bodies to the soul, which through the bodily senses perceives; and thence to its inward faculty",
+   "stance": "Augustine ascends from bodies through sense and reason to an unchangeable light that grounds all judgment of changeable things, glimpsed only briefly.",
+   "position": "revelation",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book VII, 196",
+   "quote": "soon borne down from Thee by mine own weight, sinking with sorrow into these inferior things. This weight was carnal custom.",
+   "stance": "Augustine reports that carnal habit dragged him back down from the vision of God.",
+   "position": "deadening",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VII, 193",
+   "quote": "I awoke in Thee, and saw Thee infinite, but in another way, and this sight was not derived from the flesh.",
+   "stance": "Augustine gives up picturing God as spread through infinite space and grasps a non-spatial infinity.",
+   "position": "divine",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book VII, 185",
+   "quote": "this was the true temperament, and middle region of my safety, to remain in Thy Image, and by serving Thee, rule the body",
+   "stance": "Augustine places man between God and lower things, ruling the body while he serves God and oppressed by lower things when proud.",
+   "position": "microcosm",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book VII, 186",
+   "quote": "by the smarting anointings of healthful sorrows, was from day to day healed",
+   "stance": "Augustine holds that God used inward pain as medicine to reduce his pride and heal his mind's sight.",
+   "position": "redemptive",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book VII, 188",
+   "quote": "Thou hiddest these things from the wise, and revealedst them to babes",
+   "stance": "Augustine finds that the Platonists teach the eternal Word but not the humble incarnate and crucified Christ, and that their pride hides this from them.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book VII, 189",
+   "quote": "I set my mind upon the gold which Thou willedst Thy people to take from Egypt, seeing Thine it was, wheresoever it were.",
+   "stance": "Augustine holds that truth in pagan books belongs to God and may be taken, while their idolatry is left behind.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VII, 197",
+   "quote": "the Word was made flesh, that Thy wisdom, whereby Thou createdst all things, might provide milk for our infant state.",
+   "stance": "Augustine holds that God became humbly incarnate as mediator so that weak and proud humans might be raised to Him.",
+   "position": "love",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "Book VII, 199",
+   "quote": "between those who saw whither they were to go, yet saw not the way",
+   "stance": "Augustine contrasts the Platonists' distant sight of the goal with Christ, the way that leads one to dwell there.",
+   "position": "christ",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Book VII, 200",
+   "quote": "who shall deliver him from the body of his death, but only Thy Grace, through Jesus Christ our Lord",
+   "stance": "Augustine, reading Paul, holds that only grace can free humans from the law of sin in their members.",
+   "position": "grace",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book VIII, 203",
+   "quote": "because in other matters I was constrained against my will to conform myself to a married life",
+   "stance": "Augustine reports that though certain of God he remained bound by sexual love and hesitated to choose the better course.",
+   "position": "weakness",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book VIII, 207",
+   "quote": "I will not believe it, nor will I rank you among Christians, unless I see you in the Church of Christ.",
+   "stance": "Simplicianus insists, against Victorinus's private belief, that being a Christian requires open membership and sacraments in the Church.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book VII, 198",
+   "quote": "I acknowledged a perfect man to be in Christ; not the body of a man only, nor, with the body, a sensitive soul without a rational",
+   "stance": "Augustine holds that Christ had a human body and rational soul, since changing acts such as willing and speaking belong to a mutable mind.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Book VII, 184",
+   "quote": "he must have predicted the same of Esau and Jacob, whereas the same happened not to them.",
+   "stance": "Augustine uses the differing lives of twins to deny that the stars at birth determine what happens to a person.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book VIII, par. 208",
+   "quote": "but he chose rather to profess his salvation in the presence of the holy multitude.",
+   "stance": "Augustine reports Simplicianus's account that Victorinus made his profession of faith publicly before the congregation, not privately, as an act of bold witness.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book VIII, par. 210",
+   "quote": "Eating and drinking have no pleasure, unless there precede the pinching of hunger and thirst.",
+   "stance": "Augustine observes that joy and pleasure are heightened, and even procured, by preceding pain, danger or want.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book VIII, par. 211",
+   "quote": "Every where the greater joy is ushered in by the greater pain.",
+   "stance": "Augustine finds a general law that in this part of creation joy and pain alternate, the greater joy following the greater pain, and asks God why.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book VIII, par. 212",
+   "quote": "that in Thy tabernacle the persons of the rich should be accepted before the poor, or the noble before the ignoble",
+   "stance": "Augustine denies that God prefers the rich or noble, although converting the eminent brings wider joy because their influence leads many.",
+   "position": "before-god",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book VIII, par. 213",
+   "quote": "For of a forward will, was a lust made; and a lust served, became custom; and custom not resisted, became necessity.",
+   "stance": "Augustine holds that habit forged from his own perverse will became a chain of necessity that enslaved him.",
+   "position": "second-nature",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book VIII, par. 213",
+   "quote": "Thus did my two wills, one new, and the other old, one carnal, the other spiritual, struggle within me",
+   "stance": "Augustine describes his will as divided and held in bondage, the new will to serve God unable yet to overcome the old.",
+   "position": "bound",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book VIII, par. 214",
+   "quote": "For the law of sin is the violence of custom, whereby the mind is drawn and holden, even against its will",
+   "stance": "Augustine identifies the law of sin with compulsive custom, justly suffered because willingly entered, from which only grace through Christ can deliver.",
+   "position": "grace",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book VIII, par. 213",
+   "quote": "bound as I was, not with another's irons, but by my own iron will.",
+   "stance": "Augustine holds that his bondage was self-imposed, a servitude of his own will rather than any external constraint.",
+   "position": "from-sin",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book VIII, par. 219",
+   "quote": "whereof not the finding only, but the very search, was to be preferred to the treasures and kingdoms of the world",
+   "stance": "Augustine recalls that since reading the Hortensius he knew the very search for wisdom outranked all earthly goods, yet deferred it.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book VIII, par. 219",
+   "quote": "\"Give me chastity and continency, only not yet.\"",
+   "stance": "Augustine confesses that in youth he prayed for chastity while wishing his concupiscence satisfied before it was cured.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book VIII, par. 218",
+   "quote": "setting me before my face, that I might see how foul I was, how crooked and defiled",
+   "stance": "Augustine says that God, through Pontitianus's story, forced him to face a self he had deliberately kept out of sight.",
+   "position": "know",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book VIII, par. 217",
+   "quote": "Can our hopes in court rise higher than to be the Emperor's favourites? and in this, what is there not brittle",
+   "stance": "An imperial agent in Pontitianus's tale rejects court advancement as fragile and perilous compared with friendship with God, which can be had at once.",
+   "position": "vanity",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book VIII, par. 223",
+   "quote": "The mind commands the body, and it obeys instantly; the mind commands itself, and is resisted.",
+   "stance": "Augustine finds that the mind moves the body more easily than itself, because it commands itself only with a partial will, a disease of the mind.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book VIII, par. 223",
+   "quote": "It is therefore no monstrousness partly to will, partly to nill, but a disease of the mind",
+   "stance": "Augustine explains failure to do what one wills as an incomplete will, truth lifting it while custom weighs it down.",
+   "position": "weakness",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book VIII, par. 224-226",
+   "quote": "affirm that there are two minds in us of two kinds, one good, the other evil.",
+   "stance": "Augustine rejects the Manichean doctrine of two contrary natures, arguing that one soul wavers among many wills, which may all be bad or all good.",
+   "position": "will",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book VIII, par. 224",
+   "quote": "it was I who willed, I who nilled, I, I myself. I neither willed entirely, nor nilled entirely.",
+   "stance": "Augustine insists that inner conflict belongs to a single soul, not two, and is the punishment of its own inherited sin.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book VIII, par. 224",
+   "quote": "the punishment of a sin more freely committed, in that I was a son of Adam.",
+   "stance": "Augustine holds that the divided will is a penalty inherited from Adam's freer sin.",
+   "position": "original",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book VIII, par. 229",
+   "quote": "there appeared unto me the chaste dignity of Continency, serene, yet not relaxedly, gay, honestly alluring me",
+   "stance": "Augustine personifies Continence as a joyful, fruitful mother who urges him to rely on God rather than himself to attain her.",
+   "position": "ascetic",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Book VIII, par. 231",
+   "quote": "interpreting it to be no other than a command from God to open the book",
+   "stance": "Augustine takes a child's chant of 'Take up and read' as a divine command, following Antony's example of receiving scripture as an oracle.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Book VIII, par. 231",
+   "quote": "by a light as it were of serenity infused into my heart, all the darkness of doubt vanished away.",
+   "stance": "Augustine's long struggle is resolved not by his own effort but by light infused as he reads Paul's command to put on Christ.",
+   "position": "grace",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book IX, [234]",
+   "quote": "And this Thy whole gift was, to nill what I willed, and to will what Thou willedst.",
+   "stance": "Augustine holds that his conversion was God's gift, replacing his own willing with willing what God wills and calling forth his free will.",
+   "position": "surrender",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book IX, [234]",
+   "quote": "Thou castest them forth, and for them enteredst in Thyself, sweeter than all pleasure, though not to flesh and blood",
+   "stance": "Augustine says God displaces former pleasures with a higher sweetness, so that losing what he feared to lose became joy.",
+   "position": "ranked",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book IX, [235]",
+   "quote": "should no longer buy at my mouth arms for their madness.",
+   "stance": "Augustine judges his teaching of rhetoric a sale of weapons for vain lawsuits and resolves to withdraw from it.",
+   "position": "sophistry",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book IX, [239]",
+   "quote": "Now lays he not his ear to my mouth, but his spiritual mouth unto Thy fountain, and drinketh as much as he can receive",
+   "stance": "Augustine affirms that his dead friend Nebridius lives on, endlessly happy, drinking wisdom from God and still mindful of his friends.",
+   "position": "soul",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book IX, [241]",
+   "quote": "how was I by them kindled towards Thee, and on fire to rehearse them, if possible, through the whole world",
+   "stance": "Augustine presents the Psalms as songs of devotion that kindle love of God and work against human pride.",
+   "position": "prophetic",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book IX, [243]",
+   "quote": "who had now learned to be angry at myself for things past, that I might not sin in time to come!",
+   "stance": "Augustine holds that anger can be just when turned on one's own past sins, which were his own and not those of a Manichaean alien nature.",
+   "position": "trained",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book IX, [243]",
+   "quote": "For we are not that light which enlighteneth every man, but we are enlightened by Thee",
+   "stance": "Augustine holds that the mind is not its own light but sees only as God enlightens it.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book IX, [244]",
+   "quote": "And Thou surpassingly art the Self-same, Who art not changed; and in Thee is rest which forgetteth all toil",
+   "stance": "Augustine affirms God as the supremely unchanging Self-same, in whom alone the soul finds rest.",
+   "position": "permanence",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book IX, [247]",
+   "quote": "Him we joined with us, our contemporary in grace, to be brought up in Thy discipline: and we were baptised, and anxiety for our past life vanished",
+   "stance": "Augustine reports that baptism removed anxiety for past sins and made father and son alike in grace.",
+   "position": "sacrament",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book IX, [247]",
+   "quote": "The voices flowed into mine ears, and the Truth distilled into my heart, whence the affections of my devotion overflowed",
+   "stance": "Augustine holds that sung hymns carry truth into the heart and stir devotion.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book IX, [250]",
+   "quote": "you will scorn water, but the custom of drinking will abide.",
+   "stance": "The old maidservant teaches that a habit formed in childhood persists and passes to worse objects, so appetite must be restrained early.",
+   "position": "second-nature",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book IX, [250]",
+   "quote": "moulded their very thirst to such an excellent moderation that what they should not, that they would not.",
+   "stance": "Augustine praises a discipline that trains children's appetite until they no longer want what they should not have.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book IX, [251]",
+   "quote": "by adding to that little, daily littles (for whoso despiseth little things shall fall by little and little), she had fallen into such a habit",
+   "stance": "Augustine shows through Monica's girlhood that small daily indulgences grow into a vicious habit, a secret disease only God can heal.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book IX, [251]",
+   "quote": "didst by the very unhealthiness of one soul heal another; lest any, when he observes this, should ascribe it to his own power",
+   "stance": "Augustine holds that God turns even a spiteful intention to healing, so the good effect belongs to God and not to the human agent.",
+   "position": "first-cause",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book IX, [252]",
+   "quote": "account them as indentures, whereby they were made servants; and so, remembering their condition, ought not to set themselves up against their lords.",
+   "stance": "Monica advises wives that the marriage contract makes them servants who should not oppose their husbands, and Augustine commends her practice.",
+   "position": "patriarchy",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book IX, [252]",
+   "quote": "she had learnt not to resist an angry husband, not in deed only, but not even in word.",
+   "stance": "Augustine praises his mother's submission to an unfaithful and choleric husband as virtuous and prudent, which spared her beatings.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IX, [254]",
+   "quote": "she never would disclose aught of the one unto the other, but what might tend to their reconcilement.",
+   "stance": "Augustine holds up Monica's peacemaking, taught inwardly by God, as a great gift where many inflame quarrels by repeating words.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book IX, [257]",
+   "quote": "to \"have been,\" and \"hereafter to be,\" are not in her, but only \"to be,\" seeing she is eternal.",
+   "stance": "Augustine says the divine Wisdom he and Monica touched has no past or future but only present being.",
+   "position": "timeless",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book IX, [257]",
+   "quote": "and we came to our own minds, and went beyond them, that we might arrive at that region of never-failing plenty",
+   "stance": "Augustine narrates an ascent with Monica through bodily things to their own minds and then beyond mind to eternal Wisdom.",
+   "position": "intellect",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book IX, [257]",
+   "quote": "returned to vocal expressions of our mouth, where the word spoken has beginning and end. And what is like unto Thy Word",
+   "stance": "Augustine contrasts passing human speech with God's Word, which abides in itself and renews all things.",
+   "position": "limits",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book IX, [258]",
+   "quote": "We made not ourselves, but He made us that abideth for ever",
+   "stance": "Augustine says all passing things testify to an eternal maker, who might be heard directly if creatures and the soul fell silent.",
+   "position": "creator",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book IX, [258]",
+   "quote": "so that life might be for ever like that one moment of understanding which now we sighed after",
+   "stance": "Augustine, speaking with Monica, proposes that eternal blessedness would be the unending prolongation of a momentary vision of God.",
+   "position": "beatitude",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book IX, [260]",
+   "quote": "this body any where; let not the care for that any way disquiet you: this only I request",
+   "stance": "The dying Monica holds that the place of burial does not matter, only remembrance at the Lord's altar.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book IX, ¶261",
+   "quote": "Nothing is far to God; nor was it to be feared lest at the end of the world, He should not recognise",
+   "stance": "Monnica holds that burial far from home is no danger, since God will know where to raise her from at the world's end.",
+   "position": "resurrection",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book IX, ¶264",
+   "quote": "with a new grief I grieved for my grief, and was thus worn by a double sorrow.",
+   "stance": "Augustine blames as weakness the power grief has over him, though death belongs to the natural order, and finds that resisting it doubles his sorrow.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book IX, ¶265",
+   "quote": "how strong is the bond of all habit, even upon a soul, which now feeds upon no deceiving Word.",
+   "stance": "Augustine judges that God left his grief unhealed to show how strongly habit binds even a converted soul.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book IX, ¶267",
+   "quote": "I gave way to the tears which I before restrained, to overflow as much as they desired; reposing my heart upon them",
+   "stance": "Augustine holds that weeping for his mother before God brought rest, and that a charitable reader should not count it a sin.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IX, ¶268",
+   "quote": "But whosoever reckons up his real merits to Thee, what reckons he up to Thee but Thine own gifts?",
+   "stance": "Augustine holds that human merit is God's gift, so even a commendable life must rely on mercy and not on its own goodness.",
+   "position": "theological",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book IX, ¶269",
+   "quote": "Let Thy mercy be exalted above Thy justice, since Thy words are true, and Thou hast promised mercy unto the merciful",
+   "stance": "Augustine prays that God's mercy to his mother, who forgave her debtors, will prevail over strict justice.",
+   "position": "mercy",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book IX, ¶270",
+   "quote": "desired only to have her name commemorated at Thy Altar, which she had served without intermission of one day",
+   "stance": "Monnica sets aside costly burial rites and asks only for remembrance at the altar, where the sacrifice that cancels sin is dispensed.",
+   "position": "sacrament",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Book IX, ¶270",
+   "quote": "her sins are forgiven her by Him, to Whom none can repay that price which He, Who owed nothing, paid for us.",
+   "stance": "Augustine holds that the soul escapes the accuser only through Christ's ransom, not by claiming that it owes nothing.",
+   "position": "grace",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book X, ¶275",
+   "quote": "For what is it to hear from Thee of themselves, but to know themselves?",
+   "stance": "Augustine holds that true self-knowledge is hearing from God about oneself, while others can accept a confession only through charity.",
+   "position": "know",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book X, ¶277",
+   "quote": "because whether it approveth or disapproveth, it loveth me. To such will I discover myself",
+   "stance": "Augustine holds that brotherly charity rejoices at another's good and grieves at his ill, and so is the fit audience for confession.",
+   "position": "charity",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book X, ¶279",
+   "quote": "yet is there something of man, which neither the spirit of man that is in him, itself knoweth.",
+   "stance": "Augustine holds that a man is not wholly transparent to himself and knows his own powers only as God sheds light on them.",
+   "position": "divided",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book X, ¶280",
+   "quote": "yet I love a kind of light, and melody, and fragrance, and meat, and embracement when I love my God",
+   "stance": "Augustine holds that love of God is not love of bodily beauty but of what the inner man perceives beyond space, time and satiety.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book X, ¶281",
+   "quote": "I asked the whole frame of the world about my God; and it answered me, \"I am not He, but He made me.\"",
+   "stance": "Augustine holds that God is no part of the world, whose beauty testifies to him as its maker.",
+   "position": "creator",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book X, ¶282",
+   "quote": "Animals small and great see it, but they cannot ask it: because no reason is set over their senses",
+   "stance": "Augustine holds that animals perceive the world, but only humans, with reason judging the senses, can question it and understand its testimony to God.",
+   "position": "difference",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book X, ¶282",
+   "quote": "thou art my better part: for thou quickenest the mass of my body, giving it life",
+   "stance": "Augustine holds that the soul is the better part that gives the body life, as God is the life of the soul.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Book X, ¶283-284",
+   "quote": "By my very soul will I ascend to Him. I will pass beyond that power whereby I am united to my body",
+   "stance": "Augustine seeks God by rising inwardly through the soul's powers, beyond life and sense, which beasts share, into memory.",
+   "position": "ascent",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book X, ¶284-286",
+   "quote": "I come to the fields and spacious palaces of my memory, where are the treasures of innumerable images",
+   "stance": "Augustine describes memory as a vast storehouse of sense images that the will can summon, recombine and use to imagine the future, and where he meets himself.",
+   "position": "storehouse",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book X, ¶287",
+   "quote": "Therefore is the mind too strait to contain itself.",
+   "stance": "Augustine marvels that the mind's memory is boundless and exceeds its own comprehension, a wonder men overlook while admiring mountains and stars.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book X, ¶289",
+   "quote": "In my heart then they were, even before I learned them, but in my memory they were not.",
+   "stance": "Augustine argues that intelligible truths do not come through the senses or on another's authority but are recognised within when a prompt draws them out.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book X, ¶290",
+   "quote": "is nothing else, but by conception, to receive, and by marking to take heed that those things which the memory did before contain",
+   "stance": "Augustine holds that learning intelligible things is gathering and ordering what already lay scattered in memory, which is the root meaning of thinking.",
+   "position": "recollection",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book X, ¶291",
+   "quote": "the things are neither Greek, nor Latin, nor any other language.",
+   "stance": "Augustine holds that numbers and dimensions are real objects known within, distinct from words, drawn lines and counted bodies.",
+   "position": "forms",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book X, ¶293",
+   "quote": "The memory then is, as it were, the belly of the mind, and joy and sadness, like sweet and bitter food",
+   "stance": "Augustine puzzles that memory, which is mind itself, holds past passions without feeling them as they were first felt.",
+   "position": "storehouse",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book X, [294]",
+   "quote": "notions of the very things themselves which we never received by any avenue of the body",
+   "stance": "Augustine holds that memory keeps not only sense images but notions of the passions, drawn from the mind's own experience and recalled without reliving them.",
+   "position": "storehouse",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book X, [297]",
+   "quote": "yet certain am I that I remember forgetfulness itself also, whereby what we remember is effaced.",
+   "stance": "Augustine finds it certain yet inexplicable that memory holds forgetfulness, which is the very privation of memory.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book X, [297]",
+   "quote": "It is I myself who remember, I the mind.",
+   "stance": "Augustine identifies himself with his mind and finds that what is nearest to him, his own memory, he cannot understand.",
+   "position": "inward",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book X, [298]",
+   "quote": "a deep and boundless manifoldness; and this thing is the mind, and this am I myself.",
+   "stance": "Augustine holds that the mind is the immense, manifold life of memory, and that he must pass even beyond it to reach God above.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book X, [298]",
+   "quote": "even beasts and birds have memory; else could they not return to their dens and nests",
+   "stance": "Augustine holds that beasts share memory with humans, so what sets him above them and leads to God lies beyond memory.",
+   "position": "difference",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book X, [300]",
+   "quote": "What then we have utterly forgotten, though lost, we cannot even seek after.",
+   "stance": "Augustine argues that seeking and recognising a lost thing requires that some part of it still be retained in memory.",
+   "position": "recollection",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book X, [301]",
+   "quote": "is not a happy life what all will, and no one altogether wills it not?",
+   "stance": "Augustine holds that all desire happiness and so must somehow know it already, perhaps by memory of a state lost in the first man.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book X, [304]",
+   "quote": "And this is the happy life, to rejoice to Thee, of Thee, for Thee; this is it, and there is no other.",
+   "stance": "Augustine declares that the only true happiness is joy in God himself, and other joys are only its semblance.",
+   "position": "beatitude",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book X, [306]",
+   "quote": "They love truth when she enlightens, they hate her when she reproves.",
+   "stance": "Augustine argues that people hate truth when it exposes them, because they want whatever they love instead to be the truth.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book X, [308]",
+   "quote": "all these are changed, but Thou remainest unchangeable over all, and yet hast vouchsafed to dwell in my memory",
+   "stance": "Augustine holds that God is neither bodily image, affection nor mind, but the unchangeable Lord above the mind who yet dwells in memory.",
+   "position": "within",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book X, [310]",
+   "quote": "And behold, Thou wert within, and I abroad, and there I searched for Thee",
+   "stance": "Augustine confesses that he sought God outwardly among created beauties while God was within him all along.",
+   "position": "within",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book X, [311]",
+   "quote": "Is not the life of man upon earth all trial: without any interval?",
+   "stance": "Augustine holds that earthly life is unbroken trial, with prosperity and adversity each bringing its own fear and longing.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book X, [312]",
+   "quote": "By continency verily are we bound up and brought back into One, whence we were dissipated into many.",
+   "stance": "Augustine holds that continence gathers the scattered soul back into unity and is possible only as God's gift.",
+   "position": "ascetic",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book X, [313]",
+   "quote": "Am I not then myself, O Lord my God? And yet there is so much difference betwixt myself and myself",
+   "stance": "Augustine is troubled that in sleep he consents to what waking reason refuses, so that the self seems divided from itself.",
+   "position": "divided",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book X, [316]",
+   "quote": "health being the cause of eating and drinking, there joineth itself as an attendant a dangerous pleasure",
+   "stance": "Augustine holds that food should be taken as medicine, since pleasure attaches to necessity and tries to lead it under the pretext of health.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book X, [317]",
+   "quote": "Give what Thou enjoinest, and enjoin what Thou wilt.",
+   "stance": "Augustine holds that the will cannot be continent by its own power and depends on God to give what he commands.",
+   "position": "surrender",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book X, [318]",
+   "quote": "I fear not uncleanness of meat, but the uncleanness of lusting.",
+   "stance": "Augustine holds that every food is good and that the fault lies in the craving, not in the thing eaten.",
+   "position": "disorder",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book X, [320]",
+   "quote": "even what is in it is mostly hidden, unless experience reveal it.",
+   "stance": "Augustine holds that the mind cannot reliably know its own powers, which remain largely hidden until trial reveals them.",
+   "position": "limits",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book X, [322]",
+   "quote": "that so by the delight of the ears the weaker minds may rise to the feeling of devotion.",
+   "stance": "Augustine tentatively approves church singing for stirring devotion, but counts it sin when the melody moves him more than the words.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book X, [321]",
+   "quote": "the sense not so waiting upon reason as patiently to follow her",
+   "stance": "Augustine warns that the pleasure of hearing, admitted only to serve reason, strives to run ahead and lead it.",
+   "position": "suspect",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book X, 323",
+   "quote": "Let not these occupy my soul; let God rather occupy it, who made these things, very good indeed",
+   "stance": "Augustine grants that light, colour and form are good but resists letting their delight take the place of God, who is his true good.",
+   "position": "dangerous",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book X, 325",
+   "quote": "in pictures also and divers images, and these far exceeding all necessary and moderate use and all pious meaning",
+   "stance": "Augustine holds that crafted adornments and images beyond moderate and pious use tempt the eyes and draw their makers away from their own Maker.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book X, 325",
+   "quote": "those beautiful patterns which through men's souls are conveyed into their cunning hands, come from that Beauty, which is above our souls",
+   "stance": "Augustine says artists draw outward beauty and the standard for judging it from a higher divine Beauty, but not the rule for using it.",
+   "position": "good",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book X, 326",
+   "quote": "the soul hath, through the same senses of the body, a certain vain and curious desire, veiled under the title of knowledge and learning",
+   "stance": "Augustine identifies curiosity, the lust of the eyes, as a disordered appetite for experience distinct from the craving for bodily pleasure.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book X, 327",
+   "quote": "men go on to search out the hidden powers of nature (which is besides our end), which to know profits not",
+   "stance": "Augustine condemns inquiry pursued merely for the sake of knowing, including probing nature, magic and demanding signs, as a disease of curiosity.",
+   "position": "forbidden",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book X, 329",
+   "quote": "when sitting at home, a lizard catching flies, or a spider entangling them rushing into her nets, oft-times takes my attention?",
+   "stance": "Augustine confesses that trivial sights capture his attention and scatter his prayer before he can turn them to praise of the Creator.",
+   "position": "attention",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book X, 331",
+   "quote": "To wish, namely, to be feared and loved of men, for no other end, but that we may have a joy therein",
+   "stance": "Augustine holds that wanting to be loved and feared in God's place is a proud imitation of God that hands the soul to the devil.",
+   "position": "pride",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book X, 332",
+   "quote": "in this way also Thou commandest us continence. Give what Thou enjoinest, and enjoin what Thou wilt.",
+   "stance": "Augustine holds that continence, even toward human praise, is commanded by God and can be achieved only by his gift.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book X, 333",
+   "quote": "I am delighted with praise, but with truth itself, more than with praise",
+   "stance": "Augustine admits that praise increases his joy and blame lessens it, and doubts whether his pleasure in praise is for his neighbour's good or for himself.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book X, 334",
+   "quote": "herein I know less of myself than of Thee. I beseech now, O my God, discover to me myself also",
+   "stance": "Augustine finds his own motives so opaque that he knows God better than himself and needs God to reveal him to himself.",
+   "position": "know",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book X, 337",
+   "quote": "Thence entered I the recesses of my memory, those manifold and spacious chambers, wonderfully furnished with innumerable stores",
+   "stance": "Augustine recalls searching the world, the senses and memory, finding that none of these, nor his own power of searching, is God, whose light judges them all.",
+   "position": "storehouse",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book X, 337",
+   "quote": "am swept back by former custom, and am held, and greatly weep, but am greatly held. So much doth the burden",
+   "stance": "Augustine testifies that bad habit drags the soul down from mystical sweetness, so that he cannot remain where he wishes to be.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Book X, 339",
+   "quote": "drew unto themselves the princes of the air, the fellow-conspirators of their pride, by whom, through magical influences, they were deceived",
+   "stance": "Augustine holds that those who seek God through visions and theurgic rites are deceived by demons posing as angelic mediators.",
+   "position": "fallen",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Book X, 340",
+   "quote": "that Mediator between God and man, the Man Christ Jesus, appeared betwixt mortal sinners and the immortal just One",
+   "stance": "Augustine holds that only Christ, mortal with men and just with God, can reconcile sinners, saving both ancients and moderns through faith in his Passion.",
+   "position": "grace",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book XI, 344",
+   "quote": "Why then do I lay in order before Thee so many relations? Not, of a truth, that Thou mightest learn them",
+   "stance": "Augustine says confession and prayer do not inform an all-knowing God but stir the devotion of speaker and readers.",
+   "position": "inner",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book XI, 348",
+   "quote": "within, in the chamber of my thoughts, Truth, neither Hebrew, nor Greek, nor Latin, nor barbarian",
+   "stance": "Augustine holds that even Moses in person could not certify his words, since only Truth speaking wordlessly within can show they are true.",
+   "position": "divine",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book XI, 349",
+   "quote": "the heavens and the earth are; they proclaim that they were created; for they change and vary",
+   "stance": "Augustine argues that the changeableness of heaven and earth shows they did not make themselves but were created by God.",
+   "position": "created",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book XI, 350",
+   "quote": "it was not as a human artificer, forming one body from another, according to the discretion of his mind",
+   "stance": "Augustine holds that God, unlike a craftsman working on given material, made everything, matter and artificer included, by his Word alone.",
+   "position": "creator",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book XI, 352",
+   "quote": "what was spoken was not spoken successively, one thing concluded that the next might be spoken, but all things together and eternally",
+   "stance": "Augustine holds that God's Word is uttered all at once without succession, since any succession would mean time and change rather than true eternity.",
+   "position": "timeless",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book XI, 353",
+   "quote": "even when we are admonished through a changeable creature; we are but led to the unchangeable Truth; where we learn truly",
+   "stance": "Augustine holds that outward words only prompt us, while real learning comes from the inner teacher, the unchanging Truth who is the Word.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book XI, par. 354",
+   "quote": "It is Wisdom, Wisdom's self which gleameth through me; severing my cloudiness which yet again mantles over me",
+   "stance": "Augustine holds that divine Wisdom, the Beginning in which God made all things, inwardly illumines the soul, which both shudders at and kindles to it.",
+   "position": "gift",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book XI, par. 357",
+   "quote": "I boldly say, \"that before God made heaven and earth, He did not make any thing.\"",
+   "stance": "Augustine answers that God is the creator of every creature, so no creature existed before the making of heaven and earth.",
+   "position": "created",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book XI, par. 358",
+   "quote": "But if before heaven and earth there was no time, why is it demanded, what Thou then didst?",
+   "stance": "Augustine argues that time was itself created, so the question of what God did before creation has no meaning.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book XI, par. 359",
+   "quote": "But Thou precedest all things past, by the sublimity of an ever-present eternity",
+   "stance": "Augustine holds that God precedes times not in time but by an eternity that is an unchanging today, where nothing comes or goes.",
+   "position": "timeless",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book XI, par. 360",
+   "quote": "What then is time? If no one asks me, I know: if I wish to explain it",
+   "stance": "Augustine confesses that time is familiar in speech yet resists explanation, and that it seems to be only by tending not to be.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book XI, par. 360",
+   "quote": "we cannot truly say that time is, but because it is tending not to be?",
+   "stance": "Augustine sets the passing present, whose being consists in ceasing to be, against eternity, which never passes.",
+   "position": "permanence",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book XI, par. 363",
+   "quote": "If an instant of time be conceived, which cannot be divided into the smallest particles of moments, that alone",
+   "stance": "Augustine concludes that only an indivisible instant can be called present, so the present has no extension and cannot be long.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book XI, par. 366",
+   "quote": "words which, conceived by the images of the things, they, in passing, have through the senses left as traces",
+   "stance": "Augustine holds that the past is not itself recalled; present images left in memory through the senses are what we behold and tell.",
+   "position": "storehouse",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book XI, par. 367",
+   "quote": "it is not themselves which as yet are not (that is, which are to be), but their causes perchance or signs are seen",
+   "stance": "Augustine holds that the future is foretold not by being seen but from present causes or signs, as sunrise from daybreak.",
+   "position": "natural-conventional",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Book XI, par. 368",
+   "quote": "by what way dost Thou teach souls things to come? For Thou didst teach Thy Prophets.",
+   "stance": "Augustine affirms that God taught the prophets things to come but confesses that how God does so is beyond his reach.",
+   "position": "prophet",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book XI, par. 369",
+   "quote": "there be three times; a present of things past, a present of things present, and a present of things future",
+   "stance": "Augustine proposes that past, present and future exist only in the soul as memory, sight and expectation.",
+   "position": "mind",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book XI, par. 369",
+   "quote": "few things are there, which we speak properly, most things improperly; still the things intended are understood.",
+   "stance": "Augustine allows ordinary inexact speech about three times so long as what is meant is rightly understood.",
+   "position": "use",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book XI, par. 373",
+   "quote": "when at the prayer of one, the sun had stood still, till he could achieve his victorious battle",
+   "stance": "Augustine denies that the motions of the heavenly bodies constitute time, since time went on when the sun stood still.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book XI, par. 374",
+   "quote": "Seeing therefore the motion of a body is one thing, that by which we measure how long it is, another",
+   "stance": "Augustine rejects the definition of time as bodily motion, since time measures both motion and rest.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book XI, par. 375",
+   "quote": "Woe is me, that do not even know, what I know not.",
+   "stance": "Augustine confesses he does not know what time is, nor even the bounds of his ignorance, and looks to God to enlighten him.",
+   "position": "revelation",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book XI, par. 379",
+   "quote": "It is in thee, my mind, that I measure times.",
+   "stance": "Augustine concludes that what we measure as time is the impression passing things leave in the mind, which remains present.",
+   "position": "mind",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book XI, par. 380",
+   "quote": "in the mind which enacteth this, there be three things done? For it expects, it considers, it remembers",
+   "stance": "Augustine holds that the mind's acts of expectation, attention and memory carry the future into the past and give time its length.",
+   "position": "active",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book XI, par. 382",
+   "quote": "I have been severed amid times, whose order I know not; and my thoughts",
+   "stance": "Augustine presents his life as a self scattered and distended among times, to be gathered into unity only in God.",
+   "position": "divided",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Book XI, par. 382",
+   "quote": "until I flow together into Thee, purified and molten by the fire of Thy love.",
+   "stance": "Augustine hopes to be recollected from temporal distraction into the One through Christ the Mediator, purified by God's love.",
+   "position": "grace",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book XI, par. 384",
+   "quote": "far be it, that Thou shouldest in such wise know all things past and to come.",
+   "stance": "Augustine holds that God knows past and future without the successive expectation and memory of a singer, unchangeably and without division.",
+   "position": "creator",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book XII, 386",
+   "quote": "These be Thine own promises: and who need fear to be deceived, when the Truth promiseth?",
+   "stance": "Augustine holds that God is Truth itself, so the seeker who knocks can trust the divine promise of finding.",
+   "position": "divine",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book XII, 391",
+   "quote": "sooner could I imagine that not to be at all, which should be deprived of all form, than conceive a thing betwixt form and nothing",
+   "stance": "Augustine reports that imagination cannot picture formless matter, though reason persuades him it is a capacity for form, an almost nothing.",
+   "position": "potency",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book XII, 391",
+   "quote": "I bent myself to the bodies themselves, and looked more deeply into their changeableness, by which they cease to be what they have been",
+   "stance": "Augustine infers from bodies' passing from form to form an underlying changeableness, capable of all forms, which is not mere nothing.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book XII, 392",
+   "quote": "But whence had it this degree of being, but from Thee, from Whom are all things, so far forth as they are?",
+   "stance": "Augustine holds that things have degrees of being from God, and are farther from him the less like him they are.",
+   "position": "god-as-being",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book XII, 392",
+   "quote": "out of nothing didst Thou create heaven and earth; a great thing, and a small thing",
+   "stance": "Augustine maintains that God created all things from nothing, not from his own substance or any prior stuff.",
+   "position": "created",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book XII, 393",
+   "quote": "For times are made by the alterations of things, while the figures, the matter whereof is the invisible earth aforesaid, are varied and turned.",
+   "stance": "Augustine holds that time arises only from change of forms, so where there is no form or variation there is no time.",
+   "position": "number",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Book XII, 394",
+   "quote": "is some intellectual creature, which, although no ways coeternal unto Thee, the Trinity, yet partaketh of Thy eternity",
+   "stance": "Augustine reads the heaven of heavens as a created intellectual being that by contemplating God is kept from change and time.",
+   "position": "intelligences",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book XII, 395",
+   "quote": "Let me not be mine own life; from myself I lived ill, death was I to myself; and I revive in Thee.",
+   "stance": "Augustine confesses that living from himself was death and that the self revives only in God.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book XII, 396",
+   "quote": "the motion of the will from Thee who art, unto that which in a less degree is, because such motion is transgression and sin",
+   "stance": "Augustine holds that sin is the will's turning from God toward lesser being, and that it neither harms God nor disturbs his order.",
+   "position": "disorder",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book XII, 403",
+   "quote": "He willeth not one thing now, another anon, but once, and at once, and always, He willeth all things that He willeth",
+   "stance": "Augustine argues that God is eternal because his will and knowledge admit no succession or change.",
+   "position": "timeless",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book XII, 404",
+   "quote": "that wisdom which is created, that is, the intellectual nature, which by contemplating the light, is light",
+   "stance": "Augustine distinguishes the uncreated Wisdom that creates from a created wisdom that is light only by being enlightened.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Book XII, 407",
+   "quote": "until Thou gather all that I am, from this dispersed and disordered estate, into the peace of that our most dear mother",
+   "stance": "Augustine longs for God to gather his scattered self into the peace of the heavenly Jerusalem, his true country.",
+   "position": "ascent",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book XII, 411",
+   "quote": "what hurt is it, if a man understand what Thou, the light of all true-speaking minds, dost show him to be true",
+   "stance": "Augustine holds that a text may rightly yield several true meanings, even ones its author did not intend, though readers aim at his meaning.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book XII, 411",
+   "quote": "since divers things may be understood under these words which yet are all true",
+   "stance": "Augustine argues that differing interpretations of Scripture can all be true, so charity forbids quarrelling over which the writer meant.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book XII, 411",
+   "quote": "for that the end of it is charity, out of a pure heart and good conscience, and faith unfeigned",
+   "stance": "Augustine makes charity the end of the law and therefore the measure that should govern disputes over Scripture.",
+   "position": "charity",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book XII, 402",
+   "quote": "Wondrous depth of Thy words! whose surface, behold! is before us, inviting to little ones; yet are they a wondrous depth.",
+   "stance": "Augustine finds Scripture to have an inviting surface for the simple and an awe-inspiring depth of meaning.",
+   "position": "scripture",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book XII, 415",
+   "quote": "so we confess that to be a lesser good which is made capable of creation and form, yet still good",
+   "stance": "Interpreters Augustine voices concede that even formless matter, as God's creation, is good, though a lesser good than formed things.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book XII, para 416",
+   "quote": "two sorts of disagreements I see may arise, when a thing is in words related by true reporters",
+   "stance": "Augustine distinguishes disputes about whether a thing is true from disputes about what the one who reported it meant.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book XII, para 417",
+   "quote": "Because I see not in his mind, that he thought of this when he wrote these things",
+   "stance": "Augustine holds that he can be certain of a truth seen in God yet not equally certain that Moses meant it.",
+   "position": "limits",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book XII, para 418",
+   "quote": "Thy truth is neither mine, nor his, nor another's; but belonging to us all",
+   "stance": "Augustine holds that truth is common to all who love it, and that claiming it as private property turns one from truth to a lie.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book XII, para 419",
+   "quote": "both in the unchangeable Truth itself, which is above our souls.",
+   "stance": "Augustine argues that two people who agree something is true see it neither in each other but in the unchangeable Truth above them.",
+   "position": "divine",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book XII, para 419",
+   "quote": "with pernicious contentions to offend charity itself, for whose sake he spake every thing",
+   "stance": "Augustine holds that love of God and neighbour is the end of Scripture, so quarrelling over its interpretation defeats its purpose.",
+   "position": "charity",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book XII, para 421",
+   "quote": "does out of a narrow scantling of language, overflow into streams of clearest truth",
+   "stance": "Augustine holds that the few words of Scripture can yield many truths, humble enough for beginners and fruitful for the advanced.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book XII, para 422",
+   "quote": "Thou madest all things, not by any change of will, nor by a will, which before was not",
+   "stance": "Augustine reports the more advanced readers as seeing that God created all things from nothing by an eternal, unchanging will.",
+   "position": "created",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book XII, para 424",
+   "quote": "the matter of the sound is before the form of the tune; not before, through any power it hath",
+   "stance": "Augustine argues that formless matter precedes formed things in origin, not in time, worth or productive power, as sound precedes song.",
+   "position": "potency",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book XII, para 424",
+   "quote": "Yet was it not made first in time; because the forms of things give rise to time",
+   "stance": "Augustine holds that time arises with formed things, so formless matter cannot be earlier than them in time.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book XII, para 426",
+   "quote": "Why not rather as both, if both be true?",
+   "stance": "Augustine argues that Scripture was tempered to carry many true senses and that its inspired author may have intended them all.",
+   "position": "scripture",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Book XIII, para 429",
+   "quote": "Thou hast prevented all my well deservings, so as to repay the work of Thy hands",
+   "stance": "Augustine confesses that God's grace and goodness come before any merit, and even before the creature's existence.",
+   "position": "grace",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book XIII, para 433",
+   "quote": "which thou madest, not out of any want, but out of the fulness of Thy goodness",
+   "stance": "Augustine holds that God is wholly self-sufficient and created out of overflowing goodness, not any need.",
+   "position": "creator",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book XIII, para 432",
+   "quote": "unto Thee it being not one thing to live, another to live blessedly, seeing Thyself art Thine own Blessedness.",
+   "stance": "Augustine holds that God alone is his own blessedness, while creatures live happily only by grace, cleaving to his light.",
+   "position": "beatitude",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book XIII, para 434",
+   "quote": "Behold the Trinity, my God, Father, and Son, and Holy Ghost, Creator of all creation.",
+   "stance": "Augustine reads the opening of Genesis as disclosing the Trinity at work in creation.",
+   "position": "creator",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book XIII, para 437",
+   "quote": "to which nothing will suffice to yield a happy rest, less than Thee; and so not even herself.",
+   "stance": "Augustine holds that the restlessness of fallen spirits shows the rational creature can find rest in nothing less than God.",
+   "position": "for-god",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Book XIII, para 437",
+   "quote": "every obedient intelligence of Thy heavenly City had cleaved to Thee, and rested in Thy Spirit",
+   "stance": "Augustine holds that some angels fell into darkness while the obedient intelligences became light by cleaving to God.",
+   "position": "fallen",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book XIII, para 438",
+   "quote": "My weight, is my love; thereby am I borne, whithersoever I am borne.",
+   "stance": "Augustine holds that love moves the soul as weight moves bodies, and the Spirit's gift of charity carries it up to rest in God.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book XIII, para 438",
+   "quote": "Fire tends upward, a stone downward. They are urged by their own weight, they seek their own places.",
+   "stance": "Augustine takes it that each body is driven by its weight toward its proper place and rests only there.",
+   "position": "natural-violent",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book XIII, para 440",
+   "quote": "Now the three I spake of are, To Be, to Know, and to Will.",
+   "stance": "Augustine asks people to look within at being, knowing and willing, inseparably one life yet distinct, as an exercise toward, though far short of, the Trinity.",
+   "position": "inward",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book XIII, para 441",
+   "quote": "God make heaven and earth, namely, the spiritual and carnal people of His Church.",
+   "stance": "Augustine reads the creation account allegorically as the forming of the Church out of ignorance into light by repentance.",
+   "position": "allegory",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book XIII, para 442",
+   "quote": "But as yet by faith and not by sight, for by hope we are saved",
+   "stance": "Augustine holds that in this life even the enlightened, Paul included, know by faith and hope and still long for direct sight of God.",
+   "position": "revelation",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Book XIII, 443",
+   "quote": "whilst we are saved by hope, and are the children of light, and the children of the day",
+   "stance": "Augustine holds that in this pilgrimage believers have only an earnest of salvation, living by hope while remnants of darkness remain in them.",
+   "position": "grace",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book XIII, 447",
+   "quote": "because as it cannot of itself enlighten itself, so can it not of itself satisfy itself.",
+   "stance": "Augustine holds that the changeable soul cannot know as God knows and depends on God's light for both understanding and satisfaction.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Book XIII, 446",
+   "quote": "For they always behold Thy face, and there read without any syllables in time, what willeth Thy eternal will",
+   "stance": "Augustine holds that angels above the firmament need no Scripture, knowing God's will directly and timelessly by beholding him.",
+   "position": "intelligences",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book XIII, 444",
+   "quote": "Whence Thou hast like a skin stretched out the firmament of Thy book, that is, Thy harmonizing words",
+   "stance": "Augustine reads the firmament of Genesis allegorically as Scripture, stretched like a skin of authority over humankind through mortal authors.",
+   "position": "allegory",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book XIII, 447",
+   "quote": "Who art unchangeably, and knowest unchangeably, and willest unchangeably.",
+   "stance": "Augustine holds that in God being, knowing and willing are each unchangeable and belong to one another, unlike in changeable creatures.",
+   "position": "timeless",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book XIII, 448",
+   "quote": "For they have all one end, a temporal and earthly felicity, for attaining whereof they do all things",
+   "stance": "Augustine holds that the embittered society of the world, figured as the sea, is united by pursuit of earthly felicity amid restless cares, yet bounded by God.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book XIII, 449",
+   "quote": "loving our neighbour in the relief of his bodily necessities, having seed in itself according to its likeness",
+   "stance": "Augustine holds that souls watered by God bear fruit in works of mercy, relieving the needy and rescuing the wronged out of fellow-feeling.",
+   "position": "charity",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book XIII, 450",
+   "quote": "are only for the rule of the night. For they are necessary to such",
+   "stance": "Augustine ranks wisdom as the greater light above knowledge, sacraments and other gifts, which serve those not yet able to bear the sun.",
+   "position": "gift",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book XIII, 451",
+   "quote": "Go, root up the spreading thickets of covetousness; sell that thou hast, and be filled with fruit",
+   "stance": "Augustine urges that covetousness chokes the fruit of the commandments, and that perfection lies in giving to the poor and laying up treasure in heaven.",
+   "position": "corrupting",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book XIII, 455",
+   "quote": "should not further profit, unless their soul had a spiritual life",
+   "stance": "Augustine holds that corporeal sacraments, made necessary by the Fall, initiate and consecrate but do not profit further without spiritual life.",
+   "position": "sacrament",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book XIII, 455",
+   "quote": "from whom had not Adam fallen, the brackishness of the sea had never flowed out of him",
+   "stance": "Augustine holds that Adam's fall made the human race curious, proud and restless, and so in need of bodily signs and ministers.",
+   "position": "original",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book XIII, 457",
+   "quote": "Contain yourselves from it: the soul lives by avoiding what it dies by affecting.",
+   "stance": "Augustine holds that the soul lives by restraining pride, lust and curiosity, taming its motions like beasts.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book XIII, 458",
+   "quote": "For these creatures are obedient unto reason, when being restrained from deadly prevailing upon us, they live, and are good.",
+   "stance": "Augustine holds that the soul's motions, figured as beasts, are not to be destroyed but are good when restrained and obedient to reason.",
+   "position": "trained",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book XIII, 459",
+   "quote": "For man being renewed in his mind, and beholding and understanding Thy truth, needs not man as his director",
+   "stance": "Augustine holds that man, made after God's image rather than after his kind, is renewed in mind to discern God's will and Trinity directly.",
+   "position": "image",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book XIII, 460",
+   "quote": "according to the sex of body, there is neither male nor female, because neither Jew nor Grecian, neither bond nor free",
+   "stance": "Augustine holds that in spiritual grace distinctions of sex, nation and servitude do not count, and both rulers and subordinates judge spiritually.",
+   "position": "before-god",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book XIII, 460",
+   "quote": "nor may they judge of Thy Book itself, even though something there shineth not clearly",
+   "stance": "Augustine limits the spiritual person's judgment: he may not judge Scripture, nor who is finally saved, but submits his understanding.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book XIII, 460",
+   "quote": "For this he doth by the understanding of his mind, whereby he perceiveth the things of the Spirit of God",
+   "stance": "Augustine reads dominion over animals as grounded in the mind's understanding, without which man becomes like the brute beasts.",
+   "position": "difference",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book XIII, 461",
+   "quote": "is occasioned by the deep of this world, and the blindness of the flesh, which cannot see thoughts",
+   "stance": "Augustine holds that spoken words are needed only because fallen, embodied people cannot see one another's thoughts.",
+   "position": "signs",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book XIII, 464",
+   "quote": "both to express several ways what we understand but one; and to understand several ways, what we read to be obscurely delivered",
+   "stance": "Augustine interprets 'increase and multiply' as God's gift of expressing one meaning in many signs and understanding one sign in many senses.",
+   "position": "allegory",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book XIII, 463",
+   "quote": "is it not understood manifoldly, not through any deceit of error, but by various kinds of true senses?",
+   "stance": "Augustine holds that a single sentence of Scripture can bear several senses that are all true.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book XIII, 465",
+   "quote": "But by no other inspiration than Thine, do I believe myself to speak truth, seeing Thou art the Truth",
+   "stance": "Augustine holds that God is Truth and that a person speaks truth only from God, while lies come from oneself.",
+   "position": "divine",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book XIII, 466",
+   "quote": "For neither in them that yield them, are the things yielded the fruit, but with what mind they yield them.",
+   "stance": "Augustine holds that the worth of a gift lies in the mind of the giver, so Paul rejoiced in the Philippians' good work and not in his own relief.",
+   "position": "will",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book XIII, paragraph 468",
+   "quote": "A gift, is the thing itself which he gives, that imparts these necessaries unto us",
+   "stance": "Augustine distinguishes the gift, the material thing given, from the fruit, which is the giver's good and right will and is what truly gives joy.",
+   "position": "will",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book XIII, paragraph 470",
+   "quote": "For severally, they were only good; but altogether, both good, and very good.",
+   "stance": "Augustine holds that each created thing is good, and that the ordered whole of creation is better than its parts taken singly.",
+   "position": null,
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book XIII, paragraph 470",
+   "quote": "a body consisting of members all beautiful, is far more beautiful than the same members by themselves are",
+   "stance": "Augustine holds that the well-ordered blending of beautiful parts makes a whole more beautiful than the parts are separately.",
+   "position": "form",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book XIII, paragraph 471",
+   "quote": "and yet doth that speak in time; but time has no relation to My Word",
+   "stance": "Augustine reports God answering that Scripture speaks in time what God sees and says outside time.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book XIII, paragraph 471",
+   "quote": "because My Word exists in equal eternity with Myself. So the things which ye see through My Spirit, I see",
+   "stance": "God, as Augustine hears him, sees without temporal succession what creatures see in time, his Word being coeternal with him.",
+   "position": "timeless",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book XIII, paragraph 472",
+   "quote": "that a mind at enmity with Thee, and another nature not created by Thee, and contrary unto Thee",
+   "stance": "Augustine rejects as frenzied the Manichaean claim that God made the world under necessity and that a hostile power framed its lower parts.",
+   "position": "created",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book XIII, paragraph 473",
+   "quote": "whatsoever through the Spirit of God they see to be good, it is not they, but God that sees",
+   "stance": "Augustine holds that those who know and see by God's Spirit do so because God knows and sees in them.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book XIII, paragraph 473",
+   "quote": "He should be loved in that which He made, Who cannot be loved, but by the Holy Ghost",
+   "stance": "Augustine holds that God is rightly loved in his creatures, not creatures enjoyed in preference to him, and only through the Holy Spirit's gift.",
+   "position": "charity",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book XIII, paragraph 474",
+   "quote": "man, created after Thy image and likeness, even through that Thy very image and likeness (that is the power of reason",
+   "stance": "Augustine holds that man bears God's image in reason and understanding and is thereby set over irrational creatures.",
+   "position": "image",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book XIII, paragraph 474",
+   "quote": "should have a parity of nature, but in the sex of her body, should be in like manner subject",
+   "stance": "Augustine holds that woman equals man in rational mind but is by bodily sex subject to her husband, as appetite for action is to reason.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book XIII, paragraph 475",
+   "quote": "Thou madest the matter of merely nothing, but the form of the world out of the matter without form",
+   "stance": "Augustine holds that God created formless matter from nothing and formed it at once, with no interval of time.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book XIII, paragraph 476",
+   "quote": "We have also examined what Thou willedst to be shadowed forth, whether by the creation",
+   "stance": "Augustine reads the order of the creation days allegorically as figuring the history and life of the Church.",
+   "position": "allegory",
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book XIII, paragraphs 477-478",
+   "quote": "we also after our works (therefore very good, because Thou hast given them us), shall rest in Thee",
+   "stance": "Augustine prays for and expects the final peace of an unending Sabbath rest in God, beyond all passing things.",
+   "position": "beatitude",
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book XIII, paragraph 479",
+   "quote": "But Thou, Lord, ever workest, and art ever at rest. Nor dost Thou see in time",
+   "stance": "Augustine holds that God is at once ever working and ever at rest, making temporal things while himself outside time.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book XIII, paragraph 480",
+   "quote": "We therefore see these things which Thou madest, because they are: but they are, because Thou seest them.",
+   "stance": "Augustine holds that creatures' being depends on God's seeing them, whereas human seeing depends on their being.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  }
+ ]
+}

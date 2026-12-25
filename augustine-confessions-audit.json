@@ -1,0 +1,423 @@
+{
+ "entries": [
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    40,
+    112,
+    320,
+    322,
+    323
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    15,
+    29,
+    82
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    41,
+    42,
+    117,
+    208
+   ]
+  },
+  {
+   "idea": "eternity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    201,
+    205,
+    267,
+    271,
+    272
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    3,
+    5,
+    46,
+    148,
+    219,
+    239
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    48,
+    78,
+    144,
+    146,
+    178
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    87,
+    235,
+    236,
+    237
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    159,
+    182,
+    183,
+    241,
+    244
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    61,
+    64,
+    65,
+    68,
+    72
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    223,
+    224,
+    227,
+    228,
+    230,
+    232,
+    238
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    43,
+    103,
+    155,
+    158
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    66,
+    149,
+    215,
+    217,
+    231,
+    242,
+    258,
+    263
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    106,
+    302,
+    303,
+    304,
+    310,
+    315
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    10,
+    33,
+    36,
+    37,
+    39
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    273,
+    275,
+    279,
+    284,
+    285
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    168,
+    169,
+    173,
+    176,
+    177
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    265,
+    266,
+    290,
+    293,
+    312
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "knowledge",
+   "weight": 3,
+   "stance": "The mind sees truth only by God's light.",
+   "note": "The soul is not its own light. He climbs from bodies through sense and reason to an unchangeable light, glimpsed briefly. He had demanded certainty like seven and three are ten. He learns that belief must come first and heal his sight.",
+   "positions": [
+    "revelation",
+    "limits",
+    "skeptic"
+   ],
+   "where": "Conf. 4.15; 5.10; 6.4-5; 7.17; 9.4; 10.10; 13.16",
+   "evidence": [
+    79,
+    99,
+    107,
+    108,
+    150,
+    190,
+    225,
+    328
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 3,
+   "stance": "Truth is God, and belongs to no one privately.",
+   "note": "Even Moses in person could not certify his own words. Truth speaks within, in no human language. When two people agree that something is true, they see it in the unchangeable Truth above them. Whoever claims truth as private property falls into a lie.",
+   "positions": [
+    "divine",
+    "unchanging"
+   ],
+   "where": "Conf. 7.10; 11.3; 12.25; 13.25",
+   "evidence": [
+    148,
+    264,
+    308,
+    309,
+    347
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "Continence gathers the scattered self, and God must give it.",
+   "note": "He once thought continence lay in his own power. In the garden, Continence appears as a joyful mother who tells him to rely on God. Book 10 then tests him on food, sound, sight, curiosity and praise. Food should be taken as medicine.",
+   "positions": [
+    "ascetic",
+    "self-mastery"
+   ],
+   "where": "Conf. 6.11; 8.11; 10.29-37; 13.21",
+   "evidence": [
+    124,
+    181,
+    241,
+    243,
+    248,
+    249,
+    252,
+    256,
+    338
+   ]
+  },
+  {
+   "idea": "habit",
+   "weight": 2,
+   "stance": "Custom not resisted becomes necessity.",
+   "note": "Lust served became custom, and custom held him by his own iron will. Carnal custom pulls him down from his vision of God. Monica's small daily sips of wine grew into a vice. Even after conversion, grief shows him how strongly habit binds.",
+   "positions": [
+    "second-nature",
+    "deadening"
+   ],
+   "where": "Conf. 6.12; 7.17; 8.5; 9.8; 9.12; 10.40",
+   "evidence": [
+    127,
+    151,
+    168,
+    170,
+    171,
+    194,
+    196,
+    209,
+    260
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "Providence governs our lives. The stars do not.",
+   "note": "Astrology shifts blame from the sinner to the Creator. Firminus and a slave were born at the same instant but lived unlike lives, as did Esau and Jacob. Augustine instead sees God's hidden providence in his disappointment with Faustus and his move to Rome.",
+   "positions": [
+    "providence",
+    "defied"
+   ],
+   "where": "Conf. 4.3; 5.7-9; 7.6",
+   "evidence": [
+    59,
+    91,
+    96,
+    141,
+    142,
+    143,
+    163
+   ]
+  },
+  {
+   "idea": "being",
+   "weight": 2,
+   "stance": "Only what remains unchangeably truly is.",
+   "note": "Creatures are, because they come from God, and are not, because they are not what he is. They have being in degrees, less as they are less like him. In God, being and life are one. We see things because they are. They are because God sees them.",
+   "positions": [
+    "permanence",
+    "god-as-being"
+   ],
+   "where": "Conf. 1.6; 4.10-11; 7.11; 9.4; 12.7; 13.38",
+   "evidence": [
+    8,
+    70,
+    147,
+    191,
+    292,
+    363
+   ]
+  },
+  {
+   "idea": "matter",
+   "weight": 2,
+   "stance": "Formless matter is almost nothing, yet God made it.",
+   "note": "He once could conceive nothing, not even God, without spatial extension. In Book 12 he infers formless matter from bodies passing from form to form. It precedes formed things in origin, not in time, as sound precedes song.",
+   "positions": [
+    "potency"
+   ],
+   "where": "Conf. 7.1; 12.3-8; 12.29; 13.33",
+   "evidence": [
+    132,
+    290,
+    291,
+    293,
+    305,
+    313,
+    314,
+    359
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "weight": 2,
+   "stance": "Eloquence proves nothing true and nothing false.",
+   "note": "His father and society prized his fluent speech and neglected his character. Hearing Faustus, he learns that fine words are only a vessel. Hearing Ambrose for style, he gradually admits the truth too. After conversion he stops selling words as weapons for lawsuits.",
+   "positions": [
+    "sophistry",
+    "eloquence"
+   ],
+   "where": "Conf. 2.3; 5.6; 5.13-14; 9.2",
+   "evidence": [
+    29,
+    89,
+    102,
+    186
+   ]
+  }
+ ]
+}

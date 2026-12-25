@@ -1,0 +1,348 @@
+{
+ "entries": [
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    97,
+    105,
+    106,
+    228
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    45,
+    60,
+    63,
+    66,
+    72
+   ]
+  },
+  {
+   "idea": "form",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    98,
+    127,
+    129,
+    133,
+    134,
+    207
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    70,
+    94,
+    163,
+    164
+   ]
+  },
+  {
+   "idea": "induction",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    34,
+    69,
+    112,
+    113,
+    122,
+    126,
+    131
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    44,
+    75,
+    100,
+    152
+   ]
+  },
+  {
+   "idea": "logic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    25,
+    46,
+    86,
+    231
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    5,
+    64,
+    91,
+    236
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    13,
+    14,
+    24,
+    32,
+    62
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    26,
+    27,
+    28,
+    61
+   ]
+  },
+  {
+   "idea": "physics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    112,
+    113,
+    122,
+    126,
+    134,
+    136
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    49,
+    58,
+    71
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    35,
+    38,
+    44,
+    65,
+    81
+   ]
+  },
+  {
+   "idea": "sense",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    20,
+    185
+   ]
+  },
+  {
+   "idea": "technology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    73,
+    89
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "language",
+   "weight": 3,
+   "stance": "Badly formed words force the understanding and breed empty disputes.",
+   "note": "The Idols of the Market arise from words. Some words name things that do not exist. Others name real things by confused, hasty abstraction. Definitions cannot cure this, since they consist of words. Inquiry must return to particular instances.",
+   "positions": [
+    "abuse",
+    "signs"
+   ],
+   "where": "I.14; I.43; I.59-60",
+   "evidence": [
+    7,
+    13,
+    23,
+    24
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 3,
+   "stance": "Truth and utility coincide, and works are pledges of truth.",
+   "note": "Bacon says the rule most useful in practice is most correct in theory. Effects matter more as pledges of truth than as benefits. Yet he ranks the contemplation of things as they are above the usefulness of discoveries.",
+   "positions": [
+    "pragmatic"
+   ],
+   "where": "I.73; I.124; I.129; II.4",
+   "evidence": [
+    38,
+    81,
+    92,
+    101
+   ]
+  },
+  {
+   "idea": "mind",
+   "weight": 3,
+   "stance": "The mind left to itself distorts nature and needs help.",
+   "note": "Bacon compares the mind to an uneven mirror that gives its own properties to objects. Will and passion color it. It favors confirming cases and leaps to affirmations. It must be cleared of received notions and guided by method.",
+   "positions": [],
+   "where": "Preface; I.41; I.46; I.49; I.97; II.15; II.32",
+   "evidence": [
+    2,
+    12,
+    16,
+    19,
+    62,
+    123,
+    156
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 2,
+   "stance": "Human art can imitate nature's works and then surpass them.",
+   "note": "Bacon rejects the doctrine that art cannot transform natural bodies. It mistakes the weakness of an art for a limit in nature. Moderated fire may equal the sun's effects. Man's power grows when nature's works are imitated, perfected and varied.",
+   "positions": [
+    "completes"
+   ],
+   "where": "I.75; I.88; II.29; II.35; II.50",
+   "evidence": [
+    40,
+    52,
+    150,
+    159,
+    220
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "Natural philosophy supports faith but must not be mixed with it.",
+   "note": "Bacon calls natural philosophy the surest remedy against superstition after the Word of God. Nature shows God's power, as scripture shows his will. But building philosophy on scripture yields fantastic philosophy and heresy. Faith should receive only what belongs to faith.",
+   "positions": [
+    "superstition"
+   ],
+   "where": "I.46; I.65; I.89",
+   "evidence": [
+    17,
+    28,
+    54,
+    55
+   ]
+  },
+  {
+   "idea": "sin",
+   "weight": 2,
+   "stance": "The Fall's losses can be partly repaired in this life.",
+   "note": "The book closes with the Fall. Man lost both his innocence and his empire over creation. Religion and faith partly recover the first. Arts and sciences partly recover the second. Creation still yields bread to labor, not to disputes or magic.",
+   "positions": [],
+   "where": "II.52",
+   "evidence": [
+    237,
+    238
+   ]
+  },
+  {
+   "idea": "matter",
+   "weight": 2,
+   "stance": "The total quantity of matter is constant and never destroyed.",
+   "note": "Bacon holds that nothing comes from nothing or returns to nothing. No fire, weight or length of time annihilates any portion of matter. He rejects atoms with their assumed void and unchanging matter. Tangible bodies also contain an invisible spirit.",
+   "positions": [],
+   "where": "I.66; II.8; II.40; II.48; II.50",
+   "evidence": [
+    31,
+    107,
+    179,
+    182,
+    199,
+    217
+   ]
+  },
+  {
+   "idea": "astronomy",
+   "weight": 2,
+   "stance": "Heaven and earth must be studied through common motions.",
+   "note": "Bacon calls perfect celestial circles a fiction of the mind. He asks whether revolution is shared by air and water. He treats the earth's daily rotation as open and suspects some planetary motions are devices for calculation. He praises Galileo's telescope cautiously.",
+   "positions": [
+    "celestial-terrestrial",
+    "saving"
+   ],
+   "where": "I.45; II.5; II.35-36; II.39; II.46; II.48",
+   "evidence": [
+    15,
+    104,
+    160,
+    165,
+    166,
+    178,
+    211
+   ]
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "entries": [
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    169,
+    190,
+    191,
+    291,
+    317,
+    351
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "partly",
+   "problem": "The wrath does not simply end with pity for Priam: Achilles renounces his anger at Agamemnon in Book 19, and his rage still threatens Priam after they weep together.",
+   "stance": "Anger is sweet, but it ruins friend and foe alike.",
+   "note": "Achilles' anger at Agamemnon brings countless deaths on his own side. He curses anger as sweet and like smoke, and renounces that quarrel after Patroclus dies. His rage turns on Hector and his corpse. He pities Priam, yet warns it could still break out.",
+   "evidence": [
+    1,
+    290,
+    306,
+    359,
+    386,
+    400,
+    403
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    99,
+    258,
+    353,
+    354
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "partly",
+   "problem": "The claim that the gods never truly suffer conflicts with the wounding of Mars and with Dione's statement that the gods endure much from men and from each other.",
+   "stance": "The gods take sides, deceive and suffer, but never die.",
+   "note": "The Olympians fight for their favorites, and Athena tricks Hector to his death. Diomed wounds Mars, and Dione says gods suffer much from men and each other. Their quarrel in Book 1 ends in a feast. Apollo reminds Achilles that death cannot touch a god.",
+   "evidence": [
+    17,
+    54,
+    71,
+    72,
+    81,
+    319,
+    347,
+    355
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    129,
+    135,
+    142,
+    190,
+    250
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    94,
+    102,
+    135,
+    269,
+    365,
+    366,
+    368
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    87,
+    133,
+    343
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    142,
+    288,
+    291,
+    315,
+    367
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    36,
+    37,
+    44,
+    185,
+    302,
+    305
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    363,
+    399,
+    400,
+    401,
+    402,
+    405
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "partly",
+   "problem": "It overstates the case to say each man killed is given a home and parents, since the poem does this only for some of the fallen.",
+   "stance": "War wins glory and devours the young of both sides.",
+   "note": "Battle brings glory, and it is hateful and bloody. Many of the fallen are given parents or a bride. Both armies mourn and burn their dead. Hector foresees his wife in bondage. Achilles' shield sets a city at peace beside one at war.",
+   "evidence": [
+    65,
+    82,
+    97,
+    108,
+    161,
+    164,
+    280,
+    304,
+    330
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "ritual",
+   "weight": 3,
+   "stance": "Sacrifice binds no god, but the dead are owed rites.",
+   "note": "Jove takes Agamemnon's offering and refuses his prayer. Both armies halt to burn their dead. Patroclus' ghost asks for prompt burial. Achilles denies Hector funeral rites, until the gods send the body home. The poem closes with Hector's pyre, urn and barrow.",
+   "positions": [
+    "burial",
+    "sacrifice"
+   ],
+   "where": "Books 2, 7, 22, 23 and 24",
+   "evidence": [
+    34,
+    108,
+    358,
+    366,
+    390,
+    393,
+    408
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 3,
+   "stance": "Each is owed his share, and wrongs demand repayment.",
+   "note": "Achilles charges that Agamemnon keeps most of the spoil others win. Agamemnon expects Jove to punish Trojan oath-breaking. Achilles takes blood for Patroclus and refuses any covenant with Hector. On the shield, elders compete to judge a killing's blood-price fairly.",
+   "positions": [
+    "due",
+    "retribution",
+    "divine"
+   ],
+   "where": "Books 1, 4, 9, 18, 21 and 22",
+   "evidence": [
+    6,
+    56,
+    130,
+    289,
+    298,
+    303,
+    331,
+    356
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 3,
+   "stance": "A warrior's death ruins parents, wife and child.",
+   "note": "Andromache tells Hector he is her father, mother, brother and husband. After his death she foresees their son stripped of standing and protection. Slain youths never repay their parents for rearing them. Priam moves Achilles by asking him to think of his own father.",
+   "positions": [
+    "love",
+    "filial"
+   ],
+   "where": "Books 4, 6, 17, 22 and 24",
+   "evidence": [
+    65,
+    95,
+    280,
+    364,
+    399,
+    409
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "weight": 2,
+   "stance": "One king rules by Jove's grant, yet must heed counsel.",
+   "note": "Ulysses strikes a common soldier and says there must be one king. Agamemnon's sceptre came down from Jove. Nestor says it obliges him to uphold right and hear wiser advice. Diomed tells him Jove gave him rank but not valour.",
+   "positions": [
+    "divine-right"
+   ],
+   "where": "Books 1, 2 and 9",
+   "evidence": [
+    11,
+    20,
+    24,
+    122,
+    124
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Good counsel saves men, and warriors who scorn it perish.",
+   "note": "Polydamas advises leaving the horses at the trench, and Hector agrees. Asius refuses and dies. After Achilles returns, Polydamas urges retreat, but the Trojans applaud Hector's ruinous plan. Nestor teaches that skill and timing can beat superior strength and speed.",
+   "positions": [
+    "folly",
+    "timing",
+    "cunning"
+   ],
+   "where": "Books 12, 18 and 23",
+   "evidence": [
+    182,
+    183,
+    294,
+    295,
+    374
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "Leaders owe their people hard fighting, whatever their private grievance.",
+   "note": "Sarpedon fights though nothing of his own is at stake. Ulysses rebukes Agamemnon for counselling flight. Nestor condemns Achilles for leaving comrades to fall without pity. Hector dismisses a bird omen, saying the one true omen is to fight for one's country.",
+   "positions": [
+    "station"
+   ],
+   "where": "Books 5, 11, 12, 13 and 14",
+   "evidence": [
+    76,
+    174,
+    188,
+    197,
+    214
+   ]
+  },
+  {
+   "idea": "recognition",
+   "weight": 2,
+   "stance": "Guest, host and suppliant have claims that can cross enmity.",
+   "note": "Diomed learns that Glaucus is an ancestral guest-friend, and they exchange gifts instead of blows. Lycaon pleads that he once ate Achilles' bread, but Achilles kills him. Priam and Achilles share a meal and look at each other with admiration.",
+   "positions": [
+    "guest"
+   ],
+   "where": "Books 6, 21 and 24",
+   "evidence": [
+    90,
+    91,
+    332,
+    333,
+    406
+   ]
+  }
+ ]
+}

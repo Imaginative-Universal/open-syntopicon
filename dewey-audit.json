@@ -1,0 +1,383 @@
+{
+ "entries": [
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    94,
+    99,
+    100,
+    113,
+    114
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    58,
+    60,
+    63,
+    67,
+    72,
+    75,
+    88,
+    115
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    153,
+    154,
+    161,
+    311,
+    316
+   ]
+  },
+  {
+   "idea": "habit",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    51,
+    54,
+    56,
+    57
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    386,
+    387,
+    389,
+    392,
+    393,
+    403
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    285,
+    288,
+    293,
+    302,
+    363,
+    371
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    9,
+    15,
+    16,
+    36
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    351,
+    352,
+    356,
+    357
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    34,
+    117,
+    146,
+    155,
+    342
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    124,
+    125,
+    126,
+    127,
+    128
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    378,
+    379,
+    381,
+    384
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    162,
+    168,
+    181,
+    187,
+    197
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    188,
+    249,
+    251,
+    257,
+    259,
+    262,
+    266
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    406,
+    409,
+    412,
+    415,
+    418,
+    419,
+    420,
+    425
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    139,
+    141,
+    142,
+    143,
+    148
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "self",
+   "weight": 3,
+   "stance": "The self is formed through action and association with others.",
+   "note": "No self is complete in isolation. Dewey calls the belief that one can stand alone an unnamed insanity. The self is in continuous formation through its choices. A generous self identifies with the relationships its activity involves, so interest need not be selfish.",
+   "positions": [
+    "social"
+   ],
+   "where": "ch. 2; ch. 4; ch. 9; ch. 22; ch. 26",
+   "evidence": [
+    11,
+    50,
+    135,
+    343,
+    409,
+    410
+   ]
+  },
+  {
+   "idea": "progress",
+   "weight": 3,
+   "stance": "Progress means forming new purposes, not approaching a fixed goal.",
+   "note": "Dewey rejects progress as approach to a final unchanging goal. Science makes deliberate progress possible by enriching purposes as well as improving means. Progressive societies value individual variation and use education to form better habits than those adults now have.",
+   "positions": [
+    "knowledge",
+    "moral"
+   ],
+   "where": "ch. 2; ch. 5; ch. 6; ch. 17; ch. 22",
+   "evidence": [
+    23,
+    66,
+    91,
+    254,
+    256,
+    262,
+    346,
+    357
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 2,
+   "stance": "No fixed hierarchy of values exists apart from particular situations.",
+   "note": "Chapter 18 separates intrinsic goods from instrumental ones. Intrinsic goods cannot be ranked in the abstract. Ranking arises only when a situation forces a choice. Living itself is the only ultimate value, and institutions are judged by how they enlarge experience.",
+   "positions": [
+    "relative",
+    "end"
+   ],
+   "where": "ch. 1; ch. 18",
+   "evidence": [
+    7,
+    274,
+    275,
+    277,
+    279
+   ]
+  },
+  {
+   "idea": "state",
+   "weight": 2,
+   "stance": "National aims must yield to wider human association.",
+   "note": "Dewey reports that German idealism made the state the bearer of reason and subordinated the individual to it. National school systems narrowed education's social aim. He asks whether a national state can educate without corrupting that aim, and treats sovereignty as secondary.",
+   "positions": [
+    "nation",
+    "ethical",
+    "organism"
+   ],
+   "where": "ch. 5; ch. 7; ch. 22",
+   "evidence": [
+    71,
+    107,
+    109,
+    110,
+    112,
+    349
+   ]
+  },
+  {
+   "idea": "history",
+   "weight": 2,
+   "stance": "The past matters as the key to the present.",
+   "note": "History should begin from a present situation and trace how it arose. Dewey ranks economic history above political history as more democratic. Biography misleads when it cuts great individuals off from social conditions. The past is a resource, not a model to imitate.",
+   "positions": [
+    "inquiry",
+    "material",
+    "critique"
+   ],
+   "where": "ch. 6; ch. 16",
+   "evidence": [
+    86,
+    234,
+    236,
+    242,
+    243,
+    244,
+    247
+   ]
+  },
+  {
+   "idea": "custom",
+   "weight": 2,
+   "stance": "Group custom shapes minds, but progressive societies must revise it.",
+   "note": "A group's ways of acting set what its members notice and what seems forbidden. Static societies make custom their measure and suppress new ideas. Contact with other groups forces revision. Greek philosophy began when Athenians criticized custom as a standard of conduct.",
+   "positions": [
+    "second-nature",
+    "critique"
+   ],
+   "where": "ch. 2; ch. 3; ch. 6; ch. 7; ch. 20; ch. 22",
+   "evidence": [
+    18,
+    37,
+    40,
+    92,
+    98,
+    303,
+    320,
+    345
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 2,
+   "stance": "Art is work permeated with the play attitude.",
+   "note": "Useful and fine arts grow from the same activities, and their divorce is a symptom of bad social conditions. Literature, music and painting reveal meaning in otherwise trivial experience and form standards of worth. Dewey denies that they are luxuries in education.",
+   "positions": [
+    "useful-fine",
+    "techne"
+   ],
+   "where": "ch. 10; ch. 13; ch. 15; ch. 18",
+   "evidence": [
+    150,
+    189,
+    193,
+    232,
+    272,
+    273,
+    284
+   ]
+  },
+  {
+   "idea": "idea",
+   "weight": 2,
+   "stance": "Ideas are anticipated solutions, tested by acting on them.",
+   "note": "Ideas range from humble guesses to theories, and all anticipate possible solutions. They stay incomplete until applied, and only application tests them. No idea can be handed over as an idea: the hearer receives another fact and must work through the problem firsthand.",
+   "positions": [
+    "instruments"
+   ],
+   "where": "ch. 3; ch. 11; ch. 12; ch. 20",
+   "evidence": [
+    29,
+    169,
+    178,
+    180,
+    181,
+    182,
+    314
+   ]
+  }
+ ]
+}

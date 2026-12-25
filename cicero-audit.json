@@ -1,0 +1,393 @@
+{
+ "entries": [
+  {
+   "idea": "citizen",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    33,
+    70,
+    71,
+    80,
+    81
+   ]
+  },
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    62,
+    63,
+    64,
+    66,
+    73,
+    74,
+    154
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    8,
+    58,
+    96,
+    147,
+    157,
+    246
+   ]
+  },
+  {
+   "idea": "empire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    179,
+    180,
+    313
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    164,
+    244,
+    253,
+    268,
+    279,
+    291,
+    306,
+    326,
+    327
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    183,
+    189,
+    191,
+    196,
+    217
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    28,
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    254,
+    255,
+    293,
+    295
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    11,
+    52,
+    53,
+    100,
+    111
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    162,
+    163,
+    252
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    52,
+    55,
+    57,
+    219,
+    294
+   ]
+  },
+  {
+   "idea": "temperance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    89,
+    95,
+    97,
+    126,
+    129,
+    133,
+    146
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    175,
+    176,
+    178,
+    251,
+    260,
+    308
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    63,
+    66,
+    188,
+    323
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "partly",
+   "problem": "The note says without limit that the conquered are to be spared, but Cicero reserves mercy for those who were not barbarous and wants the guilty punished.",
+   "stance": "War is justified only to secure peace without injury.",
+   "note": "Discussion is proper to humans, force to beasts. War needs a just cause, a formal demand and a declaration. Mercy is owed to the conquered who were not barbarous, while the guilty are punished. Oaths to a lawful enemy bind, as Regulus shows.",
+   "evidence": [
+    38,
+    39,
+    42,
+    76,
+    77,
+    333
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    47,
+    48,
+    203,
+    220,
+    227,
+    228
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    148,
+    149,
+    150,
+    160
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "nature",
+   "weight": 3,
+   "stance": "Follow nature as guide and we never go astray.",
+   "note": "Nature is the standard of duty. It grounds modesty, bodily bearing and the choice of a life. Book III reads the Stoic formula of living by nature as constant accord with virtue. Cruelty and profit from a neighbor's ignorance are therefore unnatural.",
+   "positions": [
+    "norm"
+   ],
+   "where": "Off. 1.100; 1.110; 1.126-129; 3.13; 3.35; 3.46-47; 3.72",
+   "evidence": [
+    94,
+    107,
+    122,
+    123,
+    245,
+    265,
+    275,
+    297
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "Appetite must obey the reins of reason.",
+   "note": "Thought seeks truth and impulse prompts action, so impulse must be ruled. Unchecked appetite disorders mind and body. The first of three rules for action is that impulse obey reason. Great spirits are especially prone to lust for power, which destroys fairness.",
+   "positions": [
+    "appetite"
+   ],
+   "where": "Off. 1.25-26; 1.64; 1.101-102; 1.132; 1.141",
+   "evidence": [
+    29,
+    30,
+    64,
+    95,
+    127,
+    134
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "weight": 2,
+   "stance": "Bodily pleasure is beneath human dignity and never the good.",
+   "note": "Beasts seek only sensual pleasure, while the human mind lives by inquiry and action. Book III closes against the Cyrenaics and Epicurus. Making pleasure supreme ruins courage, self-control, justice and friendship. Pleasure may add spice to life but nothing truly useful.",
+   "positions": [
+    "suspect"
+   ],
+   "where": "Off. 1.5; 1.105-106; 3.116-120",
+   "evidence": [
+    5,
+    99,
+    102,
+    103,
+    343,
+    344,
+    345,
+    346,
+    348,
+    350
+   ]
+  },
+  {
+   "idea": "self",
+   "weight": 2,
+   "stance": "Know your own nature and live consistently with it.",
+   "note": "Within the limits of common human nature, each person should follow his own bent. Actors choose the parts that suit them, and we should do likewise. Copying others destroys consistency. Cato was bound to die where more pliable men were not.",
+   "positions": [
+    "know"
+   ],
+   "where": "Off. 1.107-117; 1.146",
+   "evidence": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    137
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "weight": 2,
+   "stance": "Eloquence exists to protect people and serve society.",
+   "note": "Wise speech is better than silent speculation because it benefits others. Eloquence wins glory, above all in defending clients, and turning it against the innocent is criminal. An advocate may sometimes plead what is merely plausible. Conversation deserves rules as oratory does.",
+   "positions": [
+    "eloquence",
+    "true",
+    "political"
+   ],
+   "where": "Off. 1.132-134; 1.156; 2.48-51; 2.66",
+   "evidence": [
+    128,
+    129,
+    152,
+    198,
+    199,
+    200,
+    214
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 2,
+   "stance": "Friendship between good people is the noblest bond.",
+   "note": "Good people of like character become one through friendship. Nature makes us love those we believe virtuous. Yet a friend's claims stop at country, oath and conscience. Friendship cannot exist if it is sought only for pleasure or advantage.",
+   "positions": [
+    "friendship"
+   ],
+   "where": "Off. 1.55-56; 2.30-32; 3.43-46; 3.118",
+   "evidence": [
+    56,
+    182,
+    184,
+    272,
+    274,
+    347
+   ]
+  },
+  {
+   "idea": "labor",
+   "weight": 2,
+   "stance": "Life depends on human work, but wage labor is servile.",
+   "note": "Book II argues that health, navigation, farming and nearly all goods need the cooperation of human hands. Book I ranks occupations by fitness for a free man. Manual wage work and petty retail are called vulgar, and wages a pledge of slavery.",
+   "positions": [
+    "slavish",
+    "dignity"
+   ],
+   "where": "Off. 1.150-151; 2.12-15",
+   "evidence": [
+    142,
+    143,
+    145,
+    146,
+    167,
+    168
+   ]
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "entries": [
+  {
+   "idea": "animal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    17,
+    21,
+    29,
+    31,
+    33
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    41,
+    62,
+    63,
+    83,
+    86
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    38,
+    92,
+    116
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    7,
+    53,
+    58
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    45,
+    72
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    43,
+    44,
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "idea": "medicine",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    36,
+    37,
+    66,
+    76,
+    92
+   ]
+  },
+  {
+   "idea": "quantity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    46,
+    50,
+    59,
+    64
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "nature",
+   "weight": 3,
+   "stance": "Nature does nothing in vain and outranks every ancient authority.",
+   "note": "Nature gives a heart only where one is needed. She adds a right ventricle to send blood through the lungs. Against defenders of Galen, Harvey answers that nothing is older or of higher authority than nature.",
+   "positions": [
+    "order",
+    "norm"
+   ],
+   "where": "ch. 6-8; ch. 17; Second Disquisition to Riolan; Letters I and IV",
+   "evidence": [
+    34,
+    37,
+    41,
+    81,
+    115,
+    137,
+    149
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 3,
+   "stance": "Knowledge of nature begins in the senses, not in authority.",
+   "note": "Harvey tells Riolan that every definite idea originates in the senses. Those without anatomical experience cannot judge its conclusions. A fact may be accepted while its cause is unknown, so ignorance of the purpose of circulation is no objection to it.",
+   "positions": [
+    "senses"
+   ],
+   "where": "First and Second Disquisitions to Riolan; Letter IV",
+   "evidence": [
+    89,
+    99,
+    113,
+    114,
+    125,
+    145
+   ]
+  },
+  {
+   "idea": "science",
+   "weight": 3,
+   "stance": "Experiment has higher authority than deduction from probable causes.",
+   "note": "Harvey says he establishes his propositions by sense and experiment, not from probable principles. He faults Galen and Vesalius for prescribing a tube experiment without reporting a trial. He tells Slegel of a witnessed experiment on the blood's passage through the lungs.",
+   "positions": [
+    "experimental"
+   ],
+   "where": "Second Disquisition to Riolan; Letter II",
+   "evidence": [
+    106,
+    126,
+    133,
+    140
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "weight": 2,
+   "stance": "Reason must agree with sense, which decides last.",
+   "note": "Harvey refutes the breathing arteries by drawing out consequences that observation contradicts. He derives the circulation as necessary from argument and visible demonstration together. Following Aristotle, he trusts the senses over reason once things have been thoroughly examined.",
+   "positions": [
+    "demonstration"
+   ],
+   "where": "Introduction; ch. 9; ch. 12; ch. 14; Second Disquisition to Riolan",
+   "evidence": [
+    9,
+    45,
+    59,
+    66,
+    124
+   ]
+  },
+  {
+   "idea": "mechanics",
+   "weight": 2,
+   "stance": "Arteries swell because the heart forces blood into them.",
+   "note": "Arteries fill like leather bottles, not like bellows. Harvey compares the pulse to water driven by a forcing-pump. The auricles and ventricles move in succession like linked wheels in a machine, so quickly that they seem to move together.",
+   "positions": [],
+   "where": "Introduction; ch. 5; ch. 17; Second Disquisition to Riolan",
+   "evidence": [
+    11,
+    30,
+    80,
+    127
+   ]
+  },
+  {
+   "idea": "soul",
+   "weight": 2,
+   "stance": "Vital spirits are the blood's own power, not separate substances.",
+   "note": "Harvey denies that an aerial spirit exists apart from the blood. Blood and spirit are one thing, like wine and its spirit. He says physicians who cannot find a cause invoke spirits, as the unlearned invoke God.",
+   "positions": [],
+   "where": "Second Disquisition to Riolan",
+   "evidence": [
+    109,
+    110,
+    111
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 1,
+   "stance": "Passions of the mind reach the heart and alter the body.",
+   "note": "Pain, pleasure, hope and fear agitate the heart, change the pulse and can breed disease. Fear checks a patient's bleeding, and recovered courage restores it. One man who concealed his hatred and spite developed a fatal disease of the heart.",
+   "positions": [
+    "bodily"
+   ],
+   "where": "ch. 12; ch. 15; Second Disquisition to Riolan",
+   "evidence": [
+    61,
+    71,
+    119,
+    120
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "weight": 1,
+   "stance": "The king is to his kingdom what the heart is to the body.",
+   "note": "The dedication to King Charles calls the king the heart of the republic and the source of its power. Chapter 17 reverses the comparison. There the heart rules the body like a prince who holds the highest authority.",
+   "positions": [],
+   "where": "Dedication to King Charles; ch. 17",
+   "evidence": [
+    1,
+    2,
+    84
+   ]
+  }
+ ]
+}

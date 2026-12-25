@@ -1,0 +1,350 @@
+{
+ "entries": [
+  {
+   "idea": "angel",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    13,
+    73,
+    79,
+    93,
+    126
+   ]
+  },
+  {
+   "idea": "astronomy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    114,
+    115,
+    116
+   ]
+  },
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    128,
+    129,
+    213
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    55,
+    124,
+    132,
+    152,
+    167
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    38,
+    39,
+    153
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    8,
+    53,
+    110,
+    208
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    57,
+    58,
+    107,
+    116,
+    118,
+    142
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    40,
+    43,
+    206,
+    207,
+    216
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    89,
+    90,
+    199
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    62,
+    125,
+    127,
+    147,
+    148
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    37,
+    106,
+    128
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    9,
+    51
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    70,
+    72,
+    113
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    142,
+    147,
+    148,
+    149,
+    152
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "partly",
+   "problem": "The last sentence garbles Adam's words to Eve: he says the will is free when it obeys reason, and that the danger lies within because reason may be deceived by apparent good.",
+   "stance": "Sufficient to have stood, though free to fall.",
+   "note": "The Father says he made man able to stand, and that only chosen obedience has worth. Raphael warns Adam that standing or falling rests with him. Adam tells Eve that the will is free in obeying reason, but reason may be deceived.",
+   "evidence": [
+    38,
+    75,
+    127,
+    136
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "justice",
+   "weight": 3,
+   "stance": "Justice must be satisfied, but mercy may pay its price.",
+   "note": "The Father says man must die or justice must, unless another willingly pays death for death. The Son offers himself, and later judges the pair by tempering justice with mercy. Adam questions endless woe, then concedes that God may justly punish him.",
+   "positions": [
+    "mercy",
+    "divine"
+   ],
+   "where": "PL Books 3, 10 and 12",
+   "evidence": [
+    42,
+    43,
+    154,
+    163,
+    206
+   ]
+  },
+  {
+   "idea": "government",
+   "weight": 3,
+   "stance": "Rule belongs to the Creator and to the worthiest.",
+   "note": "God appoints the Son head of the angels. Satan objects that equals in freedom cannot be ruled by a monarch. Abdiel answers that creatures cannot dispute their Maker's right, and that God and nature bid obedience to a worthier ruler.",
+   "positions": [
+    "divine",
+    "by-virtue"
+   ],
+   "where": "PL Books 3, 5 and 6",
+   "evidence": [
+    45,
+    78,
+    80,
+    81,
+    89,
+    100
+   ]
+  },
+  {
+   "idea": "life-death",
+   "weight": 3,
+   "stance": "Death enters through sin and becomes a mercy.",
+   "note": "Death is born of Satan and Sin at Hell's gates. After the fall Adam longs to die, yet rejects suicide. God calls death a final remedy, since immortality would prolong woe. Michael counsels Adam neither to love nor hate life, but live well.",
+   "positions": [
+    "mortality"
+   ],
+   "where": "PL Books 2, 10, 11 and 12",
+   "evidence": [
+    33,
+    164,
+    170,
+    178,
+    186,
+    213
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 3,
+   "stance": "True worship is inward; no power may force conscience.",
+   "note": "The Paradise of Fools receives pilgrims, friars and relics as empty works. Michael teaches that no place is holy without devotion, and that justification comes by faith. He condemns clergy who use secular power to force spiritual laws on consciences.",
+   "positions": [
+    "inner",
+    "faith-alone",
+    "tolerance"
+   ],
+   "where": "PL Books 3, 11 and 12",
+   "evidence": [
+    47,
+    195,
+    205,
+    209,
+    210
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 2,
+   "stance": "War settles nothing, and conquest is wrongly called glory.",
+   "note": "Moloch urges open war, while Satan prefers fraud. The war in Heaven grows to artillery and ruinous disorder, and God says war has done all it can. Michael later calls conquerors destroyers and plagues of men, though the world honors their slaughter.",
+   "positions": [
+    "folly",
+    "tragedy"
+   ],
+   "where": "PL Books 1, 2, 6 and 11",
+   "evidence": [
+    15,
+    20,
+    30,
+    97,
+    98,
+    190,
+    191
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "weight": 2,
+   "stance": "Passion's inward rule brings on outward tyrants, without excusing them.",
+   "note": "Michael describes an ambitious man who rejects fraternal equality and usurps dominion over his brethren. Adam replies that God gave no man lordship over men. Michael explains that when passions overthrow reason, God justly permits violent lords, but the tyrant remains guilty.",
+   "positions": [
+    "soul",
+    "hybris"
+   ],
+   "where": "PL Book 12; tyrant's plea in Book 4",
+   "evidence": [
+    59,
+    197,
+    198,
+    199,
+    200
+   ]
+  },
+  {
+   "idea": "world",
+   "weight": 2,
+   "stance": "God made an ordered world out of Chaos.",
+   "note": "Satan crosses Chaos, where unformed elements war and Chance governs. Uriel recalls order springing from disorder at God's word. Raphael tells how the Son took golden compasses, set bounds to the universe and separated its matter according to kind.",
+   "positions": [
+    "ordered"
+   ],
+   "where": "PL Books 2, 3 and 7",
+   "evidence": [
+    35,
+    36,
+    50,
+    111
+   ]
+  },
+  {
+   "idea": "matter",
+   "weight": 2,
+   "stance": "All things are one first matter in graded forms.",
+   "note": "Raphael, sharing a meal with Adam, teaches that all things proceed from God and are made of one first matter with various forms and degrees. Body can be refined upward into spirit. Angels themselves eat, turning corporeal food into incorporeal substance.",
+   "positions": [],
+   "where": "PL Book 5, Raphael's talk with Adam",
+   "evidence": [
+    70,
+    71,
+    73
+   ]
+  }
+ ]
+}

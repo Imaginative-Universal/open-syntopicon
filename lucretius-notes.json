@@ -1,0 +1,2349 @@
+{
+ "parts": 12,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "notes": [
+  {
+   "idea": "love",
+   "where": "Book I, Proem, par. 8",
+   "quote": "for all of living things Through thee alone are evermore conceived, Through thee are risen to visit the great sun",
+   "stance": "Lucretius invokes Venus as the generative power of love through which every living kind is conceived and renewed.",
+   "position": "cosmic",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book I, Proem, par. 8",
+   "quote": "Lull to a timely rest O'er sea and land the savage works of war, For thou alone hast power with public peace",
+   "stance": "Lucretius prays Venus to subdue Mars through love and give the Romans peace, since troubled times hinder untroubled thought.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book I, Proem, par. 9",
+   "quote": "A Greek it was who first opposing dared Raise mortal eyes that terror to withstand",
+   "stance": "Lucretius holds that Religion crushed humankind until a Greek, by understanding nature's limits, defeated it and raised humanity to heaven.",
+   "position": "superstition",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, Proem, par. 10",
+   "quote": "Chiefly because our pauper-speech must find Strange terms to fit the strangeness of the thing",
+   "stance": "Lucretius says Latin is too poor for Greek discoveries and must coin new terms to express them in verse.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book I, Proem, par. 11",
+   "quote": "'tis that same religion oftener far Hath bred the foul impieties of men",
+   "stance": "Lucretius answers the charge of impiety by arguing that religion itself breeds crimes, as in the sacrifice of Agamemnon's daughter.",
+   "position": "superstition",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book I, Proem, par. 12",
+   "quote": "if men but knew Some fixed end to ills, they would be strong By some device unconquered to withstand Religions",
+   "stance": "Lucretius holds that dread of eternal pain after death, born of ignorance about the soul, leaves people helpless before seers.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book I, Substance is Eternal, par. 14",
+   "quote": "seeing in land and sky So much the cause whereof no wise they know, Men think Divinities are working there.",
+   "stance": "Lucretius holds that fear and belief in divine agency come from ignorance of natural causes, and that nature works without gods.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, Substance is Eternal, par. 14",
+   "quote": "Which, teaching us, hath this exordium: Nothing from nothing ever yet was born.",
+   "stance": "Lucretius lays down as the starting point of natural inquiry that nothing comes from nothing, and argues it from the regularity of births.",
+   "position": "origin",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, Substance is Eternal, par. 14",
+   "quote": "And all from all cannot become, because In each resides a secret power its own.",
+   "stance": "Lucretius argues that each thing arises regularly from fixed seeds with their own powers, not from anything at random.",
+   "position": "order",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, Substance is Eternal, par. 14",
+   "quote": "Thus naught of what so seems Perishes utterly, since Nature ever Upbuilds one thing from other",
+   "stance": "Lucretius holds that nothing is annihilated: things dissolve into primal bodies, from which nature builds new things through others' deaths.",
+   "position": "atoms",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, Substance is Eternal, par. 16",
+   "quote": "Yet these must be corporeal at the base, Since thus they smite the senses",
+   "stance": "Lucretius argues from visible effects such as wind, evaporation and wear that nature works through bodies too small to see.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book I, The Void, pars. 18-20",
+   "quote": "There's place intangible, a void and room. For were it not, things could in nowise move",
+   "stance": "Lucretius argues that void must exist, since without it nothing could move, penetrate other things or differ in weight.",
+   "position": "void",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book I, The Void, par. 21",
+   "quote": "Thus thou thyself in themes like these alone Can hunt from thought to thought",
+   "stance": "Lucretius tells Memmius that from a few traces the mind can track hidden truth by inference, as hounds track beasts.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book I, Nothing Exists per se except Atoms and the Void, par. 23",
+   "quote": "All nature, then, as self-sustained, consists Of twain of things: of bodies and of void",
+   "stance": "Lucretius holds that only body and void exist in themselves, and no third nature is open to sense or reason.",
+   "position": "atoms",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Book I, Nothing Exists per se except Atoms and the Void, par. 24",
+   "quote": "A property is that which not at all Can be disjoined and severed from a thing Without a fatal dissolution",
+   "stance": "Lucretius distinguishes inseparable properties from accidents like slavery, wealth and war, which come and go while nature stays the same.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Book I, Nothing Exists per se except Atoms and the Void, par. 24",
+   "quote": "Even time exists not of itself; but sense Reads out of things what happened long ago",
+   "stance": "Lucretius holds that time has no independent existence and is perceived only through the motion and rest of things.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book I, Character of the Atoms, pars. 26-30",
+   "quote": "There are, then, certain bodies, possessed of power To vary forever the empty and the full",
+   "stance": "Lucretius argues that the primal seeds are solid, voidless, indestructible bodies, without which things could not be replenished or keep fixed kinds.",
+   "position": "atoms",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Book I, Character of the Atoms, par. 30",
+   "quote": "Since Nature hath inviolably decreed What each can do, what each can never do",
+   "stance": "Lucretius holds that living kinds keep fixed limits and traits across generations because their underlying matter is unchangeable.",
+   "position": "fixity",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book I, Character of the Atoms, par. 34",
+   "quote": "were there not a minimum, The smallest bodies would have infinites, Since then a half-of-half could still be halved",
+   "stance": "Lucretius denies endless divisibility, arguing that there are partless minimums, or else the least thing would equal the whole in infinite parts.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, Confutation of Other Philosophers, par. 36",
+   "quote": "For dolts are ever prone That to bewonder and adore which hides Beneath distorted words",
+   "stance": "Lucretius attacks Heraclitus's dark style, saying fools mistake obscure or prettily sounding words for truth.",
+   "position": "abuse",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book I, Confutation of Other Philosophers, par. 37",
+   "quote": "what More certain than our senses can there be Whereby to mark asunder error and truth?",
+   "stance": "Lucretius holds the senses to be the surest test of truth, so Heraclitus refutes himself by trusting them only about fire.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Book I, [39]",
+   "quote": "First, because, banishing the void from things, They yet assign them motion, and allow Things soft and loosely textured to exist",
+   "stance": "Lucretius faults Empedocles and his like for denying void while still affirming motion and soft bodies, which require it.",
+   "position": "void",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book I, [40]",
+   "quote": "But primal germs in bringing things to birth Must have a latent, unseen quality, Lest some outstanding alien element Confuse",
+   "stance": "Lucretius argues that the four elements cannot be primal, since true first bodies must lack the manifest qualities of the things they compose.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book I, [41]",
+   "quote": "For change in anything from out its bounds Means instant death of that which was before.",
+   "stance": "Lucretius holds that something immutable must underlie all change, which comes from unchanging bodies being added, withdrawn and reordered, or else things would perish into nothing.",
+   "position": "atoms",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book I, [42]",
+   "quote": "Nay, thou beholdest in our verses here Elements many, common to many worlds",
+   "stance": "As the same letters in new orders make different words, the same primal bodies in different arrangements, positions and motions make all different things.",
+   "position": "atoms",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book I, [44]",
+   "quote": "'Tis thine to know things are not mixed with things Thuswise; but seeds, common to many things, Commixed in many ways",
+   "stance": "Lucretius rejects Anaxagoras's view that everything is mixed in everything, holding instead that common seeds lie variously combined in things.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book I, [47]",
+   "quote": "To touch it with sweet honey of the Muse-- If by such method haply I might hold The mind of thee",
+   "stance": "The poet says verse sweetens a seemingly bitter doctrine, like honey on a cup of wormwood, so that the reader may take it in and be healed.",
+   "position": "teaches",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book I, [47]",
+   "quote": "since I teach concerning mighty things, And go right on to loose from round the mind The tightened coils of dread religion",
+   "stance": "Lucretius presents his teaching as freeing the mind from the constraining bonds of fearful religion.",
+   "position": "superstition",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book I, [49]",
+   "quote": "Now because Confess we must there's naught beside the sum, There's no beyond, and so it lacks all end.",
+   "stance": "Lucretius argues that the universe is boundless, since nothing lies outside it to limit it and a spear thrown from any supposed edge must either fly on or be blocked by something beyond.",
+   "position": "universe",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book I, [49]",
+   "quote": "For of truth Neither by counsel did the primal germs 'Stablish themselves, as by keen act of mind",
+   "stance": "The ordered world arose without design, from atoms that through endless collisions tried every motion and combination until they fell into lasting arrangements.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book I, [50]",
+   "quote": "For centre none can be where world is still Boundless, nor yet, if now a centre were",
+   "stance": "Lucretius rejects the theory that all things press toward a world centre, with people living head downward on the other side, as impossible in a boundless void.",
+   "position": "atomist",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book II, [59]",
+   "quote": "O not to see that nature for herself Barks after nothing, save that pain keep off",
+   "stance": "Nature asks only freedom from bodily pain and a mind at ease without care or fear, which simple pleasures among friends supply as well as luxury.",
+   "position": "pleasure",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book II, [59]",
+   "quote": "naught There is more goodly than to hold the high Serene plateaus, well fortressed by the wise",
+   "stance": "The wise stand serenely above the struggle, looking down on those who wander and toil for rank and power in search of the road of life.",
+   "position": "way-of-life",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, [59]",
+   "quote": "Wherefore, since Treasure, nor rank, nor glory of a reign Avail us naught for this our body",
+   "stance": "Riches, rank and power do nothing for the body's ills and likewise nothing for the mind's cares and fears.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book II, [59]",
+   "quote": "This terror then, this darkness of the mind, Not sunrise with its flaring spokes of light",
+   "stance": "The fears and cares that haunt even kings are dispelled not by pomp or arms but only by understanding nature and her law.",
+   "position": "disturbance",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, [61]",
+   "quote": "And we observe how all flows on and off, As 'twere, with age-old time",
+   "stance": "All things waste and flow as atoms leave one body for another, yet the total stays the same through perpetual exchange.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book II, [62]",
+   "quote": "For since they wander through the void inane, All the primordial germs of things must needs Be borne along",
+   "stance": "Atoms never rest but move perpetually through the void, either by their own weight or by blows from other atoms.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, [62]-[63]",
+   "quote": "For far beneath the ken of senses lies The nature of those ultimates of the world",
+   "stance": "Atomic motion is hidden from the senses, but dust dancing in a sunbeam signals it, and distance shows how moving things can appear at rest.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book II, [65]",
+   "quote": "That in no wise the nature of the world For us was builded by a power divine-- So great the faults",
+   "stance": "Lucretius denies that gods made the world for humanity, citing the great faults with which it is burdened.",
+   "position": "remote",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book II, [66]",
+   "quote": "nothing corporeal Of its own force can e'er be upward borne, Or upward go",
+   "stance": "All bodies, fire included, tend downward by their own weight and rise only when some other force presses them up.",
+   "position": "natural-violent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book II, [67]",
+   "quote": "at scarce determined times, In scarce determined places, from their course Decline a little",
+   "stance": "Falling atoms swerve slightly at undetermined times and places, without which there would be no collisions and nature could have created nothing.",
+   "position": "swerve",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Book II, [68]",
+   "quote": "Wherefore all, With equal speed, though equal not in weight, Must rush, borne downward through the still inane.",
+   "stance": "Lucretius holds that the unresisting void lets all bodies fall at equal speed, so heavier atoms cannot overtake and strike lighter ones.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book II, [69]",
+   "quote": "Whence this free will for creatures o'er the lands, Whence is it wrested from the fates",
+   "stance": "Lucretius argues that living creatures have a free will, shown when the mind itself starts motion, and that the atoms' swerve accounts for it.",
+   "position": "free",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book II, [69]",
+   "quote": "But that man's mind itself in all it does Hath not a fixed necessity within",
+   "stance": "Lucretius holds that the mind escapes fixed necessity because of a slight swerve of atoms at no fixed time or place.",
+   "position": "contingent",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book II, [69]",
+   "quote": "Thou must admit, besides all blows and weight, Some other cause of motion",
+   "stance": "Since nothing comes from nothing, the power of free action requires a cause in the atoms beyond weight and impact, so that causes do not follow in an unbroken chain.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, [70]",
+   "quote": "The sum of things there is no power can change, For naught exists outside",
+   "stance": "The total stock of matter and its motions is constant, so what was begotten before will be begotten again on the same terms.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, [73]",
+   "quote": "the orphaned mother, Ranging meanwhile green woodland pastures round, Knows well the footprints, pressed by cloven hoofs",
+   "stance": "Animals recognize their own young as individuals and grieve for their loss, no less than human beings know one another.",
+   "position": "kinship",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book II, [73]",
+   "quote": "Thou'lt see that no one kernel in one kind Is so far like another",
+   "stance": "No two members of a kind are exactly alike, because natural things are not made by hand after a single pattern.",
+   "position": "individual",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, [76]",
+   "quote": "whatsoever Can touch the senses pleasingly are made Of smooth and rounded elements",
+   "stance": "Pleasant and painful sensations arise from the smooth or rough shapes of the atoms that strike the senses, all sense being a form of touch.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book II, [78]",
+   "quote": "these primal germs Vary, yet only with finite tale of shapes.",
+   "stance": "Atoms have a great but finite number of shapes, since infinitely many shapes would require some atoms of immense size.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book II, [81]",
+   "quote": "'Tis therefore manifest that primal germs, Are infinite in any class thou wilt",
+   "stance": "Atoms of each shape must be infinite in number, or they could never meet in the vast ocean of matter to form and feed things.",
+   "position": "universe",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book II, [82]",
+   "quote": "Nor can those motions that bring death prevail Forever, nor eternally entomb The welfare of the world",
+   "stance": "Motions of destruction and of birth wage an everlasting and evenly matched war, so that every day joins infants' cries with funeral laments.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book II, [86]",
+   "quote": "For all the gods must of themselves enjoy Immortal aeons and supreme repose, Withdrawn from our affairs, detached, afar",
+   "stance": "Lucretius rejects the myth of the Great Mother because the gods live untouched by human affairs, anger or gifts.",
+   "position": "remote",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book II, [86]",
+   "quote": "Let us permit to go on calling earth Mother of Gods, if only he will spare To taint his soul",
+   "stance": "Divine names and images may serve as figures for natural things, provided one does not let them infect the mind with religion.",
+   "position": "allegory",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, [89]",
+   "quote": "All are from fixed seed and fixed dam Engendered and so function as to keep Throughout their growth their own ancestral type.",
+   "stance": "Not every combination is possible: a fixed law of seed and nourishment keeps kinds true, so no chimaeras or half-beasts are born.",
+   "position": "order",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Book II, [91]",
+   "quote": "Elements many, common to many words, Thou seest, though yet 'tis needful to confess The words and verses differ",
+   "stance": "As different words are made from shared letters, different things are made from many shared atoms differently combined.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Book II, [93]",
+   "quote": "For matter's bodies own no hue the least-- Or like to objects or, again, unlike.",
+   "stance": "Atoms have no colour; colour arises in compounds from the shapes, positions and motions of colourless bodies.",
+   "position": "primary-secondary",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book II, [96]",
+   "quote": "Since an immutable somewhat must remain, Lest all things utterly be brought to naught.",
+   "stance": "Something unchanging must underlie all change, so the atoms cannot have changeable qualities such as colour.",
+   "position": "permanence",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book II, [99]",
+   "quote": "'Tis thine to know the atoms need not colour, But render forth sensations, as of touch, That vary with their varied forms.",
+   "stance": "Seeing colour is a kind of blow on the pupil, which colourless atoms of varied shape can produce.",
+   "position": "qualities",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, [101]",
+   "quote": "those the mind alert No less can apprehend than it can mark The things that lack some other qualities.",
+   "stance": "The mind can grasp bodies lacking colour or other sensible qualities, even though the eye cannot picture them.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book II, [104]",
+   "quote": "If still we wish under the world to lay Immortal ground-works, whereupon may rest The sum of weal and safety",
+   "stance": "The primal bodies must be free of all perishable qualities if they are to be the immortal foundation that keeps things from falling into nothing.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book II, [105]",
+   "quote": "whate'er we see possessing sense Must yet confessedly be stablished all From elements insensate.",
+   "stance": "Living, sensing things arise from insensate atoms, as worms from sodden earth and food turning into bodies show, given the right arrangement and motion.",
+   "position": "atoms",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book II, [109]",
+   "quote": "for all sense is linked With flesh, and thews, and veins--and such, we see, Are fashioned soft and of a mortal frame.",
+   "stance": "Sensation belongs only to mortal, composite living bodies, so the everlasting atoms cannot themselves feel.",
+   "position": "material",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book II, [111]",
+   "quote": "senses can't in body be Before its living nature's been begot",
+   "stance": "Life and sensation exist only once scattered matter has been combined into the vital motions that kindle and guard each living thing.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book II, 115",
+   "quote": "Cannot those things which we perceive to have Their own sensation be composed as well Of intermixed seeds quite void of sense?",
+   "stance": "Lucretius argues that sentient beings can be made of insensate atoms, since otherwise the atoms would need further sentient elements without end.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book II, 117",
+   "quote": "Nor thus doth death So far annihilate things that she destroys The bodies of matter; but she dissipates Their combinations",
+   "stance": "Death and birth only dissolve and recombine lasting atoms, whose arrangement and motions give things their changing forms, colours and sensations.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book II, 118",
+   "quote": "It matters much with what and in what order Each element is set: the same denote Sky, and the ocean",
+   "stance": "As the same letters spell different words, the same atoms make different things according to their order, position, motion and shape.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book II, 119",
+   "quote": "Nor wonderful so far, but all mankind Little by little abandon their surprise.",
+   "stance": "Familiarity dulls wonder even at the heavens, so a doctrine should be judged by reason and not rejected for its novelty.",
+   "position": "deadening",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book II, 120",
+   "quote": "throughout the universe End is there none--as I have taught, as too The very thing of itself declares aloud",
+   "stance": "The universe is boundless on every side, with infinite space and innumerable atoms in everlasting motion.",
+   "position": "universe",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book II, 120",
+   "quote": "even as seeds of things By innate motion chanced to clash and cling-- After they'd been in many a manner driven Together at random, without design",
+   "stance": "Our world arose without design from the random collisions and combinations of atoms.",
+   "position": "swerve",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book II, 121",
+   "quote": "'Tmust be confessed in other realms there are Still other worlds, still other breeds of men",
+   "stance": "Infinite matter and space with the same natural powers must produce other inhabited worlds, for nothing in nature is one of a kind.",
+   "position": "many",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book II, 123",
+   "quote": "Then Nature, delivered from every haughty lord, And forthwith free, is seen to do all things Herself and through herself",
+   "stance": "The serene gods do not govern the immeasurable universe, and thunderbolts that strike the blameless and spare the guilty show no divine rule.",
+   "position": "remote",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book II, 125",
+   "quote": "Thus, too, the ramparts of the mighty world On all sides round shall taken be by storm, And tumble to wrack",
+   "stance": "The world, like a living body, grows, ages and will be destroyed when it loses more matter than it can replace.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book II, 125",
+   "quote": "Its age is broken and the earth, outworn With many parturitions, scarce creates The little lives",
+   "stance": "The earth is past its prime and yields less for more toil, though the grumbling farmer fails to see that this is natural decay.",
+   "position": "decline",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book III, 128",
+   "quote": "For soon as ever thy planning thought that sprang From god-like mind begins its loud proclaim Of nature's courses, terrors of the brain Asunder flee",
+   "stance": "Lucretius hails his master's philosophy of nature as the discovery that dispels terror and lays the universe open to view.",
+   "position": "therapy",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book III, 129",
+   "quote": "Forgetful that this fear is font of cares, This fear the plague upon their sense of shame",
+   "stance": "Fear of death and Acheron lies behind greed, ambition, envy, betrayal and even suicide, and only the study of nature can dispel it.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book III, 129",
+   "quote": "and in bitter case Turn much more keenly to religion.",
+   "stance": "Those who boast of having no fear of death reveal in adversity, by turning to sacrifices, that their boast was not real belief.",
+   "position": "superstition",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book III, 131",
+   "quote": "Therefore a vital heat and wind there is Within the very body, which at death Deserts our frames.",
+   "stance": "Against the harmony theory, Lucretius holds that mind and soul are actual parts of a person, not a state of the body.",
+   "position": "material",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book III, 133",
+   "quote": "So nature of mind must be corporeal, since From stroke and spear corporeal 'tis in throes.",
+   "stance": "Mind and soul are bodily because they move the body by contact and suffer from its wounds.",
+   "position": "embodied",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book III, 135",
+   "quote": "So unto these Must added be a somewhat, and a fourth; That somewhat's altogether void of name",
+   "stance": "The soul is a blend of heat, wind, air and a nameless, finest fourth substance that first starts the motions of sensation.",
+   "position": "material",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book III, 136",
+   "quote": "But more of hot have they whose restive hearts, Whose minds of passion quickly seethe in rage",
+   "stance": "Temperaments of anger, fear and calm come from the proportion of heat, wind and air in the soul.",
+   "position": "bodily",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book III, 136",
+   "quote": "Are still so slight that naught prevents a man From living a life even worthy of the gods.",
+   "stance": "Reason cannot wholly erase inborn temperament, but what remains is too slight to prevent anyone from living a godlike life.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book III, 137",
+   "quote": "With seeds so intertwined even from birth, They're dowered conjointly with a partner-life",
+   "stance": "Body and soul share common roots, have sensation only together, and cannot be separated without the ruin of both.",
+   "position": "material",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book III, 138",
+   "quote": "For, since it is our very selves that see, No open portals undertake the toil.",
+   "stance": "Lucretius rejects the view that the eyes are mere doors for the mind, holding that the eyes themselves feel and see.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book III, 142",
+   "quote": "The soul no less is shed abroad and dies More quickly far, more quickly is dissolved Back to its primal bodies",
+   "stance": "Mind and soul are mortal, scattering like liquid from a shattered jar once the body can no longer hold them.",
+   "position": "denied",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book III, [143]",
+   "quote": "Therefore it suits that even the soul's dissolved, Like smoke, into the lofty winds of air;",
+   "stance": "Lucretius argues that since mind is born, grows and decays with the body, the soul too dissolves at death.",
+   "position": "material",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book III, [144]",
+   "quote": "If not that violent and impetuous wine Is wont to confound the soul within the body?",
+   "stance": "Lucretius argues from drunkenness and fits that bodily causes disorder the mind, so the mind is bodily and can perish.",
+   "position": "embodied",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book III, [146]",
+   "quote": "since we mark the mind itself is cured, Like the sick body, and restored can be By medicine, this is forewarning too",
+   "stance": "That medicine can alter and cure the mind is taken as evidence that the mind is mortal.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book III, [146]",
+   "quote": "For change of anything from out its bounds Means instant death of that which was before.",
+   "stance": "Lucretius holds that whatever changes beyond its limits ceases to be what it was, so the immortal cannot change.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book III, [148]",
+   "quote": "when the body's wrappings are unwound, And when the vital breath is forced without, The soul, the senses of the mind dissolve,--",
+   "stance": "Lucretius holds that soul and body can live and sense only in union, the body confining the soul's atoms so that they can produce sensation.",
+   "position": "material",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book III, [153]",
+   "quote": "Why can we not remember something, then, Of life-time spent before? why keep we not Some footprints",
+   "stance": "Lucretius rejects a pre-existing soul entering the body at birth, since we remember nothing of any earlier life.",
+   "position": "denied",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book III, [156]",
+   "quote": "because one certain power of mind that came From its own seed and breed waxes the same Along with all the body?",
+   "stance": "Lucretius explains each animal kind's temper by a mind born of its own seed, and rejects souls migrating between bodies.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book III, [158]",
+   "quote": "For, verily, the mortal to conjoin With the eternal, and to feign they feel Together, and can function each with each, Is but to dote",
+   "stance": "Lucretius calls it folly to suppose an immortal soul could be joined to a mortal body.",
+   "position": "denied",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book III, [159]",
+   "quote": "Even as the sum of sums eternal is, Without or place beyond whereto things may Asunder fly",
+   "stance": "Only solid atoms, void and the sum of all can be eternal, since nothing can break them or receive their fragments; the soul is none of these.",
+   "position": "everlasting",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book III, [164]",
+   "quote": "Therefore death to us Is nothing, nor concerns us in the least, Since nature of mind is mortal evermore.",
+   "stance": "Lucretius holds that death is nothing to us, because with no subject left no harm can reach us, just as none did before birth.",
+   "position": "nothing",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book III, [165]",
+   "quote": "nor marks That in true death there is no second self Alive and able to sorrow for self destroyed",
+   "stance": "Lucretius says fear for one's corpse comes from covertly imagining a surviving self that stands by and feels its fate.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book III, [168]",
+   "quote": "since thou cravest ever What's not at hand, contemning present good, That life has slipped away, unperfected",
+   "stance": "Nature, imagined speaking, rebukes the old man whose craving for what is absent has left his life unfulfilled; one should leave like a sated banqueter.",
+   "position": "restless",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book III, [168]",
+   "quote": "So one thing from another rises ever; And in fee-simple life is given to none, But unto all mere usufruct.",
+   "stance": "Life is only lent, and the old must give way so that their matter can make new generations.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book III, [174]",
+   "quote": "yet the mind, With a fore-fearing conscience, plies its goads And burns beneath the lash",
+   "stance": "Lucretius denies any Tartarus and locates its torments in this life, in fear of penalties and the lashes of a guilty conscience.",
+   "position": "inner",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book III, [170]",
+   "quote": "But, rather, in life an empty dread of Gods Urges mortality, and each one fears Such fall of fortune",
+   "stance": "Lucretius reads the infernal punishments as fables that stand for the empty fears, passions and ambitions of the living.",
+   "position": "superstition",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book III, [170]",
+   "quote": "For to seek after power--an empty name, Nor given at all--and ever in the search To endure a world of toil",
+   "stance": "Seeking public office and power from the populace is Sisyphus's futile labour.",
+   "position": "vanity",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "alienation",
+   "where": "Book III, [176]",
+   "quote": "In such a way Each human flees himself--a self in sooth, As happens, he by no means can escape;",
+   "stance": "Lucretius portrays restless people fleeing themselves from place to place because they do not know the cause of their sickness.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book III, [176]",
+   "quote": "Leaving all else, he'd study to divine The nature of things, since here is in debate Eternal time",
+   "stance": "Lucretius holds that studying nature is the remedy for unease and the most urgent concern, since our state for all time is at stake.",
+   "position": "therapy",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book III, [177]",
+   "quote": "when we've touched it, something else We long for; ever one equal thirst of life Grips us agape.",
+   "stance": "Lucretius holds that the lust for longer life is endless and futile, offering no new delight and shortening death not at all.",
+   "position": "restless",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book IV, Proem [180]",
+   "quote": "To expound our doctrine unto thee in song Soft-speaking and Pierian, and, as 'twere, To touch it with sweet honey of the Muse--",
+   "stance": "Lucretius says poetry is honey on the cup, making a bitter but healing doctrine acceptable to those who would shrink from it.",
+   "position": "teaches",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book IV, Proem [180]",
+   "quote": "since I teach concerning mighty things, And go right on to loose from round the mind The tightened coils of dread religion",
+   "stance": "Lucretius declares his aim is to free minds from the bonds of fearful religion.",
+   "position": "superstition",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book IV, [182]",
+   "quote": "nevermore may we Suppose that souls get loose from Acheron, Or shades go floating in among the living",
+   "stance": "Lucretius holds that apparitions of the dead are only material images, since body and mind perish together and nothing of us survives.",
+   "position": "denied",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book IV, [183]",
+   "quote": "There are, then, tenuous effigies of forms, Like unto them, which no one can divine When taken singly",
+   "stance": "Lucretius argues that bodies constantly shed thin films from their surfaces, too fine to be seen singly, which produce reflections and sight.",
+   "position": "qualities",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book IV, [184]",
+   "quote": "since primordials be So far beneath our senses, and much less E'en than those objects which begin to grow Too small",
+   "stance": "Lucretius argues from the minuteness of tiny creatures' organs that the first particles of things, and of soul and mind, are far below perception.",
+   "position": "atoms",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book IV, [193]",
+   "quote": "both touch and sight must be By one like cause aroused.",
+   "stance": "Lucretius holds that all sensation comes from a ceaseless bodily outflow from things, and that nothing can be seen without images striking the eyes.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book IV, [201]",
+   "quote": "'Tis after all the reasoning of mind That must decide; nor can our eyeballs know The nature of reality.",
+   "stance": "Lucretius holds that optical illusions do not convict the eyes, whose task is only to register light and shadow, while interpreting them belongs to the mind.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book IV, [201]",
+   "quote": "Deceives through mere opinions of the mind, Which we do add ourselves, feigning to see What by the senses are not seen",
+   "stance": "Lucretius locates error in what the mind adds to perception, and says separating plain fact from such additions is supremely hard.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book IV, [202]",
+   "quote": "if one suppose That naught is known, he knows not whether this Itself is able to be known",
+   "stance": "Lucretius rejects total scepticism as self-defeating, since the sceptic cannot even say how he knows what knowing and not knowing are.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book IV, [202]",
+   "quote": "from the senses first hath been create Concept of truth, nor can the senses be Rebutted.",
+   "stance": "Lucretius holds that the senses are the source of the concept of truth and its final criterion, none able to refute another.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book IV, [202]",
+   "quote": "For lest these be true, All reason also then is falsified.",
+   "stance": "Lucretius argues that reason springs wholly from the senses and so cannot overrule them without undermining itself.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book IV, [202]",
+   "quote": "but even our very life Would straightaway collapse, unless we dared To trust our senses",
+   "stance": "Lucretius argues that survival itself depends on trusting the senses, so it is better to give a faulty explanation than to abandon their evidence.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book IV, [204]-[206]",
+   "quote": "For confess we must Even voice and sound to be corporeal, Because they're able on the sense to strike.",
+   "stance": "Lucretius holds that voice and sound are bodies, because they strike the senses, can hurt, and drain the body of a long talker.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book IV, [208]",
+   "quote": "these spots The neighbouring country-side doth feign to be Haunts of the goat-foot satyrs and the nymphs",
+   "stance": "Lucretius explains tales of satyrs, nymphs and Pan as fables that country people build upon natural echoes.",
+   "position": "superstition",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book IV, [210]",
+   "quote": "only up to palate is the pleasure Coming from flavour; for in truth when down 'Thas plunged along the throat, no pleasure is",
+   "stance": "Lucretius holds that the pleasure of taste is confined to the palate, and that for nourishment the kind of food matters little if well digested.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Book IV, [213]-[215]",
+   "quote": "for him to whom 'Tis sweet, the smoothest particles must needs Have entered caressingly the palate's pores.",
+   "stance": "Lucretius explains why the same food tastes sweet to one and bitter to another by the fit between atomic shapes and bodily pores, which illness can alter.",
+   "position": "quantified",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book IV, [215]",
+   "quote": "Peculiar smell that leadeth each along To his own food or makes him start aback From loathsome poison",
+   "stance": "Lucretius holds that each kind of animal has its own sensitivity to odours, owing to differing seeds and pores, which preserves wild species.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book IV, para 216",
+   "quote": "Within the body of the cocks there be Some certain seeds, which, into lions' eyes Injected, bore into the pupils deep",
+   "stance": "Lucretius holds that the same object affects different creatures differently because its atomic seeds wound some sense organs and pass harmlessly through others.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book IV, para 218",
+   "quote": "since through body's pores They penetrate, and inwardly stir up The subtle nature of mind and smite the sense.",
+   "stance": "Lucretius holds that thought occurs when very fine images from outside penetrate the body and physically move the mind.",
+   "position": "embodied",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book IV, para 218",
+   "quote": "when images Of horse and man by chance have come together, They easily cohere, as aforesaid, At once, through subtle nature and fabric thin.",
+   "stance": "Lucretius explains imagined monsters such as Centaurs as chance combinations of real atomic films, not as perceptions of living beings.",
+   "position": "image",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book IV, para 219",
+   "quote": "And memory lies prone and languishes In slumber, nor protests that he, the man Whom the mind feigns to see alive",
+   "stance": "Lucretius holds that the dead seem alive in dreams because images still strike the mind while sense and memory cannot correct them.",
+   "position": "dream",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book IV, para 222",
+   "quote": "Yet know thou canst that, even in objects plain, If thou attendest not, 'tis just the same",
+   "stance": "Lucretius holds that eye and mind perceive sharply only what they prepare themselves to attend to, and lose the rest.",
+   "position": "attention",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book IV, para 224",
+   "quote": "Since naught is born in body so that we May use the same, but birth engenders use",
+   "stance": "Lucretius rejects purposive explanation of bodily organs: eyes, tongue and limbs existed before their use and were not made for it.",
+   "position": "mechanism",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book IV, para 226",
+   "quote": "Thereafter will arises; For no one starts to do a thing, before The intellect previsions what it wills",
+   "stance": "Lucretius holds that willing follows an image of the act striking the mind, which then moves soul and body mechanically.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book IV, para 227",
+   "quote": "Sleep chiefly comes when energy of soul Hath now been scattered through the frame, and part Expelled abroad",
+   "stance": "Lucretius explains sleep as the material soul being partly scattered, expelled or driven deeper, though never wholly gone while life lasts.",
+   "position": "material",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Book IV, para 229",
+   "quote": "And to whate'er pursuit A man most clings absorbed, or what the affairs On which we theretofore have tarried much",
+   "stance": "Lucretius holds that dreams replay waking pursuits, whose images keep finding open paths into the mind.",
+   "position": "dream",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book IV, para 229",
+   "quote": "nor only men, But soothly all the animals. Behold, Thou'lt see the sturdy horses, though outstretched, Yet sweating in their sleep",
+   "stance": "Lucretius holds that horses, dogs and birds dream of their waking pursuits just as humans do.",
+   "position": "continuity",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IV, para 232",
+   "quote": "But it behooves to flee those images; And scare afar whatever feeds thy love; And turn elsewhere thy mind",
+   "stance": "Lucretius advises curing fixation on one beloved, a festering wound, by dispersing desire among others and turning the mind elsewhere.",
+   "position": "madness",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book IV, para 233",
+   "quote": "For this same love it is the one sole thing Of which, the more we have, the fiercer burns The breast with fell desire.",
+   "stance": "Lucretius holds that erotic desire, unlike hunger or thirst, cannot be satisfied, since only flimsy images of the beloved can be taken in.",
+   "position": "lack",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IV, para 234",
+   "quote": "their duties Neglected languish and their honest name Reeleth sick, sick; and meantime their estates Are lost",
+   "stance": "Lucretius holds that passionate love wastes strength, duty, reputation and fortune, and is embittered by remorse and jealousy.",
+   "position": "madness",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IV, para 235",
+   "quote": "For so men do, Eyeless with passion, and assign to them Graces not theirs in fact.",
+   "stance": "Lucretius holds that passion blinds lovers, who rename the beloved's defects as charms, and that seeing clearly frees them.",
+   "position": "illusion",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book IV, para 235",
+   "quote": "So powerful to cast them unto snares And hold them bound. Wherefore again, again, Even as I say, there is a joint delight.",
+   "stance": "Lucretius argues from animal mating that sexual pleasure is shared by female and male, and women's desire is not always feigned.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book IV, para 236",
+   "quote": "for every birth Is from a twofold seed; and what's created Hath, of that parent which it is more like",
+   "stance": "Lucretius holds that mother and father both contribute seed, and that sex and likeness depend on their mixture, not on one parent alone.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book IV, para 237",
+   "quote": "And plague in vain godheads and sacred lots. For sterile are these men by seed too thick",
+   "stance": "Lucretius holds that sacrifices for fertility are useless because sterility has physical causes, not divine displeasure.",
+   "position": "superstition",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book IV, para 238",
+   "quote": "Long habitude can gender human love, Even as an object smitten o'er and o'er By blows",
+   "stance": "Lucretius holds that long familiarity and agreeable ways can produce love without beauty or any divine arrow.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book V, Proem, para 241",
+   "quote": "that plan of life Which now is called philosophy, and who By cunning craft, out of such mighty waves",
+   "stance": "Lucretius praises philosophy, as Epicurus found it, for bringing life out of storm and darkness into calm and light.",
+   "position": "therapy",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book V, Proem, para 241",
+   "quote": "But man's well-being was impossible Without a breast all free.",
+   "stance": "Lucretius holds that grain and wine are dispensable but well-being requires a mind cleared of fear and craving.",
+   "position": "pleasure",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book V, Proem, para 241",
+   "quote": "O then how great and keen the cares of lust That split the man distraught! How great the fears!",
+   "stance": "Lucretius holds that lust, fear, pride and greed are deadlier than mythic monsters and must be expelled by reasoned words.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book V, Proem, para 241",
+   "quote": "And from the mind expelled, by words indeed, Not arms, O shall it not be seemly him To dignify by ranking with the gods?",
+   "stance": "Lucretius holds that Epicurus, who conquered inner evils by words, deserves divine honour above Ceres, Bacchus or Hercules.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book V, 243",
+   "quote": "The covenant whereby all things are framed, How under that covenant they must abide Nor ever prevail to abrogate the aeons' Inexorable decrees",
+   "stance": "Lucretius holds that all things are framed under a fixed covenant of nature that nothing can ever abrogate.",
+   "position": "natural",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book V, 243",
+   "quote": "Again are hurried back unto the fears Of old religion and adopt again Harsh masters, deemed almighty",
+   "stance": "Lucretius holds that those who cannot explain the heavens, though they know the gods are carefree, fall back into religious fear and servitude.",
+   "position": "superstition",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book V, 244",
+   "quote": "the sight and touch, Whereby the opened highways of belief Lead most directly into human breast And regions of intelligence.",
+   "stance": "Lucretius holds that sight and touch are the most direct roads to belief, so what cannot be shown to them is hard to prove.",
+   "position": "senses",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book V, 245",
+   "quote": "Thus nature of mind cannot arise alone Without the body, nor have its being far From thews and blood.",
+   "stance": "Lucretius argues that mind has its fixed place in a body and cannot exist apart from it, so earth, sun and sky have no mind.",
+   "position": "embodied",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book V, 246",
+   "quote": "Or what new factor could, After so long a time, inveigle them-- The hitherto reposeful--to desire To change their former life?",
+   "stance": "Lucretius argues that the blessed, reposeful gods had no motive to make the world for human sake and could gain nothing from our gratitude.",
+   "position": "remote",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book V, 246",
+   "quote": "But whoso ne'er hath tasted love of life, And ne'er was in the count of living things, What hurts it him that he was never born?",
+   "stance": "Lucretius holds that never having been born would harm no one, though those once born cling to life while delight holds them.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book V, 246",
+   "quote": "That in no wise the nature of all things For us was fashioned by a power divine-- So great the faults it stands encumbered with.",
+   "stance": "Lucretius argues from the world's great faults that it was not divinely made for human beings.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book V, 246",
+   "quote": "did not human force oppose,-- Long wont for livelihood to groan and sweat Over the two-pronged mattock",
+   "stance": "Lucretius holds that only painful toil keeps nature from overrunning the soil, and even then crops are often destroyed.",
+   "position": "curse",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book V, 248",
+   "quote": "Like to the castaway of the raging surf, Lies naked on the ground, speechless, in want Of every help for life",
+   "stance": "Lucretius holds that the human infant is born more helpless than any beast, facing a life of many ills, while nature amply provides for animals.",
+   "position": "animal",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book V, 250",
+   "quote": "'Tis mine to know that also sky above And earth beneath began of old in time And shall in time go under to disaster.",
+   "stance": "Lucretius argues that because the world's chief parts are born and perish, the whole world had a beginning and will be destroyed.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, 255",
+   "quote": "Therefore it never Ceases to be engendered off of things And to return to things, since verily In constant flux do all things stream.",
+   "stance": "Lucretius holds that air, like water and light, is ceaselessly lost and replenished, for all things are in constant flux.",
+   "position": "flux",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Book V, 259",
+   "quote": "why, ere Theban war And obsequies of Troy, have other bards Not also chanted other high affairs?",
+   "stance": "Lucretius argues that the lack of records before the Theban and Trojan wars shows the world is recent, or else that catastrophes destroyed earlier ages and so prove it mortal.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book V, 259",
+   "quote": "Wherefore, even now some arts are being still Refined, still increased: now unto ships Is being added many a new device",
+   "stance": "Lucretius holds that the arts are still advancing, which shows that the world is young.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Book V, 260",
+   "quote": "Whatever abides eternal must indeed Either repel all strokes, because 'tis made Of solid body",
+   "stance": "Lucretius holds that only solid atoms, untouchable void and the sum of sums can be eternal, and the world is none of these, so it is mortal.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book V, 261",
+   "quote": "since battle so fiercely one with other The four most mighty members the world, Aroused in an all unholy war",
+   "stance": "Lucretius holds that the four great elements wage a balanced war that may one day end with one prevailing and the world undone.",
+   "position": "strife",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book V, 261",
+   "quote": "as forsooth we hear From songs of ancient poets of the Greeks-- A tale too far away from truth, meseems.",
+   "stance": "Lucretius rejects the poets' myth of Phaethon as far from truth and explains such catastrophes by surges of elemental particles.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book V, 263",
+   "quote": "Neither by counsel did the primal germs 'Stablish themselves, as by keen act of mind, Each in its proper place",
+   "stance": "Lucretius holds that the world arose without design, as atoms moving through immense time tried every combination until fitting ones met.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book V, 264",
+   "quote": "Portions began to fly asunder, and like With like to join, and to block out a world, And to divide its members",
+   "stance": "Lucretius holds that the ordered world separated out of a discordant mass of atoms as like joined with like and heavier matter settled below lighter.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book V, 269",
+   "quote": "For to such degree It matters always what the innate powers Of any given thing may be.",
+   "stance": "Lucretius holds that the earth rests on air without burdening it because the two were joined from the world's origin, as limbs are to a body.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, 271",
+   "quote": "Even several causes which 'tis possible Exist throughout the universal All; Of which yet one must be the cause even here",
+   "stance": "Lucretius offers several possible natural causes of stellar motion, holding that one must apply here but a cautious inquirer should not decide which.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book V, 272",
+   "quote": "Form too and bigness of the sun must look Even here from earth just as they really be",
+   "stance": "Lucretius holds that sun, moon and stars are about the size they appear to the senses.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, 274",
+   "quote": "great Democritus lays down: that ever The nearer the constellations be to earth The less can they by whirling of the sky Be borne along",
+   "stance": "Lucretius favours as most likely Democritus' mechanical account of the sun's and moon's courses by the weakening of the sky's whirl near earth.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book V, 274",
+   "quote": "Causes have ever worked in such a way, And where, even from the world's first origin, Thuswise have things befallen",
+   "stance": "Lucretius holds that the regular recurrence of heavenly and seasonal events follows from causes that have worked the same way since the world began.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, para 278",
+   "quote": "Why should the moon be able to shut out Earth from the light of sun, and on the side To earthward thrust",
+   "stance": "Lucretius holds that eclipses may arise from several causes, and that no single explanation should be asserted while others remain possible.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book V, para 277",
+   "quote": "As if, forsooth, the thing for which each fights, Might not alike be true,--or aught there were Wherefore thou mightest risk embracing one",
+   "stance": "Lucretius argues that rival astronomical explanations of the moon's phases may each be true, with no ground for embracing one over another.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Book V, para 280",
+   "quote": "Thus then the new Earth first of all put forth Grasses and shrubs, and afterward begat The mortal generations",
+   "stance": "Lucretius holds that plants and then animals were born from the young earth itself, without falling from the sky or rising from the sea.",
+   "position": "no-design",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book V, para 281",
+   "quote": "All things depart; Nature she changeth all, compelleth all To transformation.",
+   "stance": "Lucretius holds that nothing persists like itself, since the ages change the whole world and earth passes from one state to another.",
+   "position": "flux",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Book V, para 282",
+   "quote": "in vain, Since Nature banned with horror their increase, And powerless were they to reach unto The coveted flower of fair maturity",
+   "stance": "Lucretius holds that the early earth produced malformed creatures that died out because they could not feed, mature or reproduce.",
+   "position": "selection",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Book V, para 283",
+   "quote": "Even from their earliest age preserved alive By cunning, or by valour, or at least By speed of foot or wing.",
+   "stance": "Lucretius holds that surviving kinds endured through cunning, courage, speed or usefulness to man, while defenceless kinds perished.",
+   "position": "struggle",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book V, para 284",
+   "quote": "But Centaurs ne'er have been, nor can there be Creatures of twofold stock and double frame",
+   "stance": "Lucretius denies that hybrid monsters ever existed, since each kind has its own growth and nature under nature's fixed law.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book V, para 286",
+   "quote": "And whilst so many lustrums of the sun Rolled on across the sky, men led a life After the roving habit of wild beasts.",
+   "stance": "Lucretius holds that early humans were hardier and lived like wild beasts, without farming, fire, clothing or law.",
+   "position": "animal",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book V, para 289",
+   "quote": "'twas then that lack of food gave o'er Men's fainting limbs to dissolution: now 'Tis plenty overwhelms.",
+   "stance": "Lucretius holds that primitive life was no deadlier than civilised life, which has exchanged old dangers for war, shipwreck, excess and poison.",
+   "position": "doubted",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book V, para 293",
+   "quote": "And Love reduced their shaggy hardiness; And children, with the prattle and the kiss, Soon broke the parents' haughty temper down.",
+   "stance": "Lucretius holds that living together as mates and having children first softened the human race.",
+   "position": "love",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, para 293",
+   "quote": "Then, too, did neighbours 'gin to league as friends, Eager to wrong no more or suffer wrong",
+   "stance": "Lucretius traces early justice to neighbours' agreements neither to harm nor be harmed, with compassion for the weak, without which humanity would have perished.",
+   "position": "contract",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book V, para 295",
+   "quote": "Abounding riches, if with mind content He lived by thrift; for never, as I guess, Is there a lack of little",
+   "stance": "Lucretius holds that the discovery of gold displaced strength and beauty, but true riches are a contented mind living on little.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book V, para 295",
+   "quote": "So better far in quiet to obey, Than to desire chief mastery of affairs And ownership of empires.",
+   "stance": "Lucretius holds that the struggle for glory and power is vain and perilous, drawing envy's thunderbolt, and that quiet obedience is better.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book V, para 296",
+   "quote": "For humankind, o'er wearied with a life Fostered by force, was ailing from its feuds; And so the sooner of its own free will Yielded",
+   "stance": "Lucretius holds that after kings fell and mobs strove, people weary of violence willingly founded magistrates and submitted to laws.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book V, para 296",
+   "quote": "For one who violates by ugly deeds The bonds of common peace to pass a life Composed and tranquil.",
+   "stance": "Lucretius holds that the wrongdoer cannot live in peace, because fear of discovery and punishment haunts him.",
+   "position": "inner",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book V, para 297",
+   "quote": "But nature 'twas Urged men to utter various sounds of tongue And need and use did mould the names of things",
+   "stance": "Lucretius holds that language arose from nature and need, as animals voice their feelings, and that no single inventor assigned names.",
+   "position": "origin",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book V, para 298",
+   "quote": "Therefore 'twas Men would take refuge in consigning all Unto divinities, and in feigning all Was guided by their nod.",
+   "stance": "Lucretius explains religion as arising from visions of mighty beings and from ignorance of the causes of the heavens' order.",
+   "position": "superstition",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book V, para 299",
+   "quote": "But rather this: To look on all things with a master eye And mind at peace.",
+   "stance": "Lucretius holds that true piety is not ritual prostration or sacrifice but contemplating all things with a tranquil mind.",
+   "position": "inner",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book V, para 299",
+   "quote": "nor yet to dew Altars with profuse blood of four-foot beasts, Nor vows with vows to link.",
+   "stance": "Lucretius rejects veiled prayers, prostrations, blood sacrifice and vows as no part of true piety.",
+   "position": "empty",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book V, para 299",
+   "quote": "What man is there whose mind with dread of gods Cringes not close, whose limbs with terror-spell Crouch not together",
+   "stance": "Lucretius observes that thunder, storm and earthquake, when causes are unknown, drive even kings to fear the gods' power.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Book V, para 300",
+   "quote": "yield to the forgers tools and give them power To chop the forest down, to hew the logs",
+   "stance": "Lucretius holds that metalworking was discovered by chance observation of metals melted in forest fires, then turned to making tools.",
+   "position": "mastery",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book V, para 300",
+   "quote": "Thus it is That rolling ages change the times of things: What erst was of a price, becomes at last A discard of no honour",
+   "stance": "Lucretius holds that the value set on things, such as copper and gold, shifts with the ages.",
+   "position": "relativity",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book V, para 301",
+   "quote": "With copper to rouse the hurly waves of war, To straw the monstrous wounds, and seize away Another's flocks and fields.",
+   "stance": "Lucretius traces how metal weapons let the armed seize the flocks and fields of the defenceless.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book V, par. 302",
+   "quote": "Thus Discord sad Begat the one Thing after other, to be The terror of the nations under arms",
+   "stance": "Lucretius holds that strife drives one military invention after another, each adding to the horrors of war.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book V, par. 303",
+   "quote": "This We, then, may hold as true in the great All, In divers worlds on divers plan create",
+   "stance": "Doubting that men really loosed wild beasts in battle, Lucretius suggests it is safer to affirm it of some world among many than of ours in particular.",
+   "position": "many",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book V, par. 304",
+   "quote": "For all the male kind far excels in skill, And cleverer is by much",
+   "stance": "Lucretius asserts that men are more skilled than women and first worked wool, later handing the task to women when farmers scorned it.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book V, par. 305",
+   "quote": "But nature herself, Mother of things, was the first seed-sower And primal grafter",
+   "stance": "Lucretius holds that humans learned sowing, grafting and, in what follows, music by observing and imitating nature.",
+   "position": "imitation",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book V, par. 306",
+   "quote": "And yet they no whit Do get a larger fruit of gladsomeness Than got the woodland aborigines",
+   "stance": "Lucretius holds that refined arts give no more joy than rustic pleasures gave, since novelty merely displaces what once satisfied.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book V, par. 307",
+   "quote": "Thus of old 'Twas pelts, and of to-day 'tis purple and gold That cark men's lives with cares",
+   "stance": "Lucretius holds that coveted luxuries bring envy, care and war, though the body would lose nothing without them.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book V, par. 307",
+   "quote": "And 'tis desire for better and for more Hath carried by degrees mortality Out onward to the deep",
+   "stance": "Lucretius holds that endless desire, ignorant of the limit of true pleasure, wastes human life and stirs up war.",
+   "position": "restless",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Book V, par. 308",
+   "quote": "have taught Unto mankind that seasons of the years Return again, and that the Thing takes place After a fixed plan",
+   "stance": "Lucretius says the regular courses of sun and moon taught humanity that the seasons follow a fixed order.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Book V, par. 309",
+   "quote": "Hence is our age unable to look back On what has gone before, except where reason Shows us a footprint.",
+   "stance": "Lucretius holds that what preceded writing and epic can be recovered only by reasoning from traces.",
+   "position": "inquiry",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book V, par. 310",
+   "quote": "all these arts were learned By practice and the mind's experience, As men walked forward step by eager step",
+   "stance": "Lucretius holds that the arts advanced gradually through practice and reason, without divine gift, until reaching their peak.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book VI, Proem, par. 313",
+   "quote": "The master, then by his truth-speaking words, Purged the breasts of men, and set the bounds Of lust and terror",
+   "stance": "Lucretius praises Epicurus for healing troubled minds by limiting desire and fear and showing the way to the highest good.",
+   "position": "therapy",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VI, Proem, par. 313",
+   "quote": "did perceive that 'twas The vessel itself which worked the bane, and all, However wholesome",
+   "stance": "Lucretius reports Epicurus's insight that riches and honour cannot make people happy while the mind itself is cracked and polluted.",
+   "position": "pleasure",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VI, Proem, par. 313",
+   "quote": "This terror then, this darkness of the mind, Not sunrise with its flaring spokes of light, Nor glittering arrows of morning can disperse",
+   "stance": "Lucretius holds that only the study of nature and its law can dispel the mind's childish terrors.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book VI, par. 320",
+   "quote": "because their ignorance Of cosmic causes forces them to yield All things unto the empery of gods",
+   "stance": "Lucretius holds that ignorance of natural causes drives people back to fearful religion and harsh divine masters.",
+   "position": "superstition",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VI, par. 320",
+   "quote": "Even they, the Calm Ones in serene repose, Do roll the mighty waves of wrath on wrath",
+   "stance": "Lucretius holds that the gods live in untroubled calm, and imagining them wrathful harms only the believer's own peace.",
+   "position": "remote",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VI, par. 327",
+   "quote": "It becomes hot of own velocity: Just as thou seest how motion will o'erheat And set ablaze all objects",
+   "stance": "Lucretius explains lightning by wind, motion and seeds of fire in clouds, using familiar mechanical analogies and no divine agent.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book VI, par. 333",
+   "quote": "this force consists of elements Both small and smooth, nor is there aught that can With ease resist such nature",
+   "stance": "Lucretius explains the thunderbolt's speed and penetrating power by the small, smooth atoms that compose it.",
+   "position": "atoms",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Book VI, par. 335",
+   "quote": "and not, O not To unwind Etrurian scrolls oracular, Inquiring tokens of occult will of gods",
+   "stance": "Lucretius rejects reading lightning as an omen of divine will and seeks instead the blind natural force that produces it.",
+   "position": "omens",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book VI, par. 335",
+   "quote": "why smite they not Mortals of reckless and revolting crimes, That such may pant from a transpierced breast",
+   "stance": "Lucretius argues that lightning cannot be divine punishment, since it spares the guilty, strikes the innocent, wastes itself and hits the gods' own shrines.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VI, paragraph 337",
+   "quote": "For I have taught That this their number is innumerable And infinite the sum of the Abyss",
+   "stance": "Lucretius holds that atoms are innumerable and space infinite, so even cloud-forming particles can stream in from beyond our sky.",
+   "position": "universe",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Book VI, paragraph 339",
+   "quote": "When once thou well hast understood just what Functions have been vouchsafed from of old Unto the procreant atoms",
+   "stance": "Lucretius claims that once the powers of atoms are understood, all weather phenomena can easily be explained from them.",
+   "position": "atomist",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book VI, paragraph 341",
+   "quote": "Let men, then, go on Feigning at will that heaven and earth shall be Inviolable, entrusted evermore To an eternal weal",
+   "stance": "Lucretius argues that earthquakes give the lie to belief in an imperishable heaven and earth, since the world may collapse into ruin.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book VI, paragraph 346",
+   "quote": "And plainly understandest, thou wilt leave Wondering at many things.",
+   "stance": "Lucretius holds that grasping how boundless the universe is will cure anxious wonder at eruptions and other upheavals.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Book VI, paragraph 346",
+   "quote": "Remember how boundless is the Sum-of-Things, And mark how infinitely small a part Of the whole Sum is this one sky",
+   "stance": "Lucretius holds that our sky is an infinitesimal part of a boundless whole, which can supply seeds enough for any catastrophe.",
+   "position": "universe",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Book VI, paragraph 346",
+   "quote": "and everything Which mortal sees the biggest of each class, That he imagines to be \"huge\"",
+   "stance": "Lucretius argues that hugeness is relative to the observer's experience, and everything seen is as nothing beside the whole.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book VI, paragraph 350",
+   "quote": "Of which 'tis not enough one only cause To state--but rather several, whereof one Will be the true",
+   "stance": "Lucretius holds that where evidence cannot decide, one should set out several possible natural causes, one of which is the true one.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book VI, paragraph 352",
+   "quote": "Lo, all these wonders work by natural law, And from what causes they are brought to pass The origin is manifest",
+   "stance": "Lucretius holds that deadly places arise from natural causes, not from divine anger or underworld powers.",
+   "position": "order",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book VI, paragraph 352",
+   "quote": "Let none believe that in these regions stands The gate of Orcus, nor us then suppose, Haply, that thence the under-gods draw down",
+   "stance": "Lucretius rejects as far from reason the belief that noxious spots are gates through which infernal gods drag souls down.",
+   "position": "superstition",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Book VI, paragraph 353",
+   "quote": "In earth are atoms of things of every sort; And know, these all thus rise from out the earth",
+   "stance": "Lucretius holds that earth contains atoms of every kind, some nourishing and some deadly, which suit different creatures according to their shapes.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book VI, paragraph 353",
+   "quote": "how fail The life-stores in those folk whom mighty power Of grim necessity confineth there In such a task",
+   "stance": "Lucretius observes that those whom necessity confines to mining are poisoned by its fumes and soon perish.",
+   "position": "curse",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book VI, paragraph 361",
+   "quote": "Since 'tis incessantly we feeling have, And all the time are suffered to descry And smell all things at hand",
+   "stance": "Lucretius holds that perception arises from bodies streaming ceaselessly off all things and striking our senses.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Book VI, paragraph 362",
+   "quote": "'Tis needful most of all to make it sure That naught's at hand but body mixed with void.",
+   "stance": "Lucretius holds that everything consists of body mixed with void, so that all things are porous.",
+   "position": "atoms",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Book VI, paragraph 365",
+   "quote": "Though unto us the mire be filth most foul, To hogs that mire doth so delightsome seem",
+   "stance": "Lucretius holds that the particles thrown off by things affect different recipients differently, so what is foul to one creature delights another.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Book VI, paragraph 366",
+   "quote": "in breathing creatures be The several senses, of which each takes in Unto itself, in its own fashion ever, Its own peculiar object",
+   "stance": "Lucretius explains each sense's proper object by pores of differing shape and direction that admit only certain particles.",
+   "position": "qualities",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Book VI, paragraph 367",
+   "quote": "stream there must from off the lode-stone seeds Innumerable, a very tide, which smites By blows that air asunder",
+   "stance": "Lucretius explains magnetic attraction, a seeming marvel, wholly by streaming atoms, a resulting void and the push of surrounding air.",
+   "position": "mechanism",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book VI, paragraph 371",
+   "quote": "That seeds there be of many things to us Life-giving, and that, contrariwise, there must Fly many round bringing disease and death.",
+   "stance": "Lucretius holds that epidemics come from disease-bearing seeds that corrupt air, water and food, not from any supernatural source.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book VI, The Plague Athens, paragraph 373",
+   "quote": "Nor was found one sure And universal principle of cure: For what to one had given the power to take",
+   "stance": "The poet holds that no universal remedy was found against the plague, since what saved one patient killed another, and Medicine could only mutter in fear.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book VI, The Plague Athens, paragraph 373",
+   "quote": "The intellect of mind by sorrow and dread Deranged, the sad brow, the countenance Fierce and delirious",
+   "stance": "The poet presents bodily disease as deranging the intellect and draining every power of mind along with the body's strength, even to total loss of self-knowledge.",
+   "position": "embodied",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book VI, The Plague Athens, paragraph 373",
+   "quote": "not a few, though lopped Of hands and feet, would yet persist in life",
+   "stance": "The poet shows the fear of death so fierce that sufferers accepted mutilation of limbs, genitals or eyes in order to go on living.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book VI, The Plague Athens, paragraph 374",
+   "quote": "Whoso once saw himself in that disease Entangled, ay, as damned unto death, Would lie in wanhope",
+   "stance": "The poet judges it the most pitiable thing that despair and foreseeing one's own funeral made the stricken give up life at once.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book VI, The Plague Athens, paragraph 374",
+   "quote": "A sense of honour and the pleading voice Of weary watchers, mixed with voice of wail Of dying folk",
+   "stance": "The poet says nobler souls stayed to tend the sick and died of contagion, while those who shunned their own sick from fear of death later died deserted.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book VI, The Plague Athens, paragraph 377",
+   "quote": "For now no longer men Did mightily esteem the old Divine, The worship of the gods: the woe at hand Did over-master.",
+   "stance": "The poet reports that temples filled with corpses and that present suffering overpowered reverence for the gods.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book VI, The Plague Athens, paragraph 377",
+   "quote": "Nor in the city then Remained those rites of sepulture, with which That pious folk had evermore been wont To buried be.",
+   "stance": "The poet shows the customary burial rites of a pious people collapsing under the plague, down to brawls over other families' pyres.",
+   "position": "burial",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book VI, The Plague Athens, paragraph 376",
+   "quote": "Nor could be found not one, whom nor disease Nor death, nor woe had not in those dread times Attacked.",
+   "stance": "The poet presents affliction in the plague as universal, sparing no one from disease, death or grief.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  }
+ ]
+}

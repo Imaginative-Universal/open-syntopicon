@@ -1,0 +1,289 @@
+{
+ "entries": [
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    26,
+    92,
+    94,
+    206,
+    223,
+    251
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    71,
+    75,
+    78,
+    180,
+    181
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    61,
+    191,
+    192,
+    193
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "partly",
+   "problem": "The raft is freedom as Huck feels it, but Jim must lie tied up on it and needs the free States, so the raft and shore contrast is too simple.",
+   "stance": "Huck wants ease from rules. Jim wants to own himself.",
+   "note": "Huck finds the raft free and easy after the feud. Jim looks to Cairo and the free States, and later lies tied on the raft to pass as a captive. At the end Huck means to leave for the Territory.",
+   "evidence": [
+    44,
+    77,
+    99,
+    111,
+    135,
+    173,
+    250
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    201,
+    207,
+    223,
+    224
+   ]
+  },
+  {
+   "idea": "race",
+   "verdict": "partly",
+   "problem": "Huck calls Jim white inside when Jim refuses to leave without a doctor for Tom, not after Jim has nursed him.",
+   "stance": "Jim's humanity contradicts the racial ranking Huck was taught.",
+   "note": "Pap rages that a free, educated Black man can vote. Huck is surprised that Jim cares for his family as white folks do. When Jim refuses to leave wounded Tom without a doctor, Huck calls him white inside.",
+   "evidence": [
+    28,
+    29,
+    132,
+    232,
+    233,
+    242
+   ]
+  },
+  {
+   "idea": "recognition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    38,
+    51,
+    73,
+    183,
+    186,
+    189,
+    245,
+    246
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    81,
+    106,
+    109,
+    138,
+    160
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "love",
+   "weight": 3,
+   "stance": "Friendship binds more strongly than the rules of slave society.",
+   "note": "Jim calls Huck his only friend, and Huck cannot then betray him. Jim often stands Huck's watch. Remembering such care, Huck cannot harden himself against Jim. Later Jim risks his own freedom by refusing to leave the wounded Tom without a doctor.",
+   "positions": [
+    "friendship"
+   ],
+   "where": "ch. 16; ch. 20; ch. 31; ch. 40",
+   "evidence": [
+    74,
+    81,
+    107,
+    180,
+    232,
+    249
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 3,
+   "stance": "Public piety often leaves conduct untouched. Prayer requires honesty.",
+   "note": "The feuding families praise a sermon on brotherly love with their guns at hand. The king fakes a conversion and collects money at a camp-meeting. Huck, trying to repent of helping Jim, finds that he cannot pray a lie.",
+   "positions": [
+    "inner"
+   ],
+   "where": "ch. 3; ch. 18; ch. 20; ch. 31; ch. 36",
+   "evidence": [
+    9,
+    10,
+    94,
+    109,
+    178,
+    216
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "Law protects a cruel father and breaks up enslaved families.",
+   "note": "A new judge refuses to take Huck from Pap, who beats him. Jim plans to buy or steal back his own children. The king sells an enslaved mother away from her sons, and Mary Jane grieves that they will never meet again.",
+   "positions": [
+    "patriarchy",
+    "severed"
+   ],
+   "where": "ch. 5-6; ch. 16; ch. 23; ch. 27-28",
+   "evidence": [
+    23,
+    25,
+    72,
+    73,
+    133,
+    154,
+    159
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "The pursuit of honor makes men cruel and foolish.",
+   "note": "Colonel Grangerford objects only to his son shooting from behind a bush. Sherburn answers a drunk's insults with death. Tom makes Jim's rescue hard for the sake of glory. Jim replies that glory is no use to a man bitten by a snake.",
+   "positions": [
+    "vanity",
+    "glory",
+    "shame"
+   ],
+   "where": "ch. 18; ch. 21; ch. 35; ch. 38; ch. 42",
+   "evidence": [
+    90,
+    115,
+    200,
+    208,
+    222,
+    246
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Practical cunning keeps the weak alive where rules fail.",
+   "note": "Huck stages his own murder to escape Pap and foresees how searchers will read the clues. Jim chooses a raft because it leaves no track. Huck humors the king and duke to keep peace, and prefers a pick to Tom's case-knives.",
+   "positions": [
+    "cunning"
+   ],
+   "where": "ch. 7-8; ch. 11; ch. 19; ch. 26; ch. 36",
+   "evidence": [
+    31,
+    32,
+    39,
+    53,
+    105,
+    149,
+    212
+   ]
+  },
+  {
+   "idea": "courage",
+   "weight": 2,
+   "stance": "Mobs borrow courage from numbers. Real courage stands alone.",
+   "note": "Sherburn faces down a lynch mob and tells it that crowds and armies borrow their courage from their mass. Buck praises the bravery of both feuding clans, though it serves senseless killing. Huck admires Mary Jane's grit, which would pray even for Judas.",
+   "positions": [
+    "questioned",
+    "moral"
+   ],
+   "where": "ch. 16; ch. 18; ch. 22; ch. 28",
+   "evidence": [
+    75,
+    93,
+    120,
+    124,
+    164
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Revenge and mob violence take the place of justice.",
+   "note": "Buck explains the feud as killing answered by killing until everyone is dead. Sherburn says juries free murderers from fear, and masked men then lynch them. Townspeople threaten Jim on suspicion. A crowd at the graveyard would hang all the claimants, Huck included.",
+   "positions": [
+    "retribution",
+    "denied"
+   ],
+   "where": "ch. 11; ch. 18; ch. 21-22; ch. 29",
+   "evidence": [
+    52,
+    91,
+    118,
+    122,
+    123,
+    171
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "weight": 2,
+   "stance": "Real kings are rascals, much like the frauds imitating them.",
+   "note": "Two swindlers claim to be a duke and the King of France, and win kneeling and first helpings. Huck sees through them but tells Jim that all kings are an ornery lot. He judges that the sham cannot be told from the real.",
+   "positions": [
+    "fall"
+   ],
+   "where": "ch. 14; ch. 19-20; ch. 23",
+   "evidence": [
+    63,
+    103,
+    104,
+    105,
+    112,
+    129,
+    131
+   ]
+  }
+ ]
+}

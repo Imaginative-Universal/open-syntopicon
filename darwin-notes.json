@@ -1,0 +1,3843 @@
+{
+ "parts": 26,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26
+ ],
+ "notes": [
+  {
+   "idea": "god",
+   "where": "Epigraph (Whewell), ¶12",
+   "quote": "events are brought about not by insulated interpositions of Divine power, exerted in each particular case, but by the establishment of general laws",
+   "stance": "Darwin opens with Whewell's view that divine power works in the material world through general laws rather than by separate interventions in each case.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Epigraph (Bacon), ¶14",
+   "quote": "let no man out of a weak conceit of sobriety, or an ill-applied moderation, think or maintain, that a man can search too far",
+   "stance": "Darwin's epigraph from Bacon holds that one cannot study too deeply either God's word or God's works, and should advance in both.",
+   "position": "harmonized",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Introduction, ¶48",
+   "quote": "something might perhaps be made out on this question by patiently accumulating and reflecting on all sorts of facts",
+   "stance": "Darwin presents his conclusions on the origin of species as won slowly by gathering and reflecting on facts before allowing himself to speculate.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Introduction, ¶50",
+   "quote": "A fair result can be obtained only by fully stating and balancing the facts and arguments on both sides of each question",
+   "stance": "Darwin holds that a fair verdict needs the facts and arguments on both sides weighed, since facts can often be brought against his own conclusions.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Introduction, ¶52",
+   "quote": "it is preposterous to attribute to mere external conditions, the structure, for instance, of the woodpecker",
+   "stance": "Darwin denies that external conditions, habit or a plant's volition can explain the intricate adaptations of organisms to one another, so another means of modification must be shown.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Introduction, ¶55",
+   "quote": "we shall see how great is the power of man in accumulating by his Selection successive slight variations",
+   "stance": "Darwin holds that human breeders, by selecting slight variations, can produce large hereditary changes in living things, which offers a clue to how nature does so.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Introduction, ¶55",
+   "quote": "there is a frequently recurring struggle for existence, it follows that any being, if it vary however slightly in any manner profitable to itself",
+   "stance": "Darwin argues that because more are born than can survive, beings with profitable variations will tend to survive, be naturally selected and propagate their new form.",
+   "position": "selection",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Introduction, ¶55",
+   "quote": "This is the doctrine of Malthus, applied to the whole animal and vegetable kingdoms.",
+   "stance": "Darwin holds that a struggle for existence among all organic beings follows inevitably from their geometrical powers of increase.",
+   "position": "struggle",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Introduction, ¶57",
+   "quote": "our profound ignorance in regard to the mutual relations of all the beings which live around us",
+   "stance": "Darwin holds that much about the origin of species must long remain obscure because we know so little of how living beings are related to one another.",
+   "position": "limits",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Introduction, ¶57",
+   "quote": "I am fully convinced that species are not immutable; but that those belonging to what are called the same genera are lineal descendants",
+   "stance": "Darwin rejects independent creation, holding that species change and descend from other species, chiefly though not exclusively by natural selection.",
+   "position": "descent",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 1, ¶64",
+   "quote": "how unimportant the direct effects of the conditions of life are in comparison with the laws of reproduction, and of growth, and of inheritance",
+   "stance": "Darwin argues that variation owes less to the direct action of surroundings than to the laws of reproduction, growth and inheritance, since like conditions yield unlike offspring.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter 1, ¶65",
+   "quote": "The great and inherited development of the udders in cows and goats in countries where they are habitually milked",
+   "stance": "Darwin holds that habit and the use or disuse of organs have a marked effect on animals' bodies, and that such effects can be inherited.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Chapter 1, ¶68",
+   "quote": "the mere doctrine of chances almost compels us to attribute its reappearance to inheritance",
+   "stance": "Darwin argues from probability that a very rare deviation recurring from parent to child must be inherited, and that inheritance is the rule.",
+   "position": "probability",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter 1, ¶70",
+   "quote": "to assert that we could not breed our cart and race-horses, long and short-horned cattle",
+   "stance": "Darwin rejects the oft-repeated claim that domestic varieties must revert to wild stock, finding no evidence for it and experience against it.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter 1, ¶71",
+   "quote": "there are hardly any domestic races, either amongst animals or plants, which have not been ranked by some competent judges as mere varieties",
+   "stance": "Darwin holds that no marked distinction separates domestic races from species, since competent naturalists disagree over how to rank them.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter I, par. 72",
+   "quote": "such facts would have great weight in making us doubt about the immutability of the many very closely allied and natural species",
+   "stance": "Darwin holds that if very different domestic breeds came from one species, this would count strongly against the fixity of closely allied wild species.",
+   "position": "descent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter I, par. 73",
+   "quote": "they would vary on an average as largely as the parent species of our existing domesticated productions have varied",
+   "stance": "Darwin holds that domesticated species were not specially gifted with variability, and that other organisms bred under domestication would vary as much.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Chapter I, par. 74",
+   "quote": "who will pretend to say how long before these ancient periods, savages",
+   "stance": "Darwin suggests that human domestication may reach back far beyond the oldest monuments, so ancient breed diversity does not prove separate wild origins.",
+   "position": "deep",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter I, par. 76",
+   "quote": "by crossing we can get only forms in some degree intermediate between their parents",
+   "stance": "Darwin argues that crossing a few aboriginal stocks cannot explain extreme domestic breeds, so there has been immense inherited variation.",
+   "position": "descent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter I, On the Breeds of the Domestic Pigeon, par. 82",
+   "quote": "So many strange contingencies seem to me improbable in the highest degree.",
+   "stance": "Darwin rejects the hypothesis of several wild pigeon ancestors because it requires a chain of improbable supplementary assumptions.",
+   "position": "test",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter I, On the Breeds of the Domestic Pigeon, par. 83",
+   "quote": "We can understand these facts, on the well-known principle of reversion to ancestral characters, if all the domestic breeds have descended from the rock-pigeon.",
+   "stance": "Darwin takes the reappearance of rock-pigeon colouring in crossed breeds as evidence of their common descent from it.",
+   "position": "descent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter I, On the Breeds of the Domestic Pigeon, par. 85",
+   "quote": "I can feel no doubt that all our domestic breeds have descended from the Columba livia with its geographical sub-species.",
+   "stance": "Darwin concludes from converging lines of evidence that the widely different pigeon breeds all descend from the rock-pigeon.",
+   "position": "descent",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter I, On the Breeds of the Domestic Pigeon, par. 87",
+   "quote": "they ignore all general arguments, and refuse to sum up in their minds slight differences accumulated during many successive generations",
+   "stance": "Darwin holds that breeders' close attention to differences leads them wrongly to deny common ancestry by ignoring accumulated small changes.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter I, On the Breeds of the Domestic Pigeon, par. 87",
+   "quote": "may they not learn a lesson of caution, when they deride the idea of species in a state of nature being lineal descendants",
+   "stance": "Darwin warns naturalists who accept common descent for domestic races not to mock the descent of wild species from other species.",
+   "position": "descent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter I, Selection, par. 89",
+   "quote": "we see in them adaptation, not indeed to the animal's or plant's own good, but to man's use or fancy",
+   "stance": "Darwin distinguishes domestic races by their adaptation to human purposes rather than to their own good.",
+   "position": "mastered",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter I, Selection, par. 89",
+   "quote": "The key is man's power of accumulative selection: nature gives successive variations; man adds them up in certain directions useful to him.",
+   "stance": "Darwin holds that domestic breeds arose chiefly through human accumulation of successive variations, not through conditions, habit or variability alone.",
+   "position": "selection",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Chapter I, Selection, par. 90",
+   "quote": "It is the magician's wand, by means of which he may summon into life whatever form and mould he pleases.",
+   "stance": "Darwin cites Youatt and breeders to show that the art of selection can reshape living animals almost at will.",
+   "position": "completes",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Chapter I, Selection, par. 91",
+   "quote": "Not one man in a thousand has accuracy of eye and judgment sufficient to become an eminent breeder.",
+   "stance": "Darwin holds that selective breeding requires rare perceptual discernment, long study and perseverance.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter I, Selection, par. 91",
+   "quote": "the great effect produced by the accumulation in one direction, during successive generations, of differences absolutely inappreciable by an uneducated eye",
+   "stance": "Darwin holds that great transformations come from the accumulation over generations of differences too small for untrained eyes to see.",
+   "position": "development",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter I, Selection, par. 94",
+   "quote": "it is very far from true that the principle is a modern discovery",
+   "stance": "Darwin holds that attention to selective breeding is ancient and found even among peoples he calls savages, since inheritance of qualities is obvious.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter I, Selection, par. 95",
+   "quote": "a kind of Selection, which may be called Unconscious, and which results from every one trying to possess and breed from the best individual animals",
+   "stance": "Darwin holds that unintended selection, continued over centuries, slowly and insensibly modifies breeds without any aim of changing them.",
+   "position": "selection",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Chapter 1, Variation under Domestication [99]",
+   "quote": "the art, I cannot doubt, has been simple, and, as far as the final result is concerned, has been followed almost unconsciously.",
+   "stance": "Darwin holds that the gardener's splendid results come from no deep foresight but from a simple art of repeatedly keeping the best, largely unaware of where it leads.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter 1, Variation under Domestication [100]",
+   "quote": "the native plants have not been improved by continued selection up to a standard of perfection comparable with that given to the plants",
+   "stance": "Darwin argues that useful cultivated plants are the slow accumulation of centuries of selection in anciently civilised countries, not a gift of richer native stock.",
+   "position": "knowledge",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Chapter 1, Variation under Domestication [102]",
+   "quote": "He can never act by selection, excepting on variations which are first given to him in some slight degree by nature.",
+   "stance": "Darwin holds that human breeding shapes living things to man's wants and fancies but can only build on variations nature first supplies.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter 1, Variation under Domestication [104]",
+   "quote": "a breed, like a dialect of a language, can hardly be said to have had a definite origin.",
+   "stance": "Darwin holds that new breeds arise by slow, insensible changes that leave no record and no definite point of origin.",
+   "position": "development",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Chapter 1, Variation under Domestication [107]",
+   "quote": "I do not believe that variability is an inherent and necessary contingency, under all circumstances, with all organic beings",
+   "stance": "Darwin denies that living things must vary by their very nature, tracing variability chiefly to conditions of life acting on the reproductive system.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 1, Variation under Domestication [107]",
+   "quote": "Variability is governed by many unknown laws, more especially by that of correlation of growth.",
+   "stance": "Darwin holds that variation has lawful but largely unknown and interacting causes, including conditions of life, use and disuse, inheritance and reversion.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 1, Variation under Domestication [107]",
+   "quote": "the accumulative action of Selection, whether applied methodically and more quickly, or unconsciously and more slowly, but more efficiently, is by far the predominant Power.",
+   "stance": "Darwin concludes that accumulative selection, more than crossing or direct conditions, is the chief power that has formed domestic races.",
+   "position": "selection",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Chapter 2, Variation under Nature [110]",
+   "quote": "No one definition has as yet satisfied all naturalists; yet every naturalist knows vaguely what he means when he speaks of a species.",
+   "stance": "Darwin holds that species and variety resist agreed definition, and he proceeds without trying to fix one.",
+   "position": "limits",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 2, Variation under Nature [111]",
+   "quote": "These individual differences are highly important for us, as they afford materials for natural selection to accumulate",
+   "stance": "Darwin holds that individuals of a species are not cast in one mould, and their differences are the raw material of natural selection.",
+   "position": "selection",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Chapter 2, Variation under Nature [111]",
+   "quote": "Authors sometimes argue in a circle when they state that important organs never vary",
+   "stance": "Darwin charges that the claim that important organs never vary is circular, since its authors count as important only what does not vary.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter 2, Variation under Nature [114]",
+   "quote": "the opinion of naturalists having sound judgment and wide experience seems the only guide to follow.",
+   "stance": "Darwin holds that whether a form is a species or a variety can only be settled by experienced judgment, often by majority.",
+   "position": "probable",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Chapter 2, Variation under Nature [115]",
+   "quote": "I was much struck how entirely vague and arbitrary is the distinction between species and varieties.",
+   "stance": "Darwin holds from comparing doubtful forms that no settled boundary separates species from varieties, and disputes over rank are vain without accepted definitions.",
+   "position": "limits",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 2, Variation under Nature [120]",
+   "quote": "I believe a well-marked variety may be justly called an incipient species",
+   "stance": "Darwin holds that individual differences pass by degrees, through natural selection, into varieties, sub-species and species.",
+   "position": "descent",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Chapter 2, Variation under Nature [122]",
+   "quote": "I look at the term species, as one arbitrarily given for the sake of convenience to a set of individuals closely resembling each other",
+   "stance": "Darwin treats species as a convenient name for closely resembling individuals, not essentially different from a variety.",
+   "position": "names",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 2, Variation under Nature [124]",
+   "quote": "varieties, in order to become in any degree permanent, necessarily have to struggle with the other inhabitants of the country",
+   "stance": "Darwin argues that dominant species most often yield incipient species, whose offspring inherit advantages in the struggle with other inhabitants.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 2, Variation under Nature [126]",
+   "quote": "From looking at species as only strongly-marked and well-defined varieties, I was led to anticipate that the species of the larger genera",
+   "stance": "Darwin draws from his view of species a prediction to be checked against floras, and argues that special creation gives no reason to expect the same.",
+   "position": "test",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 2, [127]",
+   "quote": "These facts are of plain signification on the view that species are only strongly marked and permanent varieties",
+   "stance": "Darwin tests an anticipation drawn from his view against tabulated floras and insects, and holds that the results make sense if species are permanent varieties.",
+   "position": "test",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 2, [127]",
+   "quote": "wherever many species of a genus have been formed, the species of that genus present a number of varieties, that is of incipient species",
+   "stance": "Darwin holds that varieties are incipient species, so genera that have produced many species are generally still producing them.",
+   "position": "descent",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Chapter 2, [131]",
+   "quote": "the amount of difference considered necessary to give to two forms the rank of species is quite indefinite",
+   "stance": "Darwin holds that no definite measure separates species from varieties, which share the same general characters.",
+   "position": "limits",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 2, [131]",
+   "quote": "these analogies are utterly inexplicable if each species has been independently created",
+   "stance": "Darwin argues that the likeness of large genera to varieties is explained by common origin and not by independent creation.",
+   "position": "descent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 2, [132]",
+   "quote": "the forms of life throughout the universe become divided into groups subordinate to groups",
+   "stance": "Darwin holds that dominant forms leave modified descendants and genera break up, which produces the nested classification of life.",
+   "position": "descent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 3, [136]",
+   "quote": "any variation, however slight and from whatever cause proceeding, if it be in any degree profitable to an individual",
+   "stance": "Darwin holds that in the struggle for life profitable variations are preserved and inherited, a principle he calls Natural Selection, which turns varieties into species and yields adaptations.",
+   "position": "selection",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Chapter 3, [136]",
+   "quote": "is as immeasurably superior to man's feeble efforts, as the works of Nature are to those of Art.",
+   "stance": "Darwin holds that natural selection, like the works of Nature generally, immeasurably surpasses human art, including man's selective breeding.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter 3, [137]",
+   "quote": "We behold the face of nature bright with gladness, we often see superabundance of food; we do not see",
+   "stance": "Darwin holds that nature's cheerful appearance hides constant destruction and competition, without which its whole economy is misunderstood.",
+   "position": "struggle",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 3, [138]",
+   "quote": "I use the term Struggle for Existence in a large and metaphorical sense, including dependence of one being on another",
+   "stance": "Darwin defines the struggle for existence broadly and metaphorically, covering dependence among beings and success in leaving offspring as well as survival.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 3, [139]",
+   "quote": "as more individuals are produced than can possibly survive, there must in every case be a struggle for existence",
+   "stance": "Darwin argues that geometrical increase makes a struggle for existence inevitable, applying Malthus's doctrine to all animals and plants.",
+   "position": "struggle",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Chapter 3, [139]-[140]",
+   "quote": "there can be no artificial increase of food, and no prudential restraint from marriage.",
+   "stance": "Darwin treats man as subject to the same law of geometrical increase as other beings, though plants and animals lack man's artificial food supply and prudential restraint.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter 3, [145]",
+   "quote": "What checks the natural tendency of each species to increase in number is most obscure.",
+   "stance": "Darwin admits that the checks on population are not exactly known in even a single instance, not even for mankind.",
+   "position": "limits",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 3, [147]",
+   "quote": "we may feel sure that the cause lies quite as much in other species being favoured, as in this one being hurt",
+   "stance": "Darwin holds that climate determines species' numbers mainly indirectly, through competitors and enemies, so attributing decline to its direct action is very false.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Chapter 3, [153]",
+   "quote": "Battle within battle must ever be recurring with varying success; and yet in the long-run the forces are so nicely balanced",
+   "stance": "Darwin pictures nature as perpetual battle whose balanced forces keep its face uniform, though a trifle may decide the victory.",
+   "position": "natural",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter 3, [153]",
+   "quote": "so profound is our ignorance, and so high our presumption, that we marvel when we hear of the extinction",
+   "stance": "Darwin holds that ignorance of ecological relations leads people presumptuously to invoke cataclysms or invented laws to explain extinction.",
+   "position": "limits",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Chapter 3, [154]",
+   "quote": "plants and animals, most remote in the scale of nature, are bound together by a web of complex relations",
+   "stance": "Darwin holds that very remote organisms depend on one another through chains of relations, as cats may affect the abundance of flowers through mice and bees.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Chapter 3, [155]",
+   "quote": "we are tempted to attribute their proportional numbers and kinds to what we call chance. But how false a view",
+   "stance": "Darwin denies that the proportions of plants on a tangled bank are due to chance, since they result from long struggle among many organisms.",
+   "position": "denied",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Chapter 3, [155]",
+   "quote": "Throw up a handful of feathers, and all must fall to the ground according to definite laws",
+   "stance": "Darwin implies that living communities are determined by actions and reactions far more complex than the definite laws governing falling bodies.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 3, paragraph 156",
+   "quote": "the struggle almost invariably will be most severe between the individuals of the same species, for they frequent the same districts",
+   "stance": "Darwin holds that the struggle for existence is fiercest among members of the same species, because their needs and dangers are the same.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Chapter 3, paragraph 158",
+   "quote": "the structure of every organic being is related, in the most essential yet often hidden manner, to that of all other organic beings",
+   "stance": "Darwin argues that each organism's structure is shaped by its often hidden relations to the competitors, predators and prey around it.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter 3, paragraph 162",
+   "quote": "It will convince us of our ignorance on the mutual relations of all organic beings; a conviction as necessary, as it seems to be difficult",
+   "stance": "Darwin holds that trying to imagine how to advantage any species shows how little we know of the relations among living things.",
+   "position": "limits",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Chapter 3, paragraph 162",
+   "quote": "the war of nature is not incessant, that no fear is felt, that death is generally prompt",
+   "stance": "Darwin offers consolation for the struggle: death in nature is usually quick and unfeared, and the healthy and happy survive and multiply.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 4, paragraph 166",
+   "quote": "This preservation of favourable variations and the rejection of injurious variations, I call Natural Selection.",
+   "stance": "Darwin defines natural selection as the keeping of advantageous variations and the destruction of injurious ones among more individuals than can survive.",
+   "position": "selection",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter 4, paragraph 168",
+   "quote": "extremely slight modifications in the structure or habits of one inhabitant would often give it an advantage over others",
+   "stance": "Darwin holds that species can be transformed by the accumulation of slight differences over very long times, without any great physical upheaval.",
+   "position": "development",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter 4, paragraph 169",
+   "quote": "Man selects only for his own good; Nature only for that of the being which she tends.",
+   "stance": "Darwin personifies Nature as a selector far superior to man, acting on every internal difference for the good of the creature itself.",
+   "position": "struggle",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Chapter 4, paragraph 169",
+   "quote": "they should be infinitely better adapted to the most complex conditions of life, and should plainly bear the stamp of far higher workmanship",
+   "stance": "Darwin holds that nature's productions far surpass human breeding in workmanship, because nature works on everything and through geological time.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter 4, paragraph 170",
+   "quote": "silently and insensibly working, whenever and wherever opportunity offers, at the improvement of each organic being in relation to its organic and inorganic conditions",
+   "stance": "Darwin holds that natural selection continually improves each being, though only relative to its conditions of life.",
+   "position": "evolution",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Chapter 4, paragraph 167",
+   "quote": "every slight modification, which in the course of ages chanced to arise, and which in any way favoured the individuals",
+   "stance": "Darwin holds that modifications arising by chance are preserved when they better adapt individuals to their conditions.",
+   "position": "variation",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 4, paragraph 176",
+   "quote": "This depends, not on a struggle for existence, but on a struggle between the males for possession of the females",
+   "stance": "Darwin distinguishes sexual selection, in which rivalry for mates determines who leaves offspring, from the struggle for survival.",
+   "position": "selection",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Chapter 4, paragraph 177",
+   "quote": "by selecting, during thousands of generations, the most melodious or beautiful males, according to their standard of beauty, might produce a marked effect",
+   "stance": "Darwin argues that female birds have their own standard of beauty, and their choice can shape male song and plumage.",
+   "position": "subjective",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter 4, paragraph 181",
+   "quote": "we often observe great differences in the natural tendencies of our domestic animals; one cat, for instance, taking to catch rats, another mice",
+   "stance": "Darwin holds that individual animals differ in inherited habits and instincts, which selection can build into new varieties.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 4, paragraph 184",
+   "quote": "a flower and a bee might slowly become, either simultaneously or one after the other, modified and adapted in the most perfect manner to each other",
+   "stance": "Darwin argues that the fine mutual fit of flower and insect can arise through the gradual preservation of slight favourable deviations.",
+   "position": "no-design",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter 4, paragraph 185",
+   "quote": "Natural selection can act only by the preservation and accumulation of infinitesimally small inherited modifications, each profitable to the preserved being",
+   "stance": "Darwin likens his theory to Lyell's geology, explaining great results by small causes still at work rather than sudden events.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Chapter 4, paragraph 185",
+   "quote": "so will natural selection, if it be a true principle, banish the belief of the continued creation of new organic beings",
+   "stance": "Darwin claims that natural selection, if true, will displace belief in the repeated creation of species and in sudden great changes of structure.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Natural Selection, On the Intercrossing of Individuals, 188",
+   "quote": "it is a general law of nature (utterly ignorant though we be of the meaning of the law) that no organic being self-fertilises itself",
+   "stance": "Darwin holds it a law of nature that no organic being can self-fertilise forever, though the law's meaning is unknown.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Natural Selection, On the Intercrossing of Individuals, 189",
+   "quote": "On the belief that this is a law of nature, we can, I think, understand several large classes of facts",
+   "stance": "Darwin supports the supposed law of occasional crossing by its power to explain facts inexplicable on any other view.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Natural Selection, On the Intercrossing of Individuals, 195",
+   "quote": "From these several considerations and from the many special facts which I have collected",
+   "stance": "Darwin infers cautiously from many particular cases that occasional intercrossing is a law in both the plant and animal kingdoms.",
+   "position": "to-universal",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Natural Selection, Circumstances favourable to Natural Selection, 197",
+   "quote": "if any one species does not become modified and improved in a corresponding degree with its competitors, it will soon be exterminated",
+   "stance": "Darwin holds that competition for places in nature forces a species to improve alongside its rivals or perish.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Natural Selection, Circumstances favourable to Natural Selection, 198",
+   "quote": "much improvement and modification surely but slowly follow from this unconscious process of selection, notwithstanding a large amount of crossing",
+   "stance": "Darwin argues from breeders' unconscious selection that natural selection can modify a population despite intercrossing.",
+   "position": "selection",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Natural Selection, Circumstances favourable to Natural Selection, 203",
+   "quote": "I am inclined to believe that largeness of area is of more importance, more especially in the production of species",
+   "stance": "Darwin holds that large areas, with more individuals and severer competition, matter more than isolation in producing durable, widespread species.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Natural Selection, Circumstances favourable to Natural Selection, 204",
+   "quote": "These anomalous forms may almost be called living fossils; they have endured to the present day, from having inhabited a confined area",
+   "stance": "Darwin explains anomalous survivors linking now separate orders by the weaker competition of confined fresh waters.",
+   "position": "descent",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Natural Selection, Circumstances favourable to Natural Selection, 205",
+   "quote": "again there will be a fair field for natural selection to improve still further the inhabitants, and thus produce new species",
+   "stance": "Darwin presents renewed severe competition as spreading improved forms, extinguishing the less improved and bettering the inhabitants further.",
+   "position": "evolution",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Natural Selection, Circumstances favourable to Natural Selection, 206",
+   "quote": "this very slow, intermittent action of natural selection accords perfectly well with what geology tells us of the rate and manner",
+   "stance": "Darwin holds that organic change is very slow and intermittent, in agreement with the geological record.",
+   "position": "development",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Natural Selection, Circumstances favourable to Natural Selection, 207",
+   "quote": "I can see no limit to the amount of change, to the beauty and infinite complexity of the coadaptations between all organic beings",
+   "stance": "Darwin holds that nature's selection, far stronger than man's, can produce unlimited change and intricate mutual adaptation over long time.",
+   "position": "selection",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Natural Selection, Extinction, 211",
+   "quote": "as new species in the course of time are formed through natural selection, others will become rarer and rarer, and finally extinct",
+   "stance": "Darwin holds that extinction follows inevitably from natural selection, falling hardest on the nearest kindred of improving forms.",
+   "position": "struggle",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Natural Selection, Divergence of Character, 213",
+   "quote": "but this alone would never account for so habitual and large an amount of difference",
+   "stance": "Darwin denies that mere chance variation can explain how the slight differences of varieties habitually grow into specific differences.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Natural Selection, Divergence of Character, 213",
+   "quote": "according to my view, varieties are species in the process of formation, or are, as I have called them, incipient species",
+   "stance": "Darwin holds that varieties are species in the making, so no fixed gulf separates the two.",
+   "position": "descent",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Natural Selection, Divergence of Character, 215",
+   "quote": "the more diversified the descendants from any one species become in structure, constitution, and habits, by so much will they be better enabled",
+   "stance": "Darwin proposes a principle of divergence: diversified descendants seize more places in nature and so multiply.",
+   "position": "selection",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Natural Selection, Divergence of Character, 217",
+   "quote": "the greatest amount of life can be supported by great diversification of structure, is seen under many natural circumstances",
+   "stance": "Darwin holds that diversity of kinds allows one area to sustain the most life.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Natural Selection, Divergence of Character, 218",
+   "quote": "these are commonly looked at as specially created and adapted for their own country",
+   "stance": "Darwin sets against expectations drawn from special creation the fact that naturalised plants differ widely from native ones, supporting divergence.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter 4, paragraph 220",
+   "quote": "The advantage of diversification in the inhabitants of the same region is, in fact, the same as that of the physiological division of labour",
+   "stance": "Darwin holds that diversity among a region's inhabitants brings the same gain as division of labour among an individual body's organs.",
+   "position": "division",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 4, paragraph 220",
+   "quote": "the modified descendants of any one species will succeed by so much the better as they become more diversified in structure",
+   "stance": "Darwin argues that divergence of structure is advantageous, because it lets descendants seize places occupied by other beings.",
+   "position": "selection",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 4, paragraph 226",
+   "quote": "the small differences distinguishing varieties are increased into the larger differences distinguishing species. By continuing the same process",
+   "stance": "Darwin holds that accumulated divergence turns varieties into species and, continued further, forms genera.",
+   "position": "descent",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter 4, paragraph 224",
+   "quote": "natural selection will always act according to the nature of the places which are either unoccupied or not perfectly occupied",
+   "stance": "Darwin denies that divergence proceeds with regularity, since it depends on open places and infinitely complex relations, so that a medium form may long endure.",
+   "position": "development",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 4, paragraph 228",
+   "quote": "there will be a constant tendency in the improved descendants of any one species to supplant and exterminate in each stage of descent their predecessors",
+   "stance": "Darwin argues that improved forms tend to exterminate their parents and nearest kin, with whom they compete most severely.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter 4, paragraph 237",
+   "quote": "the later and more highly perfected sub-groups, from branching out and seizing on many new places in the polity of Nature, will constantly tend to supplant",
+   "stance": "Darwin holds that competition steadily favours more perfected groups over less improved ones, though no one can predict which will ultimately prevail.",
+   "position": "evolution",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 4, paragraph 239",
+   "quote": "This principle of preservation, I have called, for the sake of brevity, Natural Selection.",
+   "stance": "Darwin concludes that variation, struggle for life and inheritance together entail the preservation of individuals with useful variations.",
+   "position": "selection",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 4, paragraph 240",
+   "quote": "must be judged of by the general tenour and balance of evidence given in the following chapters",
+   "stance": "Darwin treats natural selection's actual agency in nature as something to be judged by the overall balance of evidence.",
+   "position": "test",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter 4, paragraph 241",
+   "quote": "all animals and all plants throughout all time and space should be related to each other in group subordinate to group",
+   "stance": "Darwin holds that the nested classification of living kinds is explained by inheritance and selection, and that independent creation cannot explain it.",
+   "position": "kinds",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chapter 4, paragraph 242",
+   "quote": "the great Tree of Life, which fills with its dead and broken branches the crust of the earth",
+   "stance": "Darwin pictures all life as one branching tree, in which living forms grow amid the vast extinction of others.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Chapter 5, paragraph 245",
+   "quote": "This, of course, is a wholly incorrect expression, but it serves to acknowledge plainly our ignorance of the cause",
+   "stance": "Darwin holds that calling variations due to chance is incorrect and only confesses ignorance of their causes.",
+   "position": "denied",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 5, paragraph 245",
+   "quote": "we may feel sure that there must be some cause for each deviation of structure, however slight.",
+   "stance": "Darwin affirms that every variation has a cause, traced largely to disturbance of the parents' reproductive system, though why a given part varies is unknown.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 5, paragraph 247",
+   "quote": "He who believes in the creation of each species, will have to say that this shell, for instance, was created with bright colours",
+   "stance": "Darwin argues that varieties acquiring other species' characters shows species to be permanent varieties, and makes separate creation look arbitrary.",
+   "position": "descent",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 5, paragraph 249",
+   "quote": "natural selection will then accumulate all profitable variations, however slight, until they become plainly developed and appreciable by us.",
+   "stance": "Darwin gives little weight to the direct action of conditions, which mainly induce variability that selection then accumulates.",
+   "position": "selection",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter 5, paragraph 251",
+   "quote": "use in our domestic animals strengthens and enlarges certain parts, and disuse diminishes them; and that such modifications are inherited.",
+   "stance": "Darwin holds that repeated use and disuse alter bodily structure heritably, explaining such things as flightless birds.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter V, Laws of Variation, par. 254",
+   "quote": "the tendency of natural selection to enlarge or to reduce the wings, would depend on whether a greater number of individuals were saved",
+   "stance": "Darwin holds that selection may either enlarge or reduce the same organ in island insects, according to which course saves more individuals.",
+   "position": "selection",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter V, Laws of Variation, par. 255",
+   "quote": "a reduction in their size with the adhesion of the eyelids and growth of fur over them, might in such case be an advantage",
+   "stance": "Darwin argues that the reduced eyes of burrowing animals come from disuse, probably helped by natural selection where losing them is an advantage.",
+   "position": "selection",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter V, Laws of Variation, par. 257",
+   "quote": "It would be most difficult to give any rational explanation of the affinities of the blind cave-animals",
+   "stance": "Darwin argues that the likeness of blind cave animals to their continental neighbours is explained by descent with migration and not by independent creation.",
+   "position": "descent",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter V, Acclimatisation, par. 261",
+   "quote": "That habit or custom has some influence I must believe, both from analogy, and from the incessant advice given in agricultural works",
+   "stance": "Darwin holds that habit has some part in fitting organisms to climates, alongside natural selection of innate differences, though their shares are obscure.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter V, Acclimatisation, par. 261",
+   "quote": "and then again get seed from these seedlings, with the same precautions, the experiment cannot be said to have been even tried",
+   "stance": "Darwin denies that acclimatisation has been disproved until it has been tested by deliberate selection over many generations.",
+   "position": "test",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter V, Acclimatisation, par. 260",
+   "quote": "the capacity of enduring the most different climates by man himself and by his domestic animals",
+   "stance": "Darwin treats man's tolerance of many climates as one instance, shared with domestic animals, of a flexibility of constitution common to most animals.",
+   "position": "continuity",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter V, Acclimatisation, par. 259",
+   "quote": "species in a state of nature are limited in their ranges by the competition of other organic beings quite as much as",
+   "stance": "Darwin holds that competition among living things limits species' ranges at least as much as climate does.",
+   "position": "struggle",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter V, Correlation of Growth, par. 264",
+   "quote": "the whole organisation is so tied together during its growth and development, that when slight variations in any one part occur",
+   "stance": "Darwin holds that parts are so linked in growth that selecting a change in one brings changes in others, by laws poorly understood.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Chapter V, Correlation of Growth, par. 268",
+   "quote": "modifications of structure, viewed by systematists as of high value, may be wholly due to unknown laws of correlated growth",
+   "stance": "Darwin holds that structural features prized in classification may arise from laws of growth alone and serve the species in no way.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter V, Correlation of Growth, par. 269",
+   "quote": "We may often falsely attribute to correlation of growth, structures which are common to whole groups of species",
+   "stance": "Darwin warns that traits shared by a group and seemingly linked by necessity may be only separate modifications inherited from a common ancestor.",
+   "position": "descent",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter V, Correlation of Growth, par. 271",
+   "quote": "natural selection is continually trying to economise in every part of the organisation",
+   "stance": "Darwin proposes that selection economises throughout the body, trimming useless structures because nutriment wasted on them hampers the individual in the struggle for life.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter V, Correlation of Growth, par. 273",
+   "quote": "Natural selection, it should never be forgotten, can act on each part of each being, solely through and for its advantage.",
+   "stance": "Darwin insists that natural selection shapes any part only through and for the advantage of the being that has it.",
+   "position": "selection",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Chapter V, Correlation of Growth, par. 274",
+   "quote": "rudimentary parts are left to the free play of the various laws of growth, to the effects of long-continued disuse",
+   "stance": "Darwin holds that useless parts vary greatly because selection cannot check their deviations, leaving them to laws of growth, disuse and reversion.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter V, par. 278",
+   "quote": "There may be truly said to be a constant struggle going on between, on the one hand, the tendency to reversion",
+   "stance": "Darwin holds that steady selection contends with reversion and variability, so that parts undergoing rapid modification remain highly variable.",
+   "position": "selection",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Chapter V, par. 276",
+   "quote": "It is hopeless to attempt to convince any one of the truth of this proposition without giving the long array of facts",
+   "stance": "Darwin holds that a general rule about variable parts can carry conviction only through a long array of collected facts, checked against sources of error.",
+   "position": "to-universal",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter V, par. 278",
+   "quote": "On the view that each species has been independently created, with all its parts as we now see them, I can see no explanation.",
+   "stance": "Darwin argues that the variability of extraordinarily developed parts is inexplicable by separate creation but intelligible through descent and selection.",
+   "position": "descent",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter V, par. 281",
+   "quote": "on the view of species being only strongly marked and fixed varieties, we might surely expect to find them still often continuing to vary",
+   "stance": "Darwin holds that species are strongly marked varieties, which explains why specific characters vary more than generic ones inherited from a remote ancestor.",
+   "position": "descent",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 5, Laws of Variation, para 282",
+   "quote": "secondary sexual characters have been accumulated by sexual selection, which is less rigid in its action than ordinary selection",
+   "stance": "Darwin holds that sexual selection, costing losers offspring rather than life, leaves secondary sexual characters variable and lets allied species diverge widely in them.",
+   "position": "selection",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 5, Laws of Variation, para 283",
+   "quote": "I look at all the species of the same genus as having as certainly descended from the same progenitor, as have the two sexes",
+   "stance": "Darwin asserts that species of a genus share an ancestor as surely as the two sexes of one species do, which explains why both differ in the same parts.",
+   "position": "descent",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 5, Laws of Variation, para 286",
+   "quote": "not to the vera causa of community of descent, and a consequent tendency to vary in a like manner, but to three separate",
+   "stance": "Darwin argues that common descent is a true cause of similar variations, whereas separate acts of creation merely multiply unexplained events.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 5, Laws of Variation, para 288",
+   "quote": "This view is hypothetical, but could be supported by some facts; and I can see no more abstract improbability",
+   "stance": "Darwin offers a latent inherited tendency as the most probable hypothesis for reversion, admitting it is supposition backed by analogy and some facts.",
+   "position": "suppose",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 5, Laws of Variation, para 296",
+   "quote": "I venture confidently to look back thousands on thousands of generations, and I see an animal striped like a zebra",
+   "stance": "Darwin infers from recurring stripes that horse, ass, hemionus, quagga and zebra descend from one striped common parent.",
+   "position": "descent",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter 5, Laws of Variation, para 297",
+   "quote": "It makes the works of God a mere mockery and deception; I would almost as soon believe with the old and ignorant cosmogonists",
+   "stance": "Darwin argues that supposing each species separately created with misleading marks of kinship would turn God's works into deception.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 5, Laws of Variation, para 297",
+   "quote": "To admit this view is, as it seems to me, to reject a real for an unreal, or at least for an unknown, cause.",
+   "stance": "Darwin rejects independent creation because it abandons a real cause, inheritance, for an unreal or unknown one.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter 5, Summary, para 299",
+   "quote": "Our ignorance of the laws of variation is profound. Not in one case out of a hundred can we pretend to assign any reason",
+   "stance": "Darwin concedes that the reasons for particular variations are almost wholly unknown, though the same laws seem to act within and between species.",
+   "position": "limits",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter 5, Summary, para 299",
+   "quote": "Habit in producing constitutional differences, and use in strengthening, and disuse in weakening and diminishing organs, seem to have been more potent",
+   "stance": "Darwin holds that habit, use and disuse seem to modify bodies and constitutions more potently than climate and food do.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 5, Summary, para 300",
+   "quote": "it is the steady accumulation, through natural selection, of such differences, when beneficial to the individual, that gives rise",
+   "stance": "Darwin concludes that all important structural modifications come from natural selection accumulating slight beneficial differences in the struggle for survival.",
+   "position": "selection",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Chapter 5, Summary, para 300",
+   "quote": "Whatever the cause may be of each slight difference in the offspring from their parents--and a cause for each must exist",
+   "stance": "Darwin maintains that every slight variation has a cause, even when that cause is unknown.",
+   "position": "denied",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 6, Difficulties on Theory, para 303",
+   "quote": "the greater number are only apparent, and those that are real are not, I think, fatal to my theory",
+   "stance": "Darwin sets out to test his theory against its gravest objections, judging that none of the real ones is fatal.",
+   "position": "test",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 6, On the Absence or Rarity of Transitional Varieties, para 311",
+   "quote": "Thus extinction and natural selection will, as we have seen, go hand in hand.",
+   "stance": "Darwin argues that transitional forms are mostly missing because each improved form exterminates its parent and intermediates.",
+   "position": "struggle",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter 6, On the Absence or Rarity of Transitional Varieties, para 312",
+   "quote": "the answer mainly lies in the record being incomparably less perfect than is generally supposed",
+   "stance": "Darwin holds that fossil evidence of past life is radically incomplete, so missing transitional forms do not show they never existed.",
+   "position": "limits",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Chapter 6, On the Absence or Rarity of Transitional Varieties, para 312",
+   "quote": "The crust of the earth is a vast museum; but the natural collections have been made only at intervals of time immensely remote.",
+   "stance": "Darwin pictures the earth's crust as a sparse record of immense ages, broken by long blanks.",
+   "position": "deep",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter 6, On the Absence or Rarity of Transitional Varieties, para 315",
+   "quote": "each organic being is either directly or indirectly related in the most important manner to other organic beings",
+   "stance": "Darwin argues that the range of living things depends less on physical conditions than on a web of predation, dependence and competition.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 6, On the Absence or Rarity of Transitional Varieties, para 317",
+   "quote": "the more common forms, in the race for life, will tend to beat and supplant the less common forms",
+   "stance": "Darwin holds that numerous forms vary favourably more often and so improve faster, supplanting rarer intermediate varieties.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter VI, paragraph 318",
+   "quote": "new varieties are very slowly formed, for variation is a very slow process, and natural selection can do nothing until favourable variations chance to occur",
+   "stance": "Darwin holds that species remain tolerably distinct because new forms arise only slowly, when favourable variations happen to occur and places open for them.",
+   "position": "selection",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter VI, paragraph 321",
+   "quote": "the very process of natural selection constantly tends, as has been so often remarked, to exterminate the parent forms and the intermediate links",
+   "stance": "Darwin argues that missing intermediates are to be expected, since selection destroys them and the fossil record preserves them very imperfectly.",
+   "position": "descent",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter VI, paragraph 325",
+   "quote": "each modification being useful, each being propagated, until by the accumulated effects of this process of natural selection, a perfect so-called flying squirrel was produced",
+   "stance": "Darwin argues that graded structures among living squirrels show how flight membranes could be built up by the selection of small useful changes.",
+   "position": "selection",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter VI, paragraph 327",
+   "quote": "Yet the structure of each of these birds is good for it, under the conditions of life to which it is exposed",
+   "stance": "Darwin holds that adaptation is relative to conditions of life: each structure serves its bearer in the struggle without being the best possible.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter VI, paragraph 330",
+   "quote": "I can see no difficulty in a race of bears being rendered, by natural selection, more and more aquatic in their structure and habits",
+   "stance": "Darwin holds that animal habits and structures are fluid enough that selection could turn bears into a creature as monstrous as a whale.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter VI, paragraph 334",
+   "quote": "it has pleased the Creator to cause a being of one type to take the place of one of another type; but this seems to me only restating the fact",
+   "stance": "Darwin rejects appeal to separate acts of creation as no explanation of mismatched habits and structure, only the fact restated in dignified language.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter VI, paragraph 336",
+   "quote": "the difficulty of believing that a perfect and complex eye could be formed by natural selection, though insuperable by our imagination, can hardly be considered real",
+   "stance": "Darwin argues that even the eye could arise by selection if useful, heritable, varying gradations from simple to complex can be shown.",
+   "position": "no-design",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Chapter VI, paragraph 339",
+   "quote": "His reason ought to conquer his imagination; though I have felt the difficulty far too keenly to be surprised at any degree of hesitation",
+   "stance": "Darwin holds that where a theory explains many facts, reason should extend it to hard cases even against what the imagination can picture.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter VI, paragraph 340",
+   "quote": "Have we any right to assume that the Creator works by intellectual powers like those of man?",
+   "stance": "Darwin questions the inference from telescope to designed eye, suggesting the Creator's works may come about through variation and selection rather than humanlike contrivance.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Chapter VI, paragraph 340",
+   "quote": "may we not believe that a living optical instrument might thus be formed as superior to one of glass, as the works of the Creator",
+   "stance": "Darwin compares human craft with natural selection, holding that selection over vast time could produce instruments far surpassing those of human intellect.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter VI, paragraph 341",
+   "quote": "could not possibly have been formed by numerous, successive, slight modifications, my theory would absolutely break down",
+   "stance": "Darwin states what would refute his theory and reports that he can find no such case.",
+   "position": "test",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter VI, paragraph 343",
+   "quote": "an organ originally constructed for one purpose, namely flotation, may be converted into one for a wholly different purpose, namely respiration",
+   "stance": "Darwin holds that organs can change function through descent, as the swimbladder has plausibly been converted into the lung.",
+   "position": "descent",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter VI, paragraph 347",
+   "quote": "we must own that we are far too ignorant to argue that no transition of any kind is possible",
+   "stance": "Darwin holds that our ignorance about organs such as electric organs forbids concluding that no transitional path could exist.",
+   "position": "limits",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter VI, paragraph 349",
+   "quote": "for natural selection can act only by taking advantage of slight successive variations; she can never take a leap",
+   "stance": "Darwin affirms that nature makes no leaps and explains this by selection, which the theory of separate creation cannot do.",
+   "position": "order",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter VI, paragraph 354",
+   "quote": "we may sometimes attribute importance to characters which are really of very little importance, and which have originated from quite secondary causes, independently of natural selection",
+   "stance": "Darwin holds that not every character is an adaptation; climate, reversion, correlated growth and sexual selection also produce structures later put to use.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter VI, paragraph 355",
+   "quote": "we may infer that this structure has arisen from the laws of growth, and has been taken advantage of in the parturition of the higher animals",
+   "stance": "Darwin cautions against reading apparent purpose as design for that end, since structures arising from laws of growth may only later be exploited.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter 6, [356]",
+   "quote": "We are profoundly ignorant of the causes producing slight and unimportant variations",
+   "stance": "Darwin holds that our ignorance of the laws of variation is deep, so ignorance of the causes of specific differences should not count heavily against common descent.",
+   "position": "limits",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Chapter 6, [357]",
+   "quote": "They believe that very many structures have been created for beauty in the eyes of man, or for mere variety.",
+   "stance": "Darwin rejects the view that structures were created for human eyes, saying it would be fatal to his theory, and allows display beauty only as charming mates through sexual selection.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 6, [357]",
+   "quote": "every detail of structure in every living creature (making some little allowance for the direct action of physical conditions) may be viewed",
+   "stance": "Darwin explains each structure by present or ancestral usefulness, inheritance and laws of growth rather than by any purpose outside the creature's lineage.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 6, [357]",
+   "quote": "the several bones in the limbs of the monkey, horse, and bat, which have been inherited from a common progenitor",
+   "stance": "Darwin holds that shared structures with differing uses are explained by inheritance from a common ancestor to which they were once more useful.",
+   "position": "descent",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 6, [358]",
+   "quote": "If it could be proved that any part of the structure of any one species had been formed for the exclusive good of another species",
+   "stance": "Darwin states that natural selection cannot produce structures solely for another species' good, and that proof of one would annihilate his theory.",
+   "position": "selection",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Chapter 6, [359]",
+   "quote": "If a fair balance be struck between the good and evil caused by each part, each will be found on the whole advantageous.",
+   "stance": "Darwin holds that natural selection acts only for each being's good, so no organ is formed to injure its possessor.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter 6, [360]",
+   "quote": "Natural selection tends only to make each organic being as perfect as, or slightly more perfect than, the other inhabitants",
+   "stance": "Darwin holds that selection yields only relative perfection measured against local competitors, never guaranteed absolute perfection.",
+   "position": "evolution",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter 6, [361]",
+   "quote": "maternal love or maternal hatred, though the latter fortunately is most rare, is all the same to the inexorable principle of natural selection",
+   "stance": "Darwin holds that natural selection is indifferent to the moral colour of instincts, favouring savage hatred or waste if it serves the community.",
+   "position": "indifferent",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 6, Summary, [368]",
+   "quote": "Natural selection in each well-stocked country, must act chiefly through the competition of the inhabitants one with another",
+   "stance": "Darwin holds that competition sets the standard of strength in the battle for life, so larger countries produce forms that displace those of smaller ones.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter 6, Summary, [369]",
+   "quote": "that old canon in natural history, \"Natura non facit saltum.\" This canon, if we look only to the present inhabitants",
+   "stance": "Darwin affirms that nature makes no leaps, strictly true under his theory once extinct forms are included.",
+   "position": "development",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Chapter 6, Summary, [370]",
+   "quote": "On my theory, unity of type is explained by unity of descent.",
+   "stance": "Darwin explains the common plan of structure in a class by inheritance, subordinating Unity of Type to the higher law of Conditions of Existence through natural selection.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Chapter 7, [373]",
+   "quote": "I have nothing to do with the origin of the primary mental powers, any more than I have with that of life itself.",
+   "stance": "Darwin sets aside the origin of mental powers and treats only the variation of instinct and mental qualities within a class.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter 7, [374]",
+   "quote": "A little dose, as Pierre Huber expresses it, of judgment or reason, often comes into play, even in animals very low",
+   "stance": "Darwin holds that instinct is not wholly blind, since some judgment or reason often operates even in lowly animals.",
+   "position": "continuity",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter 7, [375]",
+   "quote": "This comparison gives, I think, a remarkably accurate notion of the frame of mind under which an instinctive action is performed, but not of its origin.",
+   "stance": "Darwin holds that habit resembles instinct in its unconscious, rhythmic performance but does not explain where instinct comes from.",
+   "position": "second-nature",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 7, [377]",
+   "quote": "the effects of habit are of quite subordinate importance to the effects of the natural selection of what may be called accidental variations of instincts",
+   "stance": "Darwin argues that complex instincts arise mainly by natural selection of slight accidental variations, not chiefly by inherited habit.",
+   "position": "selection",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter 7, [379]",
+   "quote": "I do not believe that any animal in the world performs an action for the exclusive good of another of a distinct species",
+   "stance": "Darwin argues, from aphides and ants, that instincts serve their own species while others exploit them.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter 7, [380]",
+   "quote": "Fear of any particular enemy is certainly an instinctive quality, as may be seen in nestling birds, though it is strengthened by experience",
+   "stance": "Darwin holds that fear of enemies is inborn but strengthened by experience and example, while fear of man is slowly acquired and inherited.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter 7, [382]",
+   "quote": "I cannot see that these actions differ essentially from true instincts.",
+   "stance": "Darwin holds that inherited behaviours of dog breeds, performed without experience or knowledge of the end, are essentially instincts and so show how mental qualities are modified.",
+   "position": "continuity",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter 7, [386]",
+   "quote": "domestic instincts have been acquired and natural instincts have been lost partly by habit, and partly by man selecting and accumulating",
+   "stance": "Darwin concludes that inherited mental changes in domestic animals come from habit and selection, usually acting together.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Chapter 7, [386]",
+   "quote": "peculiar mental habits and actions, which at first appeared from what we must in our ignorance call an accident",
+   "stance": "Darwin treats the accidental origin of new habits, which selection then accumulates, as a name for our ignorance of their causes.",
+   "position": "variation",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Instinct, para 390",
+   "quote": "I can see no difficulty in natural selection making an occasional habit permanent, if of advantage to the species",
+   "stance": "Darwin holds that natural selection can turn an occasional behaviour, such as parasitism in insects, into a fixed instinct when it benefits the species.",
+   "position": "selection",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Slave-making Instinct, para 393",
+   "quote": "any one may well be excused for doubting the truth of so extraordinary and odious an instinct as that of making slaves",
+   "stance": "Darwin calls the slave-making of ants odious and approaches reports of it sceptically before confirming it by his own observation.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Slave-making Instinct, para 397",
+   "quote": "it is absolutely dependent on its numerous slaves. Formica sanguinea, on the other hand, possesses much fewer slaves",
+   "stance": "Darwin compares related slave-making ants to show that the same instinct exists in different degrees of dependence.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Slave-making Instinct, para 398",
+   "quote": "the habit of collecting pupae originally for food might by natural selection be strengthened and rendered permanent for the very different purpose",
+   "stance": "Darwin conjectures that slave-making arose from collecting pupae as food, a habit selection redirected and intensified by useful steps.",
+   "position": "selection",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Cell-making Instinct of the Hive-Bee, para 400",
+   "quote": "He must be a dull man who can examine the exquisite structure of a comb, so beautifully adapted to its end",
+   "stance": "Darwin holds that the comb's exquisite fitness to its purpose rightly compels enthusiastic admiration.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Cell-making Instinct of the Hive-Bee, para 401",
+   "quote": "Let us look to the great principle of gradation, and see whether Nature does not reveal to us her method of work.",
+   "stance": "Darwin proposes that a graded series from humble-bee to Melipona to hive-bee reveals how nature produced the perfect comb.",
+   "position": "descent",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Cell-making Instinct of the Hive-Bee, para 403",
+   "quote": "the rhombs and the sides of the hexagonal prisms will have every angle identically the same with the best measurements",
+   "stance": "Darwin, relying on a geometer, shows that the exact angles of the hive-bee's cells follow from intersecting equal spheres.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Cell-making Instinct of the Hive-Bee, para 405",
+   "quote": "But this theory can be tested by experiment.",
+   "stance": "Darwin holds that his account of how comb-building instinct works can be put to experimental test, and does so with strips of wax.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Cell-making Instinct of the Hive-Bee, para 413",
+   "quote": "The bees, of course, no more knowing that they swept their spheres at one particular distance from each other",
+   "stance": "Darwin holds that bees achieve geometrically exact construction by simple instincts without any knowledge of the geometry involved.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Cell-making Instinct of the Hive-Bee, para 413",
+   "quote": "the most wonderful of all known instincts, that of the hive-bee, can be explained by natural selection having taken advantage of numerous, successive, slight modifications",
+   "stance": "Darwin argues that the most wonderful instinct needs no designer's plan, only selection of slight modifications under the pressure to economise wax.",
+   "position": "selection",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Cell-making Instinct of the Hive-Bee, para 413",
+   "quote": "that individual swarm which wasted least honey in the secretion of wax, having succeeded best, and having transmitted by inheritance",
+   "stance": "Darwin holds that economy in the struggle for existence drove the perfecting of the comb, as thriftier swarms passed on their instinct.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Instinct, para 414",
+   "quote": "one special difficulty, which at first appeared to me insuperable, and actually fatal to my whole theory",
+   "stance": "Darwin openly tests his theory against its hardest counter-case, sterile worker insects that cannot pass on their own traits.",
+   "position": "test",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 7, Instinct, para 417",
+   "quote": "selection may be applied to the family, as well as to the individual, and may thus gain the desired end.",
+   "stance": "Darwin holds that selection acting on fertile relatives can produce the traits of sterile insects, because what benefits the community is passed on through its breeding members.",
+   "position": "selection",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 7, Instinct, para 419",
+   "quote": "On this view we ought occasionally to find neuter-insects of the same species, in the same nest, presenting gradations of structure; and this we do find",
+   "stance": "Darwin draws from his theory an expectation of intermediate forms among sterile workers and offers its fulfilment in observation as support.",
+   "position": "test",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter 7, Instinct, para 422",
+   "quote": "We can see how useful their production may have been to a social community of insects, on the same principle that the division of labour is useful to civilised man.",
+   "stance": "Darwin explains sterile ant castes as a division of labour, useful to the community as it is in human society, and achieved by natural selection.",
+   "position": "division",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter 7, Instinct, para 422",
+   "quote": "no amount of exercise, or habit, or volition, in the utterly sterile members of a community could possibly have affected the structure or instincts of the fertile members",
+   "stance": "Darwin argues against Lamarck that neuter insects prove complex instincts and structures can arise without any inheritance of habit or exercise.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 7, Instinct, para 422",
+   "quote": "any amount of modification in structure can be effected by the accumulation of numerous, slight, and as we must call them accidental, variations, which are in any manner profitable",
+   "stance": "Darwin concludes that accumulating slight, accidental, profitable variations is enough to produce any degree of change in living structure.",
+   "position": "selection",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter 7, Instinct, para 424",
+   "quote": "no instinct has been produced for the exclusive good of other animals, but that each animal takes advantage of the instincts of others",
+   "stance": "Darwin holds that no animal instinct exists purely to serve another species, though animals exploit one another's instincts, and counts this as support for natural selection.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 7, Instinct, para 425",
+   "quote": "small consequences of one general law, leading to the advancement of all organic beings, namely, multiply, vary, let the strongest live and the weakest die.",
+   "stance": "Darwin finds it more satisfying to see cruel instincts as by-products of one general law of variation and struggle than as specially created.",
+   "position": "no-design",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter 7, Instinct, para 425",
+   "quote": "one general law, leading to the advancement of all organic beings, namely, multiply, vary, let the strongest live and the weakest die.",
+   "stance": "Darwin claims that the law of multiplication, variation and survival of the strongest leads to the advancement of all living things.",
+   "position": "evolution",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 8, Hybridism, para 428",
+   "quote": "sterility is not a specially acquired or endowed quality, but is incidental on other acquired differences.",
+   "stance": "Darwin rejects the view that species were endowed with sterility to keep them distinct, holding it an incidental result of other differences.",
+   "position": "no-design",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter 8, Hybridism, para 432",
+   "quote": "a serious cause of error seems to me to be here introduced: a plant to be hybridised must be castrated",
+   "stance": "Darwin argues that experimental handling and confinement can themselves lower fertility, so Gartner's results on hybrid sterility must be doubted.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter 8, Hybridism, para 433",
+   "quote": "neither sterility nor fertility affords any clear distinction between species and varieties; but that the evidence from this source graduates away",
+   "stance": "Darwin denies that fertility in crossing supplies any sharp criterion for separating species from varieties, since it varies by insensible degrees.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 8, Hybridism, para 440",
+   "quote": "or we must look at sterility, not as an indelible characteristic, but as one capable of being removed by domestication.",
+   "stance": "Darwin argues that if domestic animals descend from several wild species, then sterility between species is not permanent and can be removed by domestication.",
+   "position": "descent",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter 8, Hybridism, para 447",
+   "quote": "the correspondence between systematic affinity and the facility of crossing is by no means strict.",
+   "stance": "Darwin holds that ability to interbreed depends largely but not strictly on the structural resemblance by which naturalists classify living kinds.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 8, Hybridism, para 452",
+   "quote": "do these complex and singular rules indicate that species have been endowed with sterility simply to prevent their becoming confounded in nature? I think not.",
+   "stance": "Darwin denies that hybrid sterility was bestowed for the purpose of keeping species apart, since its irregular pattern does not fit such an end.",
+   "position": null,
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 8, Hybridism, para 453",
+   "quote": "sterility both of first crosses and of hybrids is simply incidental or dependent on unknown differences, chiefly in the reproductive systems",
+   "stance": "Darwin explains sterility as an incidental effect of other differences between species, as grafting capacity is, and not as a specially endowed quality.",
+   "position": null,
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter 8, Causes of the Sterility of First Crosses and of Hybrids, para 461",
+   "quote": "we cannot understand, excepting on vague hypotheses, several facts with respect to the sterility of hybrids",
+   "stance": "Darwin admits that his account does not reach the root of the matter, since why unnatural conditions cause sterility remains unexplained.",
+   "position": "limits",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chapter 8, Causes of the Sterility of First Crosses and of Hybrids, para 463",
+   "quote": "Both series of facts seem to be connected together by some common but unknown bond, which is essentially related to the principle of life.",
+   "stance": "Darwin holds that slight changes and crosses invigorate living things while great ones sterilise them, pointing to an unknown law tied to life itself.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Chapter 8, Fertility of Varieties when Crossed, para 465",
+   "quote": "If we thus argue in a circle, the fertility of all varieties produced under nature will assuredly have to be granted.",
+   "stance": "Darwin argues that defining species by sterility is circular, because any varieties found partly sterile are at once renamed species.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 8, Fertility of Varieties when Crossed, para 466",
+   "quote": "Nature acts uniformly and slowly during vast periods of time on the whole organisation, in any way which may be for each creature's own good",
+   "stance": "Darwin contrasts man's selection of external traits for his own use with nature's slow selection of the whole organism for its own good.",
+   "position": "selection",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 8, Hybrids and Mongrels Compared, para 481",
+   "quote": "this similarity would be an astonishing fact. But it harmonises perfectly with the view that there is no essential distinction between species and varieties.",
+   "stance": "Darwin argues that the likeness of hybrids to mongrels is surprising under special creation but expected if species and varieties differ only in degree.",
+   "position": "descent",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 8, Hybrids and Mongrels Compared, para 481",
+   "quote": "If we look at species as having been specially created, and at varieties as having been produced by secondary laws, this similarity would be an astonishing fact.",
+   "stance": "Darwin tests rival suppositions by which of them makes the observed facts expected rather than astonishing.",
+   "position": "test",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter 8, Summary, para 484",
+   "quote": "There is no more reason to think that species have been specially endowed with various degrees of sterility to prevent them crossing and blending in nature",
+   "stance": "Darwin concludes that barriers to crossing are no more a designed safeguard of nature than barriers to the grafting of forest trees.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter 9, On the Imperfection of the Geological Record, para 489",
+   "quote": "the life of each species depends in a more important manner on the presence of other already defined organic forms, than on climate",
+   "stance": "Darwin holds that a species' conditions of life are set chiefly by other organisms, so they do not shade off smoothly as climate does.",
+   "position": "struggle",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 9, On the Imperfection of the Geological Record, para 489",
+   "quote": "natural selection, through which new varieties continually take the places of and exterminate their parent-forms",
+   "stance": "Darwin holds that natural selection exterminates parent and intermediate forms, which is why living species appear distinct.",
+   "position": "selection",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter 9, On the Imperfection of the Geological Record, para 489",
+   "quote": "the most obvious and gravest objection which can be urged against my theory. The explanation lies, as I believe, in the extreme imperfection",
+   "stance": "Darwin openly states that geology shows no finely graded chain of forms, and answers this objection by the incompleteness of the evidence.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter IX, para 490",
+   "quote": "we should always look for forms intermediate between each species and a common but unknown progenitor",
+   "stance": "Darwin holds that links between living forms run back to a shared ancestor, not directly from one living form to another.",
+   "position": "descent",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter IX, para 492",
+   "quote": "in all cases the new and improved forms of life will tend to supplant the old and unimproved forms",
+   "stance": "Darwin argues that competition makes improved forms displace their parents, so one living species rarely descends from another.",
+   "position": "selection",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter IX, para 493",
+   "quote": "always converging to the common ancestor of each great class. So that the number of intermediate and transitional links",
+   "stance": "Darwin holds that all living and extinct species converge on common ancestors through inconceivably many small gradations, if his theory is true.",
+   "position": "descent",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Chapter IX, On the Lapse of Time, para 495",
+   "quote": "A man must for years examine for himself great piles of superimposed strata, and watch the sea at work",
+   "stance": "Darwin holds that the vastness of past time can be grasped only feebly, and only through long first-hand study of erosion and sediment.",
+   "position": "deep",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter IX, On the Lapse of Time, para 495",
+   "quote": "Principles of Geology, which the future historian will recognise as having produced a revolution in natural science",
+   "stance": "Darwin judges that Lyell's geology has revolutionized natural science, above all by revealing the immensity of past time.",
+   "position": "revolutions",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Chapter IX, On the Lapse of Time, para 502",
+   "quote": "impresses my mind almost in the same manner as does the vain endeavour to grapple with the idea of eternity",
+   "stance": "Darwin likens the effort to conceive geological time, shown by vast erased faults, to the vain effort to grasp eternity.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Chapter IX, On the Lapse of Time, para 503",
+   "quote": "At this rate, on the above data, the denudation of the Weald must have required 306,662,400 years",
+   "stance": "Darwin estimates from assumed rates of erosion that the Weald's denudation took some three hundred million years, while calling the reckoning crude.",
+   "position": "deep",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter IX, On the Poorness of our Palaeontological Collections, para 507",
+   "quote": "Only a small portion of the surface of the earth has been geologically explored, and no part with sufficient care",
+   "stance": "Darwin holds that fossil knowledge of past life is very fragmentary, so missing links are no sure sign they never existed.",
+   "position": "limits",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter IX, para 515",
+   "quote": "Nature may almost be said to have guarded against the frequent discovery of her transitional or linking forms.",
+   "stance": "Darwin argues that the very conditions that favour new species leave no record, while those that preserve fossils produce few new forms.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Chapter IX, para 521",
+   "quote": "naturalists have no golden rule by which to distinguish species and varieties",
+   "stance": "Darwin holds that species are marked off from varieties by no firm criterion, only by degree of difference and the absence of known gradations.",
+   "position": "limits",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter IX, para 525",
+   "quote": "this not having been effected, is probably the gravest and most obvious of all the many objections",
+   "stance": "Darwin openly grants that the lack of fine fossil gradations is the gravest objection to his theory and sets out to answer it.",
+   "position": "test",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 9, paragraph 530",
+   "quote": "fine transitional forms, which on my theory assuredly have connected all the past and present species of the same group",
+   "stance": "Darwin holds that all species of a group were linked by fine gradations into one branching chain, though we should expect to find only a few of these links.",
+   "position": "descent",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 9, paragraph 532",
+   "quote": "the fact would be fatal to the theory of descent with slow modification through natural selection",
+   "stance": "Darwin states what finding would refute his theory, the truly simultaneous origin of many allied species, and then argues that the apparent cases come from gaps in the record.",
+   "position": "test",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter 9, paragraph 537",
+   "quote": "it seems to me to be about as rash in us to dogmatize on the succession of organic beings throughout the world",
+   "stance": "Darwin holds that knowledge of so small a part of the earth's geology cannot justify confident claims about the worldwide succession of life.",
+   "position": "limits",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Chapter 9, paragraph 540",
+   "quote": "during these vast, yet quite unknown, periods of time, the world swarmed with living creatures",
+   "stance": "Darwin infers from his theory that life abounded for ages before the Silurian, at least as long as the whole time since.",
+   "position": "deep",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 9, paragraph 542",
+   "quote": "The case at present must remain inexplicable; and may be truly urged as a valid argument against the views here entertained.",
+   "stance": "Darwin concedes that the lack of pre-Silurian fossils counts against his theory and offers a conjecture only to show that an explanation may someday be found.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter 9, paragraph 543",
+   "quote": "may not the areas of preponderant movement have changed in the lapse of ages?",
+   "stance": "Darwin suggests that even the long-standing arrangement of oceans and continents need not have held from eternity, and may once have been reversed.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter 9, paragraph 544",
+   "quote": "I feel how rash it is to differ from these great authorities, to whom, with others, we owe all our knowledge.",
+   "stance": "Darwin acknowledges that the leading palaeontologists and geologists have upheld fixed species, yet differs from them while admitting the debt owed to them.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter 9, paragraph 544",
+   "quote": "I look at the natural geological record, as a history of the world imperfectly kept, and written in a changing dialect",
+   "stance": "Darwin pictures the rocks as a fragmentary history of which only scattered lines survive, so that apparent leaps in life are gaps in the text.",
+   "position": null,
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 10, paragraph 550",
+   "quote": "I believe in no fixed law of development, causing all the inhabitants of a country to change abruptly, or simultaneously",
+   "stance": "Darwin denies any fixed law of development: each species changes independently and slowly, according to complex contingencies of variation, selection and competition.",
+   "position": "selection",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Chapter 10, paragraph 550",
+   "quote": "a greater or lesser amount of modification in the varying species, depends on many complex contingencies",
+   "stance": "Darwin holds that how far a species changes depends on many contingent circumstances rather than on any built-in schedule.",
+   "position": "variation",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Chapter 10, paragraph 551",
+   "quote": "Each formation, on this view, does not mark a new and complete act of creation, but only an occasional scene",
+   "stance": "Darwin rejects successive acts of creation and reads each formation as a chance glimpse of a slowly changing drama.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Chapter 10, paragraph 552",
+   "quote": "the two forms--the old and the new--would not be identically the same; for both would almost certainly inherit different characters",
+   "stance": "Darwin argues that a lost species can never return, since even a form filling the same place would carry marks of a different ancestry.",
+   "position": "identity",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 10, paragraph 554",
+   "quote": "like the branching of a great tree from a single stem, till the group becomes large",
+   "stance": "Darwin holds that groups grow gradually by species diverging from common parents, like a branching tree, and later dwindle to extinction.",
+   "position": "descent",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 10, paragraph 557",
+   "quote": "we answer that something is unfavourable in its conditions of life; but what that something is, we can hardly ever tell",
+   "stance": "Darwin holds that rarity and extinction have natural causes in unfavourable conditions, though the particular contingencies are usually beyond discovery.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chapter 10, paragraph 558",
+   "quote": "to admit that sickness in the individual is the forerunner of death",
+   "stance": "Darwin argues that the extinction of a species is no more mysterious than a death after sickness, rarity being its natural forerunner.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 10, paragraph 559",
+   "quote": "the appearance of new forms and the disappearance of old forms, both natural and artificial, are bound together",
+   "stance": "Darwin holds that extinction follows almost inevitably from natural selection, as improved forms supplant less favoured ones in competition.",
+   "position": "struggle",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Geological Succession, On Extinction, par. 562",
+   "quote": "the manner in which single species and whole groups of species become extinct, accords well with the theory of natural selection.",
+   "stance": "Darwin holds that the extinction of species and whole groups is just what natural selection would lead us to expect.",
+   "position": "selection",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Geological Succession, On Extinction, par. 562",
+   "quote": "if we must marvel, let it be at our presumption in imagining for a moment that we understand the many complex contingencies",
+   "stance": "Darwin says we should not wonder at extinction, since we grasp very little of the contingencies on which each species' existence depends.",
+   "position": "limits",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Geological Succession, On Extinction, par. 562",
+   "quote": "each species tends to increase inordinately, and that some check is always in action, yet seldom perceived by us",
+   "stance": "Darwin holds that the economy of nature is intelligible only if we remember that unchecked increase is always being restrained, mostly unseen.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Geological Succession, On the Forms of Life Changing Almost Simultaneously, par. 567",
+   "quote": "It is, indeed, quite futile to look to changes of currents, climate, or other physical conditions, as the cause of these great mutations",
+   "stance": "Darwin, following Barrande, holds that local physical conditions cannot explain worldwide changes in life and that a general law must be sought.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Geological Succession, On the Forms of Life Changing Almost Simultaneously, par. 568",
+   "quote": "This great fact of the parallel succession of the forms of life throughout the world, is explicable on the theory of natural selection.",
+   "stance": "Darwin explains the worldwide parallel succession of life by dominant, varying species spreading and giving rise to new and still stronger species.",
+   "position": "selection",
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Geological Succession, On the Forms of Life Changing Almost Simultaneously, par. 569",
+   "quote": "a number of individuals, from giving a better chance of the appearance of favourable variations, and that severe competition",
+   "stance": "Darwin holds that large numbers improve the chance of favourable variations arising, which together with competition favours new dominant species.",
+   "position": "variation",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Geological Succession, On the Forms of Life Changing Almost Simultaneously, par. 569",
+   "quote": "the forms dominant in the highest degree, wherever produced, would tend everywhere to prevail. As they prevailed, they would cause the extinction",
+   "stance": "Darwin holds that in the long contest of life the most dominant forms prevail everywhere and drive allied inferior groups to extinction.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Geological Succession, Affinities of Extinct Species, par. 574",
+   "quote": "They all fall into one grand natural system; and this fact is at once explained on the principle of descent.",
+   "stance": "Darwin holds that extinct and living species form one system, with fossils filling gaps between groups, because they share descent.",
+   "position": "descent",
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Geological Succession, Affinities of Extinct Species, par. 581",
+   "quote": "the main facts with respect to the mutual affinities of the extinct forms of life to each other and to living forms",
+   "stance": "Darwin argues for descent with modification by its power to explain facts of affinity that he says no other view can explain.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Geological Succession, Affinities of Extinct Species, par. 580",
+   "quote": "As we possess only the last volume of the geological record, and that in a very broken condition",
+   "stance": "Darwin holds that the geological record is so fragmentary that we can rarely expect it to supply the links between distinct families.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Geological Succession, Affinities of Extinct Species, par. 577",
+   "quote": "We must not, however, assume that divergence of character is a necessary contingency; it depends solely on the descendants from a species",
+   "stance": "Darwin denies that divergence is inevitable: it occurs only when descendants can seize new places, so a form may persist long with little change.",
+   "position": "selection",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Geological Succession, On the State of Development of Ancient Forms, par. 587",
+   "quote": "the more recent forms must, on my theory, be higher than the more ancient; for each new species is formed by having had some advantage",
+   "stance": "Darwin holds that newer forms are higher only in the sense of having beaten older ones, though he sees no way to test this progress.",
+   "position": "evolution",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Geological Succession, On the State of Development of Ancient Forms, par. 589",
+   "quote": "Thus the embryo comes to be left as a sort of picture, preserved by nature, of the ancient and less modified condition",
+   "stance": "Darwin suggests, while granting it may never be fully proved, that embryos preserve a likeness of ancestral forms.",
+   "position": "descent",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Geological Succession, Succession of the Same Types, par. 593",
+   "quote": "the great law of the long enduring, but not immutable, succession of the same types within the same areas, is at once explained",
+   "stance": "Darwin holds that the persistence of types in one region follows from the inhabitants leaving modified descendants there, not from any immutable law.",
+   "position": "descent",
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Summary of the Preceding and Present Chapters, par. 596",
+   "quote": "the number both of specimens and of species, preserved in our museums, is absolutely as nothing compared with the incalculable number of generations",
+   "stance": "Darwin holds that the fossil record is so imperfect that our knowledge of past life is severely limited, which explains the missing transitional forms.",
+   "position": "limits",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Summary of the Preceding and Present Chapters, par. 597",
+   "quote": "He may disbelieve in the enormous intervals of time which have elapsed between our consecutive formations",
+   "stance": "Darwin makes vast geological time, including immense unrecorded intervals, a condition on which his whole theory depends.",
+   "position": "deep",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Summary of the Preceding and Present Chapters, par. 598",
+   "quote": "all the other great leading facts in palaeontology seem to me simply to follow on the theory of descent with modification through natural selection.",
+   "stance": "Darwin argues that the slow appearance, unequal change, extinction and non-reappearance of species all follow from natural selection.",
+   "position": "selection",
+   "weight": 3,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Summary of the Preceding and Present Chapters, par. 600",
+   "quote": "We can understand how it is that all the forms of life, ancient and recent, make together one grand system; for all are connected by generation.",
+   "stance": "Darwin holds that all living and extinct forms are one system because they are linked by descent from common progenitors.",
+   "position": "descent",
+   "weight": 3,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Summary of the Preceding and Present Chapters, par. 601",
+   "quote": "The inhabitants of each successive period in the world's history have beaten their predecessors in the race for life",
+   "stance": "Darwin allows that later forms are in this competitive sense higher, which may account for the vague sense that organisation has progressed.",
+   "position": "evolution",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 11, Geographical Distribution, par. 605",
+   "quote": "neither the similarity nor the dissimilarity of the inhabitants of various regions can be accounted for by their climatal and other physical conditions.",
+   "stance": "Darwin denies that physical conditions are the cause of the likeness or difference of regional faunas and floras, pointing instead to other causes.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 11, Geographical Distribution, par. 610",
+   "quote": "This bond, on my theory, is simply inheritance, that cause which alone, as far as we positively know, produces organisms quite like",
+   "stance": "Darwin explains the affinity of productions across a continent by inheritance, with regional differences due mainly to natural selection after migration.",
+   "position": null,
+   "weight": 3,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Chapter 11, Geographical Distribution, par. 610",
+   "quote": "the relation of organism to organism being, as I have already often remarked, the most important of all relations.",
+   "stance": "Darwin holds that relations among organisms in the struggle for life shape them more than their relation to physical conditions.",
+   "position": null,
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Chapter 11, Geographical Distribution, par. 611",
+   "quote": "I believe, as was remarked in the last chapter, in no law of necessary development.",
+   "stance": "Darwin rejects any necessary law of development: species change only so far as variation profits individuals in their relations of struggle.",
+   "position": "contingent",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter 11, Geographical Distribution, par. 613",
+   "quote": "He who rejects it, rejects the vera causa of ordinary generation with subsequent migration, and calls in the agency of a miracle.",
+   "stance": "Darwin holds that explanation should rest on known true causes such as generation and migration, not on miraculous multiple creation.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 11, Geographical Distribution, par. 615",
+   "quote": "If it can be shown to be almost invariably the case, that a region, of which most of its inhabitants are closely related",
+   "stance": "Darwin treats his theory as strengthened if distribution facts bear out what descent with migration predicts, facts that independent creation cannot explain.",
+   "position": "test",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 11, Geographical Distribution, par. 616",
+   "quote": "during the slow process of modification the individuals of the species will have been kept nearly uniform by intercrossing; so that many individuals",
+   "stance": "Darwin holds that in intercrossing species many individuals change together, so a species need not descend from a single pair.",
+   "position": "descent",
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 11, Means of Dispersal, par. 619",
+   "quote": "This view cuts the Gordian knot of the dispersal of the same species to the most distant points",
+   "stance": "Darwin refuses Forbes's hypothetical land bridges, convenient as they are, because the evidence does not warrant such vast recent geographical changes.",
+   "position": "feign",
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter 11, Means of Dispersal, par. 620",
+   "quote": "Until I tried, with Mr. Berkeley's aid, a few experiments, it was not even known how far seeds could resist the injurious action of sea-water.",
+   "stance": "Darwin settles questions of dispersal by experiment, immersing and floating seeds and then testing whether they germinate.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Geographical Distribution, para. 623",
+   "quote": "I forced many kinds of seeds into the stomachs of dead fish, and then gave their bodies to fishing-eagles, storks, and pelicans",
+   "stance": "Darwin settles whether seeds could be carried by animals by contriving trials and observing which seeds still germinate.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Geographical Distribution, para. 626",
+   "quote": "These means of transport are sometimes called accidental, but this is not strictly correct: the currents of the sea are not accidental",
+   "stance": "Darwin holds that occasional dispersal is not strictly accidental, since currents and prevailing winds act in regular directions.",
+   "position": null,
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Geographical Distribution, para. 626",
+   "quote": "no valid argument against what would be effected by occasional means of transport, during the long lapse of geological time",
+   "stance": "Darwin argues that events too rare to be seen in a few centuries can, over geological time, stock islands with inhabitants.",
+   "position": "deep",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Dispersal during the Glacial Period, para. 628",
+   "quote": "had not Agassiz and others called vivid attention to the Glacial period, which, as we shall immediately see, affords a simple explanation",
+   "stance": "Darwin holds that a past Glacial period simply explains scattered Alpine species, removing the ground for supposing they were independently created at several points.",
+   "position": null,
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Dispersal during the Glacial Period, para. 628",
+   "quote": "The ruins of a house burnt by fire do not tell their tale more plainly, than do the mountains of Scotland and Wales",
+   "stance": "Darwin holds that present traces such as scored rocks and boulders let us infer past conditions as surely as ruins show a fire.",
+   "position": null,
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Dispersal during the Glacial Period, para. 629",
+   "quote": "we shall follow the changes more readily, by supposing a new glacial period to come slowly on, and then pass away",
+   "stance": "Darwin reconstructs past migrations by supposing a new ice age and tracing what would follow from it.",
+   "position": "suppose",
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Dispersal during the Glacial Period, para. 631",
+   "quote": "we may almost conclude without other evidence, that a colder climate permitted their former migration across the low intervening tracts",
+   "stance": "Darwin holds that an explanation which fits well-studied cases so satisfactorily may be extended to infer past cold elsewhere from species distribution alone.",
+   "position": null,
+   "weight": 1,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Dispersal during the Glacial Period, para. 633",
+   "quote": "Their mutual relations will thus have been in some degree disturbed; consequently they will have been liable to modification",
+   "stance": "Darwin holds that species change chiefly when their relations with other organisms are disturbed, while those migrating together remain largely unmodified.",
+   "position": "selection",
+   "weight": 3,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Dispersal during the Glacial Period, para. 635",
+   "quote": "We now see, as I believe, their descendants, mostly in a modified condition, in the central parts of Europe and the United States.",
+   "stance": "Darwin explains the kinship without identity of American and European species by descent, with modification, from a once continuous circumpolar population.",
+   "position": "descent",
+   "weight": 3,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Dispersal during the Glacial Period, para. 638",
+   "quote": "These cases of relationship, without identity, of the inhabitants of seas now disjoined... are inexplicable on the theory of creation.",
+   "stance": "Darwin argues that special creation suited to physical conditions cannot explain related forms in separated areas, since similar environments elsewhere hold utterly dissimilar inhabitants.",
+   "position": "descent",
+   "weight": 3,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Dispersal during the Glacial Period, para. 647",
+   "quote": "surrounded by strangers will have had to compete with many new forms of life; and it is probable that selected modifications",
+   "stance": "Darwin holds that migrants facing new competitors were modified by selection into distinct varieties or species, while still related by inheritance to their kin.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Dispersal during the Glacial Period, para. 648",
+   "quote": "advanced through natural selection and competition to a higher stage of perfection or dominating power, than the southern forms",
+   "stance": "Darwin suggests that larger areas and more numerous competitors advance northern forms to greater perfection or dominance, so they defeat southern ones.",
+   "position": "evolution",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Dispersal during the Glacial Period, para. 649",
+   "quote": "We cannot hope to explain such facts, until we can say why one species and not another becomes naturalised",
+   "stance": "Darwin concedes that his account leaves many difficulties, since we do not know why some species spread and change while others do not.",
+   "position": "limits",
+   "weight": 2,
+   "part": 19,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 11, paragraph 650",
+   "quote": "the existence of several quite distinct species, belonging to genera exclusively confined to the south, at these and other distant points",
+   "stance": "Darwin concedes that very distinct southern species at remote points are a serious difficulty for descent with modification, which he answers with migration from a warmer antarctic centre.",
+   "position": "descent",
+   "weight": 1,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter 11, paragraph 651",
+   "quote": "I believe that the world has recently felt one of his great cycles of change",
+   "stance": "Darwin holds that great climatic cycles, combined with modification by natural selection, explain much of the present distribution of living forms.",
+   "position": "development",
+   "weight": 2,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter 11, paragraph 651",
+   "quote": "savage races of man, driven up and surviving in the mountain-fastnesses of almost every land, which serve as a record",
+   "stance": "Darwin compares stranded mountain species to surviving peoples, reading present distribution as a record of former inhabitants and past events.",
+   "position": null,
+   "weight": 1,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter 12, paragraph 657",
+   "quote": "this mud when dry weighed only 6 3/4 ounces; I kept it covered up in my study for six months",
+   "stance": "Darwin tests a proposed means of dispersal by simple experiment, counting 537 plants grown from a cupful of pond mud.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter 12, paragraph 659",
+   "quote": "Nature, like a careful gardener, thus takes her seeds from a bed of a particular nature, and drops them",
+   "stance": "Darwin pictures nature as a gardener, with water-birds carrying seeds and eggs between suitable waters.",
+   "position": "order",
+   "weight": 1,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 12, paragraph 659",
+   "quote": "such low beings change or become modified less quickly than the high; and this will give longer time",
+   "stance": "Darwin holds that lowly fresh-water organisms probably change more slowly than higher ones, which helps explain the wide range of single species.",
+   "position": "descent",
+   "weight": 1,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter 12, paragraph 661",
+   "quote": "shall consider some other facts, which bear on the truth of the two theories of independent creation and of descent with modification",
+   "stance": "Darwin proposes to judge independent creation against descent with modification by how well each accounts for the facts about island life.",
+   "position": "test",
+   "weight": 3,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 12, paragraph 662",
+   "quote": "for man has unintentionally stocked them from various sources far more fully and perfectly than has nature.",
+   "stance": "Darwin argues that the success of introduced species on islands shows they were not created with a full complement of the best adapted inhabitants.",
+   "position": "no-design",
+   "weight": 2,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 12, paragraph 663",
+   "quote": "species occasionally arriving after long intervals in a new and isolated district, and having to compete with new associates, will be eminently liable to modification",
+   "stance": "Darwin explains the many endemic island species by isolation and new competition, which lead to modified descendants.",
+   "position": "selection",
+   "weight": 2,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 12, paragraph 665",
+   "quote": "natural selection would often tend to add to the stature of herbaceous plants when growing on an island",
+   "stance": "Darwin argues that competition on islands can turn herbs into bushes and trees, while structures like hooked seeds may persist uselessly.",
+   "position": "selection",
+   "weight": 2,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 12, paragraph 667",
+   "quote": "Why, it may be asked, has the supposed creative force produced bats and no other mammals on remote islands?",
+   "stance": "Darwin argues that island bats without land mammals are explained by flight and later modification, not by a creative force.",
+   "position": "descent",
+   "weight": 3,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 12, paragraph 670",
+   "quote": "The naturalist, looking at the inhabitants of these volcanic islands in the Pacific, distant several hundred miles from the continent, yet feels",
+   "stance": "Darwin holds that the likeness of Galapagos species to American ones cannot come from physical conditions or independent creation, but from colonisation and inheritance.",
+   "position": "historical",
+   "weight": 2,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 12, paragraph 670",
+   "quote": "such colonists would be liable to modification;--the principle of inheritance still betraying their original birthplace.",
+   "stance": "Darwin holds that island species show their mainland ancestry because colonists are modified while inheritance preserves marks of their origin.",
+   "position": "descent",
+   "weight": 3,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 12, paragraph 672",
+   "quote": "the nature of the other inhabitants, with which each has to compete, is at least as important, and generally a far more important element",
+   "stance": "Darwin holds that competition with other organisms matters more than physical conditions, so neighbouring islands favour different varieties.",
+   "position": "struggle",
+   "weight": 3,
+   "part": 20,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XII, par. 673",
+   "quote": "if one species has any advantage whatever over another, it will in a very brief time wholly or in part supplant it",
+   "stance": "Darwin holds that any competitive advantage lets one species displace another, while equally well-fitted species may each keep their own place for almost any length of time.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XII, par. 677",
+   "quote": "are, I think, utterly inexplicable on the ordinary view of the independent creation of each species, but are explicable on the view of colonisation",
+   "stance": "Darwin argues that island and mountain distributions refute independent creation and are explained by colonisation followed by modification and adaptation.",
+   "position": "descent",
+   "weight": 3,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter XII, par. 682",
+   "quote": "then I think all the grand leading facts of geographical distribution are explicable on the theory of migration",
+   "stance": "Darwin commends his theory because, once its main difficulties are shown to be surmountable, it explains all the leading facts of distribution.",
+   "position": "test",
+   "weight": 2,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter XII, par. 679",
+   "quote": "if we remember how profoundly ignorant we are with respect to the many and curious means of occasional transport",
+   "stance": "Darwin argues that objections to single centres of creation lose force once we allow for our deep ignorance of past changes and means of transport.",
+   "position": "limits",
+   "weight": 1,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XII, par. 682",
+   "quote": "there would ensue in different regions, independently of their physical conditions, infinitely diversified conditions of life",
+   "stance": "Darwin holds that migration history and mutual competition among organisms, more than physical conditions, account for the differing inhabitants of different regions.",
+   "position": "historical",
+   "weight": 2,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter XII, par. 684",
+   "quote": "there is a striking parallelism in the laws of life throughout time and space",
+   "stance": "Darwin holds that the same laws of variation and natural selection, joined by ordinary generation, govern the distribution of life across both time and space.",
+   "position": null,
+   "weight": 2,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter XIII, par. 688",
+   "quote": "the grand fact in natural history of the subordination of group under group, which, from its familiarity, does not always sufficiently strike us",
+   "stance": "Darwin holds that the nesting of living kinds in groups under groups results from divergence and extinction among descendants of common progenitors.",
+   "position": "kinds",
+   "weight": 3,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter XIII, par. 689",
+   "quote": "they believe that it reveals the plan of the Creator; but unless it be specified",
+   "stance": "Darwin holds that appealing to the Creator's plan to explain classification adds nothing to knowledge unless the plan is specified.",
+   "position": null,
+   "weight": 1,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XIII, par. 689",
+   "quote": "propinquity of descent,--the only known cause of the similarity of organic beings,--is the bond, hidden as it is",
+   "stance": "Darwin holds that nearness of descent is the only known cause of organic resemblance and is what classification partly reveals.",
+   "position": null,
+   "weight": 2,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Chapter XIII, par. 690",
+   "quote": "the less any part of the organisation is concerned with special habits, the more important it becomes for classification",
+   "stance": "Darwin holds that features tied to habits of life mislead as marks of kinship, while features remote from them best indicate true affinity.",
+   "position": null,
+   "weight": 2,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Chapter XIII, par. 694",
+   "quote": "a classification founded on any single character, however important that may be, has always failed",
+   "stance": "Darwin holds that natural groups are recognised by an aggregate of correlated characters, since no single character is universally constant.",
+   "position": null,
+   "weight": 2,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Chapter XIII, par. 697",
+   "quote": "There are crustaceans at the opposite ends of the series, which have hardly a character in common",
+   "stance": "Darwin observes that some classes cannot be defined by common characters yet are unmistakably united through chains of affinity.",
+   "position": "family",
+   "weight": 2,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIII, par. 700",
+   "quote": "community of descent is the hidden bond which naturalists have been unconsciously seeking, and not some unknown plan of creation",
+   "stance": "Darwin argues that the natural system rests on descent with modification, so that all true classification is genealogical.",
+   "position": "descent",
+   "weight": 3,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Chapter XIII, par. 701",
+   "quote": "the natural system is genealogical in its arrangement, like a pedigree; but the degrees of modification which the different groups have undergone",
+   "stance": "Darwin holds that the relations among organisms are those of a branching pedigree, with rank expressing how far each branch has been modified.",
+   "position": null,
+   "weight": 2,
+   "part": 21,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Chapter XIII, Classification, par. 702",
+   "quote": "If we possessed a perfect pedigree of mankind, a genealogical arrangement of the races of man would afford the best classification of the various languages",
+   "stance": "Darwin holds that languages, like living things, are most naturally classed by descent, with groups subordinate to groups showing each tongue's origin.",
+   "position": null,
+   "weight": 2,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter XIII, Classification, par. 705",
+   "quote": "may not this same element of descent have been unconsciously used in grouping species under genera, and genera under higher groups",
+   "stance": "Darwin argues that naturalists have classed living kinds by community of descent all along, inferring it from resemblances however trifling.",
+   "position": "kinds",
+   "weight": 3,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Chapter XIII, Classification, par. 707",
+   "quote": "such resemblances will not reveal--will rather tend to conceal their blood-relationship to their proper lines of descent",
+   "stance": "Darwin distinguishes true affinity from analogical likeness: resemblance from adaptation to similar conditions is no evidence of kinship.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIII, Classification, par. 709",
+   "quote": "The larger and more dominant groups thus tend to go on increasing in size; and they consequently supplant many smaller and feebler groups.",
+   "stance": "Darwin holds that dominant groups spread and displace feebler ones, which explains why all organisms fall under a few great divisions.",
+   "position": "struggle",
+   "weight": 1,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Chapter XIII, Classification, par. 713",
+   "quote": "it would be quite impossible to give definitions by which each group could be distinguished from other groups, as all would blend together",
+   "stance": "Darwin holds that if all forms that ever lived survived, groups could not be defined, only represented by types, though a natural arrangement would remain.",
+   "position": "limits",
+   "weight": 2,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIII, Classification, par. 714",
+   "quote": "I believe this element of descent is the hidden bond of connexion which naturalists have sought under the term of the Natural System.",
+   "stance": "Darwin concludes that the Natural System is genealogical, and that natural selection explains the subordination of groups under groups.",
+   "position": "descent",
+   "weight": 3,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter XIII, Classification, par. 714",
+   "quote": "when we have a distinct object in view, and do not look to some unknown plan of creation, we may hope to make sure but slow progress",
+   "stance": "Darwin holds that classification can advance only by seeking genealogy rather than an unknown plan of creation.",
+   "position": null,
+   "weight": 1,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Chapter XIII, Morphology, par. 716",
+   "quote": "the parts may change to almost any extent in form and size, and yet they always remain connected together in the same order",
+   "stance": "Darwin affirms a unity of type, a shared pattern of homologous parts persisting across very different uses, which he calls the soul of natural history.",
+   "position": "immanent",
+   "weight": 2,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XIII, Morphology, par. 717",
+   "quote": "Nothing can be more hopeless than to attempt to explain this similarity of pattern in members of the same class, by utility or by the doctrine of final causes.",
+   "stance": "Darwin denies that final causes or utility can explain homologous structure, and finds that appeal to independent creation only restates the fact.",
+   "position": null,
+   "weight": 2,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Chapter XIII, Morphology, par. 718",
+   "quote": "If we suppose that the ancient progenitor, the archetype as it may be called, of all mammals, had its limbs constructed on the existing general pattern",
+   "stance": "Darwin reinterprets the archetypal pattern as the structure of an actual ancestor, modified by natural selection without rearranging its parts.",
+   "position": null,
+   "weight": 2,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter XIII, Morphology, par. 720-721",
+   "quote": "How inexplicable are these facts on the ordinary view of creation!",
+   "stance": "Darwin commends the theory of natural selection because it answers questions about repeated structures that special creation leaves unexplained.",
+   "position": "test",
+   "weight": 2,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Chapter XIII, Morphology, par. 723",
+   "quote": "Naturalists, however, use such language only in a metaphorical sense",
+   "stance": "Darwin holds that naturalists' talk of metamorphosed organs, meant by them as metaphor, becomes literally true on his theory of descent.",
+   "position": null,
+   "weight": 1,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIII, Embryology, par. 726-727",
+   "quote": "No one will suppose that the stripes on the whelp of a lion, or the spots on the young blackbird, are of any use to these animals",
+   "stance": "Darwin holds that embryonic resemblances unrelated to conditions of life point to common kinship, though active larvae may be specially adapted and partly obscure it.",
+   "position": "descent",
+   "weight": 2,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter XIII, Embryology, par. 728",
+   "quote": "it is hardly possible to define clearly what is meant by the organisation being higher or lower",
+   "stance": "Darwin treats ranking organisms higher or lower as hard to define, and notes that development is sometimes retrograde.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 22,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 13, Embryology, paragraph 730",
+   "quote": "I believe that all these facts can be explained, as follows, on the view of descent with modification.",
+   "stance": "Darwin holds that the puzzles of embryology, including embryos of different species resembling each other, are explained by descent with modification.",
+   "position": "descent",
+   "weight": 2,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter 13, Embryology, paragraph 731",
+   "quote": "The question is not, at what period of life any variation has been caused, but at what period it is fully displayed.",
+   "stance": "Darwin separates the time a cause acts from the time its effect appears, so that a variation caused before the embryo forms may show only late in life.",
+   "position": null,
+   "weight": 1,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 13, Embryology, paragraph 736",
+   "quote": "The fore-limbs, for instance, which served as legs in the parent-species, may become, by a long course of modification, adapted",
+   "stance": "Darwin argues that late-appearing modifications inherited at corresponding ages turn one ancestral limb into hands, paddles or wings while the embryonic limbs stay alike.",
+   "position": "descent",
+   "weight": 2,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter 13, Embryology, paragraph 737",
+   "quote": "With respect to the final cause of the young in these cases not undergoing any metamorphosis, or closely resembling their parents",
+   "stance": "Darwin accounts for what he calls the final cause of direct development by the needs and habits of the young, preserved through natural selection and inheritance.",
+   "position": null,
+   "weight": 1,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 13, Embryology, paragraph 738",
+   "quote": "Descent being on my view the hidden bond of connexion which naturalists have been seeking under the term of the natural system.",
+   "stance": "Darwin holds that the only true natural classification is genealogical, and that shared embryonic structure reveals shared descent.",
+   "position": "descent",
+   "weight": 3,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter 13, Embryology, paragraph 738",
+   "quote": "Agassiz believes this to be a law of nature; but I am bound to confess that I only hope to see the law hereafter proved true.",
+   "stance": "Darwin withholds assent from the law that ancient forms resemble modern embryos until it is proved, and allows that the incomplete geological record may prevent proof for ever.",
+   "position": null,
+   "weight": 1,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Chapter 13, Rudimentary Organs, paragraph 749",
+   "quote": "Rudimentary organs may be compared with the letters in a word, still retained in the spelling, but become useless in the pronunciation",
+   "stance": "Darwin treats useless organs as traces that reveal ancestry, like silent letters that point to a word's derivation.",
+   "position": null,
+   "weight": 2,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter 13, Rudimentary Organs, paragraph 746",
+   "quote": "but this seems to me no explanation, merely a restatement of the fact.",
+   "stance": "Darwin rejects saying that rudimentary organs were created for symmetry or to complete nature's scheme as no scientific explanation at all.",
+   "position": null,
+   "weight": 2,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 13, Rudimentary Organs, paragraph 747",
+   "quote": "I believe that disuse has been the main agency; that it has led in successive generations to the gradual reduction of various organs",
+   "stance": "Darwin attributes rudimentary organs chiefly to gradual reduction through disuse, aided by natural selection where an organ becomes harmful, not to abrupt change.",
+   "position": "descent",
+   "weight": 2,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Chapter 13, Rudimentary Organs, paragraph 749",
+   "quote": "far from presenting a strange difficulty, as they assuredly do on the ordinary doctrine of creation, might even have been anticipated",
+   "stance": "Darwin argues that imperfect and useless organs are a difficulty for the doctrine of creation but are to be expected from the laws of inheritance.",
+   "position": null,
+   "weight": 1,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 13, Summary, paragraph 754",
+   "quote": "have all descended, each within its own class or group, from common parents, and have all been modified in the course of descent",
+   "stance": "Darwin concludes that the facts of classification, morphology, embryology and rudimentary organs so plainly show common descent that they would suffice by themselves.",
+   "position": "descent",
+   "weight": 3,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Chapter 13, Summary, paragraph 751",
+   "quote": "the element of descent,--the only certainly known cause of similarity in organic beings,--we shall understand what is meant by the natural system",
+   "stance": "Darwin grounds likeness and grouping among living things in descent, with degrees of acquired difference marking varieties, species and higher ranks.",
+   "position": null,
+   "weight": 2,
+   "part": 23,
+   "found": false
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 14, paragraph 758",
+   "quote": "by the accumulation of innumerable slight variations, each good for the individual possessor.",
+   "stance": "Darwin maintains that complex organs and instincts arose through graded variation preserved in the struggle for existence, though imagination finds this hard to believe.",
+   "position": "selection",
+   "weight": 3,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Chapter 14, paragraph 758",
+   "quote": "this difficulty, though appearing to our imagination insuperably great, cannot be considered real if we admit the following propositions",
+   "stance": "Darwin holds that reason, granting gradation, variation and struggle as premises, should overrule what the imagination finds incredible.",
+   "position": null,
+   "weight": 1,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter 14, paragraph 759",
+   "quote": "we ought to be extremely cautious in saying that any organ or instinct, or any whole being, could not have arrived",
+   "stance": "Darwin, invoking the maxim that nature makes no leaps, holds that the many gradations in nature forbid hasty claims that a structure could not have arisen by steps.",
+   "position": "selection",
+   "weight": 2,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter 14, paragraph 763",
+   "quote": "It cannot be denied that we are as yet very ignorant of the full extent of the various climatal and geographical changes",
+   "stance": "Darwin admits grave difficulties in geographical distribution but argues that our ignorance of past changes and means of transport weakens their force against the theory.",
+   "position": "limits",
+   "weight": 1,
+   "part": 23,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIV, para 765",
+   "quote": "We meet with no such evidence, and this is the most obvious and forcible of the many objections which may be urged against my theory.",
+   "stance": "Darwin concedes that the lack of graded transitional fossils in the formations is the most forcible objection to his theory.",
+   "position": "descent",
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter XIV, para 766",
+   "quote": "I can answer these questions and grave objections only on the supposition that the geological record is far more imperfect than most geologists believe.",
+   "stance": "Darwin openly rests his answer to the fossil objections on an auxiliary supposition about the imperfection of the record.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Chapter XIV, para 766",
+   "quote": "the lapse of time has been so great as to be utterly inappreciable by the human intellect.",
+   "stance": "Darwin holds that geological time is vast beyond human grasp and ample for any amount of organic change.",
+   "position": "deep",
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter XIV, para 768",
+   "quote": "the more important objections relate to questions on which we are confessedly ignorant; nor do we know how ignorant we are.",
+   "stance": "Darwin argues that the chief objections concern matters beyond present knowledge and so do not overthrow the theory.",
+   "position": "limits",
+   "weight": 1,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XIV, para 770",
+   "quote": "Man does not actually produce variability; he only unintentionally exposes organic beings to new conditions of life, and then nature acts on the organisation",
+   "stance": "Darwin holds that natural conditions cause variation, while man only selects and accumulates what nature gives.",
+   "position": null,
+   "weight": 1,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIV, para 771",
+   "quote": "More individuals are born than can possibly survive. A grain in the balance will determine which individual shall live and which shall die",
+   "stance": "Darwin holds that geometrical increase makes a struggle for existence inevitable, in which slight advantages decide survival and extinction.",
+   "position": "struggle",
+   "weight": 3,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIV, para 772",
+   "quote": "there will in most cases be a struggle between the males for possession of the females.",
+   "stance": "Darwin holds that males compete for mates, so that weapons, defences or charms decide who leaves most offspring.",
+   "position": "selection",
+   "weight": 1,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIV, para 774",
+   "quote": "What limit can be put to this power, acting during long ages and rigidly scrutinising the whole constitution, structure, and habits of each creature",
+   "stance": "Darwin argues from man's selection that natural selection has unlimited power to adapt living forms and is in itself probable.",
+   "position": "selection",
+   "weight": 3,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Chapter XIV, para 775",
+   "quote": "no line of demarcation can be drawn between species, commonly supposed to have been produced by special acts of creation, and varieties",
+   "stance": "Darwin holds that species cannot be sharply defined against varieties because they are only strongly marked and permanent varieties.",
+   "position": null,
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIV, para 776",
+   "quote": "This grand fact of the grouping of all organic beings seems to me utterly inexplicable on the theory of creation.",
+   "stance": "Darwin argues that divergence and extinction explain the nesting of groups within groups, which special creation cannot.",
+   "position": "descent",
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter XIV, para 777",
+   "quote": "it can produce no great or sudden modification; it can act only by very short and slow steps.",
+   "stance": "Darwin holds that nature makes no leaps, since selection only accumulates slight successive variations.",
+   "position": "development",
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter XIV, para 779",
+   "quote": "Nor ought we to marvel if all the contrivances in nature be not, as far as we can judge, absolutely perfect",
+   "stance": "Darwin holds that selection yields only relative adaptation, so imperfect, wasteful and even abhorrent contrivances are to be expected.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter XIV, para 782",
+   "quote": "Habit no doubt sometimes comes into play in modifying instincts; but it certainly is not indispensable",
+   "stance": "Darwin holds that habit may modify instincts, but neuter insects show that selection can form them without inherited habit.",
+   "position": null,
+   "weight": 1,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter XIV, para 784",
+   "quote": "they are in so far higher as the later and more improved forms have conquered the older and less improved organic beings",
+   "stance": "Darwin allows that recent forms are higher only in the sense that they have defeated older ones in the struggle for life.",
+   "position": "evolution",
+   "weight": 1,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Chapter XIV, para 788",
+   "quote": "The real affinities of all organic beings are due to inheritance or community of descent. The natural system is a genealogical arrangement",
+   "stance": "Darwin holds that likeness among living things, and so true classification, rests on common descent.",
+   "position": null,
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Chapter XIV, para 789",
+   "quote": "The framework of bones being the same in the hand of a man, wing of a bat, fin of the porpoise, and leg of the horse",
+   "stance": "Darwin explains shared structural patterns by gradual modification of parts that were alike in an early progenitor.",
+   "position": null,
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter XIV, para 790",
+   "quote": "Nature may be said to have taken pains to reveal, by rudimentary organs and by homologous structures, her scheme of modification",
+   "stance": "Darwin holds that useless and homologous structures are nature's evidence of descent with modification, against special creation.",
+   "position": null,
+   "weight": 1,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter XIV, para 792",
+   "quote": "we are always slow in admitting any great change of which we do not see the intermediate steps.",
+   "stance": "Darwin holds that resistance to the mutability of species comes chiefly from the mind's difficulty in grasping slow cumulative change.",
+   "position": null,
+   "weight": 1,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter XIV, para 793",
+   "quote": "to think that we give an explanation when we only restate a fact.",
+   "stance": "Darwin holds that phrases like 'plan of creation' hide ignorance and explain nothing, unlike a theory that accounts for facts.",
+   "position": null,
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter XIV, para 793",
+   "quote": "I look with confidence to the future, to young and rising naturalists, who will be able to view both sides of the question",
+   "stance": "Darwin expects his view to win through a new generation, since experienced naturalists are held by an opposed point of view.",
+   "position": "revolutions",
+   "weight": 2,
+   "part": 24,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 794",
+   "quote": "They admit variation as a vera causa in one case, they arbitrarily reject it in another, without assigning any distinction",
+   "stance": "Darwin argues that naturalists who grant that some forms arose by variation cannot consistently hold that other, slightly different species were separately created.",
+   "position": "descent",
+   "weight": 2,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 794",
+   "quote": "The day will come when this will be given as a curious illustration of the blindness of preconceived opinion.",
+   "stance": "Darwin holds that prior opinion blinds able naturalists to the inconsistency of accepting variation in some cases and special creation in others.",
+   "position": null,
+   "weight": 1,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 795",
+   "quote": "I believe that animals have descended from at most only four or five progenitors, and plants from an equal or lesser number.",
+   "stance": "Darwin holds that shared affinities, patterns, embryos and rudimentary organs show descent with modification embraces whole classes, traced to very few progenitors.",
+   "position": "descent",
+   "weight": 3,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 796",
+   "quote": "Analogy would lead me one step further, namely, to the belief that all animals and plants have descended from some one prototype.",
+   "stance": "Darwin infers from likenesses among all living things a probable single ancestor, while warning that analogy may deceive.",
+   "position": "analogy",
+   "weight": 1,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 796",
+   "quote": "we shall at least be freed from the vain search for the undiscovered and undiscoverable essence of the term species.",
+   "stance": "Darwin holds that species has no discoverable essence, so naturalists need only judge whether forms are constant, distinct and different enough to name.",
+   "position": "nominal",
+   "weight": 3,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 796",
+   "quote": "we shall have to treat species in the same manner as those naturalists treat genera, who admit that genera are merely artificial combinations",
+   "stance": "Darwin holds that species, like genera, will be treated as groupings of convenience, differing from varieties only in the loss of intermediate links.",
+   "position": "names",
+   "weight": 2,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 797",
+   "quote": "when we regard every production of nature as one which has had a history",
+   "stance": "Darwin holds that seeing each organism, organ and instinct as the historical sum of many useful contrivances will make natural history intelligible and far more interesting.",
+   "position": null,
+   "weight": 2,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 798",
+   "quote": "Our classifications will come to be, as far as they can be so made, genealogies; and will then truly give what may be called the plan of creation.",
+   "stance": "Darwin foresees that the theory of descent will transform natural history, making classification genealogical and opening new inquiry into the laws of variation.",
+   "position": "revolutions",
+   "weight": 2,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 800",
+   "quote": "species are produced and exterminated by slowly acting and still existing causes, and not by miraculous acts of creation and by catastrophes",
+   "stance": "Darwin explains the origin and extinction of species by slow causes still operating, chiefly the relations of organisms to one another, rather than miracle or catastrophe.",
+   "position": null,
+   "weight": 2,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 800",
+   "quote": "The whole history of the world, as at present known, although of a length quite incomprehensible by us, will hereafter be recognised as a mere fragment",
+   "stance": "Darwin holds that even the incomprehensibly long known history of life is a fragment of the time elapsed since the first creature.",
+   "position": "deep",
+   "weight": 2,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 801",
+   "quote": "Psychology will be based on a new foundation, that of the necessary acquirement of each mental power and capacity by gradation.",
+   "stance": "Darwin predicts that mental powers will be understood as acquired by gradual steps, which will also illuminate human origins and history.",
+   "position": null,
+   "weight": 2,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 802",
+   "quote": "it accords better with what we know of the laws impressed on matter by the Creator",
+   "stance": "Darwin holds that production and extinction of species through secondary causes agrees better with a Creator who works by laws than separate creation does.",
+   "position": "creator",
+   "weight": 2,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 802",
+   "quote": "as natural selection works solely by and for the good of each being, all corporeal and mental endowments will tend to progress towards perfection.",
+   "stance": "Darwin holds that because natural selection works for each being's good, bodily and mental endowments tend toward perfection over a long secure future.",
+   "position": "evolution",
+   "weight": 2,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 803",
+   "quote": "a Ratio of Increase so high as to lead to a Struggle for Life, and as a consequence to Natural Selection",
+   "stance": "Darwin holds that the complex, interdependent forms of life were all produced by laws of growth, inheritance, variation and overpopulation leading to natural selection.",
+   "position": "selection",
+   "weight": 3,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 803",
+   "quote": "Thus, from the war of nature, from famine and death, the most exalted object which we are capable of conceiving",
+   "stance": "Darwin holds that nature's warfare, famine and death directly yield its highest product, the higher animals.",
+   "position": "struggle",
+   "weight": 2,
+   "part": 25,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Chapter XIV, Recapitulation and Conclusion, 803",
+   "quote": "from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved.",
+   "stance": "Darwin finds grandeur and beauty in a view of life where endless forms evolve by law from a simple beginning.",
+   "position": null,
+   "weight": 1,
+   "part": 25,
+   "found": true
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "entries": [
+  {
+   "idea": "chance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    51,
+    83,
+    84
+   ]
+  },
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    49,
+    54,
+    55
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    29,
+    31,
+    33,
+    34
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "unsettled",
+   "problem": "The notes support the point about critical analysis and the force of national feeling in recent wars, but they do not reach Book VIII and do not show the main claim that every age has its own kind of war.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    127,
+    128,
+    152,
+    209,
+    214
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    58,
+    173,
+    265
+   ]
+  },
+  {
+   "idea": "judgment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    52,
+    53,
+    77,
+    78,
+    202
+   ]
+  },
+  {
+   "idea": "opposition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    21,
+    22
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    106,
+    107,
+    118
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    166,
+    168,
+    174,
+    175
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    10,
+    17,
+    20,
+    29,
+    37
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "will",
+   "weight": 3,
+   "stance": "War ends only when the enemy's will is subdued.",
+   "note": "Resistance is the product of available means and strength of will. Destroying armies and occupying land do not suffice while the enemy's will holds. The commander's own will must overcome friction and carry exhausted troops, though it wears the army down.",
+   "positions": [],
+   "where": "I.1 §5; I.2; I.3; I.7; III.1; III.7",
+   "evidence": [
+    16,
+    35,
+    57,
+    82,
+    159,
+    183
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 3,
+   "stance": "War always involves passion, and lost morale decides combats.",
+   "note": "Combat kindles hostile feeling even where none existed. Fear multiplies false reports. Loss of confidence and cohesion decides a combat more than physical loss. In strong minds a feeling of human dignity balances passion without destroying it.",
+   "positions": [
+    "trained",
+    "disturbance"
+   ],
+   "where": "I.1 §3; I.3; I.6; II.2 §17; IV.4; IV.10",
+   "evidence": [
+    14,
+    59,
+    79,
+    100,
+    228,
+    252
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "Knowledge of war must become a personal power to act.",
+   "note": "Theory is analytical study, and it succeeds when objective knowledge turns into subjective skill. The commander must assimilate what he knows into his mind and life. Knowing alone does not suffice, because truth is a weak motive and feeling gives the stronger impulse.",
+   "positions": [
+    "power"
+   ],
+   "where": "I.3; II.2 §27, §46",
+   "evidence": [
+    70,
+    108,
+    115
+   ]
+  },
+  {
+   "idea": "experience",
+   "weight": 2,
+   "stance": "The theory of war must stay close to experience.",
+   "note": "The effects of weapons, above all their moral effects, can be learned only from experience. A sound theorist resembles a swimming master who teaches on land movements needed in water. Those who never plunged in teach only the obvious.",
+   "positions": [
+    "source",
+    "practical",
+    "lived"
+   ],
+   "where": "Author's Introduction; I.7; II.2 §37; II.5-6; III.1",
+   "evidence": [
+    8,
+    85,
+    110,
+    138,
+    148,
+    149,
+    162
+   ]
+  },
+  {
+   "idea": "habit",
+   "weight": 2,
+   "stance": "Habituation to war is what eases its friction.",
+   "note": "Habit strengthens the body in exertion, the mind in danger and the judgment against first impressions. Drill gives troops readiness and firmness. Yet a habitual method can outlive its circumstances, as the Prussian oblique order did disastrously in 1806.",
+   "positions": [
+    "practice",
+    "deadening"
+   ],
+   "where": "I.8; II.4; III.12",
+   "evidence": [
+    87,
+    124,
+    126,
+    199
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "weight": 2,
+   "stance": "Pure deduction about war yields extremes unfit for reality.",
+   "note": "Reasoning from the bare concept of war drives every effort to an extreme, which is only a play of ideas. Real belligerents act on probabilities. Criticism still has to reason, testing each means against higher ends and tracing its claims to simple truths.",
+   "positions": [
+    "limits",
+    "practical"
+   ],
+   "where": "I.1 §6, §10; II.5",
+   "evidence": [
+    17,
+    18,
+    19,
+    131,
+    137
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 1,
+   "stance": "Moderation belongs to the commander, not to war's concept.",
+   "note": "To put a principle of moderation into the philosophy of war would be an absurdity, since limits come from outside social conditions. The commander still needs self-command under violent excitement. Frederick kept to a limited object despite vanity, glory and vengeance.",
+   "positions": [
+    "self-mastery"
+   ],
+   "where": "I.1 §3; I.3; III.1",
+   "evidence": [
+    13,
+    60,
+    160
+   ]
+  }
+ ]
+}

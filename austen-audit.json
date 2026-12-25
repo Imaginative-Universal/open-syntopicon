@@ -1,0 +1,275 @@
+{
+ "entries": [
+  {
+   "idea": "aristocracy",
+   "verdict": "partly",
+   "problem": "The notes show Gardiner as notably well-bred despite living by trade, but nothing ranks him as the best-bred man in the book.",
+   "stance": "Rank without good sense earns no deference.",
+   "note": "Lady Catherine tells Elizabeth to stay in the sphere of her birth. Elizabeth answers that Darcy is a gentleman and she a gentleman's daughter, so they are equal. Mr Gardiner lives by trade, yet his intelligence and manners make Elizabeth proud at Pemberley.",
+   "evidence": [
+    100,
+    116,
+    121,
+    186,
+    259,
+    260,
+    261
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "partly",
+   "problem": "The stance treats manners as a reliable display of character, but Wickham's charm hides vice and shyness is mistaken for pride, and calling social occasions the whole field of action overstates the case.",
+   "stance": "Civility matters morally, but manners can misrepresent character.",
+   "note": "Elizabeth tells Darcy he has not behaved in a gentlemanlike manner. Mrs Annesley shows true breeding by easing an awkward visit. Yet Wickham's pleasing manner passes for virtue, and Georgiana's shyness is taken for pride.",
+   "evidence": [
+    140,
+    147,
+    148,
+    158,
+    195,
+    196
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    150,
+    153,
+    169,
+    172,
+    174,
+    204,
+    206,
+    209,
+    214,
+    236
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    43,
+    77,
+    81,
+    88,
+    89,
+    92
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    38,
+    239,
+    269,
+    270,
+    271
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    86,
+    90,
+    91,
+    193,
+    203,
+    226,
+    227,
+    267,
+    275,
+    276,
+    286
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    52,
+    60,
+    99,
+    147,
+    149,
+    182,
+    213
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    146,
+    149,
+    156,
+    159,
+    271
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    5,
+    20,
+    77,
+    107,
+    205,
+    218,
+    235,
+    236,
+    247
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "judgment",
+   "weight": 3,
+   "stance": "Judging people fairly requires evidence, patience and distrust of vanity.",
+   "note": "Jane excuses everyone, while Elizabeth trusts her own quick wit. Darcy's letter makes Elizabeth weigh rival accounts and reverse her verdict. At Pemberley the housekeeper's long acquaintance with Darcy counts for more than local rumour.",
+   "positions": [
+    "practical",
+    "suspend"
+   ],
+   "where": "ch. 4; ch. 17-18; ch. 36; ch. 40; ch. 43-44",
+   "evidence": [
+    6,
+    59,
+    64,
+    98,
+    105,
+    146,
+    159,
+    184,
+    192
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "Goodness lies in conduct, not in a pleasing appearance.",
+   "note": "Elizabeth credits Wickham with every virtue because of his countenance, voice and manner. She later recalls no good act of his. Darcy seems merely proud, but his housekeeper praises his treatment of tenants, servants and sister.",
+   "positions": [
+    "hypocrisy"
+   ],
+   "where": "ch. 16; ch. 36; ch. 40; ch. 43; ch. 58",
+   "evidence": [
+    147,
+    148,
+    158,
+    181,
+    270
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 3,
+   "stance": "Indulgence without correction spoils both principles and temper.",
+   "note": "Elizabeth warns her father that Lydia must be checked before her character is fixed. He does nothing, and Lydia elopes. Darcy says his parents taught him good principles but left his temper uncorrected. Kitty improves once removed from Lydia's example.",
+   "positions": [
+    "corruption",
+    "habituation"
+   ],
+   "where": "ch. 37; ch. 41; ch. 46-47; ch. 58; ch. 61",
+   "evidence": [
+    153,
+    166,
+    167,
+    168,
+    204,
+    207,
+    269,
+    283
+   ]
+  },
+  {
+   "idea": "happiness",
+   "weight": 3,
+   "stance": "Married happiness depends on character and choice, not mere chance.",
+   "note": "Charlotte calls happiness in marriage entirely a matter of chance. Elizabeth expects Jane and Bingley to be happy because of Jane's understanding and disposition and their shared feeling. She tells Lady Catherine she will judge her own happiness for herself.",
+   "positions": [
+    "fortune",
+    "pursuit"
+   ],
+   "where": "ch. 6; ch. 55; ch. 56; ch. 60",
+   "evidence": [
+    14,
+    250,
+    253,
+    258,
+    262,
+    281
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Prudence in marriage is hard to separate from selfish calculation.",
+   "note": "Charlotte accepts Mr Collins for security, and Jane calls the match prudent. Elizabeth replies that selfishness is not prudence. When Wickham pursues an heiress, she asks her aunt where discretion ends and avarice begins.",
+   "positions": [
+    "self-interest"
+   ],
+   "where": "ch. 6; ch. 22; ch. 24; ch. 26-27",
+   "evidence": [
+    13,
+    89,
+    95,
+    96,
+    102,
+    103,
+    108
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "People must answer for harm their neglect or silence allows.",
+   "note": "Mr Bennet admits that Lydia's disaster is his own doing. Darcy calls it his duty to remedy the harm his reserve about Wickham permitted. Elizabeth, however, denies that duty requires her to refuse Darcy to please his family.",
+   "positions": [
+    "station",
+    "conscience"
+   ],
+   "where": "ch. 42; ch. 46; ch. 48; ch. 50; ch. 52; ch. 56",
+   "evidence": [
+    174,
+    200,
+    216,
+    222,
+    234,
+    263
+   ]
+  }
+ ]
+}

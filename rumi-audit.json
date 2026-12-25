@@ -1,0 +1,303 @@
+{
+ "entries": [
+  {
+   "idea": "alienation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    245,
+    246,
+    249,
+    250
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "unsettled",
+   "problem": "The notes cover only Book I and do not record this Book III passage, though they do show death as a birth and a homecoming.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    254,
+    285,
+    286
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    5,
+    6,
+    19,
+    20,
+    148
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "unsettled",
+   "problem": "The notes cover only Book I and do not record the elephant story, though they do rank surmise below sight.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    158,
+    261
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    148,
+    159,
+    166,
+    206
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "unsettled",
+   "problem": "The notes cover only Book I and do not record the story of Moses and the shepherd, though they do set inward faith above outward form.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    194,
+    221
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    141,
+    217,
+    219,
+    220
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "unsettled",
+   "problem": "The notes do not record the measure and grain image, though they show the same view through the vase and wine, the shell and kernel, and the Arab tale read as allegory.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    88,
+    152,
+    211
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "unsettled",
+   "problem": "The notes cover only Book I and do not record the chickpea story, though they do show suffering as ripening and raising the soul.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    216,
+    219,
+    228
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    51,
+    75,
+    76,
+    114
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "god",
+   "weight": 3,
+   "stance": "God is hidden from sense yet dwells in the heart.",
+   "note": "God has no contrary, so he cannot be known by contrast as other things are. Earth and heaven cannot contain him, but the believer's heart does. He hears, sees and speaks through the Prophet and the devoted servant.",
+   "positions": [
+    "hidden",
+    "within",
+    "creator"
+   ],
+   "where": "Book I: The Hare and the Lion; The Harper; The Poor Scenite Arab and his Wife",
+   "evidence": [
+    21,
+    91,
+    109,
+    144,
+    196,
+    224
+   ]
+  },
+  {
+   "idea": "soul",
+   "weight": 3,
+   "stance": "The soul is a captive in the body's cage.",
+   "note": "Sleep frees the soul each night like a bird, but it must return to its cares. The merchant's caged parrot shows the same captivity. The spirit tells the proud body that its beauty is borrowed and will vanish when the spirit departs.",
+   "positions": [
+    "immortal",
+    "care"
+   ],
+   "where": "Book I: The Jewish King; The Merchant and the Parrot; The Prophet's First Amanuensis",
+   "evidence": [
+    8,
+    34,
+    136,
+    186,
+    193,
+    235
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 3,
+   "stance": "God's decree cannot be escaped, but it commands effort.",
+   "note": "A man flees the angel of death to Hindustan and cannot escape what is ordained. The beasts therefore counsel passivity. The lion answers that Providence itself enjoins exertion. Later 'Alī bears his destined killer no grudge, calling him God's instrument.",
+   "positions": [
+    "decree",
+    "providence",
+    "predestination"
+   ],
+   "where": "Book I: The Lion and the Beasts; The Hoopoe and the Crow; 'Alī's Forbearance",
+   "evidence": [
+    74,
+    77,
+    78,
+    79,
+    95,
+    98,
+    277
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 3,
+   "stance": "Fleshly appetite is the hardest idol to break.",
+   "note": "A stone idol is easily smashed, but the fleshly self is not. Appetite is a hell and a dragon that oceans cannot quench. The Prophet ranks the struggle against it above outward warfare. It can be starved and resisted, never wholly expelled.",
+   "positions": [
+    "appetite",
+    "for-god"
+   ],
+   "where": "Book I: The Jewish King; The Greater Warfare; Zeyd's Inspiration; 'Alī's Forbearance",
+   "evidence": [
+    4,
+    63,
+    103,
+    104,
+    208,
+    266,
+    283
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 2,
+   "stance": "No one should travel the spiritual road without a teacher.",
+   "note": "The seeker must choose a teacher carefully and then obey without question, as Moses was told to follow his guide. The soul cannot cure its own vice. False guides who borrow mystical terms dupe disciples and waste their lives.",
+   "positions": [
+    "corruption"
+   ],
+   "where": "Book I: The Poor Scenite Arab and his Wife; Section X; Joseph and the Mirror",
+   "evidence": [
+    37,
+    121,
+    153,
+    169,
+    213,
+    216,
+    233
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 2,
+   "stance": "Souls were one essence, and division belongs to form.",
+   "note": "The light of many candles is one light and cannot be divided. Souls were a single simple essence before they took bodies. Moses and Pharaoh clash only because colorless unity has taken on color. Unity lies beyond the senses.",
+   "positions": [
+    "monism",
+    "emanation"
+   ],
+   "where": "Book I: The Jewish King and his Vazīr; The Merchant and the Parrot; The Poor Scenite Arab and his Wife; Section XI",
+   "evidence": [
+    53,
+    55,
+    131,
+    182,
+    222
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Words carry meaning but cannot fully hold it.",
+   "note": "A word is a vase and its sense the wine. Words explain most things, but only love explains love. 'Umer says meaning is enclosed in words as spirit is in flesh. Book I ends with the poet silent until God clears the muddied spring.",
+   "positions": [
+    "limits",
+    "signs",
+    "power"
+   ],
+   "where": "Book I: Proem; The Prince and the Handmaid; The Oilman and the Parrot; The Greater Warfare; XVII",
+   "evidence": [
+    2,
+    20,
+    30,
+    88,
+    116,
+    119,
+    292
+   ]
+  },
+  {
+   "idea": "cause",
+   "weight": 2,
+   "stance": "Every visible cause is moved by God's unseen power.",
+   "note": "The disciples call creatures lions on weathercocks, moved by an unseen wind. A king's fire burns or spares only as its Lord wills. Earthly causes hang from higher ones known to prophets. Human deeds are real and answerable, yet arise through God's act.",
+   "positions": [
+    "first-cause"
+   ],
+   "where": "Book I: The Jewish King and his Vazīr; Another Jewish King; The Greater Warfare; The Prophet's First Amanuensis",
+   "evidence": [
+    48,
+    67,
+    69,
+    112,
+    124,
+    238
+   ]
+  }
+ ]
+}

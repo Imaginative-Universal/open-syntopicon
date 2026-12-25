@@ -1,0 +1,3527 @@
+{
+ "parts": 20,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "notes": [
+  {
+   "idea": "education",
+   "where": "Book I, I.1, [68]",
+   "quote": "I have always combined Greek and Latin studies--and I have done this not only in the study of philosophy but also in the practice of oratory",
+   "stance": "Cicero advises his son to join philosophy with oratory, and Greek with Latin, teacher and city supplying learning and models.",
+   "position": "liberal",
+   "weight": 1,
+   "part": 1,
+   "found": false
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book I, I.3-4, [73]",
+   "quote": "if Plato had been willing to devote himself to forensic oratory, he could have spoken with the greatest eloquence and power",
+   "stance": "Cicero holds that philosophical and oratorical excellence could be united in one person, though the great Greeks each neglected the other art.",
+   "position": "eloquence",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, II.4, [86]",
+   "quote": "For no phase of life, whether public or private, whether in business or in the home",
+   "stance": "Cicero holds that moral duty governs every part of life, and that all right and wrong depend on discharging or neglecting it.",
+   "position": "station",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book I, II.5, [88]",
+   "quote": "he who posits the supreme good as having no connection with virtue and measures it not by a moral standard but by his own interests",
+   "stance": "Cicero argues that schools which sever the supreme good from virtue, if consistent, destroy friendship, justice, generosity and all duty.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book I, II.5, [88]",
+   "quote": "brave he surely cannot possibly be that counts pain the supreme evil, nor temperate he that holds pleasure to be the supreme good",
+   "stance": "Cicero rejects pleasure as the supreme good and pain as the supreme evil, since these rule out temperance and courage.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, II.6, [90]",
+   "quote": "no fixed, invariable, natural rules of duty can be posited except by those who say that moral goodness is worth seeking",
+   "stance": "Cicero maintains that only those who hold moral goodness worth seeking solely or chiefly for itself can give stable, natural rules of duty.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book I, II.7, [91]",
+   "quote": "every systematic development of any subject ought to begin with a definition, so that every one may understand what the discussion is about",
+   "stance": "Cicero holds that any systematic inquiry should start by defining its subject, and faults Panaetius for not defining duty.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, III.8, [101]",
+   "quote": "whatever is right they define as absolute duty, but \"mean\" duty, they say, is duty for the performance of which an adequate reason may be rendered",
+   "stance": "Cicero reports the Stoic distinction between absolute duty, which is perfect right, and ordinary duty, which can be justified by adequate reason.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book I, III.9, [103]",
+   "quote": "when expediency seems to be pulling one way, while moral right seems to be calling back in the opposite direction",
+   "stance": "Following Panaetius, Cicero frames practical deliberation as asking what is right, what is expedient, and what to do when the two seem to conflict.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book I, IV.11, [122]",
+   "quote": "the beast, just as far as it is moved by the senses and with very little perception of past or future",
+   "stance": "Cicero holds that animals share self-preservation and care of offspring with humans, but reason, grasping causes and futures, sets humans apart.",
+   "position": "difference",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, IV.11, [122]",
+   "quote": "he is endowed with reason, by which he comprehends the chain of consequences, perceives the causes of things",
+   "stance": "Man is the rational being who connects past, present and future and so can plan the course of his whole life.",
+   "position": "rational",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book I, IV.12, [124]",
+   "quote": "Nature likewise by the power of reason associates man with man in the common bonds of speech and life",
+   "stance": "Cicero holds that nature, through reason, draws humans into society and public assemblies and moves them to provide for their dependants.",
+   "position": "natural",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book I, IV.12, [124]",
+   "quote": "she implants in him above all, I may say, a strangely tender love for his offspring",
+   "stance": "Love of offspring and care for wife and children are natural, and this responsibility strengthens a man's courage for active life.",
+   "position": "love",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, IV.13, [126]",
+   "quote": "the search after truth and its eager pursuit are peculiar to man",
+   "stance": "Cicero holds that the desire to know is distinctively human, indispensable to a happy life, and shows truth to suit our nature.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book I, IV.13, [126]",
+   "quote": "a mind well-moulded by Nature is unwilling to be subject to anybody save one who gives rules of conduct",
+   "stance": "A naturally well-formed mind desires independence, obeying only teachers or those who rule justly and lawfully for the common good.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book I, IV.14, [128]",
+   "quote": "Nature and Reason, extending the analogy of this from the world of sense to the world of spirit, find that beauty, consistency, order",
+   "stance": "Only humans perceive beauty and harmony, and reason carries this sense over to order and propriety in thought and deed.",
+   "position": "good",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, IV.14, [128]",
+   "quote": "even though it be not generally ennobled, it is still worthy of all honour",
+   "stance": "Cicero holds that moral goodness deserves honour by its own nature, whether or not anyone praises it.",
+   "position": "true",
+   "weight": 1,
+   "part": 1,
+   "found": false
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, ch. IV, par. 129",
+   "quote": "something that, even though it be not generally ennobled, is still worthy of all honour",
+   "stance": "Cicero holds that moral goodness is honourable and praiseworthy by its own nature, even if no one praises it.",
+   "position": "true",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, ch. V, sec. 15, par. 137",
+   "quote": "all that is morally right rises from some one of four sources",
+   "stance": "Cicero divides moral goodness into wisdom, justice, greatness of spirit and temperance, interconnected yet each giving rise to its own duties.",
+   "position": "cardinal",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book I, ch. V, sec. 15-16, par. 139",
+   "quote": "in which we place wisdom and prudence, belong the search after truth and its discovery",
+   "stance": "Cicero holds that wisdom has truth as its material, and that the wisest person is the one who sees and explains it most clearly and quickly.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book I, ch. V, sec. 17, par. 140",
+   "quote": "if we bring a certain amount of propriety and order into the transactions of daily life, we shall be conserving moral rectitude",
+   "stance": "Cicero places orderliness, consistency and self-control in outward conduct, where they preserve moral dignity.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, ch. VI, sec. 18, par. 147",
+   "quote": "we are all attracted and drawn to a zeal for learning and knowing; and we think it glorious to excel therein",
+   "stance": "Cicero holds that the desire to know is closest to human nature, and that error and ignorance are felt as base.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book I, ch. VI, sec. 18, par. 147",
+   "quote": "we must not treat the unknown as known and too readily accept it",
+   "stance": "Cicero counsels against hasty assent and asks that evidence be weighed with time and attention.",
+   "position": "suspend",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. VI, sec. 19, par. 148",
+   "quote": "to be drawn by study away from active life is contrary to moral duty. For the whole glory of virtue is in activity",
+   "stance": "Cicero ranks active duty above study, since virtue's glory lies in action.",
+   "position": "station",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book I, ch. VII, sec. 20, par. 162",
+   "quote": "The first office of justice is to keep one man from doing harm to another, unless provoked by wrong",
+   "stance": "Cicero defines justice, the chief social virtue, as doing no unprovoked harm and using common goods as common and private goods as one's own.",
+   "position": "due",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, ch. VII, sec. 21, par. 164",
+   "quote": "There is, however, no such thing as private ownership established by nature, but property becomes private either through long occupancy",
+   "stance": "Cicero holds that property is not private by nature but, once acquired by occupancy, conquest or law, may not be encroached upon without violating human society.",
+   "position": "property",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, ch. VII, sec. 22, par. 165",
+   "quote": "we are not born for ourselves alone, but our country claims a share of our being, and our friends a share",
+   "stance": "Cicero, citing Plato and the Stoics, holds that humans are born for one another and should follow nature by exchanging services that bind society.",
+   "position": "political",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book I, ch. VII, sec. 23, par. 169",
+   "quote": "he who does not prevent or oppose wrong, if he can, is just as guilty of wrong",
+   "stance": "Cicero holds that injustice is both inflicting wrong and failing to shield others from it when one can.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book I, ch. VIII, sec. 25, par. 180",
+   "quote": "the desire to secure it gives rise to the insatiable thirst for wealth",
+   "stance": "Cicero traces the boundless craving for wealth to needs, pleasure, ambition and luxury, and faults it only when it leads to harm or unjust gain.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, ch. VIII, sec. 26, par. 183",
+   "quote": "it is in the greatest souls and in the most brilliant geniuses that we usually find ambitions for civil and military authority",
+   "stance": "Cicero warns that ambition for power and glory, strongest in the greatest natures, easily makes them forget justice.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book I, ch. VIII, sec. 26, par. 183",
+   "quote": "Gaius Caesar, who, to gain that sovereign power which by a depraved imagination he had conceived in his fancy",
+   "stance": "Cicero condemns Caesar for trampling all divine and human law to seize supreme power.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. IX, sec. 28-29, par. 195",
+   "quote": "it were better that they should assume them of their own accord; for an action intrinsically right is just only",
+   "stance": "Cicero, correcting Plato, holds that philosophers who abstain from civic duties commit passive injustice and should serve willingly.",
+   "position": "station",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book I, ch. IX, sec. 29, par. 197",
+   "quote": "they are traitors to social life, for they contribute to it none of their interest, none of their effort",
+   "stance": "Cicero holds that those who mind only their own affairs betray society even if they injure no one.",
+   "position": "duty",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book I, ch. IX, sec. 30, par. 199",
+   "quote": "not to do a thing, when there is a doubt whether it be right or wrong",
+   "stance": "Cicero approves the rule of refraining when in doubt, since we judge others' cases differently from our own and doubt signals possible wrong.",
+   "position": "practical",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. X, sec. 31-32, par. 204",
+   "quote": "When these are modified under changed circumstances, moral duty also undergoes a change, and it does not always remain the same.",
+   "stance": "Cicero holds that promises and trusts yield to circumstances when keeping them would cause harm, the standard being no injury and the common good.",
+   "position": "conflict",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book I, ch. X, sec. 33, par. 206",
+   "quote": "through an over-subtle and even fraudulent construction of the law. This it is that gave rise",
+   "stance": "Cicero condemns over-literal and crafty interpretation of laws and agreements as a source of injustice.",
+   "position": "spirit-letter",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book I, ch. XI, par. 217",
+   "quote": "it is sufficient that the aggressor should be brought to repent of his wrong-doing, in order that he may not repeat",
+   "stance": "Cicero holds that retribution has limits and that repentance and deterrence suffice.",
+   "position": "deterrence",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book I, ch. XI, sec. 34-35, par. 218",
+   "quote": "The only excuse, therefore, for going to war is that we may live in peace unharmed",
+   "stance": "Cicero holds that force, proper to brutes, is a last resort after discussion, justified only to secure peace, with mercy to the non-barbarous vanquished.",
+   "position": "just",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book I, ch. XI, sec. 36-37, par. 221",
+   "quote": "no war is just, unless it is entered upon after an official demand for satisfaction has been submitted",
+   "stance": "Cicero holds that a just war requires formal demand and declaration, and that only a sworn soldier may lawfully fight.",
+   "position": "just",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, ch. XII (37), par. 232",
+   "quote": "thus relieving the ugliness of the fact by a softened expression; for \"enemy\" (_hostis_) meant to our ancestors what we now call \"stranger\"",
+   "stance": "Cicero holds that the ancestors softened the harsh fact of enmity by naming the enemy a stranger, a word time has since hardened.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book I, ch. XII (38), par. 234",
+   "quote": "But those wars which have glory for their end must be carried on with less bitterness.",
+   "stance": "Cicero holds that wars for supremacy need the same just causes as any war and must be waged less bitterly than wars for survival.",
+   "position": "just",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. XIII (39), par. 246",
+   "quote": "if under stress of circumstances individuals have made any promise to the enemy, they are bound to keep their word even then.",
+   "stance": "Cicero holds that promises bind even when made to an enemy under duress, as Regulus showed by returning to a death by torture.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book I, ch. XIII (40), par. 248",
+   "quote": "In the matter of a promise one must always consider the meaning and not the mere words.",
+   "stance": "Cicero holds that an oath is broken by evading its spirit even while keeping its letter.",
+   "position": "spirit-letter",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book I, ch. XIII (40), par. 249",
+   "quote": "Thus they stamped with their disapproval the treacherous murder even of an enemy who was at once powerful, unprovoked, aggressive, and successful.",
+   "stance": "Cicero praises the ancestors for refusing to defeat even an aggressor by treacherous poisoning, as an example of justice toward enemies.",
+   "position": "just",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book I, ch. XIII (41), par. 252",
+   "quote": "they give us no bad rule who bid us treat our slaves as we should our employees: they must be required to work",
+   "stance": "Cicero holds that justice extends even to slaves, who should be made to work and given their dues like hired hands.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book I, ch. XIII (41), par. 254",
+   "quote": "both are wholly unworthy of man, but fraud is the more contemptible.",
+   "stance": "Cicero holds that injustice by force or fraud is bestial, and that the hypocrite who appears virtuous while deceiving is the worst.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, ch. XIV (42), par. 264",
+   "quote": "it shall be proportioned to the worthiness of the recipient; for this is the corner-stone of justice",
+   "stance": "Cicero holds that generosity must harm no one, stay within one's means and match the recipient's worth, all measured by justice.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, ch. XIV (43), par. 267",
+   "quote": "The conveyance of property by Lucius Sulla and Gaius Caesar from its rightful owners to the hands of strangers should, for that reason, not be regarded as generosity",
+   "stance": "Cicero holds that giving away property seized from its rightful owners, as Sulla and Caesar did, is not generosity because it is unjust.",
+   "position": "property",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, ch. XIV (44), par. 269",
+   "quote": "Such a pose is nearer akin to hypocrisy than to generosity or moral goodness.",
+   "stance": "Cicero holds that ostentatious open-handedness done for show is not true liberality.",
+   "position": "hypocrisy",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book I, ch. XV (46), par. 283",
+   "quote": "the men we live with are not perfect and ideally wise, but men who do very well, if there be found in them but the semblance of virtue.",
+   "stance": "Cicero holds that since ideal sages are not to be found, anyone showing a trace of virtue deserves regard.",
+   "position": "sage",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. XV (47-48), par. 288",
+   "quote": "Whether we do the kindness or not is optional; but to fail to requite one is not allowable to a good man",
+   "stance": "Cicero holds that repaying kindness is a strict obligation, ideally with increase, so long as it wrongs no one.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, ch. XVI (50), par. 304",
+   "quote": "that bond of connection is reason and speech, which by the processes of teaching and learning, of communicating, discussing, and reasoning associate men together",
+   "stance": "Cicero holds that reason and speech unite all humanity in a natural fellowship.",
+   "position": "rational",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book I, ch. XVI (50), par. 304",
+   "quote": "we do not admit that they have justice, equity, and goodness; for they are not endowed with reason or speech.",
+   "stance": "Cicero holds that beasts may have courage but lack justice and goodness because they lack reason and speech.",
+   "position": "difference",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, ch. XVI (51), par. 305",
+   "quote": "while everything assigned as private property by the statutes and by civil law shall be so held as prescribed by those same laws",
+   "stance": "Cicero upholds private property as fixed by civil law while holding that what nature gives for common use, and costs nothing to share, stays common.",
+   "position": "property",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book I, ch. XVII (54), par. 326",
+   "quote": "then we find one home, with everything in common. And this is the foundation of civil government, the nursery, as it were, of the state.",
+   "stance": "Cicero holds that marriage and the household are the first bond of society and the seedbed of the state.",
+   "position": "household",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book I, ch. XVII (55-56), par. 328",
+   "quote": "there is none more noble, none more powerful than when good men of congenial character are joined in intimate friendship",
+   "stance": "Cicero holds that friendship between good people alike in character is the noblest bond, making several into one.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book I, ch. XVII (57), par. 331",
+   "quote": "Parents are dear; dear are children, relatives, friends; but one native land embraces all our loves",
+   "stance": "Cicero holds that the bond to one's country is the closest and dearest of all, worth dying for.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. XVII (58), par. 332",
+   "quote": "country would come first, and parents; for their services have laid us under the heaviest obligation; next come children and the whole family",
+   "stance": "Cicero ranks obligations: country and parents first, then children and household, then kinsmen.",
+   "position": "station",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book I, ch. XVIII (59), par. 353",
+   "quote": "in order to become good calculators of duty, able by adding and subtracting to strike a balance correctly",
+   "stance": "Cicero holds that circumstances can alter the order of obligations, so one must learn to weigh what is due in each case.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book I, ch. XVIII (60), par. 354",
+   "quote": "so the rules for the discharge of duty are formulated, it is true, as I am doing now, but a matter of such importance requires experience also and practice.",
+   "stance": "Cicero holds that rules of duty are not enough without experience and practice, as in medicine, generalship or oratory.",
+   "position": "practice",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, ch. XVIII, §61, para. 361",
+   "quote": "Their passion for military glory, moreover, is shown in the fact that we see their statues usually in soldier's garb.",
+   "stance": "Cicero observes that brave and great-souled deeds, above all military ones, win the most eloquent praise, and that the Romans are passionate for martial glory.",
+   "position": "glory",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book I, ch. XIX, §62, para. 374",
+   "quote": "The Stoics, therefore, correctly define courage as \"that virtue which champions the cause of right.\"",
+   "stance": "Cicero holds with the Stoics that boldness without justice, serving selfish ends, is a barbarous vice and not courage.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, ch. XIX, §63, para. 375",
+   "quote": "all knowledge that is divorced from justice be called cunning rather than wisdom",
+   "stance": "Citing Plato, Cicero holds that neither knowledge nor courage is a virtue when severed from justice and the public good.",
+   "position": "unity",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book I, ch. XIX, §64, para. 376",
+   "quote": "from this exaltation and greatness of spirit spring all too readily self-will and excessive lust for power.",
+   "stance": "Cicero warns that great spirits are especially prone to ambition for sole rule, which destroys fairness and leads them to seek force over law.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, ch. XIX, §65, para. 378",
+   "quote": "consisting in deeds, not in fame, and prefers to be first in reality rather than in name.",
+   "stance": "Cicero holds that true greatness of spirit does not depend on the rabble's applause, and that desire for fame easily tempts to injustice.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book I, ch. XX, §66-67, para. 387",
+   "quote": "nothing but moral goodness and propriety deserves to be either admired or wished for or striven after",
+   "stance": "Cicero makes it a mark of the great soul to count moral rectitude the only good and to be indifferent to outward fortune.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book I, ch. XX, §69, para. 392",
+   "quote": "we must keep ourselves free from every disturbing emotion, not only from desire and fear, but also from excessive pain and pleasure",
+   "stance": "Cicero holds that freedom from disturbing passions brings calm of soul, moral stability and dignity.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, ch. XX, §68, para. 389",
+   "quote": "there is nothing so characteristic of narrowness and littleness of soul as the love of riches",
+   "stance": "Cicero holds that love of money marks a petty soul, while the noble are indifferent to it or spend it liberally.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book I, ch. XX, §70, para. 392",
+   "quote": "to enjoy their liberty, that is, in its essence, to live just as they please.",
+   "stance": "Cicero says those who retire from public life seek, like kings, to want nothing, obey no one and live as they please.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book I, ch. XXI, §71, para. 406",
+   "quote": "But if those who have no such excuse profess a scorn for civil and military offices",
+   "stance": "Cicero excuses scholars of genius and the infirm from public life but blames others who shun office, suspecting they fear toil and defeat.",
+   "position": "duty",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. XXI, §72, para. 408",
+   "quote": "those whom Nature has endowed with the capacity for administering public affairs should put aside all hesitation",
+   "stance": "Cicero holds that those naturally fitted to govern have a duty to seek office and direct the state.",
+   "position": "station",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, ch. XXI, §73, para. 408",
+   "quote": "their life is less exposed to the assaults of fortune, their wants are fewer",
+   "stance": "Cicero holds that the philosopher's retired life keeps calm more easily, so statesmen need greatness of spirit even more against fortune.",
+   "position": "fortune",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book I, ch. XXII, §74-76, paras. 421-425",
+   "quote": "there have been many instances of achievement in peace more important and no less renowned than in war.",
+   "stance": "Cicero argues against common opinion that civil achievements such as Solon's and Lycurgus's surpass military victories, since arms depend on wise counsel at home.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book I, ch. XXII, §78, para. 430",
+   "quote": "There are, therefore, instances of civic courage that are not inferior to the courage of the soldier.",
+   "stance": "Cicero holds that civic courage equals or exceeds military courage, offering his own suppression of conspirators as proof.",
+   "position": "moral",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book I, ch. XXIII, §80-81, paras. 440-443",
+   "quote": "keep one's presence of mind and one's self-possession and not to swerve from the path of reason.",
+   "stance": "Cicero holds that courage means keeping composure and reason in adversity and foreseeing what may happen.",
+   "position": "endurance",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book I, ch. XXIII, §80, para. 439",
+   "quote": "War, however, should be undertaken in such a way as to make it evident that it has no other object than to secure peace.",
+   "stance": "Cicero holds that negotiation is preferable to battle and that war is justified only for the sake of peace.",
+   "position": "just",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book I, ch. XXIV, §82, para. 459",
+   "quote": "it is a great man's duty in troublous times to single out the guilty for punishment, to spare the many",
+   "stance": "Cicero holds that the sacking of cities must avoid cruelty and recklessness, punishing the guilty and sparing the multitude.",
+   "position": "just",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book I, ch. XXIV, §83, para. 461",
+   "quote": "in encountering danger we should do as doctors do in their practice",
+   "stance": "Cicero counsels neither cowardice nor needless risk, proportioning dangerous remedies to the gravity of the case as physicians do.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, ch. XXIV, §84, para. 464",
+   "quote": "would not consent to make even the slightest sacrifice of personal glory--even though the interests of their country demanded it.",
+   "stance": "Cicero condemns commanders like Callicratidas and Cleombrotus who ruined their country rather than risk their own reputation.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book I, ch. XXV (85), par. 479",
+   "quote": "the administration of the government, like the office of a trustee, must be conducted for the benefit of those entrusted to one's care",
+   "stance": "Cicero, following Plato, holds that government is a trusteeship exercised for the whole people, not for the rulers or any one party.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book I, ch. XXV (86), par. 480",
+   "quote": "he will dedicate himself unreservedly to his country, without aiming at influence or power for himself",
+   "stance": "Cicero holds that the worthy citizen shuns party strife, serves the whole state, and will face death rather than give up justice and honour.",
+   "position": "duty",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, ch. XXV (87), par. 482",
+   "quote": "A most wretched custom, assuredly, is our electioneering and scrambling for office.",
+   "stance": "Cicero condemns ambitious rivalry for office, likening it with Plato to sailors quarrelling over who shall steer.",
+   "position": "vanity",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book I, ch. XXV (87), par. 482",
+   "quote": "we should regard only those as adversaries who take up arms against the state, not those who strive",
+   "stance": "Cicero holds that honest political disagreement should be without rancour, and that only those who take up arms against the state are adversaries.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book I, ch. XXV (88-89), par. 486",
+   "quote": "We should take care also that the punishment shall not be out of proportion to the offence",
+   "stance": "Cicero holds that punishment must be proportionate, even-handed, free of anger and insult, and directed to the good of the state.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book I, ch. XXV (89), par. 486",
+   "quote": "anger is in every circumstance to be eradicated; and it is to be desired that they who administer the government should be like the laws",
+   "stance": "Against the Peripatetics, Cicero holds that anger is not a useful gift of nature but must be rooted out entirely.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book I, ch. XXVI (90), par. 504",
+   "quote": "it is a fine thing to keep an unruffled temper, an unchanging mien, and the same cast of countenance in every condition of life",
+   "stance": "Cicero holds that giving way to feeling in success is as weak as in adversity, and urges humility and evenness of temper.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book I, ch. XXVI (90), par. 504",
+   "quote": "ought to be put into the training-ring, so to speak, of reason and learning",
+   "stance": "Africanus, as reported by Panaetius and endorsed by Cicero, holds that men made restive by prosperity need reason and learning to grasp human frailty and fortune's fickleness.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, ch. XXVI (92), par. 508",
+   "quote": "let it be made available for the use of as many as possible (if only they are worthy)",
+   "stance": "Cicero holds that property is rightly held if honestly acquired, prudently increased, and used for generosity to friends and state rather than for sensual excess.",
+   "position": "property",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, ch. XXVII (93-95), par. 520",
+   "quote": "there is a certain element of propriety perceptible in every act of moral rectitude; and this can be separated from virtue theoretically better than",
+   "stance": "Cicero holds that propriety (decorum) belongs to all four cardinal virtues, inseparable in fact from moral goodness and distinct only in thought.",
+   "position": "unity",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, ch. XXVII (96), par. 522",
+   "quote": "Propriety is that which harmonizes with man's superiority in those respects in which his nature differs from that of the rest",
+   "stance": "Cicero measures propriety by what distinguishes and raises human nature above that of other animals.",
+   "position": "rational",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book I, ch. XXVIII (97), par. 543",
+   "quote": "we say that the poets observe propriety, when every word or action is in accord with each individual character",
+   "stance": "Cicero holds that poetic propriety lies in fitting speech to character, so that even wicked words win applause in a wicked man's mouth.",
+   "position": "imitation",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book I, ch. XXVIII (98), par. 548",
+   "quote": "as physical beauty with harmonious symmetry of the limbs engages the attention and delights the eye",
+   "stance": "Cicero holds that, like bodily beauty arising from harmony of parts, the order and self-control of conduct wins others' approval.",
+   "position": "form",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book I, ch. XXVIII (99), par. 550",
+   "quote": "It is the function of justice not to do wrong to one's fellow-men; of considerateness, not to wound their feelings",
+   "stance": "Cicero distinguishes justice, which forbids wronging others, from considerateness, which forbids offending them.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, ch. XXVIII (100), par. 553",
+   "quote": "If we follow Nature as our guide, we shall never go astray",
+   "stance": "Cicero holds that nature is the guide of duty, and movements of body and spirit are approved only when they agree with her laws.",
+   "position": "norm",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book I, ch. XXVIII-XXIX (101-102), par. 565",
+   "quote": "The appetites, moreover, must be made to obey the reins of reason and neither allowed to run ahead of it",
+   "stance": "Cicero holds that appetite is by natural law subject to reason, and unchecked it disorders both mind and body.",
+   "position": "appetite",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. XXIX (101), par. 564",
+   "quote": "neither ought we to do anything for which we cannot assign a reasonable motive; for in these words we have practically a definition of duty",
+   "stance": "Cicero holds that duty is in effect action free of haste and carelessness for which a reasonable motive can be given.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book I, ch. XXIX (103-104), par. 566",
+   "quote": "Nature has not brought us into the world to act as if we were created for play or jest",
+   "stance": "Cicero holds that play and jest are permissible only in measure, after serious duties, and in a refined rather than indecent manner.",
+   "position": "mean",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book I, ch. XXX (105), par. 568",
+   "quote": "the brutes have no thought except for sensual pleasure and this they are impelled by every instinct to seek",
+   "stance": "Cicero holds that beasts seek only sensual pleasure, while the human mind is nourished by learning and reflection.",
+   "position": "difference",
+   "weight": 2,
+   "part": 5,
+   "found": false
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book I, ch. XXX (106), par. 569",
+   "quote": "sensual pleasure is quite unworthy of the dignity of man and that we ought to despise it and cast it from us",
+   "stance": "Cicero holds that bodily pleasure is unworthy of human dignity, and food and bodily care should aim at health and strength.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, ch. XXX (107), par. 570",
+   "quote": "we are invested by Nature with two characters",
+   "stance": "Cicero holds that each person has both a common rational character, source of all morality, and an individual character of his own.",
+   "position": "rational",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book I, ch. XXX (107-109), par. 570",
+   "quote": "so diversities of character are greater still",
+   "stance": "Cicero holds that individuals differ even more in character than in body, illustrating the variety with Greek and Roman examples.",
+   "position": "individual",
+   "weight": 2,
+   "part": 5,
+   "found": false
+  },
+  {
+   "idea": "man",
+   "where": "Book I, §105 [579]",
+   "quote": "man's mind is nurtured by study and meditation; he is always either investigating or doing",
+   "stance": "Cicero holds that man far surpasses the beasts, which seek only sensual pleasure, because his mind lives by learning, inquiry and action.",
+   "position": "rational",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book I, §106 [580]",
+   "quote": "sensual pleasure is quite unworthy of the dignity of man and that we ought to despise it",
+   "stance": "Cicero judges bodily pleasure beneath human dignity and says that whoever values it at all must keep it within strict limits.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book I, §106 [580]",
+   "quote": "how right it is to live in thrift, self-denial, simplicity, and sobriety.",
+   "stance": "Cicero holds that the body's wants should be measured by health and strength, not pleasure, as befits human superiority.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book I, §107 [582]",
+   "quote": "we are invested by Nature with two characters, as it were: one of these is universal",
+   "stance": "Cicero holds that each person bears both a universal rational character, the source of morality, and an individual character of his own.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book I, §109 [584]",
+   "quote": "Countless other dissimilarities exist in natures and characters, and they are not in the least to be criticized.",
+   "stance": "Cicero affirms that the wide differences of individual temperament within a shared human nature are legitimate and blameless.",
+   "position": "individual",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, §110 [599]",
+   "quote": "we must so act as not to oppose the universal laws of human nature, but, while safeguarding those",
+   "stance": "Cicero makes nature the standard of propriety: keep the common human nature and then follow the bent of one's own.",
+   "position": "norm",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book I, §111 [600]",
+   "quote": "it can be nothing more than uniform consistency in the course of our life as a whole",
+   "stance": "Cicero identifies propriety with a consistency of one's whole life and acts, which imitating others' traits destroys.",
+   "position": "form",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, §112 [600]",
+   "quote": "suicide may be for one man a duty, for another [under the same circumstances] a crime.",
+   "stance": "Cicero holds that duty varies with individual character, so that Cato was bound to die where more pliable men were not.",
+   "position": "station",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book I, §114 [604]",
+   "quote": "Every one, therefore, should make a proper estimate of his own natural ability",
+   "stance": "Cicero urges each person to judge his own merits and defects and choose his part in life as actors choose roles suited to them.",
+   "position": "know",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book I, §115 [617]",
+   "quote": "what rôle we ourselves may choose to sustain is decided by our own free choice.",
+   "stance": "Cicero distinguishes what chance and circumstance impose, such as birth, office and wealth, from the calling we freely choose.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book I, §117 [620]",
+   "quote": "above all we must decide who and what manner of men we wish to be",
+   "stance": "Cicero holds that choosing one's character and calling is the hardest of deliberations, usually made in youth before judgment is ripe.",
+   "position": "choice",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book I, §118 [622]",
+   "quote": "we are so imbued with the teachings of our parents, that we fall irresistibly into their manners and customs.",
+   "stance": "Cicero observes that, unlike Hercules choosing between Virtue and Pleasure, most people take their way of life from parents, models or popular opinion.",
+   "position": "second-nature",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book I, §120 [632]",
+   "quote": "Nature is so much more stable and steadfast, that for Fortune to come into conflict with Nature",
+   "stance": "Cicero holds that both nature and fortune shape a career, but that steadfast nature deserves the greater weight.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book I, §120 [632]",
+   "quote": "If not, it must be made gradually, step by step, just as, when friendships become no longer pleasing",
+   "stance": "Cicero advises that a mistaken vocation be changed, and gradually if circumstances do not favour an easy change.",
+   "position": "timing",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book I, §121 [633]",
+   "quote": "The noblest heritage, however, that is handed down from fathers to children",
+   "stance": "Cicero holds that a father's reputation for virtue is a better inheritance than wealth, and that sons must not dishonour it though they need not copy his faults.",
+   "position": "inheritance",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book I, §122 [649]",
+   "quote": "the inexperience of youth requires the practical wisdom of age to strengthen and direct it.",
+   "stance": "Cicero holds that the young should attach themselves to the best elders, avoid sensuality and be trained in toil and endurance.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book I, §124 [654]",
+   "quote": "he represents the state and that it is his duty to uphold its honour and its dignity",
+   "stance": "Cicero holds that a magistrate represents the state as a sacred trust, enforcing law and securing everyone's rights.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book I, §124 [656]",
+   "quote": "to live on fair and equal terms with his fellow-citizens, with a spirit neither servile",
+   "stance": "Cicero holds that the good private citizen lives as an equal among equals and works for the state's peace and honour.",
+   "position": "civic-virtue",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book I, §125 [658]",
+   "quote": "it is his duty to attend strictly to his own concerns, not to pry into other people's business",
+   "stance": "Cicero holds that foreigners and resident aliens have no business meddling in the politics of a country not their own.",
+   "position": "excluded",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, §126 [671]",
+   "quote": "In these three elements is included also our concern for the good opinion of those with whom",
+   "stance": "Cicero counts regard for the good opinion of those we live among as part of outward propriety.",
+   "position": "shame",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, §127 [672]",
+   "quote": "all right-minded people keep out of sight what Nature has hidden",
+   "stance": "Cicero argues that modesty follows nature's own design of the body, which displays what is comely and conceals what serves mere need.",
+   "position": "norm",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book I, §128 [673]",
+   "quote": "let us follow nature and shun everything that is offensive to our eyes or our ears.",
+   "stance": "Against the Cynics and some Stoics who mock verbal modesty as groundless, Cicero defends decency in speech and bearing as following nature.",
+   "position": "nomos-physis",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book I, XXXV.129, paragraph 674",
+   "quote": "We must, therefore, keep to the path of this sort of modesty, especially when Nature is our teacher and guide.",
+   "stance": "Cicero holds that nature teaches bodily modesty, which custom reinforces and which conduct and speech should follow.",
+   "position": "norm",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book I, XXXVI.130, paragraph 682",
+   "quote": "we ought to regard loveliness as the attribute of woman, and dignity as the attribute of man.",
+   "stance": "Cicero divides beauty into two kinds by sex and asks men to shun adornment and gesture unsuited to male dignity.",
+   "position": "complement",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book I, XXXVI.130, paragraph 682",
+   "quote": "We must follow the same principle in regard to dress. In this, as in most things, the best rule is the golden mean.",
+   "stance": "Cicero holds that appearance and dress should keep a mean between fussy elegance and boorish slovenliness.",
+   "position": "mean",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book I, XXXVI.132, paragraph 685",
+   "quote": "We must be careful, therefore, to employ our thoughts on themes as elevating as possible and to keep our impulses under the control of reason.",
+   "stance": "Cicero distinguishes thought, which seeks truth, from impulse, which prompts action and must be governed by reason.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book I, XXXVII.132, paragraph 696",
+   "quote": "There are rules for oratory laid down by rhetoricians; there are none for conversation; and yet I do not know why there should not be.",
+   "stance": "Cicero divides speech into oratory and conversation and holds that conversation too is an art governed by the rules of good style.",
+   "position": "art",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book I, XXXVII.134, paragraph 701",
+   "quote": "It should be easy and not in the least dogmatic; it should have the spice of wit.",
+   "stance": "Cicero holds that good conversation, modelled on the Socratics, is undogmatic, shared by turns, fitted to its subject and free of slander.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book I, XXXVIII.136, paragraph 709",
+   "quote": "to avoid exhibitions of passion, that is, mental excitement that is excessive and uncontrolled by reason",
+   "stance": "Cicero holds that in all of life, and so in conversation, excessive passion uncontrolled by reason must be avoided.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book I, XXXVIII.136-137, paragraph 711",
+   "quote": "We may seem angry, but anger should be far from us; for in anger nothing right or judicious can be done.",
+   "stance": "Cicero holds that reproof should be rare, free of real anger and insult, and visibly meant for the good of the person reproved.",
+   "position": "cure",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, XXXIX.139, paragraph 734",
+   "quote": "a man's dignity may be enhanced by the house he lives in, but not wholly secured by it; the owner should bring honour to his house",
+   "stance": "Cicero holds that a great man's house may add to his standing, but honour comes from the owner and not from the building.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book I, XXXIX.140, paragraph 737",
+   "quote": "Some limit should surely be set to this tendency and it should be reduced at least to a standard of moderation",
+   "stance": "Cicero warns that lavish building by leading men spreads by imitation and says that houses and comforts should be held to moderation.",
+   "position": "mean",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, XXXIX.141, paragraph 740",
+   "quote": "first, that impulse shall obey reason; for there is no better way than this to secure the observance of duties",
+   "stance": "Cicero gives three rules for action, of which the chief is that impulse obey reason, followed by proportionate care and moderation.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book I, XL.142, paragraph 755",
+   "quote": "moderation, which we explain as I have indicated, is the science of doing the right thing at the right time.",
+   "stance": "Cicero, following the Stoics, defines orderliness as knowing how to place each word and deed at its fitting time and place.",
+   "position": "timing",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, XL.144, paragraph 757",
+   "quote": "everything in the conduct of our life shall balance and harmonize, as in a finished speech.",
+   "stance": "Cicero holds that good conduct is a harmony of actions suited to place and occasion, like the parts of a finished speech.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book I, XLI.146, paragraph 770",
+   "quote": "For it happens somehow or other that we detect another's failings more readily than we do our own",
+   "stance": "Cicero advises correcting ourselves by observing small signs of impropriety in others, since our own faults are harder to see.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book I, XLI.147, paragraph 772",
+   "quote": "through consulting the judgment of others we find that there are many things to be done and left undone",
+   "stance": "Cicero advises settling doubtful duties by consulting learned and experienced people and weighing their reasons.",
+   "position": "practical",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book I, XLI.148, paragraph 774",
+   "quote": "no rules need to be given about what is done in accordance with the established customs and conventions of a community; for these are in themselves rules",
+   "stance": "Cicero holds that civic custom is itself a rule of conduct that ordinary people may not break on the example of Socrates or Aristippus.",
+   "position": "tradition",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book I, XLI.148, paragraph 774",
+   "quote": "the Cynics' whole system of philosophy must be rejected, for it is inimical to moral sensibility",
+   "stance": "Cicero rejects Cynic philosophy because its defiance of modesty destroys the basis of moral goodness.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, XLI.149, paragraph 776",
+   "quote": "it is our duty to respect, defend, and maintain the common bonds of union and fellowship subsisting between all the members of the human race.",
+   "stance": "Cicero holds that beyond particular respects owed to rank, age and citizenship, we owe a duty to the fellowship of all humanity.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book I, XLII.150, paragraph 786",
+   "quote": "Unbecoming to a gentleman, too, and vulgar are the means of livelihood of all hired workmen whom we pay for mere manual labour",
+   "stance": "Cicero reports, as received teaching, that manual wage work, petty retail, handicraft and trades serving pleasure are unworthy of a free man.",
+   "position": "slavish",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book I, XLII.150, paragraph 786",
+   "quote": "for in their case the very wages they receive is a pledge of their slavery.",
+   "stance": "Cicero holds that taking wages for mere manual labour is a kind of servitude.",
+   "position": "wage",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, XLII.151, paragraph 781",
+   "quote": "Omnium autem rerum, ex quibus aliquid acquiritur, nihil est agri cultura melius, nihil uberius, nihil dulcius, nihil homine libero",
+   "stance": "Cicero ranks ways of gaining wealth, tolerating large-scale honest trade and praising farming as the best and most worthy of a free man.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, ch. XLII, par. 790",
+   "quote": "Trade, if it is on a small scale, is to be considered vulgar; but if wholesale and on a large scale",
+   "stance": "Cicero holds that petty trade is vulgar, while large and honest commerce is not to be much disparaged, especially when its gains retire into landed estates.",
+   "position": "status",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book I, ch. XLII, par. 790",
+   "quote": "none is better than agriculture, none more profitable, none more delightful, none more becoming to a freeman",
+   "stance": "Cicero ranks occupations by their fitness for a free man, approving learned professions according to social station and placing agriculture above all gainful work.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. XLIII, par. 800",
+   "quote": "a conflict and comparison may frequently arise, as to which of two moral actions is morally better",
+   "stance": "Cicero holds that right actions drawn from the four virtues can compete, so deciding one's duty requires weighing them against one another.",
+   "position": "conflict",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book I, ch. XLIII, par. 802",
+   "quote": "by prudence, which they call φρόνησις, we understand something else, namely, the practical knowledge of things to be sought",
+   "stance": "Cicero distinguishes practical prudence, which knows what to seek and avoid, from wisdom as knowledge of things human and divine.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, ch. XLIII, par. 802",
+   "quote": "the study and knowledge of the universe would somehow be lame and defective, were no practical results to follow",
+   "stance": "Cicero holds that speculative knowledge is incomplete unless it issues in action that safeguards human interests.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book I, ch. XLIII, par. 804",
+   "quote": "the duties prescribed by justice must be given precedence over the pursuit of knowledge and the duties imposed by it",
+   "stance": "Cicero concludes that justice outranks the pursuit of knowledge because it concerns the welfare of fellow human beings, which is most sacred.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book I, ch. XLIV, par. 814",
+   "quote": "they have trained many to be better citizens and to render larger service to their country",
+   "stance": "Cicero argues that scholars serve society by teaching, in person and through writings, those who will serve the state.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book I, ch. XLIV, par. 814",
+   "quote": "much speaking (if only it contain wisdom) is better than speculation never so profound without speech",
+   "stance": "Cicero holds that wise speech surpasses silent speculation because it extends its benefits to others in society.",
+   "position": "eloquence",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, ch. XLIV, par. 815",
+   "quote": "so human beings--and to a much higher degree--exercise their skill together in action and thought because they are naturally gregarious",
+   "stance": "Cicero holds that humans are by nature social, more so than bees, and exercise thought and action together for that reason.",
+   "position": "political",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book I, ch. XLIV, par. 815",
+   "quote": "courage [Fortitude], if unrestrained by the uniting bonds of society, would be but a sort of brutality and savagery",
+   "stance": "Cicero holds that courage is a virtue only when bound to the service of human society.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book I, ch. XLIV, par. 816",
+   "quote": "it is not true, as certain people maintain, that the bonds of union in human society were instituted in order to provide for the needs",
+   "stance": "Cicero denies that society arose merely from material need, since even a fully provided sage would seek companions to teach and learn from.",
+   "position": "natural",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. XLV, par. 825",
+   "quote": "there are some acts either so repulsive or so wicked, that a wise man would not commit them, even to save his country",
+   "stance": "Cicero holds that social obligation does not always override moderation, for some shameful acts may not be done even for one's country.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, ch. XLV, par. 828",
+   "quote": "our first duty is to the immortal gods; our second, to country; our third, to parents",
+   "stance": "Cicero affirms a graded order of social duties running from the gods to country, parents and then others.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book II, ch. I, par. 845",
+   "quote": "when everything passed under the absolute control of a despot and there was no longer any room for statesmanship",
+   "stance": "Cicero laments that one man's domination has destroyed the republic and silenced legitimate statesmanship in forum and senate.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book II, ch. I, par. 846",
+   "quote": "the most honourable way for me to forget my sorrows would be by turning to philosophy",
+   "stance": "Cicero presents philosophy as his most honourable remedy for grief once public life was closed to him.",
+   "position": "therapy",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book II, ch. II, par. 860",
+   "quote": "\"the knowledge of things human and divine and of the causes by which those things are controlled.\"",
+   "stance": "Cicero adopts the ancient definition of wisdom and holds that nothing is more desirable or worthy of human nature.",
+   "position": "highest",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, ch. II, par. 860",
+   "quote": "if there is really a way to learn virtue, where shall one look for it",
+   "stance": "Cicero argues that virtue can be attained by method, and that philosophy is that method if any exists.",
+   "position": "teachable",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book II, ch. II, par. 863",
+   "quote": "as other schools maintain that some things are certain, others uncertain, we, differing with them, say that some things are probable",
+   "stance": "Cicero, as an Academic, denies certainty but holds that probability suffices to guide reasoning and living.",
+   "position": "probable",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Book II, ch. II, par. 864",
+   "quote": "we could not get a clear view of what is \"probable,\" unless a comparative estimate were made of all the arguments",
+   "stance": "Cicero defends arguing against every view as the way to discern what is probable by weighing both sides.",
+   "position": "probable",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book II, ch. III, par. 881",
+   "quote": "a thing may be morally right without being expedient, and expedient without being morally right. No more pernicious doctrine",
+   "stance": "Cicero condemns as most pernicious the separation of the morally right from the expedient, which he holds are inseparably joined.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, ch. III, par. 884",
+   "quote": "Horses, oxen, and the other cattle, [bees,] whose labour contributes more or less to the service and subsistence of man, are not endowed with reason",
+   "stance": "Cicero divides living things into the irrational animals that serve human life and the rational beings, gods and men.",
+   "position": "difference",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book II, ch. III, par. 884",
+   "quote": "Worship and purity of character will win the favour of the gods",
+   "stance": "Cicero holds that piety and purity secure divine favour, the gods being helpers and, as commonly thought, doing no harm.",
+   "position": "piety",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book II, ch. III, par. 887",
+   "quote": "without man's industry there could have been no provisions for health, no navigation, no agriculture",
+   "stance": "Cicero argues that nearly all the goods of life depend on the cooperative skill and manual labour of other human beings.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book II, IV.12–14, par. 899",
+   "quote": "we could not in any way, without the work of man's hands, have received the profits and the benefits accruing from inanimate things.",
+   "stance": "Cicero holds that the benefits of inanimate nature, like those of animals, reach us only through human work and cooperation.",
+   "position": "dignity",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book II, IV.15, par. 901",
+   "quote": "without the association of men, cities could not have been built or peopled. In consequence of city life, laws and customs were established",
+   "stance": "Cicero holds that human association produced cities, and with them law, rights, humane manners and the exchange that supplies life's needs.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, IV.15, par. 901",
+   "quote": "Why should I recount the multitude of arts without which life would not be worth living at all?",
+   "stance": "Cicero holds that the many arts make life worth living and raise civilized humanity far above the condition of the lower animals.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book II, V.16, par. 910",
+   "quote": "there is no curse so terrible but it is brought down by man upon man.",
+   "stance": "Cicero, citing Dicaearchus, holds that human beings are the source of the greatest harm to one another, war and revolution destroying more than all natural calamities.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, V.17, par. 912",
+   "quote": "I set it down as the peculiar function of virtue to win the hearts of men and to attach them to one's own service.",
+   "stance": "Cicero holds that virtue's special office is to secure human cooperation, while the industrial arts master things and animals.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, V.18, par. 912",
+   "quote": "virtue in general may be said to consist almost wholly in three properties",
+   "stance": "Cicero divides virtue into discerning truth and causes, restraining the passions by reason, and treating one's associates considerately and justly.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book II, VI.19–20, par. 923",
+   "quote": "though all these contain an element of chance, still they cannot be brought about, whether for good or for ill, without the influence",
+   "stance": "Cicero grants Fortune great power for good and ill but holds that the chief reversals in human affairs still depend on other people's cooperation.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Book II, VII.23, par. 941",
+   "quote": "of all motives, none is better adapted to secure influence and hold it fast than love; nothing is more foreign to that end than fear.",
+   "stance": "Cicero holds that power is secured and kept by affection and undermined by fear.",
+   "position": "legitimate",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book II, VII.23, par. 943",
+   "quote": "the same lesson is taught by the similar fate of all other despots, of whom practically no one has ever escaped such a death.",
+   "stance": "Cicero takes Caesar's death as proof that no power can withstand popular hatred and that despots almost always die violently.",
+   "position": "hybris",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book II, VII.24, par. 944",
+   "quote": "Freedom suppressed and again regained bites with keener fangs than freedom never endangered.",
+   "stance": "Cicero holds that in a free state the spirit of liberty, however intimidated, sooner or later reasserts itself against one who rules by fear.",
+   "position": "self-rule",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book II, VII.25, par. 945",
+   "quote": "those who wish to be feared must inevitably be afraid of those whom they intimidate.",
+   "stance": "Cicero holds that the tyrant lives in wretched terror of those he terrorizes, as Dionysius and Alexander of Pherae show.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Book II, VIII.26–27, par. 959",
+   "quote": "our government could be called more accurately a protectorate of the world than a dominion.",
+   "stance": "Cicero holds that the old Roman empire was rightly maintained by service, clemency and justice to allies, not by oppression.",
+   "position": "mission",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Book II, VIII.27–29, par. 961",
+   "quote": "Justly, therefore, are we being punished. For if we had not allowed the crimes of many to go unpunished",
+   "stance": "Cicero holds that Rome's outrages against allies and foreign nations, left unpunished, justly brought one-man domination upon it.",
+   "position": "hybris",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book II, VIII.29, par. 961",
+   "quote": "From this, one would realize that, if such rewards are offered, civil wars will never cease to be.",
+   "stance": "Cicero holds that the confiscations rewarding victors like Sulla and Caesar sow the seeds of endless civil war.",
+   "position": "stasis",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book II, VIII.30, par. 964",
+   "quote": "friendship is to be cultivated almost equally by both.",
+   "stance": "Cicero holds that devoted friends who value our worth are the first necessity for great and ordinary people alike.",
+   "position": "friendship",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book II, IX.31, par. 975",
+   "quote": "The highest, truest glory depends upon the following three things: the affection, the confidence, and the mingled admiration and esteem of the people.",
+   "stance": "Cicero defines true glory as the people's affection, trust and admiring esteem, and treats it as a great help in public business.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book II, IX.32, par. 977",
+   "quote": "we are, therefore, compelled by Nature herself to love those in whom we believe those virtues to reside.",
+   "stance": "Cicero holds that moral goodness pleases for its own sake, so that nature makes us love those we believe virtuous.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book II, IX.33, par. 979",
+   "quote": "who, when an emergency arises and a crisis comes, can clear away the difficulties and reach a safe decision",
+   "stance": "Cicero describes genuine practical wisdom as foresight and timely decision in a crisis, which wins people's confidence.",
+   "position": "statecraft",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book II, IX.34, par. 981",
+   "quote": "justice without wisdom will be able to do much; wisdom without justice will be of no avail at all.",
+   "stance": "Cicero holds that justice inspires more trust than wisdom, since cleverness without probity only breeds hatred and suspicion.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, X.35, par. 984",
+   "quote": "there is one kind of subtlety, when the truth itself is refined in philosophical discussion, another, when our language is entirely accommodated",
+   "stance": "Cicero affirms the philosophers' view that whoever has one virtue has all, but separates them here in the popular manner of speaking.",
+   "position": "unity",
+   "weight": 1,
+   "part": 9,
+   "found": false
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, ch. X, sec. 35, par. 994",
+   "quote": "it is agreed upon among all philosophers, and I myself have often argued, that he who has one virtue has them all",
+   "stance": "Cicero holds that strictly the virtues are inseparable, though in popular speech one may call some men brave, others just and others wise.",
+   "position": "unity",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book II, ch. X, sec. 36, par. 996",
+   "quote": "The third, then, of the three conditions I named as essential to glory is that we be accounted worthy of the esteem and admiration",
+   "stance": "Cicero holds that glory requires admiration, given to outstanding talent and virtue, while the idle and useless are despised.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, ch. X, sec. 37, par. 997",
+   "quote": "when some noble and virtuous purpose, presented to their minds, converts them wholly to itself and carries them away in its pursuit",
+   "stance": "Cicero holds that the splendour of virtue shows in those who look down on pleasure, pain, death and wealth for the sake of a noble purpose.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book II, ch. XI, sec. 38, par. 1005",
+   "quote": "for no one can be just who fears death or pain or exile or poverty, or who values their opposites above equity",
+   "stance": "Cicero holds that justice is the most admired virtue because it requires rising above fear and greed.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book II, ch. XI, sec. 40, par. 1007",
+   "quote": "Its importance is so great, that not even those who live by wickedness and crime can get on without some small element of justice.",
+   "stance": "Cicero argues that justice is indispensable to every association, since even robbers and pirates must divide plunder fairly.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book II, ch. XII, sec. 41, par. 1016",
+   "quote": "men of high moral character were made kings in order that the people might enjoy justice",
+   "stance": "Cicero holds that kingship arose when oppressed masses appealed to a man of outstanding virtue to shield them from the strong.",
+   "position": "best",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, ch. XII, sec. 42, par. 1016",
+   "quote": "laws were invented, to speak to all men at all times in one and the same voice",
+   "stance": "Cicero holds that laws were devised to secure impartial justice when no single just ruler could be found to give it.",
+   "position": "rule-of-law",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book II, ch. XII, sec. 42, par. 1016",
+   "quote": "For what people have always sought is equality of rights before the law. For rights that were not open to all alike would be no rights.",
+   "stance": "Cicero holds that equal rights before the law are what people have always sought and are essential to right itself.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book II, ch. XII, sec. 43, par. 1018",
+   "quote": "True glory strikes deep root and spreads its branches wide; but all pretences soon fall to the ground like fragile flowers",
+   "stance": "Cicero, following Socrates, holds that lasting glory comes only from being what one wishes to be thought, never from pretence.",
+   "position": "true",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II, ch. XIII, sec. 46, par. 1036",
+   "quote": "they inspire in the public the expectation that they will be like them, seeing that they have themselves selected them for imitation",
+   "stance": "Cicero advises young men to attach themselves to wise and patriotic elders as models to imitate.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book II, ch. XIV, sec. 48, par. 1048",
+   "quote": "the speech that is delivered in a debate before an assembly often stirs the hearts of thousands at once",
+   "stance": "Cicero holds that oratory wins more glory than conversation, especially when joined with dignity and moderation, though courtesy in talk also wins affection.",
+   "position": "political",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book II, ch. XIV, sec. 51, par. 1053",
+   "quote": "what is so unnatural as to turn to the ruin and destruction of good men the eloquence bestowed by nature for the safety",
+   "stance": "Cicero holds that eloquence is nature's gift for protecting people and that using it to prosecute the innocent is criminal.",
+   "position": "true",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book II, ch. XIV, sec. 51, par. 1053",
+   "quote": "it is sometimes the business of the advocate to maintain what is plausible, even if it be not strictly true",
+   "stance": "Cicero, citing Panaetius, holds that while the judge must seek truth, an advocate may sometimes defend what is merely plausible, even for a guilty client.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, ch. XV, sec. 52, par. 1067",
+   "quote": "The latter way is the easier, especially for a rich man; but the former is nobler and more dignified",
+   "stance": "Cicero holds that generosity through personal service is nobler than gifts of money, which exhaust the source of liberality.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, ch. XV, sec. 53, par. 1069",
+   "quote": "For the recipient goes from bad to worse and is made all the more ready to be constantly looking for one bribe after another.",
+   "stance": "Cicero endorses Philip's warning to Alexander that buying good-will with money corrupts the recipients and degrades a prince.",
+   "position": "corrupting",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book II, ch. XV, sec. 55, par. 1072",
+   "quote": "A limit should be observed and that limit should be determined by our means.",
+   "stance": "Cicero holds that giving must be moderate and measured by one's means, since lavishness ruins fortunes and drives givers to plunder others.",
+   "position": "mean",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, XVI.55–56, [1084]",
+   "quote": "to me the privilege it gives for the exercise of generosity, of which I have given a few illustrations, seems far higher",
+   "stance": "Cicero holds against Theophrastus that wealth's highest privilege is not funding splendid games but enabling generosity, such as ransoming captives and helping friends.",
+   "position": "external",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, XVI.55, [1084]",
+   "quote": "there are, in general, two classes of those who give largely: the one class is the lavish, the other the generous.",
+   "stance": "Cicero distinguishes the vice of lavishness, squandering on spectacles soon forgotten, from true generosity that meets people's real needs.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book II, XVI.56–57, [1085]",
+   "quote": "even in these the very memory of their enjoyment dies as soon as the moment of gratification is past.",
+   "stance": "Cicero endorses the view he ascribes to Aristotle that the pleasure of costly shows is fleeting, fit for the childish and servile, and unapproved by serious judgment.",
+   "position": "suspect",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book II, XVII.58, [1094]",
+   "quote": "men of right judgment must at least consent to furnish it, even if they do not like the idea. But in so doing",
+   "stance": "Cicero counsels that popular largess, though distasteful, should be given within one's means when custom demands it or it secures a more important public end.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book II, XVII.59–60, [1098]",
+   "quote": "even then they must be proportioned to our ability and regulated by the golden mean.",
+   "stance": "Cicero holds that extravagant public bounties are intrinsically wrong and, when necessary, must be limited by means and moderation.",
+   "position": "mean",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, XVII.60, [1097]",
+   "quote": "the expenditure of money is better justified when it is made for walls, docks, harbours, aqueducts, and all those works which are of service",
+   "stance": "Cicero holds that public money is better spent on lasting works useful to the community than on immediate handouts.",
+   "position": "common-good",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, XVIII.63, [1114]",
+   "quote": "all men detest ingratitude and look upon the sin of it as a wrong committed against themselves also, because it discourages generosity",
+   "stance": "Cicero holds that discriminating generosity wins wide gratitude, while ingratitude is a vice injuring everyone, especially the poor.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book II, XVIII.64, [1116]",
+   "quote": "to be fair, reasonable, often freely yielding much of his own right, and keeping out of litigation as far as his interests will permit",
+   "stance": "Cicero holds that a gentleman should temper his strict rights with generosity in business and with neighbours, while not neglecting his property.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "recognition",
+   "where": "Book II, XVIII.64, [1118]",
+   "quote": "it is most proper that the homes of distinguished men should be open to distinguished guests.",
+   "stance": "Cicero praises hospitality as fitting for eminent men, creditable to the state and a source of honourable influence abroad.",
+   "position": "guest",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, XIX.65, [1132]",
+   "quote": "the high respect they always accorded to the study and interpretation of the excellent body of our civil law.",
+   "stance": "Cicero holds that interpreting the civil law is an honourable public service, whose prestige has sadly collapsed in the present unsettled times.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book II, XIX.66, [1134]",
+   "quote": "what is better than eloquence to awaken the admiration of one's hearers or the hopes of the distressed or the gratitude",
+   "stance": "Cicero ranks eloquence foremost among civil arts, a means of generous patronage when used to defend many clients without pay.",
+   "position": "political",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book II, XX.69–70, [1152]",
+   "quote": "it is bitter as death to them to have accepted a patron or to be called clients.",
+   "stance": "Cicero observes that the rich and honoured resent being obliged, whereas people of slender means are eagerly grateful for help.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, XX.71, [1153]",
+   "quote": "the moral sense of to-day is demoralized and depraved by our worship of wealth.",
+   "stance": "Cicero, citing Themistocles' preference for a man without money, insists that help be decided by character and not fortune, which makes no one better.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book II, XX.71, [1154]",
+   "quote": "the foundation of enduring reputation and fame is justice, and without justice there can be nothing worthy of praise.",
+   "stance": "Cicero lays down that an advocate must never serve a cause against right, since justice is the ground of all praise and lasting fame.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, XXI.72, [1165]",
+   "quote": "we must take care in protecting the interests of individuals that what we do for them shall be beneficial, or at least not prejudicial",
+   "stance": "Cicero holds that benefits to individuals must not harm the state, preferring Octavius's moderate grain dole to Gracchus's treasury-draining one.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book II, XXI.73, [1168]",
+   "quote": "the chief purpose in the establishment of constitutional state and municipal governments was that individual property rights might be secured.",
+   "stance": "Cicero holds that though nature drew people into community, they sought cities and constitutions chiefly to safeguard their property.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, XXI.73, [1168]",
+   "quote": "every one shall have what belongs to him and that private citizens suffer no invasion of their property rights by act of the state.",
+   "stance": "Cicero makes the protection of private property against state encroachment the administrator's first duty.",
+   "position": "property",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book II, XXI.73, [1168]",
+   "quote": "it favoured an equal distribution of property; and what more ruinous policy than that could be conceived?",
+   "stance": "Cicero condemns Philippus's demagogic speech as tending toward an equalizing of property, the most ruinous of policies.",
+   "position": "levelling",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, ch. XXI, §74, [1170]",
+   "quote": "it will also be the duty of those who direct the affairs of the state to take measures that there shall be an abundance",
+   "stance": "Cicero holds that statesmen must secure an abundance of necessities and avoid property taxes unless survival demands them, in which case the people must be shown the necessity.",
+   "position": "common-good",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, ch. XXI, §75, [1172]",
+   "quote": "the chief thing in all public administration and public service is to avoid even the slightest suspicion of self-seeking",
+   "stance": "Cicero makes freedom from any suspicion of self-seeking the chief requirement of public service.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book II, ch. XXI, §75, [1172]",
+   "quote": "so frightful was the pillaging and plundering of the allies when the laws and courts were suppressed",
+   "stance": "Cicero holds that Rome has declined through a recent plague of bribery and plunder, so that it is now strong only through others' weakness.",
+   "position": "decline",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book II, ch. XXII, §76, [1182]",
+   "quote": "to his own house he brought nothing save the glory of an immortal name",
+   "stance": "Cicero praises Paulus, Africanus and Mummius for enriching the state rather than themselves and winning lasting glory by it.",
+   "position": "glory",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, ch. XXII, §77, [1184]",
+   "quote": "no vice more offensive than avarice, especially in men who stand foremost and hold the helm of state",
+   "stance": "Cicero judges avarice in leaders the most offensive vice and a danger that can destroy wealthy nations.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, ch. XXII, §78, [1186]",
+   "quote": "it is the peculiar function of the state and the city to guarantee to every man the free and undisturbed control",
+   "stance": "Cicero holds that agrarian laws and debt remission subvert equity, since the state exists to secure each person's property.",
+   "position": "property",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book II, ch. XXII, §78, [1186]",
+   "quote": "they do away with equity, which is utterly subverted, if the rights of property are not respected",
+   "stance": "Cicero argues that redistribution destroys both civic harmony and equity, taking from one party to give to another.",
+   "position": "due",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book II, ch. XXII, §79, [1186]",
+   "quote": "for in such matters influence is measured not by numbers but by weight",
+   "stance": "Cicero argues that redistributors gain less popularity than they expect, because the resentment of the wronged outweighs the hidden joy of the more numerous beneficiaries.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book II, ch. XXIII, §80, [1198]",
+   "quote": "dissensions so serious ensued that tyrants arose, the nobles were sent into exile, and the state, though most admirably constituted, crumbled",
+   "stance": "Cicero holds that agrarian agitation in Sparta and under the Gracchi bred civil strife, tyranny and ruin.",
+   "position": "stasis",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book II, ch. XXIII, §82, [1200]",
+   "quote": "he managed by a valuation of the properties to persuade some that it was more desirable to accept money",
+   "stance": "Cicero praises Aratus for settling rival property claims after tyranny by compensation and persuasion, preserving harmony.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book II, ch. XXIII, §83, [1202]",
+   "quote": "not to divide the interests of the citizens but to unite all on the basis of impartial justice",
+   "stance": "Cicero calls it the highest statesmanship to look to the welfare of all and unite citizens by impartial justice.",
+   "position": "fairness",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book II, ch. XXIV, §84, [1216]",
+   "quote": "there is nothing that upholds a government more powerfully than its credit; and it can have no credit, unless the payment",
+   "stance": "Cicero holds that public credit, secured by legally enforced repayment, is the strongest support of the commonwealth, as his consulship showed.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book II, ch. XXIV, §84, [1216]",
+   "quote": "So great was his passion for wrong-doing that the very doing of wrong was a joy to him",
+   "stance": "Cicero charges that Caesar did wrong for its own sake, carrying out debt remission when it no longer profited him.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, ch. XXIV, §85, [1217]",
+   "quote": "every one shall be protected in the possession of his own property by the fair administration of the law and the courts",
+   "stance": "Cicero holds that fair courts must protect poor from oppression and rich from envy alike.",
+   "position": "rule-of-law",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book II, ch. XXIV, §86, [1220]",
+   "quote": "Individual health is preserved by studying one's own constitution, by observing what is good or bad for one, by constant self-control",
+   "stance": "Cicero counts care of health among expedient duties, secured by self-knowledge, self-control, forgoing pleasures and medical skill.",
+   "position": "balance",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, ch. XXIV, §87, [1222]",
+   "quote": "it is a duty to make money, but only by honourable means; it is a duty also to save it",
+   "stance": "Cicero holds that acquiring, saving and increasing property by honourable means is a duty.",
+   "position": "external",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, ch. XXV, §89, [1233]",
+   "quote": "when his questioner said, \"How about money-lending?\" Cato replied: \"How about murder?\"",
+   "stance": "Cicero reports Cato ranking cattle and crops as profitable pursuits and likening money-lending to murder.",
+   "position": "usury",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book II, ch. XXV, §88, [1233]",
+   "quote": "it is often necessary to weigh one expediency against another;--for this, as I stated, is a fourth point overlooked",
+   "stance": "Cicero holds that bodily and external advantages must be ranked against one another as part of moral deliberation.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book III, ch. I, §1, [1249]",
+   "quote": "he was never less idle than when he had nothing to do and never less lonely than when he was alone",
+   "stance": "Cicero, citing Scipio through Cato, admires a mind that in solitude converses with itself and needs no company to stay active.",
+   "position": "inward",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book III, ch. I, §3, [1250]",
+   "quote": "among evils one ought not only to choose the least, but also to extract even from these any element of good",
+   "stance": "Cicero, forced out of public life, holds on philosophers' authority that one should draw good from misfortune, and so turns enforced leisure to writing.",
+   "position": "consolation",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book III, ch. II, §5, [1260]",
+   "quote": "no part is richer or more fruitful than that which deals with moral duties",
+   "stance": "Cicero holds that all philosophy is fruitful but moral philosophy most of all, as the source of rules for a consistent and moral life.",
+   "position": "way-of-life",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book III, ch. II, §9, [1254]",
+   "quote": "nor should have been written at all, because there can never be any conflict between expediency and moral rectitude",
+   "stance": "Cicero reports, and disputes as a reason for Panaetius's silence, the view that expediency can never conflict with rectitude, raising the question of Book III.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": false
+  },
+  {
+   "idea": "good",
+   "where": "Book III, ch. III, sec. 11, ¶1275",
+   "quote": "it is beyond question that expediency can never conflict with moral rectitude.",
+   "stance": "Cicero holds that, on either the Stoic or the Peripatetic account of the highest good, the expedient can never truly clash with the morally right.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book III, ch. III, sec. 13, ¶1276",
+   "quote": "we are always to be in accord with virtue, and from all other things that may be in harmony with nature",
+   "stance": "Cicero reads the Stoic formula of living conformably to nature as constant accord with virtue, choosing other natural goods only when compatible with it.",
+   "position": "norm",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, ch. III, sec. 14, ¶1277",
+   "quote": "they are a common possession and have wide application; and many people attain to the knowledge of them",
+   "stance": "Cicero follows the Stoics in separating perfect duty, open only to the wise, from 'mean' duties that many attain through natural goodness and learning.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book III, ch. III, sec. 15, ¶1277",
+   "quote": "ordinary people enjoy and praise things that do not deserve praise.",
+   "stance": "Cicero holds that the uneducated are caught by some merit in a poem or painting, miss its faults, and readily change their view when experts instruct them.",
+   "position": "taste",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book III, ch. IV, sec. 16, ¶1295",
+   "quote": "For no one of them was wise in the sense in which we wish to have \"wise\" understood",
+   "stance": "Cicero maintains that even Rome's heroes and the Seven Sages were not truly wise, but bore only a likeness to the wise through constant observance of ordinary duties.",
+   "position": "sage",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, ch. IV, sec. 17, ¶1296",
+   "quote": "otherwise we cannot maintain such progress as we have made in the direction of virtue.",
+   "stance": "Cicero holds that imperfect people must keep the morality within their grasp as strictly as sages keep perfect morality, or lose their progress toward virtue.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, ch. IV, sec. 18, ¶1299",
+   "quote": "it is most immoral to think more highly of the apparently expedient than of the morally right",
+   "stance": "Cicero holds that good men do not even weigh apparent advantage against moral right, since hesitating between them is itself disgraceful.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book III, ch. IV, sec. 19, ¶1301",
+   "quote": "if anyone kills a tyrant--be he never so intimate a friend--he has not laden his soul with guilt",
+   "stance": "Cicero argues that circumstances can make an ordinarily atrocious act right, as killing a tyrant, even a close friend, is a most noble deed.",
+   "position": "resist",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book III, ch. IV, sec. 20, ¶1303",
+   "quote": "our New Academy allows us wide liberty, so that it is within my right to defend any theory",
+   "stance": "Cicero claims, as a New Academic, the freedom to follow and defend whatever theory seems most probable.",
+   "position": "probable",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, ch. V, sec. 21, ¶1315",
+   "quote": "for a man to take something from his neighbour and to profit by his neighbour's loss is more contrary to nature than is death",
+   "stance": "Cicero holds that enriching oneself at another's expense is more against nature than any bodily or external evil, because it destroys human fellowship.",
+   "position": "natural",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book III, ch. V, sec. 22, ¶1315",
+   "quote": "the whole body would necessarily be enfeebled and die; so, if each one of us should seize upon the property of his neighbours",
+   "stance": "Cicero likens human society to a body that would perish if each member drew off the strength of its neighbour for itself.",
+   "position": "organism",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, ch. V, sec. 23, ¶1319",
+   "quote": "the Reason which is in Nature, which is the law of gods and men.",
+   "stance": "Cicero holds that the reason in nature, a law for gods and men confirmed by civil statutes, forbids anyone to covet or appropriate what is another's.",
+   "position": "natural",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, ch. V, sec. 25, ¶1321",
+   "quote": "The better and more noble, therefore, the character with which a man is endowed, the more does he prefer the life of service",
+   "stance": "Cicero holds, with Hercules as example, that toil for the good of others accords better with nature than a secluded life of pleasure and wealth.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book III, ch. V, sec. 26, ¶1322",
+   "quote": "he is mistaken in thinking that any ills affecting either his person or his property are more serious than those affecting his soul.",
+   "stance": "Cicero argues that the harm injustice does to the soul is worse than death, poverty or pain.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book III, ch. VI, sec. 28, ¶1338",
+   "quote": "Others again who say that regard should be had for the rights of fellow-citizens, but not of foreigners, would destroy the universal brotherhood of mankind",
+   "stance": "Cicero holds that obligations of justice extend beyond kin and fellow-citizens to foreigners, within a fellowship of all humanity established by the gods.",
+   "position": "cosmopolitan",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book III, ch. VI, sec. 30-31, ¶1340",
+   "quote": "a man who is wise, good, and brave, should in emergency have the necessaries of life transferred to him from a person who is idle and worthless",
+   "stance": "Cicero allows that in dire need property may pass from a useless person to one who serves the common good, provided self-love is not the motive.",
+   "position": "property",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book III, ch. VI, sec. 32, ¶1342",
+   "quote": "we have no ties of fellowship with a tyrant, but rather the bitterest feud",
+   "stance": "Cicero holds that tyrants stand outside human fellowship and should be cut off like diseased limbs from the body of humanity.",
+   "position": "resist",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book III, ch. VII, sec. 33, ¶1346",
+   "quote": "geometers are wont not to demonstrate everything, but to require certain postulates to be taken for granted",
+   "stance": "Cicero, like the geometers, asks his son to grant as a postulate that only moral good, or it above all, is desirable for its own sake.",
+   "position": "postulate",
+   "weight": 1,
+   "part": 13,
+   "found": false
+  },
+  {
+   "idea": "good",
+   "where": "Book III, ch. VII, §33, par. 1352",
+   "quote": "nothing is worth the seeking for its own sake except what is morally right.",
+   "stance": "Cicero asks his son to assume that moral right is the only good, or at least the thing most worth seeking for its own sake.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, ch. VII, §34, par. 1354",
+   "quote": "nothing is really expedient that is not at the same time morally right, and nothing morally right that is not at the same time expedient",
+   "stance": "Cicero, defending Panaetius, holds that the moral and the expedient never truly conflict, and that separating them is a great curse to human life.",
+   "position": null,
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book III, ch. VIII, §35, par. 1367",
+   "quote": "that which is good is certainly expedient; consequently, that which is morally right is also expedient.",
+   "stance": "Cicero argues that since moral right is the sole or supreme good, and the good is expedient, the right must also be expedient.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book III, ch. VIII, §35, par. 1365",
+   "quote": "nature demands right and harmony and consistency and abhors their opposites",
+   "stance": "Cicero argues that immorality is contrary to nature while expediency accords with it, so the two cannot coexist in one thing.",
+   "position": "norm",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book III, ch. VIII, §36, par. 1369",
+   "quote": "I do not mean the penalty of the law, which they often escape, but the heaviest penalty of all, their own demoralization.",
+   "stance": "Cicero holds that the wrongdoer's own moral degradation is a heavier penalty than any the law imposes.",
+   "position": "inner",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book III, ch. VIII, §37, par. 1370",
+   "quote": "there is guilt in their very deliberation, even though they never reach the performance of the deed itself.",
+   "stance": "Cicero holds that merely deliberating whether to commit a known crime is already guilty.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, ch. IX, §38, par. 1384",
+   "quote": "he would not imagine that he was free to do wrong any more than if he did not have it",
+   "stance": "Cicero, using Gyges' ring, holds that a wise and good man would not do wrong even with certain secrecy, since right and not concealment is his aim.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Book III, ch. IX, §39, par. 1385",
+   "quote": "we are not asking whether they can escape detection; but we put them as it were upon the rack",
+   "stance": "Cicero defends reasoning from an impossible supposition, such as Gyges' ring, as a test that exposes what a person would really choose.",
+   "position": "suppose",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book III, ch. X, §41, par. 1402",
+   "quote": "when he decided that it was more expedient for him to reign alone than to share the throne with another, he slew his brother.",
+   "stance": "Cicero judges that Romulus committed a crime in killing his brother to reign alone, his excuse being a mere show of right.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, ch. X, §42, par. 1404",
+   "quote": "it is not unfair for anyone to seek to obtain what is needful for his own advantage, but he has no right to wrest it from his neighbour.",
+   "stance": "Cicero, citing Chrysippus, holds that one may pursue one's own interest so long as no injury is done to another.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book III, ch. X, §43, par. 1406",
+   "quote": "an upright man will never for a friend's sake do anything in violation of his country's interests or his oath or his sacred honour",
+   "stance": "Cicero holds that friendship outranks apparent advantages but is bounded by country, oath and conscience.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book III, ch. X, §44, par. 1406",
+   "quote": "his own conscience, than which God himself has bestowed upon man nothing more divine.",
+   "stance": "Cicero interprets calling God to witness as appealing to conscience, the most divine gift God has given humanity.",
+   "position": "within",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, ch. X, §46, par. 1410",
+   "quote": "let conscience and scrupulous regard for the right take precedence of the obligations of friendship.",
+   "stance": "Cicero rules that when duties conflict, a friend's immoral requests must yield to conscience.",
+   "position": "conscience",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book III, ch. XI, §46, par. 1421",
+   "quote": "no cruelty can be expedient; for cruelty is most abhorrent to human nature, whose leadings we ought to follow.",
+   "stance": "Cicero condemns cruelty between states, even for security, as contrary to the human nature we should follow.",
+   "position": "norm",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book III, ch. XI, §47, par. 1421",
+   "quote": "to debar foreigners from enjoying the advantages of the city is altogether contrary to the laws of humanity.",
+   "stance": "Cicero holds that non-citizens may rightly be denied citizens' privileges but not expelled from the city's life.",
+   "position": "cosmopolitan",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book III, ch. XI, §47, par. 1423",
+   "quote": "Rome displayed a loftier courage than ever she did in success; never a trace of faint-heartedness, never a mention of making terms.",
+   "stance": "Cicero praises Rome's steadfastness after Cannae as showing that moral right eclipses apparent expediency.",
+   "position": "endurance",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book III, ch. XI, §49, par. 1425",
+   "quote": "the Athenians concluded that what was not morally right was likewise not expedient",
+   "stance": "Cicero commends the Athenians for rejecting on Aristides' word a treacherous but advantageous plan, and faults Rome's own policy toward allies.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book III, ch. XII, §52, par. 1443",
+   "quote": "It is one thing to conceal,\" Diogenes will perhaps reply; \"not to reveal is quite a different thing.",
+   "stance": "In Cicero's staged debate Diogenes holds that a seller's silence is not concealment and he need not tell all that would benefit the buyer.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book III, ch. XII, §52, par. 1442",
+   "quote": "your interest shall be the interest of the community and conversely that the interest of the community shall be your interest",
+   "stance": "In the debate Antipater holds that humans are born into fellowship, so the seller must disclose what serves his fellow-men.",
+   "position": "political",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book III, ch. XII, §53, par. 1445",
+   "quote": "do you mean to say that those bonds of fellowship are such that there is no such thing as private property?",
+   "stance": "Diogenes argues that human fellowship cannot require giving up private property and the right to sell to advantage.",
+   "position": "property",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, ch. XIII, §55, par. 1449",
+   "quote": "Ubi enim iudicium emptoris est, ibi fraus venditoris quae potest esse?",
+   "stance": "Diogenes holds that where the buyer uses his own judgment, a seller who keeps silent about defects commits no fraud.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, ch. XIII, §57, par. 1450",
+   "quote": "Neque enim id est celare, quicquid reticeas, sed cum, quod tu scias, id ignorare emolumenti tui causa velis eos",
+   "stance": "Cicero judges that keeping others ignorant for one's own profit, when it concerns them, is concealment unworthy of an honest, just man.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, ch. XIII, §55, [1457]",
+   "quote": "to allow a purchaser to be hasty in closing a deal and through mistaken judgment to incur a very serious loss",
+   "stance": "Antipater holds that a vendor who lets a buyer err through ignorance deliberately leads him astray, so silence about known defects is wrong.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, ch. XIII, §55, [1458]",
+   "quote": "For where the purchaser may exercise his own judgment, what fraud can there be on the part of the vendor?",
+   "stance": "Diogenes argues that a seller who says nothing of defects commits no fraud, since the buyer is free to judge for himself.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book III, ch. XIII, §57, [1459]",
+   "quote": "concealment consists in trying for your own profit to keep others from finding out something that you know",
+   "stance": "Cicero decides that mere silence is not concealment, but withholding for profit what others have an interest in knowing is, and no honest person does it.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book III, ch. XIV, §60, [1476]",
+   "quote": "\"Pretending one thing and practising another\"--a very felicitous definition, as one might expect from an expert in making them.",
+   "stance": "Cicero endorses Aquilius's definition of criminal fraud as pretence, and by it condemns Pythius's sale to Canius and all similar acts as dishonest and inexpedient.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, ch. XV, §61, [1487]",
+   "quote": "The same prohibition is effective, without statutory enactment, in equity cases, in which it is added that the decision shall be \"as good faith requires.\"",
+   "stance": "Cicero holds that fraud is forbidden both by statute and, where statute is silent, by the equitable formulas of good faith and honest dealing.",
+   "position": "spirit-letter",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book III, ch. XV, §62, [1487]",
+   "quote": "Here, then, is that mischievous idea--the world accounting some men upright, others wise",
+   "stance": "Cicero rejects the common split between the upright man and the worldly-wise one, as when Scaevola's paying more than asked is called honest but unwise.",
+   "position": "practical",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book III, ch. XV, §63, [1490]",
+   "quote": "we do not aim to be rich for ourselves alone but for our children, relatives, friends, and, above all, for our country",
+   "stance": "Hecaton holds that a wise man may pursue private gain within the law because private fortunes are the state's wealth; Cicero finds such a standard deserves no praise.",
+   "position": "external",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book III, ch. XV, §64, [1492]",
+   "quote": "it is never expedient to do wrong, because wrong is always immoral; and it is always expedient to be good",
+   "stance": "Cicero concludes that the expedient and the morally good never truly diverge.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, ch. XVI, §67, [1505]",
+   "quote": "it was essential to good faith that any defect known to the vendor must be made known to the purchaser",
+   "stance": "Cicero takes Cato's verdict to establish that good faith requires disclosure of known defects, though civil law cannot cover every case of suppression.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, ch. XVII, §68, [1515]",
+   "quote": "the law deals with them as far as it can lay its strong arm upon them; philosophers, as far as they can be apprehended by reason",
+   "stance": "Cicero holds that reason forbids more deception than enforceable law can reach, including passive snares for the unwary.",
+   "position": "natural",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book III, ch. XVII, §69, [1517]",
+   "quote": "For there is a bond of fellowship--although I have often made this statement, I must still repeat it again and again",
+   "stance": "Cicero holds that a bond of fellowship unites all humanity, growing closer within a nation and a city, and grounds a moral law against deception.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, ch. XVII, §69, [1517]",
+   "quote": "The civil law is not necessarily also the universal law; but the universal law ought to be also the civil law.",
+   "stance": "Cicero holds that universal law should govern civil law, though existing law is only a faint outline of true Law and Justice drawn from Nature.",
+   "position": "natural",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book III, ch. XVII, §71, [1519]",
+   "quote": "Away, then, with sharp practice and trickery, which desires, of course, to pass for wisdom, but is far from it",
+   "stance": "Cicero distinguishes practical wisdom, which discriminates good from evil, from cunning, which prefers evil to good.",
+   "position": "phronesis",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book III, ch. XVII, §72, [1522]",
+   "quote": "since nature is the source of right, it is not in accord with nature that anyone should take advantage of his neighbour's ignorance",
+   "stance": "Cicero holds that nature is the source of right and therefore forbids exploiting another's ignorance.",
+   "position": "norm",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, ch. XVIII, §74, [1530]",
+   "quote": "what is to be thought of the man who not only does not try to prevent wrong, but actually aids and abets it?",
+   "stance": "Cicero judges Crassus and Hortensius guilty for profiting from a forged will, since failing to repel injury is unjust and abetting it worse.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, ch. XVIII, §75, [1532]",
+   "quote": "our standard is the same for expediency and for moral rectitude.",
+   "stance": "Cicero holds that whoever separates advantage from moral right, two things nature made one, opens the door to every crime.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, ch. XIX, §75, [1540]",
+   "quote": "if a good man had such power that at a snap of his fingers his name could steal into rich men's wills",
+   "stance": "Cicero holds that a good man would not take what is not his even with a magic power and certainty of never being suspected, whereas a Crassus would.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": false
+  },
+  {
+   "idea": "good",
+   "where": "Book III, ch. XIX, §76, [1540]",
+   "quote": "a good man is one who helps all whom he can and harms nobody, unless provoked by wrong",
+   "stance": "Cicero holds that the idea of the good man, latent in every mind, excludes unjust gain, and that nothing unjust is advantageous.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book III, ch. XVII, §69, [1517]",
+   "quote": "such a method of procedure, I find, is neither by custom accounted morally wrong nor forbidden either by statute or by civil law",
+   "stance": "Cicero holds that debased custom may tolerate deception that the law of nature nevertheless forbids.",
+   "position": "nomos-physis",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Book III, XIX.77, par. 1541",
+   "quote": "such a character is, as he said, established by the performance of countless duties and the possession of praiseworthy qualities",
+   "stance": "Fimbria, as Cicero reports him, refuses to rule whether a man is good, since that character rests on countless duties and qualities that no single verdict can settle.",
+   "position": "limits",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, XIX.77, par. 1543",
+   "quote": "what is not proper brings no advantage, even if you can gain your end without any one's being able to convict you",
+   "stance": "Cicero holds that the good man will not do, or even think, what he dare not proclaim, since wrong brings no advantage even when undetectable.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book III, XIX.78, par. 1544",
+   "quote": "so what is not morally right cannot be made expedient, for nature refuses and resists.",
+   "stance": "Cicero holds that nature itself forbids wrongdoing from ever becoming advantageous, however well it is concealed.",
+   "position": "norm",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, XX.81, par. 1562",
+   "quote": "that which seems expedient must not be morally wrong; or, if it is morally wrong, it must not seem expedient.",
+   "stance": "Cicero lays down one rule for all cases of apparent conflict, and by it condemns the deceit and overreaching of Marius and Gratidianus.",
+   "position": null,
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book III, XX.82, par. 1563",
+   "quote": "whether a man is actually transformed into a beast or whether, keeping the outward appearance of a man, he has the savage nature",
+   "stance": "Cicero argues that a man who gives up honour and justice for gain is no better than a beast in human shape.",
+   "position": "beast-within",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book III, XXI.83, par. 1580",
+   "quote": "he justifies the destruction of law and liberty and thinks their hideous and detestable suppression glorious.",
+   "stance": "Cicero condemns Caesar's kingship over a free people as the murder of the fatherland, which no one can call right or advantageous.",
+   "position": "worst",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book III, XXI.83, par. 1580",
+   "quote": "these two words shall seem in sound only to be different but in real meaning to be one and the same.",
+   "stance": "Cicero holds that the expedient must be measured by moral rectitude, so that the two are really identical.",
+   "position": null,
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book III, XXI.84, par. 1581",
+   "quote": "can occasions for worry, anxiety, fear by day and by night, and a life all beset with plots and perils be of advantage",
+   "stance": "Cicero argues that a throne won unjustly is the worst disadvantage, filling the ruler's life with fear, plots and a scarred conscience.",
+   "position": "soul",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book III, XXI.85, par. 1583",
+   "quote": "if that life is his on the condition that the man who takes it shall be held in undying gratitude and glory?",
+   "stance": "Cicero implies that whoever kills a tyrant earns lasting gratitude and glory, so the tyrant's life cannot benefit even himself.",
+   "position": "resist",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book III, XXII.86, par. 1595",
+   "quote": "it would have been a lasting shame and disgrace to us to have overcome not by valour but by crime",
+   "stance": "Cicero praises Fabricius and the senate for refusing to have Pyrrhus poisoned, since a contest for glory must not be won by crime.",
+   "position": "just",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Book III, XXII.87-88, par. 1598",
+   "quote": "For government ought to be founded upon fair fame and the loyalty of allies?",
+   "stance": "Cicero condemns the senate's breach of faith with states that had bought tax exemption, because hatred and infamy cannot profit an empire whatever revenue they bring.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, XXII.88, par. 1600",
+   "quote": "He ought rather to have proved that the claims were not just, because they were not expedient for the republic",
+   "stance": "Cicero rejects Curio's admission that a claim can be just yet inexpedient, holding that justice and the republic's interest cannot part.",
+   "position": "utility",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book III, XXIII.89, par. 1636",
+   "quote": "until they reach the place for which the ship is chartered, she belongs to the passengers, not to the owner.",
+   "stance": "Hecaton, as Cicero reports him, holds that ownership gives the shipowner no right to sacrifice a passenger at sea to reclaim his property.",
+   "position": "property",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book III, XXIII.90, par. 1644",
+   "quote": "it is to our country's interest to have citizens who are loyal to their parents.",
+   "stance": "Hecaton's case answers that a son should not inform on a father who robs temples, because filial loyalty itself serves the country.",
+   "position": "filial",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, XXIII.90, par. 1646",
+   "quote": "in the end, if things point to the destruction of the state, he will sacrifice his father to the safety of his country.",
+   "stance": "Hecaton's case holds that a son must plead and threaten first, but put country above father if the father's treason endangers the state.",
+   "position": "conflict",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, XXIII.91, par. 1649",
+   "quote": "Diogenes thinks that it is not required; Antipater holds that an honest man would do so.",
+   "stance": "Cicero reports the Stoic dispute over whether a seller must disclose defects, having sided with Antipater's demand for candour in the parallel case of counterfeit money.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, XXIV.92, par. 1660",
+   "quote": "the sick man is justified in doing what he can for his own life and health.",
+   "stance": "Cicero holds that a promise not to reuse a remedy does not bind when life is at stake and the other party unfeelingly and needlessly refuses release.",
+   "position": "conflict",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book III, XXIV.93, par. 1662",
+   "quote": "it will be morally better for him, if he believes it morally wrong to dance in the forum, to break his promise",
+   "stance": "Cicero judges that a wise man should forfeit a vast inheritance rather than keep a disgraceful promise, unless the money serves his country in crisis.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, XXV.95, par. 1675",
+   "quote": "Promises are, therefore, sometimes not to be kept; and trusts are not always to be restored.",
+   "stance": "Cicero holds that keeping faith can cease to be right when circumstances change, as with returning a sword to a madman or honouring a ruinous vow.",
+   "position": "conflict",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book III, XXV.95, par. 1675",
+   "quote": "you would be acting against the state, which ought to be the dearest thing in the world to you.",
+   "stance": "Cicero holds that loyalty to the country overrides the obligation to return money to one who would make war on it.",
+   "position": "duty",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, XXV.96, par. 1677",
+   "quote": "in Book One we derived moral duties from the four sources of moral rectitude, let us continue the same fourfold division",
+   "stance": "Cicero organizes duty under four divisions of rectitude: wisdom, justice, greatness of soul and temperance, testing apparent expediency against each.",
+   "position": "cardinal",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book III, ch. XXVI, [1693]",
+   "quote": "I think that tranquillity at such a price is to be despised and rejected; for if it is not morally right, neither is it expedient.",
+   "stance": "Cicero rejects Ulysses's feigned madness, holding that safety and ease bought dishonourably are not truly advantageous.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book III, ch. XXVI–XXVII, [1695]",
+   "quote": "it is characteristic of them to await nothing with fear, to rise superior to all the vicissitudes of earthly life",
+   "stance": "Cicero holds that greatness of soul and courage deny that Regulus's safety was expedient, since they count no human suffering intolerable.",
+   "position": "endurance",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, ch. XXVII, [1695]",
+   "quote": "he was going to a most cruel enemy and to exquisite torture; still, he thought his oath must be sacredly kept.",
+   "stance": "Cicero presents Regulus as rightly keeping his oath at the cost of torture and death, happier so than if forsworn at home.",
+   "position": null,
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book III, ch. XXVIII, [1714]",
+   "quote": "People overturn the fundamental principles established by nature, when they divorce expediency from moral rectitude.",
+   "stance": "Cicero holds that all seek the expedient, but it can be found only in what is morally right, so the two are inseparable by nature.",
+   "position": null,
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book III, ch. XXVIII, [1717]",
+   "quote": "it is the universally accepted view of all philosophers that God is never angry, never hurtful.",
+   "stance": "An imagined objector argues that since all philosophers deny divine anger, Regulus had no divine harm to fear from breaking his oath.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book III, ch. XXIX, [1754]",
+   "quote": "an oath is an assurance backed by religious sanctity; and a solemn promise given, as before God as one's witness, is to be sacredly kept.",
+   "stance": "Cicero holds that an oath binds not through fear of divine wrath but through justice and good faith, with God as witness.",
+   "position": "civil",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, ch. XXIX, [1754]",
+   "quote": "the question no longer concerns the wrath of the gods (for there is no such thing) but the obligations of justice and good faith.",
+   "stance": "Cicero grounds the obligation of a sworn promise in justice and good faith rather than in fear of punishment.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book III, ch. XXIX, [1759]",
+   "quote": "philosophers of the highest authority assure us that pain is not only not the supreme evil but no evil at all.",
+   "stance": "Cicero cites the Stoic denial that pain is evil and offers Regulus, who chose torture for duty, as its best witness.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": false
+  },
+  {
+   "idea": "good",
+   "where": "Book III, ch. XXIX, [1761]",
+   "quote": "those who discuss these problems with more rigour make bold to say that moral wrong is the only evil",
+   "stance": "Cicero holds that no misfortune is worse than moral wrong, which Stoics call the only evil and Peripatetics the supreme one.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": false
+  },
+  {
+   "idea": "war",
+   "where": "Book III, ch. XXIX, [1766]",
+   "quote": "we have laws regulating warfare, and fidelity to an oath must often be observed in dealings with an enemy",
+   "stance": "Cicero holds that a legitimate enemy is owed good faith under laws common between nations, though pirates, the foes of all, are not.",
+   "position": "just",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book III, ch. XXIX, [1769]",
+   "quote": "we have our whole fetial code as well as many other laws that are binding in common between nations.",
+   "stance": "Cicero holds that laws shared between nations, with the fetial code, bind conduct even toward an enemy.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": false
+  },
+  {
+   "idea": "language",
+   "where": "Book III, ch. XXIX, [1766]",
+   "quote": "to take an oath \"upon your conscience,\" as it is expressed in our legal formulas, and then fail to perform it, that is perjury.",
+   "stance": "Cicero holds that perjury lies not merely in the words sworn but in failing what one understood in conscience that one must perform.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book III, ch. XXIX–XXX, [1697]",
+   "quote": "can what is inexpedient for the state be expedient for any individual citizen?",
+   "stance": "Cicero holds that nothing harmful to the commonwealth can be advantageous to any of its citizens.",
+   "position": null,
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book III, ch. XXX, [1789]",
+   "quote": "because he thought this not expedient for his country, he believed that it was therefore morally right for him to declare his conviction and to suffer for it.",
+   "stance": "Cicero praises Regulus for submitting his case to the senate and sacrificing himself for his country's interest.",
+   "position": "duty",
+   "weight": 2,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, ch. XXX, [1791]",
+   "quote": "neither can a thing be morally right just because it is expedient, but it is expedient because it is morally right.",
+   "stance": "Cicero holds that moral rightness is prior and is what makes anything advantageous, never the reverse.",
+   "position": null,
+   "weight": 3,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book III, ch. XXXI, [1799]",
+   "quote": "in those times he could not have done otherwise. That merit, therefore, belongs to the age, not to the man.",
+   "stance": "Cicero holds that Regulus's return reflected the ancestral strictness about oaths, enforced by laws, treaties and censors.",
+   "position": "tradition",
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book III, ch. XXXII, [1814]",
+   "quote": "the senate voted not to redeem them, in order that our soldiers might have the lesson planted in their hearts that they must either conquer or die.",
+   "stance": "Cicero approves the senate's refusal to ransom captives after Cannae as lofty courage that placed rectitude above apparent expediency.",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book III, ch. XXXIII, [1820]",
+   "quote": "How pitiable the service of virtue as a slave to pleasure! Moreover, what would be the function of wisdom?",
+   "stance": "",
+   "position": "suspect",
+   "weight": 1,
+   "part": 17,
+   "found": false
+  },
+  {
+   "idea": "temperance",
+   "where": "Book III, ch. XXXIII, [1820]",
+   "quote": "",
+   "stance": "",
+   "position": null,
+   "weight": 1,
+   "part": 17,
+   "found": false
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book III, section 116, paragraph 1839",
+   "quote": "find all good to consist in pleasure and consider virtue praiseworthy only because it is productive of pleasure.",
+   "stance": "Cicero rejects the Cyrenaic and Epicurean doctrine that pleasure is the whole good, and says it must be fought to preserve moral rectitude.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book III, section 117, paragraph 1841",
+   "quote": "What a sorry state of servitude for a virtue--to be pandering to sensual pleasure!",
+   "stance": "Cicero argues that a system making pleasure supreme degrades wisdom into a mere selector and collector of sensual pleasures.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book III, section 117, paragraph 1842",
+   "quote": "consider not what he says, but what it is consistent for a man to say who has defined the good in terms of pleasure",
+   "stance": "Cicero holds that whoever makes pain the supreme evil, as Epicurus does, cannot consistently make room for fortitude, however bravely he speaks of pain.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book III, section 117, paragraph 1843",
+   "quote": "For self-control is the foe of the passions, and the passions are the handmaids of pleasure.",
+   "stance": "Cicero argues that self-control cannot be consistently commended by anyone who posits pleasure as the supreme good.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book III, section 118, paragraph 1845",
+   "quote": "nor courtesy can exist, any more than friendship can, if they are not sought of and for themselves",
+   "stance": "Cicero holds that friendship, like goodness and generosity, cannot exist if cultivated only for pleasure or personal advantage.",
+   "position": "friendship",
+   "weight": 1,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book III, section 118, paragraph 1845",
+   "quote": "Justice totters or rather, I should say, lies already prostrate; so also with all those virtues which are discernible in social life",
+   "stance": "Cicero judges that Epicureanism, despite its efforts to keep the other virtues, destroys justice and the social virtues that sustain human fellowship.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book III, section 119, paragraph 1848",
+   "quote": "the supreme good, which ought to be simple, cannot be a compound and mixture of absolutely contradictory qualities.",
+   "stance": "Cicero rejects Calliphon's and Dinomachus's attempt to join pleasure with moral rectitude in the supreme good, likening it to yoking man with beast.",
+   "position": null,
+   "weight": 2,
+   "part": 18,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book III, section 120, paragraph 1849",
+   "quote": "it may contribute something that possibly gives some spice to life, but certainly nothing that is really expedient.",
+   "stance": "Cicero concedes that pleasure may season life but denies that it has any real expediency or can be united with moral rectitude.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 18,
+   "found": true
+  }
+ ]
+}

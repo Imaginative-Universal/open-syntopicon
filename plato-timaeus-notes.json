@@ -1,0 +1,1318 @@
+{
+ "parts": 11,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "notes": [
+  {
+   "idea": "astronomy",
+   "where": "Timaeus [35]",
+   "quote": "The gods were made in the form of a circle, which is the most perfect figure and the figure of the universe.",
+   "stance": "Timaeus holds that the stars are divine living beings, spherical and fiery, moving in perfect circular revolutions set by the creator.",
+   "position": "spheres",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Timaeus [36]",
+   "quote": "Although they give no proof, we must believe them as is customary.",
+   "stance": "Timaeus says that on the traditional gods, whom we cannot know, we must accept the ancients' accounts as custom requires, though unproven.",
+   "position": "tradition",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Timaeus [37]",
+   "quote": "Three tribes of mortal beings have still to be created, but if created by me they would be like gods.",
+   "stance": "In Timaeus' tale the supreme Creator delegates the making of mortal creatures to younger gods, supplying only the immortal seed himself.",
+   "position": "craftsman",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Timaeus [37]",
+   "quote": "if he did not then alter his evil ways, into the likeness of some animal, until the reason which was in him reasserted her sway",
+   "stance": "Timaeus says beasts are human souls fallen through evil living, which may regain their first nature once reason rules again.",
+   "position": "beast-within",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Timaeus [37]",
+   "quote": "He who lived well would return to his native star, and would there have a blessed existence",
+   "stance": "In the Creator's law, a soul that masters its passions returns to its star, while one that lives ill is reborn in lower forms.",
+   "position": "rebirth",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Timaeus [38]",
+   "quote": "the motions produced by these impulses pass through the body to the soul and have the name of sensations.",
+   "stance": "Timaeus explains sensations as bodily motions reaching the soul, where at first they disrupt its rational revolutions and breed false judgments.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Timaeus [39]",
+   "quote": "The soul of him who has education is whole and perfect and escapes the worst disease",
+   "stance": "Timaeus holds that education makes the embodied soul whole, while neglect of it leaves a man lame through life and worthless afterwards.",
+   "position": "turning",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Timaeus [41]",
+   "quote": "the lover of mind will not allow that there are any prime causes other than the rational and invisible ones",
+   "stance": "Timaeus holds that physical processes are only secondary causes serving God, and that the prime causes are rational, invisible and purposive.",
+   "position": "final",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Timaeus [41]",
+   "quote": "The sight of them and their revolutions has given us the knowledge of number and time, the power of enquiry, and philosophy",
+   "stance": "Timaeus calls philosophy the great blessing of human life, born from seeing the heavens, whose order we are meant to reproduce in our minds.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Timaeus [42]",
+   "quote": "the creation is made up of both, mind persuading necessity as far as possible to work out good.",
+   "stance": "Timaeus holds that the world arises from mind and necessity together, with mind persuading necessity toward the good only so far as possible.",
+   "position": "compulsion",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Timaeus [43]",
+   "quote": "But now a third kind is required, which I shall call the receptacle or nurse of generation.",
+   "stance": "Timaeus posits a formless receptacle, neither Form nor sensible thing, which receives all shapes and in which things come to be.",
+   "position": "receptacle",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Timaeus [44]",
+   "quote": "If mind is one thing and true opinion another, then there are self-existent essences",
+   "stance": "Timaeus argues that because understanding differs from true opinion, there must be self-existing Forms grasped only by intelligence.",
+   "position": "separate",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Timaeus [44]",
+   "quote": "The one comes to us by instruction, the other by persuasion, the one is rational, the other is irrational",
+   "stance": "Timaeus sharply separates understanding, which is taught, rational and rare, from true opinion, which comes by persuasion, is shakeable and is common to all.",
+   "position": "vs-knowledge",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Timaeus [46]",
+   "quote": "These we may fairly assume to be the original elements of fire and the other bodies",
+   "stance": "Timaeus proposes that fire, air, water and earth are not ultimate, being built of two kinds of triangle forming regular solids.",
+   "position": "geometric",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Timaeus [49]",
+   "quote": "These cannot exist in what is uniform, and therefore motion is due to want of uniformity.",
+   "stance": "Timaeus holds that motion requires a mover and something moved, and persists because of non-uniformity and the compression of a world without void.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Timaeus [50]",
+   "quote": "when, leaving the eternal nature, she turns for innocent recreation to consider the truths of generation.",
+   "stance": "Timaeus treats the study of changing bodies as conjecture, an innocent recreation for philosophy beside the study of the eternal.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Timaeus [58]",
+   "quote": "God only is able to compound and resolve substances; such experiments are impossible to man.",
+   "stance": "Timaeus rejects testing the account of colour mixture by experiment, since that would confuse human power with divine.",
+   "position": "limits",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Timaeus [60]",
+   "quote": "From him they received the immortal soul, but themselves made the body to be its vehicle, and constructed within another soul which was mortal",
+   "stance": "Timaeus divides the soul into an immortal part in the head and mortal spirited and appetitive parts lodged separately in the trunk.",
+   "position": "tripartite",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Timaeus [61]",
+   "quote": "here they bound it down, like a wild animal, away from the council-chamber, and leaving the better principle undisturbed",
+   "stance": "Timaeus describes appetite as a beast that will not heed reason, tethered far from the head and governed through images in the liver.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Timaeus [61]",
+   "quote": "gave to the liver the power of divination, which is never active when men are awake or in health",
+   "stance": "Timaeus locates divination in the irrational part, working in sleep, illness or possession, with its messages needing interpretation by others.",
+   "position": "natural",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Timaeus [63]",
+   "quote": "lest mankind should be absorbed in eating and drinking, and the whole race become impervious to divine philosophy.",
+   "stance": "Timaeus says the gods coiled the intestines to check gluttony, so that appetite would not shut humanity off from philosophy.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Timaeus [64]",
+   "quote": "a shorter life which was better was preferable to a longer which was worse",
+   "stance": "Timaeus says our makers preferred a shorter, more perceptive and intelligent life over a longer, duller one in designing the head.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Timaeus [37]",
+   "quote": "if he lived ill, he would pass into the nature of a woman",
+   "stance": "In the Creator's law as Timaeus tells it, rebirth as a woman is the penalty for a man who fails to master his passions.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Timaeus, 199",
+   "quote": "when we had given to each one that single employment and particular art which was suited to his nature",
+   "stance": "Socrates recalls that in the best city each person has the one occupation suited to his nature, with farmers and artisans set apart from defenders.",
+   "position": "division",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Timaeus, 203",
+   "quote": "Were they not to be trained in gymnastic, and music, and all other sorts of knowledge which were proper for them?",
+   "stance": "Socrates recalls that the guardians are to be formed by gymnastic, music and fitting studies, and Timaeus agrees.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Timaeus, 205",
+   "quote": "they were not to consider gold or silver or anything else to be their own private property",
+   "stance": "Socrates recalls that guardians are to own nothing privately, receive only a modest wage and spend in common.",
+   "position": "common",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Timaeus, 207",
+   "quote": "their natures should be assimilated and brought into harmony with those of the men, and that common pursuits should be assigned",
+   "stance": "Socrates recalls that women are to share the same pursuits as men in war and in ordinary life.",
+   "position": "equal-capacity",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Timaeus, 209",
+   "quote": "all wives and children were to be in common, to the intent that no one should ever know his own child",
+   "stance": "Socrates recalls that among the guardians private families are abolished so that all imagine themselves one family.",
+   "position": "abolished",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Timaeus, 217",
+   "quote": "they are a tribe of imitators, and will imitate best and most easily the life in which they have been brought up",
+   "stance": "Socrates holds that poets, as imitators, cannot adequately represent a life beyond the range of their upbringing.",
+   "position": "imitation",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Timaeus, 217",
+   "quote": "people of your class are the only ones remaining who are fitted by nature and education to take part at once both in politics and philosophy",
+   "stance": "Socrates holds that only those who join philosophy with political experience, not poets or wandering Sophists, can show the ideal city in action.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Timaeus, 230",
+   "quote": "the lessons of our childhood make a wonderful impression on our memories",
+   "stance": "Critias holds that what is learned in childhood with eager repetition is branded on the memory, and that reflection can recover it.",
+   "position": "storehouse",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Timaeus, 227",
+   "quote": "There have been, and will be again, many destructions of mankind arising out of many causes",
+   "stance": "The Egyptian priest, in Critias's tale, holds that recurring catastrophes destroy civilizations and their records, so most peoples forget their past and begin again as children.",
+   "position": "cycles",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Timaeus, 227",
+   "quote": "the stream from heaven, like a pestilence, comes pouring down, and leaves only those of you who are destitute of letters and education",
+   "stance": "The Egyptian priest holds that written records preserve a people's memory, and that without writing great deeds and origins are lost.",
+   "position": "writing",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Timaeus, 227",
+   "quote": "this has the form of a myth, but really signifies a declination of the bodies moving in the heavens around the earth",
+   "stance": "The Egyptian priest reads the myth of Phaethon as a figure for a real celestial deviation and earthly conflagration.",
+   "position": "allegory",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Timaeus, 228",
+   "quote": "This vast power, gathered into one, endeavoured to subdue at a blow our country and yours",
+   "stance": "In the priest's tale the unprovoked aggression of the Atlantean empire is defeated by a virtuous Athens, which saves and liberates others from slavery.",
+   "position": "hybris",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Timaeus, 234",
+   "quote": "All men, Socrates, who have any degree of right feeling, at the beginning of every enterprise, whether small or great, always call upon God.",
+   "stance": "Timaeus holds that right feeling requires invoking the gods before any enterprise, above all an account of the universe.",
+   "position": "piety",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Timaeus, 235",
+   "quote": "What is that which always is and has no becoming; and what is that which is always becoming and never is?",
+   "stance": "Timaeus distinguishes unchanging being, grasped by reason, from what becomes and perishes, grasped by opinion and sense, which never really is.",
+   "position": "permanence",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Timaeus, 235",
+   "quote": "everything that becomes or is created must of necessity be created by some cause, for without a cause nothing can be created",
+   "stance": "Timaeus lays down that everything which comes to be must have a cause.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Timaeus, 235",
+   "quote": "Created, I reply, being visible and tangible and having a body, and therefore sensible",
+   "stance": "Timaeus argues that the world had a beginning, being sensible, and was fashioned by a good maker after an eternal pattern.",
+   "position": "ordered",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Timaeus, 235",
+   "quote": "the father and maker of all this universe is past finding out; and even if we found him",
+   "stance": "Timaeus holds that the maker of the universe is hard to discover and impossible to declare to all.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Timaeus, 235",
+   "quote": "As being is to becoming, so is truth to belief.",
+   "stance": "Timaeus holds that accounts share the nature of their objects, so discourse about the changing copy can be only likely, not irrefutably true.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Timaeus, 235",
+   "quote": "we ought to accept the tale which is probable and enquire no further",
+   "stance": "Timaeus holds that mortals can give only a probable account of the gods and the generation of the universe.",
+   "position": "limits",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Timaeus, 237",
+   "quote": "He was good, and the good can never have any jealousy of anything.",
+   "stance": "Timaeus holds that a good and ungrudging creator made the world wishing all things to be like himself, bringing order out of prior disorder.",
+   "position": "craftsman",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Timaeus, 237",
+   "quote": "the world became a living creature truly endowed with soul and intelligence by the providence of God",
+   "stance": "Timaeus holds that since intelligence requires soul, the creator gave the universe a soul in its body, making it a living intelligent being.",
+   "position": "world-soul",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Timaeus, 238",
+   "quote": "the original of the universe contains in itself all intelligible beings, just as this world comprehends us and all other visible creatures",
+   "stance": "Timaeus holds that the visible world is modelled on a separate intelligible living being that contains all intelligible kinds.",
+   "position": "separate",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Timaeus, 238",
+   "quote": "There must be one only, if the created copy is to accord with the original.",
+   "stance": "Timaeus argues against many or infinite worlds: the world is one because its all-inclusive model is one.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Timaeus, 239",
+   "quote": "God placed water and air in the mean between fire and earth, and made them to have the same proportion",
+   "stance": "Timaeus holds that the world's body is made of four elements bound together by geometric proportion.",
+   "position": "four",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Timaeus, 240",
+   "quote": "he made the world one whole, having every part entire, and being therefore perfect and not liable to old age",
+   "stance": "Timaeus holds that the creator crafted a single, complete, self-sufficient spherical cosmos containing all of each element.",
+   "position": "ordered",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Timaeus, 242",
+   "quote": "he made the soul in origin and excellence prior to and older than the body, to be the ruler and mistress",
+   "stance": "Timaeus holds that the world-soul, blended of same, other and essence, is prior to body and rules it.",
+   "position": "world-soul",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Timaeus, 242",
+   "quote": "First of all, he took away one part of the whole (1), and then he separated a second part",
+   "stance": "Timaeus describes the soul as divided and structured according to numerical ratios and means.",
+   "position": "forms",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Timaeus, 247",
+   "quote": "when reason is concerned with the rational, and the circle of the same moving smoothly declares it, then intelligence and knowledge are necessarily perfected",
+   "stance": "Timaeus holds that soul gains knowledge of the rational through the circle of the same, but only sure opinion of sensible things.",
+   "position": "forms",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Timaeus, 248",
+   "quote": "he made this image eternal but moving according to number, while eternity itself rests in unity; and this image we call time",
+   "stance": "Timaeus holds that time is a moving, numbered image of eternity, created together with the heaven.",
+   "position": "image",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Timaeus, 248",
+   "quote": "the truth is that 'is' alone is properly attributed to him, and that 'was' and 'will be' are only to be spoken of becoming",
+   "stance": "Timaeus holds that the eternal being simply is, untouched by past and future, which belong only to becoming.",
+   "position": "timeless",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Timaeus, 250",
+   "quote": "God lighted a fire, which we now call the sun, in the second from the earth of these orbits",
+   "stance": "Timaeus explains the heavens as ordered circular orbits made to measure time, with apparent irregularities arising from combined motions.",
+   "position": "spheres",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Timaeus, 252",
+   "quote": "Although they give no probable or certain proofs, still, as they declare that they are speaking of what took place in their own family",
+   "stance": "Timaeus says the genealogy of the traditional gods must be accepted on custom and the word of their offspring, without proof.",
+   "position": "piety",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Timaeus, 254",
+   "quote": "Gods, children of gods, who are my works, and of whom I am the artificer and father",
+   "stance": "Timaeus presents a supreme craftsman who fathers the lesser gods and delegates to them the making of mortals.",
+   "position": "craftsman",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Timaeus, 255",
+   "quote": "He who lived well during his appointed time was to return and dwell in his native star",
+   "stance": "Timaeus reports the creator's law that good souls return to their stars while others are reborn as women or beasts until reason prevails.",
+   "position": "rebirth",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Timaeus, 255",
+   "quote": "if he failed in attaining this, at the second birth he would pass into a woman",
+   "stance": "Timaeus ranks woman below man, as the rebirth of a soul that failed to live well.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Timaeus, 255",
+   "quote": "also fear and anger, and the feelings which are akin or opposite to them; if they conquered these they would live righteously",
+   "stance": "Timaeus holds that passions come necessarily with embodiment and that righteousness consists in mastering them.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Timaeus, 256",
+   "quote": "they completely stopped the revolution of the same by their opposing current, and hindered it from predominating and advancing",
+   "stance": "Timaeus holds that the violent influx of sensations disorders the embodied soul's circles and makes it judge falsely.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Timaeus, 257",
+   "quote": "if these combine in him with any true nurture or education, he attains the fulness and health of the perfect man",
+   "stance": "Timaeus holds that education completes the soul's recovery of reason, while neglect leaves a person lame and imperfect.",
+   "position": "turning",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Timaeus, 258",
+   "quote": "the head, being the most divine part of us and the lord of all that is in us",
+   "stance": "Timaeus holds that the human body is a vehicle made to serve the divine, spherical head.",
+   "position": "rational",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Timaeus, 259",
+   "quote": "then like falls upon like, and they coalesce, and one body is formed by natural affinity in the line of vision",
+   "stance": "Timaeus explains sight as inner fire merging with daylight and carrying motions to the soul.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Timaeus, 260",
+   "quote": "a distinction should be made between those which are endowed with mind and are the workers of things fair and good",
+   "stance": "Timaeus holds that intelligent, purposive causes are primary and physical processes are only co-operative causes that God uses.",
+   "position": "final",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Timaeus, 260",
+   "quote": "the only being which can properly have mind is the invisible soul, whereas fire and water, and earth and air",
+   "stance": "Timaeus holds that only the invisible soul can have mind, never visible bodies.",
+   "position": "separable",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Timaeus, 260",
+   "quote": "from this source we have derived philosophy, than which no greater good ever was or will be given by the gods",
+   "stance": "Timaeus holds that philosophy, born from sight of the heavens and number, is the greatest divine gift to mortals.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Timaeus, 260",
+   "quote": "might imitate the absolutely unerring courses of God and regulate our own vagaries",
+   "stance": "Timaeus holds that the rational order of the heavens is the standard by which we should correct our own disordered thought.",
+   "position": "norm",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Timaeus, 260",
+   "quote": "not regarded by the intelligent votary of the Muses as given by them with a view to irrational pleasure",
+   "stance": "Timaeus holds that music and rhythm are given to restore harmony to the soul, not for irrational pleasure.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Timaeus, para. 261",
+   "quote": "Mind, the ruling power, persuaded necessity to bring the greater part of created things to perfection",
+   "stance": "Timaeus holds that the cosmos arose from a mixture of necessity and mind, with reason persuading necessity rather than abolishing it.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Timaeus, para. 261",
+   "quote": "if a person will truly tell of the way in which the work was accomplished, he must include the other influence of the variable cause",
+   "stance": "Timaeus says a true account of creation must include the variable cause of necessity alongside the works of intelligence.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Timaeus, para. 261",
+   "quote": "they cannot reasonably be compared by a man of any sense even to syllables or first compounds",
+   "stance": "Timaeus denies that fire, water, air and earth are the first principles or letters of the whole, since their generation has never been explained.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Timaeus, para. 263",
+   "quote": "Anything which we see to be continually changing, as, for example, fire, we must not call 'this' or 'that,'",
+   "stance": "Timaeus holds that the ever-transforming elements have no stable identity and should be called only 'such', while only the receiving nature may be called 'this'.",
+   "position": "flux",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Timaeus, para. 263",
+   "quote": "that which is to receive all forms should have no form",
+   "stance": "Timaeus argues that the mother and receptacle of sensible things is an invisible, formless being that is none of the elements but takes their impressions.",
+   "position": "potency",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Timaeus, para. 265",
+   "quote": "If mind and true opinion are two distinct classes, then I say that there certainly are these self-existent ideas",
+   "stance": "Timaeus infers from the difference between understanding and true opinion that there are unchanging Forms grasped only by the mind.",
+   "position": "forms",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Timaeus, para. 265",
+   "quote": "the one is implanted in us by instruction, the other by persuasion; the one is always accompanied by true reason",
+   "stance": "Timaeus distinguishes true opinion from mind: opinion lacks an account, yields to persuasion, and is shared by all, while mind belongs to gods and few men.",
+   "position": "vs-knowledge",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Timaeus, para. 265",
+   "quote": "there is one kind of being which is always the same, uncreated and indestructible, never receiving anything into itself from without",
+   "stance": "Timaeus affirms invisible, self-identical Forms that exist apart from the sensible things that resemble them and are contemplated by intelligence alone.",
+   "position": "separate",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Timaeus, para. 265",
+   "quote": "there is a third nature, which is space, and is eternal, and admits not of destruction and provides a home for all created things",
+   "stance": "Timaeus posits eternal space as a third nature beside Forms and becoming, apprehended by a spurious reason and giving every created thing its place.",
+   "position": "receptacle",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Timaeus, para. 266",
+   "quote": "God made them as far as possible the fairest and best, out of things which were not fair and good",
+   "stance": "Timaeus holds that God ordered a pre-existing disorderly material by form and number, making it as good and beautiful as possible.",
+   "position": "craftsman",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Timaeus, paras. 267-268",
+   "quote": "Then let us choose two triangles, out of which fire and the other elements have been constructed",
+   "stance": "Timaeus proposes that the four elements are regular solids built from two kinds of right triangle, so that only three can turn into one another.",
+   "position": "geometric",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Timaeus, para. 267",
+   "quote": "we must endeavour to construct the four forms of bodies which excel in beauty",
+   "stance": "Timaeus takes mathematical beauty as the criterion for choosing the triangles and solids from which bodies are made.",
+   "position": "form",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Timaeus, para. 267",
+   "quote": "the principles which are prior to these God only knows, and he of men who is the friend of God",
+   "stance": "Timaeus takes the triangles as starting points on a mix of probability and demonstration, leaving higher principles to God and his friends.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Timaeus, para. 269",
+   "quote": "the notion of their indefiniteness is characteristic of a sadly indefinite and ignorant mind",
+   "stance": "Timaeus rejects an indefinite number of worlds and judges it most probable that there is only one, though five is a reasonable question.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Timaeus, para. 270",
+   "quote": "the ratios of their numbers, motions, and other properties, everywhere God, as far as necessity allowed or gave consent, has exactly perfected",
+   "stance": "Timaeus holds that God harmonized the shapes, numbers and motions of the elements in due proportion, within the limits necessity permitted.",
+   "position": "language-nature",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Timaeus, para. 273",
+   "quote": "we must assign rest to uniformity and motion to the want of uniformity",
+   "stance": "Timaeus argues that motion needs a mover and a moved and arises from inequality, which the compressing universe perpetually maintains.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Timaeus, para. 273",
+   "quote": "being circular and having a tendency to come together, compresses everything and will not allow any place to be left void",
+   "stance": "Timaeus holds that the revolving universe compresses its contents so that smaller particles fill the gaps and no place is left empty.",
+   "position": "plenum",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Timaeus, para. 274",
+   "quote": "he will thus gain a pleasure not to be repented of, and secure for himself while he lives a wise and moderate pastime",
+   "stance": "Timaeus says that turning from eternal things to probable accounts of becoming is a harmless, moderate recreation.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Timaeus, para. 278",
+   "quote": "all this makes the action of fire violent and sharp, so that it cuts whatever it meets",
+   "stance": "Timaeus explains felt qualities such as heat, cold and hardness by the shapes, sizes and motions of elementary particles acting on the body.",
+   "position": "quantified",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Timaeus, para. 278",
+   "quote": "it is quite a mistake to suppose that the universe is parted into two regions, separate from and opposite to each other",
+   "stance": "Timaeus argues that a spherical universe has no absolute above or below, only a centre and a uniform circumference.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Timaeus, para. 278",
+   "quote": "the tendency of each towards its kindred element makes the body which is moved heavy",
+   "stance": "Timaeus explains weight as the tendency of a body toward its kindred mass, so that heavy and light are relative to place.",
+   "position": "natural-violent",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Timaeus, para. 279",
+   "quote": "An impression produced in us contrary to nature and violent, if sudden, is painful; and, again, the sudden return to nature is pleasant",
+   "stance": "Timaeus holds that pain is a sudden violent disturbance of our natural state and pleasure a sudden restoration of it, while gradual changes go unfelt.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Timaeus, para. 279",
+   "quote": "spreads abroad the motion in a circle, the parts communicating with each other, until at last, reaching the principle of mind",
+   "stance": "Timaeus explains perception as a motion passed through mobile bodily parts until it reaches the mind, immobile parts such as bone and hair transmitting nothing.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Timaeus, para. 280",
+   "quote": "by reason of these qualities in them, are all termed pungent",
+   "stance": "Timaeus accounts for tastes by the roughness, smoothness, size and motion of particles acting on the tongue.",
+   "position": "quantified",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Timaeus, para. 284",
+   "quote": "For God only has the knowledge and also the power which are able to combine many things into one",
+   "stance": "Timaeus holds that the exact laws of colour mixture admit only probable account, and that testing them by experiment would confuse human with divine capacity.",
+   "position": "limits",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Timaeus, para. 285",
+   "quote": "we may distinguish two sorts of causes, the one divine and the other necessary",
+   "stance": "Timaeus distinguishes divine from necessary causes, the latter serving as ministers to the good the creator contrives, and to be studied for the sake of the former.",
+   "position": "final",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Timaeus, para. 287",
+   "quote": "he constructed the universe, which was a single animal comprehending in itself all other animals, mortal and immortal",
+   "stance": "Timaeus says God brought proportion and measure to prior disorder and made the universe one living being containing all others.",
+   "position": "living",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Timaeus, para. 287",
+   "quote": "constructed within the body a soul of another nature which was mortal, subject to terrible and irresistible affections",
+   "stance": "Timaeus holds that alongside the immortal soul in the head the lesser gods built a mortal soul, itself divided, in separate bodily regions with spirit placed to aid reason against desire.",
+   "position": "tripartite",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Timaeus, para. 287",
+   "quote": "pleasure, the greatest incitement to evil; then, pain, which deters from good; also rashness and fear, two foolish counsellors",
+   "stance": "Timaeus presents the passions as necessary but dangerous affections of the mortal soul that threaten to pollute the divine part.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Timaeus, para. 287",
+   "quote": "in order that it might be under the rule of reason and might join with it in controlling and restraining the desires",
+   "stance": "Timaeus places the courageous, contentious part of the soul near the head so that it may serve reason against the desires.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Timaeus, para. 289",
+   "quote": "there they bound it down like a wild animal which was chained up with man, and must be nourished if man was to exist",
+   "stance": "Timaeus likens appetite to a necessary wild beast tethered far from reason's council chamber so that the best part may deliberate quietly.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Timaeus, para. 289",
+   "quote": "No man, when in his wits, attains prophetic truth and inspiration; but when he receives the inspired word",
+   "stance": "Timaeus holds that divination is given to human folly, received in sleep or possession through the liver, and must be interpreted afterwards by someone in his right mind.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Timaeus, para. 291",
+   "quote": "if God acknowledges that we have spoken the truth, then, and then only, can we be confident",
+   "stance": "Timaeus claims only probability for his account of the soul, since certainty would require divine confirmation.",
+   "position": "limits",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Timaeus, para. 293",
+   "quote": "producing insatiable gluttony, and making the whole race an enemy to philosophy and music",
+   "stance": "Timaeus says the bowels were coiled to slow digestion, lest gluttony turn humanity from philosophy and the divine element within.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Timaeus, para. 294",
+   "quote": "the bonds of life which unite the soul with the body are made fast there",
+   "stance": "Timaeus locates the bond of soul and body in the marrow, with the brain receiving the divine seed and the rest the mortal soul.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Timaeus, para. 295",
+   "quote": "every one ought to prefer a shorter span of life, which was better, to a longer one, which was worse",
+   "stance": "Timaeus reports that the makers chose a fragile but perceptive head, preferring a shorter and better human life to a longer and worse one.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Timaeus, para. 295",
+   "quote": "the river of speech, which flows out of a man and ministers to the intelligence, is the fairest and noblest",
+   "stance": "Timaeus praises speech, serving intelligence, as the noblest thing that passes through the mouth.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Timaeus, para. 295",
+   "quote": "was fabricated by these second causes, but designed by mind which is the principal cause with an eye to the future",
+   "stance": "Timaeus holds that bodily materials are second causes while mind, designing for future ends, is the principal cause.",
+   "position": "final",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Timaeus, para. 295",
+   "quote": "our creators well knew that women and other animals would some day be framed out of men",
+   "stance": "Timaeus states that men were made first and that women, like other animals, would later be derived from them.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Timaeus, para. 296",
+   "quote": "everything that partakes of life may be truly called a living being",
+   "stance": "Timaeus counts plants as living beings with only the appetitive soul, feeling pleasure and desire but lacking reason and self-motion.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Timaeus [299]",
+   "quote": "and this goes on like the rotation of a wheel, because there can be no such thing as a vacuum.",
+   "stance": "Timaeus explains breathing by a circular pushing of bodies, since there is no void into which anything could move.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Timaeus [300]",
+   "quote": "a pleasure which even the unwise feel, and which to the wise becomes a higher sort of delight, being an imitation of divine harmony",
+   "stance": "Timaeus holds that musical concord pleases everyone but delights the wise more deeply as a mortal imitation of divine harmony.",
+   "position": "ascent",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Timaeus [300]",
+   "quote": "in none of these cases is there any attraction; but he who investigates rightly, will find that such wonderful phenomena are attributable",
+   "stance": "Timaeus explains amber, magnets and thunderbolts not by attraction but by bodies pushing one another round in a world without void.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Timaeus [303]",
+   "quote": "that sort of death which comes with old age and fulfils the debt of nature is the easiest of deaths",
+   "stance": "Timaeus holds that natural death releases the soul with pleasure, while death by disease or wounds is violent and painful.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Timaeus [304]",
+   "quote": "the unnatural excess or defect of these, or the change of any of them from its own natural place into another",
+   "stance": "Timaeus traces bodily disease to excess, defect or displacement of the four elements, and to the reversal of the natural formation of tissues.",
+   "position": "balance",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "Timaeus [304]",
+   "quote": "There are four natures out of which the body is compacted, earth and fire and water and air",
+   "stance": "Timaeus holds that the body is composed of earth, fire, water and air, whose disorder produces disease.",
+   "position": "four",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Timaeus [304]",
+   "quote": "a thing can only remain the same with itself, whole and sound, when the same is added to it, or subtracted from it",
+   "stance": "Timaeus holds that a thing stays self-identical and sound only if gains and losses are of like kind, manner and proportion.",
+   "position": "identity",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Timaeus [307]",
+   "quote": "We must acknowledge disease of the mind to be a want of intelligence; and of this there are two kinds",
+   "stance": "Timaeus classes madness and ignorance as diseases of the soul that often arise from bodily conditions.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Timaeus [307]",
+   "quote": "excessive pains and pleasures are justly to be regarded as the greatest diseases to which the soul is liable.",
+   "stance": "Timaeus holds that excessive pleasure and pain are the soul's worst diseases because they disable reason.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Timaeus [307]",
+   "quote": "For no man is voluntarily bad; but the bad become bad by reason of an ill disposition of the body and bad education",
+   "stance": "Timaeus denies that vice is voluntary, attributing it to bodily disorder and bad upbringing and so not justly a matter for reproach.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Timaeus [307]",
+   "quote": "In such cases the planters are to blame rather than the plants, the educators rather than the educated.",
+   "stance": "Timaeus lays blame for vice on bad educators and governments, while urging study as the way to virtue.",
+   "position": "corruption",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Timaeus [308]",
+   "quote": "Everything that is good is fair, and the fair is not without proportion, and the animal which is to be fair must have due proportion.",
+   "stance": "Timaeus binds beauty to goodness and proportion, above all the proportion between soul and body.",
+   "position": "form",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Timaeus [308]",
+   "quote": "that we should not move the body without the soul or the soul without the body",
+   "stance": "Timaeus teaches that health requires proportion between soul and body, so both gymnastic and music with philosophy must be practised.",
+   "position": null,
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Timaeus [308]",
+   "quote": "we ought always to manage them by regimen, as far as a man can spare the time, and not provoke a disagreeable enemy by medicines.",
+   "stance": "Timaeus prefers exercise and regimen to drugs, since diseases have their own appointed course which medicine only aggravates.",
+   "position": "nature-heals",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Timaeus [311]",
+   "quote": "inasmuch as we are a plant not of an earthly but of a heavenly growth, raises us from earth to our kindred",
+   "stance": "Timaeus holds that the highest part of the soul is a divinity in each person that makes humans heavenly beings.",
+   "position": "microcosm",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Timaeus [311]",
+   "quote": "must have thoughts immortal and divine, if he attain truth, and in so far as human nature is capable of sharing in immortality",
+   "stance": "Timaeus holds that by cultivating intellect a person shares in immortality, while one absorbed in appetite becomes wholly mortal.",
+   "position": "intellect",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Timaeus [311]",
+   "quote": "since he is ever cherishing the divine power, and has the divinity within him in perfect order, he will be perfectly happy.",
+   "stance": "Timaeus locates perfect happiness in tending the divine intellect by contemplating the revolutions and harmonies of the universe.",
+   "position": "contemplation",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Timaeus [311]",
+   "quote": "by learning the harmonies and revolutions of the universe, should assimilate the thinking being to the thought, renewing his original nature",
+   "stance": "Timaeus holds that studying the heavenly revolutions corrects the soul's disordered motions and restores its original nature.",
+   "position": "heavens-declare",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Timaeus [312]",
+   "quote": "those who were cowards or led unrighteous lives may with reason be supposed to have changed into the nature of women",
+   "stance": "Timaeus presents women as a second-generation rebirth of cowardly or unjust men.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Timaeus [312]",
+   "quote": "like an animal disobedient to reason, and maddened with the sting of lust, seeks to gain absolute sway",
+   "stance": "Timaeus depicts sexual desire in both sexes as an unruly living thing within the body that resists reason.",
+   "position": "appetite",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Timaeus [313]",
+   "quote": "These are the laws by which animals pass into one another, now, as ever, changing as they lose or gain wisdom and folly.",
+   "stance": "Timaeus explains birds, beasts, reptiles and fish as transformed humans ranked by their loss of wisdom.",
+   "position": "continuity",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Timaeus [314]",
+   "quote": "the sensible God who is the image of the intellectual, the greatest, best, fairest, most perfect--the one only-begotten heaven.",
+   "stance": "Timaeus concludes that the cosmos is a single visible living god, image of the intelligible and most perfect.",
+   "position": "living",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  }
+ ]
+}

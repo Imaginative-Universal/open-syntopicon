@@ -1,0 +1,1629 @@
+{
+ "parts": 12,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "notes": [
+  {
+   "idea": "monarchy",
+   "where": "Dedication to King Charles, 148",
+   "quote": "The King, in like manner, is the foundation of his kingdom, the sun of the world around him, the heart of the republic",
+   "stance": "Harvey likens the king to the heart as the source of all power and grace in the kingdom, and offers the heart as an emblem of sovereignty.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Dedication to King Charles, 148",
+   "quote": "The heart of animals is the foundation of their life, the sovereign of everything within them, the sun of their microcosm",
+   "stance": "Harvey holds that the heart is the ruling principle of animal life, on which all growth and power depend.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Dedication to Doctor Argent, 153",
+   "quote": "you have seen my dissections, and at my demonstrations of all that I maintain to be objects of sense",
+   "stance": "Harvey rests his new doctrine on ocular demonstration before witnesses who can confirm what the senses show.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Dedication to Doctor Argent, 153",
+   "quote": "very many, on the contrary, maintain that all we know is still infinitely less than all that still remains unknown",
+   "stance": "Harvey holds that the arts and sciences inherited from the ancients are incomplete and leave much for later industry to discover.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Dedication to Doctor Argent, 153",
+   "quote": "nor do philosophers pin their faith to others’ precepts in such wise that they lose their liberty",
+   "stance": "Harvey holds that true philosophers trust their own senses, welcome correction from anyone, and put truth above the authority of antiquity.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Dedication to Doctor Argent, 153",
+   "quote": "never suffer their minds to be warped by the passions of hatred and envy, which unfit men duly to weigh the arguments",
+   "stance": "Harvey holds that hatred and envy disable the mind from judging arguments and demonstrations fairly.",
+   "position": "disturbance",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Dedication to Doctor Argent, 154",
+   "quote": "I profess both to learn and to teach anatomy, not from books but from dissections",
+   "stance": "Harvey holds that anatomy must be learned from the fabric of nature through dissection rather than from books or philosophers' positions.",
+   "position": "experimental",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Dedication to Doctor Argent, 154",
+   "quote": "I avow myself the partisan of truth alone",
+   "stance": "Harvey declares loyalty to truth alone, while refusing to strip the ancients of honour or to charge honest error as a crime.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Introduction, 162",
+   "quote": "For did the arterial pulse and the respiration serve the same ends; did the arteries in their diastole take air into their cavities",
+   "stance": "Harvey refutes the received view that the arteries breathe like lungs by drawing out its consequences and showing that observation contradicts them.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Introduction, 163",
+   "quote": "we find the same blood in the arteries that we find in the veins, which we have tied in the same way",
+   "stance": "Harvey concludes from repeated ligature experiments on dead and living bodies that arteries contain nothing but blood.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Introduction, 163",
+   "quote": "The arteries dilate, because they are filled like bladders or leathern bottles; they are not filled because they expand like bellows.",
+   "stance": "Harvey holds that arteries are passively distended by blood driven from the heart and do not actively suck their contents in.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Introduction, 173",
+   "quote": "nature is not wont to institute but one vessel, to contrive but one way for such contrary motions and purposes",
+   "stance": "Harvey argues that nature does not use a single channel for contrary motions, so air and fumes cannot pass to and fro through the pulmonary vein.",
+   "position": "order",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Introduction, 176",
+   "quote": "if the pulmonary vein were destined for the conveyance of air, it has the structure of a blood-vessel here",
+   "stance": "Harvey infers a part's purpose from its structure, arguing that nature would have built an air conduit like the bronchia.",
+   "position": "final",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Introduction, 177",
+   "quote": "why, I ask, is recourse had to secret and invisible porosities, to uncertain and obscure channels",
+   "stance": "Harvey rejects the supposed invisible pores of the cardiac septum as undemonstrable and needless when an open route through the lungs exists.",
+   "position": "feign",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Introduction, 181",
+   "quote": "to contemplate the motion of the heart and arteries, not only in man, but in all animals that have hearts",
+   "stance": "Harvey holds that the human heart must be understood by comparative study and vivisection of all animals that have hearts.",
+   "position": "continuity",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter I, 184",
+   "quote": "I was almost tempted to think, with Fracastorius, that the motion of the heart was only to be comprehended by God",
+   "stance": "Harvey reports that the speed and confusion of the heart's motion at first made it seem beyond human understanding.",
+   "position": "limits",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Chapter I, 185",
+   "quote": "employing a variety of animals for the purpose, and collating numerous observations, I thought that I had attained to the truth",
+   "stance": "Harvey says he reached the truth about the heart by diligently collating many observations from vivisections of various animals.",
+   "position": "to-universal",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter I, paragraph 188",
+   "quote": "others, at least, starting from hence, the way pointed out to them, advancing under the guidance of a happier genius, may make occasion to proceed more fortunately",
+   "stance": "Harvey presents his work as a step from which later inquirers may advance and investigate more accurately.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter I, paragraph 187",
+   "quote": "That to such perfection, but that time, and place, And use, have brought addition to his knowledge",
+   "stance": "Quoting a comedy, Harvey holds that no one's knowledge is so complete that time and use cannot add to it or correct it.",
+   "position": "limits",
+   "weight": 1,
+   "part": 3,
+   "found": false
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter I, paragraph 186",
+   "quote": "some chid and calumniated me, and laid it to me as a crime that I had dared to depart from the precepts and opinion of all anatomists",
+   "stance": "Harvey reports that departing from received anatomical opinion brought him blame, and he publishes so that all may judge for themselves.",
+   "position": "free",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter II, paragraph 192",
+   "quote": "the movements then become slower and rarer, the pauses longer, by which it is made much more easy to perceive and unravel what the motions really are",
+   "stance": "Harvey holds that the heart's motion is discovered by watching living animals, especially cold-blooded or dying ones whose slowed beat reveals it.",
+   "position": "experimental",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter II, paragraph 199",
+   "quote": "But no one need remain in doubt of the fact, for if the ventricle be pierced the blood will be seen to be forcibly projected",
+   "stance": "Harvey settles the question of the heart's systole by an experiment anyone can witness.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter II, paragraph 201",
+   "quote": "Hence the very opposite of the opinions commonly received, appears to be true",
+   "stance": "Harvey holds that observation reverses the common belief: what was taken for the heart's diastole is really its systole.",
+   "position": "vs-knowledge",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter III, paragraph 212",
+   "quote": "It is in virtue of one and the same cause, therefore, that all the arteries of the body pulsate, viz. the contraction of the left ventricle",
+   "stance": "Harvey explains all arterial pulses by one mechanical cause, the ventricle forcing blood into them, not by any expansion of the arteries themselves.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Chapter III, paragraph 216",
+   "quote": "the connexion of parts was obvious when the body of the patient came to be opened after his death",
+   "stance": "Harvey uses a patient's aneurism, confirmed by post-mortem dissection, as evidence that the arterial pulse comes from the blood driven into it.",
+   "position": "experiment",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chapter IV, paragraph 230",
+   "quote": "will not conclude that the heart, as a whole, is the primum vivens, ultimum moriens--the first part to live, the last to die, but rather its auricles",
+   "stance": "Harvey argues that the auricles, not the heart as a whole, are the first part to live and the last to die.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chapter IV, paragraph 232",
+   "quote": "Nay, has not the blood itself or spirit an obscure palpitation inherent in it, which it has even appeared to me to retain after death?",
+   "stance": "Harvey suggests life may begin and linger in the blood itself before and after the heartbeat.",
+   "position": "soul-life",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter IV, paragraph 232",
+   "quote": "nature in death, as Aristotle[24] further remarks, retracing her steps, reverts to whence she had set out",
+   "stance": "Following Aristotle, Harvey holds that death reverses generation: what was made last fails first and being dissolves back into non-being.",
+   "position": "return",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter IV, paragraph 237",
+   "quote": "all animals which have a heart, have also auricles, or something analogous to auricles",
+   "stance": "Harvey finds a common structure across animal kinds, from insects and snails to man, with simpler creatures having only a pulsating vesicle.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Chapter V, paragraph 245",
+   "quote": "it is in a piece of machinery, in which, though one wheel gives motion to another, yet all the wheels seem to move simultaneously",
+   "stance": "Harvey likens the successive motions of auricles and ventricles to the linked parts of a machine or a firearm's lock.",
+   "position": "world-machine",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter VI, paragraph 256",
+   "quote": "they plainly do amiss who, pretending to speak of the parts of animals generally, as anatomists for the most part do, confine their researches to the human body",
+   "stance": "Harvey insists that understanding man's body requires comparative dissection of living animals of many kinds.",
+   "position": "continuity",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Chapter VI, paragraph 256",
+   "quote": "or who, upon the ground of one particular proposition, should proceed to draw general conclusions",
+   "stance": "Harvey faults drawing general conclusions from a single case, such as the dead human body alone.",
+   "position": "to-universal",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter VI, paragraph 267",
+   "quote": "The condition of the embryos of those animals which have lungs, whilst these organs are yet in abeyance and not employed, is the same",
+   "stance": "Harvey holds that the embryos of lunged animals share the heart's working plan with lungless animals, so comparing kinds and stages reveals the blood's route.",
+   "position": "continuity",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter VI, paragraph 268",
+   "quote": "or wherefore it should be better (for nature always does that which is best) that she should close up the various open routes",
+   "stance": "Harvey assumes nature always does what is best, so her closing of the fetal passages must have a reason that inquiry should find.",
+   "position": "order",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter VI, paragraph 269",
+   "quote": "seek by dissection to discover the causes why in the larger and more perfect animals of mature age, nature has rather chosen",
+   "stance": "Harvey directs inquiry to discovering by dissection the purpose for which nature sends adult blood through the lungs.",
+   "position": "final",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter VII, paragraph 274",
+   "quote": "Columbus, and we also, from what precedes, from dissections, and other arguments, conceive the thing to be clear. But as there are some",
+   "stance": "Harvey rests the pulmonary transit on dissection and argument, adding Galen's testimony only for those who will admit nothing without authority.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter VII, paragraph 279",
+   "quote": "nature, nevertheless, when she ordained that the same blood should also percolate the lungs, saw herself obliged to add another ventricle",
+   "stance": "Harvey explains the right ventricle by its purpose: nature added it to drive blood through the lungs, not to nourish them.",
+   "position": "order",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter VIII, paragraph 282",
+   "quote": "so much doth wont and custom, that become as another nature, and doctrine once sown and that hath struck deep root",
+   "stance": "Harvey fears that custom, rooted doctrine and reverence for antiquity will turn people against his new account of the blood.",
+   "position": "second-nature",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter VIII, paragraph 282",
+   "quote": "Still the die is cast, and my trust is in my love of truth, and the candour that inheres in cultivated minds.",
+   "stance": "Harvey resolves to publish an unheard-of doctrine despite the danger, trusting in love of truth and the fairness of cultivated minds.",
+   "position": "parrhesia",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter VIII, paragraph 282",
+   "quote": "I began to think whether there might not be a A MOTION, AS IT WERE, IN A CIRCLE. Now this I afterwards found to be true",
+   "stance": "Harvey relates that the circulation began as a conjecture prompted by the problem of the blood's quantity and was afterwards found true.",
+   "position": "test",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter VIII, paragraph 282",
+   "quote": "for nature doing nothing in vain, would never have given them so large a relative size without a purpose",
+   "stance": "Harvey reasons from nature doing nothing in vain that the large size of the heart's vessels shows a great flow of blood.",
+   "position": "order",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Chapter VIII, paragraph 282",
+   "quote": "Which motion we may be allowed to call circular, in the same way as Aristotle says that the air and the rain emulate the circular motion",
+   "stance": "Harvey likens the blood's circuit to the cycle of evaporation and rain that emulates the circular motion of the heavenly bodies.",
+   "position": "spheres",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chapter VIII, paragraph 284",
+   "quote": "it is the household divinity which, discharging its function, nourishes, cherishes, quickens the whole body, and is indeed the foundation of life",
+   "stance": "Harvey holds that the heart, by moving and perfecting the blood, is the foundation of life and source of all bodily action.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Chapter VIII, paragraph 284",
+   "quote": "The heart, consequently, is the beginning of life; the sun of the microcosm, even as the sun in his turn might well be designated",
+   "stance": "Harvey draws a correspondence between body and cosmos: the heart is the sun of the microcosm and the sun the heart of the world.",
+   "position": "living",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Chapter IX, paragraph 288",
+   "quote": "three points present themselves for confirmation, which being stated, I conceive that the truth I contend for will follow necessarily",
+   "stance": "Harvey undertakes to show that circulation follows necessarily from three propositions once each is established, not from mere assertion.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Chapter IX, paragraph 289",
+   "quote": "a larger quantity in every case than is contained in the whole body!",
+   "stance": "Harvey argues that multiplying even a small estimated output per beat by the pulse count yields more blood than the body holds, so it must circulate.",
+   "position": "measure",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter IX, paragraph 295",
+   "quote": "And then the experiment is easily tried of leaving the vein untouched, and only dividing the artery in the neck of a sheep or dog",
+   "stance": "Harvey confirms his argument by experiment on living animals, where cutting an artery alone drains the blood of veins and arteries alike.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter IX, par. 296",
+   "quote": "The true cause of the difference is this perhaps: that as there is no passage to the arteries, save through the lungs and heart",
+   "stance": "Harvey explains the emptiness of arteries after death mechanically: the lungs stop first while the heart goes on pumping, dispelling the ancient belief that arteries hold spirits.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter IX, par. 296",
+   "quote": "even this fact confirms our views, in no trifling manner, seeing that it can be ascribed to no other than the cause we have just assumed",
+   "stance": "Harvey holds that an assumed cause is confirmed when it alone can account for an observed fact.",
+   "position": "test",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Chapter X, par. 302",
+   "quote": "the blood is incessantly infused into the arteries in larger quantities than it can be supplied by the food",
+   "stance": "Harvey argues from calculating the volume of blood passing through the heart that it must of necessity travel in a circuit.",
+   "position": "measure",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter X, par. 302",
+   "quote": "whether the thing be referred to calculation or to experiment and dissection",
+   "stance": "Harvey rests his first proposition jointly on calculation, experiment and dissection rather than on authority.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Chapter X, par. 305",
+   "quote": "so that, unless you would deny the evidence of your senses, you must needs admit the return of the blood to the heart",
+   "stance": "Harvey treats what ligatured veins visibly show as evidence that compels assent to the blood's return.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter X, par. 307",
+   "quote": "This point in particular may be observed more clearly than the noon-day sun: the vena cava enters the heart at its lower part",
+   "stance": "Harvey offers vivisection of a snake, pinching vein and then artery, so that anyone may be convinced by their own eyes.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chapter X, par. 309",
+   "quote": "Here then we have evidence of two kinds of death: extinction from deficiency, and suffocation from excess.",
+   "stance": "Harvey concludes that the heart can be brought toward death either by being starved of blood or by being choked with it.",
+   "position": "mechanism",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Chapter XI, par. 313",
+   "quote": "though almost all, upon the faith of the old writers, recommend ligatures in the treatment of disease, yet very few comprehend their proper employment",
+   "stance": "Harvey holds that effective treatment requires understanding causes, which the circulation supplies, rather than following old authorities.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XI, par. 325",
+   "quote": "Nothing of the kind as an effect of heat, or pain, or the vacuum force, is either credible or demonstrable.",
+   "stance": "Harvey rejects attraction by heat, pain or vacuum and explains swelling under a ligature by the heart's driving force with the return blocked.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Chapter XI, par. 327",
+   "quote": "of all oppressive redundancy in parts, that the access to them is open, but the egress from them is closed?",
+   "stance": "Harvey suggests that swellings and inflammations in general arise from inflow with obstructed outflow.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter XI, par. 320",
+   "quote": "From these facts it is easy for every careful observer to learn that the blood enters an extremity by the arteries",
+   "stance": "Harvey holds that controlled, repeatable trials with tight and moderate ligatures on a living arm show the direction of blood flow.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Chapter XII, par. 333",
+   "quote": "we shall feel ourselves at liberty to calculate the quantity of the blood, and to reason on its circular motion",
+   "stance": "Harvey reasons from the measured flow through one arm to the whole body, concluding that circulation is absolutely necessary.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XII, par. 332",
+   "quote": "for the force and motion of the blood are derived from the heart alone",
+   "stance": "Harvey asserts that the heart's pulse is the sole source of the blood's motion and force.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Chapter XII, par. 334",
+   "quote": "the patient getting rid of his fear and recovering his courage, the pulsific power is increased",
+   "stance": "Harvey observes that fear weakens the heartbeat and checks bleeding, while recovered courage strengthens it.",
+   "position": "bodily",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter XIII, par. 340",
+   "quote": "the valves are solely made and instituted lest the blood should pass from the greater into the lesser veins",
+   "stance": "Harvey reads the venous valves as structures made for a purpose, namely to keep blood moving only toward the heart.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XIII, par. 339",
+   "quote": "The discoverer of these valves did not rightly understand their use, nor have succeeding anatomists added anything to our knowledge",
+   "stance": "Harvey rejects explanations of the valves by gravity or apoplexy and seeks their true purpose by testing each against anatomical facts.",
+   "position": "final",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Chapter XIII, par. 349",
+   "quote": "then multiplying the assumed quantity by one thousand, you will find that so much blood has passed through a certain portion of the vessel",
+   "stance": "Harvey argues that multiplying the blood pushed past one valve shows its rapid circulation.",
+   "position": "measure",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter XIII, par. 349",
+   "quote": "if in this experiment you say that a violence is done to nature, I do not doubt but that, if you proceed in the same way",
+   "stance": "Harvey anticipates the objection that experiment does violence to nature and answers that gentler observation yields the same conclusion.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Chapter XIV, par. 353",
+   "quote": "Since all things, both argument and ocular demonstration, show that the blood passes through the lungs and heart",
+   "stance": "Harvey concludes from argument and visible demonstration together that the blood is necessarily driven in a circle.",
+   "position": "demonstration",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XIV, par. 353",
+   "quote": "and that it is the sole and only end of the motion and contraction of the heart",
+   "stance": "Harvey holds that the single purpose of the heart's motion is to drive the blood in a ceaseless circle.",
+   "position": "final",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chapter XV, par. 356",
+   "quote": "since death is a corruption which takes place through deficiency of heat,[30] and since all living things are warm, all dying things cold",
+   "stance": "Harvey holds that life depends on native heat and death on its lack, so the body must have a central source of warmth, the heart.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Chapter XV, par. 356",
+   "quote": "Now, that the heart is this place, that the heart is the principle of life",
+   "stance": "Harvey affirms that the heart is the principle and fountain from which heat, life and nourishment reach every part.",
+   "position": "origin",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter XV, par. 358",
+   "quote": "For we see motion generating and keeping up heat and spirits under all circumstances, and rest allowing them to escape and be dissipated.",
+   "stance": "Harvey argues that motion preserves heat and vitality while rest dissipates them, so the blood must circle back to be renewed.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Chapter XV, par. 360",
+   "quote": "every affection of the mind that is attended with either pain or pleasure, hope or fear, is the cause of an agitation whose influence extends to the heart",
+   "stance": "Harvey holds that passions of the mind agitate the heart, alter pulse and temperature, impair nutrition and so breed bodily disease.",
+   "position": "bodily",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Chapter XVI, par. 366",
+   "quote": "There are still certain phenomena, which, taken as consequences of this truth assumed as proven, are not without their use in exciting belief",
+   "stance": "Harvey holds that a truth gains further credence when, assumed as proven, it accounts for otherwise obscure phenomena.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Chapter XVI, par. 366",
+   "quote": "the contagion impressed upon or deposited in a particular part, is by and by carried by the returning current of blood to the heart",
+   "stance": "Harvey explains contagion, venereal disease and poisoned bites as local taints spread through the whole body by the circulation.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter XVI, par. 368",
+   "quote": "But is not the thing rather arranged as it is by the consummate providence of nature?",
+   "stance": "Harvey holds that the mesenteric veins and liver are arranged by a provident nature so that crude chyle does not oppress the heart.",
+   "position": "order",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Chapter XVI, par. 370",
+   "quote": "when I see how many questions can be answered, how many doubts resolved, how much obscurity illustrated, by the truth we have declared",
+   "stance": "Harvey claims that the discovery of circulation opens a vast field of explanation across all of medicine, more than a lifetime could complete.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Chapter XVI, par. 371",
+   "quote": "And indeed I would have it confirmed and illustrated by anatomical arguments above all others.",
+   "stance": "Harvey gives anatomical dissection priority as the proof and illustration of physiological truth.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter XVII, par. 375",
+   "quote": "Oysters, mussels, sponges, and the whole genus of zoophytes or plant-animals have no heart; for the whole body is used as a heart",
+   "stance": "Harvey distinguishes kinds of animals by whether their size, warmth and complexity require a distinct organ to impel nourishment.",
+   "position": "kinds",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter XVII, par. 376",
+   "quote": "so that sometimes they appear to live, sometimes to die; sometimes they show the vitality of an animal, sometimes of a vegetable.",
+   "stance": "Harvey holds that some cold, bloodless creatures are of a doubtful nature, lying between animal and vegetable life.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Chapter XVII, par. 378",
+   "quote": "in regard to animals that are yet larger, warmer, and more perfect, as they abound in blood",
+   "stance": "Harvey ranks animals on a scale of perfection, with heart, lungs and ventricles growing more elaborate as heat and nutritive needs rise.",
+   "position": "fixity",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Chapter XVII, par. 385",
+   "quote": "in animals all local motion proceeds from, and has its original in the contraction of some part",
+   "stance": "Harvey holds that all local motion in animals starts from contraction, so blood is driven by contracting chambers, not drawn by dilation.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter XVII, par. 389",
+   "quote": "Thus nature, ever perfect and divine, doing nothing in vain, has neither given a heart where it was not required",
+   "stance": "Harvey affirms that nature is perfect and purposive, providing each organ only when and where its office is needed.",
+   "position": "order",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter XVII, par. 389",
+   "quote": "by the same stages in the development of every animal, passing through the constitutions of all, as I may say (ovum, worm, fœtus)",
+   "stance": "Harvey suggests that each developing animal passes through the constitutions of lower forms on its way to its own perfection.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XVII, par. 391",
+   "quote": "it is therefore impossible not to perceive that, as the action of the organ is so plainly contraction, its function is to propel the blood",
+   "stance": "Harvey infers the heart's purpose from its structure and action, reading fibre arrangement as fitted to the end of propelling blood.",
+   "position": "final",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Chapter XVII, par. 392",
+   "quote": "the heart, like the prince in a kingdom, in whose hands lie the chief and highest authority, rules over all",
+   "stance": "Harvey likens the heart to a prince, the sovereign source on which all power in the animal body depends.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Chapter XVII, par. 392",
+   "quote": "the heart is the first part which exists, and that it contains within itself blood, life, sensation, motion",
+   "stance": "Harvey sides with Aristotle that the heart, first formed, holds life before brain or liver and fashions the rest of the animal.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Chapter XVII (conclusion of On the Motion of the Heart and Blood), par. 397",
+   "quote": "it would be very difficult to explain in any other way to what purpose all is constructed and arranged as we have seen",
+   "stance": "Harvey argues that circulation is confirmed because it alone explains the purpose of the structures seen in dissection.",
+   "position": "final",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter XVII (conclusion of On the Motion of the Heart and Blood), par. 395",
+   "quote": "And the same proportion in these several particulars is universally preserved.",
+   "stance": "Harvey holds that nature proportions the thickness of vessels to the force they must bear and to the flesh they serve, across bodies and animal kinds.",
+   "position": "order",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter XVII (conclusion of On the Motion of the Heart and Blood), par. 396",
+   "quote": "as by experience and ocular inspection we know they do, admonished of the fact indeed by Aristotle, and not led into error",
+   "stance": "Harvey rests the lungs' great content of blood on ocular inspection, warning that animals bled to death give misleading appearances.",
+   "position": "experiment",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "First Disquisition to Riolan, par. 404",
+   "quote": "there is no science which does not spring from preexisting knowledge, and no certain and definite idea which has not derived its origin from the senses",
+   "stance": "Harvey affirms that science builds on prior knowledge and that every definite idea originates in the senses.",
+   "position": "senses",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "First Disquisition to Riolan, par. 404",
+   "quote": "the examination of a single body of one who has died of tabes or some other disease of long standing",
+   "stance": "Harvey holds that dissecting diseased bodies, to see how organs are altered, serves medicine far more than dissecting many healthy ones.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "First Disquisition to Riolan, par. 404",
+   "quote": "since that which is in conformity with nature is right, and serves as a rule both to itself and to that which is amiss",
+   "stance": "Harvey holds that the natural, healthy state is the standard by which disease is defined, so physiology must precede pathology.",
+   "position": "norm",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "First Disquisition to Riolan, par. 412",
+   "quote": "Not yielding implicitly to the truth, which it appears he could not help seeing, but rather guided by caution, he fears speaking plainly out",
+   "stance": "Harvey says Riolan hedges on circulation out of fear of offending inherited medicine, though circulation actually confirms that medicine while overturning its physiology.",
+   "position": "critique",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "First Disquisition to Riolan, par. 414",
+   "quote": "both affirmations, this in reference to the heart, that in reference to the mesentery, merely changing the words, stand or fall together",
+   "stance": "Harvey argues that Riolan's own reason for circulation through the heart compels him by parity to admit it through the mesentery.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "First Disquisition to Riolan, par. 415",
+   "quote": "if in so many beats the vessels of the hand become distended, and the whole extremity swells, you will find, that much more than a single drop",
+   "stance": "Harvey estimates the blood driven into a part from its swelling over a counted number of beats, showing it too great to stagnate or flow back.",
+   "position": "measure",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "First Disquisition to Riolan, par. 412",
+   "quote": "the whole of the blood, wherever it be in the living body, moves and changes its place",
+   "stance": "Harvey maintains that all the blood, even in the finest pores of the tissues, moves ceaselessly from and back to the heart.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "First Disquisition to Riolan, par. 424",
+   "quote": "it is that for which the blood is sent on its ceaseless course, and to exert its influence continually in its circuit",
+   "stance": "Harvey holds that the chief end of circulation is to keep every part alive by carrying to it the body's internal heat and vital spirits.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "First Disquisition to Riolan, par. 424",
+   "quote": "Thus, by the aid of two extremes, viz. cold and heat, is the temperature of the animal body retained at its mean.",
+   "stance": "Harvey holds that the body's temperature is kept at a mean by the opposed actions of cooling air and hot blood.",
+   "position": "complement",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "First Disquisition to Riolan, par. 426",
+   "quote": "to have written with such a bias rather than rigidly and in behalf of the simple truth",
+   "stance": "Harvey faults Riolan for writing expediently to please the many when an inquirer should write rigorously for the simple truth.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "First Disquisition to Riolan, par. 439",
+   "quote": "I would gladly learn of those who give so much to Galen, how they dare swear to what he says.",
+   "stance": "Harvey holds that Galen's authority cannot establish anastomoses that diligent dissection and boiling of organs fail to show to the senses.",
+   "position": "senses",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "First Disquisition to Riolan, par. 441",
+   "quote": "nature would not have denied distinct and visible passages, vortices, and estuaries, had she intended to divert the whole current of the blood",
+   "stance": "Harvey argues from nature's purposive provision that, had she meant to divert the blood, she would have built visible channels for it.",
+   "position": "order",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "First Disquisition to Riolan, par. 443",
+   "quote": "if the arteries be now perceived to become empty but not the veins, I think it will be manifest",
+   "stance": "Harvey proposes a single decisive vivisection to settle whether blood passes from veins to arteries other than through the heart.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "First Disquisition to Riolan, par. 444",
+   "quote": "The famous book will live for ever; and when marble shall have mouldered, will proclaim to posterity the glory",
+   "stance": "Harvey tells Riolan that his book will outlast marble and keep the glory of his name alive among posterity.",
+   "position": "fame",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Second Disquisition to Riolan, par. 448",
+   "quote": "To return evil speaking with evil speaking, however, I hold to be unworthy in a philosopher and searcher after truth",
+   "stance": "Harvey holds that a philosopher should answer abuse with faithful and conclusive observation, not with more abuse.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Second Disquisition to Riolan, par. 449",
+   "quote": "nor does God give that which is most excellent and chiefly to be desired--wisdom, to the wicked",
+   "stance": "Harvey holds that wisdom is the most desirable gift of God and is withheld from abusive detractors.",
+   "position": "gift",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Second Disquisition to Riolan, par. 450",
+   "quote": "the great and almighty Father is sometimes most visible in His lesser, and to the eye least considerable works",
+   "stance": "Harvey defends the study of lowly animals, since the divine is present and sometimes most visible in them.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Second Disquisition to Riolan, par. 453",
+   "quote": "neither Vesalius nor Galen says that he had tried the experiment, which, however, I did",
+   "stance": "Harvey insists that a prescribed experiment must actually be performed, and finds that Galen's tube experiment supports the blood's impulse rather than the arterial coats.",
+   "position": "experimental",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Second Disquisition to Riolan, par. 455",
+   "quote": "which I removed from the body of a nobleman, and which is converted into a bony tube",
+   "stance": "Harvey uses anatomy of a patient he had attended, with an ossified aorta, to show that the pulse comes from the impelled blood.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Second Disquisition to Riolan, par. 459",
+   "quote": "Sense and reason alike assure us that the blood contained in the left ventricle is not of a different nature",
+   "stance": "Harvey rejects the dreams of two kinds of blood on the joint testimony of a simple comparison of cups and of reasoning.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Second Disquisition to Riolan, par. 463",
+   "quote": "when they are at a loss to assign a cause for anything, very commonly reply that it is done by the spirits",
+   "stance": "Harvey attacks appeals to spirits as empty causal explanations that serve as a refuge for ignorance, like a god brought on stage.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Second Disquisition to Riolan, par. 467",
+   "quote": "the blood and these spirits signify one and the same thing, though different,--like generous wine and its spirit",
+   "stance": "Harvey holds that the vital spirit is not a separate aerial substance but the active power inherent in the blood itself.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Second Disquisition to Riolan, par. 471",
+   "quote": "even as the vulgar and unlettered, when they do not comprehend the causes of various effects, refer them to the immediate interposition of the Deity",
+   "stance": "Harvey likens physicians' appeal to ethereal spirits to the unlearned habit of assigning unexplained effects directly to God.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Second Disquisition to Riolan, par. 474",
+   "quote": "they are to be met by saying, that if it were so",
+   "stance": "Harvey answers the objection that vivisection disturbs nature by showing that the disturbance cannot explain why one orifice of a cut vein yields nothing.",
+   "position": "experimental",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "paragraph 478",
+   "quote": "our first duty is to inquire whether the thing be or not, before asking wherefore it is?",
+   "stance": "Harvey holds that the fact of the circulation must be established before its final causes and purposes are sought.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "paragraph 478",
+   "quote": "how many things we admit in physiology, pathology, and therapeutics, the causes of which are unknown to us?",
+   "stance": "Harvey argues that a fact may rightly be accepted even when its cause is unknown, so ignorance of causes is no objection to the circulation.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "paragraph 479",
+   "quote": "the works of nature bow to no antiquity; for indeed there is nothing either more ancient or of higher authority than nature.",
+   "stance": "Harvey sets the authority of nature, observed by sense, above inherited doctrine and the authority of the ancients.",
+   "position": "norm",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "paragraph 479",
+   "quote": "who regards it as in some sort criminal to call in question doctrines that have descended through a long succession of ages",
+   "stance": "Harvey rejects deference to accredited and long-inherited opinion as a ground for denying what the senses show.",
+   "position": "critique",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "paragraph 480",
+   "quote": "here the example of astronomy is by no means to be followed, in which from mere appearances or phenomena",
+   "stance": "Harvey contrasts astronomy, which must infer facts and reasons from appearances, with anatomy, which can inspect its objects directly.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "paragraph 481",
+   "quote": "There is one remarkable experiment which I would have every one try who is anxious for truth",
+   "stance": "Harvey uses a repeatable experiment with a water-filled intestine to show that the arterial pulse comes from the impulse of the blood.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "paragraph 485",
+   "quote": "was so overcome with hatred and spite and passion, which he yet communicated to no one, that at last he fell into a strange distemper",
+   "stance": "Harvey reports a case in which concealed passion led to a fatal disease of the heart, with blood pent up and distending it.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "paragraph 488",
+   "quote": "in almost every affection, appetite, hope, or fear, our body suffers, the countenance changes, and the blood appears to course hither and thither.",
+   "stance": "Harvey holds that the passions are accompanied by bodily changes, especially movements of the blood.",
+   "position": "bodily",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "paragraph 489",
+   "quote": "vainly seek by dialectics and far-fetched arguments, either to upset or establish things that are only to be founded on anatomical demonstration",
+   "stance": "Harvey holds that dialectical argument can neither establish nor overturn matters that only anatomical observation can decide.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "paragraph 489",
+   "quote": "must be held bound either to look for himself, or to take on trust the conclusions to which they have come who have looked",
+   "stance": "Harvey holds that sensory observation, one's own or a trusted observer's, gives the highest certainty about sensible facts.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "paragraph 491",
+   "quote": "it is the business of geometry, from things sensible, to make rational demonstration of things that are not sensible",
+   "stance": "Harvey holds that all science, geometry included, rests on perceptions confirmed by reasoning, moving from what is manifest to what is hidden.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "paragraph 491",
+   "quote": "when the things have been thoroughly scrutinized, then are the senses to be trusted rather than the reason.",
+   "stance": "Following Aristotle, Harvey holds that reason is credited when it agrees with sense, and that sense has the final decision.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "paragraph 493",
+   "quote": "no kind of science can possibly flow, save from some pre-existing knowledge of more obvious things",
+   "stance": "Harvey holds that science starts from prior sensory acquaintance, so those without anatomical experience are blind to its conclusions.",
+   "position": "senses",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "paragraph 497",
+   "quote": "I have not endeavoured from causes and probable principles to demonstrate my propositions, but, as of higher authority, to establish them by appeals to sense and experiment",
+   "stance": "Harvey states his method as establishing truths by observation and experiment, not by deduction from causes and probable principles.",
+   "position": "experimental",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "paragraph 501",
+   "quote": "Precisely as in the water that is forced aloft, through a leaden pipe, by working the piston of a forcing-pump",
+   "stance": "Harvey explains the arterial pulse as the mechanical impulse of driven fluid, like water from a forcing-pump, not a power inherent in the arteries.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "paragraph 503",
+   "quote": "so that where the vital force and pulse first begin, there do they also last fail.",
+   "stance": "Harvey observes that in dying animals the parts of the heart stop in an order that leaves the right auricle, where pulsation begins, last.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "paragraph 507",
+   "quote": "the heart, with the veins and arteries and the blood they contain, is to be regarded as the beginning and author",
+   "stance": "Harvey proposes, without claiming to demonstrate it, that heart, vessels and blood together are the origin of all in the body and the primary cause of life.",
+   "position": "origin",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "paragraph 507",
+   "quote": "I hold that the innate heat is the first cause of dilatation, and that the primary dilatation is in the blood itself",
+   "stance": "Harvey holds that the blood's own heat and swelling, an internal natural principle, first causes dilatation, rather than any gift of the heart's substance or vapours.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "On the circulation, second disquisition to Riolanus, ¶508",
+   "quote": "the blood, instead of receiving, rather gives heat to the heart, as it does to all the other parts of the body",
+   "stance": "Harvey denies that the heart is a furnace heating the blood and holds that the blood is the hottest body constituent and warms the heart and all parts.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Second disquisition to Riolanus, ¶508",
+   "quote": "do I view the native or innate heat as the common instrument of every function, the prime cause of the pulse",
+   "stance": "Harvey proposes innate heat in the blood as the prime cause of the pulse and of every function, offered only as a thesis open to discussion.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Second disquisition to Riolanus, ¶510",
+   "quote": "There is an experiment on the veins by which any one that chooses may convince himself of this truth",
+   "stance": "Harvey holds that the circulation can be verified by anyone through a simple repeatable experiment on a bound arm.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Second disquisition to Riolanus, ¶513",
+   "quote": "as contrary effects so must they rather acknowledge contrary causes; as different movements they must have different motors",
+   "stance": "Against Descartes and Aristotle, Harvey argues that the heart's contraction and distension cannot both arise from one cause such as ebullition of the blood.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Second disquisition to Riolanus, ¶514",
+   "quote": "there is a difference between plants and animals. In animals, a constant supply of warmth is required to cherish the members",
+   "stance": "Harvey holds that animals differ from plants in needing impelled blood to supply vivifying warmth and repair, not merely nutrition.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Second disquisition to Riolanus, ¶515",
+   "quote": "any impediment, or perversion, or excessive excitement of which, is followed by a host of dangerous diseases and remarkable symptoms",
+   "stance": "Harvey holds that many diseases follow from disturbances of the circulation, so that knowing it illuminates pathology and cure.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Letter I, to Caspar Hofmann, ¶521",
+   "quote": "me, who, on the contrary, have never lost an opportunity of expressing my admiration of the wisdom and aptness and industry of Nature",
+   "stance": "Harvey rejects the charge that circulation makes Nature a clumsy artificer and affirms her wisdom and industry.",
+   "position": "order",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Letter I, to Caspar Hofmann, ¶521",
+   "quote": "I have purposely omitted to speak of the concoction of the blood, and of the causes of this motion and circulation",
+   "stance": "Harvey holds that the fact of circulation can be established while its causes, especially the final cause, are deliberately left aside.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Letter I, to Caspar Hofmann, ¶521",
+   "quote": "if you would see with your own eyes the things I affirm in respect of the circulation,--and this is the course which most beseems an anatomist",
+   "stance": "Harvey holds that an anatomist should judge his claims by dissection and his own eyes before condemning another's work.",
+   "position": "experiment",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Letter II, to Slegel, ¶527",
+   "quote": "it may be well here to relate an experiment which I lately tried in the presence of several of my colleagues",
+   "stance": "Harvey settles the dispute over the blood's passage through the lungs by a witnessed, repeatable injection experiment on a cadaver.",
+   "position": "experimental",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Letter II, to Slegel, ¶528",
+   "quote": "he was bound to see the physic of Galen kept in good repair, and to admit no novelty into the school",
+   "stance": "Harvey suggests Riolanus resists a clearly proven truth because his office binds him to defend inherited Galenic doctrine.",
+   "position": "critique",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Letter II, to Slegel, ¶528",
+   "quote": "it is not less absurd to expect demonstrative arguments from the advocate, than it is to look for persuasive arguments from the demonstrator",
+   "stance": "Following Aristotle, Harvey separates the advocate's persuasion from the anatomist's demonstration and places Riolanus on the advocate's side.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Letter II, to Slegel, ¶531",
+   "quote": "this flow is determinate also, and for the sake of a certain end, and is accomplished in virtue of parts contrived for the purpose",
+   "stance": "Harvey holds that the circulation is no accidental ebb and flow but a determinate motion for an end, served by skilfully contrived parts.",
+   "position": "final",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Letter II, to Slegel, ¶532",
+   "quote": "I am not of opinion that it is the province of philosophy to infer aught as to the works of nature from the signification of words",
+   "stance": "Harvey holds that nature is not learned from word meanings, yet words should keep their common use and old terms should not name new facts.",
+   "position": "use",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Letter IV, to Morison, ¶543",
+   "quote": "when we take the averments of our senses as the guide which God has given us for attaining to a knowledge of his works",
+   "stance": "Harvey holds that the senses are the God-given guide to nature, while mere reasoning dazzles and leads to conjecture and error.",
+   "position": "senses",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Letter IV, to Morison, ¶545",
+   "quote": "I should first desire to have it demonstrated to me by the clearest reasonings, and the guarantee of experiments",
+   "stance": "Harvey withholds assent that the lacteals carry chyle until reasoning and experiment demonstrate it.",
+   "position": "suspend",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Letter IV, to Morison, ¶545",
+   "quote": "the vessels which serve for nutrition must necessarily both exist in all animals, and present themselves at all times",
+   "stance": "Harvey argues from nature's fitting of structure to function that vessels so variable and slender cannot be the channels of all nourishment.",
+   "position": "order",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Letter IV (dated 28th April, 1652), paragraph 548",
+   "quote": "if we are to judge of the uses of parts as we meet with them in general and in the greater number of animals",
+   "stance": "Harvey holds that the use of a part must be judged from what is found generally and in most animals, so the inconstant lacteals cannot be the carriers of nourishment.",
+   "position": "rules",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Letter IV, paragraph 548",
+   "quote": "For nature never acts inconsiderately. In all the red-blooded animals, consequently, which require [abundant] nourishment, we find a copious distribution",
+   "stance": "Harvey holds that nature does nothing without purpose, so the abundance of vessels at the intestines shows what work they are meant to do.",
+   "position": "order",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Letter IV, paragraph 548",
+   "quote": "nor indeed, if a circulation of the blood be necessary in this matter, as it really is, that there is any need for inventing another way.",
+   "stance": "Harvey argues that nourishment should be explained by one common route through the already established circulation, without inventing a second one for particular animals.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Letter V (to John Nardi, 30th Nov. 1653), paragraph 556",
+   "quote": "it is difficult to explain how the idea, or form, or vital principle should be transfused from the genitor to the genetrix",
+   "stance": "Harvey holds that the passing of a form or vital principle in generation, which produces and then governs the animal with its inherited traits, is very hard to explain.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Letter V, paragraph 556",
+   "quote": "so do I hold it scarcely less difficult to conceive how pestilence or leprosy should be communicated to a distance by contagion",
+   "stance": "Harvey likens contagion to generation, as a hidden principle that lies latent and later produces its like, and finds both equally obscure.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Letter V, paragraph 557",
+   "quote": "nevertheless feel my mind still vigorous, so that I continue to give myself up with the greatest pleasure to studies of this kind.",
+   "stance": "Harvey reports that even near eighty and bodily weak he finds his greatest pleasure in study.",
+   "position": "contemplation",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Letter VI (to Horst, 1st February, 1654-5), paragraph 564",
+   "quote": "many things still lie hidden in Democritus’s well that are destined to be drawn up into the light by the indefatigable diligence",
+   "stance": "Harvey expects that many truths still hidden will be brought to light by the diligent inquiry of later ages.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Letter VII (to Horst, 13th July, 1655), paragraph 569",
+   "quote": "that I might place these objections such as they were before those who fancy that when they have made a certain progress",
+   "stance": "Harvey offers his opinion without certainty, to check those who think that a partial discovery has revealed everything to them.",
+   "position": "limits",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Letter IX (to Vlackveld, 24th April, 1657), paragraph 585",
+   "quote": "Nature is nowhere accustomed more openly to display her secret mysteries than in cases where she shows traces of her workings apart",
+   "stance": "Harvey holds that nature's usual laws, and so sound medicine, are best discovered by careful study of rare and irregular cases.",
+   "position": null,
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Appendix, Anatomical Examination of Thomas Parr, paragraph 611",
+   "quote": "The cause of death seemed fairly referrible to a sudden change in the non-naturals, the chief mischief being connected with the change of air",
+   "stance": "Harvey attributes Parr's death to the upset of his regimen, above all the exchange of pure country air for the foul, smoky air of London.",
+   "position": "balance",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Appendix, Anatomical Examination of Thomas Parr, paragraph 612",
+   "quote": "to be set at a table loaded with variety of viands, and tempted not only to eat more than wont",
+   "stance": "Harvey judges that rich, varied food and strong drink, after a lifetime of plain fare, helped to derange and kill the old man.",
+   "position": "excess",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Appendix, Anatomical Examination of Thomas Parr, paragraph 612",
+   "quote": "no wonder that the soul, little content with such a prison, took its flight.",
+   "stance": "Harvey describes death by bodily obstruction as the soul leaving a body that had become an unfit prison.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Appendix, Anatomical Examination of Thomas Parr, paragraph 613",
+   "quote": "His memory, however, was greatly impaired, so that he scarcely recollected anything of what had happened to him when he was a young man",
+   "stance": "Harvey records that extreme age destroyed Parr's memory of his distant past while leaving his understanding and grasp of present matters sound.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "The Last Will and Testament of William Harvey, paragraph 616",
+   "quote": "I doe most humbly render my soule to Him that gave it and to my blessed Lord and Saviour Christ Jesus",
+   "stance": "Harvey in his will professes that his soul was given by God and commits it to Christ, leaving his body to the earth.",
+   "position": "creator",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  }
+ ]
+}

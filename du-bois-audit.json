@@ -1,0 +1,346 @@
+{
+ "entries": [
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    41,
+    131,
+    133,
+    134,
+    136
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    42,
+    62,
+    66,
+    72,
+    78,
+    81,
+    84
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    43,
+    47
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    24,
+    25,
+    26,
+    29
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    136,
+    137
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    13,
+    30,
+    111
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "partly",
+   "problem": "The verse set beside the spirituals is not all European, since chapter 8 opens with lines by the American poet Moody.",
+   "stance": "The slave songs are America's most beautiful expression of human experience.",
+   "note": "Du Bois calls the Sorrow Songs the sole American music and the slave's message to the world. They tell of death, suffering and longing. Their words are often veiled, yet they breathe faith that men will be judged by souls, not skins.",
+   "evidence": [
+    100,
+    189,
+    190,
+    193,
+    196
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    53,
+    54,
+    55,
+    121,
+    197
+   ]
+  },
+  {
+   "idea": "race",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    31,
+    139
+   ]
+  },
+  {
+   "idea": "recognition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    4,
+    69
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    143,
+    146,
+    147,
+    149,
+    151,
+    153,
+    154
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    154
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    96,
+    112,
+    113,
+    115,
+    116,
+    129
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    162,
+    164,
+    165,
+    169,
+    172,
+    185,
+    188
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    57,
+    59,
+    61
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "labor",
+   "weight": 3,
+   "stance": "Black workers lack reward, not willingness to work.",
+   "note": "Du Bois rejects the charge of laziness against Black Belt field-hands. They work steadily, but rent and credit take every gain, so care does not pay. He also claims that Black toil laid the foundations of the nation's economic empire.",
+   "positions": [
+    "alienated",
+    "dignity"
+   ],
+   "where": "ch. 5; ch. 7; ch. 8; ch. 9; ch. 14",
+   "evidence": [
+    67,
+    97,
+    109,
+    115,
+    118,
+    120,
+    128,
+    200
+   ]
+  },
+  {
+   "idea": "alienation",
+   "weight": 3,
+   "stance": "Exclusion makes Black Americans strangers in their own house.",
+   "note": "The young Du Bois asks why God made him an outcast at home. In chapter 13, schooling makes John feel the Veil for the first time. He returns to Altamaha and fits neither his own people nor the white town.",
+   "positions": [
+    "exile"
+   ],
+   "where": "ch. 1; ch. 4; ch. 13",
+   "evidence": [
+    3,
+    52,
+    177,
+    182,
+    185
+   ]
+  },
+  {
+   "idea": "citizen",
+   "weight": 2,
+   "stance": "Black Americans built the country and belong to it fully.",
+   "note": "Disfranchising laws aim to remove Black men from politics and tell them to abandon interest in government. The last chapter answers by asking white readers how the country came to be theirs. Black people brought it song, labor and spirit.",
+   "positions": [
+    "excluded",
+    "rights"
+   ],
+   "where": "ch. 3; ch. 9; ch. 14",
+   "evidence": [
+    41,
+    132,
+    199,
+    200
+   ]
+  },
+  {
+   "idea": "aristocracy",
+   "weight": 2,
+   "stance": "Trained, exceptional leaders must raise the mass of a people.",
+   "note": "Du Bois holds that progress is more often a pull than a push. The Talented Tenth need college training to lead. Without it, demagogues will. He criticizes a cultured Northern elite that stands apart and shows no way of escape.",
+   "positions": [
+    "natural"
+   ],
+   "where": "ch. 5; ch. 6; ch. 9; ch. 10",
+   "evidence": [
+    64,
+    73,
+    78,
+    130,
+    157
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "The tragedy of the age is ignorance of one another.",
+   "note": "After telling Crummell's life, Du Bois laments that men know so little of men. Segregation keeps the best of both races strangers. He says the Black Belt can be understood only through intimate contact with its people, not wholesale arguments.",
+   "positions": [
+    "limits"
+   ],
+   "where": "ch. 8; ch. 9; ch. 12",
+   "evidence": [
+    101,
+    140,
+    173
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "Slavery broke the Black family, and poverty still strains it.",
+   "note": "Du Bois traces easy marriage and separation to slavery, not Emancipation. Plantation life destroyed old kinship ties, and the church came before the monogamous home. Low earnings now delay marriage. The Sorrow Songs' silences about fathers and courtship show the damage.",
+   "positions": [
+    "severed"
+   ],
+   "where": "ch. 8; ch. 10; ch. 14",
+   "evidence": [
+    104,
+    105,
+    149,
+    194
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Self-respect is worth more than lands and houses.",
+   "note": "Against Booker T. Washington's policy of submission, Du Bois says history teaches that manly self-respect outweighs property. A people who surrender it willingly, or stop striving for it, are not worth civilizing. Rights are not won by giving them up.",
+   "positions": [
+    "dignity"
+   ],
+   "where": "ch. 3",
+   "evidence": [
+    40,
+    43
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "Those who see the wrong must speak and serve.",
+   "note": "Du Bois says Black critics have no right to stay silent before Washington's policy, though he is an honored leader. Crummell is haunted by the thought of a soul that misses its duty. John returns to Altamaha to serve his people.",
+   "positions": [
+    "conscience"
+   ],
+   "where": "ch. 3; ch. 12; ch. 13",
+   "evidence": [
+    44,
+    170,
+    171,
+    181
+   ]
+  }
+ ]
+}

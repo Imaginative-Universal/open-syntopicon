@@ -1,0 +1,354 @@
+{
+ "entries": [
+  {
+   "idea": "alienation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    48,
+    52,
+    59,
+    113
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    47,
+    79,
+    82,
+    86,
+    137
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    10,
+    93,
+    161,
+    163,
+    284,
+    299,
+    318
+   ]
+  },
+  {
+   "idea": "empire",
+   "verdict": "partly",
+   "problem": "The shield does not end at Actium but goes on to Augustus's triumph over the conquered nations.",
+   "stance": "Rome's art is to rule the nations with law.",
+   "note": "Jupiter grants Rome empire without end. In the underworld Anchises leaves sculpture, oratory and astronomy to others and names ruling as Rome's art. Vulcan's shield shows Actium, then closes with conquered peoples marching in Augustus's triumph.",
+   "evidence": [
+    9,
+    78,
+    148,
+    199,
+    200
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    47,
+    48,
+    124,
+    195,
+    247,
+    257,
+    317
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    11,
+    160,
+    225,
+    240,
+    307,
+    311
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    199,
+    222,
+    226,
+    300,
+    312,
+    313
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    117,
+    130,
+    142,
+    143,
+    144,
+    145
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    70,
+    71,
+    74,
+    92,
+    136,
+    137
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "partly",
+   "problem": "The stance overgeneralizes, since Faunus's oracle about a foreign son-in-law is understood by Latinus at once and not first misread.",
+   "stance": "Oracles come true, though mortals often misread or ignore them.",
+   "note": "Anchises misreads Apollo's oracle and chooses Crete. Cassandra is not believed. The Harpy's threatened famine ends harmlessly when the Trojans eat their bread trenchers. Latinus, however, rightly takes Aeneas for the foreign son-in-law Faunus foretold.",
+   "evidence": [
+    29,
+    52,
+    54,
+    55,
+    153,
+    154,
+    159
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    177,
+    290,
+    312,
+    313
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    7,
+    8,
+    13,
+    48,
+    120
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    213,
+    215,
+    236,
+    249,
+    259,
+    282,
+    300,
+    318,
+    319
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "ritual",
+   "weight": 3,
+   "stance": "The living owe the dead burial, offerings and remembrance.",
+   "note": "Polydorus and Misenus must receive rites before the Trojans go on. The unburied wander a hundred years before crossing the river. Aeneas honors Anchises with yearly games and sacrifice. For Pallas he also sends captives to be killed at the pyre.",
+   "positions": [
+    "burial",
+    "sacrifice",
+    "order"
+   ],
+   "where": "Books 3, 5, 6, 10 and 11: Polydorus, Anchises' games, Misenus, Palinurus, Pallas' funeral",
+   "evidence": [
+    50,
+    98,
+    126,
+    130,
+    133,
+    237,
+    253,
+    255
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 3,
+   "stance": "Life is short, and brave deeds win lasting fame.",
+   "note": "Euryalus counts life a fair price for glory. Jupiter tells Hercules that only virtue's work extends a mortal's span. Turnus, lured from battle by Juno, finds seeming desertion unbearable. Shame later drives him to meet Aeneas alone.",
+   "positions": [
+    "glory",
+    "shame"
+   ],
+   "where": "Books 5, 9, 10, 11 and 12: Entellus, Nisus and Euryalus, Pallas, Turnus",
+   "evidence": [
+    106,
+    207,
+    232,
+    233,
+    241,
+    271,
+    285,
+    287,
+    305
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Wrongs demand repayment, and vengeance can silence mercy.",
+   "note": "Priam calls on just gods to repay Pyrrhus for killing his son. In Tartarus betrayers of kin and country are punished. After Pallas falls, Aeneas refuses the suppliant Magus. He finally kills Turnus as payment owed to Pallas.",
+   "positions": [
+    "divine",
+    "retribution"
+   ],
+   "where": "Books 2, 6, 10 and 12: Priam's death, Tartarus, Magus, the final duel",
+   "evidence": [
+    38,
+    140,
+    238,
+    319
+   ]
+  },
+  {
+   "idea": "courage",
+   "weight": 2,
+   "stance": "Courage means enduring hardship as well as facing battle.",
+   "note": "Aeneas first rushes to die fighting in burning Troy. After the shipwreck he tells his men to endure for a better fate. He tells the Sibyl that suffering has hardened him. Pallas rallies fleeing Arcadians against enemies as mortal as themselves.",
+   "positions": [
+    "battlefield",
+    "endurance"
+   ],
+   "where": "Books 1, 2, 6 and 10: the shipwreck, the fall of Troy, the Sibyl, Pallas' rally",
+   "evidence": [
+    7,
+    31,
+    33,
+    123,
+    230
+   ]
+  },
+  {
+   "idea": "history",
+   "weight": 2,
+   "stance": "Rome's past was foretold and leads to Augustus.",
+   "note": "Anchises shows Aeneas the unborn Romans and names Augustus as restorer of a golden age. Vulcan's shield sets out Rome's wars in order. Evander's huts stand where marble Rome will rise. The poet reads early Italy through his own time.",
+   "positions": [
+    "providential"
+   ],
+   "where": "Books 1, 6 and 8: the proem, the parade of heroes, Evander's settlement, the shield",
+   "evidence": [
+    3,
+    145,
+    177,
+    196
+   ]
+  },
+  {
+   "idea": "sign",
+   "weight": 2,
+   "stance": "Heaven sends signs, but people can misread them.",
+   "note": "Anchises leaves Troy after a flame on Iulus is confirmed by thunder and a shooting star. Turnus claims the ships' transformation as a sign against the Trojans. Juturna stages a false portent, and the augur Tolumnius breaks the truce.",
+   "positions": [
+    "omens"
+   ],
+   "where": "Books 2, 5, 9 and 12: Iulus' flame, Acestes' arrow, the ships, Tolumnius",
+   "evidence": [
+    45,
+    111,
+    203,
+    293
+   ]
+  },
+  {
+   "idea": "chance",
+   "weight": 2,
+   "stance": "Fortune shifts, and mortals bear its changes badly.",
+   "note": "Nautes advises Aeneas to subdue fortune by patient endurance. Turnus says fortune favors the bold and later trusts it to turn again. When he strips Pallas' belt, the narrator says mortals blind to fate cannot bear high fortune.",
+   "positions": [
+    "fortune",
+    "mastery"
+   ],
+   "where": "Books 5, 10 and 11: Nautes' counsel, Turnus at the shore, Pallas' belt, the Latin council",
+   "evidence": [
+    116,
+    229,
+    235,
+    270
+   ]
+  },
+  {
+   "idea": "gender",
+   "weight": 2,
+   "stance": "Men assign war to themselves, yet Camilla excels in it.",
+   "note": "Turnus tells a seeming priestess to leave war to men, and the Fury refutes him. Camilla rejects the loom and fights like an Amazon. Tarchon shames his Tuscans for fleeing a woman. Mercury rebukes Aeneas for belonging to one.",
+   "positions": [
+    "hierarchy",
+    "transgressive"
+   ],
+   "where": "Books 4, 7 and 11: Mercury's rebuke, Turnus and Allecto, Camilla in battle",
+   "evidence": [
+    80,
+    162,
+    174,
+    276,
+    277
+   ]
+  }
+ ]
+}

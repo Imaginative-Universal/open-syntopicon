@@ -1,0 +1,3285 @@
+{
+ "parts": 18,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "notes": [
+  {
+   "idea": "good",
+   "where": "Book I, ch. I, par. 57",
+   "quote": "every action and moral choice, aims, it is thought, at some good",
+   "stance": "Aristotle opens by holding that every art, science, action and choice aims at some good, so the good is well described as what all things aim at.",
+   "position": "end",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book I, ch. II, par. 61",
+   "quote": "for then men would go on without limit, and so the desire would be unsatisfied and fruitless",
+   "stance": "Aristotle argues that desire needs a final end wanted for its own sake, since an endless chain of ends would leave it empty.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book I, ch. II, par. 63",
+   "quote": "for this it is that determines which of the sciences should be in the communities",
+   "stance": "Aristotle ranks politics as the most commanding science, which governs the other practical sciences and whose end includes theirs.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book I, ch. II, par. 63",
+   "quote": "to do it for a whole nation, and for communities generally, were more noble and godlike",
+   "stance": "Aristotle holds that although the good is the same for one person and a city, securing it for the community is greater and more godlike.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book I, ch. III, par. 64",
+   "quote": "they are supposed by some to exist conventionally only, and not in the nature of things",
+   "stance": "Aristotle reports that the variation in judgments of the noble and just leads some to think them merely conventional.",
+   "position": "nomos-physis",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, ch. III, par. 65",
+   "quote": "the man of education will seek exactness so far in each subject as the nature of the thing admits",
+   "stance": "Aristotle holds that precision must fit the subject, so ethics can give only rough, general truths, unlike mathematical proof.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book I, ch. III, par. 67",
+   "quote": "the young man is not a fit student of Moral Philosophy, for he has no experience in the actions of life",
+   "stance": "Aristotle holds that those young in years or temper profit little from ethics, lacking experience and following their passions when the aim is practice.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, ch. IV, par. 71",
+   "quote": "about the Nature of this Happiness, men dispute, and the multitude do not in their account of it agree",
+   "stance": "Aristotle observes that all name happiness as the highest good but disagree about what it is, the many and the wise differing.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book I, ch. IV, par. 74",
+   "quote": "Hence the necessity that he should have been well trained in habits, who is to study",
+   "stance": "Aristotle holds that good habits supply the starting points of ethics, so that only the well-trained can study it with profit.",
+   "position": "virtue",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book I, ch. V, par. 78",
+   "quote": "the many are plainly quite slavish, choosing a life like that of brute animals",
+   "stance": "Aristotle dismisses the life that takes pleasure to be the chief good as slavish and fit for cattle.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, ch. V, par. 78",
+   "quote": "it is thought to rest with those who pay rather than with him who receives it",
+   "stance": "Aristotle argues that honour is too superficial to be the chief good, because it depends on others, and that men seek it to confirm their own virtue.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, ch. V, par. 79",
+   "quote": "a man possessed of virtue might sleep or be inactive all through his life",
+   "stance": "Aristotle argues that merely possessing virtue is not enough for happiness, since one might be inactive or suffer the greatest misfortunes.",
+   "position": "activity",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, ch. V, par. 82",
+   "quote": "wealth manifestly is not the good we are seeking, because it is for use",
+   "stance": "Aristotle rejects wealth as the chief good because it is only a means to something further.",
+   "position": "external",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book I, ch. VI, par. 83",
+   "quote": "for since both are dear to us, we are bound to prefer the truth",
+   "stance": "Aristotle declares that a lover of wisdom must put truth above friendship, even in refuting his friends' theory of Forms.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book I, ch. VI, par. 84",
+   "quote": "since good is predicated in as many ways as there are modes of existence",
+   "stance": "Aristotle argues that good, like being, is said across all the categories and so cannot be one common universal.",
+   "position": "many-senses",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Book I, ch. VI, par. 90",
+   "quote": "manifestly it cannot be the object of human action or attainable by Man",
+   "stance": "Aristotle rejects a separate Form of the Good as irrelevant to ethics, since even if it existed no one could do or attain it.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book I, ch. VI, par. 92",
+   "quote": "health of Man, or rather perhaps of this or that man; for he has to heal individuals",
+   "stance": "Aristotle holds that the physician studies not health in the abstract but the health of particular people, as crafts need no knowledge of the Good itself.",
+   "position": "art",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, ch. VII, par. 98",
+   "quote": "this we choose always for its own sake, and never with a view to anything further",
+   "stance": "Aristotle holds that happiness is the absolutely final end, chosen for itself, while honour, pleasure and virtue are chosen also for its sake.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, ch. VII, par. 99",
+   "quote": "friends and countrymen; for man is by nature adapted to a social existence",
+   "stance": "Aristotle holds that the self-sufficiency of the final good includes family, friends and fellow citizens, because man is social by nature.",
+   "position": "political",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book I, ch. VII, par. 103",
+   "quote": "There remains then a kind of life of the Rational Nature apt to act",
+   "stance": "Aristotle holds that man's peculiar work, distinct from plant nutrition and animal sensation, is the active life of reason.",
+   "position": "rational",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, ch. VII, par. 103",
+   "quote": "the Good of Man comes to be \"a working of the Soul in the way of Excellence,\"",
+   "stance": "Aristotle defines the human good as the soul's activity in accordance with excellence, the best and most complete if there are several.",
+   "position": "activity",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, ch. VII, par. 104",
+   "quote": "for as it is not one swallow or one fine day that makes a spring, so it is not one day",
+   "stance": "Aristotle holds that happiness requires a complete life, not a single day or short time.",
+   "position": "activity",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book I, ch. VII, par. 106",
+   "quote": "not seek for exactness in all matters alike, but in each according to the subject-matter",
+   "stance": "Aristotle holds that the precision to be sought varies with the subject and the inquirer's purpose.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book I, ch. VII, par. 109",
+   "quote": "of these first principles some are obtained by induction, some by perception, some by a course of habituation",
+   "stance": "Aristotle holds that first principles are reached in different ways and carry great weight for all that follows.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, ch. VIII, par. 117",
+   "quote": "at the Olympic games it is not the finest and strongest men who are crowned, but they who enter the lists",
+   "stance": "Aristotle holds that the chief good lies in active exercise of excellence, not in merely possessing a virtuous state.",
+   "position": "activity",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book I, ch. VIII, par. 119",
+   "quote": "a man is not a good man at all who feels no pleasure in noble actions",
+   "stance": "Aristotle holds that the virtuous life contains its own pleasure, since the good person delights in virtuous actions.",
+   "position": "completion",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, ch. VIII, par. 123",
+   "quote": "without appliances it is impossible, or at all events not easy, to do noble actions",
+   "stance": "Aristotle holds that happiness needs external goods such as wealth, friends and good birth as instruments and adornments.",
+   "position": "external",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, ch. IX, par. 126",
+   "quote": "it may through learning and diligence of a certain kind exist in all who have not been maimed for virtue",
+   "stance": "Aristotle holds that happiness comes through virtue, learning and discipline rather than chance, and so is widely attainable.",
+   "position": "activity",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book I, ch. IX, par. 127",
+   "quote": "to leave them to chance what is greatest and most noble would be very much out of harmony",
+   "stance": "Aristotle argues that the greatest good cannot plausibly be left to chance, since nature, art and causes work for the best.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book I, ch. IX, par. 130",
+   "quote": "neither ox nor horse nor any other brute animal do we call happy, for none of them can partake",
+   "stance": "Aristotle holds that brutes cannot be happy because they cannot share in virtuous activity.",
+   "position": "difference",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book I, ch. X, par. 138",
+   "quote": "the workings in the way of virtue are what determine Happiness, and the contrary the contrary",
+   "stance": "Aristotle answers Solon that happiness is settled by virtuous activity, not by changes of fortune, though external goods are needed accessories.",
+   "position": "activity",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book I, ch. X, par. 140",
+   "quote": "nobleness shines through when a man bears contentedly many and great mischances not from insensibility to pain",
+   "stance": "Aristotle holds that great misfortunes mar blessedness, yet nobility shows in bearing them with high spirit rather than insensibility.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Book I, ch. X, par. 141",
+   "quote": "the man who is truly good and sensible bears all fortunes, we presume, becomingly",
+   "stance": "Aristotle holds that the good person makes the best of whatever fortune gives and so can never become wretched.",
+   "position": "mastery",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book I, ch. XI, par. 149",
+   "quote": "if anything does pierce the veil and reach them, be the same good or bad, it must be something trivial",
+   "stance": "Aristotle holds, with expressed doubt, that the fortunes of the living can affect the dead only slightly, not changing their happiness.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book I, ch. XII, par. 153",
+   "quote": "what is applicable to the best objects is not praise, but something higher and better",
+   "stance": "Aristotle holds that praise suits things measured against a further standard, while happiness, being most godlike, is called blessed rather than praised.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book I, ch. XIII, par. 157",
+   "quote": "he wishes to make the citizens good and obedient to the laws",
+   "stance": "Aristotle holds that the true statesman's chief concern is to make citizens virtuous.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Book I, ch. XIII, par. 161",
+   "quote": "the Soul consists of two parts, the Irrational and the Rational",
+   "stance": "Aristotle adopts a division of the soul into rational and irrational parts, the latter including vegetative and appetitive powers.",
+   "position": "tripartite",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book I, ch. XIII, par. 165",
+   "quote": "desire, or appetition generally, does partake of it in a sense, in so far as it is obedient to it",
+   "stance": "Aristotle holds that appetite, though irrational, can listen to and obey reason.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book I, ch. XIII, par. 167",
+   "quote": "we make two classes, calling the one Intellectual, and the other Moral",
+   "stance": "Aristotle divides human excellence into intellectual and moral virtues according to the parts of the soul.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book II, ch. I, par. 171",
+   "quote": "by doing just actions we come to be just; by doing the actions of self-mastery",
+   "stance": "Aristotle holds that moral virtues are acquired by first practising the corresponding acts, as arts are learned by doing.",
+   "position": "virtue",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, ch. I, par. 170",
+   "quote": "The Virtues then come to be in us neither by nature, nor in despite of nature",
+   "stance": "Aristotle holds that nature gives the capacity for virtue, which custom perfects.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, ch. I, par. 172",
+   "quote": "the law-givers make the individual members good men by habituation, and this is the intention certainly of every law-giver",
+   "stance": "Aristotle holds that lawgivers aim to make citizens good by habituation, and success in this distinguishes good constitutions from bad.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II, ch. I, par. 176",
+   "quote": "whether we are accustomed this way or that straight from childhood, makes not a small but an important difference",
+   "stance": "Aristotle holds that habituation from childhood makes all the difference to character.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book II, ch. II, par. 181",
+   "quote": "it must be left in each instance to the individual agents to look to the exigencies of the particular case",
+   "stance": "Aristotle holds that conduct admits no exact rules, so agents must judge each particular case, as in medicine or navigation.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book II, ch. II, par. 183",
+   "quote": "the habits of perfected Self-Mastery and Courage are spoiled by the excess and defect, but by the mean state are preserved",
+   "stance": "Aristotle holds that self-mastery and courage are destroyed by excess or deficiency and preserved by the mean.",
+   "position": "mean",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book II, ch. II, par. 184",
+   "quote": "by accustoming ourselves to despise objects of fear and stand up against them that we come to be brave",
+   "stance": "Aristotle holds that courage is formed by habitually facing fearful things and in turn enables us to face them better.",
+   "position": "mean",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book II, ch. III, par. 186",
+   "quote": "Moral Virtue has for its object-matter pleasures and pains, because by reason of pleasure we do what is bad",
+   "stance": "Aristotle holds that moral virtue concerns rightly feeling pleasure and pain, and pleasure taken in acts tests the habit formed.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, ch. IV, para 192",
+   "quote": "first if knowing what he is doing, next if with deliberate preference, and with such preference for the things' own sake",
+   "stance": "Aristotle holds that an act is virtuous only if the agent does it knowingly, by deliberate choice for its own sake, and from a stable character.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book II, ch. IV, para 192",
+   "quote": "these requisites as a matter of fact do come from oftentimes doing the actions of Justice and perfected Self-Mastery.",
+   "stance": "Aristotle holds that the stable, deliberate disposition virtue requires comes from repeatedly doing virtuous acts.",
+   "position": "virtue",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book II, ch. IV, para 194",
+   "quote": "taking refuge in talk they flatter themselves they are philosophising, and that they will so be good men",
+   "stance": "Aristotle says that discussing virtue without practising it cannot make anyone good, like a patient who hears the doctor but ignores him.",
+   "position": "way-of-life",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book II, ch. V, para 198",
+   "quote": "a man is not commended for being afraid or being angry, nor blamed for being angry merely but for being so in a particular way",
+   "stance": "Aristotle holds that feelings in themselves earn neither praise nor blame; only the way we are disposed toward them does.",
+   "position": "trained",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, ch. VI, para 204",
+   "quote": "the excellence of Man, i.e. Virtue, must be a state whereby Man comes to be good and whereby he will perform well his proper work.",
+   "stance": "Aristotle defines human virtue by genus as a state that makes a person good and able to perform the human function well.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, ch. VI, para 208",
+   "quote": "good artisans, as we say, work with their eye on this, and excellence, like nature, is more exact and better than any art",
+   "stance": "Aristotle holds that good craftsmanship aims at a mean, and that virtue, like nature, is more exact than any art.",
+   "position": "techne",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book II, ch. VI, para 209",
+   "quote": "to feel them when we ought, on what occasions, towards whom, why, and as, we should do, is the mean",
+   "stance": "Aristotle holds that passions are not to be removed but felt at the right times, toward the right people and in the right way.",
+   "position": "trained",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book II, ch. VI, para 211",
+   "quote": "evil is of the class of the infinite, good of the finite), but right only in one",
+   "stance": "Aristotle, citing the Pythagoreans, holds that there are many ways to go wrong but only one to be right.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, ch. VI, para 212",
+   "quote": "a state apt to exercise deliberate choice, being in the relative mean, determined by reason, and as the man of practical wisdom would determine.",
+   "stance": "Aristotle defines virtue as a disposition to choose the mean relative to us, fixed by reason as the practically wise person would fix it.",
+   "position": "mean",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book II, ch. VI, para 215-216",
+   "quote": "all these and suchlike are blamed because they are in themselves bad, not the having too much or too little of them.",
+   "stance": "Aristotle holds that some feelings and acts, such as envy, adultery, theft and homicide, are wrong in themselves and admit no mean.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book II, ch. VII, para 224",
+   "quote": "The Mean state is Courage: men may exceed, of course, either in absence of fear or in positive confidence",
+   "stance": "Aristotle places courage as the mean concerning fear and confidence, between rashness or fearlessness and cowardice.",
+   "position": "mean",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book II, ch. VII, para 226",
+   "quote": "The Mean state here is perfected Self-Mastery, the defect total absence of Self-control.",
+   "stance": "Aristotle places self-mastery as the mean concerning pleasures and pains, noting that too little appetite for pleasure hardly exists.",
+   "position": "mean",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, ch. VII, para 228",
+   "quote": "The mean state is Liberality, the excess Prodigality, the defect Stinginess",
+   "stance": "Aristotle holds that the right handling of wealth is liberality, a mean in giving and taking.",
+   "position": "external",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book II, ch. VII, para 232-235",
+   "quote": "a man may, of course, grasp at honour either more than he should or less",
+   "stance": "Aristotle holds that desire for honour, great or small, has a right measure between excess and defect, as greatness of soul shows.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book II, ch. VIII, para 246-249",
+   "quote": "the contrariety between the extremes is greater than between either and the mean, because they are further from one another",
+   "stance": "Aristotle holds that the two vicious extremes are more contrary to each other than to the mean, though one is often more opposed to it.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, ch. IX, para 254",
+   "quote": "to do these to the right person, in due proportion, at the right time, with a right object, and in the right manner",
+   "stance": "Aristotle holds that goodness is rare and noble because hitting the mean in each particular case is hard.",
+   "position": "mean",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book II, ch. IX, para 259-260",
+   "quote": "we must guard most carefully against what is pleasant, and pleasure itself, because we are not impartial judges of it.",
+   "stance": "Aristotle advises treating pleasure warily, as the elders treated Helen, because it biases our judgment.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book II, ch. IX, para 263",
+   "quote": "such questions are matters of detail, and the decision of them rests with the Moral Sense.",
+   "stance": "Aristotle holds that how far one may err before blame cannot be fixed by rule but must be perceived in the particular case.",
+   "position": "phronesis",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book III, ch. I, para 268-271",
+   "quote": "where the origination is in himself it rests with himself to do or not to do.",
+   "stance": "Aristotle holds that acts done under pressure, such as jettisoning cargo, are mixed but mostly voluntary because their origin is in the agent.",
+   "position": "choice",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book III, ch. I, para 275",
+   "quote": "Some acts perhaps there are for which compulsion cannot be pleaded, but a man should rather suffer the worst and die",
+   "stance": "Aristotle holds that some deeds, like Alcmaeon's matricide, cannot be excused by any compulsion and one should die first.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book III, ch. I, para 285-286",
+   "quote": "ignorance which affects moral choice constitutes depravity but not involuntariness",
+   "stance": "Aristotle holds that ignorance of moral principle is blameworthy vice, while only ignorance of particular circumstances excuses.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book III, ch. I, para 291",
+   "quote": "that whose origination is in the agent, he being aware of the particular details in which the action consists.",
+   "stance": "Aristotle defines voluntary action as originating in an agent who knows the particulars, including acts from anger or desire.",
+   "position": "choice",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book III, ch. II, para 298-299",
+   "quote": "children and all other animals share in voluntary action but not in Moral Choice",
+   "stance": "Aristotle holds that animals act voluntarily and feel desire and anger but do not share in deliberate moral choice.",
+   "position": "difference",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book III, ch. II, para 301-303",
+   "quote": "Wish has for its object the End rather, but Moral Choice the means to the End",
+   "stance": "Aristotle distinguishes choice from wish: we wish for ends, even impossible ones, but choose means within our power.",
+   "position": "choice",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book III, chapter 2, paragraph 311",
+   "quote": "May we not say then, it is \"that voluntary which has passed through a stage of previous deliberation?\"",
+   "stance": "Aristotle holds that moral choice is a species of the voluntary, namely what has been preferred after deliberation involving reasoning.",
+   "position": "choice",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book III, chapter 3, paragraph 323",
+   "quote": "every Deliberation is a search, and the last step in the analysis is the first in the constructive process.",
+   "stance": "Aristotle describes deliberation as practical reasoning that works back from a posited end through means to the first step that can be done.",
+   "position": "practical",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book III, chapter 3, paragraph 323",
+   "quote": "Further, we deliberate not about Ends, but Means to Ends. No physician, for instance, deliberates whether he will cure",
+   "stance": "Aristotle holds that deliberation concerns only the means to ends already set, within what is uncertain and in our power.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Book III, chapter 3, paragraph 319",
+   "quote": "causes seem to be divisible into nature, necessity, chance, and moreover intellect, and all human powers.",
+   "stance": "Aristotle separates what happens by nature, necessity or chance from what human agency can effect, and only the last is open to deliberation.",
+   "position": "contingent",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book III, chapter 3, paragraph 329",
+   "quote": "Moral Choice must be \"a grasping after something in our own power consequent upon Deliberation:\"",
+   "stance": "Aristotle defines moral choice as deliberate desire for something in our power.",
+   "position": "choice",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book III, chapter 4, paragraph 333",
+   "quote": "abstractedly and as a matter of objective truth, the really good is the object of Wish, but to each individual whatever impresses his mind",
+   "stance": "Aristotle resolves the dispute over wish by saying the truly good is its object in truth, while each person wishes for what appears good to him.",
+   "position": "end",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, chapter 4, paragraph 334",
+   "quote": "the most distinguishing characteristic of the good man is his seeing the truth in every instance, he being, in fact, the rule and measure",
+   "stance": "Aristotle holds that the good person perceives what is truly fine and pleasant and so is the standard of these things.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book III, chapter 4, paragraph 335",
+   "quote": "The multitude of men seem to be deceived by reason of pleasure, because though it is not really a good",
+   "stance": "Aristotle holds that pleasure misleads most people by appearing good, so that they choose it and shun pain as evil.",
+   "position": "suspect",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book III, chapter 5, paragraph 338",
+   "quote": "then the being good or vicious characters is in our power.",
+   "stance": "Aristotle argues that since doing and forbearing are both in our power, virtue and vice alike are voluntary.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book III, chapter 5, paragraph 341",
+   "quote": "law-givers too, in that they chastise and punish those who do wrong (unless they do so on compulsion, or by reason of ignorance",
+   "stance": "Aristotle takes the practice of punishing and honouring, meant to restrain and encourage, as testimony that actions are in our power.",
+   "position": "deterrence",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book III, chapter 5, paragraph 346",
+   "quote": "the unjust man, and he who has lost all self-control, might originally have helped being what they are",
+   "stance": "Aristotle holds that people are responsible for their characters because their acts formed them, though once formed they cannot be shed by wishing.",
+   "position": "virtue",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book III, chapter 5, paragraph 348",
+   "quote": "one must be born with a power of mental vision, so to speak, whereby to judge fairly and choose that which is really good",
+   "stance": "Aristotle voices an objector's view that one's grasp of the true end is a gift of nature, then replies that vice would still be as voluntary as virtue.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book III, chapter 6, paragraph 358",
+   "quote": "must it not be in the most honourable? now such is death in war, because it is death in the greatest",
+   "stance": "Aristotle holds that courage properly concerns the fear of death in the noblest circumstances, above all in battle.",
+   "position": "battlefield",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book III, chapter 6, paragraph 358",
+   "quote": "death, because it is the end of all things, and the dead man is thought to be capable neither of good nor evil.",
+   "stance": "Aristotle says death is the most fearful thing because it ends everything and the dead are thought beyond good and evil.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book III, chapter 7, paragraph 364",
+   "quote": "He is Brave then who withstands, and fears, and is bold, in respect of right objects, from a right motive",
+   "stance": "Aristotle defines the brave as fearing and daring rightly, as reason directs, for the sake of what is noble, in a mean between rashness and cowardice.",
+   "position": "mean",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book III, chapter 7, paragraph 371",
+   "quote": "the suicide braves the terrors of death not because it is honourable but to get out of the reach of evil.",
+   "stance": "Aristotle holds that dying to escape poverty, love or pain is cowardice and softness, not courage.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book III, chapter 8, paragraph 379",
+   "quote": "it arises from virtue, from a feeling of shame, and a desire of what is noble (that is, of honour)",
+   "stance": "Aristotle holds that civic courage, moved by shame and honour, is closest to true courage and ranks above courage compelled by fear.",
+   "position": "shame",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book III, chapter 8, paragraph 387",
+   "quote": "this temper which arises from Animal Spirit appears to be most natural, and would be Courage of the true kind",
+   "stance": "Aristotle holds that spirit, anger, experience, hopefulness and ignorance only resemble courage unless joined with moral choice and the noble motive.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book III, chapter 8, paragraph 389",
+   "quote": "in those which are sudden he will do so according to his fixed habit of mind.",
+   "stance": "Aristotle holds that fearlessness in sudden danger shows settled character better than courage prepared by calculation.",
+   "position": "second-nature",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book III, chapter 9, paragraph 396",
+   "quote": "to act with pleasure does not belong to all the virtues, except so far as a man realises the End",
+   "stance": "Aristotle holds that courageous action involves pain and is pleasant only in attaining its noble end.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book III, chapter 9, paragraph 396",
+   "quote": "the more complete his virtue and his happiness so much the more will he be pained at the notion of death",
+   "stance": "Aristotle holds that the more virtuous and happy a man is, the more painful death is to him, yet he still chooses the noble over these goods.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book III, chapter 10, paragraph 404",
+   "quote": "It is bodily Pleasures then which are the object-matter of Perfected Self-Mastery, but not even all these indifferently",
+   "stance": "Aristotle confines temperance and profligacy to certain bodily pleasures, excluding those of the mind, sight and hearing.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book III, ch. X [408]",
+   "quote": "Self-Mastery and entire absence of self-control have then for their object-matter such pleasures as brutes also share in",
+   "stance": "Aristotle limits temperance and its opposite to the pleasures of touch and taste, which we share with animals.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book III, ch. X [411]",
+   "quote": "it attaches to us not in so far as we are men but in so far as we are animals.",
+   "stance": "Aristotle holds that self-indulgence is shameful because it belongs to our animal nature, not to what is distinctively human.",
+   "position": "beast-within",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book III, ch. XI [413]",
+   "quote": "few men go wrong and all in one direction, that is, on the side of too much",
+   "stance": "Aristotle distinguishes natural, universal desires, which merely supply a deficiency and are rarely abused, from peculiar acquired ones, where many go wrong.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book III, ch. XI [416]",
+   "quote": "since all desire is accompanied by pain. Surely it is a strange case this, being pained by reason of pleasure.",
+   "stance": "Aristotle observes that the self-indulgent man's craving for pleasure brings him pain, both in missing and in desiring its objects.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book III, ch. XI [418]",
+   "quote": "the man of Perfected Self-Mastery is not of this character, but regulates his desires by the dictates of right reason.",
+   "stance": "Aristotle holds that the temperate man is in the mean, enjoying healthy and seemly pleasures moderately as right reason directs.",
+   "position": "mean",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book III, ch. XII [420]",
+   "quote": "Self-Control seems to be more truly voluntary than Cowardice, because pleasure is the cause of the former and pain of the latter",
+   "stance": "Aristotle argues that self-indulgence is more voluntary, and so more blameworthy, than cowardice, since pain deranges its victim and pleasure does not.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book III, ch. XII [423]",
+   "quote": "the particular instances are on the contrary quite voluntary, being done with desire and direct exertion of the will, but the general result is less voluntary",
+   "stance": "Aristotle holds that each self-indulgent act is willed, though no one wishes to acquire the habit those acts produce.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book III, ch. XII [427]",
+   "quote": "as the child ought to live with constant regard to the orders of its educator, so should the appetitive principle with regard to those of Reason.",
+   "stance": "Aristotle holds that appetite must obey reason as a child obeys its teacher, or it grows insatiable and expels reason.",
+   "position": "appetite",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book IV, ch. I [435]",
+   "quote": "he will use Wealth best who has the virtue respecting Wealth, that is to say, the Liberal man.",
+   "stance": "Aristotle holds that wealth is a thing for use, used well only through liberality, and more by giving than by keeping.",
+   "position": "external",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IV, ch. I [439]",
+   "quote": "all the actions done in accordance with virtue are honourable, and done from the motive of honour",
+   "stance": "Aristotle holds that virtuous acts are done for the sake of the noble, rightly in person, amount and time, and with pleasure or at least without pain.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IV, ch. I [442]",
+   "quote": "the Liberal-ness depends not on the amount of what is given but on the moral state of the giver",
+   "stance": "Aristotle holds that generosity is measured by the giver's disposition relative to his means, not by the size of the gift.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book IV, ch. I [453]",
+   "quote": "it is more congenial to human nature than Prodigality, the mass of men being fond of money rather than apt to give",
+   "stance": "Aristotle judges stinginess incurable, more natural to humans than prodigality, and therefore the worse vice.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book IV, ch. I [455]",
+   "quote": "usurers who lend small sums at large interest: for all these receive from improper sources, and improper amounts.",
+   "stance": "Aristotle condemns usurers and others who submit to disgrace for petty gain as taking from improper sources.",
+   "position": "usury",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book IV, ch. II [467]",
+   "quote": "the Magnificent man is not apt to spend upon himself but on the public good",
+   "stance": "Aristotle presents magnificence as the virtue of fitting large-scale expense, chiefly on religious and public works rather than on oneself.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book IV, ch. II [464]",
+   "quote": "as a work that which is great and beautiful, because the contemplation of such an object is admirable",
+   "stance": "Aristotle holds that a work's excellence, unlike a possession's price, lies in a greatness and beauty that stir admiration.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book IV, ch. III [478]",
+   "quote": "now honour answers to these descriptions, being the greatest of external goods.",
+   "stance": "Aristotle holds that honour is the greatest external good and the proper concern of the great-minded man, who rightly claims it.",
+   "position": "prize",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IV, ch. III [480]",
+   "quote": "Great-mindedness seems to be a kind of ornament of all the other virtues, in that it makes them better and cannot be without them",
+   "stance": "Aristotle holds that greatness of soul crowns the other virtues and is impossible without complete goodness.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book IV, ch. III [481]",
+   "quote": "no honour can be quite adequate to perfect virtue: but still he will accept this because they have nothing higher",
+   "stance": "Aristotle holds that the great-minded man accepts great honour from good men with moderate pleasure and despises honour from ordinary people.",
+   "position": "prize",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Book IV, ch. III [484]",
+   "quote": "Now really and truly the good man alone is entitled to honour",
+   "stance": "Aristotle holds that birth, power and wealth are thought to add to a claim of honour, but without virtue they justify none.",
+   "position": "rule-of-best",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book IV, ch. III [482]",
+   "quote": "neither in prosperity will he be overjoyed nor in adversity will he be unduly pained.",
+   "stance": "Aristotle holds that the great-minded man bears good and bad fortune with moderation, since even honour is to him a small thing.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book IV, ¶486",
+   "quote": "he will incur great dangers, and when he does venture he is prodigal of his life as knowing that there are terms",
+   "stance": "Aristotle holds that the Great-minded man risks his life for great things, since life is not worth living on just any terms.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IV, ¶486-490",
+   "quote": "He is the sort of man to do kindnesses, but he is ashamed to receive them",
+   "stance": "Aristotle portrays the Great-minded man as proudly superior: giving rather than receiving, open, unresentful, unhurried, and preferring beautiful things to profitable ones.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book IV, ¶488",
+   "quote": "to be careful for reality rather than appearance, and talk and act openly (for his contempt for others makes him a bold man",
+   "stance": "Aristotle says the Great-minded man cares for reality over appearance and speaks the truth openly, since concealment comes from fear.",
+   "position": "parrhesia",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book IV, ¶492",
+   "quote": "seems to have somewhat faulty from not having a sufficiently high estimate of his own desert, in fact from self-ignorance",
+   "stance": "Aristotle holds that underrating one's own worth is a failure of self-knowledge that holds people back from honourable action.",
+   "position": "know",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book IV, ¶494-497",
+   "quote": "in grasping after Honour there is the more or less than is right, and also the doing so from right sources",
+   "stance": "Aristotle holds that there is a nameless virtuous mean in seeking moderate honours, between ambition and indifference to honour.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book IV, ¶500",
+   "quote": "being angry in that manner, and at those things, and for that length of time, which Reason may direct",
+   "stance": "Aristotle holds that anger should not be removed but felt as reason directs, and that failing to feel due anger is blameworthy and slavish.",
+   "position": "trained",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book IV, ¶507",
+   "quote": "it is no easy matter to define how, and with what persons, and at what kind of things, and how long",
+   "stance": "Aristotle holds that the mean in anger cannot be fixed by precise rule, because the decision rests in particulars with moral perception.",
+   "position": "mean",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book IV, ¶507",
+   "quote": "because the decision is in particulars, and rests therefore with the Moral Sense.",
+   "stance": "Aristotle holds that how far a deviation is blameworthy must be discerned case by case rather than laid down in words.",
+   "position": "practical",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IV, ¶512",
+   "quote": "it is quite independent of any feeling or strong affection for those among whom the man mixes",
+   "stance": "Aristotle distinguishes the nameless virtue of social agreeableness from friendship, which adds strong affection.",
+   "position": "friendship",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IV, ¶520",
+   "quote": "we shall be the more convinced that the virtues are mean states by seeing that this is universally the case",
+   "stance": "Aristotle argues that surveying even nameless traits confirms that every virtue is a mean between extremes.",
+   "position": "mean",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book IV, ¶524-526",
+   "quote": "falsehood is in itself low and blameable, while truth is noble and praiseworthy",
+   "stance": "Aristotle holds that the truthful person loves truth even in indifferent matters and shuns falsehood as base in itself.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book IV, ¶535",
+   "quote": "in the former obscene talk made the fun; in the latter it is rather innuendo",
+   "stance": "Aristotle judges New Comedy's innuendo more decent than Old Comedy's obscenity, as educated jesting differs from vulgar.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book IV, ¶533-539",
+   "quote": "Yet some pause and amusement in life are generally judged to be indispensable.",
+   "stance": "Aristotle holds that amusement is a needed part of life, to be enjoyed with tact between buffoonery and boorishness.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book IV, ¶542-544",
+   "quote": "To speak of Shame as a Virtue is incorrect, because it is much more like a feeling than a moral state.",
+   "stance": "Aristotle holds that shame is a bodily-linked feeling useful to the young but no virtue, since the good person does nothing shameful.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, ¶551",
+   "quote": "\"The Just\" then will be the lawful and the equal, and \"the Unjust\" the unlawful and the unequal.",
+   "stance": "Aristotle distinguishes justice as lawfulness from justice as equality, since the term has several senses.",
+   "position": "fairness",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book V, ¶554-555",
+   "quote": "all Lawful things are in a manner Just, because by Lawful we understand what have been defined by the legislative power",
+   "stance": "Aristotle holds that law, aiming at the community's happiness, commands the acts of all the virtues, well or badly as it is well or hastily made.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, ¶556-563",
+   "quote": "this Justice is in fact perfect Virtue, yet not simply so but as exercised towards one's neighbour",
+   "stance": "Aristotle holds that general justice is the whole of virtue considered in relation to others.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, ¶565-570",
+   "quote": "There is then some kind of Injustice distinct from that co-extensive with Vice and related to it as a part",
+   "stance": "Aristotle argues there is a particular injustice, marked by grasping for gain, distinct from vice in general.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book V, ¶552",
+   "quote": "pray that things which are in the abstract good may be so also to them, and choose what is good for themselves",
+   "stance": "Aristotle holds that external goods are good in themselves but not always good for a given person.",
+   "position": "external",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book V, ¶549",
+   "quote": "whereas it is thought that the same Faculty or Science embraces contraries, a State will not",
+   "stance": "Aristotle holds that a settled state, unlike a faculty or science, produces only its own kind of acts and not their contraries.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book V, ¶571",
+   "quote": "the producing causes of Virtue in all its bearings are those enactments which have been made respecting education for society",
+   "stance": "Aristotle holds that complete virtue is produced by laws governing education for life in the community.",
+   "position": "habituation",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book V, chapter II, 572",
+   "quote": "for it may be it is not the same thing to be a good man and a good citizen in every case.",
+   "stance": "Aristotle leaves open for later whether being a good man and being a good citizen are always the same.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, chapter II, 573",
+   "quote": "one species is that which is concerned in the distributions of honour, or wealth, or such other things",
+   "stance": "Aristotle divides particular justice into the distribution of common goods and the correction of transactions between individuals.",
+   "position": "due",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book V, chapter III, 578",
+   "quote": "if the persons are not equal they must not have equal shares; in fact this is the very source of all the quarrelling",
+   "stance": "Aristotle holds that just shares are equal ratios between persons and things, and that quarrels arise when this proportion is broken.",
+   "position": "proportional",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Book V, chapter III, 578",
+   "quote": "the democrats are for freedom, oligarchs for wealth, others for nobleness of birth, and the aristocratic party for virtue.",
+   "stance": "Aristotle notes that all accept distribution by merit, but each political party sets a different standard, the aristocratic one being virtue.",
+   "position": "rule-of-best",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Book V, chapter III, 579",
+   "quote": "proportion does not apply merely to number in the abstract, but to number generally, since it is equality of ratios",
+   "stance": "Aristotle analyses distributive justice as a geometrical proportion of four terms, two persons and two things.",
+   "position": "ratio",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book V, chapter IV, 584",
+   "quote": "the law looks only to the difference created by the injury and treats the men as previously equal",
+   "stance": "Aristotle holds that corrective justice disregards the parties' moral worth and restores an arithmetical equality between them.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book V, chapter IV, 584",
+   "quote": "the judge tries to restore equality by penalty, thereby taking from the gain.",
+   "stance": "Aristotle holds that a penalty redresses injury by removing the wrongdoer's gain and so restoring equality.",
+   "position": "retribution",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book V, chapter IV, 586",
+   "quote": "going to the judge is in fact going to the Just, for the judge is meant to be the personification of the Just.",
+   "stance": "Aristotle presents the judge as living justice, a mediator who restores the mean between loss and gain.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, chapter V, 591",
+   "quote": "But this simple Reciprocation will not fit on either to the Distributive Just, or the Corrective",
+   "stance": "Aristotle rejects the Pythagorean identification of justice with simple retaliation, since rank and voluntariness make a difference.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book V, chapter V, 592",
+   "quote": "by proportionate reciprocity of action the social community is held together",
+   "stance": "Aristotle holds that proportionate return of good and evil is the bond that keeps a community together.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book V, chapter V, 601",
+   "quote": "So money, like a measure, making all things commensurable equalises them",
+   "stance": "Aristotle holds that money measures unlike goods by demand and serves as security for future exchange, making dealing possible.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book V, chapter V, 598",
+   "quote": "it is what it is not naturally but by custom or law",
+   "stance": "Aristotle holds that money represents demand by agreement, so that people can change its value or make it useless.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book V, chapter V, 603",
+   "quote": "Justice, it must be observed, is a mean state not after the same manner as the forementioned virtues",
+   "stance": "Aristotle holds that justice is a mean because it aims at a mean result, while injustice occupies both extremes.",
+   "position": "mean",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book V, chapter VI, 612",
+   "quote": "we do not allow a man to govern, but Principle, because a man governs for himself and comes to be a despot",
+   "stance": "Aristotle holds that principle rather than a man should govern, the ruler being only the guardian of what is just and equal.",
+   "position": "rule-of-law",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book V, chapter VI, 613",
+   "quote": "a slave or child (so long as this last is of a certain age and not separated into an independent being)",
+   "stance": "Aristotle holds that slaves and young children are like parts of the master or father, so political justice does not hold toward them, though more so toward a wife.",
+   "position": "patriarchy",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, chapter VII, 615",
+   "quote": "natural and conventional; the former being that which has everywhere the same force and does not depend upon being received",
+   "stance": "Aristotle divides political justice into the natural and the conventional, and denies that its variability shows all justice to be conventional.",
+   "position": "natural",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book V, chapter VII, 619",
+   "quote": "the Justs which are not natural, but of human invention, are not everywhere the same",
+   "stance": "Aristotle holds that conventional justice varies like local measures, as forms of government do, though one government is by nature best everywhere.",
+   "position": "nomos-physis",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book V, chapter VII, 620",
+   "quote": "each bears to the acts which embody and exemplify it the relation of an universal to a particular",
+   "stance": "Aristotle holds that each principle of justice is a single universal embodied in many particular acts.",
+   "position": "law",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book V, chapter VIII, 623",
+   "quote": "whatsoever of things in his own power a man does with knowledge, and the absence of ignorance",
+   "stance": "Aristotle defines the voluntary as what one does knowingly and in one's own power, and makes just and unjust action depend on it.",
+   "position": "choice",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book V, chapter VIII, 628",
+   "quote": "it is not the man who acts in wrath who is the originator really but he who caused his wrath.",
+   "stance": "Aristotle holds that harm done in anger is an unjust act but not premeditated malice, since the provoker originates it.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book V, chapter IX, 639",
+   "quote": "no man wishes to be hurt, not even he who fails of self-control, who really acts contrary to his wish",
+   "stance": "Aristotle argues that no one can be unjustly treated voluntarily, since even the incontinent act against their wish for what they think good.",
+   "position": "weakness",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, ¶646",
+   "quote": "for the Just according to law and primary or natural Just are not coincident",
+   "stance": "Aristotle distinguishes legal from natural justice, so a verdict given in ignorance may be lawful yet still in a sense unjust.",
+   "position": "natural",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book V, ¶648",
+   "quote": "it is not the mere doing these things which constitutes acts of cowardice or injustice (except accidentally), but the doing them with certain inward dispositions",
+   "stance": "Aristotle holds that virtue and vice lie in the settled disposition behind an act, not in the outward deed, so acting justly is not easy.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, ¶649",
+   "quote": "others to whom they are useful to a certain degree: for this reason then the province of Justice is among Men.",
+   "stance": "Justice belongs to beings who can have too much or too little of goods, hence to humans rather than gods or the incurably wicked.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book V, ch. X, ¶652-653",
+   "quote": "every law is necessarily universal while there are some things which it is not possible to speak of rightly in any universal or general statement",
+   "stance": "Because law must generalize, equity rightly corrects it in exceptional cases by ruling as the lawgiver would have ruled had he foreseen them.",
+   "position": "spirit-letter",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Book V, ch. X, ¶654",
+   "quote": "the rule of the undefined must be itself undefined also, just as the rule to measure Lesbian building is made of lead",
+   "stance": "General law cannot fit every particular, so special enactments must bend to the facts of each case like a flexible leaden rule.",
+   "position": "law",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, ch. X, ¶655",
+   "quote": "not apt to press the letter of the law on the worse side but content to waive his strict claims",
+   "stance": "Equity is a higher species of justice, shown by one who does not insist on the full strictness of his legal rights.",
+   "position": "mercy",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book V, ch. XI, ¶657",
+   "quote": "He therefore acts Unjustly: but towards whom? towards the Community, not towards himself",
+   "stance": "Aristotle holds that suicide from rage wrongs the community rather than oneself, and so the community rightly attaches disgrace to it.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book V, ch. XI, ¶664-665",
+   "quote": "there may be I do not say between a man and himself exactly but between certain parts of his nature",
+   "stance": "Only metaphorically can there be justice within one person, between the rational and irrational parts of the soul as between ruler and ruled.",
+   "position": "harmony",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book VI, ch. II, ¶677",
+   "quote": "Moral Choice is Will consequent on deliberation, the Reason must be true and the Will right, to constitute good Moral Choice",
+   "stance": "Good choice is deliberated willing, requiring both true reasoning and right desire, the will pursuing what reason affirms.",
+   "position": "choice",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book VI, ch. IV, ¶679-683",
+   "quote": "Art, in its strict and proper sense, must be \"a state of mind, conjoined with true Reason, apt to Make.\"",
+   "stance": "Art is a rational state concerned with making contingent things whose origin lies in the maker, distinct from doing and from nature.",
+   "position": "techne",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book VI, ch. V, ¶686-687",
+   "quote": "a state of mind true, conjoined with Reason, and apt to Do, having for its object those things which are good or bad for Man",
+   "stance": "Practical wisdom is neither demonstrative knowledge nor art but a true rational capacity to deliberate and act well for living well as a whole.",
+   "position": "phronesis",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book VI, ch. V, ¶688-689",
+   "quote": "to the man who has been corrupted by reason of pleasure or pain the Principle immediately becomes obscured",
+   "stance": "Pleasure and pain can corrupt one's grasp of the ends of action, though not of geometrical truths, so temperance preserves practical wisdom.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book VI, ch. VI, ¶693-694",
+   "quote": "the last, namely Intuition, must be it which performs this function.",
+   "stance": "First principles cannot be demonstrated, so they are grasped by intuition rather than by knowledge, art or practical wisdom.",
+   "position": "first",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book VI, ch. VII, ¶697-701",
+   "quote": "Science is the union of Knowledge and Intuition, and has for its objects those things which are most precious in their nature",
+   "stance": "Theoretical wisdom, joining intuition of principles to demonstration about the highest things, ranks above practical wisdom even if men think it useless.",
+   "position": "highest",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book VI, ch. VII, ¶700",
+   "quote": "there are many other things more Godlike in their nature than Man, as, most obviously, the elements of which the Universe is composed",
+   "stance": "Man is not the most excellent thing in the universe, so knowledge of human affairs cannot be the highest knowledge.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book VI, ch. VIII, ¶705",
+   "quote": "Of Practical Wisdom exerted upon a community that which I would call the Supreme is the faculty of Legislation",
+   "stance": "Statesmanship is practical wisdom applied to the city, with legislation as its master part and particular deliberation and action subordinate.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book VI, ch. VIII, ¶707",
+   "quote": "it is just possible that the good of the individual cannot be secured independently of connection with a family or a community",
+   "stance": "Against the common view that minding only one's own affairs is wisdom, Aristotle suggests individual good depends on family and community.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book VI, ch. VIII, ¶708",
+   "quote": "this Wisdom has for its object particular facts, which come to be known from experience, which a young man has not",
+   "stance": "The young can master mathematics but not practical wisdom, which needs a long experience of particulars.",
+   "position": "practical",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Book VI, ch. VIII, ¶709",
+   "quote": "mathematics are taken in by the process of abstraction, but the principles of Science and natural philosophy must be gained by experiment",
+   "stance": "Mathematics is clear even to boys because it is got by abstraction, unlike natural philosophy, whose principles require experience.",
+   "position": "abstraction",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Book VI, ch. IX, ¶720-724",
+   "quote": "Good Counsel is Rightness of deliberation of such a nature as is apt to attain good.",
+   "stance": "Deliberating well is not mere successful calculation but reasoning by sound means, at the right time, toward a good end.",
+   "position": "practical",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Book VI, ch. XI, ¶727",
+   "quote": "is \"the right judgment of the equitable man.\" A proof of which is that we most commonly say",
+   "stance": "Considerateness is right discernment of what is equitable in particular cases, disposing a person to make allowance for others.",
+   "position": "practical",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "Book VI, ch. XI, ¶729",
+   "quote": "the minor Premisses are the source of the Final Cause, Universals being made up out of Particulars. To take in these",
+   "stance": "Universals arise from particulars, which are taken in by an intuitive perception rather than by reasoning.",
+   "position": "intuition",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book VI, para 730",
+   "quote": "attend to the undemonstrable dicta and opinions of the skilful, the old and the Practically-Wise, no less than to those",
+   "stance": "Aristotle holds that the unproven sayings of the experienced and practically wise deserve as much heed as demonstrations, since experience gave them moral vision.",
+   "position": "practical",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VI, chapter XII, para 737",
+   "quote": "Science makes Happiness, not as the medical art but as healthiness makes health",
+   "stance": "Aristotle answers that philosophic wisdom, as a part of complete virtue, produces happiness simply by being possessed and exercised.",
+   "position": "activity",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book VI, chapter XII, para 738",
+   "quote": "Man's work _as Man_ is accomplished by virtue of Practical Wisdom and Moral Virtue, the latter giving the right aim",
+   "stance": "Aristotle holds that moral virtue sets the right end and practical wisdom finds the right means, and both are needed for the human function.",
+   "position": "phronesis",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VI, chapter XII, para 739",
+   "quote": "to be a good man one must do each act in a particular frame of mind",
+   "stance": "Aristotle holds that just acts alone do not make a good man, who must do them from moral choice and for their own sake.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book VI, chapter XII, para 741",
+   "quote": "Practical Wisdom is not identical with Cleverness, nor is it without this power of adapting means to ends",
+   "stance": "Aristotle distinguishes practical wisdom from mere cleverness, since only goodness lets one see the true end, so no one can be practically wise without being good.",
+   "position": "phronesis",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VI, chapter XIII, para 744",
+   "quote": "Children and brutes have these natural states, but then they are plainly hurtful unless combined with an intellectual element",
+   "stance": "Aristotle holds that inborn moral dispositions become virtue in the highest sense only when joined with intelligence.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VI, chapter XIII, para 747",
+   "quote": "he thought the Virtues were reasoning processes (_i.e._ that they were all instances of Knowledge in its strict sense), but we say they imply",
+   "stance": "Aristotle corrects Socrates: the virtues are not themselves knowledge, though they imply possession of right reason, which is practical wisdom.",
+   "position": null,
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VI, chapter XIII, para 749",
+   "quote": "they will all belong to him together with the one faculty of Practical Wisdom",
+   "stance": "Aristotle argues that natural virtues may be separate, but full virtues all come together with practical wisdom.",
+   "position": "unity",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book VI, chapter XIII, para 751",
+   "quote": "it is not Master of Science (i.e. of the superior part of the Soul), just as neither is the healing art Master of health",
+   "stance": "Aristotle holds that practical wisdom does not rule over philosophic wisdom but gives orders for its sake.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VII, chapter I, para 767",
+   "quote": "as brutes are not virtuous or vicious so neither are gods",
+   "stance": "Aristotle places godlike heroic virtue above human virtue and brutishness below vice, as states different in kind.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Book VII, chapter I, para 768",
+   "quote": "so the brutish man is rare; the character is found most among barbarians",
+   "stance": "Aristotle asserts that brutishness, though rare, occurs chiefly among barbarians, or through disease and maiming.",
+   "position": "barbarian",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book VII, chapter II, paras 780-781",
+   "quote": "With all due respect to Socrates, his account of the matter is at variance with plain facts",
+   "stance": "Aristotle rejects Socrates' denial that anyone acts against knowledge of the best as contrary to the facts, and asks what sort of ignorance is involved.",
+   "position": "weakness",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VII, chapter III, paras 796-798",
+   "quote": "the term _knowing_ has two senses; both the man who does not use his Knowledge, and he who does, are said to _know_",
+   "stance": "Aristotle distinguishes having knowledge from using it, and universal from particular premisses, to explain how someone can act against what he knows.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book VII, chapter III, para 799",
+   "quote": "anger, lust, and some other such-like things, manifestly make changes even in the body",
+   "stance": "Aristotle holds that passion changes the body and puts a person in a state like sleep, madness or drunkenness, having knowledge yet not having it.",
+   "position": "bodily",
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book VII, chapter III, para 800",
+   "quote": "it is the desire that is contrary to Right Reason, but not the Opinion",
+   "stance": "Aristotle explains failure of self-control as desire seizing on one practical premiss and moving the body against the universal that forbids.",
+   "position": "appetite",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book VII, chapter III, para 800",
+   "quote": "brutes are not accounted of Imperfect Self-Control, because they have no power of conceiving universals",
+   "stance": "Aristotle holds that animals cannot be incontinent because they retain only particular impressions and grasp no universals.",
+   "position": "difference",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book VII, chapter III, para 800",
+   "quote": "we must suppose these men who fail in Self-Control to say these moral sayings just as actors do",
+   "stance": "Aristotle holds that uttering words that express knowledge is no proof of understanding, as with drunkards, learners and actors.",
+   "position": null,
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VII, chapter III, para 801",
+   "quote": "the affection does not take place in the presence of that which is thought to be specially and properly Knowledge",
+   "stance": "Aristotle concludes that Socrates was partly vindicated: passion overpowers only perceptual knowledge of the particular, not knowledge in the proper universal sense.",
+   "position": null,
+   "weight": 2,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book VII, chapter IV, paras 808-809",
+   "quote": "not from moral choice but in spite of his moral choice and intellectual conviction, is termed \"a man of Imperfect Self-Control,\"",
+   "stance": "Aristotle defines incontinence strictly as excess in bodily pleasures against one's own choice, and judges deliberate profligacy worse than yielding to strong desire.",
+   "position": "self-mastery",
+   "weight": 3,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book VII, chapter IV, paras 811-812",
+   "quote": "each of them in itself is a thing naturally choiceworthy, yet the excesses in respect of them are wrong and matter for blame",
+   "stance": "Aristotle holds that even noble goods such as honour, children and parents can be pursued to blameworthy excess, though this is not depravity.",
+   "position": "mean",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book VII, chapter V, para 815",
+   "quote": "there are others which are not naturally pleasant but which come to be so in consequence either of maimings, or custom",
+   "stance": "Aristotle holds that some things pleasant to people are not so by nature but become so through injury, habit or depraved constitution.",
+   "position": "nomos-physis",
+   "weight": 1,
+   "part": 10,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book VII, chapter V [817]",
+   "quote": "they who are naturally destitute of Reason and live only by Sense are Brutish, as are some tribes of the far-off barbarians",
+   "stance": "Aristotle treats a life by sense without reason, whether from nature or disease, as a brutish condition below ordinary human vice and folly.",
+   "position": "beast-within",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book VII, chapter VI [821]",
+   "quote": "Anger does in a way listen to Reason but mishears it; as quick servants who run out before they have heard",
+   "stance": "Aristotle holds that anger partly follows reason while lust does not, so failing to control anger is less disgraceful than failing to control lust.",
+   "position": "judgment",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book VII, chapter VI [829]",
+   "quote": "they have not moral choice or process of deliberation, but are quite different from that kind of creature",
+   "stance": "Aristotle denies that brutes can be temperate or intemperate, except metaphorically, because they lack deliberation and moral choice.",
+   "position": "difference",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book VII, chapter VI [830]",
+   "quote": "Brutishness is not so low in the scale as Vice, yet it is to be regarded with more fear",
+   "stance": "Aristotle holds that human vice is worse than brutishness because it corrupts the highest principle, so a bad man does far more harm than a brute.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book VII, chapter VII [836]",
+   "quote": "Endurance consists in continued resistance but Self-Control in actual mastery",
+   "stance": "Aristotle distinguishes self-control from endurance and ranks mastering temptation above merely resisting it.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book VII, chapter VII [837]",
+   "quote": "as the Scythian kings are constitutionally Soft, or the natural difference between the sexes.",
+   "stance": "Aristotle assumes that the sexes differ by nature in softness, so that such weakness is not blamed as a failure of self-control.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book VII, chapter VII [839]",
+   "quote": "of Imperfect Self-Control there are two forms, Precipitancy and Weakness",
+   "stance": "Aristotle divides incontinence into abandoning one's resolutions through passion and being swept away without ever having deliberated.",
+   "position": "weakness",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book VII, chapter VIII [841]",
+   "quote": "the former is incurable and the latter may be cured: for depravity is like chronic diseases",
+   "stance": "Aristotle holds that confirmed vice is remorseless, unnoticed by its victim and chronic, while incontinence is remorseful, acute and curable.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Book VII, chapter VIII [843]",
+   "quote": "neither in morals nor mathematics is it Reason which is apt to teach the principle; but Excellence, either natural or acquired by custom",
+   "stance": "Aristotle holds that the starting point of action is not taught by argument but held rightly through natural or habituated virtue, which vice destroys.",
+   "position": "practical",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book VII, chapter IX [848]",
+   "quote": "to be truthful was noble in his eyes and he had been persuaded by Ulysses to lie.",
+   "stance": "Aristotle holds that Neoptolemus abandoning his resolve for the noble pleasure of truthfulness is not incontinence.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book VII, chapter IX [847]",
+   "quote": "The man of Self-Control does not change by reason of passion and lust, yet when occasion so requires he will be easy of persuasion",
+   "stance": "Aristotle distinguishes self-control from obstinate clinging to opinion, which refuses reason for the pleasure of winning.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book VII, chapter IX [852]",
+   "quote": "the former has bad desires, the latter not; and the latter is so constituted as not even to feel pleasure contrary to his Reason",
+   "stance": "Aristotle holds that true temperance differs from self-control in having no bad desires to overcome.",
+   "position": "self-mastery",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book VII, chapter X [854]",
+   "quote": "it is not knowledge merely, but aptitude for action, which constitutes Practical Wisdom",
+   "stance": "Aristotle argues that no one can be both practically wise and incontinent, though a merely clever person can.",
+   "position": "phronesis",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book VII, chapter X [856]",
+   "quote": "like a community which makes all proper enactments, and has admirable laws, only does not act on them",
+   "stance": "Aristotle holds that the incontinent man chooses well and acts voluntarily but fails to carry out his choice, so he is only half bad.",
+   "position": "weakness",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book VII, chapter X [858]",
+   "quote": "custom is easier to change than nature, because the very resemblance of custom to nature is what constitutes the difficulty",
+   "stance": "Aristotle holds that habituated weakness is easier to cure than natural weakness, though habit is hard to change because it resembles nature.",
+   "position": "second-nature",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book VII, chapter XII [883]",
+   "quote": "For \"process etc.\" should be substituted \"active working of the natural state,\" for \"sensible\" \"unimpeded.\"",
+   "stance": "Aristotle rejects the view that pleasure is a process of becoming and defines it as the unimpeded activity of a natural state.",
+   "position": "completion",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VII, chapter XIII [893]",
+   "quote": "those who say that he who is being tortured on the wheel, or falls into great misfortunes is happy provided only he be good, they talk nonsense",
+   "stance": "Aristotle holds that happiness needs unimpeded activity and therefore bodily and external goods and some fortune, so virtue alone does not suffice.",
+   "position": "fortune",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book VII, chapter XIII [892]",
+   "quote": "So that the Chief Good may be Pleasure of some kind, though most Pleasures be (let us assume) low _per se_.",
+   "stance": "Aristotle argues that the unimpeded activity of a virtuous state is pleasure, so some pleasure may be the chief good.",
+   "position": "ranked",
+   "weight": 3,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book VII, chapter XIII [895]",
+   "quote": "what they pursue is, perhaps, not what they think nor what they would say they pursue, but really one and the same",
+   "stance": "Aristotle suggests that all creatures, through an instinct above themselves, may really be pursuing one and the same pleasure beneath their differing aims.",
+   "position": null,
+   "weight": 1,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book VII, chapter XIV [902]",
+   "quote": "the low bad man is such because he pursues the excess of them instead of those which are necessary",
+   "stance": "Aristotle holds that necessary bodily pleasures are good up to a point, and that vice lies in pursuing their excess and fleeing all pain.",
+   "position": "mean",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book VII, chapter XIV [904]",
+   "quote": "bodily Pleasure drives out Pain; and because Pain is felt in excess men pursue Pleasure in excess",
+   "stance": "Aristotle explains the false esteem for bodily pleasures by their use as violent remedies for pain, which look intense beside their contrary.",
+   "position": "ranked",
+   "weight": 2,
+   "part": 11,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book VII, para 912",
+   "quote": "The reason why no one and the same thing is invariably pleasant is that our nature is, not simple, but complex",
+   "stance": "Aristotle holds that no single thing always pleases us because our nature is composite and partly corruptible, whereas a simple nature would always enjoy the same activity.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VII, para 913",
+   "quote": "the Divinity feels Pleasure which is always one, _i.e._ simple: not motion merely but also motionlessness acts",
+   "stance": "Aristotle holds that God enjoys one simple, unchanging pleasure, since there is an activity of rest as well as of motion.",
+   "position": "mover",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book VII, para 914",
+   "quote": "for as the bad man is easily changeable, bad must be also the nature that craves change",
+   "stance": "Aristotle holds that the craving for change comes from a defect in our nature, which is neither simple nor good.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book VIII, ch. I, para 917",
+   "quote": "it is a thing most necessary for life, since no one would choose to live without friends",
+   "stance": "Aristotle holds that friendship is a virtue or bound up with virtue, and necessary to life in prosperity and adversity alike.",
+   "position": "friendship",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book VIII, ch. I, para 919",
+   "quote": "it seems to be implanted in us by Nature: as, for instance, in the parent towards the offspring",
+   "stance": "Aristotle observes that affection is natural between parents and offspring, among most animals, and between human beings generally.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book VIII, ch. I, para 920",
+   "quote": "Friendship seems to be the bond of Social Communities, and legislators seem to be more anxious to secure it than Justice even.",
+   "stance": "Aristotle holds that friendship, in the form of concord, binds political communities and is a chief aim of legislators.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book VIII, ch. I, para 921",
+   "quote": "where people are in Friendship Justice is not required; but, on the other hand, though they are just they need Friendship",
+   "stance": "Aristotle holds that friendship makes justice needless while the just still need friendship, and the truest justice partakes of it.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book VIII, ch. II, para 931",
+   "quote": "each individual feels Friendship not for what _is_ but for that which _conveys to his mind the impression of being_ good",
+   "stance": "Aristotle holds that people are drawn to what appears good to them, though what is truly the object of friendship will also appear so.",
+   "position": "end",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book VIII, ch. III, para 937",
+   "quote": "not in so far as the friend beloved _is_ but in so far as he is useful or pleasurable",
+   "stance": "Aristotle holds that friendships for utility or pleasure love the other only for what he provides, and so dissolve easily.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book VIII, ch. III, para 942",
+   "quote": "That then is perfect Friendship which subsists between those who are good and whose similarity consists in their goodness",
+   "stance": "Aristotle holds that perfect friendship is between good people who wish each other good for their own sakes, and it lasts because goodness lasts.",
+   "position": "friendship",
+   "weight": 3,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book VIII, ch. V, para 959",
+   "quote": "And the good, in loving their friend, love their own good",
+   "stance": "Aristotle holds that in loving a good friend each also loves his own good, with equal return of goodwill and pleasure.",
+   "position": "self-love",
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book VIII, ch. V, para 958",
+   "quote": "the entertaining the sentiment is like a feeling, but Friendship itself like a state",
+   "stance": "Aristotle distinguishes affection as a feeling from friendship as a settled state involving reciprocal moral choice.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book VIII, ch. VII, para 971",
+   "quote": "the better man, or the more profitable, and so forth, should be the object of a stronger feeling than he himself entertains",
+   "stance": "Aristotle holds that unequal friendships reach a kind of equality when affection is proportioned to each party's worth.",
+   "position": "proportional",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VIII, ch. VII, para 973",
+   "quote": "when one of the parties is very far separated (as a god from men), it cannot continue any longer",
+   "stance": "Aristotle holds that too great a distance in excellence, as between gods and men, rules out friendship.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book VIII, ch. VIII, para 976",
+   "quote": "men seem to choose honour, not for its own sake, but incidentally",
+   "stance": "Aristotle holds that honour is sought for hoped-for benefits or for confirmation of one's goodness, so friendship, choiceworthy in itself, is higher.",
+   "position": null,
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book VIII, ch. VII, para 969",
+   "quote": "the Friendship between parents and children is not the same as between ruler and the ruled",
+   "stance": "Aristotle holds that household relations of unequals each have their own friendship and duties, matching the different work and excellence of each party.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book VIII, ch. IX, para 984",
+   "quote": "the Justice naturally increases with the degree of Friendship, as being between the same parties and of equal extent",
+   "stance": "Aristotle holds that what justice requires varies with the closeness of the community, so wrongs against intimates are graver.",
+   "position": "due",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book VIII, ch. IX, para 986",
+   "quote": "the aim of this is, not merely the expediency of the moment but, for life and at all times",
+   "stance": "Aristotle holds that all lesser communities are parts of the political community, which aims at the advantage of the whole of life.",
+   "position": "natural",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book VIII, ch. X, paras 989-990",
+   "quote": "Of Political Constitutions there are three kinds; and equal in number are the deflections from them",
+   "stance": "Aristotle classes constitutions as kingship, aristocracy and timocracy, each with a corrupt form, ranking monarchy best and timocracy worst.",
+   "position": "regime",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book VIII, ch. X, paras 991-992",
+   "quote": "the Despot looks to his own advantage, but the King to that of his subjects",
+   "stance": "Aristotle holds that despotism is the corruption of kingship, ruling for self-interest, and the worst because it is opposite to the best.",
+   "position": "worst",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "oligarchy",
+   "where": "Book VIII, ch. X, para 993",
+   "quote": "giving either all that is good, or the greatest share, to themselves; and the offices to the same persons always",
+   "stance": "Aristotle holds that aristocracy decays into oligarchy when rulers distribute unfairly, idolise wealth and keep the offices to themselves.",
+   "position": "decay",
+   "weight": 2,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book VIII, ch. X, para 994",
+   "quote": "Democracy is the least vicious of all, since herein the form of the constitution undergoes least change.",
+   "stance": "Aristotle holds that democracy, the deviation from timocracy, is the least bad of the corrupt constitutions.",
+   "position": null,
+   "weight": 1,
+   "part": 12,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book VIII, ch. X, ¶996",
+   "quote": "the Communion between a Father and his Sons presents the figure of Kingship, because the children are the Father's care",
+   "stance": "Aristotle holds that kingship is modelled on paternal rule, which cares for the ruled, unlike the Persian father who treats sons as slaves.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book VIII, ch. X, ¶996",
+   "quote": "Between Husband and Wife the relation takes the form of Aristocracy, because he rules by right and in such points only",
+   "stance": "Household relations mirror constitutions: a husband should rule by merit in his own sphere and leave the wife what befits her, lest the relation turn oligarchic.",
+   "position": "household",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book VIII, ch. X, ¶996",
+   "quote": "he rules by right and in such points only as the Husband should, and gives to the Wife all that befits her",
+   "stance": "Aristotle holds that the husband rightly rules as the better party, though only within limits, and a wife ruling through inherited wealth does not rule by goodness.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book VIII, ch. XI, ¶999",
+   "quote": "Attendant then on each form of Political Constitution there plainly is Friendship exactly co-extensive with the principle of Justice",
+   "stance": "Friendship and justice extend equally far in each constitution and relationship, and both are proportioned to the parties' relative standing.",
+   "position": null,
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book VIII, ch. XI, ¶1003",
+   "quote": "a slave as such is an animate tool, a tool an inanimate slave. _Quâ_ slave, then, there is no Friendship towards him, only _quâ_ man",
+   "stance": "Aristotle holds that there is no friendship or justice with a slave as slave, a living tool, though there can be with him as a human being.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book VIII, ch. XI, ¶1003",
+   "quote": "in Despotism there is little or no Friendship. For generally wherever the ruler and the ruled have nothing in common there is no Friendship",
+   "stance": "Despotism is the most perverted constitution, with scarcely any friendship or justice because ruler and ruled share nothing.",
+   "position": "worst",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Book VIII, ch. XI, ¶1003",
+   "quote": "but in Democracies they are most considerable because they who are equal have much in common.",
+   "stance": "Among the deviant constitutions democracy allows the most friendship and justice, since equals have much in common.",
+   "position": "equality",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book VIII, ch. XII, ¶1006",
+   "quote": "parents, I mean, love their children as being a part of themselves, children love their parents as being themselves somewhat derived from them",
+   "stance": "All kinship friendship derives from the parental bond, grounded in common origin and strengthened by time and shared upbringing.",
+   "position": "love",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book VIII, ch. XII, ¶1013",
+   "quote": "man being by nature disposed to pair, more than to associate in Communities",
+   "stance": "Marriage is a natural friendship, prior to the political community, joining divided labour, usefulness, pleasure and possibly virtue, with children as a bond.",
+   "position": "marriage",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book VIII, ch. XII, ¶1013",
+   "quote": "human creatures cohabit not merely for the sake of procreation but also with a view to life in general",
+   "stance": "Humans share procreation with other animals but are by nature pairing beings whose cohabitation serves the whole of life.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VIII, ch. XIII, ¶1027",
+   "quote": "herein the motive of the doer seems to be the proper standard, since virtue and moral character depend principally on motive.",
+   "stance": "In friendships of goodness a kindness is measured by the giver's intention, because virtue and character depend chiefly on motive.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book VIII, ch. XIV, ¶1032",
+   "quote": "respect being the reward of goodness and beneficence, profit being the aid of need.",
+   "stance": "In unequal friendships and in politics the superior or benefactor should receive honour and the needy gain, keeping due proportion.",
+   "position": "prize",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book VIII, ch. XIV, ¶1035",
+   "quote": "now a son can never, by anything he has done, fully requite the benefits first conferred on him by his father",
+   "stance": "A son is always his father's debtor and so may never disown him, though a father may disown a son.",
+   "position": "filial",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book IX, ch. I, ¶1039",
+   "quote": "in this case a common measure has been provided in money, and to this accordingly all things are referred and by this are measured",
+   "stance": "In exchange between dissimilar parties, money provides a common measure that allows proportionate return.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IX, ch. I, ¶1039",
+   "quote": "the parties loved not one another but qualities in one another which are not permanent, and so neither are the Friendships",
+   "stance": "Attachments based on pleasure or utility dissolve with those qualities, while friendship based on character lasts.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book IX, ch. I, ¶1045",
+   "quote": "for here the value of the commodity cannot be measured by money, and, in fact, an exactly equivalent price cannot be set",
+   "stance": "Instruction in philosophy has no money equivalent, so the learner repays as he can, as with gods or parents, unlike what the Sophists charge for.",
+   "position": null,
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book IX, ch. II, ¶1052",
+   "quote": "since the claims of parents, brothers, companions, and benefactors, are all different, we must give to each what belongs to and befits each.",
+   "stance": "Obligations differ by relationship and admit no exact universal rule; debts generally come first, but nobility or necessity may outweigh them.",
+   "position": "station",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book IX, ch. II, ¶1052",
+   "quote": "all statements regarding feelings and actions can be definite only in proportion as their object-matter is so",
+   "stance": "Ethical statements can be no more precise than their subject matter allows.",
+   "position": "limits",
+   "weight": 1,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IX, ch. III, ¶1061",
+   "quote": "it is not everything which is the object-matter of Friendship, but only that which is good; and so there is no obligation",
+   "stance": "Only the good is lovable, so one may leave a friend who proves incurably depraved, after trying to reform him if amendment is possible.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IX, ch. IV, ¶1068",
+   "quote": "the friendly feelings which are exhibited towards our friends, and by which Friendships are characterised, seem to have sprung out of those",
+   "stance": "The marks of friendship derive from the good person's relation to himself, and a friend is another self.",
+   "position": "self-love",
+   "weight": 3,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book IX, ch. IV, ¶1070",
+   "quote": "for the sake of his Intellectual Principle which is generally thought to be a man's Self.",
+   "stance": "Aristotle identifies each person's self chiefly with the intellect, and the good person is unified and at home with that self.",
+   "position": "true-self",
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IX, ch. IV, ¶1070",
+   "quote": "For he is at unity in himself, and with every part of his soul he desires the same objects",
+   "stance": "The good person is inwardly harmonious, free of regret, and serves as the measure for others.",
+   "position": null,
+   "weight": 2,
+   "part": 13,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book IX, ch. IV, ¶1074",
+   "quote": "their soul is, as it were, rent by faction, and the one principle, by reason of the depravity in them, is grieved",
+   "stance": "Aristotle holds that the wicked are divided against themselves, dragged opposite ways by two principles in the soul and filled with remorse.",
+   "position": "divided",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IX, ch. IV, ¶1075",
+   "quote": "it is a man's duty to flee from wickedness with all his might and to strive to be good",
+   "stance": "Aristotle argues that vice is wretched because it bars friendship even with oneself, so one must strive to be good.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IX, ch. V, ¶1077",
+   "quote": "just as pleasure, received through the sight, is the commencement of Love: for no one falls in love without being first pleased",
+   "stance": "Aristotle holds that goodwill begins friendship as pleasure in sight begins love, though neither is yet the thing it starts.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book IX, ch. VI, ¶1083",
+   "quote": "Thus Unity of Sentiment is plainly a social Friendship, as it is also said to be",
+   "stance": "Aristotle holds that concord, agreement on practical matters of common interest, is the friendship that binds a political community.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book IX, ch. VI, ¶1085",
+   "quote": "desiring as they do unfair advantage in things profitable while they shirk labour and service for the common good",
+   "stance": "Aristotle holds that bad people destroy the common good by grasping at gain and shirking public service, so they fall into quarrels.",
+   "position": "civic-virtue",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book IX, ch. VII, ¶1090",
+   "quote": "every one, I mean, feels more affection for his own work than that work possibly could for him if it were animate",
+   "stance": "Aristotle holds that makers, poets above all, love their works as their own children, as benefactors love those they help.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Book IX, ch. VII, ¶1091",
+   "quote": "existence is to all a thing choiceworthy and an object of affection; now we exist by acts of working",
+   "stance": "Aristotle holds that we exist in activity, so a maker loves his work because it shows in act what he was potentially, and he loves existence.",
+   "position": "becoming",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book IX, ch. VII, ¶1097",
+   "quote": "the female parents are most fond of their offspring; for their part in producing them is attended with most labour",
+   "stance": "Aristotle holds that mothers love their children most because bearing them costs most labour and they are surer the children are theirs.",
+   "position": "love",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IX, ch. VIII, ¶1099",
+   "quote": "he is specially a friend to himself and so he is bound to love himself the most",
+   "stance": "Aristotle reports the argument that friendly feelings derive from those toward oneself, so a person ought to love himself most.",
+   "position": "self-love",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book IX, ch. VIII, ¶1105",
+   "quote": "this Principle does, either entirely or specially constitute the individual man, and that the good man specially loves this",
+   "stance": "Aristotle holds that a person is above all his intellect, and the good man's self-love is love of this ruling part.",
+   "position": "true-self",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IX, ch. VIII, ¶1108",
+   "quote": "he will prefer a brief and great joy to a tame and enduring one, and to live nobly for one year",
+   "stance": "Aristotle holds that the good man will give up wealth, office and even life for friends and country, taking the noble as the greater good for himself.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book IX, ch. IX, ¶1115",
+   "quote": "man being a social animal and formed by nature for living with others",
+   "stance": "Aristotle argues that since humans are by nature social, even the happy person would not choose all goods in solitude and needs friends.",
+   "position": "political",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book IX, ch. IX, ¶1117-1118",
+   "quote": "Happiness is a kind of Working; now Working plainly is something that must come into being, not be already there",
+   "stance": "Aristotle argues that because happiness is activity, the happy person needs good friends whose actions he can contemplate and with whom activity is more continuous.",
+   "position": "activity",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Book IX, ch. IX, ¶1120",
+   "quote": "there is a faculty which reflects upon and perceives the fact that we are working, so that we can perceive that we perceive",
+   "stance": "Aristotle holds that in perceiving and thinking we are aware that we do so, and thereby aware that we exist.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IX, ch. IX, ¶1122",
+   "quote": "the good man is to his friend as to himself, friend being but a name for a second Self",
+   "stance": "Aristotle holds that a friend is a second self whose existence is choiceworthy like one's own, shared by living together in words and thoughts.",
+   "position": "friendship",
+   "weight": 3,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book IX, ch. X, ¶1126",
+   "quote": "you cannot make one out of ten men, and if you increase the number to one hundred thousand",
+   "stance": "Aristotle holds that a political community, like a circle of friends, has limits of size below and above which it is no longer one.",
+   "position": "small",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book IX, ch. X, ¶1129",
+   "quote": "love being a kind of excessive Friendship which implies but one object",
+   "stance": "Aristotle holds that intimate friendship, and still more love, can extend only to very few, because strong feeling is limited in its objects.",
+   "position": "friendship",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book IX, ch. XI, ¶1136",
+   "quote": "women, it is true, and men who resemble women, like to have others to groan with them",
+   "stance": "Aristotle contrasts manly restraint, which spares friends one's pain, with the wish for fellow mourners that he ascribes to women and womanish men.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book IX, ch. XII, ¶1146",
+   "quote": "they improve also, as it seems, by repeated acts, and by mutual correction, for they receive impress from one another",
+   "stance": "Aristotle holds that companionship shapes character, making the wicked worse and the good better through shared acts and mutual correction.",
+   "position": null,
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book X, ch. I, ¶1150",
+   "quote": "to like and dislike what one ought is judged to be most important for the formation of good moral character",
+   "stance": "Aristotle holds that the young are steered by pleasure and pain, and that learning to like and dislike rightly is central to forming character.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book X, ch. I, ¶1152-1153",
+   "quote": "in matters respecting men's feelings and actions theories are less convincing than facts",
+   "stance": "Aristotle rejects overstating the case against pleasure for moral effect, since only accounts that agree with facts persuade people to live by them.",
+   "position": null,
+   "weight": 1,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book X, ch. II, ¶1155",
+   "quote": "Eudoxus thought Pleasure to be the Chief Good because he saw all, rational and irrational alike, aiming at it",
+   "stance": "Aristotle reports Eudoxus's argument that pleasure is the chief good because all creatures aim at it.",
+   "position": "highest",
+   "weight": 2,
+   "part": 14,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book X, chapter II, [1158]",
+   "quote": "that is most choiceworthy which we choose, not by reason of, or with a view to, anything further; and that Pleasure is confessedly of this kind",
+   "stance": "Aristotle reports Eudoxus's argument that Pleasure is the Good because it is chosen for itself and nobody asks its further purpose.",
+   "position": "highest",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book X, chapter II, [1162]",
+   "quote": "what all aim at is not necessarily good,\" I confess I cannot see much in what they say, because what all _think_ we say _is_.",
+   "stance": "Aristotle rejects the denial that what all aim at is good, holding that universal opinion is as dependable a ground as any.",
+   "position": "end",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Book X, chapter II, [1163]",
+   "quote": "men do plainly avoid the one as bad and choose the other as good, and so there is a complete opposition.",
+   "stance": "Aristotle holds that pleasure and pain are true opposites as good and bad, not two evils set against something indifferent.",
+   "position": "contraries",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book X, chapter III, [1175]",
+   "quote": "may we not say that Pleasures differ in kind? those derived from honourable objects, for instance are different from those arising from disgraceful ones",
+   "stance": "Aristotle answers the objection from disgraceful pleasures by holding that pleasures differ in kind according to their sources.",
+   "position": "ranked",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book X, chapter III, [1179]",
+   "quote": "as seeing, remembering, knowing, possessing the various Excellences; and the fact that Pleasures do follow on these naturally makes no difference",
+   "stance": "Aristotle holds that the excellences and knowing are worth choosing even if no pleasure followed, so pleasure is not the Chief Good.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book X, chapter IV, [1184]",
+   "quote": "all Movement takes place in time of certain duration and has a certain End to accomplish",
+   "stance": "Aristotle holds that movement is incomplete until its end is reached over time, unlike seeing or pleasure, which are whole at any moment.",
+   "position": "potency-act",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book X, chapter IV, [1189]",
+   "quote": "of Pleasure the whole nature is complete at any given moment: it is plain then that Pleasure and Movement must be different",
+   "stance": "Aristotle denies that pleasure is a movement or generation, since it is a whole complete at every instant.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book X, chapter IV, [1195]",
+   "quote": "Pleasure perfects the act of Working not in the way of an inherent state but as a supervening finish",
+   "stance": "Aristotle holds that pleasure completes activity as a supervening finish, like the bloom on those in their prime.",
+   "position": "completion",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book X, chapter IV, [1197]",
+   "quote": "all aim likewise at Life and Life is an act of Working, and every man works at and with those things",
+   "stance": "Aristotle holds that life is activity, choiceworthy in itself and perfected by pleasure.",
+   "position": "soul-life",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book X, chapter IV, [1196]",
+   "quote": "at first the mind is roused and works on these Objects with its powers at full tension",
+   "stance": "Aristotle explains that pleasure in new things fades because the mind's activity grows careless after its first full exertion.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book X, chapter V, [1206]",
+   "quote": "each animal has a Pleasure proper to itself, as it has a proper Work",
+   "stance": "Aristotle holds that each species has its own pleasure following its own function, as an ass prefers hay to gold.",
+   "position": "kinds",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book X, chapter V, [1208]",
+   "quote": "Virtue, that is, the Good man, in that he is such, is the measure of everything",
+   "stance": "Aristotle holds that the good man is the measure of which things are truly pleasant, others' tastes being corrupted.",
+   "position": null,
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book X, chapter VI, [1213]",
+   "quote": "we must rank Happiness among those choiceworthy for their own sakes and not among those which are so with a view to something further",
+   "stance": "Aristotle holds that happiness is not a state but a self-sufficient activity chosen for its own sake.",
+   "position": "activity",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book X, chapter VI, [1218]",
+   "quote": "the very notion is absurd of the End being amusement, and of one's toiling and enduring hardness all one's life long",
+   "stance": "Aristotle denies that happiness consists in amusement, which is only rest taken for the sake of further activity.",
+   "position": "activity",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book X, chapter VI, [1221]",
+   "quote": "Happiness no one supposes a slave to share except so far as it is implied in life",
+   "stance": "Aristotle holds that a slave can enjoy bodily pleasures but has no share in happiness.",
+   "position": null,
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book X, chapter VII, [1223]",
+   "quote": "the Working of this in accordance with its own proper Excellence must be the perfect Happiness.",
+   "stance": "Aristotle holds that perfect happiness is the contemplative activity of the best and most divine principle in us, the intellect.",
+   "position": "contemplation",
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book X, chapter VII, [1229]",
+   "quote": "we toil that we may rest, and war that we may be at peace.",
+   "stance": "Aristotle holds that war is chosen only for the sake of peace, and that one who sought it for itself would be a bloodthirsty villain.",
+   "position": "peace-order",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book X, chapter VII, [1231]",
+   "quote": "Yet must we not give ear to those who bid one as man to mind only man's affairs, or as mortal only mortal things",
+   "stance": "Aristotle urges that humans should, so far as they can, make themselves like immortals by living according to the divine principle in them.",
+   "position": null,
+   "weight": 3,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book X, chapter VII, [1232]",
+   "quote": "this Principle would seem to constitute each man's \"Self,\" since it is supreme and above all others in goodness",
+   "stance": "Aristotle holds that the intellect, the highest principle in us, is what each person most truly is.",
+   "position": "true-self",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book X, chapter VIII, [1236]",
+   "quote": "the Principles of Practical Wisdom are in accordance with the Moral Virtues and these are right when they accord with Practical Wisdom.",
+   "stance": "Aristotle holds that practical wisdom and moral virtue depend on each other and belong to our composite, passionate nature.",
+   "position": "phronesis",
+   "weight": 1,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book X, chapter VIII, [1239]",
+   "quote": "the liberal man must have money to do his liberal actions with, and the just man to meet his engagements",
+   "stance": "Aristotle holds that moral virtue needs external goods for its exercise, whereas contemplation needs few and may be hindered by them.",
+   "position": "external",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book X, chapter VIII, [1243]",
+   "quote": "if from a living being you take away Action, still more if Creation, what remains but Contemplation?",
+   "stance": "Aristotle argues that the gods' blessed activity cannot be moral action or making, so it must be contemplation.",
+   "position": "mover",
+   "weight": 2,
+   "part": 15,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book X, ch. VIII, para 1245",
+   "quote": "of the other animals none is happy because it in no way shares in Contemplative Speculation.",
+   "stance": "Aristotle holds that animals cannot be happy because they have no share in contemplation, which gods have fully and humans in some measure.",
+   "position": "difference",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book X, ch. VIII, para 1246",
+   "quote": "Happiness then is co-extensive with this Contemplative Speculation, and in proportion as people have the act of Contemplation",
+   "stance": "Aristotle concludes that happiness extends exactly as far as contemplation, which is precious in itself.",
+   "position": "contemplation",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book X, ch. VIII, para 1248",
+   "quote": "it is quite possible to act nobly without being ruler of sea and land, since even with moderate means",
+   "stance": "Happiness needs external goods, including health and nourishment, but only in moderation, since virtuous action does not require great possessions.",
+   "position": "external",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book X, ch. VIII, para 1252",
+   "quote": "truth, in matters of moral action, is judged from facts and from actual life, for herein rests the decision.",
+   "stance": "Aristotle holds that ethical theories, even those of the wise, must be tested against the facts of life and rejected as mere theory if they clash.",
+   "position": "practical",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book X, ch. VIII, para 1253",
+   "quote": "it must be reasonable to think that they take pleasure in what is best and most akin to themselves",
+   "stance": "If the gods care for human affairs, as is thought, they would favour and reward those who honour pure intellect, which is most akin to them.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book X, ch. VIII, para 1253",
+   "quote": "the man of Science chiefly combines all these: he is therefore dearest to the Gods, and it is probable",
+   "stance": "Aristotle holds that the person devoted to intellectual knowledge is dearest to the gods and probably the happiest.",
+   "position": "highest",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book X, ch. IX, para 1256",
+   "quote": "in matters of moral action mere Speculation and Knowledge is not the real End but rather Practice",
+   "stance": "Knowing about virtue is not enough; one must strive to possess and exercise it.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Book X, ch. IX, para 1257",
+   "quote": "they as plainly are powerless to guide the mass of men to Virtue and goodness",
+   "stance": "Argument can stimulate well-disposed youths but cannot make the many good, since they are moved by fear and passion rather than shame.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book X, ch. IX, para 1260",
+   "quote": "it may be necessary for the mind of the disciple to have been previously prepared for liking and disliking as he ought",
+   "stance": "Teaching takes effect only on a character already trained by habit to love the noble, as soil must be prepared for seed.",
+   "position": "habituation",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book X, ch. IX, para 1260",
+   "quote": "in fact, generally, passion is not thought to yield to Reason but to brute force.",
+   "stance": "Someone living by passion cannot hear or understand dissuading argument, so passion must be checked by other than words.",
+   "position": "trained",
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book X, ch. IX, para 1260",
+   "quote": "the food, and manner of living generally, ought to be the subject of legal regulation, because things when become habitual",
+   "stance": "Lawful regulation of upbringing is needed because self-mastery, unpleasant at first to the young, ceases to be so once habitual.",
+   "position": "virtue",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book X, ch. IX, para 1261-1262",
+   "quote": "the mass of men are amenable to compulsion rather than Reason, and to punishment rather than to a sense of honour.",
+   "stance": "Laws must cover the whole of life with penalties for the many; some hold the better sort should be exhorted, the baser chastised and the incurable expelled.",
+   "position": "deterrence",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book X, ch. IX, para 1264",
+   "quote": "the Law has power to compel, since it is a declaration emanating from Practical Wisdom and Intellect.",
+   "stance": "Law, unlike paternal command, has compulsory power as an expression of reason, and is not resented as individuals who oppose our impulses are.",
+   "position": "reason",
+   "weight": 3,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book X, ch. IX, para 1265-1266",
+   "quote": "the best thing would be that there should be a right Public System and that we should be able to carry it out",
+   "stance": "Moral upbringing is properly a public concern, though where states neglect it individuals must undertake it for their children and friends.",
+   "position": null,
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book X, ch. IX, para 1267",
+   "quote": "there you have, to begin with, people who have affection and are naturally obedient to the authority which controls them.",
+   "stance": "A father's commands and household customs have special force because of kinship, benefits, affection and natural obedience.",
+   "position": "love",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book X, ch. IX, para 1269",
+   "quote": "some people are thought to doctor themselves best though they would be wholly unable to administer relief to others.",
+   "stance": "Experience can treat a particular case well without science, but mastery of an art such as medicine requires knowledge of general principles.",
+   "position": "art",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book X, ch. IX, para 1274",
+   "quote": "they alone, who have practical knowledge of a thing, can judge the performances rightly",
+   "stance": "Only those with practical knowledge can judge works and select laws well; the unlearned can at most tell whether the result is good.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book X, ch. IX, para 1271-1275",
+   "quote": "they who would acquire a knowledge of Statesmanship must have in addition practice.",
+   "stance": "Statesmanship cannot be got from Sophists or collections of laws alone; it needs practice and the judgment to use such collections.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 16,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book X, ch. IX, para 1276",
+   "quote": "that thus what we may call Human Philosophy may be completed as far as in us lies.",
+   "stance": "Aristotle holds that the philosophy of human affairs is incomplete without an inquiry into legislation and constitutions, building on predecessors and collected polities.",
+   "position": null,
+   "weight": 1,
+   "part": 16,
+   "found": true
+  }
+ ]
+}
