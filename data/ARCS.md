@@ -44,6 +44,6 @@ One JSON file, an array with one object per idea:
 
 ## Check
 
-Run `node scripts/check-arcs.mjs data/arcs/<your-file>.json <idea ids…>` from `/home/user/syntopicon`
+Run `node scripts/check-arcs.mjs data/arcs/<your-file>.json <idea ids…>` from the project folder
 and fix everything it reports until it prints OK. Write only your own file. Do not edit any other
 file in the project.

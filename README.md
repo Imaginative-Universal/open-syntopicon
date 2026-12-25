@@ -40,6 +40,10 @@ python3 -m http.server 8000 --directory site
 The site is plain HTML, CSS and JavaScript modules with no build step. It loads D3 from cdnjs and
 three typefaces from Google Fonts; everything else is in `site/`.
 
+## Publishing
+
+Each push to `main` publishes `site/` to GitHub Pages through `.github/workflows/pages.yml`.
+
 ## Extending it
 
 - **Add a book.** Add a line to `data/works.txt`, then add its entries to a file in
