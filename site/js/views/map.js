@@ -422,7 +422,7 @@ export function mount(root) {
     ];
   }
   function ideaTip(idea) {
-    const terms = db.lexicon.filter((t) => t.ideas.includes(idea.id) && t.lang !== 'eng').slice(0, 3);
+    const terms = db.lexicon.filter((t) => t.ideas.includes(idea.id)).slice(0, 3);
     return [h('p', h('strong', idea.name)), h('p.dimmer', idea.gloss),
       h('p.dimmer', `${plural(ideaCount(idea.id), 'book')}${terms.length ? `. ${terms.map((t) => (t.translit ? `${t.term} (${t.translit})` : t.term)).join(', ')}` : ''}`)];
   }

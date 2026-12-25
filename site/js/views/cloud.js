@@ -12,10 +12,10 @@ const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 const cache = { key: null, nodes: null };
 const view = { yaw: 0.5, tilt: -0.18, zoom: 1, panX: 0, panY: 0, paused: false, seen: false };
 
-/** The word an idea goes by in another language: the most cited one no larger idea has taken. */
+/** The authors' own word for an idea, English included: the most cited one no larger idea has taken. */
 function nativeTerm(ideaId, taken) {
   const uses = (t) => (db.byTerm.get(t.id) ?? []).length;
-  return termsOfIdea(ideaId).filter((t) => t.lang !== 'eng' && !taken.has(t.term)).sort((a, b) => uses(b) - uses(a))[0] ?? null;
+  return termsOfIdea(ideaId).filter((t) => !taken.has(t.term)).sort((a, b) => uses(b) - uses(a))[0] ?? null;
 }
 
 // ---------- placing ----------
