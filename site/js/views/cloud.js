@@ -99,7 +99,7 @@ export function createCloud(host, canvas, { selected, picked, on }) {
   function readTheme() {
     const css = getComputedStyle(document.documentElement), get = (k) => css.getPropertyValue(k).trim();
     color = { ink: get('--color-ink'), sheet: get('--color-sheet'), accent: get('--color-accent'), mark: get('--color-mark'), mark2: get('--color-mark-2'), tie: get('--color-tie') };
-    face = { display: `600 ${REF}px ${get('--font-display')}`, body: `400 ${REF}px ${get('--font-body')}`, book: `500 ${REF}px ${get('--font-display')}` };
+    face = { display: `600 ${REF}px ${get('--font-display')}`, body: `400 ${REF}px ${get('--font-native')}`, book: `500 ${REF}px ${get('--font-display')}` };
   }
   function measure() {
     words = selected().words;

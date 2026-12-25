@@ -4,6 +4,7 @@
 import { h, fold, yearOf, plural, spell, KINDS, LINK_VERB } from '../util.js';
 import { db, state, isActive, byLists, setWorkActive, togglePick, setPick, entriesOfWork, entriesOfIdea, kinOf, repliesFrom, repliesTo,
   langName, workLabel, authorShort, byline, activeIds } from '../store.js';
+import { dropdown, segmented, field } from '../controls.js';
 import { entryCard, editionsOf, librarySearches, outLink } from '../parts.js';
 
 const ui = { q: '', kind: 'all', show: 'all', sort: 'year', dir: 1, focus: null };
@@ -32,13 +33,11 @@ function table(root) {
   const count = h('p.small.muted');
   const search = h('input', { type: 'search', id: 'book-filter', placeholder: 'Title, author, language or place', value: ui.q, autocomplete: 'off' });
   search.addEventListener('input', () => { ui.q = search.value; draw(); });
-  const kind = h('select', { id: 'book-kind' }, h('option', { value: 'all' }, 'Every kind'),
-    Object.entries(KINDS).map(([id, name]) => h('option', { value: id, selected: ui.kind === id }, name)));
-  kind.addEventListener('change', () => { ui.kind = kind.value; draw(); });
-  const seg = h('div.seg', { role: 'group', 'aria-label': 'Show' });
-  const drawSeg = () => seg.replaceChildren(...[['all', 'All'], ['in', 'In the canon'], ['out', 'Left out']].map(([id, label]) =>
-    h('button', { type: 'button', 'aria-pressed': String(ui.show === id), onclick: () => { ui.show = id; drawSeg(); draw(); } }, label)));
-  drawSeg();
+  const kind = dropdown({ id: 'book-kind', label: 'Kind', value: ui.kind,
+    options: [{ value: 'all', text: 'Every kind', count: db.works.length },
+      ...Object.entries(KINDS).map(([id, name]) => ({ value: id, text: name, count: db.works.filter((w) => w.kind === id).length }))],
+    onchange: (v) => { ui.kind = v; draw(); } });
+  const seg = segmented('Show', [['all', 'All'], ['in', 'In the canon'], ['out', 'Left out']], ui.show, (v) => { ui.show = v; draw(); });
 
   function draw() {
     const q = fold(ui.q.trim());
@@ -84,8 +83,8 @@ function table(root) {
       h('p', 'Every book in the index and the lists that include it. The reading lists above add or remove books in bulk. The checkboxes here add or remove one book at a time.')),
     h('div.controls',
       h('label.ctl', { for: 'book-filter' }, h('span', 'Find a book'), search),
-      h('label.ctl', { for: 'book-kind' }, h('span', 'Kind'), kind),
-      h('div.ctl', h('span', 'Show'), seg)),
+      field('Kind', kind),
+      field('Show', seg)),
     count, wrap));
   draw();
   return Object.assign(() => {}, { onPick: draw });

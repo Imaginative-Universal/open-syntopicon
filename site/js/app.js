@@ -2,6 +2,7 @@
 
 import { h, $, fill, plural, tip } from './util.js';
 import { db, load, state, subscribe, toggleCanon, setCanons, activeWorks, handEdits, clearHandEdits, togglePick, setPick, workLabel } from './store.js';
+import { slider } from './controls.js';
 import * as map from './views/map.js';
 import * as compare from './views/compare.js';
 import * as ideas from './views/ideas.js';
@@ -38,9 +39,12 @@ function show({ keepScroll = false } = {}) {
   for (const a of document.querySelectorAll('.views a')) {
     if (a.dataset.view === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   }
+  placeTab();
   drawTray();
   if (keepScroll) scrollTo(0, y); else scrollTo(0, 0);
 }
+
+const placeTab = slider($('.views'), () => $('.views [aria-current]'));
 
 // ---------- canon bar ----------
 
@@ -52,24 +56,25 @@ function drawCanonBar() {
   const total = () => [h('strong', activeWorks().length), ` of ${db.works.length} books`];
   const actions = () => [
     edits ? h('span', `${plural(edits, 'book')} changed by hand, `, h('button.linkish', { type: 'button', onclick: clearHandEdits }, 'undo')) : null,
-    h('button.linkish', { type: 'button', onclick: () => setCanons(db.canons.map((c) => c.id)) }, 'All lists'),
-    h('button.linkish', { type: 'button', onclick: () => setCanons(['g1']) }, 'Only 1952'),
+    h('button', { type: 'button', onclick: () => setCanons(db.canons.map((c) => c.id)) }, 'All lists'),
+    h('button', { type: 'button', onclick: () => setCanons(['g1']) }, 'Only 1952'),
     h('a', { href: '#books' }, 'Choose book by book'),
   ];
-  fill($('#canon-actions'), actions());
+  fill($('#canon-actions'), h('p.canon-count', total()), actions());
   // On a narrow screen the lists fold behind one line; `open` survives a redraw.
   const toggle = h('button.canon-toggle', { type: 'button', 'aria-expanded': String(bar.classList.contains('open')), 'aria-controls': 'canon-lists',
     onclick: () => toggle.setAttribute('aria-expanded', String(bar.classList.toggle('open'))) }, h('b', total()), h('span', 'Reading lists'));
+  const held = document.activeElement?.closest?.('.list-chip')?.dataset.list;
   bar.replaceChildren(
     toggle,
-    h('p.canon-count', total()),
     h('div.canon-lists', { role: 'group', id: 'canon-lists', 'aria-label': 'Reading lists' },
       db.canons.map((c) => h('button.list-chip', {
-        type: 'button', 'aria-pressed': String(state.canons.has(c.id)), title: `${c.long}. ${c.note}`,
+        type: 'button', role: 'checkbox', 'aria-checked': String(state.canons.has(c.id)), 'data-list': c.id, title: `${c.long}. ${c.note}`,
         onclick: () => toggleCanon(c.id),
       }, c.name, h('span.n', counts.get(c.id))))),
     h('div.canon-actions', actions()),
   );
+  if (held) bar.querySelector(`[data-list="${held}"]`)?.focus({ preventScroll: true });
 }
 
 // ---------- comparison tray ----------

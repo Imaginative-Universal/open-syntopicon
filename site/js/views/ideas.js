@@ -3,6 +3,7 @@
 
 import { h, s, fold, year, yearOf, plural, ERAS, eraOf, LINK_VERB, LINK_GLOSS, timeAxis, yearTicks, tip, debounce, reducedMotion } from '../util.js';
 import { db, activeIds, entriesOfIdea, ideaCount, termsOfIdea, langRank, langName, authorShort, cite } from '../store.js';
+import { dropdown, segmented, field } from '../controls.js';
 import { entryCard } from '../parts.js';
 
 const FAMILIES = [
@@ -22,10 +23,7 @@ function index(root) {
   const body = h('div.sheet');
   const search = h('input', { type: 'search', id: 'idea-filter', placeholder: 'Justice, dao, Geist…', value: ui.q, autocomplete: 'off' });
   search.addEventListener('input', () => { ui.q = search.value; draw(); });
-  const seg = h('div.seg', { role: 'group', 'aria-label': 'Order' });
-  const drawSeg = () => seg.replaceChildren(...[['family', 'By family'], ['az', 'A to Z'], ['count', 'Most discussed']].map(([id, label]) =>
-    h('button', { type: 'button', 'aria-pressed': String(ui.order === id), onclick: () => { ui.order = id; drawSeg(); draw(); } }, label)));
-  drawSeg();
+  const seg = segmented('Order', [['family', 'By family'], ['az', 'A to Z'], ['count', 'Most discussed']], ui.order, (v) => { ui.order = v; draw(); });
 
   const row = (i, max) => {
     const n = ideaCount(i.id);
@@ -63,7 +61,7 @@ function index(root) {
       h('p', `Adler’s 102 Great Ideas, and ${added} more needed for the books added since, marked +. Each bar counts the books in the current canon that treat the idea. Open an idea to see how it was treated over time.`)),
     h('div.controls',
       h('label.ctl', { for: 'idea-filter' }, h('span', 'Find an idea, in English or its own language'), search),
-      h('div.ctl', h('span', 'Order'), seg)),
+      field('Order', seg)),
     body));
   return () => {};
 }
@@ -86,8 +84,8 @@ function trace(root, id) {
   // header
   const sorted = [...db.ideas].sort((a, b) => a.name.localeCompare(b.name));
   const at = sorted.indexOf(idea), prev = sorted[at - 1], next = sorted[at + 1];
-  const jump = h('select', { 'aria-label': 'Go to another idea' }, sorted.map((i) => h('option', { value: i.id, selected: i.id === id }, i.name)));
-  jump.addEventListener('change', () => { location.hash = `idea-${jump.value}`; });
+  const jump = dropdown({ id: 'idea-jump', label: 'Go to another idea', search: 'Type an idea', value: id,
+    options: sorted.map((i) => ({ value: i.id, text: i.name, count: ideaCount(i.id) })), onchange: (v) => { location.hash = `idea-${v}`; } });
   const first = entries[0] && db.work.get(entries[0].work), last = entries.at(-1) && db.work.get(entries.at(-1).work);
   view.append(h('section.trace-head',
     h('div.trace-nav',
@@ -159,7 +157,7 @@ function trace(root, id) {
   view.append(h('section.figure.sheet',
     h('div.figure-head',
       h('h2', 'Positions through time'),
-      h('p', 'Each row is a position on the idea and each dot is a book that holds it. A row that runs for centuries is a tradition. Select a row’s name to see only the books on that row.')),
+      h('p', 'Each row is a position on the idea and each dot is a book that holds it. A row that runs for centuries is a tradition. Select a row to see only the books on that row.')),
     chartBox,
     h('div.legend',
       typesUsed.map((t) => h('span.key', h('i.linekey.' + t), `${LINK_VERB[t]}: ${LINK_GLOSS[t]}`)),
@@ -181,14 +179,14 @@ function trace(root, id) {
   // ----- the chart -----
   function drawChart() {
     const W = Math.max(560, Math.floor(chartBox.clientWidth) || 960);
-    const labelW = W < 760 ? 176 : 290, x0 = labelW + 18, x1 = W - 44;
+    const labelW = W < 760 ? 176 : 290, x0 = labelW + 18, x1 = W - 58;
     const works = [...new Set(entries.map((t) => t.work))].map((w) => db.work.get(w));
     const axis = timeAxis(works, (w) => w.year, x0, x1, 0.62);
     const X = (workId) => axis.x(db.work.get(workId));
     const arcs = links.filter((l) => l.anchored);
-    const top = 6, bandH = arcs.length ? 84 : 4, laneH = 28;
-    const lanesTop = top + bandH + 12, axisY = lanesTop + lanes.length * laneH + 4, H = axisY + 30;
-    const maxChars = Math.floor(labelW / 6.7);
+    const top = 34, bandH = arcs.length ? 84 : 0, laneH = 36, barH = 22;
+    const lanesTop = top + bandH + 14, axisY = lanesTop + lanes.length * laneH + 6, H = axisY + 30;
+    const maxChars = Math.floor((labelW - 12) / 6.9);
     const clip = (str) => (str.length > maxChars ? str.slice(0, maxChars - 1).trimEnd() + '…' : str);
 
     const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img',
@@ -200,23 +198,34 @@ function trace(root, id) {
     };
     const rest = () => {
       tip.hide();
-      for (const d of dots) { d.el.classList.toggle('hot', d.strand === ui.strand); d.el.classList.toggle('dim', !!ui.strand && d.strand !== ui.strand); }
+      point(null);
+      for (const d of dots) { d.el.classList.toggle('on', d.strand === ui.strand); d.el.classList.remove('hot'); d.el.classList.toggle('dim', !!ui.strand && d.strand !== ui.strand); }
       for (const a of arcEls) a.el.classList.toggle('dim', !!ui.strand);
     };
 
-    // year grid
+    // the ages, as columns behind everything, named where the name fits
+    const left = x0 - 16, right = x1 + 16;
+    const [from, to] = axis.domain;
+    let edge = left;
+    ERAS.filter((e, i) => e.to > from && (i === 0 || ERAS[i - 1].to <= to)).forEach((era, i, all) => {
+      const end = i === all.length - 1 ? right : axis.at(era.to), w = end - edge;
+      svg.append(s('rect.age', { class: i % 2 ? 'odd' : null, x: edge, y: 0, width: Math.max(0, w), height: axisY, rx: 10 }));
+      const name = [era.name, { nineteenth: '19th century', ancient: 'Ancient', medieval: 'Medieval' }[era.id]].find((n) => n && n.length * 6.1 + 14 < w);
+      if (name) svg.append(s('text.age-name', { x: edge + 10, y: 20 }, name));
+      edge = end;
+    });
     for (const t of yearTicks(axis, 62)) {
-      svg.append(s('line.gridline', { x1: t.x, x2: t.x, y1: lanesTop - 4, y2: axisY }),
+      svg.append(s('line.gridline', { x1: t.x, x2: t.x, y1: axisY - 5, y2: axisY }),
         s('text', { x: t.x, y: axisY + 20, 'text-anchor': 'middle', class: 'strand-count' }, year(t.y)));
     }
-    svg.append(s('line.lane', { x1: x0 - 8, x2: x1 + 8, y1: axisY, y2: axisY, class: 'base' }));
-    for (const w of works) svg.append(s('line.tickmark', { x1: axis.x(w), x2: axis.x(w), y1: axisY, y2: axisY + 5 }));
+    // a line down through every row where the book under the pointer appears
+    const guide = s('line.guide', { y1: top, y2: axisY, x1: 0, x2: 0, visibility: 'hidden' });
+    const point = (w) => { if (w) { guide.setAttribute('x1', X(w)); guide.setAttribute('x2', X(w)); } guide.setAttribute('visibility', w ? 'visible' : 'hidden'); };
 
     // replies
     if (arcs.length) {
       const y0 = top + bandH;
-      svg.append(s('text.band-label', { x: labelW, y: y0 - 4, 'text-anchor': 'end' }, 'Direct replies'));
-      svg.append(s('line.lane', { x1: x0 - 8, x2: x1 + 8, y1: y0, y2: y0 }));
+      svg.append(s('text.band-label', { x: labelW - 12, y: y0 - 4, 'text-anchor': 'end' }, 'Direct replies'));
       for (const l of [...arcs].sort((a, b) => Math.abs(X(b.from) - X(b.to)) - Math.abs(X(a.from) - X(a.to)))) {
         const a = X(l.to), b = X(l.from), dx = Math.max(2, b - a);
         const d = `M${a},${y0} A${dx / 2},${Math.min(bandH - 8, 12 + dx * 0.2)} 0 0 1 ${b},${y0}`;
@@ -236,33 +245,36 @@ function trace(root, id) {
     }
 
     // lanes
-    svg.append(s('text.band-label', { x: W, y: lanesTop - 6, 'text-anchor': 'end' }, 'books'));
+    svg.append(s('text.band-label', { x: x1 + 36, y: lanesTop - 8, 'text-anchor': 'middle' }, 'Books'));
     lanes.forEach((lane, i) => {
       const y = lanesTop + i * laneH + laneH / 2;
       const on = ui.strand === lane.st.id;
-      const label = s('text.strand-label', { x: labelW, y: y + 4, 'text-anchor': 'end', tabindex: 0, role: 'button', 'aria-pressed': String(on),
+      const label = s('text.strand-label', { x: labelW - 12, y: y + 5, 'text-anchor': 'end', tabindex: 0, role: 'button', 'aria-pressed': String(on),
         style: `cursor: pointer` }, s('title', `${lane.st.label}. Select to follow this position alone.`), clip(lane.st.label));
-      label.addEventListener('click', () => setStrand(lane.st.id));
       label.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setStrand(lane.st.id); } });
-      svg.append(label,
-        s('line.lane', { x1: x0 - 8, x2: x1 + 8, y1: y, y2: y }),
-        s('text.strand-count', { x: x1 + 16, y: y + 4 }, lane.items.length));
-      if (lane.items.length > 1) svg.append(s('line.span', { class: on ? 'on' : null, x1: X(lane.first.work), x2: X(lane.last.work), y1: y, y2: y, style: ui.strand && !on ? 'opacity: 0.15' : null }));
+      const row = s('g.row', { class: on ? 'on' : ui.strand ? 'dim' : null },
+        s('rect.row-hit', { x: 0, y: y - laneH / 2 + 1, width: W, height: laneH - 2, rx: 10 }), label,
+        s('rect.span', { x: X(lane.first.work) - barH / 2, y: y - barH / 2, width: X(lane.last.work) - X(lane.first.work) + barH, height: barH, rx: barH / 2 }),
+        s('text.strand-count', { x: x1 + 36, y: y + 4.5, 'text-anchor': 'middle' }, lane.items.length));
+      row.addEventListener('click', () => setStrand(lane.st.id));
+      svg.append(row);
       for (const t of lane.items) {
         const w = db.work.get(t.work), cx = axis.x(w);
-        const el = s('circle.sdot', { cx, cy: y, r: [0, 3.6, 4.8, 6.2][t.weight] });
+        const el = s('circle.sdot', { cx, cy: y, r: [0, 3.8, 5.2, 7][t.weight] });
         dots.push({ el, w: w.id, strand: lane.st.id });
         svg.append(el);
       }
     });
+    svg.append(guide);
     // generous hit targets on top of everything
     lanes.forEach((lane, i) => {
       const y = lanesTop + i * laneH + laneH / 2;
       for (const t of lane.items) {
         const w = db.work.get(t.work);
-        const hit = s('circle', { cx: axis.x(w), cy: y, r: 12, fill: 'transparent', style: 'cursor: pointer' });
+        const hit = s('circle', { cx: axis.x(w), cy: y, r: 13, fill: 'transparent', style: 'cursor: pointer' });
         hit.addEventListener('pointerenter', (e) => {
           light(new Set([w.id]));
+          point(w.id);
           tip.show(e, h('p', h('strong.title-i', w.title)), h('p.dimmer', `${authorShort(w)}, ${yearOf(w)}`), h('p', t.stance));
         });
         hit.addEventListener('pointermove', (e) => tip.move(e));

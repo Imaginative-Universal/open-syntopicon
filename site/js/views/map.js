@@ -5,6 +5,7 @@
 import { h, s, fill, tip, markPath, yearOf, plural, listing, KINDS, timeAxis, yearTicks, reducedMotion, debounce, LINK_GLOSS } from '../util.js';
 import { db, state, activeWorks, affinities, replies, repliesFrom, repliesTo, kinOf, pairOf, entriesOfWork, entriesOfIdea,
   ideaCount, togglePick, setPick, dominantType, workLabel, authorShort, langName } from '../store.js';
+import { segmented, dropdown, field } from '../controls.js';
 import { createCloud } from './cloud.js';
 
 // What the reader has set, kept while they move between views.
@@ -34,35 +35,42 @@ export function mount(root) {
   if (ui.lens && ideaCount(ui.lens) < 1) ui.lens = '';
 
   // ---------- controls ----------
-  const seg = (label, key, options) => h('div.ctl', h('span', label),
-    h('div.seg', { role: 'group', 'aria-label': label }, options.map(([value, text]) =>
-      h('button', { type: 'button', 'aria-pressed': String(ui[key] === value), onclick: () => { ui[key] = value; ui.edge = null; redrawAll(); } }, text))));
+  const seg = (label, key, options) => field(label, segmented(label, options, ui[key], (value) => { ui[key] = value; ui.edge = null; redrawAll(); }));
+  const range = (text, key) => {
+    const says = () => `${text}: ${ui[key]}`;
+    const name = h('span', says());
+    const input = h('input', { type: 'range', id: key === 'k' ? 'links-per-book' : 'replies-per-book', min: 1, max: 6, step: 1, value: ui[key] });
+    const paint = () => { name.textContent = says(); input.style.setProperty('--at', `${(input.value - 1) * 20}%`); };
+    input.addEventListener('input', () => { ui[key] = +input.value; paint(); });
+    input.addEventListener('change', () => layout(true));
+    paint();
+    return h('label.ctl', name, input);
+  };
 
-  const lensSelect = h('select', { id: 'lens', onchange: (e) => { ui.lens = e.target.value; ui.edge = null; if (cloud) ui.focus = null; layout(true); if (ui.lens) cloud?.show('idea', ui.lens); drawControls(); drawPanel(); } },
-    h('option', { value: '' }, 'All ideas'),
-    [...db.ideas].sort((a, b) => a.name.localeCompare(b.name)).filter((i) => ideaCount(i.id) > 0)
-      .map((i) => h('option', { value: i.id, selected: ui.lens === i.id }, `${i.name} (${ideaCount(i.id)})`)));
-  const findSelect = h('select', { id: 'find', onchange: (e) => { if (e.target.value) { ui.focus = e.target.value; ui.edge = null; refresh(); drawPanel(); center(ui.focus); } } },
-    h('option', { value: '' }, 'Find a book…'),
-    [...works].sort((a, b) => a.title.localeCompare(b.title)).map((w) => h('option', { value: w.id }, `${w.title} (${authorShort(w)})`)));
+  const lens = dropdown({ id: 'lens', label: 'Highlight one idea', search: 'Type an idea', value: ui.lens,
+    options: [{ value: '', text: 'All ideas' },
+      ...[...db.ideas].sort((a, b) => a.name.localeCompare(b.name)).filter((i) => ideaCount(i.id) > 0)
+        .map((i) => ({ value: i.id, text: i.name, count: ideaCount(i.id) }))],
+    onchange: (v) => { ui.lens = v; ui.edge = null; if (cloud) ui.focus = null; layout(true); if (v) cloud?.show('idea', v); drawPanel(); } });
+  const find = dropdown({ id: 'find', label: 'Find a book', search: 'Type a title or an author', value: ui.focus ?? '',
+    options: [{ value: '', text: 'Any book' },
+      ...[...works].sort((a, b) => a.title.localeCompare(b.title)).map((w) => ({ value: w.id, text: w.title, note: authorShort(w) }))],
+    onchange: (v) => { ui.focus = v || null; ui.edge = null; refresh(); drawPanel(); if (v) center(v); } });
 
-  const controls = h('div.controls');
+  // Built once and hidden when they do not apply, so a highlight can slide and focus is kept.
+  const words = seg('Words in', 'words', [['english', 'English'], ['native', 'Original languages']]);
+  const connect = seg('Join books that', 'connect', [['shared', 'Share ideas'], ['replies', 'Answer each other']]);
+  const perBook = range('Lines per book', 'k'), perReply = range('Replies per book', 'kr');
+  const controls = h('div.controls', seg('Arrange', 'layout', [['cloud', 'Cloud'], ['affinity', 'By affinity'], ['time', 'In time']]),
+    words, connect, perBook, perReply, field('Highlight one idea', lens), field('Find a book', find));
   function drawControls() {
-    lensSelect.value = ui.lens;
-    fill(controls,
-      seg('Arrange', 'layout', [['cloud', 'Cloud'], ['affinity', 'By affinity'], ['time', 'In time']]),
-      ui.layout === 'cloud' ? seg('Words in', 'words', [['english', 'English'], ['native', 'Original languages']]) : null,
-      ui.layout === 'cloud' ? null : seg('Join books that', 'connect', [['shared', 'Share ideas'], ['replies', 'Answer each other']]),
-      ui.layout === 'cloud' ? null : ui.connect === 'shared'
-        ? h('label.ctl', h('span', `Lines per book: ${ui.k}`),
-          h('input', { type: 'range', id: 'links-per-book', min: 1, max: 6, step: 1, value: ui.k,
-            oninput: (e) => { ui.k = +e.target.value; e.target.previousSibling.textContent = `Lines per book: ${ui.k}`; }, onchange: () => layout(true) }))
-        : h('label.ctl', h('span', `Replies per book: ${ui.kr}`),
-          h('input', { type: 'range', id: 'links-per-book', min: 1, max: 6, step: 1, value: ui.kr,
-            oninput: (e) => { ui.kr = +e.target.value; e.target.previousSibling.textContent = `Replies per book: ${ui.kr}`; }, onchange: () => layout(true) })),
-      h('label.ctl', h('span', 'Highlight one idea'), lensSelect),
-      h('label.ctl', h('span', 'Locate'), findSelect),
-    );
+    lens.value = ui.lens;
+    find.value = ui.focus ?? '';
+    const flat = ui.layout !== 'cloud';
+    words.hidden = flat;
+    connect.hidden = !flat;
+    perBook.hidden = !flat || ui.connect !== 'shared';
+    perReply.hidden = !flat || ui.connect !== 'replies';
   }
 
   const legend = h('div.legend');
@@ -437,6 +445,7 @@ export function mount(root) {
   const workButton = (w) => h('button.linkish', { type: 'button', onclick: () => focusOn(w.id) }, h('span.title-i', workLabel(w)));
 
   function drawPanel() {
+    drawControls();
     if (ui.focus) return panel.replaceChildren(...workPanel(db.work.get(ui.focus)));
     if (ui.edge) return panel.replaceChildren(...pairPanel(ui.edge[0], ui.edge[1]));
     if (ui.lens) return panel.replaceChildren(...lensPanel(db.idea.get(ui.lens)));

@@ -3,6 +3,7 @@
 
 import { h, fold, plural, reducedMotion } from '../util.js';
 import { db, activeIds, LANG_ORDER, langRank, langName, workLabel } from '../store.js';
+import { dropdown, field } from '../controls.js';
 import { specimen } from '../parts.js';
 
 const ui = { q: '', lang: 'all' };
@@ -16,10 +17,10 @@ export function mount(root, param) {
   const search = h('input', { type: 'search', id: 'term-filter', placeholder: 'logos, λόγος, dharma, 道, Geist…', value: ui.q, autocomplete: 'off', spellcheck: 'false' });
   search.addEventListener('input', () => { ui.q = search.value; draw(); });
   const langs = [...new Set(db.lexicon.map((t) => t.lang))].sort((a, b) => langRank(a) - langRank(b));
-  const pickLang = h('select', { id: 'term-lang' },
-    h('option', { value: 'all' }, 'Every language'),
-    langs.map((l) => h('option', { value: l, selected: ui.lang === l }, `${langName(l)} (${db.lexicon.filter((t) => t.lang === l).length})`)));
-  pickLang.addEventListener('change', () => { ui.lang = pickLang.value; draw(); });
+  const pickLang = dropdown({ id: 'term-lang', label: 'Language', value: ui.lang,
+    options: [{ value: 'all', text: 'Every language', count: db.lexicon.length },
+      ...langs.map((l) => ({ value: l, text: langName(l), count: db.lexicon.filter((t) => t.lang === l).length }))],
+    onchange: (v) => { ui.lang = v; draw(); } });
 
   const uses = (t) => (db.byTerm.get(t.id) ?? []).filter((e) => live.has(e.work));
 
@@ -79,7 +80,7 @@ export function mount(root, param) {
       h('p', `${plural(db.lexicon.length, 'word')} in ${plural(langs.length, 'language')}. ${cited} of them are cited by books in the current canon.`)),
     h('div.controls',
       h('label.ctl', { for: 'term-filter' }, h('span', 'Find a word, in any script'), search),
-      h('label.ctl', { for: 'term-lang' }, h('span', 'Language'), pickLang)),
+      field('Language', pickLang)),
     body));
 
   let timer = null;
