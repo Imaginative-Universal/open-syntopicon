@@ -1,0 +1,4515 @@
+{
+ "works": [
+  {
+   "work": "emerson",
+   "blurb": "Twelve essays that tell the reader to trust the soul within over custom, creed and the past.",
+   "treatments": [
+    {
+     "idea": "self",
+     "weight": 3,
+     "stance": "Trust thyself: imitation is suicide.",
+     "note": "Self-Reliance holds that genius is believing your own thought true for all. Consistency and conformity are fears of other people's eyes. The great man keeps the independence of solitude in the midst of the crowd.",
+     "strands": [
+      "reliance",
+      "inward"
+     ],
+     "terms": [
+      "self-reliance"
+     ],
+     "loci": "Self-Reliance",
+     "links": [
+      {
+       "to": "montaigne",
+       "type": "develops",
+       "note": "The essayist's trust in his own judgment becomes a moral law against conformity."
+      }
+     ]
+    },
+    {
+     "idea": "soul",
+     "weight": 3,
+     "stance": "One soul contains and unites every particular being.",
+     "note": "The Over-Soul names the unity within which each person's being is contained. It is not an organ or a faculty but the background of them all. We lie open on one side to its depths, and it speaks as revelation.",
+     "strands": [
+      "world-soul",
+      "atman"
+     ],
+     "terms": [
+      "over-soul"
+     ],
+     "loci": "The Over-Soul",
+     "links": [
+      {
+       "to": "plotinus",
+       "type": "develops",
+       "note": "The One and the soul flowing from it return as the common heart of all persons."
+      },
+      {
+       "to": "upanishads",
+       "type": "parallels",
+       "note": "The self identical with the absolute, here without teacher, caste or renunciation. His close reading of the Upanishads came later."
+      }
+     ]
+    },
+    {
+     "idea": "god",
+     "weight": 2,
+     "stance": "God is met within, without mediator or veil.",
+     "note": "The simplest person who worships in integrity becomes God, and the union of man and God in every act of the soul is ineffable. Self-Reliance draws the consequence: prayer for a private end is theft, and creeds are a disease of the intellect.",
+     "strands": [
+      "within"
+     ],
+     "terms": [],
+     "loci": "The Over-Soul; Self-Reliance",
+     "links": [
+      {
+       "to": "gita",
+       "type": "parallels",
+       "note": "A lord seated in every heart, without incarnation or devotion. He first read the Gita in 1845."
+      }
+     ]
+    },
+    {
+     "idea": "religion",
+     "weight": 2,
+     "stance": "Faith that stands on authority is not faith.",
+     "note": "Reliance on authority measures the decline of religion and the withdrawal of the soul. Revelation is an influx of the divine mind into ours, felt as awe and delight. It gives no answers to questions about the future.",
+     "strands": [
+      "inner",
+      "experience"
+     ],
+     "terms": [],
+     "loci": "The Over-Soul",
+     "links": []
+    },
+    {
+     "idea": "custom",
+     "weight": 2,
+     "stance": "Whoso would be a man must be a nonconformist.",
+     "note": "Society is a joint-stock company whose members surrender liberty for bread, and its favorite virtue is conformity. For nonconformity the world whips you with its displeasure. A foolish consistency with one's own past is a second tyranny.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "Self-Reliance",
+     "links": []
+    },
+    {
+     "idea": "history",
+     "weight": 2,
+     "stance": "There is properly no history, only biography.",
+     "note": "The essay History starts from one mind common to all men. The student is to esteem his own life the text and books the commentary. Every fact of Greece or Rome stays dead until he finds it again in private experience.",
+     "strands": [
+      "critique",
+      "great-men"
+     ],
+     "terms": [],
+     "loci": "History; Self-Reliance",
+     "links": [
+      {
+       "to": "plutarch",
+       "type": "develops",
+       "note": "Great lives stay the stuff of history, but the reader must find them in himself."
+      }
+     ]
+    },
+    {
+     "idea": "justice",
+     "weight": 2,
+     "stance": "Every act rewards and punishes itself.",
+     "note": "Compensation finds polarity in every part of nature and applies it to morals. Crime and punishment grow out of one stem. No one can do wrong without suffering wrong, so justice is not postponed to another world.",
+     "strands": [
+      "natural"
+     ],
+     "terms": [],
+     "loci": "Compensation",
+     "links": [
+      {
+       "to": "herodotus",
+       "type": "develops",
+       "note": "Nemesis and the ring of Polycrates are read as a law of nature, not divine envy."
+      }
+     ]
+    },
+    {
+     "idea": "love",
+     "weight": 2,
+     "stance": "A friend is one with whom I may be sincere.",
+     "note": "Friendship rests on truth and tenderness. It needs two large natures that stay distinct before they join, so the friend should be a beautiful enemy, untamable and revered. Friends, like books, are to be had but seldom used.",
+     "strands": [
+      "friendship"
+     ],
+     "terms": [],
+     "loci": "Friendship",
+     "links": [
+      {
+       "to": "aristotle-ethics",
+       "type": "transforms",
+       "note": "Friendship of the good survives, but shared daily life gives way to distance and reverence."
+      }
+     ]
+    },
+    {
+     "idea": "change",
+     "weight": 2,
+     "stance": "There are no fixtures in nature.",
+     "note": "Circles takes the eye as the first circle and the horizon as the second. Around every circle another can be drawn. Every truth is superseded and every virtue is initial. People wish to be settled, but only the unsettled have hope.",
+     "strands": [
+      "flux"
+     ],
+     "terms": [],
+     "loci": "Circles",
+     "links": []
+    },
+    {
+     "idea": "mind",
+     "weight": 2,
+     "stance": "One mind is common to all individual men.",
+     "note": "History opens with a universal mind to which each person is an inlet. Intellect adds that we do not determine what we will think. We only open our senses and let truth arrive, choosing between truth and repose.",
+     "strands": [
+      "cosmic"
+     ],
+     "terms": [],
+     "loci": "History; Intellect",
+     "links": []
+    },
+    {
+     "idea": "art",
+     "weight": 1,
+     "stance": "Art must create, not imitate, and serve life.",
+     "note": "The essay Art asks the artist to suggest a fairer creation than we know. It calls the separation of fine from useful arts a mark of decline and looks for beauty in new and necessary facts: the shop, the mill, the railway.",
+     "strands": [
+      "expression",
+      "useful-fine"
+     ],
+     "terms": [],
+     "loci": "Art",
+     "links": []
+    },
+    {
+     "idea": "courage",
+     "weight": 1,
+     "stance": "Self-trust is the essence of heroism.",
+     "note": "Heroism is a military attitude of the soul toward outward evil. It obeys a secret impulse of character and scorns prudence and comfort. Plutarch is named its doctor and historian, and the death of Lovejoy before a mob shows it possible now.",
+     "strands": [
+      "moral"
+     ],
+     "terms": [],
+     "loci": "Heroism",
+     "links": [
+      {
+       "to": "plutarch",
+       "type": "develops",
+       "note": "Plutarch's heroes are held up as models, with self-trust named as their common root."
+      }
+     ]
+    },
+    {
+     "idea": "prudence",
+     "weight": 1,
+     "stance": "Prudence is the virtue of the senses.",
+     "note": "Prudence is the science of appearances and the outmost action of the inward life. A base prudence is devotion to matter. A true one knows it is subaltern and keeps the laws of the world so that the soul may act.",
+     "strands": [
+      "lower"
+     ],
+     "terms": [],
+     "loci": "Prudence",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "kierkegaard",
+   "blurb": "Under the name Johannes de silentio, Kierkegaard retells Abraham's sacrifice of Isaac to show that faith is a paradox beyond ethics.",
+   "treatments": [
+    {
+     "idea": "religion",
+     "weight": 3,
+     "stance": "Faith begins precisely where thinking leaves off.",
+     "note": "Faith is a paradox that makes a murder into a holy act and gives Isaac back to Abraham. By virtue of the absurd he believes he will keep the son he gives up. No one goes further than faith.",
+     "strands": [
+      "absurd"
+     ],
+     "terms": [
+      "troens-ridder"
+     ],
+     "loci": "Preliminary Expectoration; Problema I",
+     "links": [
+      {
+       "to": "romans",
+       "type": "develops",
+       "note": "Paul's Abraham, justified by faith, is given back the dread of the three days' journey."
+      },
+      {
+       "to": "hegel-phenomenology",
+       "type": "rejects",
+       "note": "Faith is not a stage that philosophy comprehends and then passes beyond."
+      }
+     ]
+    },
+    {
+     "idea": "duty",
+     "weight": 3,
+     "stance": "There is an absolute duty to God.",
+     "note": "Problema I asks whether the ethical can be teleologically suspended. Abraham's act serves no higher ethical end, so it is either murder or faith. Problema II concludes that in the duty to God the ethical is reduced to the relative.",
+     "strands": [
+      "divine",
+      "conflict"
+     ],
+     "terms": [
+      "teleologisk-suspension"
+     ],
+     "loci": "Problema I-II",
+     "links": [
+      {
+       "to": "kant-groundwork",
+       "type": "rejects",
+       "note": "Duty as universal law is the ethical that Abraham must suspend and the temptation he resists."
+      }
+     ]
+    },
+    {
+     "idea": "universal",
+     "weight": 3,
+     "stance": "The single individual is higher than the universal.",
+     "note": "The ethical is the universal and applies to everyone at every moment. Faith is the paradox that the single individual, having been in the universal, stands above it in an absolute relation to the absolute. Otherwise Abraham is lost.",
+     "strands": [
+      "individual"
+     ],
+     "terms": [
+      "den-enkelte",
+      "sittlichkeit"
+     ],
+     "loci": "Problema I",
+     "links": []
+    },
+    {
+     "idea": "courage",
+     "weight": 2,
+     "stance": "Faith takes a paradoxical and humble courage.",
+     "note": "The knight of infinite resignation renounces the finite and finds peace in pain. The knight of faith makes that movement and then takes the finite back. He looks like a tax collector and walks home thinking of his dinner.",
+     "strands": [
+      "faith"
+     ],
+     "terms": [
+      "troens-ridder"
+     ],
+     "loci": "Preliminary Expectoration",
+     "links": []
+    },
+    {
+     "idea": "will",
+     "weight": 2,
+     "stance": "By my own strength I can renounce, not receive.",
+     "note": "Infinite resignation is the last stage before faith and a purely human act, in which I gain my eternal consciousness. To get the princess or Isaac back by virtue of the absurd exceeds human powers. The narrator admits he cannot do it.",
+     "strands": [
+      "surrender"
+     ],
+     "terms": [],
+     "loci": "Preliminary Expectoration",
+     "links": []
+    },
+    {
+     "idea": "dialectic",
+     "weight": 2,
+     "stance": "The paradox of faith cannot be mediated.",
+     "note": "The book calls itself a dialectical lyric. Each Problema is set as a dilemma: either there is a paradox in which the individual stands above the universal, or Abraham is lost. Mediation would dissolve the faith it claims to explain.",
+     "strands": [
+      "paradox"
+     ],
+     "terms": [],
+     "loci": "Problemata I-III",
+     "links": [
+      {
+       "to": "hegel-phenomenology",
+       "type": "rejects",
+       "note": "Mediation, the engine of the system, is exactly what faith refuses."
+      }
+     ]
+    },
+    {
+     "idea": "god",
+     "weight": 2,
+     "stance": "God stands in a private relation to the individual.",
+     "note": "The God of Moriah tests the one he loves and asks what ethics forbids. He is not the ethical under another name. If duty to God were only duty to the neighbor, God would become an invisible vanishing point.",
+     "strands": [
+      "hidden",
+      "wager"
+     ],
+     "terms": [],
+     "loci": "Exordium; Problema II",
+     "links": [
+      {
+       "to": "genesis",
+       "type": "transforms",
+       "note": "Four retellings of the binding of Isaac restore the anxiety the familiar story smooths over."
+      }
+     ]
+    },
+    {
+     "idea": "poetry",
+     "weight": 2,
+     "stance": "The tragic hero stays within the ethical. Abraham does not.",
+     "note": "Agamemnon, Jephthah and Brutus sacrifice a child for the state and can be wept over and understood. Abraham has no such higher expression of the ethical. The poet can admire him, as the Eulogy does, but cannot make him intelligible.",
+     "strands": [
+      "tragedy"
+     ],
+     "terms": [],
+     "loci": "Eulogy on Abraham; Problema I",
+     "links": [
+      {
+       "to": "aristotle-poetics",
+       "type": "transforms",
+       "note": "Recognition and the pitiable hero are taken over, then shown to stop short of Abraham."
+      }
+     ]
+    },
+    {
+     "idea": "language",
+     "weight": 2,
+     "stance": "Abraham cannot speak, for speech expresses the universal.",
+     "note": "Problema III asks whether Abraham could ethically conceal his purpose from Sarah, Eliezer and Isaac. To speak is to translate oneself into the universal, and his act has no universal form. His one reply, that God will provide the lamb, says nothing.",
+     "strands": [
+      "limits"
+     ],
+     "terms": [],
+     "loci": "Problema III",
+     "links": []
+    },
+    {
+     "idea": "philosophy",
+     "weight": 2,
+     "stance": "Philosophy cannot give faith and should not cheapen it.",
+     "note": "The Preface mocks an age in which everyone goes further than doubt and further than faith. Descartes doubted for himself, and the Greeks made doubt a task for a lifetime. The Epilogue holds that each generation starts over with the passions.",
+     "strands": [
+      "way-of-life"
+     ],
+     "terms": [],
+     "loci": "Preface; Epilogue",
+     "links": []
+    },
+    {
+     "idea": "love",
+     "weight": 1,
+     "stance": "He must love Isaac most when he sacrifices him.",
+     "note": "Only if Abraham loves Isaac with his whole soul is the act a sacrifice and not a murder. Problema II reads the hard saying about hating father and mother the same way: absolute love of God, with love of kin undiminished.",
+     "strands": [
+      "devotion"
+     ],
+     "terms": [],
+     "loci": "Problema II",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "douglass",
+   "blurb": "An escaped slave tells how he was made a slave in Maryland, learned to read, fought his breaker and took his freedom.",
+   "treatments": [
+    {
+     "idea": "slavery",
+     "weight": 3,
+     "stance": "Slavery corrupts master and slave alike.",
+     "note": "The system is kept up by the whip, hunger, ignorance and the breaking of kinship. Aunt Hester's flogging is the blood-stained gate into it. Kindly Sophia Auld turns cruel under its influence, so slavery proves as injurious to her as to him.",
+     "strands": [
+      "abolition",
+      "conventional"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 6-7; ch. 10",
+     "links": [
+      {
+       "to": "aristotle-politics",
+       "type": "rejects",
+       "note": "No one is a slave by nature. Slaves are made by force and enforced ignorance."
+      }
+     ]
+    },
+    {
+     "idea": "education",
+     "weight": 3,
+     "stance": "Literacy is the pathway from slavery to freedom.",
+     "note": "Hugh Auld forbids his wife to teach the boy, saying learning would forever unfit him to be a slave. Douglass takes this as a revelation of the white man's power to enslave. He learns from street boys and the Columbian Orator.",
+     "strands": [
+      "emancipation"
+     ],
+     "terms": [],
+     "loci": "ch. 6-7",
+     "links": []
+    },
+    {
+     "idea": "liberty",
+     "weight": 3,
+     "stance": "One may be a slave in form, not in fact.",
+     "note": "After the fight with Covey he resolves that whoever whips him must also kill him. Freedom begins as that resolve, years before the escape north. The holiday system shows masters managing the wish for liberty by disgusting slaves with its abuse.",
+     "strands": [
+      "emancipation",
+      "inner"
+     ],
+     "terms": [],
+     "loci": "ch. 10-11",
+     "links": [
+      {
+       "to": "declaration",
+       "type": "transforms",
+       "note": "Liberty as an unalienable right is kept. The claimant is now the slave the signers excluded."
+      }
+     ]
+    },
+    {
+     "idea": "recognition",
+     "weight": 2,
+     "stance": "Resistance turns the slave into a man.",
+     "note": "The two-hour fight with the slave-breaker Covey is the turning point. Douglass risks death rather than be whipped, and is never whipped again. It revives his sense of manhood. Covey, guarding his reputation as a breaker, never reports the fight.",
+     "strands": [
+      "struggle",
+      "dignity"
+     ],
+     "terms": [],
+     "loci": "ch. 10",
+     "links": [
+      {
+       "to": "hegel-phenomenology",
+       "type": "parallels",
+       "note": "Selfhood is won by risking life against the master, here in fact and by the bondsman."
+      }
+     ]
+    },
+    {
+     "idea": "race",
+     "weight": 2,
+     "stance": "Slavery ranks human beings with horses and swine.",
+     "note": "At the valuation of the estate, men, women and children are ranked with horses, sheep and swine and inspected alike. Slaves know as little of their ages as horses do. Killing a slave in Talbot County is treated as no crime.",
+     "strands": [
+      "dehumanize"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 4; ch. 8",
+     "links": []
+    },
+    {
+     "idea": "religion",
+     "weight": 2,
+     "stance": "Slaveholding religion is not the Christianity of Christ.",
+     "note": "Religious slaveholders are the worst. Thomas Auld grows crueler after his conversion and quotes Scripture while whipping. The Appendix separates the pure and peaceable Christianity of Christ from the slaveholding religion of the land, citing the woes on the Pharisees.",
+     "strands": [
+      "inner"
+     ],
+     "terms": [],
+     "loci": "ch. 9-10; Appendix",
+     "links": [
+      {
+       "to": "matthew",
+       "type": "develops",
+       "note": "Christ's woes on scribes and Pharisees are turned on churches that bless the auction block."
+      }
+     ]
+    },
+    {
+     "idea": "family",
+     "weight": 2,
+     "stance": "Slavery breaks the tie of mother and child.",
+     "note": "Douglass is parted from his mother in infancy and sees her four or five times, at night. His father is said to be his master. His grandmother, having served for life, is turned out to die alone in a hut.",
+     "strands": [
+      "severed"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 8",
+     "links": []
+    },
+    {
+     "idea": "power",
+     "weight": 2,
+     "stance": "Irresponsible power turns kindness into cruelty.",
+     "note": "Sophia Auld had never owned a slave and greets the boy kindly. The fatal poison of irresponsible power soon changes her voice and face. The overseers Severe and Gore and the breaker Covey show the same power as a trade with its own skills.",
+     "strands": [
+      "corrupts"
+     ],
+     "terms": [],
+     "loci": "ch. 2-4; ch. 6; ch. 10",
+     "links": []
+    },
+    {
+     "idea": "suffering",
+     "weight": 1,
+     "stance": "Slave songs are complaint, not contentment.",
+     "note": "Songs sung on the way to the Great House Farm breathe the prayer and complaint of souls boiling over with anguish. Those who take the singing for happiness mistake it. Slaves sing most when they are most unhappy.",
+     "strands": [
+      "historical"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "manifesto",
+   "blurb": "A party programme that reads all history as class struggle and announces the fall of the bourgeoisie whose achievements it praises.",
+   "treatments": [
+    {
+     "idea": "history",
+     "weight": 3,
+     "stance": "All history is the history of class struggles.",
+     "note": "Freeman and slave, lord and serf, guild-master and journeyman stood in constant opposition. Each fight ended in a revolutionary reconstitution of society or in common ruin. The bourgeois epoch simplifies the antagonism into two great hostile camps.",
+     "strands": [
+      "material"
+     ],
+     "terms": [
+      "klassenkampf"
+     ],
+     "loci": "ch. I",
+     "links": [
+      {
+       "to": "hegel-history",
+       "type": "transforms",
+       "note": "History still moves by contradiction toward freedom, but classes and production replace Spirit."
+      }
+     ]
+    },
+    {
+     "idea": "revolution",
+     "weight": 3,
+     "stance": "The proletariat must overthrow bourgeois rule by force.",
+     "note": "The bourgeoisie forges the weapons that bring death to itself and calls into being the men who will wield them. Communists openly declare that their ends require the forcible overthrow of all existing social conditions. Proletarians have only chains to lose.",
+     "strands": [
+      "class"
+     ],
+     "terms": [
+      "klassenkampf"
+     ],
+     "loci": "ch. I; ch. IV",
+     "links": []
+    },
+    {
+     "idea": "wealth",
+     "weight": 3,
+     "stance": "Abolish bourgeois private property.",
+     "note": "Capital is a collective product and a social, not a personal, power. Communism deprives no one of the power to appropriate products, only of the power to subjugate others' labor by it. Private property is already abolished for nine tenths.",
+     "strands": [
+      "capital",
+      "common"
+     ],
+     "terms": [
+      "aufhebung"
+     ],
+     "loci": "ch. II",
+     "links": [
+      {
+       "to": "locke-treatise",
+       "type": "rejects",
+       "note": "Property earned by one's own labor is what capital has already destroyed for most."
+      }
+     ]
+    },
+    {
+     "idea": "state",
+     "weight": 2,
+     "stance": "The modern state manages the bourgeoisie's common affairs.",
+     "note": "The executive of the modern state is a committee for the whole bourgeoisie. Political power is the organized power of one class for oppressing another. When class distinctions vanish, public power will lose its political character.",
+     "strands": [
+      "class"
+     ],
+     "terms": [],
+     "loci": "ch. I; ch. II",
+     "links": [
+      {
+       "to": "hegel-history",
+       "type": "rejects",
+       "note": "The state is not freedom realized. It is the organized power of a class."
+      }
+     ]
+    },
+    {
+     "idea": "labor",
+     "weight": 2,
+     "stance": "The worker becomes an appendage of the machine.",
+     "note": "Machinery and division of labor strip work of individual character and charm. Labor is a commodity like any other, and its price falls toward the cost of bare subsistence. Workers are organized like soldiers under the officers of an industrial army.",
+     "strands": [
+      "alienated",
+      "division"
+     ],
+     "terms": [],
+     "loci": "ch. I",
+     "links": [
+      {
+       "to": "smith",
+       "type": "transforms",
+       "note": "Division of labor, Smith's source of opulence, becomes the cause of the worker's degradation."
+      }
+     ]
+    },
+    {
+     "idea": "progress",
+     "weight": 2,
+     "stance": "The bourgeoisie revolutionizes production and digs its own grave.",
+     "note": "In scarcely a hundred years the bourgeoisie created more colossal productive forces than all earlier generations together. It cannot exist without constantly revolutionizing production, so all that is solid melts into air. Its own growth produces its gravediggers.",
+     "strands": [
+      "dialectical"
+     ],
+     "terms": [],
+     "loci": "ch. I",
+     "links": [
+      {
+       "to": "smith",
+       "type": "transforms",
+       "note": "The growth of productive powers that Smith celebrated is granted, then shown to arm its destroyers."
+      }
+     ]
+    },
+    {
+     "idea": "family",
+     "weight": 2,
+     "stance": "The bourgeois family rests on capital and private gain.",
+     "note": "Communists are charged with abolishing the family. The reply is that the bourgeois family exists fully only for the bourgeoisie and has its complement in the forced familylessness of proletarians and in public prostitution. Both vanish with capital.",
+     "strands": [
+      "abolished"
+     ],
+     "terms": [],
+     "loci": "ch. II",
+     "links": [
+      {
+       "to": "plato-republic",
+       "type": "parallels",
+       "note": "Guardians' common families were a design for unity. Here the family dissolves with property."
+      }
+     ]
+    },
+    {
+     "idea": "opinion",
+     "weight": 2,
+     "stance": "The ruling ideas are the ideas of the ruling class.",
+     "note": "Law, morality and religion are to the proletarian so many bourgeois prejudices that hide bourgeois interests. Consciousness changes with every change in the conditions of material existence. The so-called eternal truths are the common forms of all class society.",
+     "strands": [
+      "ideology"
+     ],
+     "terms": [],
+     "loci": "ch. I; ch. II",
+     "links": []
+    },
+    {
+     "idea": "liberty",
+     "weight": 2,
+     "stance": "The free development of each conditions that of all.",
+     "note": "Bourgeois freedom means free trade, free selling and buying. Communism abolishes that freedom along with bourgeois individuality. In place of class society comes an association in which the free development of each is the condition for the free development of all.",
+     "strands": [
+      "emancipation"
+     ],
+     "terms": [],
+     "loci": "ch. II",
+     "links": []
+    },
+    {
+     "idea": "slavery",
+     "weight": 1,
+     "stance": "Proletarians are slaves of the bourgeois class.",
+     "note": "Workers are daily and hourly enslaved by the machine, the overseer and the individual manufacturer. The bourgeoisie is unfit to rule because it cannot assure its slave an existence within his slavery. It has to feed him instead of being fed by him.",
+     "strands": [
+      "wage"
+     ],
+     "terms": [],
+     "loci": "ch. I",
+     "links": []
+    },
+    {
+     "idea": "technology",
+     "weight": 1,
+     "stance": "Steam and machinery overturned the old society.",
+     "note": "Steam and machinery revolutionized industrial production and put the modern bourgeois in place of the manufacturing middle class. Railways let workers achieve in a few years the union that medieval burghers needed centuries to reach. Machinery also obliterates distinctions of labor.",
+     "strands": [
+      "machine"
+     ],
+     "terms": [],
+     "loci": "ch. I",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "moby-dick",
+   "blurb": "Ishmael ships on the Pequod and survives to tell how Captain Ahab hunted the white whale that took his leg.",
+   "treatments": [
+    {
+     "idea": "god",
+     "weight": 3,
+     "stance": "The power behind the mask does not answer.",
+     "note": "Ahab takes all visible objects for pasteboard masks and the whale for the wall through which he must strike at an inscrutable malice. In The Candles he tells the fire that its right worship is defiance. No voice replies, and the sea closes over.",
+     "strands": [
+      "hidden",
+      "theodicy"
+     ],
+     "terms": [],
+     "loci": "ch. 36; ch. 119; ch. 135",
+     "links": [
+      {
+       "to": "job",
+       "type": "transforms",
+       "note": "Job's Leviathan, shown from the whirlwind as beyond man, is hunted by a questioner who gets no speech."
+      }
+     ]
+    },
+    {
+     "idea": "fate",
+     "weight": 3,
+     "stance": "Chance, free will and necessity weave one fabric.",
+     "note": "The Mat-Maker pictures necessity as the fixed warp, free will as the shuttle and chance as Queequeg's indifferent sword. Ahab later claims to be the Fates' lieutenant, acting under orders rehearsed a billion years before the ocean rolled.",
+     "strands": [
+      "decree"
+     ],
+     "terms": [],
+     "loci": "ch. 47; ch. 134",
+     "links": []
+    },
+    {
+     "idea": "nature",
+     "weight": 3,
+     "stance": "Nature's whiteness shows a blank, heartless immensity.",
+     "note": "The Whiteness of the Whale lists what white means in kings, saints and polar bears, then finds beneath it the heartless voids of the universe, a colorless all-color of atheism. The sea that sinks the Pequod rolls on as before.",
+     "strands": [
+      "indifferent",
+      "sublime"
+     ],
+     "terms": [],
+     "loci": "ch. 42; ch. 58; ch. 135",
+     "links": []
+    },
+    {
+     "idea": "sign",
+     "weight": 2,
+     "stance": "Each reader finds his own meaning in the sign.",
+     "note": "In The Doubloon, Ahab, Starbuck, Stubb, Flask, Queequeg and Pip each read the gold coin nailed to the mast, and each sees himself. Pip conjugates the verb to look. The whale's wrinkled brow carries hieroglyphs no one can read.",
+     "strands": [
+      "symbol"
+     ],
+     "terms": [],
+     "loci": "ch. 79; ch. 99",
+     "links": []
+    },
+    {
+     "idea": "knowledge",
+     "weight": 2,
+     "stance": "The whale cannot be fully known.",
+     "note": "Cetology sorts whales like books into folios, octavos and duodecimos and leaves the system unfinished, the draught of a draught. Pictures, anatomy and measurement all fail in turn. Dissect him as he may, Ishmael goes only skin deep.",
+     "strands": [
+      "limits"
+     ],
+     "terms": [],
+     "loci": "ch. 32; ch. 55; ch. 86",
+     "links": [
+      {
+       "to": "job",
+       "type": "develops",
+       "note": "Leviathan, whom no one can draw out or lay open, stays the emblem of what exceeds human knowing."
+      }
+     ]
+    },
+    {
+     "idea": "sin",
+     "weight": 2,
+     "stance": "Pride that will not submit ends in ruin.",
+     "note": "Father Mapple's sermon on Jonah teaches that to obey God we must disobey ourselves. Ahab is the counter-case: a grand, ungodly, god-like man who would strike the sun if it insulted him and sets his own purpose above every creature aboard.",
+     "strands": [
+      "pride",
+      "disobedience"
+     ],
+     "terms": [],
+     "loci": "ch. 9; ch. 16; ch. 36",
+     "links": [
+      {
+       "to": "milton",
+       "type": "develops",
+       "note": "Satan's defiance and ruined grandeur pass to a scarred whaling captain."
+      }
+     ]
+    },
+    {
+     "idea": "tyranny",
+     "weight": 2,
+     "stance": "One will bends a whole crew to its vengeance.",
+     "note": "Ahab binds the crew by the quarter-deck oath, grog and the nailed doubloon. Ishmael notes how a captain's usages can serve a certain sultanism of the brain. Starbuck sees the wrong, holds a musket at the cabin door and does not fire.",
+     "strands": [
+      "techniques",
+      "hybris"
+     ],
+     "terms": [],
+     "loci": "ch. 33; ch. 36; ch. 123",
+     "links": []
+    },
+    {
+     "idea": "emotion",
+     "weight": 2,
+     "stance": "Monomania makes sane means serve a mad end.",
+     "note": "Ahab piles on the whale's white hump all the rage and hate felt by his whole race from Adam down. He knows that his means are sane and his motive and object mad. Starbuck calls vengeance on a dumb brute blasphemous.",
+     "strands": [
+      "tragic"
+     ],
+     "terms": [],
+     "loci": "ch. 36; ch. 41",
+     "links": []
+    },
+    {
+     "idea": "equality",
+     "weight": 2,
+     "stance": "Democratic dignity radiates from God to the meanest sailor.",
+     "note": "Knights and Squires asks the great democratic God to bear Ishmael out in ascribing tragic graces to renegades and castaways. The monkey-rope ties Ishmael to Queequeg so that one man's slip is the other's death. Who is not a slave?",
+     "strands": [
+      "before-god"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 26; ch. 72",
+     "links": []
+    },
+    {
+     "idea": "religion",
+     "weight": 2,
+     "stance": "A pagan friend may be the truer Christian.",
+     "note": "Ishmael decides it is better to sleep with a sober cannibal than a drunken Christian. He reasons from the golden rule that he must join Queequeg in worshipping his idol. Queequeg's fast gets the same irony as Presbyterian zeal.",
+     "strands": [
+      "tolerance"
+     ],
+     "terms": [],
+     "loci": "ch. 3; ch. 10; ch. 17",
+     "links": []
+    },
+    {
+     "idea": "labor",
+     "weight": 2,
+     "stance": "Whaling is honorable work and a school.",
+     "note": "The Advocate defends the butchering trade that lights the world's lamps, and Ishmael calls a whale-ship his Yale College and his Harvard. The chapters on cutting in, trying out and squeezing sperm show skilled work done in common.",
+     "strands": [
+      "dignity"
+     ],
+     "terms": [],
+     "loci": "ch. 24; ch. 67; ch. 94; ch. 96",
+     "links": []
+    },
+    {
+     "idea": "wisdom",
+     "weight": 1,
+     "stance": "Man's insanity is heaven's sense.",
+     "note": "Pip, left alone on the open sea, sees God's foot on the treadle of the loom and comes back mad. Ishmael calls this madness heaven's sense. Ahab takes the boy into his cabin and feels him touch his inmost centre.",
+     "strands": [
+      "folly"
+     ],
+     "terms": [],
+     "loci": "ch. 93; ch. 125",
+     "links": [
+      {
+       "to": "lear",
+       "type": "develops",
+       "note": "The mad king sheltering his Fool returns as Ahab sheltering Pip."
+      }
+     ]
+    },
+    {
+     "idea": "animal",
+     "weight": 1,
+     "stance": "A whale is a spouting fish with a horizontal tail.",
+     "note": "Ishmael calls on Jonah against Linnaeus and classes the whale with the fishes. His mock taxonomy shows classification as a human convenience. Elsewhere the whale is granted a brow like a god's and a life whose inner side stays unseen.",
+     "strands": [
+      "kinds"
+     ],
+     "terms": [],
+     "loci": "ch. 32; ch. 79",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "whitman",
+   "blurb": "A poet names himself one of the roughs, a kosmos, and sings body, soul and a whole democracy as one life.",
+   "treatments": [
+    {
+     "idea": "self",
+     "weight": 3,
+     "stance": "I celebrate myself, and I contain multitudes.",
+     "note": "The I of Song of Myself is one man and everyone. What he assumes the reader shall assume, since every atom belongs to both. He contradicts himself without apology and leaves the reader to look for him under their boot-soles.",
+     "strands": [
+      "true-self",
+      "reliance"
+     ],
+     "terms": [],
+     "loci": "Song of Myself §1; §24; §51-52",
+     "links": [
+      {
+       "to": "emerson",
+       "type": "develops",
+       "note": "Self-trust leaves the study and enters the body, the street and the crowd."
+      }
+     ]
+    },
+    {
+     "idea": "democracy",
+     "weight": 3,
+     "stance": "Democracy is a shared life, not only a government.",
+     "note": "The poet speaks the password primeval and gives the sign of democracy. He will accept nothing that all cannot have on the same terms. The 1855 Preface calls the United States themselves the greatest poem and seats their genius in the common people.",
+     "strands": [
+      "way-of-life",
+      "equality"
+     ],
+     "terms": [],
+     "loci": "Preface (1855); Song of Myself §24",
+     "links": []
+    },
+    {
+     "idea": "poetry",
+     "weight": 3,
+     "stance": "The poet is the equalizer of his age and land.",
+     "note": "The Preface asks for a poet commensurate with a people, who judges not as the judge judges but as the sun falling round a helpless thing. The poem drops rhyme and meter for the long catalogue line and a barbaric yawp.",
+     "strands": [
+      "prophetic",
+      "self"
+     ],
+     "terms": [],
+     "loci": "Preface (1855); Song of Myself §52",
+     "links": [
+      {
+       "to": "wordsworth",
+       "type": "develops",
+       "note": "Poetry of one growing mind in common speech is widened to the speech of a nation."
+      },
+      {
+       "to": "tocqueville",
+       "type": "parallels",
+       "note": "Tocqueville had predicted a democratic poetry whose subject would be the people and man himself."
+      }
+     ]
+    },
+    {
+     "idea": "soul",
+     "weight": 2,
+     "stance": "The soul is not more than the body.",
+     "note": "He is the poet of the body and the poet of the soul and lets neither abase itself to the other. Section 5 joins them as lovers on the grass. I Sing the Body Electric calls every body sacred, the slave's at auction included.",
+     "strands": [
+      "embodied"
+     ],
+     "terms": [],
+     "loci": "Song of Myself §5, §21, §48; I Sing the Body Electric",
+     "links": []
+    },
+    {
+     "idea": "equality",
+     "weight": 2,
+     "stance": "A leaf of grass equals the journey-work of the stars.",
+     "note": "The grass grows alike among black folks and white, Kanuck, Tuckahoe, Congressman, Cuff. The catalogues set prostitute and President, opium-eater and bride, on one level line. Whoever degrades another degrades the poet.",
+     "strands": [
+      "things",
+      "natural"
+     ],
+     "terms": [],
+     "loci": "Song of Myself §6; §15; §24; §31",
+     "links": []
+    },
+    {
+     "idea": "life-death",
+     "weight": 2,
+     "stance": "To die is different from what anyone supposed, and luckier.",
+     "note": "A child asks what the grass is, and one answer is the beautiful uncut hair of graves. The smallest sprout shows there is really no death. At the end the poet bequeaths himself to the dirt to grow from the grass he loves.",
+     "strands": [
+      "afterliving"
+     ],
+     "terms": [],
+     "loci": "Song of Myself §6; §49; §52",
+     "links": []
+    },
+    {
+     "idea": "god",
+     "weight": 2,
+     "stance": "God is seen in every face and object.",
+     "note": "He hears and beholds God in every object yet understands God not in the least. He finds letters from God dropped in the street and leaves them, knowing others will come. Nothing, not God, is greater to one than one's self is.",
+     "strands": [
+      "within",
+      "nature"
+     ],
+     "terms": [],
+     "loci": "Song of Myself §48",
+     "links": [
+      {
+       "to": "upanishads",
+       "type": "parallels",
+       "note": "The self in all beings and all beings in the self, reached here without renouncing the senses."
+      }
+     ]
+    },
+    {
+     "idea": "suffering",
+     "weight": 2,
+     "stance": "I am the man, I suffered, I was there.",
+     "note": "The poet does not ask the wounded person how he feels. He becomes the wounded person. He is the hounded slave who winces at the bite of the dogs, the mashed fireman, the old artillerist, the mother condemned for a witch.",
+     "strands": [
+      "compassion"
+     ],
+     "terms": [],
+     "loci": "Song of Myself §33",
+     "links": []
+    },
+    {
+     "idea": "animal",
+     "weight": 1,
+     "stance": "Animals are placid, self-contained and free of sin and greed.",
+     "note": "He thinks he could turn and live with animals. They do not whine about their condition, weep for their sins, discuss their duty to God or kneel to one another. They bring him tokens of himself.",
+     "strands": [
+      "kinship"
+     ],
+     "terms": [],
+     "loci": "Song of Myself §32",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "darwin",
+   "blurb": "One long argument that species descend with modification from common ancestors, chiefly through the natural selection of small inherited variations.",
+   "treatments": [
+    {
+     "idea": "evolution",
+     "weight": 3,
+     "stance": "Species descend with modification through natural selection.",
+     "note": "More individuals are born than can survive, and they vary. Any variation that helps in the struggle tends to be preserved and inherited. Over long ages this divergence yields the branching tree of life and makes classification a genealogy.",
+     "strands": [
+      "selection",
+      "descent",
+      "struggle"
+     ],
+     "terms": [
+      "natural-selection"
+     ],
+     "loci": "ch. 3-4; ch. 13-14",
+     "links": [
+      {
+       "to": "lucretius",
+       "type": "parallels",
+       "note": "Ill-fitted forms perish with no designer. Darwin adds the mechanism of heritable variation."
+      },
+      {
+       "to": "aristotle-physics",
+       "type": "rejects",
+       "note": "Kinds are not fixed. Species descend from other species by accumulated variation."
+      }
+     ]
+    },
+    {
+     "idea": "nature",
+     "weight": 3,
+     "stance": "Nature is a struggle that selects without foresight.",
+     "note": "The face of nature looks bright with gladness, yet every being strives to increase and is checked by destruction. Darwin uses struggle in a large, metaphorical sense that includes dependence. From this war of nature the higher animals directly follow.",
+     "strands": [
+      "struggle"
+     ],
+     "terms": [
+      "natural-selection"
+     ],
+     "loci": "ch. 3; ch. 14",
+     "links": []
+    },
+    {
+     "idea": "chance",
+     "weight": 2,
+     "stance": "Variation is undirected, and its causes are unknown.",
+     "note": "Darwin speaks of variations as due to chance and then calls the expression wholly incorrect. It only admits our ignorance of the cause of each. Selection can do nothing until profitable variations happen to occur, and then it accumulates them.",
+     "strands": [
+      "variation"
+     ],
+     "terms": [],
+     "loci": "ch. 4; ch. 5",
+     "links": []
+    },
+    {
+     "idea": "cause",
+     "weight": 2,
+     "stance": "Adaptation needs no purpose, only preserved advantages.",
+     "note": "Organs of extreme perfection such as the eye seem to demand design. Darwin traces a gradation from a nerve merely sensitive to light and argues that each useful step would be preserved. Purpose in the old sense gives way to accumulated utility.",
+     "strands": [
+      "mechanism"
+     ],
+     "terms": [],
+     "loci": "ch. 6",
+     "links": [
+      {
+       "to": "aristotle-physics",
+       "type": "rejects",
+       "note": "Nature's adaptations are not aimed at an end. Useful structures are merely preserved."
+      }
+     ]
+    },
+    {
+     "idea": "definition",
+     "weight": 2,
+     "stance": "Species is a term given arbitrarily for convenience.",
+     "note": "No clear line divides species from varieties. Darwin calls varieties incipient species and regards the term species as applied for convenience to individuals closely resembling each other. Naturalists will be freed from the vain search for its essence.",
+     "strands": [
+      "nominal"
+     ],
+     "terms": [],
+     "loci": "ch. 2; ch. 14",
+     "links": [
+      {
+       "to": "aristotle-organon",
+       "type": "rejects",
+       "note": "Kinds have no fixed essence for a definition to state. They shade into one another."
+      }
+     ]
+    },
+    {
+     "idea": "god",
+     "weight": 2,
+     "stance": "The Creator works by general laws, not separate creations.",
+     "note": "Darwin finds it grander that life was breathed into a few forms or one and left to law than that each species was made separately. Special creation explains nothing about rudimentary organs or the inhabitants of oceanic islands.",
+     "strands": [
+      "creator"
+     ],
+     "terms": [],
+     "loci": "ch. 12-14",
+     "links": [
+      {
+       "to": "genesis",
+       "type": "rejects",
+       "note": "Kinds were not each created after their kind. They descend from common ancestors under law."
+      }
+     ]
+    },
+    {
+     "idea": "animal",
+     "weight": 2,
+     "stance": "The natural system of animals is a genealogy.",
+     "note": "Homologous bones in the hand of a man, the wing of a bat and the fin of a porpoise mark a shared ancestor. Instincts too, such as the hive-bee's cell-making and slave-making in ants, vary slightly and are selected.",
+     "strands": [
+      "kinds",
+      "continuity"
+     ],
+     "terms": [],
+     "loci": "ch. 7; ch. 13",
+     "links": []
+    },
+    {
+     "idea": "hypothesis",
+     "weight": 2,
+     "stance": "A theory is tested by how much it explains.",
+     "note": "Darwin calls the book one long argument. The theory is judged by how many independent classes of facts it connects: classification, embryology, rudimentary organs, geographical distribution. Whole chapters state the gravest difficulties before answering them.",
+     "strands": [
+      "test"
+     ],
+     "terms": [],
+     "loci": "ch. 6; ch. 14",
+     "links": []
+    },
+    {
+     "idea": "science",
+     "weight": 2,
+     "stance": "Domestic breeding is the key to nature's process.",
+     "note": "The argument starts from what breeders of pigeons and cattle achieve by selecting slight differences, then reasons by analogy to nature. Where evidence is missing, as with transitional fossils, Darwin explains the gap by the imperfection of the geological record.",
+     "strands": [
+      "experimental"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 9",
+     "links": []
+    },
+    {
+     "idea": "change",
+     "weight": 2,
+     "stance": "Living forms change by slow, slight, successive steps.",
+     "note": "Nature makes no leaps. Natural selection can act only by taking advantage of slight successive variations, so transitional forms once linked all species. From so simple a beginning endless forms have been, and are being, evolved.",
+     "strands": [
+      "development"
+     ],
+     "terms": [
+      "natura-non-facit-saltum"
+     ],
+     "loci": "ch. 6; ch. 14",
+     "links": [
+      {
+       "to": "aristotle-physics",
+       "type": "rejects",
+       "note": "Change no longer actualizes a fixed form. The forms themselves are modified without limit."
+      }
+     ]
+    },
+    {
+     "idea": "time",
+     "weight": 1,
+     "stance": "The past is incomprehensibly long.",
+     "note": "The theory needs vast time. A reader who cannot admit how incomprehensibly vast the past periods have been is told to close the volume. The mind cannot grasp the full meaning of a hundred million years, and so resists slow change.",
+     "strands": [
+      "deep"
+     ],
+     "terms": [],
+     "loci": "ch. 9; ch. 14",
+     "links": []
+    },
+    {
+     "idea": "progress",
+     "weight": 1,
+     "stance": "Selection tends toward improvement, with no fixed law of advance.",
+     "note": "Because natural selection works solely by and for the good of each being, bodily and mental endowments will tend to progress toward perfection. Yet Darwin believes in no fixed law of development. Change depends on variation and on local competition.",
+     "strands": [
+      "evolution"
+     ],
+     "terms": [],
+     "loci": "ch. 10; ch. 14",
+     "links": [
+      {
+       "to": "smith",
+       "type": "develops",
+       "note": "Improvement arising unplanned from individuals competing for advantage moves from market to nature."
+      }
+     ]
+    },
+    {
+     "idea": "same-other",
+     "weight": 1,
+     "stance": "Likeness among living things is kinship.",
+     "note": "Naturalists seek a hidden bond behind resemblance. Darwin says the bond is community of descent. He separates true affinities, inherited from an ancestor, from analogical likenesses such as the fish shape of whales, which come from similar conditions of life.",
+     "strands": [
+      "analogy"
+     ],
+     "terms": [],
+     "loci": "ch. 13",
+     "links": []
+    },
+    {
+     "idea": "man",
+     "weight": 1,
+     "stance": "Light will be thrown on man's origin.",
+     "note": "The Origin says almost nothing about humans. One sentence in the conclusion predicts that psychology will be based on the gradual acquirement of each mental power, and that light will be thrown on the origin of man and his history.",
+     "strands": [
+      "animal"
+     ],
+     "terms": [],
+     "loci": "ch. 14",
+     "links": []
+    },
+    {
+     "idea": "art",
+     "weight": 1,
+     "stance": "Nature selects more truly than the breeder's art.",
+     "note": "Man selects only for his own good and by outward characters. Nature selects for the being's own good, on every shade of constitution, through whole geological periods. Her productions are therefore far truer in character than the breeder's.",
+     "strands": [
+      "techne"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 4",
+     "links": []
+    },
+    {
+     "idea": "quantity",
+     "weight": 1,
+     "stance": "Every organism increases at a geometrical ratio.",
+     "note": "Even the slow-breeding elephant would in a few centuries leave millions of descendants from one pair. This is the doctrine of Malthus applied with manifold force to all animals and plants. The gap between increase and subsistence drives the struggle.",
+     "strands": [
+      "ratio"
+     ],
+     "terms": [],
+     "loci": "ch. 3",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "mill-liberty",
+   "blurb": "Mill defends one principle: society may coerce an individual only to prevent harm to others, never for his own good.",
+   "treatments": [
+    {
+     "idea": "liberty",
+     "weight": 3,
+     "stance": "Over himself the individual is sovereign.",
+     "note": "The only purpose for which power can rightfully be exercised over a member of a civilized community against his will is to prevent harm to others. His own good is not a sufficient warrant. The protected sphere covers conscience, tastes and combination.",
+     "strands": [
+      "non-interference"
+     ],
+     "terms": [
+      "harm-principle"
+     ],
+     "loci": "ch. 1; ch. 4",
+     "links": [
+      {
+       "to": "locke-treatise",
+       "type": "transforms",
+       "note": "Liberty is still a protected sphere, but grounded on utility, not natural right or contract."
+      }
+     ]
+    },
+    {
+     "idea": "opinion",
+     "weight": 3,
+     "stance": "Silencing an opinion robs the human race.",
+     "note": "If the silenced opinion is true, we lose truth. If it is false, we lose the livelier impression of truth produced by its collision with error. Usually each side holds a part. A belief never challenged hardens into dead dogma.",
+     "strands": [
+      "free"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": []
+    },
+    {
+     "idea": "self",
+     "weight": 3,
+     "stance": "Individuality is a necessary element of well-being.",
+     "note": "Human nature is not a machine built after a model but a tree that must grow on all sides by its own inward forces. Whoever lets the world choose his plan of life needs only ape-like imitation. Society needs experiments in living.",
+     "strands": [
+      "authentic",
+      "reliance"
+     ],
+     "terms": [],
+     "loci": "ch. 3",
+     "links": []
+    },
+    {
+     "idea": "democracy",
+     "weight": 2,
+     "stance": "Majorities can tyrannize by law and by opinion.",
+     "note": "Self-government turned out to be government of each by all the rest. The will of the people means the will of the most numerous or most active part. Social tyranny leaves fewer means of escape than penalties and enslaves the soul itself.",
+     "strands": [
+      "tyranny-majority"
+     ],
+     "terms": [
+      "tyranny-of-the-majority"
+     ],
+     "loci": "ch. 1",
+     "links": [
+      {
+       "to": "tocqueville",
+       "type": "develops",
+       "note": "The majority's tyranny over opinion, observed in America, becomes a general limit on society's authority."
+      }
+     ]
+    },
+    {
+     "idea": "custom",
+     "weight": 2,
+     "stance": "The despotism of custom hinders human advancement.",
+     "note": "Customs are made for customary circumstances and customary characters. To conform to custom merely as custom exercises none of the distinctively human faculties. Where its despotism is complete, as over the whole East, a people has no history.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "ch. 3",
+     "links": []
+    },
+    {
+     "idea": "government",
+     "weight": 2,
+     "stance": "Government may not coerce adults for their own good.",
+     "note": "The applications deny the state paternal power over self-regarding conduct such as drink, while allowing taxation, registration and warnings. Even useful work should often be left to citizens. A state that dwarfs its men can accomplish no great thing.",
+     "strands": [
+      "limited"
+     ],
+     "terms": [],
+     "loci": "ch. 5",
+     "links": []
+    },
+    {
+     "idea": "progress",
+     "weight": 2,
+     "stance": "Liberty is the only unfailing source of improvement.",
+     "note": "The spirit of improvement is not always a spirit of liberty, but liberty supplies as many independent centres of improvement as there are individuals. China is the warning of a talented nation made stationary. Despotism is allowed only over barbarians.",
+     "strands": [
+      "moral"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 3",
+     "links": []
+    },
+    {
+     "idea": "religion",
+     "weight": 2,
+     "stance": "No creed is so certain it may silence dissent.",
+     "note": "Marcus Aurelius, the best of rulers, persecuted Christianity as a duty. Mill uses him to show that no one may assume infallibility. He calls Christian morality incomplete and one-sided, a reaction strong on prohibition, and defends even the Mormons from a crusade.",
+     "strands": [
+      "tolerance"
+     ],
+     "terms": [],
+     "loci": "ch. 2; ch. 4",
+     "links": []
+    },
+    {
+     "idea": "dialectic",
+     "weight": 1,
+     "stance": "Whoever knows only his own side knows little.",
+     "note": "Mill praises the Socratic dialectics and the school disputations as negative discussion that made a learner understand the grounds of his opinions. Where no opponents exist, one should invent them and supply the strongest arguments a devil's advocate could.",
+     "strands": [
+      "elenchus",
+      "disputation"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": [
+      {
+       "to": "plato-apology",
+       "type": "develops",
+       "note": "Socratic cross-examination is praised as the discipline that makes people understand their own opinions."
+      }
+     ]
+    },
+    {
+     "idea": "education",
+     "weight": 1,
+     "stance": "The state should require education, not provide it uniformly.",
+     "note": "Parents owe the child instruction, and the state may enforce this by public examinations. A general state education is a contrivance for moulding people to be exactly alike. State schools should exist, if at all, as one competing experiment among many.",
+     "strands": [
+      "liberal"
+     ],
+     "terms": [],
+     "loci": "ch. 5",
+     "links": []
+    },
+    {
+     "idea": "happiness",
+     "weight": 1,
+     "stance": "Utility is the ultimate appeal on ethical questions.",
+     "note": "Mill forgoes any advantage from abstract right. The principle of liberty rests on utility in the largest sense, grounded on the permanent interests of man as a progressive being. Free development of individuality is itself a chief ingredient of happiness.",
+     "strands": [
+      "greatest"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 3",
+     "links": []
+    },
+    {
+     "idea": "equality",
+     "weight": 1,
+     "stance": "Wives should have the same rights as all other persons.",
+     "note": "Among the applications, Mill calls the almost despotic power of husbands over wives an evil. Its removal needs nothing more than that wives have the same rights and the same protection of law as everyone else. Liberty misapplied shields this power.",
+     "strands": [
+      "sexes"
+     ],
+     "terms": [],
+     "loci": "ch. 5",
+     "links": [
+      {
+       "to": "wollstonecraft",
+       "type": "develops",
+       "note": "The case that rights have no sex is restated as equal protection of law."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "work": "mill-utilitarianism",
+   "blurb": "Mill restates the greatest-happiness principle, ranks pleasures by quality and derives justice from utility.",
+   "treatments": [
+    {
+     "idea": "happiness",
+     "weight": 3,
+     "stance": "Actions are right as they tend to promote happiness.",
+     "note": "The Greatest Happiness Principle makes pleasure and freedom from pain the only things desirable as ends. The standard is not the agent's own happiness but that of all concerned, judged as by a disinterested and benevolent spectator.",
+     "strands": [
+      "greatest"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": [
+      {
+       "to": "kant-groundwork",
+       "type": "rejects",
+       "note": "Happiness, which Kant shut out of the ground of morality, is made its only test."
+      }
+     ]
+    },
+    {
+     "idea": "pleasure",
+     "weight": 3,
+     "stance": "Better Socrates dissatisfied than a fool satisfied.",
+     "note": "Pleasures differ in quality as well as quantity. The test is the settled preference of those who have experienced both, and they will not sink into a lower grade of existence. A sense of dignity explains the choice.",
+     "strands": [
+      "ranked",
+      "highest"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": [
+      {
+       "to": "lucretius",
+       "type": "develops",
+       "note": "Epicurean pleasure is defended against the charge of a doctrine for swine by ranking pleasures in kind."
+      }
+     ]
+    },
+    {
+     "idea": "justice",
+     "weight": 3,
+     "stance": "Justice names the most binding social utilities.",
+     "note": "The sentiment of justice is the animal desire to retaliate, widened by sympathy and intelligence to all persons. A right is something society ought to defend me in possessing. The reason it ought is general utility, here the vital interest of security.",
+     "strands": [
+      "utility"
+     ],
+     "terms": [],
+     "loci": "ch. 5",
+     "links": []
+    },
+    {
+     "idea": "good",
+     "weight": 2,
+     "stance": "Right and wrong are measured by consequences.",
+     "note": "Mill opens with the old dispute over the summum bonum and holds that every moral school appeals to consequences without admitting it. The motive has nothing to do with the morality of the action, though much with the worth of the agent.",
+     "strands": [
+      "pleasure"
+     ],
+     "terms": [
+      "summum-bonum"
+     ],
+     "loci": "ch. 1-2",
+     "links": []
+    },
+    {
+     "idea": "duty",
+     "weight": 2,
+     "stance": "Duty binds through a feeling in our own mind.",
+     "note": "The ultimate sanction of all morality is a subjective feeling, the pain attendant on violating duty, which is conscience. It is acquired, not innate, yet natural. Duty is what may be exacted from a person as one exacts a debt.",
+     "strands": [
+      "conscience"
+     ],
+     "terms": [],
+     "loci": "ch. 3; ch. 5",
+     "links": [
+      {
+       "to": "kant-groundwork",
+       "type": "transforms",
+       "note": "The universal-law formula is accepted only as a rule all could adopt to their collective benefit."
+      }
+     ]
+    },
+    {
+     "idea": "virtue",
+     "weight": 2,
+     "stance": "Virtue is desired as part of happiness.",
+     "note": "Virtue was first sought as a means to pleasure and protection from pain. By association it comes to be desired for itself, as money is, and is then a part of the person's happiness. Utilitarianism requires that it be so loved.",
+     "strands": [
+      "sentiment"
+     ],
+     "terms": [],
+     "loci": "ch. 4",
+     "links": []
+    },
+    {
+     "idea": "principle",
+     "weight": 2,
+     "stance": "Ultimate ends admit no proof, only evidence of desire.",
+     "note": "Questions of ultimate ends cannot be proved in the ordinary sense. The sole evidence that anything is desirable is that people do actually desire it. Each person desires his own happiness, so the general happiness is a good to the aggregate.",
+     "strands": [
+      "practical",
+      "first"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 4",
+     "links": [
+      {
+       "to": "kant-groundwork",
+       "type": "rejects",
+       "note": "Kant's universal law yields duties only by showing consequences no one would choose to incur."
+      }
+     ]
+    },
+    {
+     "idea": "emotion",
+     "weight": 2,
+     "stance": "Social feeling is the natural basis of utilitarian morality.",
+     "note": "The desire to be in unity with our fellow creatures is already a powerful principle in human nature and grows with civilization. People come to think of themselves as beings who of course pay regard to others. Education can deepen this.",
+     "strands": [
+      "moral-sentiment"
+     ],
+     "terms": [],
+     "loci": "ch. 3",
+     "links": []
+    },
+    {
+     "idea": "equality",
+     "weight": 2,
+     "stance": "Everybody counts for one, nobody for more than one.",
+     "note": "Bentham's dictum is written into the principle of utility. Equal claim to happiness implies equal claim to the means, save where social expediency requires otherwise. History is a series of such expediencies exposed as injustice, as with slavery and aristocracies of colour, race and sex.",
+     "strands": [
+      "racial",
+      "sexes"
+     ],
+     "terms": [],
+     "loci": "ch. 5",
+     "links": []
+    },
+    {
+     "idea": "habit",
+     "weight": 1,
+     "stance": "Will is the child of desire and passes to habit.",
+     "note": "Will, an active phenomenon, differs from desire, a passive sensibility. Yet it is first produced by desire and leaves its dominion only to come under habit. What we do from habit we may will without desiring, as the virtuous person does.",
+     "strands": [
+      "virtue",
+      "second-nature"
+     ],
+     "terms": [],
+     "loci": "ch. 4",
+     "links": []
+    },
+    {
+     "idea": "experience",
+     "weight": 1,
+     "stance": "Mankind has long learned the tendencies of actions.",
+     "note": "To the objection that there is no time to calculate, Mill answers that the whole past of the species has been learning by experience what actions tend to. Received moral rules are these secondary principles, like the sailor's Nautical Almanack.",
+     "strands": [
+      "practical"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": []
+    },
+    {
+     "idea": "love",
+     "weight": 1,
+     "stance": "The golden rule is the ideal of utilitarian morality.",
+     "note": "To do as you would be done by, and to love your neighbour as yourself, are called the ideal perfection of utilitarian morality. Mill reads them as the complete spirit of the ethics of utility in Jesus of Nazareth's own words.",
+     "strands": [
+      "charity"
+     ],
+     "terms": [],
+     "loci": "ch. 2",
+     "links": [
+      {
+       "to": "matthew",
+       "type": "transforms",
+       "note": "The golden rule is kept as the summit, now grounded in the general happiness."
+      }
+     ]
+    },
+    {
+     "idea": "punishment",
+     "weight": 1,
+     "stance": "Only utility can settle what punishment is just.",
+     "note": "Deterrence, reform and desert each claim to be the just ground of punishment, and each can be argued plausibly. So can retaliation in kind and proportion to guilt. Mill holds the dispute undecidable by justice alone. Social utility must arbitrate.",
+     "strands": [
+      "deterrence"
+     ],
+     "terms": [],
+     "loci": "ch. 5",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "lincoln",
+   "blurb": "Two short speeches from the Civil War: one rededicates the nation to equality, the other reads the war as judgment on slavery.",
+   "treatments": [
+    {
+     "idea": "equality",
+     "weight": 3,
+     "stance": "The nation is dedicated to the proposition of equality.",
+     "note": "The Gettysburg Address dates the nation from 1776, not from the Constitution, and names its founding idea: all men are created equal. The war tests whether a nation so conceived can long endure. The living must finish the work.",
+     "strands": [
+      "natural"
+     ],
+     "terms": [],
+     "loci": "Gettysburg Address",
+     "links": [
+      {
+       "to": "declaration",
+       "type": "develops",
+       "note": "A self-evident truth becomes a proposition the nation must prove by surviving."
+      }
+     ]
+    },
+    {
+     "idea": "democracy",
+     "weight": 3,
+     "stance": "Government of, by and for the people must not perish.",
+     "note": "The stake at Gettysburg is wider than the Union. It is whether popular government can survive anywhere on earth. Lincoln gives it a three-part definition and asks the living to resolve that the dead shall not have died in vain.",
+     "strands": [
+      "popular-sovereignty",
+      "unfinished"
+     ],
+     "terms": [],
+     "loci": "Gettysburg Address",
+     "links": [
+      {
+       "to": "thucydides",
+       "type": "parallels",
+       "note": "Pericles' funeral speech also turns praise of the war dead into a definition of democracy."
+      }
+     ]
+    },
+    {
+     "idea": "slavery",
+     "weight": 3,
+     "stance": "Slavery was, somehow, the cause of the war.",
+     "note": "All knew that the slave interest was somehow the cause of the war. Lincoln counts two hundred and fifty years of unrequited toil and blood drawn by the lash. If the war must repay both in full, he accepts it as just.",
+     "strands": [
+      "abolition"
+     ],
+     "terms": [],
+     "loci": "Second Inaugural",
+     "links": []
+    },
+    {
+     "idea": "god",
+     "weight": 2,
+     "stance": "The Almighty has His own purposes.",
+     "note": "Both sides read the same Bible and pray to the same God, and each invokes His aid against the other. The prayers of both could not be answered, and neither has been answered fully. Lincoln declines to claim God for the Union.",
+     "strands": [
+      "hidden",
+      "creator"
+     ],
+     "terms": [],
+     "loci": "Second Inaugural",
+     "links": [
+      {
+       "to": "matthew",
+       "type": "develops",
+       "note": "The woe on those by whom offences come is read as falling on North and South alike."
+      }
+     ]
+    },
+    {
+     "idea": "war",
+     "weight": 2,
+     "stance": "War is accepted rather than let the nation perish.",
+     "note": "Both parties deprecated war. One would make it rather than let the nation survive, the other accept it rather than let it perish. Neither expected its magnitude or duration. The end sought is a just and lasting peace.",
+     "strands": [
+      "just"
+     ],
+     "terms": [],
+     "loci": "Second Inaugural",
+     "links": []
+    },
+    {
+     "idea": "life-death",
+     "weight": 2,
+     "stance": "The dead consecrate the ground. The living owe the work.",
+     "note": "Words cannot dedicate, consecrate or hallow the field, since the men who struggled there have already done so. From the honored dead the living take increased devotion. Their death is to issue in a new birth of freedom.",
+     "strands": [
+      "sacrifice"
+     ],
+     "terms": [],
+     "loci": "Gettysburg Address",
+     "links": []
+    },
+    {
+     "idea": "justice",
+     "weight": 2,
+     "stance": "Judge not. Finish the work with charity for all.",
+     "note": "It may seem strange to ask a just God's help in wringing bread from other men's sweat, but let us judge not. With malice toward none, the nation is to bind its wounds and care for the soldier, his widow and his orphan.",
+     "strands": [
+      "mercy",
+      "divine"
+     ],
+     "terms": [],
+     "loci": "Second Inaugural",
+     "links": []
+    },
+    {
+     "idea": "liberty",
+     "weight": 2,
+     "stance": "A nation conceived in liberty needs freedom's new birth.",
+     "note": "Liberty stands at the nation's conception in the first sentence of the Gettysburg Address and returns at the end as something still to be born. The speech never names slavery, the Union or the enemy. It binds freedom to equality.",
+     "strands": [
+      "emancipation",
+      "self-rule"
+     ],
+     "terms": [],
+     "loci": "Gettysburg Address",
+     "links": [
+      {
+       "to": "declaration",
+       "type": "develops",
+       "note": "Liberty proclaimed at the founding is given a second birth that reaches the enslaved."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "work": "dickinson",
+   "blurb": "Nearly eighteen hundred short lyrics, almost all unpublished in her lifetime, that test death, faith, pain and the mind in compressed hymn stanzas.",
+   "treatments": [
+    {
+     "idea": "life-death",
+     "weight": 3,
+     "stance": "Death is met as a caller and watched from within.",
+     "note": "Death stops like a courteous suitor and drives the speaker past school, grain and setting sun toward eternity. In another poem a fly's uncertain buzz comes between the dying speaker and the light. The moment of dying is narrated from inside.",
+     "strands": [
+      "mortality",
+      "toward-death"
+     ],
+     "terms": [],
+     "loci": "J712; J465; J280",
+     "links": []
+    },
+    {
+     "idea": "self",
+     "weight": 3,
+     "stance": "The soul selects her own society, then shuts the door.",
+     "note": "The soul chooses one from an ample nation and closes the valves of her attention like stone. To be Nobody is preferred to telling one's name all day to an admiring bog. The self is also a house haunted by itself.",
+     "strands": [
+      "inward",
+      "divided"
+     ],
+     "terms": [],
+     "loci": "J303; J288; J670",
+     "links": [
+      {
+       "to": "emerson",
+       "type": "transforms",
+       "note": "Self-reliance turns wholly inward. It selects, shuts the door and preaches to no public."
+      }
+     ]
+    },
+    {
+     "idea": "immortality",
+     "weight": 2,
+     "stance": "This world is not conclusion, though doubt keeps gnawing.",
+     "note": "A species stands beyond, invisible as music but positive as sound. Philosophy and sagacity cannot reach it, and the pulpit's strong hallelujahs do not still the tooth that nibbles at the soul. Immortality stays a hope the poems keep testing.",
+     "strands": [
+      "postulate"
+     ],
+     "terms": [],
+     "loci": "J501; J712",
+     "links": []
+    },
+    {
+     "idea": "truth",
+     "weight": 2,
+     "stance": "Tell all the truth, but tell it slant.",
+     "note": "Success lies in circuit. Truth's superb surprise is too bright for our infirm delight, as lightning must be eased to children with kind explanation. It must dazzle gradually or every man be blind. Indirection is a form of fidelity.",
+     "strands": [
+      "disclosure"
+     ],
+     "terms": [],
+     "loci": "J1129",
+     "links": []
+    },
+    {
+     "idea": "suffering",
+     "weight": 2,
+     "stance": "Great pain leaves a formal, numbed aftermath.",
+     "note": "After great pain the nerves sit ceremonious like tombs and the feet go round mechanically. This is the hour of lead, remembered as freezing persons recollect the snow. Elsewhere want teaches: success is counted sweetest by those who never succeed.",
+     "strands": [
+      "learning"
+     ],
+     "terms": [],
+     "loci": "J341; J67",
+     "links": []
+    },
+    {
+     "idea": "religion",
+     "weight": 2,
+     "stance": "I keep the Sabbath staying at home.",
+     "note": "A bobolink is chorister and an orchard the dome, and God preaches a short sermon. So instead of getting to heaven at last, she is going all along. Elsewhere faith is called a fine invention when gentlemen can see.",
+     "strands": [
+      "inner"
+     ],
+     "terms": [],
+     "loci": "J324; J185",
+     "links": [
+      {
+       "to": "emerson",
+       "type": "develops",
+       "note": "Worship without church or authority is practised alone, in an orchard."
+      }
+     ]
+    },
+    {
+     "idea": "mind",
+     "weight": 2,
+     "stance": "The brain is wider than the sky.",
+     "note": "Put side by side, the brain contains the sky with ease, and you beside. It absorbs the sea as sponges do buckets and differs from God as syllable from sound. Yet a funeral can be felt in it, and a plank in reason can break.",
+     "strands": [
+      "active"
+     ],
+     "terms": [],
+     "loci": "J632; J280",
+     "links": []
+    },
+    {
+     "idea": "poetry",
+     "weight": 2,
+     "stance": "Possibility is a fairer house than prose.",
+     "note": "The poet dwells in possibility, a house with more windows and better doors, and her occupation is spreading narrow hands to gather paradise. Her poems are a letter to a world that never wrote to her.",
+     "strands": [
+      "self"
+     ],
+     "terms": [],
+     "loci": "J657; J441",
+     "links": []
+    },
+    {
+     "idea": "nature",
+     "weight": 2,
+     "stance": "Nature gives a heavenly hurt that leaves no scar.",
+     "note": "A certain slant of winter light oppresses like the heft of cathedral tunes. It leaves no scar, only internal difference where the meanings are. A snake met suddenly in the grass brings a tighter breathing and zero at the bone.",
+     "strands": [
+      "indifferent"
+     ],
+     "terms": [],
+     "loci": "J258; J986",
+     "links": [
+      {
+       "to": "wordsworth",
+       "type": "transforms",
+       "note": "Nature still instructs, but what it leaves is an inner wound, not consolation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "work": "crime-punishment",
+   "blurb": "A poor former student kills a pawnbroker to test a theory that great men may step over the law, and cannot bear what follows.",
+   "treatments": [
+    {
+     "idea": "punishment",
+     "weight": 3,
+     "stance": "The murderer's punishment begins in himself.",
+     "note": "Illness, delirium and estrangement seize Raskolnikov at once, long before any court. Porfiry waits, sure the criminal will circle him like a moth round a candle. Eight years in Siberia are the lighter sentence, and only there does repentance begin.",
+     "strands": [
+      "inner"
+     ],
+     "terms": [
+      "prestuplenie"
+     ],
+     "loci": "II.1-2; IV.5; VI.2; Epilogue",
+     "links": [
+      {
+       "to": "macbeth",
+       "type": "parallels",
+       "note": "Guilt works on the killer from within before any outward justice arrives."
+      }
+     ]
+    },
+    {
+     "idea": "suffering",
+     "weight": 3,
+     "stance": "Accept suffering and redeem yourself by it.",
+     "note": "Sonya tells him to accept suffering and be redeemed by it. Raskolnikov bows to her as to all human suffering. Porfiry says there is an idea in suffering, and the painter Mikolka confesses falsely in order to take suffering upon himself.",
+     "strands": [
+      "redemptive"
+     ],
+     "terms": [],
+     "loci": "IV.4; V.4; VI.2",
+     "links": []
+    },
+    {
+     "idea": "reasoning",
+     "weight": 3,
+     "stance": "Life refutes the theory that reasoned its way to murder.",
+     "note": "The crime is planned as arithmetic and casuistry. Razumikhin attacks those who would reduce the living soul to logic. In the Epilogue a dream shows a plague of men each sure that he alone has the truth, and life takes the place of dialectics.",
+     "strands": [
+      "limits",
+      "heart"
+     ],
+     "terms": [],
+     "loci": "I.6; III.5; Epilogue II",
+     "links": []
+    },
+    {
+     "idea": "law",
+     "weight": 2,
+     "stance": "No one has the right to step over blood.",
+     "note": "His article divides mankind into ordinary people who must obey and extraordinary ones who may overstep the law for the sake of a new word. Lycurgus, Solon, Mahomet and Napoleon are his cases. The novel answers through what the deed does to the doer.",
+     "strands": [
+      "natural"
+     ],
+     "terms": [
+      "prestuplenie"
+     ],
+     "loci": "III.5; V.4",
+     "links": []
+    },
+    {
+     "idea": "man",
+     "weight": 2,
+     "stance": "The man who would be Napoleon finds himself a louse.",
+     "note": "He confesses to Sonya that he killed to learn whether he was a louse like everyone or a man, a trembling creature or one who has the right. He concludes that he killed himself, not the old woman. His name means schism.",
+     "strands": [
+      "fallen",
+      "wretched-great"
+     ],
+     "terms": [],
+     "loci": "V.4",
+     "links": []
+    },
+    {
+     "idea": "good",
+     "weight": 2,
+     "stance": "No arithmetic of benefit makes a killing good.",
+     "note": "A student in a tavern argues that one harmful old woman's death could pay for a hundred good lives. Luzhin preaches self-interest as science, and Raskolnikov notes that carried through it means people may be killed. The novel treats both as one error.",
+     "strands": [
+      "will"
+     ],
+     "terms": [],
+     "loci": "I.6; II.5",
+     "links": [
+      {
+       "to": "mill-utilitarianism",
+       "type": "rejects",
+       "note": "Summing benefits against the cost of one life is shown as the first step to murder."
+      }
+     ]
+    },
+    {
+     "idea": "sin",
+     "weight": 2,
+     "stance": "Sin against people and earth needs open confession.",
+     "note": "Sonya sends him to the crossroads to bow down, kiss the earth he has defiled and say aloud to the four quarters that he has killed. He does kneel in the Haymarket but cannot speak the words. In Siberia wounded pride still holds off repentance.",
+     "strands": [
+      "pride",
+      "repentance"
+     ],
+     "terms": [],
+     "loci": "V.4; VI.8",
+     "links": []
+    },
+    {
+     "idea": "liberation",
+     "weight": 2,
+     "stance": "The one who is dead can be raised.",
+     "note": "Sonya reads him the raising of Lazarus from the Gospel of John by candlelight, the murderer and the harlot together. In Siberia, with her New Testament under his pillow, his gradual renewal begins. Love has raised them both.",
+     "strands": [
+      "grace"
+     ],
+     "terms": [],
+     "loci": "IV.4; Epilogue II",
+     "links": [
+      {
+       "to": "john",
+       "type": "develops",
+       "note": "Lazarus four days dead is read aloud as the pattern for a murderer's return to life."
+      }
+     ]
+    },
+    {
+     "idea": "love",
+     "weight": 2,
+     "stance": "Self-giving love reaches the one reason cannot.",
+     "note": "Sonya sells herself for her stepmother's children and follows Raskolnikov to Siberia. Her pity is called insatiable. Dunya and Razumikhin love him too, yet only Sonya, a great sinner in her own eyes, can receive the confession.",
+     "strands": [
+      "charity",
+      "compassion"
+     ],
+     "terms": [],
+     "loci": "I.2; IV.4; V.4; Epilogue",
+     "links": []
+    },
+    {
+     "idea": "alienation",
+     "weight": 2,
+     "stance": "The crime cuts the criminal off from everyone.",
+     "note": "On the bridge he throws away a coin given him in charity and feels he has cut himself off from everyone as with scissors. He cannot embrace his mother and sister. The isolation, more than fear of arrest, drives him toward confession.",
+     "strands": [
+      "exile"
+     ],
+     "terms": [],
+     "loci": "II.2; III.3",
+     "links": []
+    },
+    {
+     "idea": "unconscious",
+     "weight": 2,
+     "stance": "Dreams know what the theory will not admit.",
+     "note": "Before the murder he dreams of a mare beaten to death and wakes renouncing his plan. He then goes on as if a wheel had caught his coat and were pulling him in. Afterward he dreams the old woman laughing under his axe.",
+     "strands": [
+      "dream",
+      "self-deception"
+     ],
+     "terms": [],
+     "loci": "I.5-6; III.6",
+     "links": []
+    },
+    {
+     "idea": "eternity",
+     "weight": 1,
+     "stance": "Eternity may be a sooty bathhouse full of spiders.",
+     "note": "Svidrigailov asks why eternity must be imagined as something vast. He pictures one small room, like a village bathhouse, grimy and with spiders in every corner. He adds that he would have made it so himself. The image chills Raskolnikov.",
+     "strands": [
+      "everlasting"
+     ],
+     "terms": [],
+     "loci": "IV.1",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "capital",
+   "blurb": "Marx analyses the commodity, traces surplus value to unpaid labor and follows capital from its violent birth to its predicted end.",
+   "treatments": [
+    {
+     "idea": "labor",
+     "weight": 3,
+     "stance": "Labor creates value. Labor-power is sold as a commodity.",
+     "note": "Value is congealed abstract human labor, measured by socially necessary time. The worker sells not labor but labor-power, whose value is the cost of maintaining it. Its use creates more value than it costs. The difference is surplus value.",
+     "strands": [
+      "value",
+      "alienated"
+     ],
+     "terms": [
+      "arbeitskraft",
+      "mehrwert"
+     ],
+     "loci": "ch. 1; ch. 6-7",
+     "links": [
+      {
+       "to": "smith",
+       "type": "develops",
+       "note": "The labor measure of value is kept and made to explain profit as unpaid labor."
+      }
+     ]
+    },
+    {
+     "idea": "wealth",
+     "weight": 3,
+     "stance": "Capital is value that expands itself without limit.",
+     "note": "Simple circulation sells in order to buy. Capital buys in order to sell dearer, M-C-M', and this movement has no limit. The capitalist is capital personified. Accumulation for its own sake is his Moses and the prophets.",
+     "strands": [
+      "capital"
+     ],
+     "terms": [
+      "mehrwert",
+      "chrematistike"
+     ],
+     "loci": "ch. 4; ch. 24",
+     "links": [
+      {
+       "to": "aristotle-politics",
+       "type": "develops",
+       "note": "Aristotle's contrast of household management with limitless money-making is cited and becomes capital's formula."
+      },
+      {
+       "to": "smith",
+       "type": "rejects",
+       "note": "Smith's previous accumulation by the thrifty is replaced by conquest, enslavement and robbery."
+      }
+     ]
+    },
+    {
+     "idea": "alienation",
+     "weight": 3,
+     "stance": "The worker's own product rules him as capital.",
+     "note": "Capital is dead labor that lives, vampire-like, by sucking living labor. In the factory the instrument employs the worker. The means of developing production mutilate him into a fragment of a man and estrange him from the intellectual potentialities of his work.",
+     "strands": [
+      "labor"
+     ],
+     "terms": [
+      "entfremdung"
+     ],
+     "loci": "ch. 10; ch. 15; ch. 25",
+     "links": [
+      {
+       "to": "hegel-phenomenology",
+       "type": "transforms",
+       "note": "Spirit's estrangement from itself becomes the worker's estrangement from product and tool."
+      },
+      {
+       "to": "smith",
+       "type": "develops",
+       "note": "Smith's own warning that minute division of labor stupefies the worker is quoted and generalized."
+      }
+     ]
+    },
+    {
+     "idea": "history",
+     "weight": 3,
+     "stance": "Capital comes into the world dripping blood and dirt.",
+     "note": "So-called primitive accumulation is the forcible divorce of producers from their means of production: enclosures, bloody laws against vagabonds, colonial plunder. Capitalist production then begets its own negation with the inexorability of a natural process.",
+     "strands": [
+      "material"
+     ],
+     "terms": [
+      "ursprungliche-akkumulation"
+     ],
+     "loci": "ch. 26-32",
+     "links": [
+      {
+       "to": "hegel-history",
+       "type": "transforms",
+       "note": "Necessity in history and the negation of the negation are kept. Their subject is production, not Spirit."
+      }
+     ]
+    },
+    {
+     "idea": "opinion",
+     "weight": 2,
+     "stance": "Commodities make social relations look like relations of things.",
+     "note": "A table, once it is a commodity, stands on its head and evolves grotesque ideas. The social character of labor appears to the producers as an objective property of the products. Marx compares this to the misty realm of religion and calls it fetishism.",
+     "strands": [
+      "ideology"
+     ],
+     "terms": [
+      "warenfetisch"
+     ],
+     "loci": "ch. 1 §4",
+     "links": []
+    },
+    {
+     "idea": "dialectic",
+     "weight": 2,
+     "stance": "Hegel's dialectic must be turned right side up.",
+     "note": "The Afterword to the second edition calls the method the direct opposite of Hegel's. The ideal is the material world translated in the human head. Inverted, the dialectic regards every form as in fluid movement and is critical and revolutionary.",
+     "strands": [
+      "historical"
+     ],
+     "terms": [],
+     "loci": "Afterword to 2nd ed.; ch. 32",
+     "links": [
+      {
+       "to": "hegel-phenomenology",
+       "type": "transforms",
+       "note": "The rational kernel is kept and the mystical shell discarded. Matter, not Idea, moves."
+      }
+     ]
+    },
+    {
+     "idea": "quantity",
+     "weight": 2,
+     "stance": "Exchange reduces different goods to quantities of labor time.",
+     "note": "As use-values commodities differ in quality. As exchange-values they differ only in quantity. Marx credits Aristotle with seeing that exchange needs commensurability, and says a slave society hid from him that equal human labor is the common measure.",
+     "strands": [
+      "measure"
+     ],
+     "terms": [],
+     "loci": "ch. 1 §1-3",
+     "links": []
+    },
+    {
+     "idea": "justice",
+     "weight": 2,
+     "stance": "The equal exchange of the market masks exploitation.",
+     "note": "The sphere of circulation is a very Eden of the innate rights of man, where Freedom, Equality, Property and Bentham rule. Buyer and seller of labor-power contract as equals. On leaving it one smirks and the other brings his own hide to market.",
+     "strands": [
+      "unmasked"
+     ],
+     "terms": [],
+     "loci": "ch. 6",
+     "links": [
+      {
+       "to": "aristotle-ethics",
+       "type": "develops",
+       "note": "Aristotle saw that exchange equalizes unlike goods. Marx names what is equalized: human labor."
+      }
+     ]
+    },
+    {
+     "idea": "law",
+     "weight": 2,
+     "stance": "Between equal rights, force decides.",
+     "note": "The capitalist asserts a buyer's right to a long working day, the worker a seller's right to a normal one. The Factory Acts record the outcome of this protracted civil war. Marx calls a legally limited working day a modest Magna Charta.",
+     "strands": [
+      "instrument"
+     ],
+     "terms": [],
+     "loci": "ch. 10",
+     "links": []
+    },
+    {
+     "idea": "slavery",
+     "weight": 2,
+     "stance": "Wage labor is veiled slavery, built on slavery unveiled.",
+     "note": "The Roman slave was held by fetters, the wage-laborer by invisible threads. The veiled slavery of wage workers in Europe needed slavery pure and simple in the New World. Labor in a white skin cannot free itself where it is branded in a black one.",
+     "strands": [
+      "wage"
+     ],
+     "terms": [],
+     "loci": "ch. 10 §7; ch. 23; ch. 31",
+     "links": []
+    },
+    {
+     "idea": "technology",
+     "weight": 2,
+     "stance": "Machinery, as capital, lengthens the day it could shorten.",
+     "note": "The machine is a means for producing surplus value. It lets capital employ women and children, prolong and intensify the working day and throw workers on the street. The Luddites had to learn to distinguish machinery from its employment by capital.",
+     "strands": [
+      "machine"
+     ],
+     "terms": [],
+     "loci": "ch. 15",
+     "links": []
+    },
+    {
+     "idea": "revolution",
+     "weight": 2,
+     "stance": "The expropriators are expropriated.",
+     "note": "Centralization of the means of production and socialization of labor become incompatible with their capitalist integument, and it bursts. Force is called the midwife of every old society pregnant with a new one. It is itself an economic power.",
+     "strands": [
+      "class",
+      "violence"
+     ],
+     "terms": [
+      "klassenkampf"
+     ],
+     "loci": "ch. 31-32",
+     "links": []
+    },
+    {
+     "idea": "man",
+     "weight": 2,
+     "stance": "By changing nature, man changes his own nature.",
+     "note": "Labor is a process between man and nature in which he regulates their metabolism. What separates the worst architect from the best of bees is that he raises the structure in imagination first. Acting on the world, he develops his own slumbering powers.",
+     "strands": [
+      "self-making"
+     ],
+     "terms": [],
+     "loci": "ch. 7 §1",
+     "links": []
+    },
+    {
+     "idea": "empire",
+     "weight": 2,
+     "stance": "Colonial plunder was a chief moment of accumulation.",
+     "note": "Gold and silver in America, the entombment of native peoples in the mines, the looting of the East Indies and the commercial hunting of Africans mark the dawn of capitalist production. The colonial system, public debt and protectionism hasten it.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "ch. 31; ch. 33",
+     "links": []
+    },
+    {
+     "idea": "education",
+     "weight": 1,
+     "stance": "Education should join productive work with instruction.",
+     "note": "The education clauses of the Factory Acts, however meagre, proved that schooling can be combined with manual labor. Marx finds in Robert Owen the germ of the education of the future, the only method of producing fully developed human beings.",
+     "strands": [
+      "experience"
+     ],
+     "terms": [],
+     "loci": "ch. 15 §9",
+     "links": []
+    },
+    {
+     "idea": "family",
+     "weight": 1,
+     "stance": "Large-scale industry dissolves the old family.",
+     "note": "By drawing women and children into production outside the home, modern industry destroys the economic basis of the old family. However terrible this looks, Marx says it creates a new economic foundation for a higher form of the family and of relations between the sexes.",
+     "strands": [
+      "abolished"
+     ],
+     "terms": [],
+     "loci": "ch. 15 §9",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "war-and-peace",
+   "blurb": "Five Russian families live through Napoleon's wars while the narrator argues that no commander or emperor directs history.",
+   "treatments": [
+    {
+     "idea": "history",
+     "weight": 3,
+     "stance": "History is made by countless small wills, not great men.",
+     "note": "So-called great men are labels that give an event its name and have the least connection with it. The year 1812 happened because millions of men coincided in willing it. Historians should study the common, infinitely small elements that move the masses.",
+     "strands": [
+      "great-men"
+     ],
+     "terms": [],
+     "loci": "Vol. III pt. 1 ch. 1; Vol. III pt. 3 ch. 1; Epilogue pt. 2",
+     "links": [
+      {
+       "to": "hegel-history",
+       "type": "rejects",
+       "note": "World-historical individuals do not lead events. They are carried and named by them."
+      },
+      {
+       "to": "plutarch",
+       "type": "rejects",
+       "note": "History as the lives and decisions of commanders is called a fiction."
+      }
+     ]
+    },
+    {
+     "idea": "will",
+     "weight": 3,
+     "stance": "Freedom shrinks as knowledge of causes grows.",
+     "note": "Consciousness says I am free. Reason, looking at any act in its ties to the external world, to time and to causes, finds law. The Epilogue ends by asking us to renounce a freedom we feel for a dependence we do not.",
+     "strands": [
+      "denied"
+     ],
+     "terms": [],
+     "loci": "Epilogue pt. 2 ch. 8-12",
+     "links": [
+      {
+       "to": "schopenhauer",
+       "type": "develops",
+       "note": "Freedom as a fact of consciousness and necessity as reason's verdict are carried into history."
+      }
+     ]
+    },
+    {
+     "idea": "war",
+     "weight": 3,
+     "stance": "Battles are decided by spirit, not by plans.",
+     "note": "Before Borodino Andrei says success never depended on position or numbers but on the feeling in each soldier. War is not courtesy but the vilest thing in life. Napoleon's orders that day are not carried out, and a people's war finishes the invasion.",
+     "strands": [
+      "tragedy"
+     ],
+     "terms": [],
+     "loci": "Vol. III pt. 2 ch. 25-39; Vol. IV pt. 3 ch. 1",
+     "links": [
+      {
+       "to": "clausewitz",
+       "type": "rejects",
+       "note": "There is no science of war. Clausewitz rides past as a theorist deaf to what men suffer."
+      }
+     ]
+    },
+    {
+     "idea": "fate",
+     "weight": 2,
+     "stance": "A king is history's slave.",
+     "note": "The higher a man stands on the social ladder, the more people he is bound to and the less free each of his acts is. Napoleon and Alexander did what had to happen. Fatalism is unavoidable in explaining irrational historical events.",
+     "strands": [
+      "historical"
+     ],
+     "terms": [],
+     "loci": "Vol. III pt. 1 ch. 1",
+     "links": []
+    },
+    {
+     "idea": "power",
+     "weight": 2,
+     "stance": "Those who command take least part in the act.",
+     "note": "The Epilogue asks what force moves nations and rejects divine right, transferred popular will and the influence of ideas. Power is a relation: the more a man voices opinions and justifications for a collective act, the less he takes part in it.",
+     "strands": [
+      "illusory"
+     ],
+     "terms": [],
+     "loci": "Epilogue pt. 2 ch. 4-7",
+     "links": [
+      {
+       "to": "rousseau-contract",
+       "type": "rejects",
+       "note": "Power as the people's will handed to rulers is called a phrase that explains nothing."
+      }
+     ]
+    },
+    {
+     "idea": "chance",
+     "weight": 2,
+     "stance": "Chance and genius name what we do not understand.",
+     "note": "The first part of the Epilogue says these two words denote nothing real. Once we give up claiming to know the purpose of events, Napoleon's rise needs neither. A sheep fattened for slaughter looks like a genius to the other sheep.",
+     "strands": [
+      "denied"
+     ],
+     "terms": [],
+     "loci": "Epilogue pt. 1 ch. 2-4",
+     "links": []
+    },
+    {
+     "idea": "science",
+     "weight": 2,
+     "stance": "There can be no science of war.",
+     "note": "The German theorist Pfuel loves his theory more than victory. Andrei concludes that no military science is possible where conditions are unknown and the strength of forces cannot be fixed. The best generals he has known were stupid or absent-minded men.",
+     "strands": [
+      "limits"
+     ],
+     "terms": [],
+     "loci": "Vol. III pt. 1 ch. 10-11",
+     "links": []
+    },
+    {
+     "idea": "prudence",
+     "weight": 2,
+     "stance": "Patience and time are the strongest warriors.",
+     "note": "Kutuzov dozes through councils, reads novels and gives few orders. He knows that battles are not decided by dispositions and will neither obstruct anything useful nor allow anything harmful. He alone holds that Borodino was a victory and that Moscow must be given up.",
+     "strands": [
+      "statecraft",
+      "timing"
+     ],
+     "terms": [],
+     "loci": "Vol. III pt. 2 ch. 16, 35; Vol. III pt. 3 ch. 4",
+     "links": []
+    },
+    {
+     "idea": "wisdom",
+     "weight": 2,
+     "stance": "Wisdom is lived simply, not reasoned out.",
+     "note": "Pierre seeks the meaning of life in Freemasonry, philanthropy and numerology. He finds it in the peasant soldier Platon Karataev, round and Russian, who speaks in proverbs, loves whoever is near and clings to no one. Karataev cannot repeat his own words.",
+     "strands": [
+      "practical",
+      "unknowing"
+     ],
+     "terms": [],
+     "loci": "Vol. IV pt. 1 ch. 12-13; Vol. IV pt. 3 ch. 12-15",
+     "links": []
+    },
+    {
+     "idea": "happiness",
+     "weight": 2,
+     "stance": "Happiness lies within, in meeting simple needs.",
+     "note": "As a prisoner Pierre learns that man is created for happiness and that it lies in himself, in the satisfaction of simple human needs. Unhappiness comes from superfluity, not from want. No condition is wholly free and none wholly without freedom.",
+     "strands": [
+      "pleasure"
+     ],
+     "terms": [],
+     "loci": "Vol. IV pt. 2 ch. 12; Vol. IV pt. 3 ch. 12",
+     "links": []
+    },
+    {
+     "idea": "life-death",
+     "weight": 2,
+     "stance": "Death is an awakening.",
+     "note": "Dying after Borodino, Andrei dreams that death forces a door he is holding shut and feels it as waking from life. To die is to return, a particle of love, to the common source. He grows remote from the living.",
+     "strands": [
+      "toward-death"
+     ],
+     "terms": [],
+     "loci": "Vol. IV pt. 1 ch. 16",
+     "links": []
+    },
+    {
+     "idea": "honor",
+     "weight": 2,
+     "stance": "Glory is nothing beside the infinite sky.",
+     "note": "On the eve of Austerlitz Andrei admits he would give father, sister and wife for a moment of glory. Wounded, he sees only the lofty sky and thinks all else vanity. Napoleon, his hero, now seems a small man with petty joys.",
+     "strands": [
+      "vanity"
+     ],
+     "terms": [],
+     "loci": "Vol. I pt. 3 ch. 12, 16, 19",
+     "links": [
+      {
+       "to": "iliad",
+       "type": "rejects",
+       "note": "Undying glory, the hero's reason to fight, shrinks under the sky to a petty thing."
+      }
+     ]
+    },
+    {
+     "idea": "family",
+     "weight": 2,
+     "stance": "Family life is where history's survivors find meaning.",
+     "note": "The Rostovs' warmth, the Bolkonskys' severity and the Kuragins' vice are set side by side as schools of character. The first Epilogue ends not with treaties but with two marriages, Natasha absorbed in her children and Nikolai in his farm.",
+     "strands": [
+      "love",
+      "marriage"
+     ],
+     "terms": [],
+     "loci": "Epilogue pt. 1 ch. 5-16",
+     "links": []
+    },
+    {
+     "idea": "love",
+     "weight": 2,
+     "stance": "Love is life, and love is God.",
+     "note": "Andrei, lying beside the man who wronged him, feels love for his enemy and forgives Natasha. Princess Marya practises a patient Christian love throughout. Natasha nurses Andrei and later marries Pierre. Love is what binds a person to the whole.",
+     "strands": [
+      "charity",
+      "marriage"
+     ],
+     "terms": [],
+     "loci": "Vol. III pt. 2 ch. 37; Vol. IV pt. 1 ch. 16",
+     "links": [
+      {
+       "to": "matthew",
+       "type": "develops",
+       "note": "Love of enemies, the Sermon's hardest command, comes to Andrei beside the wounded Anatole."
+      }
+     ]
+    },
+    {
+     "idea": "god",
+     "weight": 2,
+     "stance": "God is here, everywhere, in the life around us.",
+     "note": "Pierre had looked for God in the lodge and in distant aims. Captivity and Karataev teach him that God is in everything near. In a dream a globe of shifting drops shows each life reflecting God. To love life is to love God.",
+     "strands": [
+      "within",
+      "nature"
+     ],
+     "terms": [],
+     "loci": "Vol. IV pt. 3 ch. 15; Vol. IV pt. 4 ch. 12",
+     "links": []
+    },
+    {
+     "idea": "infinity",
+     "weight": 1,
+     "stance": "History needs a calculus of infinitely small wills.",
+     "note": "Achilles never overtakes the tortoise if motion is cut into separate units. Mathematics solved this by dealing with the infinitely small. History likewise must take the differential of history, the like tendencies of men, and learn to integrate them.",
+     "strands": [
+      "mathematical"
+     ],
+     "terms": [],
+     "loci": "Vol. III pt. 3 ch. 1",
+     "links": []
+    },
+    {
+     "idea": "nature",
+     "weight": 1,
+     "stance": "Nature tells a man when his life begins again.",
+     "note": "Andrei passes a gnarled oak that refuses the spring and agrees with it that his life is over. After a night at Otradnoe, overhearing Natasha at her window, he finds the oak in full leaf and decides life is not finished at thirty-one.",
+     "strands": [
+      "sublime"
+     ],
+     "terms": [],
+     "loci": "Vol. II pt. 3 ch. 1-3",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "middlemarch",
+   "blurb": "A study of provincial life around 1830 in which an ardent woman and an ambitious doctor both marry badly and fall short of their aims.",
+   "treatments": [
+    {
+     "idea": "gender",
+     "weight": 3,
+     "stance": "A later Theresa finds no epic life open to her.",
+     "note": "The Prelude speaks of women whose ardor meets no coherent social faith and is scattered among hindrances. Dorothea can act only through marrying. Her schooling is the toy-box history thought fit for young ladies. The Finale blames an imperfect social state.",
+     "strands": [
+      "marriage",
+      "made"
+     ],
+     "terms": [],
+     "loci": "Prelude; ch. 1; ch. 10; Finale",
+     "links": [
+      {
+       "to": "wollstonecraft",
+       "type": "develops",
+       "note": "The cost of an education that fits women only to please is shown inside a marriage."
+      }
+     ]
+    },
+    {
+     "idea": "love",
+     "weight": 3,
+     "stance": "Marriage tests the illusions that courtship builds.",
+     "note": "Dorothea thinks marrying Casaubon would be like marrying Pascal and finds anterooms and winding passages that lead nowhere. Lydgate thinks Rosamond the perfect ornament and meets a gentle, immovable will. Mary Garth and Fred, who know each other's faults, do well.",
+     "strands": [
+      "illusion",
+      "marriage"
+     ],
+     "terms": [],
+     "loci": "ch. 3; ch. 20; ch. 36; ch. 58; ch. 64",
+     "links": [
+      {
+       "to": "austen",
+       "type": "transforms",
+       "note": "The marriage plot runs on past the wedding, where a wrong choice must be lived out."
+      }
+     ]
+    },
+    {
+     "idea": "emotion",
+     "weight": 3,
+     "stance": "Fellow-feeling is the root of moral life.",
+     "note": "We are all born in moral stupidity, taking the world as an udder to feed ourselves. Dorothea learns that Casaubon has an equivalent centre of self. After a night of anguish she goes to Rosamond for others' sake, and her sympathy moves even Rosamond.",
+     "strands": [
+      "moral-sentiment"
+     ],
+     "terms": [],
+     "loci": "ch. 21; ch. 80-81",
+     "links": []
+    },
+    {
+     "idea": "unconscious",
+     "weight": 2,
+     "stance": "Egoism arranges events and reasons to flatter itself.",
+     "note": "Scratches on a pier-glass seem to form circles round a lit candle, and so do events round anyone's egoism. Bulstrode's prayers reason his old fraud and Raffles's death into providence. He is no coarse hypocrite but a man whose desires outran his beliefs.",
+     "strands": [
+      "self-deception"
+     ],
+     "terms": [],
+     "loci": "ch. 27; ch. 61; ch. 70",
+     "links": []
+    },
+    {
+     "idea": "medicine",
+     "weight": 2,
+     "stance": "Medicine should be reformed by science and conscience.",
+     "note": "Lydgate comes from Paris with a stethoscope, Bichat's tissue theory and a refusal to dispense drugs for profit. He means to do good small work for Middlemarch and great work for the world. Debt, local jealousy and Bulstrode's patronage end the research.",
+     "strands": [
+      "experiment",
+      "ethics"
+     ],
+     "terms": [],
+     "loci": "ch. 15; ch. 45",
+     "links": []
+    },
+    {
+     "idea": "knowledge",
+     "weight": 2,
+     "stance": "Learning that ignores other inquirers is labor lost.",
+     "note": "Casaubon's Key to all Mythologies would show every myth a corruption of one revealed tradition. Ladislaw remarks that the Germans have already taken the lead, and Casaubon reads no German. Dorothea comes to see the notebooks as shattered mummies.",
+     "strands": [
+      "limits"
+     ],
+     "terms": [],
+     "loci": "ch. 21; ch. 48",
+     "links": []
+    },
+    {
+     "idea": "history",
+     "weight": 2,
+     "stance": "The world's good depends on unhistoric acts.",
+     "note": "Dorothea's effect was incalculably diffusive. That things are not so ill with you and me as they might have been is half owing to those who lived faithfully a hidden life and rest in unvisited tombs. The novel is their history.",
+     "strands": [
+      "great-men"
+     ],
+     "terms": [],
+     "loci": "Finale",
+     "links": [
+      {
+       "to": "war-and-peace",
+       "type": "parallels",
+       "note": "History is carried by unnamed lives rather than heroes, here in a provincial town at peace."
+      }
+     ]
+    },
+    {
+     "idea": "opinion",
+     "weight": 2,
+     "stance": "No inward being escapes the pressure of its surroundings.",
+     "note": "Middlemarch counts on swallowing Lydgate and assimilating him comfortably. Gossip at the Green Dragon turns Bulstrode's loan into a bribe and ruins the doctor's name. No creature's inward being, the Finale says, is strong enough to escape what lies outside it.",
+     "strands": [
+      "public"
+     ],
+     "terms": [],
+     "loci": "ch. 15; ch. 71; Finale",
+     "links": []
+    },
+    {
+     "idea": "wealth",
+     "weight": 2,
+     "stance": "Money entangles even those who despise it.",
+     "note": "Featherstone's two wills keep a family circling his deathbed. Lydgate, careless of cost, marries into debt and takes Bulstrode's thousand pounds. Casaubon's codicil uses property to bind his widow, and Dorothea gives the fortune up to marry Ladislaw.",
+     "strands": [
+      "corrupting",
+      "status"
+     ],
+     "terms": [],
+     "loci": "ch. 35; ch. 50; ch. 64; ch. 83",
+     "links": []
+    },
+    {
+     "idea": "labor",
+     "weight": 2,
+     "stance": "Good work done well is a kind of worship.",
+     "note": "Caleb Garth reveres business, by which he means skilled work on land and buildings, as others revere religion. He will not work for Bulstrode once he knows his past. Fred Vincy is saved by learning that trade, and Lydgate is lost by leaving his.",
+     "strands": [
+      "calling",
+      "dignity"
+     ],
+     "terms": [],
+     "loci": "ch. 24; ch. 40; ch. 56; ch. 69",
+     "links": []
+    },
+    {
+     "idea": "duty",
+     "weight": 2,
+     "stance": "Duty holds even toward a claim one dreads.",
+     "note": "Casaubon asks Dorothea to promise to carry out his wishes after his death without naming them. After a night's struggle she resolves to say yes, and he dies first. Mary Garth refuses to burn Featherstone's will though it costs Fred an inheritance.",
+     "strands": [
+      "conflict",
+      "station"
+     ],
+     "terms": [],
+     "loci": "ch. 33; ch. 48",
+     "links": [
+      {
+       "to": "antigone",
+       "type": "transforms",
+       "note": "Called a Christian Antigone, Dorothea meets the claim of the dead in a will, not a burial."
+      }
+     ]
+    },
+    {
+     "idea": "religion",
+     "weight": 1,
+     "stance": "Desiring the perfectly good joins us to the divine.",
+     "note": "Dorothea tells Ladislaw her belief: by desiring what is perfectly good, even without knowing what it is, we are part of the divine power against evil. She hardly ever prays now. Farebrother's tolerant practice is set against Bulstrode's doctrinal zeal.",
+     "strands": [
+      "inner"
+     ],
+     "terms": [],
+     "loci": "ch. 39",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "dolls-house",
+   "blurb": "A wife who once forged a signature to save her husband learns what he is and walks out on her marriage.",
+   "treatments": [
+    {
+     "idea": "gender",
+     "weight": 3,
+     "stance": "Before all else a woman is a human being.",
+     "note": "Nora says she was her father's doll-child and became Torvald's doll-wife, handed from one to the other. Their home has been a playroom. Told she is first of all a wife and mother, she answers that she is first a human being.",
+     "strands": [
+      "marriage",
+      "made",
+      "transgressive"
+     ],
+     "terms": [
+      "dukkehjem"
+     ],
+     "loci": "Act 3",
+     "links": [
+      {
+       "to": "wollstonecraft",
+       "type": "develops",
+       "note": "Woman kept as a pleasing toy, the Vindication's complaint, is given a door to walk through."
+      }
+     ]
+    },
+    {
+     "idea": "family",
+     "weight": 3,
+     "stance": "A marriage of play-acting is no marriage.",
+     "note": "In eight years the Helmers have never had a serious talk. Torvald forbids macaroons, sets the household rules and forgives his wife as one forgives a child. Once the danger passes he wants everything as before. Nora returns his ring and leaves her children.",
+     "strands": [
+      "marriage",
+      "patriarchy"
+     ],
+     "terms": [],
+     "loci": "Act 1; Act 3",
+     "links": []
+    },
+    {
+     "idea": "duty",
+     "weight": 3,
+     "stance": "Duties to oneself are as sacred as any.",
+     "note": "Torvald appeals to her most sacred duties, to husband and children. Nora replies that she has others equally sacred, her duties to herself. She is no longer content with what most people say or with what is written in books.",
+     "strands": [
+      "conflict",
+      "conscience"
+     ],
+     "terms": [],
+     "loci": "Act 3",
+     "links": []
+    },
+    {
+     "idea": "law",
+     "weight": 2,
+     "stance": "A law that ignores love's motives cannot be right.",
+     "note": "Nora forged her dying father's signature to borrow money for the journey that saved Torvald's life. Krogstad tells her the law does not ask about motives. She cannot believe that a law forbidding a daughter to spare her father is right.",
+     "strands": [
+      "unjust",
+      "spirit-letter"
+     ],
+     "terms": [],
+     "loci": "Act 1; Act 3",
+     "links": [
+      {
+       "to": "antigone",
+       "type": "parallels",
+       "note": "A woman's bond to her kin again collides with a law that takes no account of it."
+      }
+     ]
+    },
+    {
+     "idea": "self",
+     "weight": 2,
+     "stance": "I must stand alone to understand myself.",
+     "note": "Nora leaves not for another man or a cause but to find out who she is. She must stand quite alone to judge between herself and society. She refuses Torvald's help and letters, releases him from all obligations and shuts the door.",
+     "strands": [
+      "authentic",
+      "reliance"
+     ],
+     "terms": [],
+     "loci": "Act 3",
+     "links": [
+      {
+       "to": "mill-liberty",
+       "type": "parallels",
+       "note": "Individuality against the despotism of custom, claimed here by a wife against her household."
+      }
+     ]
+    },
+    {
+     "idea": "honor",
+     "weight": 2,
+     "stance": "Men will not sacrifice honor for love. Women have.",
+     "note": "Torvald fears exposure, not for Nora but for his name, and plans to keep up appearances. He says no man sacrifices his honor for the one he loves. Nora answers that hundreds of thousands of women have done it.",
+     "strands": [
+      "vanity"
+     ],
+     "terms": [],
+     "loci": "Act 3",
+     "links": []
+    },
+    {
+     "idea": "love",
+     "weight": 2,
+     "stance": "The awaited miracle of love does not come.",
+     "note": "Nora expects the wonderful thing: that Torvald will take her guilt on himself, and she is ready to die to prevent it. Instead he rages, then forgives once he is safe. She sees that she has lived with a stranger.",
+     "strands": [
+      "illusion",
+      "marriage"
+     ],
+     "terms": [
+      "det-vidunderlige"
+     ],
+     "loci": "Act 2; Act 3",
+     "links": []
+    },
+    {
+     "idea": "custom",
+     "weight": 2,
+     "stance": "What most people say is no longer enough.",
+     "note": "Torvald invokes religion, morality and public opinion in turn. Nora replies that she knows only what the pastor said at her confirmation and will test it for herself. She must find out who is right, society or she.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "Act 3",
+     "links": []
+    },
+    {
+     "idea": "education",
+     "weight": 1,
+     "stance": "She must educate herself before she can raise children.",
+     "note": "Torvald offers to teach wife and children once playtime is over. Nora says he is not the man to educate her into a real wife, and that she is unfit to bring up the children. She must first educate herself, and alone.",
+     "strands": [
+      "self-cultivation",
+      "emancipation"
+     ],
+     "terms": [],
+     "loci": "Act 3",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "karamazov",
+   "blurb": "A father is murdered, and his sons, a sensualist, an atheist intellectual and a novice monk, each bear a share of the guilt.",
+   "treatments": [
+    {
+     "idea": "god",
+     "weight": 3,
+     "stance": "I accept God but return the ticket to his world.",
+     "note": "Ivan grants God and even a final harmony, then refuses it. If the price is one tortured child's unavenged tears, he respectfully returns the ticket. Alyosha's answer is not an argument but a kiss, and the life of Zosima follows as the reply.",
+     "strands": [
+      "theodicy"
+     ],
+     "terms": [],
+     "loci": "V.3-4; VI",
+     "links": [
+      {
+       "to": "job",
+       "type": "transforms",
+       "note": "Job's protest is renewed on behalf of tortured children, and no whirlwind answers."
+      }
+     ]
+    },
+    {
+     "idea": "suffering",
+     "weight": 3,
+     "stance": "No harmony is worth one tortured child's tears.",
+     "note": "Ivan collects cases from the newspapers: a girl locked in a privy, a boy torn by a general's hounds. He limits the question to children because they have not eaten the apple. Mitya answers otherwise, accepting Siberia for the babe that weeps.",
+     "strands": [
+      "innocent",
+      "redemptive"
+     ],
+     "terms": [],
+     "loci": "V.4; IX.8; XI.4",
+     "links": []
+    },
+    {
+     "idea": "liberty",
+     "weight": 3,
+     "stance": "Freedom is a burden most people long to hand over.",
+     "note": "The Grand Inquisitor charges Christ with refusing bread, miracle and earthly rule in the desert and so leaving men a freedom too heavy to bear. The Church has corrected his work with miracle, mystery and authority. Christ answers with a kiss.",
+     "strands": [
+      "burden"
+     ],
+     "terms": [],
+     "loci": "V.5",
+     "links": [
+      {
+       "to": "matthew",
+       "type": "transforms",
+       "note": "The three temptations in the wilderness are reread as Christ's refusal to buy obedience."
+      }
+     ]
+    },
+    {
+     "idea": "love",
+     "weight": 3,
+     "stance": "Active love is harsh and fearful beside love in dreams.",
+     "note": "Zosima tells a doubting lady that certainty of God comes only by active love, which is labor and perseverance. He bids his monks love every leaf and every animal. Hell is the suffering of being no longer able to love.",
+     "strands": [
+      "charity",
+      "compassion"
+     ],
+     "terms": [],
+     "loci": "II.4; VI.3",
+     "links": [
+      {
+       "to": "john",
+       "type": "develops",
+       "note": "The grain of wheat that must die to bear fruit, the novel's epigraph, shapes Zosima's teaching."
+      }
+     ]
+    },
+    {
+     "idea": "good",
+     "weight": 2,
+     "stance": "If there is no immortality, there is no virtue.",
+     "note": "Ivan holds that with faith in immortality gone nothing would be immoral, and even crime would be lawful. Smerdyakov takes the lesson and kills. Ivan's breakdown shows the thesis lived. Zosima tells him the question is still unresolved in his heart.",
+     "strands": [
+      "will"
+     ],
+     "terms": [
+      "vse-pozvoleno"
+     ],
+     "loci": "II.6; XI.8-9",
+     "links": []
+    },
+    {
+     "idea": "sin",
+     "weight": 2,
+     "stance": "Each is guilty before all and for all.",
+     "note": "Zosima's dying brother Markel says everyone is responsible to all for all, and he most of all. The teaching recurs when Mitya accepts punishment for a murder he only desired, and when Ivan learns that his wish armed Smerdyakov.",
+     "strands": [
+      "repentance"
+     ],
+     "terms": [],
+     "loci": "VI.2; XI.4; XI.8",
+     "links": [
+      {
+       "to": "oedipus",
+       "type": "parallels",
+       "note": "Parricide again uncovers a guilt wider than the hand that struck."
+      }
+     ]
+    },
+    {
+     "idea": "punishment",
+     "weight": 2,
+     "stance": "Only a conscience that owns its guilt is truly punished.",
+     "note": "In the elder's cell Ivan's article and Zosima agree that exile and hard labor reform no one. Only the consciousness of having sinned against Christ's society does. Mitya accepts Siberia to be purified by suffering, though the court convicts the wrong man.",
+     "strands": [
+      "inner"
+     ],
+     "terms": [],
+     "loci": "II.5; IX.9; XII.14",
+     "links": [
+      {
+       "to": "crime-punishment",
+       "type": "develops",
+       "note": "Punishment by conscience is widened to guilt for a murder only wished."
+      }
+     ]
+    },
+    {
+     "idea": "religion",
+     "weight": 2,
+     "stance": "Miracles are born of faith, not faith of miracles.",
+     "note": "The town expects wonders at Zosima's death, and his body decays early. Alyosha's faith wavers, then returns in the vision of Cana, when he falls on the earth and rises a fighter. The Inquisitor's church rests on the miracle Christ refused.",
+     "strands": [
+      "experience"
+     ],
+     "terms": [],
+     "loci": "I.5; VII.1-4",
+     "links": []
+    },
+    {
+     "idea": "tyranny",
+     "weight": 2,
+     "stance": "A loving despotism would trade freedom for bread.",
+     "note": "The Inquisitor's order feeds the many, lets them sin with permission and keeps the secret of unbelief among the few who rule. He claims to act from love of mankind. Millions will be happy children, and only the hundred thousand rulers will suffer.",
+     "strands": [
+      "soft",
+      "total"
+     ],
+     "terms": [],
+     "loci": "V.5",
+     "links": []
+    },
+    {
+     "idea": "family",
+     "weight": 2,
+     "stance": "The sons share the guilt of the father's murder.",
+     "note": "Fyodor Karamazov neglects every son and competes with one for a woman. Dmitri threatens him, Ivan leaves the way open, the bastard Smerdyakov strikes. Ivan tells the court that everyone desires his father's death. Alyosha gathers the boys into another brotherhood.",
+     "strands": [
+      "inheritance"
+     ],
+     "terms": [],
+     "loci": "I.1-4; XII.5; Epilogue 3",
+     "links": []
+    },
+    {
+     "idea": "immortality",
+     "weight": 2,
+     "stance": "Certainly we shall rise and see each other again.",
+     "note": "Belief in immortality is the hinge of Ivan's thesis and of Zosima's joy. At Ilyusha's stone the boy Kolya asks whether the dead really rise. Alyosha answers that certainly we shall rise and gladly tell one another all that has been.",
+     "strands": [
+      "resurrection"
+     ],
+     "terms": [],
+     "loci": "II.6; Epilogue 3",
+     "links": []
+    },
+    {
+     "idea": "reasoning",
+     "weight": 2,
+     "stance": "An earthly, Euclidean mind cannot judge God's world.",
+     "note": "Ivan says his mind is Euclidean and made for three dimensions, so he will not argue whether parallel lines meet in infinity. He loves the sticky little leaves in spring against logic. Alyosha tells him to love life before its meaning.",
+     "strands": [
+      "limits",
+      "heart"
+     ],
+     "terms": [],
+     "loci": "V.3",
+     "links": []
+    },
+    {
+     "idea": "unconscious",
+     "weight": 2,
+     "stance": "A wish one will not own can do the deed.",
+     "note": "Ivan leaves for Chermashnya knowing and not knowing what it permits. Smerdyakov tells him he was the real murderer and himself only the instrument. Alyosha, as if sent, says it was not you. The devil speaks the thoughts Ivan disowns.",
+     "strands": [
+      "self-deception",
+      "repressed"
+     ],
+     "terms": [],
+     "loci": "V.7; XI.5; XI.8-9",
+     "links": []
+    },
+    {
+     "idea": "man",
+     "weight": 2,
+     "stance": "Man is broad, too broad. I would narrow him.",
+     "note": "Dmitri says a man can begin with the ideal of the Madonna and end with the ideal of Sodom, and hold both at once. The Karamazov nature is this breadth: base, sensual and able to love. The prosecutor calls it two abysses.",
+     "strands": [
+      "wretched-great",
+      "fallen"
+     ],
+     "terms": [],
+     "loci": "III.3; XII",
+     "links": []
+    },
+    {
+     "idea": "beauty",
+     "weight": 1,
+     "stance": "Beauty is terrible: there God and the devil fight.",
+     "note": "Dmitri calls beauty fearful because it is undefinable, a riddle God has set. In it the shores meet and contradictions live side by side. The devil struggles with God there, and the battlefield is the human heart.",
+     "strands": [
+      "dangerous",
+      "sublime"
+     ],
+     "terms": [],
+     "loci": "III.3",
+     "links": []
+    },
+    {
+     "idea": "angel",
+     "weight": 1,
+     "stance": "The devil comes as a shabby, sociable gentleman.",
+     "note": "Ivan's devil is a poor relation in a worn jacket who catches cold and longs to be a merchant's fat wife lighting candles in church. He quotes Ivan's own old ideas back at him. Ivan cannot decide whether he is real.",
+     "strands": [
+      "fallen"
+     ],
+     "terms": [],
+     "loci": "XI.9",
+     "links": [
+      {
+       "to": "faust",
+       "type": "transforms",
+       "note": "Mephistopheles shrinks into a seedy hanger-on who may be the sick man's own thought."
+      }
+     ]
+    },
+    {
+     "idea": "emotion",
+     "weight": 1,
+     "stance": "Wounded pride clings to its own wound.",
+     "note": "Book IV is named for nadryv, a strained and self-lacerating feeling. Katerina Ivanovna loves her own virtue in clinging to Dmitri. Captain Snegiryov tramples the banknotes he needs. Father Ferapont's fasting shows the same strain inside the monastery.",
+     "strands": [
+      "tragic"
+     ],
+     "terms": [
+      "nadryv"
+     ],
+     "loci": "IV",
+     "links": []
+    },
+    {
+     "idea": "memory",
+     "weight": 1,
+     "stance": "One good memory from childhood may save a person.",
+     "note": "At the stone Alyosha tells the boys that nothing is higher or more wholesome for life than a good memory, especially one from childhood and home. Even one such memory may keep a man from evil. He asks them to remember Ilyusha.",
+     "strands": [
+      "storehouse"
+     ],
+     "terms": [],
+     "loci": "Epilogue 3",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "huck-finn",
+   "blurb": "A runaway boy and a runaway slave float down the Mississippi on a raft, and the boy chooses hell over betraying him.",
+   "treatments": [
+    {
+     "idea": "slavery",
+     "weight": 3,
+     "stance": "A whole society calls owning a man right.",
+     "note": "Everyone Huck respects, from Miss Watson to Aunt Sally, takes slavery for granted. Jim runs because he is to be sold down the river from his family. In the last chapters Tom makes a game of freeing a man already free.",
+     "strands": [
+      "conventional"
+     ],
+     "terms": [],
+     "loci": "ch. 8; ch. 16; ch. 31; ch. 42",
+     "links": [
+      {
+       "to": "douglass",
+       "type": "parallels",
+       "note": "The fugitive's humanity, told from within by Douglass, is learned slowly by a white boy."
+      }
+     ]
+    },
+    {
+     "idea": "duty",
+     "weight": 3,
+     "stance": "A sound heart defeats a conscience trained by slavery.",
+     "note": "Huck's conscience tells him that helping Jim is stealing from Miss Watson. He lies to slave-hunters and feels he has done wrong. He writes the letter that would return Jim, remembers their days on the raft, tears it up and accepts hell.",
+     "strands": [
+      "critique",
+      "conflict"
+     ],
+     "terms": [],
+     "loci": "ch. 16; ch. 31",
+     "links": []
+    },
+    {
+     "idea": "liberty",
+     "weight": 3,
+     "stance": "Freedom is the raft, and the shore is bondage.",
+     "note": "Jim flees slavery, and Huck flees Pap and the widow's rules. On the raft they feel free and easy and comfortable. Every landing brings feud, fraud or capture. At the end Huck means to light out for the Territory ahead of the rest.",
+     "strands": [
+      "emancipation",
+      "spontaneity"
+     ],
+     "terms": [],
+     "loci": "ch. 18-19; ch. 43",
+     "links": []
+    },
+    {
+     "idea": "custom",
+     "weight": 2,
+     "stance": "Being civilized means cramped clothes, feuds and humbug.",
+     "note": "The widow's regular hours and Miss Watson's spelling-book are the mild face of civilization. The Grangerfords, well-bred and pious, take guns to church and cannot recall how the feud began. Tom's rules from books govern even a rescue.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 17-18; ch. 35",
+     "links": []
+    },
+    {
+     "idea": "race",
+     "weight": 2,
+     "stance": "Jim is a man, a husband and a father.",
+     "note": "Pap rages that a free Black professor from Ohio can vote. Huck is surprised to find that Jim grieves for his children as white folks do. After Jim gives up his freedom to nurse Tom, Huck's highest praise is that he is white inside.",
+     "strands": [
+      "dehumanize",
+      "one-blood"
+     ],
+     "terms": [],
+     "loci": "ch. 6; ch. 23; ch. 40",
+     "links": []
+    },
+    {
+     "idea": "recognition",
+     "weight": 2,
+     "stance": "A white boy humbles himself to a Black man.",
+     "note": "After the fog Huck tricks Jim into thinking their separation was a dream. Jim calls him trash for making a fool of a friend who mourned him. Huck takes fifteen minutes to work himself up to apologize, and is never sorry he did.",
+     "strands": [
+      "dignity"
+     ],
+     "terms": [],
+     "loci": "ch. 15",
+     "links": []
+    },
+    {
+     "idea": "emotion",
+     "weight": 2,
+     "stance": "Pity is a truer guide than trained morality.",
+     "note": "Huck pities even the murderers stranded on the wreck, and the king and duke when they are tarred and feathered. He concludes that conscience has no more sense than a yellow dog. Human beings can be awful cruel to one another.",
+     "strands": [
+      "moral-sentiment"
+     ],
+     "terms": [],
+     "loci": "ch. 13; ch. 33",
+     "links": [
+      {
+       "to": "rousseau-inequality",
+       "type": "parallels",
+       "note": "Natural pity proves sounder than the morality a civil society teaches."
+      }
+     ]
+    },
+    {
+     "idea": "truth",
+     "weight": 2,
+     "stance": "Some lies shelter the weak. Others rob them.",
+     "note": "Huck opens by saying Mr. Twain told the truth, mainly. He invents a family with smallpox to keep slave-hunters off the raft. The king and the duke lie for money, down to posing as a dead man's brothers. Huck tells Mary Jane the truth.",
+     "strands": [
+      "lie"
+     ],
+     "terms": [],
+     "loci": "ch. 1; ch. 16; ch. 24-28",
+     "links": []
+    },
+    {
+     "idea": "poetry",
+     "weight": 1,
+     "stance": "Romances from books turn cruel when acted out.",
+     "note": "Tom Sawyer cites Don Quixote to prove that a Sunday-school picnic is a caravan of Arabs. At the Phelps farm he makes Jim's escape follow the prison romances, with rope ladder, journal and rats. Huck's plain speech is the book's standing reply.",
+     "strands": [
+      "about-fiction",
+      "comic"
+     ],
+     "terms": [],
+     "loci": "ch. 3; ch. 34-39",
+     "links": [
+      {
+       "to": "cervantes",
+       "type": "develops",
+       "note": "Tom cites Don Quixote as authority. Bookish fancy again overrides fact, now at Jim's cost."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "work": "nietzsche-bge",
+   "blurb": "Nine parts of aphorisms that attack the prejudices of philosophers and call for free spirits to create values beyond good and evil.",
+   "treatments": [
+    {
+     "idea": "good",
+     "weight": 3,
+     "stance": "There are master moralities and slave moralities.",
+     "note": "In noble morality good means the proud self-affirmation of rulers, and bad means contemptible. In slave morality the powerful are evil, and good means harmless, pitying and useful. Modern morality mixes both. Nietzsche calls for a standpoint beyond the opposition.",
+     "strands": [
+      "beyond",
+      "genealogy"
+     ],
+     "terms": [
+      "herrenmoral"
+     ],
+     "loci": "BGE §186-203; §260",
+     "links": [
+      {
+       "to": "plato-republic",
+       "type": "rejects",
+       "note": "Plato's Good in itself is called the worst and most durable of dogmatists' errors."
+      }
+     ]
+    },
+    {
+     "idea": "will",
+     "weight": 3,
+     "stance": "Free will and unfree will are both mythology.",
+     "note": "Willing is not simple. It is a plurality of sensations, a commanding thought and above all an affect of command over an underling within us. The causa sui is the best self-contradiction yet conceived. Only strong and weak wills are real.",
+     "strands": [
+      "power",
+      "denied"
+     ],
+     "terms": [
+      "wille-zur-macht",
+      "wille"
+     ],
+     "loci": "BGE §19; §21",
+     "links": [
+      {
+       "to": "schopenhauer",
+       "type": "rejects",
+       "note": "Will is not the one thing immediately known. Schopenhauer only exaggerated a popular prejudice."
+      }
+     ]
+    },
+    {
+     "idea": "truth",
+     "weight": 3,
+     "stance": "A judgment's falseness is no objection to it.",
+     "note": "The Preface supposes truth is a woman whom dogmatists never knew how to win. The first aphorism asks the value of the will to truth: why not rather untruth? What counts is how far a judgment preserves life. Perspective is life's basic condition.",
+     "strands": [
+      "perspective"
+     ],
+     "terms": [],
+     "loci": "BGE Preface; §1-4; §34",
+     "links": []
+    },
+    {
+     "idea": "philosophy",
+     "weight": 3,
+     "stance": "Every great philosophy is its author's unwitting memoir.",
+     "note": "Philosophers pose as cold dialecticians while defending a wish of the heart made abstract. Moral aims are the germ from which each system grows. Real philosophers are commanders and legislators who say thus it shall be, and their knowing is creating.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "BGE §5-6; §211",
+     "links": []
+    },
+    {
+     "idea": "power",
+     "weight": 2,
+     "stance": "Life itself is will to power.",
+     "note": "A living thing wants above all to discharge its strength, and self-preservation is only one consequence. Exploitation belongs to the essence of what lives. Nietzsche proposes, as an experiment, to explain all drives and even mechanical events as forms of one will.",
+     "strands": [
+      "will"
+     ],
+     "terms": [
+      "wille-zur-macht"
+     ],
+     "loci": "BGE §13; §36; §259",
+     "links": []
+    },
+    {
+     "idea": "self",
+     "weight": 2,
+     "stance": "The I that thinks is a habit of grammar.",
+     "note": "A thought comes when it wishes, not when I wish. To say that I is the condition of think falsifies the facts. Soul atomism must go, replaced by hypotheses such as the soul as a social structure of drives and affects.",
+     "strands": [
+      "bundle",
+      "divided"
+     ],
+     "terms": [],
+     "loci": "BGE §12; §16-17",
+     "links": [
+      {
+       "to": "descartes-meditations",
+       "type": "rejects",
+       "note": "'I think' is no immediate certainty. It assumes an I, a cause and a known meaning of thinking."
+      }
+     ]
+    },
+    {
+     "idea": "unconscious",
+     "weight": 2,
+     "stance": "Most conscious thinking is secretly guided by instinct.",
+     "note": "Behind logic stand valuations, physiological demands for preserving a certain kind of life. The decisive value of an action lies in what is unintentional in it. Psychology, freed from moral prejudice, is to be again the queen of the sciences.",
+     "strands": [
+      "will",
+      "self-deception"
+     ],
+     "terms": [],
+     "loci": "BGE §3; §23; §32",
+     "links": []
+    },
+    {
+     "idea": "religion",
+     "weight": 2,
+     "stance": "Christianity is Platonism for the people.",
+     "note": "The religious life is treated as a neurosis of solitude, fasting and sexual abstinence. Christian faith is a sacrifice of freedom, pride and self-confidence of spirit. Religions are useful tools for philosophers who rule, and disastrous when they claim to be sovereign.",
+     "strands": [
+      "opium"
+     ],
+     "terms": [],
+     "loci": "BGE Preface; §46-47; §61-62",
+     "links": []
+    },
+    {
+     "idea": "aristocracy",
+     "weight": 2,
+     "stance": "Every elevation of man was an aristocratic society's work.",
+     "note": "Such a society believes in a long ladder of rank and needs slavery in some sense. From the pathos of distance between classes grows the craving for ever wider distances within the soul. The noble soul has reverence for itself.",
+     "strands": [
+      "rule-of-best"
+     ],
+     "terms": [
+      "pathos-der-distanz"
+     ],
+     "loci": "BGE §257-258; §287",
+     "links": []
+    },
+    {
+     "idea": "equality",
+     "weight": 2,
+     "stance": "Equal rights is the herd's demand to shrink man.",
+     "note": "The democratic movement is the heir of the Christian one. Its ideal is the green-pasture happiness of the herd, with security and comfort for all. Nietzsche calls this the diminution of man into a perfect herd animal and wants new philosophers to reverse it.",
+     "strands": [
+      "levelling"
+     ],
+     "terms": [],
+     "loci": "BGE §44; §202-203",
+     "links": []
+    },
+    {
+     "idea": "pleasure",
+     "weight": 2,
+     "stance": "Great suffering, not comfort, has raised the human type.",
+     "note": "Hedonism, pessimism and utilitarianism all measure things by pleasure and pain and are naive foreground views. The discipline of great suffering created every enhancement so far. In man creature and creator are united, and pity for the creature wrongs the creator.",
+     "strands": [
+      "suffering"
+     ],
+     "terms": [],
+     "loci": "BGE §225",
+     "links": [
+      {
+       "to": "mill-utilitarianism",
+       "type": "rejects",
+       "note": "Abolishing suffering is no ideal. The general welfare would make man smaller."
+      }
+     ]
+    },
+    {
+     "idea": "science",
+     "weight": 2,
+     "stance": "Physics too is interpretation, not explanation of the world.",
+     "note": "Nature's conformity to law is called bad philology, a democratic reading that could as well be read as tyrannical will to power. The scholar and the objective man are mirrors and instruments. They belong in the hands of one more powerful.",
+     "strands": [
+      "limits"
+     ],
+     "terms": [],
+     "loci": "BGE §14; §22; §207",
+     "links": []
+    },
+    {
+     "idea": "virtue",
+     "weight": 2,
+     "stance": "Honesty is the last virtue of free spirits.",
+     "note": "Our Virtues names honesty as the one virtue free spirits cannot shed and warns it not to become their vanity. Almost everything called higher culture rests on cruelty made spiritual. The seeker of knowledge is an artist of cruelty toward himself.",
+     "strands": [
+      "revalued"
+     ],
+     "terms": [],
+     "loci": "BGE §227; §229-230",
+     "links": []
+    },
+    {
+     "idea": "nature",
+     "weight": 1,
+     "stance": "Living is wanting to be other than nature.",
+     "note": "The Stoics claim to live according to nature. Nature is wasteful and indifferent beyond measure, without purpose, mercy or justice. What they really did was prescribe their own morality to nature. Philosophy always creates the world in its own image.",
+     "strands": [
+      "indifferent"
+     ],
+     "terms": [],
+     "loci": "BGE §9",
+     "links": [
+      {
+       "to": "epictetus",
+       "type": "rejects",
+       "note": "Living according to nature is the Stoic's own ideal imposed on an indifferent nature."
+      }
+     ]
+    },
+    {
+     "idea": "eternity",
+     "weight": 1,
+     "stance": "The highest ideal wants everything again, to all eternity.",
+     "note": "Whoever has thought pessimism to its depths may glimpse the opposite ideal: the most high-spirited, world-affirming human being, who has come to terms with what was and is and wants it again, calling insatiably da capo to the whole play.",
+     "strands": [
+      "recurrence"
+     ],
+     "terms": [
+      "ewige-wiederkunft"
+     ],
+     "loci": "BGE §56",
+     "links": []
+    },
+    {
+     "idea": "language",
+     "weight": 1,
+     "stance": "Grammar seduces thought into inventing subjects and substances.",
+     "note": "Belief in the subject is a habit of grammar that adds a doer to every deed. The family likeness of Indian, Greek and German philosophizing comes from shared grammar. Philosophers follow an orbit that their language has drawn in advance.",
+     "strands": [
+      "abuse"
+     ],
+     "terms": [],
+     "loci": "BGE §17; §20",
+     "links": []
+    },
+    {
+     "idea": "judgment",
+     "weight": 1,
+     "stance": "We need a priori judgments. That proves nothing.",
+     "note": "Kant asked how synthetic judgments a priori are possible and answered, by virtue of a faculty. Nietzsche compares this to explaining opium by its sleepy power. The real question is why belief in such judgments is necessary for creatures like us.",
+     "strands": [
+      "synthetic"
+     ],
+     "terms": [],
+     "loci": "BGE §11",
+     "links": [
+      {
+       "to": "kant-pure",
+       "type": "rejects",
+       "note": "The question of possibility is replaced by the question of why we need the belief."
+      }
+     ]
+    },
+    {
+     "idea": "gender",
+     "weight": 1,
+     "stance": "The sexes are antagonists. Equal rights is shallowness.",
+     "note": "Nietzsche presents these remarks as only his truths. He holds that denying the abysmal antagonism of man and woman and dreaming of equal rights and equal education marks a shallow thinker. He reads women's emancipation as a loss of feminine instinct.",
+     "strands": [
+      "hierarchy"
+     ],
+     "terms": [],
+     "loci": "BGE §231-239",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "nietzsche-genealogy",
+   "blurb": "Three essays trace good and evil, guilt and the ascetic ideal to their unedifying origins in resentment, debt and cruelty.",
+   "treatments": [
+    {
+     "idea": "good",
+     "weight": 3,
+     "stance": "The values good and evil began in a slave revolt.",
+     "note": "Nobles first called themselves good and the common bad. The priestly and the weak inverted this: the powerful became evil and the wretched alone good. Etymologies of good and bad are offered as evidence. Rome against Judea is the long battle.",
+     "strands": [
+      "genealogy"
+     ],
+     "terms": [
+      "herrenmoral",
+      "ressentiment"
+     ],
+     "loci": "GM I §2-11; I §16",
+     "links": [
+      {
+       "to": "matthew",
+       "type": "rejects",
+       "note": "Blessed are the meek is read as weakness lying itself into merit."
+      }
+     ]
+    },
+    {
+     "idea": "sin",
+     "weight": 3,
+     "stance": "Guilt is a debt-feeling turned inward and moralized.",
+     "note": "Schuld, guilt, comes from Schulden, debts. Bad conscience began when men were enclosed in society and peace, and instincts that could not discharge outward turned against their owner. Christianity then made the debt to God unpayable and called it sin.",
+     "strands": [
+      "invention"
+     ],
+     "terms": [
+      "schlechtes-gewissen",
+      "schuld"
+     ],
+     "loci": "GM II §4; II §16; II §19-22",
+     "links": [
+      {
+       "to": "romans",
+       "type": "rejects",
+       "note": "Guilt before God, paid by a crucified redeemer, is called self-torture raised to its peak."
+      }
+     ]
+    },
+    {
+     "idea": "temperance",
+     "weight": 3,
+     "stance": "Man would rather will nothingness than not will.",
+     "note": "The third essay asks what ascetic ideals mean for artists, philosophers, priests and the sick. The ascetic priest turns the sufferer's resentment back on himself and so preserves a declining life. The ideal won because it had no rival.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "GM III §1; III §11-15; III §28",
+     "links": []
+    },
+    {
+     "idea": "punishment",
+     "weight": 3,
+     "stance": "Punishment's origin and its purposes are different things.",
+     "note": "Punishment began in the creditor's right to take pleasure in cruelty as repayment. Its procedure is old, and its purposes are fluid later readings, of which Nietzsche lists about a dozen. It does not awaken guilt. It hardens and makes prudent.",
+     "strands": [
+      "discipline"
+     ],
+     "terms": [],
+     "loci": "GM II §4-6; II §12-15",
+     "links": []
+    },
+    {
+     "idea": "emotion",
+     "weight": 2,
+     "stance": "Resentment becomes creative and gives birth to values.",
+     "note": "Noble morality grows from a triumphant yes to itself. Slave morality begins by saying no to an outside, an other, and that no is its creative deed. The man of ressentiment is neither upright nor naive. His soul squints.",
+     "strands": [
+      "moral-sentiment"
+     ],
+     "terms": [
+      "ressentiment"
+     ],
+     "loci": "GM I §10-11",
+     "links": []
+    },
+    {
+     "idea": "unconscious",
+     "weight": 2,
+     "stance": "Ideals are manufactured in a dark workshop.",
+     "note": "Nietzsche invites a look into the workshop where ideals are made. Impotence is relabelled goodness, timid baseness humility, and the wish for revenge justice. Instincts denied an outlet turn inward, and this internalization is the origin of what is called the soul.",
+     "strands": [
+      "self-deception",
+      "repressed"
+     ],
+     "terms": [],
+     "loci": "GM I §14; II §16",
+     "links": []
+    },
+    {
+     "idea": "duty",
+     "weight": 2,
+     "stance": "Conscience was burned in with pain.",
+     "note": "To breed an animal with the right to make promises required a memory, and only what does not stop hurting stays in memory. The ripe fruit is the sovereign individual with his proud conscience. The categorical imperative smells of cruelty.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "GM II §1-3; II §6",
+     "links": [
+      {
+       "to": "kant-groundwork",
+       "type": "rejects",
+       "note": "The moral law within has a history written in blood and torture."
+      }
+     ]
+    },
+    {
+     "idea": "suffering",
+     "weight": 2,
+     "stance": "Not suffering but its senselessness is the curse.",
+     "note": "Humanity did not repudiate suffering as such. It wanted it, provided it was shown a meaning. The ascetic ideal offered one by reading pain as guilt. Earlier ages made suffering a festival for gods and spectators.",
+     "strands": [
+      "meaning"
+     ],
+     "terms": [],
+     "loci": "GM II §7; III §28",
+     "links": []
+    },
+    {
+     "idea": "history",
+     "weight": 2,
+     "stance": "A thing's origin and its present use lie worlds apart.",
+     "note": "The essay demands gray, documented history against blue English guesswork about utility. Whatever exists is again and again reinterpreted to new ends by a superior power. The history of a thing is a chain of such signs and adaptations.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "GM Preface §7; II §12",
+     "links": []
+    },
+    {
+     "idea": "definition",
+     "weight": 1,
+     "stance": "Only what has no history can be defined.",
+     "note": "Concepts in which a whole process is semiotically gathered elude definition. Punishment today has not one meaning but a synthesis of meanings crystallized from its whole history, hard to dissolve and impossible to define.",
+     "strands": [
+      "limits"
+     ],
+     "terms": [],
+     "loci": "GM II §13",
+     "links": []
+    },
+    {
+     "idea": "will",
+     "weight": 2,
+     "stance": "All happening in the organic world is an overpowering.",
+     "note": "Will to power is put forward as the form-giving force behind every reinterpretation of an organ, custom or law. Adaptation is secondary. The ascetic ideal shows that the will needs a goal and prefers a hostile one to none.",
+     "strands": [
+      "power"
+     ],
+     "terms": [
+      "wille-zur-macht"
+     ],
+     "loci": "GM II §12; III §1; III §28",
+     "links": [
+      {
+       "to": "schopenhauer",
+       "type": "rejects",
+       "note": "Denial of the will is unmasked as the will's device for going on willing."
+      }
+     ]
+    },
+    {
+     "idea": "self",
+     "weight": 2,
+     "stance": "There is no doer behind the deed.",
+     "note": "Popular morality separates strength from its expression, as if the lightning were a subject that chose to flash. The doer is a fiction added to the deed. The weak need this fiction to hold the strong accountable. We knowers are unknown to ourselves.",
+     "strands": [
+      "bundle"
+     ],
+     "terms": [],
+     "loci": "GM Preface §1; I §13",
+     "links": []
+    },
+    {
+     "idea": "truth",
+     "weight": 2,
+     "stance": "There is only a perspectival seeing and knowing.",
+     "note": "A pure, will-less, timeless subject of knowledge is an absurdity. The more eyes we bring to a thing, the more complete our objectivity. Science still rests on faith in truth, the ascetic ideal's last form, and the value of truth must be questioned.",
+     "strands": [
+      "perspective"
+     ],
+     "terms": [],
+     "loci": "GM III §12; III §24-27",
+     "links": []
+    },
+    {
+     "idea": "justice",
+     "weight": 2,
+     "stance": "Justice begins as a settlement between roughly equal powers.",
+     "note": "Against Dühring, justice does not come from resentment. It starts as good will among near equals to reach an understanding, and compels the weaker to settle. Law is imposed by the stronger power to end the senseless raging of resentment.",
+     "strands": [
+      "contract"
+     ],
+     "terms": [],
+     "loci": "GM II §8; II §11",
+     "links": [
+      {
+       "to": "thucydides",
+       "type": "develops",
+       "note": "Justice holds only between equals in power, as the Athenians tell the Melians."
+      }
+     ]
+    },
+    {
+     "idea": "aristocracy",
+     "weight": 2,
+     "stance": "The noble coin values out of their own fullness.",
+     "note": "The noble, powerful and high-minded felt themselves good and took the right to coin names from a pathos of distance. Among themselves they are held by custom and respect. Outside they return to the innocence of the beast of prey, as Homeric heroes do.",
+     "strands": [
+      "warrior"
+     ],
+     "terms": [
+      "pathos-der-distanz"
+     ],
+     "loci": "GM I §2; I §11",
+     "links": []
+    },
+    {
+     "idea": "god",
+     "weight": 2,
+     "stance": "Gods grow from the debt owed to ancestors.",
+     "note": "The tribe owes its founders, and the debt grows with its power until the ancestor becomes a god. The Christian God, the maximal god, brought the maximum of guilt. The Greeks used their gods otherwise, to keep bad conscience at a distance.",
+     "strands": [
+      "projection"
+     ],
+     "terms": [],
+     "loci": "GM II §19-23",
+     "links": []
+    },
+    {
+     "idea": "man",
+     "weight": 2,
+     "stance": "Man is the sick animal, still unfixed.",
+     "note": "Man is called the sick animal because he has dared and defied more than all the others. He is the animal that may make promises, and bad conscience made him an animal soul turned against itself. This sickness is like a pregnancy.",
+     "strands": [
+      "animal",
+      "self-making"
+     ],
+     "terms": [],
+     "loci": "GM II §1; II §16; II §19; III §13",
+     "links": []
+    },
+    {
+     "idea": "power",
+     "weight": 2,
+     "stance": "The state began in conquest, not in contract.",
+     "note": "A pack of blond beasts of prey, a conqueror and master race organized for war, laid its claws on a formless population. Thus the oldest state arose as a fearful tyranny. Their instinct for imposing form is unconscious artistry in power.",
+     "strands": [
+      "might",
+      "will"
+     ],
+     "terms": [],
+     "loci": "GM II §17-18",
+     "links": [
+      {
+       "to": "rousseau-contract",
+       "type": "rejects",
+       "note": "The fantasy that the state began with a contract is dismissed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "work": "james-psychology",
+   "blurb": "A two-volume natural science of mental life that replaces the chain of ideas with a stream and grounds habit, emotion and will in the body.",
+   "treatments": [
+    {
+     "idea": "mind",
+     "weight": 3,
+     "stance": "Consciousness flows as a stream, not a chain.",
+     "note": "Thought is personal, always changing, sensibly continuous, about objects other than itself, and selective. No state recurs identically. The stream has substantive resting places and transitive flights, and feelings of and, if and but are as real as feelings of blue.",
+     "strands": [
+      "bundle"
+     ],
+     "terms": [
+      "stream-of-thought"
+     ],
+     "loci": "Principles ch. IX",
+     "links": [
+      {
+       "to": "locke-essay",
+       "type": "rejects",
+       "note": "No simple idea returns the same. The permanently recurring idea is a mythological entity."
+      }
+     ]
+    },
+    {
+     "idea": "self",
+     "weight": 3,
+     "stance": "The Me is material, social and spiritual.",
+     "note": "The empirical self is all a man can call his: body, clothes, family, reputation, inner states. He has as many social selves as there are individuals who recognize him. The I that knows these is the passing thought, which appropriates its predecessors.",
+     "strands": [
+      "social",
+      "bundle"
+     ],
+     "terms": [],
+     "loci": "Principles ch. X",
+     "links": [
+      {
+       "to": "hegel-phenomenology",
+       "type": "parallels",
+       "note": "Selfhood again depends on being recognized by others, stated here as plain psychology."
+      }
+     ]
+    },
+    {
+     "idea": "habit",
+     "weight": 3,
+     "stance": "Habit is the enormous fly-wheel of society.",
+     "note": "Living matter is plastic, and paths once traversed by nervous currents are traversed more easily. Habit keeps each class at its work, and by thirty character has set like plaster. The maxims are to launch a resolve strongly and suffer no exception.",
+     "strands": [
+      "flywheel",
+      "second-nature"
+     ],
+     "terms": [],
+     "loci": "Principles ch. IV",
+     "links": [
+      {
+       "to": "aristotle-ethics",
+       "type": "develops",
+       "note": "Character formed by repeated acts is given a physiology in plastic nerve paths."
+      }
+     ]
+    },
+    {
+     "idea": "emotion",
+     "weight": 3,
+     "stance": "We feel sorry because we cry, afraid because we tremble.",
+     "note": "Bodily changes follow directly on perceiving the exciting fact, and our feeling of those changes as they occur is the emotion. Subtract every bodily symptom from a strong emotion and nothing is left but a cold, neutral state of intellectual perception.",
+     "strands": [
+      "bodily"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XXV",
+     "links": []
+    },
+    {
+     "idea": "will",
+     "weight": 2,
+     "stance": "Effort of attention is the essential phenomenon of will.",
+     "note": "Every idea of a movement tends to produce it unless another idea inhibits. Willing ends when the idea is held stably before the mind. Whether the effort to hold it could have been greater is the free will question, which psychology cannot decide.",
+     "strands": [
+      "free",
+      "choice"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XXVI",
+     "links": []
+    },
+    {
+     "idea": "experience",
+     "weight": 2,
+     "stance": "My experience is what I agree to attend to.",
+     "note": "Millions of items present to the senses never enter experience because they have no interest for me. Attention selects, and without it experience would be utter chaos. The baby, assailed by all senses at once, feels one great blooming, buzzing confusion.",
+     "strands": [
+      "stream",
+      "lived"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XI; ch. XIII",
+     "links": [
+      {
+       "to": "hume",
+       "type": "rejects",
+       "note": "Experience is not a train of separate impressions and ideas. Relations and transitions are felt too."
+      }
+     ]
+    },
+    {
+     "idea": "time",
+     "weight": 2,
+     "stance": "The felt present is a saddle-back, not a knife-edge.",
+     "note": "The practically cognized present is the specious present, a duration of some seconds with a bow and a stern. We sit on it and look in two directions into time. Longer periods are conceived symbolically, not perceived.",
+     "strands": [
+      "lived",
+      "mind"
+     ],
+     "terms": [
+      "specious-present"
+     ],
+     "loci": "Principles ch. XV",
+     "links": [
+      {
+       "to": "augustine-confessions",
+       "type": "parallels",
+       "note": "Time is again measured within the mind, here by experiment and with the present given breadth."
+      }
+     ]
+    },
+    {
+     "idea": "memory",
+     "weight": 2,
+     "stance": "Memory is a past fact thought as mine.",
+     "note": "Remembering requires more than a revived image. The fact must be referred to the past and felt with the warmth and intimacy of my own experience. Retention is a physiological matter of brain paths, so good remembering depends on many associations.",
+     "strands": [
+      "storehouse"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XVI",
+     "links": []
+    },
+    {
+     "idea": "idea",
+     "weight": 2,
+     "stance": "Conceptions are teleological instruments of the mind.",
+     "note": "A thing has no one essence. The property we single out as essential is the one that serves our present interest, so classification and conception are purely teleological weapons of the mind. Reasoning is the sagacity to pick the right property.",
+     "strands": [
+      "instruments"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XII; ch. XXII",
+     "links": [
+      {
+       "to": "locke-essay",
+       "type": "develops",
+       "note": "Nominal essences made by the mind become tools selected by purpose."
+      }
+     ]
+    },
+    {
+     "idea": "soul",
+     "weight": 2,
+     "stance": "The soul explains nothing in psychology.",
+     "note": "James grants that the soul theory is the line of least logical resistance. Yet it adds nothing verifiable to the stream itself. For psychology as a natural science, the passing thought is the only thinker that the facts require.",
+     "strands": [
+      "psyche"
+     ],
+     "terms": [],
+     "loci": "Principles ch. VI; ch. X",
+     "links": [
+      {
+       "to": "descartes-meditations",
+       "type": "rejects",
+       "note": "A thinking substance adds nothing verifiable to the thoughts it is said to have."
+      }
+     ]
+    },
+    {
+     "idea": "animal",
+     "weight": 2,
+     "stance": "Man has more instincts than any other animal.",
+     "note": "Instincts are impulses to act on perceiving certain objects, functional correlates of structure. They are neither blind nor invariable. They are inhibited by habits and by one another and fade if unused at the ripe moment. Human reason works among many such impulses.",
+     "strands": [
+      "continuity"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XXIV",
+     "links": [
+      {
+       "to": "darwin",
+       "type": "develops",
+       "note": "Instinct as an evolved, variable impulse is extended to the human mind."
+      }
+     ]
+    },
+    {
+     "idea": "science",
+     "weight": 2,
+     "stance": "Psychology is a natural science with fallible methods.",
+     "note": "The Preface takes thoughts, feelings and a physical world as data and declines metaphysics. Introspection is the first method and is fallible. The psychologist's fallacy is to confuse his own standpoint with that of the mental fact he reports.",
+     "strands": [
+      "experimental",
+      "limits"
+     ],
+     "terms": [],
+     "loci": "Principles Preface; ch. VII",
+     "links": []
+    },
+    {
+     "idea": "unconscious",
+     "weight": 2,
+     "stance": "No idea is unconscious. Some consciousness is split off.",
+     "note": "James lists ten supposed proofs of unconscious mental states and answers each. He accepts Janet's evidence that in hysteria and hypnosis a secondary consciousness, cut off from the primary one, feels and acts. The mind can be divided without being unconscious.",
+     "strands": [
+      "dissociated"
+     ],
+     "terms": [],
+     "loci": "Principles ch. VI; ch. VIII",
+     "links": [
+      {
+       "to": "leibniz",
+       "type": "rejects",
+       "note": "Petites perceptions are refused. An unfelt mental state is treated as a contradiction."
+      }
+     ]
+    },
+    {
+     "idea": "evolution",
+     "weight": 1,
+     "stance": "Consciousness evolved because it helps steer the brain.",
+     "note": "Against the theory that we are conscious automata, James argues that a brain complex enough to be unstable needs something to load its dice. Consciousness is a fighter for ends. Pleasures go with beneficial acts, as selection would predict if feeling has effects.",
+     "strands": [
+      "selection"
+     ],
+     "terms": [
+      "natural-selection"
+     ],
+     "loci": "Principles ch. V",
+     "links": [
+      {
+       "to": "darwin",
+       "type": "develops",
+       "note": "Natural selection is applied to mind: consciousness persists because it is useful."
+      }
+     ]
+    },
+    {
+     "idea": "knowledge",
+     "weight": 1,
+     "stance": "Knowing by acquaintance differs from knowing about.",
+     "note": "I am acquainted with the color blue or the flavor of a pear without being able to say anything about them. Knowledge-about comes with thought and relations. Feelings give acquaintance and thoughts give knowledge-about, and the two are relative terms.",
+     "strands": [
+      "senses"
+     ],
+     "terms": [],
+     "loci": "Principles ch. VIII",
+     "links": []
+    },
+    {
+     "idea": "reasoning",
+     "weight": 1,
+     "stance": "Reasoning breaks a fact apart and picks the essential part.",
+     "note": "Brutes associate wholes by contiguity. Human reasoners dissociate a character from a total phenomenon and argue from it, helped by association through similarity. Genius is the power of seeing likeness. This marks the chief difference between brute and man.",
+     "strands": [
+      "practical"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XXII",
+     "links": []
+    },
+    {
+     "idea": "sense",
+     "weight": 1,
+     "stance": "Pure sensation is an abstraction from perception.",
+     "note": "Sensation gives bare acquaintance with a quality, perception knowledge about a thing. In adult life pure sensations hardly occur, since every impression calls up associates. Illusions show perception supplying the most probable object. Space is felt directly as voluminousness.",
+     "strands": [
+      "qualities"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XVII; ch. XIX-XX",
+     "links": []
+    }
+   ]
+  },
+  {
+   "work": "heart-of-darkness",
+   "blurb": "Marlow tells of a steamboat journey up the Congo to retrieve Kurtz, an ivory agent who has made himself a god.",
+   "treatments": [
+    {
+     "idea": "empire",
+     "weight": 3,
+     "stance": "Conquest is robbery with violence, redeemed only by an idea.",
+     "note": "Marlow says the conquest of the earth mostly means taking it from those with a different complexion or slightly flatter noses. He finds a French gunboat shelling a continent, a chain gang, a grove of dying laborers and pilgrims praying to ivory.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "Part I",
+     "links": [
+      {
+       "to": "aeneid",
+       "type": "rejects",
+       "note": "Rome's conquerors are recalled, and their mission is named robbery with violence."
+      },
+      {
+       "to": "swift",
+       "type": "parallels",
+       "note": "Gulliver too describes a colony as plunder and butchery presented as a civilizing mission."
+      }
+     ]
+    },
+    {
+     "idea": "race",
+     "weight": 3,
+     "stance": "The colonized are seen as shadows, yet are kin.",
+     "note": "The dying men in the grove are black shadows of disease and starvation. On the river Marlow is troubled by the thought that the howling men on the bank are not inhuman, and feels a remote kinship. His helmsman's dying look claims him.",
+     "strands": [
+      "colonial",
+      "dehumanize"
+     ],
+     "terms": [],
+     "loci": "Part I; Part II",
+     "links": []
+    },
+    {
+     "idea": "good",
+     "weight": 3,
+     "stance": "Lofty ideals without restraint end in horror.",
+     "note": "Kurtz came out as an emissary of pity, science and progress. With no policeman and no neighbor, he presides at unspeakable rites and rings his house with heads. His report ends in a scrawl to exterminate the brutes. He dies pronouncing: the horror.",
+     "strands": [
+      "radical",
+      "banal"
+     ],
+     "terms": [],
+     "loci": "Part II; Part III",
+     "links": [
+      {
+       "to": "faust",
+       "type": "transforms",
+       "note": "Boundless striving meets no redeeming grace. The devil is a papier-mâché Mephistopheles, and the end is horror."
+      }
+     ]
+    },
+    {
+     "idea": "progress",
+     "weight": 2,
+     "stance": "Civilization is a thin surface over darkness.",
+     "note": "The Thames too has been one of the dark places of the earth. Kurtz writes for the International Society for the Suppression of Savage Customs, and all Europe went into his making. The Company's stations show progress as rusting machinery and objectless blasting.",
+     "strands": [
+      "doubted"
+     ],
+     "terms": [],
+     "loci": "Part I; Part II",
+     "links": []
+    },
+    {
+     "idea": "power",
+     "weight": 2,
+     "stance": "Unchecked power over others hollows the man out.",
+     "note": "Kurtz gets his ivory by making tribes adore him and raiding with their help. Marlow says the wilderness found him out early because he was hollow at the core. His intelligence is clear, but his soul, alone with itself, has gone mad.",
+     "strands": [
+      "corrupts"
+     ],
+     "terms": [],
+     "loci": "Part III",
+     "links": []
+    },
+    {
+     "idea": "truth",
+     "weight": 2,
+     "stance": "The truth is too dark to tell the Intended.",
+     "note": "Marlow says he hates a lie, which has a taint of death in it. Yet he lets the brickmaker believe in his influence, and at the end tells Kurtz's Intended that Kurtz's last word was her name. The truth would have been too dark.",
+     "strands": [
+      "lie"
+     ],
+     "terms": [],
+     "loci": "Part I; Part III",
+     "links": []
+    },
+    {
+     "idea": "language",
+     "weight": 2,
+     "stance": "The life-sensation of an experience cannot be conveyed.",
+     "note": "To Marlow the meaning of a tale is not inside like a kernel but outside, like a haze round a glow. He breaks off to say we live, as we dream, alone. Kurtz is above all a voice, and his eloquence carries no restraint.",
+     "strands": [
+      "limits",
+      "power"
+     ],
+     "terms": [],
+     "loci": "Part I; Part II",
+     "links": []
+    },
+    {
+     "idea": "labor",
+     "weight": 2,
+     "stance": "Work gives the chance to find yourself.",
+     "note": "Marlow does not like work but likes what is in it, your own reality. Patching the steamboat and waiting for rivets keep him from the pilgrims' intrigues. A seaman's manual found in a hut, honest in its concern for the right way, feels unmistakably real.",
+     "strands": [
+      "dignity"
+     ],
+     "terms": [],
+     "loci": "Part I; Part II",
+     "links": []
+    },
+    {
+     "idea": "self",
+     "weight": 2,
+     "stance": "The wilderness tells a man what he is.",
+     "note": "The wilderness whispers to Kurtz things about himself he did not know. Marlow, who only peeps over the edge, holds that the most one can hope from life is some knowledge of oneself, come too late. He stays loyal to the nightmare of his choice.",
+     "strands": [
+      "know",
+      "divided"
+     ],
+     "terms": [],
+     "loci": "Part III",
+     "links": []
+    }
+   ]
+  }
+ ],
+ "newTerms": [
+  {
+   "id": "over-soul",
+   "term": "Over-Soul",
+   "translit": "",
+   "lang": "eng",
+   "ideas": [
+    "soul",
+    "god"
+   ],
+   "gloss": "Emerson's coinage for the one soul in which every person's particular being is contained and made one with all others."
+  },
+  {
+   "id": "den-enkelte",
+   "term": "den Enkelte",
+   "translit": "",
+   "lang": "dan",
+   "ideas": [
+    "universal",
+    "self"
+   ],
+   "gloss": "The single individual: not a specimen of a kind but the one who stands alone before God."
+  },
+  {
+   "id": "teleologisk-suspension",
+   "term": "teleologisk Suspension af det Ethiske",
+   "translit": "",
+   "lang": "dan",
+   "ideas": [
+    "duty",
+    "religion"
+   ],
+   "gloss": "Teleological suspension of the ethical: the ethical is not abolished but set aside for a higher end."
+  },
+  {
+   "id": "prestuplenie",
+   "term": "преступление",
+   "translit": "prestupléniye",
+   "lang": "rus",
+   "ideas": [
+    "law",
+    "sin",
+    "punishment"
+   ],
+   "gloss": "Crime, literally a stepping across. The Russian keeps the image of a line overstepped, which 'crime' loses."
+  },
+  {
+   "id": "nadryv",
+   "term": "надрыв",
+   "translit": "nadrýv",
+   "lang": "rus",
+   "ideas": [
+    "emotion",
+    "suffering"
+   ],
+   "gloss": "A rupture from strain: self-lacerating feeling, pride nursing its own wound. Rendered laceration or strain."
+  },
+  {
+   "id": "arbeitskraft",
+   "term": "Arbeitskraft",
+   "translit": "",
+   "lang": "deu",
+   "ideas": [
+    "labor",
+    "wealth"
+   ],
+   "gloss": "Labor-power: the capacity to work that the worker sells, as distinct from the labor actually performed."
+  },
+  {
+   "id": "ursprungliche-akkumulation",
+   "term": "ursprüngliche Akkumulation",
+   "translit": "",
+   "lang": "deu",
+   "ideas": [
+    "history",
+    "wealth"
+   ],
+   "gloss": "Original accumulation: 'primitive' suggests crudeness, where Marx means the first, violent separation of producers from their means."
+  },
+  {
+   "id": "pathos-der-distanz",
+   "term": "Pathos der Distanz",
+   "translit": "",
+   "lang": "deu",
+   "ideas": [
+    "aristocracy",
+    "equality"
+   ],
+   "gloss": "The feeling of rank and distance from which a ruling order looks down and coins its values."
+  },
+  {
+   "id": "dukkehjem",
+   "term": "dukkehjem",
+   "translit": "",
+   "lang": "nor",
+   "ideas": [
+    "gender",
+    "family"
+   ],
+   "gloss": "Doll home: a house for playing in. Ibsen's title names the marriage itself, not a toy."
+  },
+  {
+   "id": "det-vidunderlige",
+   "term": "det vidunderlige",
+   "translit": "",
+   "lang": "nor",
+   "ideas": [
+    "love"
+   ],
+   "gloss": "The wonderful thing, often rendered miracle: what Nora hopes and dreads her husband will do for her."
+  },
+  {
+   "id": "natura-non-facit-saltum",
+   "term": "natura non facit saltum",
+   "translit": "",
+   "lang": "lat",
+   "ideas": [
+    "change",
+    "nature",
+    "evolution"
+   ],
+   "gloss": "Nature makes no leap: the old canon of natural history that Darwin adopts for gradual change."
+  },
+  {
+   "id": "schuld",
+   "term": "Schuld",
+   "translit": "",
+   "lang": "deu",
+   "ideas": [
+    "sin",
+    "punishment",
+    "duty"
+   ],
+   "gloss": "Guilt and debt in one word. The second essay of the Genealogy turns on the pun."
+  },
+  {
+   "id": "specious-present",
+   "term": "specious present",
+   "translit": "",
+   "lang": "eng",
+   "ideas": [
+    "time",
+    "experience"
+   ],
+   "gloss": "The short stretch of duration felt as now, with an earlier and a later part, not a durationless instant."
+  }
+ ],
+ "newStrands": [
+  {
+   "idea": "family",
+   "id": "severed",
+   "label": "Kinship broken by slavery or force"
+  },
+  {
+   "idea": "soul",
+   "id": "embodied",
+   "label": "Body and soul equal and inseparable"
+  },
+  {
+   "idea": "time",
+   "id": "deep",
+   "label": "Deep time of earth and life"
+  },
+  {
+   "idea": "power",
+   "id": "illusory",
+   "label": "Command as illusion: events rule the rulers"
+  },
+  {
+   "idea": "suffering",
+   "id": "meaning",
+   "label": "Suffering demands a meaning"
+  },
+  {
+   "idea": "unconscious",
+   "id": "dissociated",
+   "label": "Split-off consciousness, not unconscious ideas"
+  }
+ ]
+}

@@ -1,0 +1,2570 @@
+{
+  "works": [
+    {
+      "work": "plato-apology",
+      "blurb": "On trial for impiety and corrupting the young, Socrates defends the examined life and refuses to buy his acquittal by giving it up.",
+      "treatments": [
+        {
+          "idea": "philosophy",
+          "weight": 3,
+          "stance": "The unexamined life is not worth living.",
+          "note": "Socrates will not stop questioning even if acquitted on that condition, and proposes free meals at public cost in place of a penalty. He first answers the older slander, naming a comedy of Aristophanes, that he studies the sky and teaches the weaker argument.",
+          "strands": [
+            "examined",
+            "mocked",
+            "way-of-life"
+          ],
+          "terms": [
+            "philosophia",
+            "elenchos"
+          ],
+          "loci": "18a-19d; 28e-30b; 36d-38a",
+          "links": [
+            {
+              "to": "clouds",
+              "type": "rejects",
+              "note": "The comic Socrates who measures the sky and sells arguments is named and disowned."
+            }
+          ]
+        },
+        {
+          "idea": "wisdom",
+          "weight": 3,
+          "stance": "The wisest man knows his wisdom is worth nothing.",
+          "note": "The oracle said no one was wiser than Socrates. Testing it, he finds that others think they know what they do not. He concludes that only the god is wise and that the oracle used his name as an example of human wisdom.",
+          "strands": [
+            "ignorance"
+          ],
+          "terms": [
+            "sophia"
+          ],
+          "loci": "20c-23b",
+          "links": []
+        },
+        {
+          "idea": "soul",
+          "weight": 3,
+          "stance": "Care for the soul before body, money and reputation.",
+          "note": "Socrates describes his whole activity as persuading young and old to make the soul as good as possible. Excellence does not come from money, he says, but money and every other human good from excellence. A better man cannot be harmed by a worse.",
+          "strands": [
+            "care"
+          ],
+          "terms": [
+            "psyche",
+            "arete"
+          ],
+          "loci": "29d-30d; 36c; 41c-d",
+          "links": []
+        },
+        {
+          "idea": "citizen",
+          "weight": 3,
+          "stance": "The citizen serves the city by challenging it.",
+          "note": "Socrates calls himself a gadfly set on a large, sluggish horse. He stayed out of politics yet defied both regimes: he opposed the unlawful mass trial of the generals and ignored the order of the Thirty to arrest Leon of Salamis.",
+          "strands": [
+            "dissent",
+            "duty"
+          ],
+          "terms": [],
+          "loci": "29c-d; 30e-32e",
+          "links": [
+            {
+              "to": "antigone",
+              "type": "transforms",
+              "note": "Defiance grounded in kinship and burial becomes defiance grounded in a philosophic mission."
+            }
+          ]
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "I do not suppose I know what I do not.",
+          "note": "Poets compose by inspiration and cannot explain their poems. Craftsmen know their trades but think this makes them wise in the greatest matters. Socrates claims no such knowledge. He does know that doing wrong and disobeying one's better is shameful.",
+          "strands": [
+            "ignorance"
+          ],
+          "terms": [],
+          "loci": "21b-22e; 29a-b",
+          "links": [
+            {
+              "to": "analects",
+              "type": "parallels",
+              "note": "Analects 2.17 likewise defines knowing as admitting what one does not know."
+            }
+          ]
+        },
+        {
+          "idea": "dialectic",
+          "weight": 2,
+          "stance": "Question whoever seems wise and show him he is not.",
+          "note": "Socrates goes to politicians, poets and craftsmen and tests each by questioning. He cross-examines Meletus in court the same way, until the charge contradicts itself. The young imitate him and the exposed grow angry. He predicts that more examiners will follow.",
+          "strands": [
+            "elenchus"
+          ],
+          "terms": [
+            "elenchos"
+          ],
+          "loci": "21b-23d; 24c-28a; 39c-d",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "Examining men is service to the god.",
+          "note": "Charged with not acknowledging the gods of the city, Socrates traps Meletus: no one believes in divine things without believing in divinities. He presents his questioning as a post assigned by Apollo, and speaks of a divine sign that has checked him since childhood.",
+          "strands": [
+            "piety"
+          ],
+          "terms": [
+            "daimonion",
+            "daimon"
+          ],
+          "loci": "23b; 26b-28a; 31c-d; 40a-c",
+          "links": [
+            {
+              "to": "clouds",
+              "type": "rejects",
+              "note": "In Clouds Socrates swaps Zeus for Vortex. Here he claims a mission from Apollo."
+            }
+          ]
+        },
+        {
+          "idea": "prophecy",
+          "weight": 2,
+          "stance": "An oracle is a riddle to be tested by inquiry.",
+          "note": "Chaerephon asks at Delphi whether anyone is wiser than Socrates and is told no one. Socrates treats the answer as a riddle, since the god cannot lie, and sets out to refute it by finding a wiser man. The search becomes his vocation.",
+          "strands": [
+            "oracle"
+          ],
+          "terms": [],
+          "loci": "20e-23b",
+          "links": [
+            {
+              "to": "oedipus",
+              "type": "transforms",
+              "note": "Oedipus runs from his oracle and fulfills it. Socrates cross-examines his and makes it a vocation."
+            }
+          ]
+        },
+        {
+          "idea": "courage",
+          "weight": 2,
+          "stance": "Hold your post and count death as nothing beside disgrace.",
+          "note": "Socrates compares himself to Achilles, who chose to avenge Patroclus knowing he would die. As he kept his place at Potidaea, Amphipolis and Delium, he will keep the post the god assigned. To fear death is to claim a knowledge no one has.",
+          "strands": [
+            "moral",
+            "knowledge"
+          ],
+          "terms": [],
+          "loci": "28b-29b",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Achilles choosing death over shame is kept as the model, but the post is now philosophy."
+            }
+          ]
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Few can improve the young, as few can train horses.",
+          "note": "Meletus claims that every Athenian improves the young and Socrates alone corrupts them. Socrates answers with horse trainers: one expert improves, the many spoil. He has never been anyone's teacher. If he corrupts, it is unwillingly, and he needs instruction, not a trial.",
+          "strands": [
+            "corruption"
+          ],
+          "terms": [],
+          "loci": "24b-26a; 33a-34b",
+          "links": [
+            {
+              "to": "clouds",
+              "type": "rejects",
+              "note": "The school that turns Pheidippides against his father is the picture this defense denies."
+            }
+          ]
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "From me you will hear the whole truth.",
+          "note": "Socrates opens by setting his plain speech against the persuasive lies of his accusers. The excellence of a speaker is to tell the truth. After the verdict he says he lost for lack of shamelessness, not of words, since he would not weep and beg.",
+          "strands": [
+            "parrhesia"
+          ],
+          "terms": [
+            "aletheia"
+          ],
+          "loci": "17a-18a; 38d-39b",
+          "links": []
+        },
+        {
+          "idea": "immortality",
+          "weight": 1,
+          "stance": "Death is a dreamless sleep or a change of place.",
+          "note": "Socrates tells the jurors who voted for him that death is one of two things: a night without dreams, or the soul's move to where the dead are. There he would go on examining Homer's heroes and could not be executed for it.",
+          "strands": [
+            "postulate"
+          ],
+          "terms": [
+            "psyche"
+          ],
+          "loci": "40c-41c",
+          "links": [
+            {
+              "to": "odyssey",
+              "type": "transforms",
+              "note": "Homer's joyless house of shades becomes a place for endless conversation with the heroes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work": "plato-meno",
+      "blurb": "Meno asks whether virtue can be taught. Socrates asks what it is, and questions a slave boy to show that learning is recollection.",
+      "treatments": [
+        {
+          "idea": "virtue",
+          "weight": 3,
+          "stance": "Virtue seems to come by divine gift, not teaching.",
+          "note": "If virtue is knowledge it can be taught, and Socrates argues it is a kind of wisdom. But no teachers are found: sophists fail and great Athenians could not teach their sons. It seems to come by divine allotment, until we learn what it is.",
+          "strands": [
+            "teachable",
+            "knowledge"
+          ],
+          "terms": [
+            "arete",
+            "phronesis",
+            "moira"
+          ],
+          "loci": "70a-71b; 87b-89e; 93a-96c; 99e-100b",
+          "links": []
+        },
+        {
+          "idea": "definition",
+          "weight": 3,
+          "stance": "Find the one form that makes all virtues virtue.",
+          "note": "Meno offers a swarm of virtues, a different one for man, woman, child and slave. Socrates wants what is the same in all, as bees do not differ as bees. He gives model definitions of shape and color and bars defining virtue by its parts.",
+          "strands": [
+            "socratic",
+            "essence"
+          ],
+          "terms": [
+            "eidos",
+            "ousia"
+          ],
+          "loci": "71e-77a; 79a-e",
+          "links": []
+        },
+        {
+          "idea": "memory",
+          "weight": 3,
+          "stance": "Seeking and learning are nothing but recollection.",
+          "note": "Meno objects that no one can look for what he does not know. Socrates answers from priests and poets: the soul is immortal, has seen all things, and all nature is akin. So recalling one thing lets a persistent inquirer recover the rest.",
+          "strands": [
+            "recollection"
+          ],
+          "terms": [
+            "anamnesis",
+            "psyche"
+          ],
+          "loci": "80d-81e; 85b-86c",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 3,
+          "stance": "Knowledge is true opinion tied down by reasoning.",
+          "note": "True opinions are fine while they stay, but they run away like the statues of Daedalus. Working out the reason fastens them, and that fastening is recollection. Socrates claims to know little, but that knowledge differs from right opinion is one thing he knows.",
+          "strands": [
+            "causes"
+          ],
+          "terms": [
+            "episteme",
+            "aitia",
+            "doxa"
+          ],
+          "loci": "97d-98b",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "The man who claimed to know nothing now says what would turn belief into knowledge."
+            }
+          ]
+        },
+        {
+          "idea": "opinion",
+          "weight": 2,
+          "stance": "For acting rightly, true opinion guides as well as knowledge.",
+          "note": "A man who has never been to Larissa but has a correct belief about the road will guide others as well as one who knows it. Statesmen such as Themistocles ruled by such opinion, like seers who say true things without understanding them.",
+          "strands": [
+            "true-opinion"
+          ],
+          "terms": [
+            "doxa"
+          ],
+          "loci": "96d-97c; 99a-d",
+          "links": []
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "The learner is questioned, not told.",
+          "note": "Socrates claims to teach Meno's slave nothing and only to ask. The boy answers wrongly, discovers his ignorance, and then finds the answer himself. Being numbed has helped him. Believing that we must inquire makes us braver and less idle.",
+          "strands": [
+            "recollection"
+          ],
+          "terms": [
+            "aporia",
+            "anamnesis"
+          ],
+          "loci": "82b-86c",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "The examiner who denied being anyone's teacher becomes a model of teaching by questions alone."
+            }
+          ]
+        },
+        {
+          "idea": "mathematics",
+          "weight": 2,
+          "stance": "Geometry can be drawn out of an untaught mind.",
+          "note": "The task is to double a square two feet on a side. The boy doubles the side, then tries three feet, and is stuck. From the drawn figure he sees the square on the diagonal is double. That line can be shown but not counted.",
+          "strands": [
+            "demonstration"
+          ],
+          "terms": [],
+          "loci": "82b-85b",
+          "links": []
+        },
+        {
+          "idea": "hypothesis",
+          "weight": 2,
+          "stance": "When the nature is unknown, reason from a supposition.",
+          "note": "Unable to say what virtue is, Socrates borrows the geometers' way: they ask what must hold if a given area is to be inscribed in a circle. Likewise, if virtue is knowledge, it is teachable. The inquiry then tests that supposition.",
+          "strands": [
+            "suppose"
+          ],
+          "terms": [
+            "hypothesis-gr"
+          ],
+          "loci": "86d-87c",
+          "links": []
+        },
+        {
+          "idea": "dialectic",
+          "weight": 2,
+          "stance": "Being numbed into perplexity is the beginning of inquiry.",
+          "note": "Meno compares Socrates to a torpedo fish that numbs whatever touches it. Socrates replies that he is as perplexed as those he questions. He also separates friendly dialectical answers, which use terms the other accepts, from the contentious kind.",
+          "strands": [
+            "elenchus"
+          ],
+          "terms": [
+            "aporia",
+            "elenchos",
+            "dialektike"
+          ],
+          "loci": "75c-d; 79e-80d; 84a-c",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "The refutations that made Socrates hated are now shown as a benefit to the one refuted."
+            }
+          ]
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "No one wants what he believes to be bad.",
+          "note": "Meno says virtue is desiring fine things and being able to get them. Socrates shows that everyone desires good things: those who pursue bad things mistake them for good, since no one wants to be wretched. People differ in power, not in wish.",
+          "strands": [
+            "knowledge"
+          ],
+          "terms": [
+            "agathon"
+          ],
+          "loci": "77b-78b",
+          "links": []
+        },
+        {
+          "idea": "immortality",
+          "weight": 2,
+          "stance": "The soul has been born many times and never perishes.",
+          "note": "Socrates cites priests, priestesses and Pindar: the soul is immortal, at one time ends a life and at another is born again. One must therefore live as piously as possible. The slave's latent true opinions are offered as evidence that the soul always existed.",
+          "strands": [
+            "soul",
+            "rebirth"
+          ],
+          "terms": [
+            "psyche"
+          ],
+          "loci": "81a-c; 85e-86b",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "The Apology left the fate of the soul open. Meno asserts on priestly authority that it is reborn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work": "plato-gorgias",
+      "blurb": "Socrates presses Gorgias, Polus and Callicles on what rhetoric is for, and defends the just life against the right of the stronger.",
+      "treatments": [
+        {
+          "idea": "rhetoric",
+          "weight": 3,
+          "stance": "Rhetoric is a knack of flattery, not an art.",
+          "note": "Gorgias admits that rhetoric produces belief without knowledge. Socrates then classes it with cookery: a knack that guesses at pleasure and counterfeits justice, as cookery counterfeits medicine. A true orator would aim only at putting justice and temperance into souls.",
+          "strands": [
+            "flattery",
+            "true"
+          ],
+          "terms": [
+            "kolakeia",
+            "empeiria",
+            "techne"
+          ],
+          "loci": "453a-455a; 462b-466a; 502d-504e",
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "develops",
+              "note": "Cleon's complaint that the assembly listens for pleasure becomes a theory: oratory flatters and does not know."
+            }
+          ]
+        },
+        {
+          "idea": "justice",
+          "weight": 3,
+          "stance": "Doing injustice is worse than suffering it.",
+          "note": "Polus grants that doing wrong is more shameful than suffering it, and Socrates argues it is therefore worse. Justice is the lawful order of the soul. The conclusion is held fast, he says, by arguments of iron and adamant.",
+          "strands": [
+            "harmony"
+          ],
+          "terms": [
+            "dikaiosyne"
+          ],
+          "loci": "469b-475e; 504d; 508c-509c",
+          "links": [
+            {
+              "to": "oresteia",
+              "type": "transforms",
+              "note": "Aeschylus moves justice from the feud to the court. Here its seat moves into the soul of the doer."
+            }
+          ]
+        },
+        {
+          "idea": "power",
+          "weight": 3,
+          "stance": "Orators and tyrants have the least power in cities.",
+          "note": "Power is good for its possessor, and everyone wants the good. A tyrant who kills and banishes as seems best to him, but mistakes his good, does not do what he wants. The closing myth adds that most of the powerful become wicked.",
+          "strands": [
+            "for-good",
+            "corrupts"
+          ],
+          "terms": [
+            "dynamis",
+            "tyrannis"
+          ],
+          "loci": "466b-468e; 525d-526b",
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "rejects",
+              "note": "The Athenians at Melos equate power with doing what one can. Socrates denies that this is power."
+            }
+          ]
+        },
+        {
+          "idea": "pleasure",
+          "weight": 3,
+          "stance": "The pleasant is one thing and the good another.",
+          "note": "Callicles identifies the good with pleasure. Socrates answers that thirst and the pleasure of drinking end together, while faring well and badly do not, and that cowards feel as much pleasure as the brave. Callicles concedes that some pleasures are better than others.",
+          "strands": [
+            "ranked",
+            "suspect"
+          ],
+          "terms": [
+            "hedone",
+            "agathon"
+          ],
+          "loci": "494c-500a",
+          "links": []
+        },
+        {
+          "idea": "custom",
+          "weight": 2,
+          "stance": "Nature and law agree that injustice is shameful.",
+          "note": "Callicles holds that laws are made by the weak to restrain the strong, while nature shows the better man should have more. He cites Pindar on law as king. Socrates replies that the many are stronger, so their rule of equality is nature's too.",
+          "strands": [
+            "nomos-physis"
+          ],
+          "terms": [
+            "nomos",
+            "physis",
+            "pleonexia"
+          ],
+          "loci": "482c-484c; 488b-489b",
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "transforms",
+              "note": "Herodotus quotes Pindar on custom as king for the force of usage. Callicles quotes it for the right of force."
+            }
+          ]
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "The orderly soul is temperate, and the temperate are happy.",
+          "note": "Callicles praises letting the appetites grow as large as possible. Socrates compares such a soul to a leaking jar that must be filled day and night. Order in the soul is temperance and justice, the same order that holds heaven and earth together.",
+          "strands": [
+            "self-mastery"
+          ],
+          "terms": [
+            "sophrosyne",
+            "kosmos"
+          ],
+          "loci": "491d-494a; 506c-508a",
+          "links": []
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "The just are happy, the unjust wretched.",
+          "note": "Polus points to Archelaus, who murdered his way to the Macedonian throne, as plainly happy. Socrates will not call even the Great King happy without knowing his education and justice. The wrongdoer is wretched, and most wretched if he is never punished.",
+          "strands": [
+            "virtue-suffices"
+          ],
+          "terms": [
+            "eudaimonia"
+          ],
+          "loci": "470d-473e; 478d-479e; 507b-c",
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "develops",
+              "note": "Solon refused to call rich Croesus happy. Socrates refuses Archelaus and makes justice the only test."
+            }
+          ]
+        },
+        {
+          "idea": "punishment",
+          "weight": 2,
+          "stance": "Paying the penalty frees the soul from its worst evil.",
+          "note": "Just punishment does for the soul what medicine does for the body. The wrongdoer should therefore accuse himself and go to the judge as to a doctor. In the afterlife the curable are improved by pain and the incurable serve as examples.",
+          "strands": [
+            "cure"
+          ],
+          "terms": [
+            "dike"
+          ],
+          "loci": "476a-480d; 525b-d",
+          "links": [
+            {
+              "to": "oresteia",
+              "type": "transforms",
+              "note": "Athena's court ended the blood feud. Here the court's sentence becomes treatment for the offender's own soul."
+            }
+          ]
+        },
+        {
+          "idea": "medicine",
+          "weight": 2,
+          "stance": "Justice is medicine for the soul.",
+          "note": "Body and soul each have two arts of care: gymnastics and medicine for one, legislation and justice for the other. Cookery mimics medicine by pleasing the palate. A doctor tried before children with a pastry cook as accuser would lose, as Socrates will.",
+          "strands": [
+            "soul",
+            "art"
+          ],
+          "terms": [
+            "techne"
+          ],
+          "loci": "464b-465d; 478a-480b; 521e-522a",
+          "links": [
+            {
+              "to": "hippocrates",
+              "type": "develops",
+              "note": "The physician's art, which treats by knowledge and not by pleasing, becomes the pattern for justice."
+            }
+          ]
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "An art can give the reason for what it does.",
+          "note": "Socrates separates art from knack. An art knows the nature of what it treats and can state the cause. A knack only remembers what usually pleases. Four arts care for body and soul, and four kinds of flattery impersonate them.",
+          "strands": [
+            "techne"
+          ],
+          "terms": [
+            "techne",
+            "empeiria"
+          ],
+          "loci": "462b-465d; 500e-501c",
+          "links": []
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "Philosophy always says the same, whatever the crowd wants.",
+          "note": "Callicles allows philosophy to boys but says a grown man who keeps at it deserves a beating and will be helpless in court. Socrates accepts the forecast. The question between them, he says, is how one ought to live.",
+          "strands": [
+            "way-of-life",
+            "mocked"
+          ],
+          "terms": [
+            "philosophia"
+          ],
+          "loci": "481d-482c; 484c-486d; 500c; 521d-522e",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "The trial is foretold by Callicles, and the defenseless philosopher is declared better off than his accusers."
+            }
+          ]
+        },
+        {
+          "idea": "government",
+          "weight": 2,
+          "stance": "A statesman has one task: to make citizens better.",
+          "note": "By that test Pericles, Cimon, Miltiades and Themistocles failed. They filled Athens with harbors, dockyards, walls and tribute and left the people wilder than they found them. Socrates claims to be one of the few who practice the true political art.",
+          "strands": [
+            "art",
+            "common-good"
+          ],
+          "terms": [
+            "techne"
+          ],
+          "loci": "513e-519d; 521d",
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "rejects",
+              "note": "In Thucydides Pericles leads the people and restrains them. Here he made them idle, cowardly and greedy."
+            }
+          ]
+        },
+        {
+          "idea": "immortality",
+          "weight": 2,
+          "stance": "The dead are judged naked, soul by soul.",
+          "note": "In the closing myth Zeus orders that men be judged after death, stripped of body, wealth and kin, by judges who are dead themselves. The soul shows the scars of its perjuries and crimes. Socrates calls the story a true account.",
+          "strands": [
+            "soul"
+          ],
+          "terms": [
+            "psyche",
+            "logos"
+          ],
+          "loci": "523a-527a",
+          "links": [
+            {
+              "to": "odyssey",
+              "type": "transforms",
+              "note": "Homer's Minos and the punished kings of Hades are kept, but now every soul is sorted by justice."
+            }
+          ]
+        },
+        {
+          "idea": "dialectic",
+          "weight": 2,
+          "stance": "Refute me and you do me the greatest service.",
+          "note": "Socrates rejects the courtroom way of proving by many witnesses. He needs one witness, the person he is talking with, and counts being refuted a greater good than refuting. Callicles is welcomed as a touchstone with knowledge, goodwill and frankness.",
+          "strands": [
+            "elenchus"
+          ],
+          "terms": [
+            "elenchos",
+            "parrhesia"
+          ],
+          "loci": "457c-458b; 471e-472c; 474a-b; 486d-487e",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "Meno's friendly dialectic by agreed terms becomes a rule: only the answerer's own assent counts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work": "plato-phaedo",
+      "blurb": "On the day of his death Socrates argues with his friends that the soul is immortal and that philosophy is a rehearsal for dying.",
+      "treatments": [
+        {
+          "idea": "immortality",
+          "weight": 3,
+          "stance": "The soul is deathless and cannot be destroyed.",
+          "note": "Four arguments are given: the living come from the dead as opposites from opposites, learning is recollection, the soul resembles what is invisible and unchanging, and soul always brings life and so cannot admit death. Socrates asks that the first assumptions be examined further.",
+          "strands": [
+            "soul",
+            "rebirth"
+          ],
+          "terms": [
+            "psyche"
+          ],
+          "loci": "70c-72e; 72e-77a; 78b-84b; 102a-107b",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "The Apology left open sleep or migration. Here argument is made to decide for the soul's survival."
+            },
+            {
+              "to": "odyssey",
+              "type": "rejects",
+              "note": "Homer's dead are witless shades. Here the soul thinks best once it is free of the body."
+            }
+          ]
+        },
+        {
+          "idea": "soul",
+          "weight": 3,
+          "stance": "Soul is akin to the divine, invisible and unchanging.",
+          "note": "The soul is most like what is divine, uniform and indissoluble, the body like what is mortal and composite. Simmias objects that soul may be a harmony of bodily parts. Socrates replies that a harmony cannot oppose its elements, yet the soul rules the body.",
+          "strands": [
+            "immortal"
+          ],
+          "terms": [
+            "psyche"
+          ],
+          "loci": "78b-80b; 85e-86d; 91c-95a",
+          "links": [
+            {
+              "to": "upanishads",
+              "type": "parallels",
+              "note": "The Katha Upanishad also sets an unborn, undying self apart from the perishable body."
+            }
+          ]
+        },
+        {
+          "idea": "life-death",
+          "weight": 3,
+          "stance": "Philosophy is practice for dying and being dead.",
+          "note": "Death is the separation of soul from body, and the philosopher spends his life loosening that tie. He may not kill himself, since we are possessions of the gods. Socrates drinks the hemlock calmly and compares his last talk to the song of the swans.",
+          "strands": [
+            "practice"
+          ],
+          "terms": [
+            "melete-thanatou",
+            "psyche"
+          ],
+          "loci": "61c-62c; 64a-68b; 84e-85b; 115a-118a",
+          "links": []
+        },
+        {
+          "idea": "form",
+          "weight": 3,
+          "stance": "Things are what they are by sharing in Forms.",
+          "note": "Socrates assumes there is a Beautiful itself, a Good, a Large. Equal sticks can appear unequal, but the Equal itself never does. Beautiful things are beautiful by the Beautiful and by nothing else. This is the safe answer on which the final proof rests.",
+          "strands": [
+            "separate"
+          ],
+          "terms": [
+            "eidos",
+            "idea-gr",
+            "methexis"
+          ],
+          "loci": "65d-e; 74a-75d; 78c-79a; 100b-102b",
+          "links": []
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "Philosophy purifies the soul from the body.",
+          "note": "The body fills us with wants, fears and illusions and leaves no leisure for truth. The lover of wisdom is set against the lover of the body, of money or of honor. Socrates also warns against misology, the hatred of arguments.",
+          "strands": [
+            "dying"
+          ],
+          "terms": [
+            "philosophia",
+            "katharsis"
+          ],
+          "loci": "64d-67d; 68b-c; 82d-84b; 89c-91c",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "The examined life of the Apology is redefined as training the soul to leave the body."
+            }
+          ]
+        },
+        {
+          "idea": "memory",
+          "weight": 2,
+          "stance": "Learning is recollecting what we knew before birth.",
+          "note": "A lover who sees a lyre thinks of the boy who plays it. So equal sticks recall the Equal itself, which they fall short of. Since we judge them deficient from our first use of the senses, we knew it before birth.",
+          "strands": [
+            "recollection"
+          ],
+          "terms": [
+            "anamnesis"
+          ],
+          "loci": "72e-77a",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "Meno's recollection, shown by a geometry lesson, is now tied to Forms that sensible things fall short of."
+            }
+          ]
+        },
+        {
+          "idea": "cause",
+          "weight": 2,
+          "stance": "The real cause is the good, not bones and sinews.",
+          "note": "Young Socrates hoped Anaxagoras would explain everything by Mind arranging it for the best, and found only air and water. To say he sits in prison because of his sinews confuses the cause with its necessary condition. He turns to Forms as causes.",
+          "strands": [
+            "final"
+          ],
+          "terms": [
+            "aitia",
+            "nous"
+          ],
+          "loci": "95e-102a",
+          "links": []
+        },
+        {
+          "idea": "hypothesis",
+          "weight": 2,
+          "stance": "Lay down the strongest account and test what follows.",
+          "note": "After failing to study things directly, Socrates takes refuge in accounts, his second sailing. He posits the theory he judges strongest, here the Forms, and accepts what agrees with it. If the hypothesis is challenged, he seeks a higher one until something sufficient is reached.",
+          "strands": [
+            "suppose"
+          ],
+          "terms": [
+            "hypothesis-gr",
+            "logos"
+          ],
+          "loci": "99d-100a; 101d-e",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "The geometers' device borrowed in Meno becomes a general method, with a way up to higher hypotheses."
+            }
+          ]
+        },
+        {
+          "idea": "sense",
+          "weight": 2,
+          "stance": "Sight and hearing give us nothing exact.",
+          "note": "The soul reasons best when no sense, pain or pleasure troubles it. Justice, beauty and size as they are in themselves were never seen with the eyes. Yet the senses do prompt recollection, since from seen equals we come to think of the Equal.",
+          "strands": [
+            "deceive"
+          ],
+          "terms": [
+            "aisthesis"
+          ],
+          "loci": "65a-66a; 74b-75b; 79c; 83a-b",
+          "links": []
+        },
+        {
+          "idea": "opposition",
+          "weight": 2,
+          "stance": "Opposite things come from opposites, but opposites themselves never mix.",
+          "note": "The first proof holds that whatever has an opposite comes from it: larger from smaller, waking from sleeping, living from dead. The last proof distinguishes. A thing can change, but the Large itself never becomes small. It withdraws or perishes when its opposite approaches.",
+          "strands": [
+            "contraries"
+          ],
+          "terms": [],
+          "loci": "70d-72d; 102d-105b",
+          "links": []
+        },
+        {
+          "idea": "virtue",
+          "weight": 2,
+          "stance": "Wisdom is the only true coin of virtue.",
+          "note": "Most men are brave from fear of worse evils and temperate from desire for other pleasures. Such trading of pleasures and fears is a painted illusion of virtue. True courage, temperance and justice come with wisdom, which is a kind of purification.",
+          "strands": [
+            "knowledge",
+            "unity"
+          ],
+          "terms": [
+            "phronesis",
+            "arete",
+            "katharsis"
+          ],
+          "loci": "68c-69c",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "Meno argued that virtue is wisdom. Phaedo separates that virtue from the popular kind built on calculation."
+            }
+          ]
+        },
+        {
+          "idea": "liberation",
+          "weight": 2,
+          "stance": "Philosophy releases the soul from its bodily prison.",
+          "note": "Each pleasure and pain nails the soul to the body and makes it believe what the body says. Impure souls are drawn back into bodies suited to their habits: asses, wolves, bees. Only the soul purified by philosophy departs to the company of gods.",
+          "strands": [
+            "knowledge",
+            "ascent"
+          ],
+          "terms": [
+            "katharsis",
+            "psyche"
+          ],
+          "loci": "80e-84b",
+          "links": [
+            {
+              "to": "upanishads",
+              "type": "parallels",
+              "note": "Both teach rebirth according to conduct, and release only for the knower detached from the senses."
+            }
+          ]
+        },
+        {
+          "idea": "pleasure",
+          "weight": 1,
+          "stance": "Pleasure and pain are joined at a single head.",
+          "note": "Rubbing his leg when the fetters come off, Socrates remarks how pleasure follows on its seeming opposite, pain. Aesop might have made a fable of two creatures fastened by one head. Later he calls intense pleasure and pain the soul's worst bond.",
+          "strands": [
+            "suspect"
+          ],
+          "terms": [
+            "hedone"
+          ],
+          "loci": "60b-c; 83b-d",
+          "links": []
+        },
+        {
+          "idea": "world",
+          "weight": 1,
+          "stance": "We live in a hollow of the true earth.",
+          "note": "In the myth the earth is a sphere at rest at the center of the heaven. We dwell in one of its hollows like creatures on the sea floor who take water for sky. The true surface is brighter. Beneath run Tartarus and its rivers.",
+          "strands": [
+            "illusion"
+          ],
+          "terms": [],
+          "loci": "108c-114c",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "plato-symposium",
+      "blurb": "At a drinking party the guests praise Eros in turn, and Socrates reports Diotima's teaching that love climbs from beautiful bodies to Beauty itself.",
+      "treatments": [
+        {
+          "idea": "love",
+          "weight": 3,
+          "stance": "Love wants to possess the good forever.",
+          "note": "Five speakers praise Eros as oldest god, as heavenly or common, as cosmic harmony, as the search for our other half, as youngest and fairest. Diotima corrects them all. Love is no god but the desire to have the good always, by begetting in beauty.",
+          "strands": [
+            "eros",
+            "cosmic"
+          ],
+          "terms": [
+            "eros",
+            "kalon",
+            "agathon"
+          ],
+          "loci": "178a-197e; 204d-207a",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Achilles avenging Patroclus is retold by Phaedrus as proof that love makes men die for each other."
+            }
+          ]
+        },
+        {
+          "idea": "beauty",
+          "weight": 3,
+          "stance": "Beauty itself is one, eternal and unmixed.",
+          "note": "The lover rightly led moves from one beautiful body to all, then to beautiful souls, practices, laws and sciences. At the end he suddenly sees Beauty itself, which neither grows nor fades. There, if anywhere, life is worth living, and there true virtue is born.",
+          "strands": [
+            "ascent",
+            "good"
+          ],
+          "terms": [
+            "kalon"
+          ],
+          "loci": "209e-212a",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 3,
+          "stance": "We desire only what we lack.",
+          "note": "Socrates gets Agathon to admit that love is of something and of something not possessed, so Love cannot itself be beautiful. Diotima's myth makes Eros the child of Resource and Poverty: always needy, always scheming, never rich and never destitute.",
+          "strands": [
+            "lack"
+          ],
+          "terms": [
+            "eros",
+            "epithymia"
+          ],
+          "loci": "199c-201c; 203b-204a",
+          "links": []
+        },
+        {
+          "idea": "immortality",
+          "weight": 2,
+          "stance": "Mortal nature reaches immortality only by begetting.",
+          "note": "Animals and humans alike seek to leave a new self in place of the old. Some beget children. Others, pregnant in soul, beget poems and laws, as Homer, Lycurgus and Solon did. Love of undying fame drove Alcestis and Achilles to die.",
+          "strands": [
+            "fame"
+          ],
+          "terms": [
+            "kleos"
+          ],
+          "loci": "206c-209e",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "develops",
+              "note": "Achilles' choice of undying glory is explained as one case of every mortal's desire for immortality."
+            }
+          ]
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "The lover of wisdom stands between wisdom and ignorance.",
+          "note": "Gods do not seek wisdom because they have it. The ignorant do not seek it because they think they have enough. Eros, lacking and resourceful, is a philosopher. Alcibiades then portrays Socrates as that figure: a Silenus statue with images of gods inside.",
+          "strands": [
+            "way-of-life"
+          ],
+          "terms": [
+            "philosophia",
+            "sophia"
+          ],
+          "loci": "203e-204b; 215a-217a",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "Knowing one's own ignorance is recast as desire: one loves the wisdom one knows one lacks."
+            }
+          ]
+        },
+        {
+          "idea": "angel",
+          "weight": 2,
+          "stance": "Eros is a great daimon between god and mortal.",
+          "note": "Whatever is daimonic lies between the divine and the mortal. It interprets and carries prayers and sacrifices upward and commands downward, and so binds the whole together. God does not mix with man. All divination and priestcraft work through such spirits.",
+          "strands": [
+            "daimon"
+          ],
+          "terms": [
+            "daimon"
+          ],
+          "loci": "202d-203a",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Each of us is half of an original whole.",
+          "note": "Aristophanes tells of round, doubled humans of three sexes who assaulted the gods. Zeus cut them in two, and each half has sought its match ever since. Love is the name for this pursuit of wholeness. Impiety risks a second cutting.",
+          "strands": [
+            "fallen"
+          ],
+          "terms": [
+            "eros"
+          ],
+          "loci": "189c-193d",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "parallels",
+              "note": "Genesis also explains the union of the sexes by an original single body divided in two."
+            }
+          ]
+        },
+        {
+          "idea": "form",
+          "weight": 2,
+          "stance": "The Form is itself by itself, always one in kind.",
+          "note": "Beauty itself is not beautiful in one respect and ugly in another, here but not there, to some and not others. It is not in a face, a speech or a science. Other things share in it, and their coming and going leaves it unchanged.",
+          "strands": [
+            "separate"
+          ],
+          "terms": [
+            "kalon",
+            "methexis"
+          ],
+          "loci": "210e-211b",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "Phaedo's Forms, posited for the sake of proof, here become the object of a vision."
+            }
+          ]
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "True self-command is proof against beauty and wine.",
+          "note": "Alcibiades tells how he tried to trade his beauty for Socrates' wisdom and spent a night under his cloak in vain. Socrates called the offer gold for bronze. He also outdrinks everyone and is never drunk. Alcibiades calls this restraint an insult.",
+          "strands": [
+            "self-mastery"
+          ],
+          "terms": [
+            "sophrosyne"
+          ],
+          "loci": "216c-219e; 220a; 223c-d",
+          "links": []
+        },
+        {
+          "idea": "poetry",
+          "weight": 1,
+          "stance": "One poet should be able to write comedy and tragedy.",
+          "note": "Diotima notes that all making is poiesis, though only makers of verse are called poets. Poets are begetters who leave immortal children. At dawn Socrates is still compelling Agathon and Aristophanes to agree that the same man can compose tragedy and comedy.",
+          "strands": [
+            "prophetic"
+          ],
+          "terms": [
+            "poiesis"
+          ],
+          "loci": "205b-c; 209a-e; 223c-d",
+          "links": []
+        },
+        {
+          "idea": "opinion",
+          "weight": 1,
+          "stance": "Right opinion lies between knowledge and ignorance.",
+          "note": "Diotima asks whether what is not wise must be ignorant. To judge rightly without being able to give an account is not knowledge, since it lacks the account, and not ignorance, since it hits the truth. Eros occupies the same middle ground.",
+          "strands": [
+            "true-opinion"
+          ],
+          "terms": [
+            "doxa",
+            "logos"
+          ],
+          "loci": "202a",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "Meno's true opinion without an account is given a place midway between wisdom and ignorance."
+            }
+          ]
+        },
+        {
+          "idea": "courage",
+          "weight": 1,
+          "stance": "Courage is composure kept in defeat and hardship.",
+          "note": "Alcibiades reports that at Potidaea Socrates bore hunger and frost better than anyone, stood thinking from dawn to dawn, and saved his life. In the retreat from Delium he withdrew so steadily, looking about him, that no enemy came near.",
+          "strands": [
+            "battlefield",
+            "endurance"
+          ],
+          "terms": [
+            "andreia"
+          ],
+          "loci": "219e-221c",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "The campaigns Socrates cites in court as proof he keeps his post are here described by a witness."
+            }
+          ]
+        },
+        {
+          "idea": "medicine",
+          "weight": 1,
+          "stance": "Medicine is knowledge of the loves of the body.",
+          "note": "The physician Eryximachus extends Eros to all nature. Health is concord among the opposites in the body: hot and cold, bitter and sweet, dry and wet. The good doctor implants the right love and removes the wrong one. Music and the seasons work likewise.",
+          "strands": [
+            "balance"
+          ],
+          "terms": [
+            "eros"
+          ],
+          "loci": "185e-188e",
+          "links": [
+            {
+              "to": "hippocrates",
+              "type": "develops",
+              "note": "The Hippocratic balance of hot, cold, wet and dry is restated as harmony between opposed loves."
+            }
+          ]
+        },
+        {
+          "idea": "same-other",
+          "weight": 1,
+          "stance": "A living thing stays the same only by renewal.",
+          "note": "A person is called the same from childhood to old age, yet hair, flesh, bones and blood are always being replaced. So are habits, opinions, desires and even knowledge, which study restores as it slips away. Mortal things last by replacement, not by staying identical.",
+          "strands": [
+            "identity"
+          ],
+          "terms": [],
+          "loci": "207d-208b",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "plato-republic",
+      "blurb": "To learn what justice is and whether it pays, Socrates builds a city in speech and finds in it the image of the soul.",
+      "treatments": [
+        {
+          "idea": "justice",
+          "weight": 3,
+          "stance": "Justice is each part doing its own work.",
+          "note": "Thrasymachus calls justice the advantage of the stronger. Glaucon asks whether a man with the ring of Gyges would stay just. Socrates finds justice in a city of three classes and a soul of three parts: their inner order, the soul's health.",
+          "strands": [
+            "harmony"
+          ],
+          "terms": [
+            "dikaiosyne",
+            "pleonexia"
+          ],
+          "loci": "I 336b-354c; II 357a-367e; IV 432b-445b",
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "The challenge of Callicles returns through Thrasymachus and Glaucon and is met with a full account of the soul."
+            },
+            {
+              "to": "herodotus",
+              "type": "transforms",
+              "note": "Herodotus' Gyges, hidden to watch a queen and then to kill a king, becomes the ring-wearer no one can see."
+            }
+          ]
+        },
+        {
+          "idea": "soul",
+          "weight": 3,
+          "stance": "The soul has three parts: reasoning, spirited and appetitive.",
+          "note": "Since one thing cannot act in opposite ways at once, thirst held back proves reason distinct from appetite. Leontius, angry at his own wish to stare at corpses, proves spirit distinct from both. Later the soul is pictured as man, lion and many-headed beast.",
+          "strands": [
+            "tripartite"
+          ],
+          "terms": [
+            "psyche",
+            "thymos",
+            "epithymia"
+          ],
+          "loci": "IV 435c-441c; IX 588b-589b",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "transforms",
+              "note": "Phaedo set a simple soul against the body. Now the conflict runs between parts of the soul itself."
+            }
+          ]
+        },
+        {
+          "idea": "state",
+          "weight": 3,
+          "stance": "The best city is a pattern laid up in heaven.",
+          "note": "A city arises because no one is self-sufficient, and each should do the one job nature fits him for. From the simple city grows a luxurious one that needs guardians, then rulers. Whether it can exist matters less than founding it in oneself.",
+          "strands": [
+            "ideal"
+          ],
+          "terms": [
+            "polis",
+            "kallipolis",
+            "paradeigma"
+          ],
+          "loci": "II 368c-374e; IV 419a-427c; IX 592a-b",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 3,
+          "stance": "The Good is the source of being and knowing.",
+          "note": "The idea of the Good is the greatest study, yet Socrates offers only its offspring, the sun. As the sun gives visible things light and growth, the Good gives known things their truth and their being, while itself surpassing being in rank and power.",
+          "strands": [
+            "form"
+          ],
+          "terms": [
+            "agathon",
+            "idea-gr"
+          ],
+          "loci": "VI 504d-509c; VII 517b-c",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "Meno held that all desire the good. Here every soul pursues it without knowing what it is."
+            }
+          ]
+        },
+        {
+          "idea": "form",
+          "weight": 2,
+          "stance": "For each many with one name there is one Form.",
+          "note": "Lovers of sights delight in many beautiful things, but the philosopher sees the Beautiful itself, in which they share. Book X posits a Form wherever one name covers many things, including the bed: the Form made by god, the carpenter's bed, the painter's image.",
+          "strands": [
+            "separate"
+          ],
+          "terms": [
+            "eidos",
+            "idea-gr",
+            "methexis"
+          ],
+          "loci": "V 475e-476d; VI 507b; X 596a-597e",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "Forms of the equal and the beautiful are extended to every common name, artifacts included."
+            }
+          ]
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "Knowledge is of what fully is.",
+          "note": "A line divided in four ranks states of mind by clarity: imagining, belief, thought and understanding. Thought reasons down from hypotheses using visible figures, as geometers do. Understanding uses no images and moves through Forms alone. Only what fully is can be known.",
+          "strands": [
+            "forms"
+          ],
+          "terms": [
+            "episteme",
+            "dianoia",
+            "nous"
+          ],
+          "loci": "V 476e-480a; VI 509d-511e; VII 533e-534a",
+          "links": []
+        },
+        {
+          "idea": "opinion",
+          "weight": 2,
+          "stance": "The many take shadows on a wall for reality.",
+          "note": "Prisoners chained in a cave see only shadows cast by firelight and honor whoever predicts them best. One freed is dazzled and dragged up to the sun. If he went back down to tell them, they would laugh and, if they could, kill him.",
+          "strands": [
+            "cave",
+            "vs-knowledge"
+          ],
+          "terms": [
+            "doxa"
+          ],
+          "loci": "V 477a-480a; VII 514a-517a",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "transforms",
+              "note": "True opinion, a sound guide in Meno, is demoted: its objects hover between being and not being."
+            }
+          ]
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Education turns the whole soul toward the light.",
+          "note": "Education does not put sight into blind eyes. It turns the soul around from becoming to being. The young guardians are first shaped by censored stories, music and gymnastics. The best then study mathematics for ten years and dialectic for five.",
+          "strands": [
+            "turning",
+            "habituation"
+          ],
+          "terms": [
+            "paideia",
+            "periagoge"
+          ],
+          "loci": "II 376e-III 412b; VII 518b-d, 535a-541b",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "transforms",
+              "note": "Meno's claim that knowledge is already in the learner becomes an art of turning the eye of the soul."
+            }
+          ]
+        },
+        {
+          "idea": "dialectic",
+          "weight": 2,
+          "stance": "Dialectic alone climbs past hypotheses to the first principle.",
+          "note": "Mathematics leaves its starting points unexamined. Dialectic treats them as steps and rises to an unhypothetical beginning, then descends through Forms. It can give an account of the being of each thing. Taught too early it turns the young into puppies who tear at arguments.",
+          "strands": [
+            "ascent"
+          ],
+          "terms": [
+            "dialektike",
+            "hypothesis-gr",
+            "arche"
+          ],
+          "loci": "VI 510b-511d; VII 531d-534e, 537e-539d",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "transforms",
+              "note": "Dialectic in Meno was friendly refutation. It is now the highest science, reserved for trained adults."
+            }
+          ]
+        },
+        {
+          "idea": "mathematics",
+          "weight": 2,
+          "stance": "Mathematics draws the soul from becoming toward being.",
+          "note": "Arithmetic, plane and solid geometry, astronomy and harmonics are prescribed for future rulers, not for buying and selling but because they force the mind toward what always is. Geometers talk of the square itself while drawing a visible one.",
+          "strands": [
+            "education",
+            "forms"
+          ],
+          "terms": [
+            "dianoia"
+          ],
+          "loci": "VI 510c-511a; VII 521c-531c",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "The slave boy's lesson with a drawn square becomes the first stage of a ruler's curriculum."
+            }
+          ]
+        },
+        {
+          "idea": "monarchy",
+          "weight": 2,
+          "stance": "Philosophers must become kings, or kings philosophers.",
+          "note": "Socrates calls this the third and greatest wave of paradox. Cities will have no rest from evils until political power and philosophy coincide. The true pilot is called a useless stargazer by the crew, and philosophers must be compelled to go back down and rule.",
+          "strands": [
+            "philosopher-king"
+          ],
+          "terms": [
+            "philosophia"
+          ],
+          "loci": "V 473c-e; VI 487b-489d, 499b-c; VII 519c-521b",
+          "links": []
+        },
+        {
+          "idea": "constitution",
+          "weight": 2,
+          "stance": "Each regime decays into the next, as does its soul.",
+          "note": "Five regimes are matched with five kinds of soul: aristocracy, timocracy, oligarchy, democracy, tyranny. Change always begins with faction inside the ruling group, first when guardians breed out of season. Oligarchy is undone by greed for wealth and democracy by greed for freedom.",
+          "strands": [
+            "cycle",
+            "soul-city",
+            "regime"
+          ],
+          "terms": [
+            "politeia",
+            "stasis"
+          ],
+          "loci": "VIII 543a-IX 576b",
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "develops",
+              "note": "Herodotus' Persians debate three regimes. Here five are ranked, each born from the decay of the one before."
+            }
+          ]
+        },
+        {
+          "idea": "democracy",
+          "weight": 2,
+          "stance": "Unlimited freedom prepares its own slavery.",
+          "note": "Democracy is a many-colored cloak, a bazaar of constitutions where everyone lives as he likes and equality goes to equals and unequals alike. Teachers fear pupils and even animals grow insolent. From this excess the people raise a champion who becomes tyrant.",
+          "strands": [
+            "freedom",
+            "mob"
+          ],
+          "terms": [
+            "demokratia",
+            "eleutheria"
+          ],
+          "loci": "VI 488a-489a, 493a-c; VIII 555b-565d",
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "rejects",
+              "note": "Pericles praised Athenians for living as they please. Here that license is the fatal disease of the regime."
+            }
+          ]
+        },
+        {
+          "idea": "tyranny",
+          "weight": 2,
+          "stance": "The tyrant is the most enslaved and wretched of men.",
+          "note": "The tyrant begins as protector of the people, asks for a bodyguard, and must purge the best citizens. His soul is ruled by one lawless passion. He is friendless and fearful, and by Socrates' reckoning lives 729 times less pleasantly than the king.",
+          "strands": [
+            "soul",
+            "worst"
+          ],
+          "terms": [
+            "tyrannis",
+            "eros"
+          ],
+          "loci": "VIII 565c-569c; IX 571a-580c, 587b-e",
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "develops",
+              "note": "Otanes' portrait of the monarch spoiled by envy and insolence is deepened into a psychology of lawless desire."
+            }
+          ]
+        },
+        {
+          "idea": "poetry",
+          "weight": 2,
+          "stance": "Imitative poetry must be banished from the good city.",
+          "note": "Stories for the young may not show gods quarreling or heroes wailing, and guardians should not impersonate bad characters. Book X goes further: tragedy feeds the part of the soul that weeps and cannot reason. Socrates speaks of an old quarrel between poetry and philosophy.",
+          "strands": [
+            "banished",
+            "imitation"
+          ],
+          "terms": [
+            "mimesis"
+          ],
+          "loci": "II 377b-III 398b; X 595a-608b",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "rejects",
+              "note": "Homer, called the educator of Greece, is censored line by line and finally excluded."
+            }
+          ]
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "The imitator makes an image of an image.",
+          "note": "A painted bed stands third from the truth, after the Form and the bed the carpenter makes. Like a man carrying a mirror, the imitator makes everything and knows none of it. The user knows, the maker has right belief, the imitator has neither.",
+          "strands": [
+            "imitation",
+            "suspect"
+          ],
+          "terms": [
+            "mimesis",
+            "eidos"
+          ],
+          "loci": "X 596a-602b",
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "Gorgias exposed rhetoric and cookery as knacks posing as arts. Painting and poetry now join them as imitation."
+            }
+          ]
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "God is good and the cause of good things only.",
+          "note": "Socrates lays down patterns for speech about the gods. A god is good, so cannot cause evils and is not the source of all things. A god is perfect, so does not change shape or deceive. Homer's two jars of Zeus are struck out.",
+          "strands": [
+            "theodicy"
+          ],
+          "terms": [
+            "theologia",
+            "agathon"
+          ],
+          "loci": "II 377e-383c",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "rejects",
+              "note": "Achilles' image of Zeus dealing from jars of good and evil is quoted and forbidden."
+            }
+          ]
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Rulers may lie for the good of the city.",
+          "note": "Falsehood in words is useful as a medicine, so only rulers may use it. The one noble lie tells citizens they were formed in the earth, are brothers, and have gold, silver, or iron and bronze in their souls. Mating lots are also rigged.",
+          "strands": [
+            "lie"
+          ],
+          "terms": [
+            "gennaion-pseudos",
+            "pharmakon"
+          ],
+          "loci": "II 382a-d; III 389b-c, 414b-415d; V 459c-460a",
+          "links": []
+        },
+        {
+          "idea": "family",
+          "weight": 2,
+          "stance": "Guardians hold wives, children and property in common.",
+          "note": "No guardian has a private household. Mating is arranged at festivals, children are reared in common, and no parent knows his own child. All born in one season are brothers and sisters. Thus all say mine and not mine of the same things.",
+          "strands": [
+            "abolished"
+          ],
+          "terms": [],
+          "loci": "III 416d-417b; V 457c-466d",
+          "links": [
+            {
+              "to": "antigone",
+              "type": "transforms",
+              "note": "The war between household and city that wrecks Thebes is ended by merging the two."
+            }
+          ]
+        },
+        {
+          "idea": "gender",
+          "weight": 2,
+          "stance": "Women of the guardian nature share every guardian task.",
+          "note": "The first wave of paradox: women will exercise naked, be educated and go to war with the men. The difference between bearing and begetting matters no more for ruling than baldness does for cobbling. Women are weaker on the whole, but natures are distributed alike.",
+          "strands": [
+            "equal-capacity"
+          ],
+          "terms": [
+            "physis"
+          ],
+          "loci": "V 451c-457c",
+          "links": []
+        },
+        {
+          "idea": "virtue",
+          "weight": 2,
+          "stance": "Wisdom, courage, temperance and justice order city and soul.",
+          "note": "The city is wise through its rulers and brave through soldiers who hold, like dyed wool, the lawful belief about what to fear. Temperance is agreement of all classes about who should rule. Justice makes the other three possible. The soul has the same four.",
+          "strands": [
+            "cardinal"
+          ],
+          "terms": [
+            "arete",
+            "andreia",
+            "sophrosyne"
+          ],
+          "loci": "IV 427d-434c, 441c-444a",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "Meno's search for one virtue behind many ends in four, each assigned to a part of city and soul."
+            }
+          ]
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "The just life is the happiest life.",
+          "note": "Three proofs are given. The tyrant is a slave within. The philosopher alone has tasted all three kinds of pleasure and judges his own the best. And only the pleasures of knowing are real, the rest being mostly relief from pain.",
+          "strands": [
+            "virtue-suffices",
+            "contemplation"
+          ],
+          "terms": [
+            "eudaimonia",
+            "hedone"
+          ],
+          "loci": "IX 576b-588a",
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "Gorgias asserted that the just are happy. The Republic argues it from the structure of the soul."
+            }
+          ]
+        },
+        {
+          "idea": "immortality",
+          "weight": 2,
+          "stance": "The soul is immortal and chooses its next life.",
+          "note": "No evil of the soul destroys it, so nothing can. In the myth of Er souls are judged, repaid tenfold, and then choose new lives before Necessity in an order fixed by lot. The blame is the chooser's. Odysseus picks a quiet private life.",
+          "strands": [
+            "soul",
+            "rebirth"
+          ],
+          "terms": [
+            "psyche",
+            "ananke",
+            "daimon"
+          ],
+          "loci": "X 608c-621d",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "Phaedo's rebirth by habit becomes a deliberate choice of lives, for which the soul answers."
+            },
+            {
+              "to": "odyssey",
+              "type": "transforms",
+              "note": "Odysseus returns in the myth, cured of ambition by his toils, and chooses obscurity."
+            }
+          ]
+        },
+        {
+          "idea": "unconscious",
+          "weight": 1,
+          "stance": "Lawless desires wake in everyone during sleep.",
+          "note": "When reason sleeps, the beastly part stirs and shrinks from nothing: incest with a mother, murder, any food. Such desires exist even in those who seem most measured, and show in dreams. The tyrannical man does awake what others only dream.",
+          "strands": [
+            "dream",
+            "repressed"
+          ],
+          "terms": [
+            "epithymia"
+          ],
+          "loci": "IX 571a-572b, 574e",
+          "links": [
+            {
+              "to": "oedipus",
+              "type": "develops",
+              "note": "Jocasta's remark that many men have dreamed of lying with their mothers is taken as a general fact."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work": "plato-phaedrus",
+      "blurb": "Outside the city walls Socrates and Phaedrus trade speeches on love, then ask what makes any speech, spoken or written, a good one.",
+      "treatments": [
+        {
+          "idea": "love",
+          "weight": 3,
+          "stance": "Love is a divine madness that benefits lover and beloved.",
+          "note": "The speech of Lysias and Socrates' first speech say a boy should favor the cool non-lover. Socrates recants. Love is the fourth and best divine madness: the sight of a beautiful boy reminds the soul of true Beauty and its wings begin to grow.",
+          "strands": [
+            "eros"
+          ],
+          "terms": [
+            "eros",
+            "mania"
+          ],
+          "loci": "230e-241d; 243e-257b",
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "develops",
+              "note": "Diotima's sober ascent becomes a madness, and the lover climbs with the beloved, not past him."
+            }
+          ]
+        },
+        {
+          "idea": "soul",
+          "weight": 3,
+          "stance": "Soul is a charioteer driving two winged horses.",
+          "note": "One horse is noble and obedient, the other crooked and lustful. Before birth souls follow the gods round heaven and strain to see true being. Those that fail lose their wings and fall into bodies. The struggle with the dark horse decides how lovers live.",
+          "strands": [
+            "tripartite",
+            "immortal"
+          ],
+          "terms": [
+            "psyche"
+          ],
+          "loci": "246a-248e; 253c-256e",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "Reason, spirit and appetite reappear as driver and two horses, now joined together before any body."
+            },
+            {
+              "to": "upanishads",
+              "type": "parallels",
+              "note": "The Katha Upanishad pictures the self riding a chariot, intellect as driver and the senses as horses."
+            }
+          ]
+        },
+        {
+          "idea": "rhetoric",
+          "weight": 3,
+          "stance": "True rhetoric leads souls by knowing truth and souls.",
+          "note": "Rhetoric is defined as leading the soul through words, in courts and in private. The speaker must know the truth of his subject, define and divide it, know the kinds of soul, and fit a speech to each. The handbooks teach only preliminaries.",
+          "strands": [
+            "true",
+            "art"
+          ],
+          "terms": [
+            "psychagogia",
+            "logos",
+            "techne"
+          ],
+          "loci": "259e-262c; 266d-274a",
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "transforms",
+              "note": "Rhetoric, dismissed in Gorgias as a knack of flattery, becomes a possible art once it rests on dialectic."
+            }
+          ]
+        },
+        {
+          "idea": "immortality",
+          "weight": 2,
+          "stance": "What moves itself never stops, so soul is immortal.",
+          "note": "Whatever is moved by another can cease to move and so to live. A self-mover is the source of motion for all else. A source cannot come to be or perish, or all heaven would stand still. Self-motion is the essence and definition of soul.",
+          "strands": [
+            "soul"
+          ],
+          "terms": [
+            "psyche",
+            "arche",
+            "kinesis"
+          ],
+          "loci": "245c-246a",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "Phaedo proved immortality from Forms and opposites. This proof needs only soul as self-moving source."
+            }
+          ]
+        },
+        {
+          "idea": "dialectic",
+          "weight": 2,
+          "stance": "Gather many into one form, then divide at the joints.",
+          "note": "Socrates finds two procedures in his speeches. One sees scattered things together under a single form so as to define. The other divides by kinds along natural joints, unlike a clumsy butcher. He calls himself a lover of these and their practitioners dialecticians.",
+          "strands": [
+            "division"
+          ],
+          "terms": [
+            "dialektike",
+            "eidos"
+          ],
+          "loci": "265c-266c; 277b-c",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "In the Republic dialectic climbs to one first principle. Here it gathers and divides kinds in both directions."
+            }
+          ]
+        },
+        {
+          "idea": "technology",
+          "weight": 2,
+          "stance": "An invention can weaken the power it claims to help.",
+          "note": "The god Theuth offers King Thamus writing as a drug for memory and wisdom. Thamus answers that an inventor is not the judge of his invention. Trusting marks outside themselves, learners will stop exercising memory and will seem wise without being so.",
+          "strands": [
+            "weakens"
+          ],
+          "terms": [
+            "pharmakon"
+          ],
+          "loci": "274c-275b",
+          "links": []
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Written words cannot answer questions or defend themselves.",
+          "note": "Writing is like painting: its offspring stand as if alive, but questioned they keep a solemn silence and always say the same thing. A text drifts to readers who cannot understand it. The serious speaker sows words with knowledge in a suitable soul.",
+          "strands": [
+            "writing"
+          ],
+          "terms": [
+            "logos"
+          ],
+          "loci": "275c-277a; 278a-e",
+          "links": []
+        },
+        {
+          "idea": "memory",
+          "weight": 2,
+          "stance": "Understanding is recollection of what the soul once saw.",
+          "note": "A human being must understand by form, gathering many perceptions into one by reasoning. This is recollection of what the soul saw when it traveled with a god. Few remember well enough. Writing, by contrast, offers reminding from outside, not memory from within.",
+          "strands": [
+            "recollection"
+          ],
+          "terms": [
+            "anamnesis",
+            "eidos"
+          ],
+          "loci": "249b-250c; 275a",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "Phaedo's recollection prompted by equal sticks is now prompted above all by a beautiful face."
+            }
+          ]
+        },
+        {
+          "idea": "beauty",
+          "weight": 2,
+          "stance": "Beauty alone among the Forms shines through to sight.",
+          "note": "Justice and temperance have no brightness in their earthly likenesses, but Beauty was radiant above and is caught by sight, the sharpest sense. A recent initiate shudders before a godlike face, grows warm, and the stumps of his wings swell and itch.",
+          "strands": [
+            "ascent"
+          ],
+          "terms": [
+            "kalon"
+          ],
+          "loci": "249d-252c",
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "develops",
+              "note": "The ladder of the Symposium leaves the beautiful body behind. Here a face itself carries the memory of Beauty."
+            }
+          ]
+        },
+        {
+          "idea": "form",
+          "weight": 2,
+          "stance": "True being lies beyond the heavens, seen by mind alone.",
+          "note": "No poet has sung the place above the heaven. There dwells colorless, shapeless, intangible being, the object of true knowledge, visible only to intellect, the pilot of the soul. Gods feast on the sight of justice itself and knowledge itself. Human souls catch glimpses.",
+          "strands": [
+            "separate"
+          ],
+          "terms": [
+            "ousia",
+            "nous",
+            "episteme"
+          ],
+          "loci": "247c-248b",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The intelligible region above the cave becomes a place beyond the sky, seen before birth."
+            }
+          ]
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "Two things lead us: inborn desire and acquired judgment.",
+          "note": "Socrates' first speech names two ruling principles: an innate desire for pleasures and an acquired opinion aiming at the best. When opinion rules, the result is temperance. When desire rules, it is excess. The palinode stages this as the charioteer reining in the dark horse.",
+          "strands": [
+            "appetite"
+          ],
+          "terms": [
+            "epithymia",
+            "hybris",
+            "sophrosyne"
+          ],
+          "loci": "237d-238c; 253e-254e",
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "transforms",
+              "note": "The Symposium made desire a lack reaching for the good. Here desire for pleasure must be reined in by judgment."
+            }
+          ]
+        },
+        {
+          "idea": "self",
+          "weight": 2,
+          "stance": "Know yourself first and leave the myths alone.",
+          "note": "Asked whether he believes the tale of Boreas, Socrates says he has no leisure to explain myths away. Following the Delphic inscription, he examines himself: is he a beast more tangled and swollen than Typhon, or a gentler, simpler creature sharing in the divine?",
+          "strands": [
+            "know"
+          ],
+          "terms": [],
+          "loci": "229c-230a",
+          "links": []
+        },
+        {
+          "idea": "poetry",
+          "weight": 1,
+          "stance": "No sane poet can match one possessed by the Muses.",
+          "note": "Poetic inspiration is the third of four divine madnesses, with prophecy from Apollo, rites of purification from Dionysus, and love. Whoever comes to the gates of poetry trusting craft alone fails. The work of the sober is eclipsed by that of the mad.",
+          "strands": [
+            "inspired"
+          ],
+          "terms": [
+            "mania"
+          ],
+          "loci": "244a-245a; 265b",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "The imitator banished from the city of the Republic returns here as a man possessed by a god."
+            }
+          ]
+        },
+        {
+          "idea": "medicine",
+          "weight": 1,
+          "stance": "No part is understood without the nature of the whole.",
+          "note": "Socrates cites Hippocrates: the body cannot be understood apart from the nature of the whole. One must ask whether a thing is simple or complex and what each part can do or suffer. Rhetoric needs the same method for the soul.",
+          "strands": [
+            "art"
+          ],
+          "terms": [
+            "physis",
+            "techne"
+          ],
+          "loci": "270b-271a",
+          "links": [
+            {
+              "to": "hippocrates",
+              "type": "develops",
+              "note": "Hippocrates is named as the model: his method for the body is prescribed for a science of the soul."
+            }
+          ]
+        },
+        {
+          "idea": "definition",
+          "weight": 1,
+          "stance": "Agree first on what the thing is, then deliberate.",
+          "note": "The first speech of Socrates begins by defining love, since those who skip this step end up agreeing neither with themselves nor with each other. Later he notes that a word like iron causes no dispute, while just and good send people in different directions.",
+          "strands": [
+            "socratic"
+          ],
+          "terms": [],
+          "loci": "237b-d; 263a-d",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "Meno's rule that definition comes before other questions is applied to the composing of speeches."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work": "plato-timaeus",
+      "blurb": "Timaeus tells a likely story of how a divine craftsman, looking to an eternal model, ordered body and soul into the best world possible.",
+      "treatments": [
+        {
+          "idea": "world",
+          "weight": 3,
+          "stance": "The cosmos is one living thing with soul and mind.",
+          "note": "Wanting everything as good as possible, the maker brought the visible from disorder into order and put mind in soul and soul in body. The world is single, spherical, self-sufficient and unaging, a perceptible god made in the likeness of the intelligible living thing.",
+          "strands": [
+            "ordered",
+            "living"
+          ],
+          "terms": [
+            "kosmos",
+            "demiourgos",
+            "paradeigma"
+          ],
+          "loci": "29d-34b; 92c",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "parallels",
+              "note": "In Genesis too a good maker brings order out of formless disorder and judges the result good."
+            }
+          ]
+        },
+        {
+          "idea": "god",
+          "weight": 3,
+          "stance": "The maker is good and free of envy.",
+          "note": "Whatever comes to be has a cause, so the world has a maker and father, hard to find and impossible to declare to all. He works from an eternal model, hands the making of mortal bodies to younger gods, and is blameless for later evil.",
+          "strands": [
+            "craftsman",
+            "theodicy"
+          ],
+          "terms": [
+            "demiourgos"
+          ],
+          "loci": "28a-30a; 41a-42e",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The rule in the Republic that god causes only good becomes the motive for making a world."
+            }
+          ]
+        },
+        {
+          "idea": "cause",
+          "weight": 3,
+          "stance": "The world is born of Reason persuading Necessity.",
+          "note": "Two kinds of cause are distinguished. Intelligent causes make what is good. Auxiliary causes, such as heating and cooling, act without purpose and are what most people take for causes. Reason rules by persuading Necessity to bring most things toward the best.",
+          "strands": [
+            "final"
+          ],
+          "terms": [
+            "aitia",
+            "nous",
+            "ananke"
+          ],
+          "loci": "46c-48a; 68e-69a",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "Phaedo's contrast of true cause and necessary condition becomes two cosmic principles, Reason and Necessity."
+            }
+          ]
+        },
+        {
+          "idea": "soul",
+          "weight": 2,
+          "stance": "The world has a soul, and ours is its kin.",
+          "note": "The maker blends being, sameness and difference into world soul and wraps it round the body in two circles. Human souls come from the leftover mixture. Lesser gods add mortal parts: spirit in the chest, appetite in the belly, with the liver as its mirror.",
+          "strands": [
+            "world-soul",
+            "tripartite"
+          ],
+          "terms": [
+            "psyche"
+          ],
+          "loci": "34b-37c; 41d-44d; 69c-72d",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The three parts from the Republic are given seats in head, chest and belly. Only reason is immortal."
+            },
+            {
+              "to": "plato-phaedrus",
+              "type": "develops",
+              "note": "Phaedrus defined soul as self-mover. Here the circular motions of soul drive the heavens."
+            }
+          ]
+        },
+        {
+          "idea": "time",
+          "weight": 2,
+          "stance": "Time is a moving image of eternity.",
+          "note": "The model is eternal, which nothing generated can fully be. So the maker made a moving likeness of eternity, proceeding by number while eternity rests in unity. Time came to be with the heaven. Sun, moon and five planets mark and guard its numbers.",
+          "strands": [
+            "image"
+          ],
+          "terms": [
+            "chronos",
+            "aion"
+          ],
+          "loci": "37c-39e",
+          "links": []
+        },
+        {
+          "idea": "eternity",
+          "weight": 2,
+          "stance": "Of eternal being only \"is\" can truly be said.",
+          "note": "Days, months and years are parts of time. \"Was\" and \"will be\" are forms of time that we wrongly apply to eternal being. What is always the same grows neither older nor younger. Eternity abides in one, and time imitates it, circling by number.",
+          "strands": [
+            "timeless",
+            "moving-image"
+          ],
+          "terms": [
+            "aion"
+          ],
+          "loci": "37d-38c",
+          "links": []
+        },
+        {
+          "idea": "necessity",
+          "weight": 2,
+          "stance": "Necessity is a wandering cause that mind must win over.",
+          "note": "After the works of Reason, Timaeus starts again from what comes about of necessity: the given natures of fire, earth, air and water. The makers cannot have everything. A skull thick enough to protect would dull perception, so a shorter, more intelligent life was preferred.",
+          "strands": [
+            "compulsion"
+          ],
+          "terms": [
+            "ananke"
+          ],
+          "loci": "47e-48b; 75a-c",
+          "links": []
+        },
+        {
+          "idea": "space",
+          "weight": 2,
+          "stance": "A third kind, space, gives all becoming a seat.",
+          "note": "Besides model and copy there must be a receptacle, the nurse of becoming. Like gold molded into shape after shape, or a scentless base for perfumes, it has no character of its own. It is grasped by a bastard reasoning, as in a dream.",
+          "strands": [
+            "receptacle"
+          ],
+          "terms": [
+            "chora"
+          ],
+          "loci": "48e-53a",
+          "links": []
+        },
+        {
+          "idea": "element",
+          "weight": 2,
+          "stance": "Fire, air, water and earth are built from triangles.",
+          "note": "The four kinds are not true letters of the universe. Each is a regular solid: fire the tetrahedron, air the octahedron, water the icosahedron, earth the cube. Their faces break down into two sorts of right triangle, so the first three change into one another.",
+          "strands": [
+            "geometric",
+            "four"
+          ],
+          "terms": [
+            "stoicheion"
+          ],
+          "loci": "48b-c; 53c-57d",
+          "links": []
+        },
+        {
+          "idea": "mathematics",
+          "weight": 2,
+          "stance": "Proportion is the fairest bond of the world's body.",
+          "note": "Two solids need two means, so air and water are set between fire and earth in continued proportion. The world soul is divided by the intervals of a musical scale. Bodies are built from triangles and regular solids. Number is the maker's instrument throughout.",
+          "strands": [
+            "language-nature"
+          ],
+          "terms": [
+            "analogia"
+          ],
+          "loci": "31b-32c; 35b-36b; 53c-55c",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The mathematical studies of the Republic, meant to train rulers, here supply the actual structure of the world."
+            }
+          ]
+        },
+        {
+          "idea": "astronomy",
+          "weight": 2,
+          "stance": "Heaven's circuits are visible reason for us to imitate.",
+          "note": "Fixed stars turn with the circle of the Same. Sun, moon and five planets move on the tilted circle of the Different, and the earth sits at the axis. Sight was given so that we might observe these revolutions and steady our own.",
+          "strands": [
+            "heavens-declare",
+            "spheres"
+          ],
+          "terms": [
+            "kosmos"
+          ],
+          "loci": "36b-d; 38c-40d; 47a-c",
+          "links": []
+        },
+        {
+          "idea": "form",
+          "weight": 2,
+          "stance": "If knowledge differs from true opinion, Forms exist.",
+          "note": "The discourse opens by dividing what always is, grasped by reasoning, from what always becomes, grasped by opinion and sense. The maker copies the first. Later Timaeus argues briefly: understanding and true opinion are distinct, so there are Forms we cannot perceive.",
+          "strands": [
+            "separate"
+          ],
+          "terms": [
+            "eidos",
+            "paradeigma",
+            "to-on"
+          ],
+          "loci": "27d-29b; 51b-52a",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The pairing of knowledge with being and opinion with becoming is made the premise of cosmology."
+            }
+          ]
+        },
+        {
+          "idea": "physics",
+          "weight": 2,
+          "stance": "An account of the changing world can only be likely.",
+          "note": "Accounts share the character of their objects. Of stable being there are firm accounts, of a likeness only likely ones: as being is to becoming, so truth is to belief. Timaeus asks only for a probable story, one that explains by purpose and geometry.",
+          "strands": [
+            "teleological",
+            "mathematical"
+          ],
+          "terms": [
+            "eikos-mythos",
+            "pistis"
+          ],
+          "loci": "29b-d; 48d; 59c-d",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Man is a heavenly plant, rooted above by his head.",
+          "note": "The round head copies the shape of the universe and houses the divine circuits. The body is its vehicle. Birth throws those circuits into confusion. Our task is to study the harmonies of the whole and so restore our thinking to its original likeness.",
+          "strands": [
+            "microcosm"
+          ],
+          "terms": [
+            "daimon"
+          ],
+          "loci": "42e-45b; 90a-d",
+          "links": []
+        },
+        {
+          "idea": "medicine",
+          "weight": 1,
+          "stance": "Disease is disproportion within body or between body and soul.",
+          "note": "Bodily illness comes from excess, deficiency or displacement of the four kinds, and from corrupted marrow, bile and phlegm. Folly is a disease of soul caused by bodily condition and bad upbringing, so no one is willingly bad. Exercise is preferred to drugs.",
+          "strands": [
+            "balance",
+            "soul"
+          ],
+          "terms": [],
+          "loci": "81e-90d",
+          "links": [
+            {
+              "to": "hippocrates",
+              "type": "develops",
+              "note": "The Hippocratic view of disease as imbalance is rebuilt on the four kinds and extended to the soul."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "newTerms": [
+    {
+      "id": "daimonion",
+      "term": "δαιμόνιον",
+      "translit": "daimónion",
+      "lang": "grc",
+      "ideas": [
+        "religion",
+        "angel",
+        "prophecy"
+      ],
+      "gloss": "The divine something: Socrates' word for the sign that only ever holds him back, less than a named god."
+    },
+    {
+      "id": "philosophia",
+      "term": "φιλοσοφία",
+      "translit": "philosophía",
+      "lang": "grc",
+      "ideas": [
+        "philosophy",
+        "wisdom"
+      ],
+      "gloss": "Love of wisdom, not its possession: the name marks the philosopher as one who knows he lacks it."
+    },
+    {
+      "id": "kolakeia",
+      "term": "κολακεία",
+      "translit": "kolakeía",
+      "lang": "grc",
+      "ideas": [
+        "rhetoric"
+      ],
+      "gloss": "Flattery or pandering: the class of pursuits that aim at pleasure while posing as care."
+    },
+    {
+      "id": "empeiria",
+      "term": "ἐμπειρία",
+      "translit": "empeiría",
+      "lang": "grc",
+      "ideas": [
+        "experience",
+        "art"
+      ],
+      "gloss": "Experience, and in Plato a mere knack: practice that succeeds without being able to state the cause."
+    },
+    {
+      "id": "pleonexia",
+      "term": "πλεονεξία",
+      "translit": "pleonexía",
+      "lang": "grc",
+      "ideas": [
+        "justice",
+        "desire",
+        "wealth"
+      ],
+      "gloss": "Having-more: grasping beyond one's share, which Callicles and Thrasymachus call natural right and Socrates a disease of soul."
+    },
+    {
+      "id": "melete-thanatou",
+      "term": "μελέτη θανάτου",
+      "translit": "melétē thanátou",
+      "lang": "grc",
+      "ideas": [
+        "life-death",
+        "philosophy"
+      ],
+      "gloss": "Practice or rehearsal of death: melete is the training of an athlete or orator, not a meditation."
+    },
+    {
+      "id": "methexis",
+      "term": "μέθεξις",
+      "translit": "méthexis",
+      "lang": "grc",
+      "ideas": [
+        "form",
+        "one-many",
+        "universal"
+      ],
+      "gloss": "Sharing or having a part in: how many things take one character from a Form. Usually the verb metechein."
+    },
+    {
+      "id": "epithymia",
+      "term": "ἐπιθυμία",
+      "translit": "epithymía",
+      "lang": "grc",
+      "ideas": [
+        "desire",
+        "soul",
+        "temperance"
+      ],
+      "gloss": "Appetite: desire set upon food, drink, sex and money. The lowest and largest of the three parts of soul."
+    },
+    {
+      "id": "kallipolis",
+      "term": "καλλίπολις",
+      "translit": "kallípolis",
+      "lang": "grc",
+      "ideas": [
+        "state"
+      ],
+      "gloss": "The beautiful city: the name Socrates gives, once, to the city built in speech."
+    },
+    {
+      "id": "dianoia",
+      "term": "διάνοια",
+      "translit": "diánoia",
+      "lang": "grc",
+      "ideas": [
+        "reasoning",
+        "knowledge",
+        "mathematics"
+      ],
+      "gloss": "Thinking a thing through: on the Divided Line, reasoning from hypotheses with diagrams, below direct insight."
+    },
+    {
+      "id": "periagoge",
+      "term": "περιαγωγή",
+      "translit": "periagōgḗ",
+      "lang": "grc",
+      "ideas": [
+        "education"
+      ],
+      "gloss": "A turning around of the whole soul, as the whole body must turn for the eye to face the light."
+    },
+    {
+      "id": "theologia",
+      "term": "θεολογία",
+      "translit": "theología",
+      "lang": "grc",
+      "ideas": [
+        "theology",
+        "god"
+      ],
+      "gloss": "Speech about the gods: first attested in Republic II, where it means the stories poets tell, not a science."
+    },
+    {
+      "id": "gennaion-pseudos",
+      "term": "γενναῖον ψεῦδος",
+      "translit": "gennaîon pseûdos",
+      "lang": "grc",
+      "ideas": [
+        "truth"
+      ],
+      "gloss": "Noble falsehood: gennaion means well-born, high-bred, and by extension bold or grand. The lie is itself about birth."
+    },
+    {
+      "id": "mania",
+      "term": "μανία",
+      "translit": "manía",
+      "lang": "grc",
+      "ideas": [
+        "love",
+        "poetry",
+        "prophecy"
+      ],
+      "gloss": "Madness: not only sickness but, when god-given, the source of prophecy, rites, poetry and love."
+    },
+    {
+      "id": "psychagogia",
+      "term": "ψυχαγωγία",
+      "translit": "psychagōgía",
+      "lang": "grc",
+      "ideas": [
+        "rhetoric"
+      ],
+      "gloss": "Soul-leading: the definition of rhetoric in the Phaedrus, from a word that also meant conjuring the souls of the dead."
+    },
+    {
+      "id": "pharmakon",
+      "term": "φάρμακον",
+      "translit": "phármakon",
+      "lang": "grc",
+      "ideas": [
+        "technology",
+        "medicine",
+        "language"
+      ],
+      "gloss": "Drug: remedy and poison in one word. Theuth offers writing as a pharmakon for memory."
+    },
+    {
+      "id": "demiourgos",
+      "term": "δημιουργός",
+      "translit": "dēmiourgós",
+      "lang": "grc",
+      "ideas": [
+        "god",
+        "world",
+        "art"
+      ],
+      "gloss": "Craftsman, literally one who works for the people: a maker who orders given material after a model, not a creator from nothing."
+    },
+    {
+      "id": "paradeigma",
+      "term": "παράδειγμα",
+      "translit": "parádeigma",
+      "lang": "grc",
+      "ideas": [
+        "form",
+        "idea"
+      ],
+      "gloss": "Pattern or model shown alongside: the eternal original a craftsman copies. The ancestor of the word paradigm."
+    },
+    {
+      "id": "chora",
+      "term": "χώρα",
+      "translit": "chṓra",
+      "lang": "grc",
+      "ideas": [
+        "space",
+        "matter"
+      ],
+      "gloss": "Room, land, territory: the receptacle in which becoming takes place, later read as matter or as space."
+    },
+    {
+      "id": "analogia",
+      "term": "ἀναλογία",
+      "translit": "analogía",
+      "lang": "grc",
+      "ideas": [
+        "mathematics",
+        "quantity",
+        "same-other"
+      ],
+      "gloss": "Proportion: equality of ratios, the bond that makes several terms one. English analogy keeps only the likeness."
+    },
+    {
+      "id": "eikos-mythos",
+      "term": "εἰκὼς μῦθος",
+      "translit": "eikṑs mŷthos",
+      "lang": "grc",
+      "ideas": [
+        "physics",
+        "opinion",
+        "truth"
+      ],
+      "gloss": "Likely story: eikos is what resembles, so the account is a likeness fitted to a world that is itself a likeness."
+    }
+  ],
+  "newStrands": [
+    {
+      "idea": "power",
+      "id": "for-good",
+      "label": "Only power to do good is power"
+    },
+    {
+      "idea": "virtue",
+      "id": "cardinal",
+      "label": "Four cardinal virtues ordering the soul"
+    },
+    {
+      "idea": "dialectic",
+      "id": "division",
+      "label": "Collecting into one and dividing by kinds"
+    },
+    {
+      "idea": "technology",
+      "id": "weakens",
+      "label": "Aids that weaken the powers they replace"
+    },
+    {
+      "idea": "language",
+      "id": "writing",
+      "label": "Living speech above the written word"
+    },
+    {
+      "idea": "god",
+      "id": "craftsman",
+      "label": "A craftsman god ordering given material"
+    },
+    {
+      "idea": "space",
+      "id": "receptacle",
+      "label": "A receptacle in which things come to be"
+    }
+  ]
+}

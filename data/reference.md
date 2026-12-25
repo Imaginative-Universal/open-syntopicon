@@ -1,0 +1,331 @@
+# Reference sheet (generated: do not edit)
+
+## Ideas and their strands (117)
+
+Format: `idea-id` Name. Then each strand as `strand-id` = label.
+
+- `angel` **Angel**. Intelligences between the human and the divine. `messengers` = Messengers and ministers of God; `intelligences` = Pure intelligences without bodies; `fallen` = Rebel angels and the demonic; `hierarchy` = A hierarchy between God and humankind; `daimon` = Daimons and intermediary spirits
+- `animal` **Animal**. What living, sensing creatures are, and how humans stand among them. `continuity` = Humans as one animal among others; `difference` = Reason or speech sets humans apart; `machine` = Animals as mechanisms; `kinds` = Classifying the kinds of living things; `kinship` = Fellow-feeling and duties toward animals; `beast-within` = The beast within the human
+- `aristocracy` **Aristocracy**. Rule by the best, and the question of who they are. `rule-of-best` = Rule by the virtuous few; `birth` = Nobility of birth and its claims; `natural` = A natural aristocracy of talent; `decay` = Its decay into oligarchy; `warrior` = The warrior-noble ethos; `critique` = Aristocratic values unmasked or mourned
+- `art` **Art**. Making, skill and imitation: what human craft produces and why. `imitation` = Art imitates nature or action; `techne` = Art as rational skill or know-how; `suspect` = Art deceives or corrupts; `expression` = Art as expression of genius or feeling; `completes` = Art completes or rivals nature; `autonomy` = Art for its own sake; `useful-fine` = Useful arts and fine arts
+- `astronomy` **Astronomy and Cosmology**. The order of the heavens and our place under them. `spheres` = Heavenly spheres and perfect circles; `saving` = Saving the appearances by hypothesis; `heliocentric` = The earth displaced from the center; `heavens-declare` = The heavens as divine order or sign; `celestial-terrestrial` = One physics for heaven and earth; `origin` = How the cosmos began; `plurality` = Infinite space and many worlds
+- `beauty` **Beauty**. What makes things beautiful, and what beauty does to us. `form` = Beauty as proportion and form; `ascent` = Beauty leads the soul upward; `good` = Beauty bound to goodness and truth; `subjective` = Beauty lies in the beholder; `disinterested` = The disinterested pleasure of taste; `sublime` = The sublime and the terrible; `dangerous` = Beauty that ruins or deceives; `transient` = Beauty in what passes
+- `being` **Being**. What it is to be, and what most truly is. `permanence` = True being is unchanging; `substance` = Being as substance; `many-senses` = Being is said in many ways; `essence-existence` = Essence distinguished from existence; `god-as-being` = God as being itself; `becoming` = Being as becoming or process; `nothing` = Being against nothingness; `question` = The question of being forgotten or dissolved; `appearance` = Being and appearance
+- `cause` **Cause**. Why things are and happen as they do. `four-causes` = Four kinds of cause; `final` = Purpose in nature; `first-cause` = A first or uncaused cause; `mechanism` = Efficient causes alone explain; `habit` = Causation as a habit of mind; `category` = Causality as a condition of experience; `dependent` = Dependent arising: nothing self-caused; `statistical` = Laws without strict determination
+- `chance` **Chance**. Luck, accident and fortune in nature and in human affairs. `fortune` = Fortune rules human affairs; `accident` = Chance as accidental cause; `denied` = Nothing happens by chance; `swerve` = Chance at the root of things; `mastery` = Virtue or skill masters fortune; `probability` = Chance measured and wagered; `variation` = Chance variation as creative
+- `change` **Change**. Motion, becoming and what persists through it. `flux` = All things flow; `illusion` = Change as appearance only; `potency-act` = Change as potency made actual; `atoms` = Rearrangement of unchanging bodies; `laws` = Motion under mathematical law; `impermanence` = Impermanence as the mark of existence; `development` = Change as development or history; `metamorphosis` = Transformation of forms
+- `citizen` **Citizen**. Membership in a political community and what it asks. `ruling-ruled` = Sharing in ruling and being ruled; `duty` = Civic duty and public service; `dissent` = Conscience against the city; `rights` = Citizens as bearers of rights; `excluded` = Those shut out of citizenship; `cosmopolitan` = Citizen of the world; `civic-virtue` = Civic virtue sustains the republic
+- `constitution` **Constitution**. The form and fundamental law of a political order. `regime` = The regime as the form of the city; `mixed` = The mixed or balanced constitution; `cycle` = Regimes turn into one another; `written` = A written, founding law; `separation` = Separation and balance of powers; `soul-city` = The constitution of the soul mirrors the city
+- `courage` **Courage**. Facing danger and fear well. `battlefield` = Valor in battle; `mean` = A mean between cowardice and rashness; `knowledge` = Courage as knowledge of what to fear; `endurance` = Steadfast endurance of suffering; `moral` = Moral courage against opinion or power; `faith` = The courage of faith or of existing; `questioned` = Martial courage questioned
+- `custom` **Custom and Convention**. What is ours by habit and agreement rather than by nature. `nomos-physis` = Convention set against nature; `king` = Custom is king; `relativity` = Customs differ; none is simply right; `second-nature` = Custom as second nature; `tradition` = Inherited custom as wisdom; `critique` = Custom as prejudice to be overcome; `ritual` = Convention as the fabric of civility
+- `definition` **Definition**. Saying what a thing is. `socratic` = The search for what a thing is; `essence` = Definition states the essence; `genus` = By genus and difference; `nominal` = Definitions of names, not things; `axiomatic` = Definitions as starting points of proof; `family` = No essence, only family resemblance; `limits` = What cannot be defined
+- `democracy` **Democracy**. Rule by the people: its justice and its dangers. `equality` = Political equality of citizens; `mob` = Rule of the ignorant many; `tyranny-majority` = Tyranny of the majority; `representation` = Representative rather than direct; `popular-sovereignty` = The people as sovereign; `way-of-life` = Democracy as a way of life; `unfinished` = Democracy unfinished or betrayed; `freedom` = Democratic freedom and its excess
+- `desire` **Desire**. Appetite, longing and striving. `appetite` = Appetite to be ruled by reason; `lack` = Desire as lack seeking fullness; `restless` = Restless, endless striving; `essence` = Desire as our very essence; `root-suffering` = Craving as the root of suffering; `for-god` = Desire for the infinite or for God; `mimetic` = Desire shaped by others; `repressed` = Desire repressed and disguised
+- `dialectic` **Dialectic**. Reasoning through question, opposition and conversation. `elenchus` = Question and refutation; `ascent` = The road up to first principles; `probable` = Reasoning from accepted opinions; `illusion` = Dialectic as a logic of illusion; `historical` = Contradiction drives history; `disputation` = Disputation by objections and replies; `paradox` = Paradox and negation as method
+- `duty` **Duty**. What one ought to do, whatever one wants. `station` = Duties of one's role or station; `law-within` = Duty as the moral law within; `divine` = Duty as obedience to God; `conflict` = Duties in tragic conflict; `filial` = Duty to parents and ancestors; `detached` = Acting without attachment to results; `critique` = Duty as internalized compulsion; `conscience` = Conscience above command
+- `education` **Education**. Forming minds and characters. `turning` = Turning the soul toward the good; `habituation` = Character formed by habit; `liberal` = Liberal learning for free persons; `nature` = Following the child's nature; `experience` = Learning by doing and by experience; `self-cultivation` = Lifelong self-cultivation; `emancipation` = Education as emancipation; `corruption` = Miseducation and its harms; `recollection` = Learning as recollection
+- `element` **Element**. The simplest constituents of things. `four` = Earth, water, air and fire; `atoms` = Atoms and void; `geometric` = Elements as geometric forms; `principles` = Elements as the first principles of a science; `chemical` = Elements as what analysis cannot divide; `aggregates` = The person analysed into aggregates
+- `emotion` **Emotion**. The passions: what moves us and how to live with them. `disturbance` = Passions as disturbances to be cured; `trained` = Passions educated, not eradicated; `judgment` = Emotions as judgments; `mechanics` = A natural science of the passions; `moral-sentiment` = Feeling as the source of morals; `tragic` = Passion that destroys; `bodily` = Emotion as bodily change; `catharsis` = Passions purged or clarified by art
+- `eternity` **Eternity**. What lies outside or beyond time. `timeless` = Eternity as a timeless present; `moving-image` = Time as the moving image of eternity; `world-eternal` = The world without beginning; `everlasting` = Endless duration; `recurrence` = Eternal return; `now` = Eternity in the moment
+- `evolution` **Evolution**. The origin and transformation of living kinds. `fixity` = Fixed kinds and a scale of nature; `selection` = Natural selection; `descent` = Common descent; `struggle` = The struggle for existence; `human-origins` = The animal origin of humanity; `no-design` = Order without a designer; `social` = Evolution applied to society and morals
+- `experience` **Experience**. What we learn from encounter with the world. `source` = All knowledge begins in experience; `insufficient` = Experience cannot yield necessity; `experiment` = Experience disciplined as experiment; `conditions` = Experience has prior conditions; `lived` = Lived, first-person experience; `practical` = Experience as practical wisdom; `stream` = Experience as a stream
+- `family` **Family**. Household, kinship, marriage and generation. `household` = The household as root of the city; `blood-city` = Kinship against the city; `patriarchy` = The rule of fathers and husbands; `filial` = Filial piety as the root of virtue; `marriage` = Marriage as bond and bargain; `abolished` = The family abolished or transformed; `inheritance` = What parents hand down: curse and legacy; `love` = The family as school of affection
+- `fate` **Fate**. Whether what happens must happen. `decree` = What the gods or heaven decree; `providence` = Providence orders all; `character` = Character is fate; `accept` = Freedom lies in accepting fate; `defied` = Fate resisted or defied; `predestination` = Predestination and election; `karma` = Deeds ripen into destiny; `historical` = Historical or natural necessity
+- `form` **Form**. The shape or intelligible structure that makes a thing what it is. `separate` = Forms exist apart from things; `immanent` = Form in matter; `divine-ideas` = Forms as ideas in the divine mind; `rejected` = Forms banished from science; `a-priori` = Forms supplied by the mind; `formless` = The formless source of forms
+- `god` **God**. The divine: its existence, nature and relation to the world. `creator` = One creator, lord of history; `many-gods` = Many gods who intervene; `proofs` = God's existence demonstrated; `mover` = God as first mover or pure thought; `the-one` = The One beyond being; `nature` = God identical with nature; `hidden` = The hidden or unknowable God; `love` = God as love and mercy; `theodicy` = God's justice and the fact of evil; `projection` = God as human projection; `death` = The death or absence of God; `within` = The divine within the self; `unity` = The absolute unity of God; `wager` = Faith beyond proof
+- `good` **Good and Evil**. What is good, what is evil, and how we tell them apart. `form` = The Good as highest reality; `end` = The good as what all things aim at; `privation` = Evil as privation of good; `will` = Good and evil lie in the will; `pleasure` = Good as pleasure or utility; `relative` = Good and evil as human valuations; `radical` = Radical evil in human nature; `genealogy` = Moral values have a history; `problem` = Why the innocent suffer; `beyond` = Beyond good and evil; `knowledge` = No one errs willingly; `natural` = Human nature tends to good; `banal` = Evil ordinary and systemic
+- `government` **Government**. Who rules, by what right, to what end. `common-good` = Rule for the common good; `consent` = Authority from consent; `divine` = Authority from God or heaven; `necessity` = Government as remedy for human vice; `limited` = Limited government and checks; `by-virtue` = Rule by moral example; `art` = Statecraft as art or technique; `class` = Government as instrument of a class; `forms` = The forms of rule compared
+- `habit` **Habit**. How repeated action shapes character and mind. `virtue` = Virtue acquired by habituation; `second-nature` = Habit as second nature; `association` = Custom as the guide of belief; `flywheel` = Habit as the flywheel of society; `deadening` = Habit deadens and blinds; `practice` = Disciplined practice transforms
+- `happiness` **Happiness**. The good life and whether it can be had. `activity` = Happiness as virtuous activity; `virtue-suffices` = Virtue alone suffices; `pleasure` = Happiness as pleasure and tranquility; `beatitude` = Happiness only in God; `contemplation` = The contemplative life; `fortune` = Happiness hostage to fortune; `greatest` = The greatest happiness of the greatest number; `not-end` = Happiness is not the moral end; `elusive` = Happiness elusive or illusory; `pursuit` = The right to pursue happiness; `release` = Peace beyond desire
+- `history` **History**. The record and meaning of human events. `inquiry` = Inquiry into the causes of events; `exemplary` = History teaches by example; `cycles` = Rise and decline in cycles; `providential` = History under providence; `progress` = History as the progress of freedom; `material` = Material forces drive history; `great-men` = Great men or countless small wills; `critique` = Uses and abuses of history; `memory` = History as wound and memory
+- `honor` **Honor**. Glory, reputation and esteem. `glory` = Undying glory; `prize` = Honor as the prize of virtue; `vanity` = Honor as vanity; `shame` = Shame and face; `true` = True honor from God or conscience; `spring` = Love of honor as a political spring; `dignity` = From honor to equal dignity
+- `hypothesis` **Hypothesis**. Suppositions we reason from or test. `suppose` = Reasoning from a supposition; `save` = Hypotheses that save the appearances; `feign` = Hypotheses distrusted; `test` = Conjecture tested by experiment; `postulate` = Postulates of a deductive system; `paradigm` = Frameworks that guide inquiry
+- `idea` **Idea**. What the mind has before it when it thinks. `forms` = Ideas as eternal realities; `innate` = Ideas innate to the mind; `from-sense` = All ideas derive from sense; `only` = To be is to be perceived; `regulative` = Ideas of reason beyond experience; `absolute` = The Idea realizing itself; `instruments` = Ideas as instruments
+- `immortality` **Immortality**. Whether anything of us outlasts death. `soul` = The soul is deathless; `shade` = A shadowy afterlife; `fame` = Living on in fame or works; `resurrection` = Resurrection and judgment; `denied` = Death is the end; `rebirth` = Rebirth and release from it; `postulate` = Immortality as postulate or hope; `quest` = The failed quest to escape death
+- `induction` **Induction**. Reasoning from cases to general truths. `to-universal` = From particulars to universals; `tables` = Methodical induction by exclusion; `problem` = Induction cannot be justified; `rules` = Rules of reasoning in natural philosophy; `intuition` = Insight grasps the principle
+- `infinity` **Infinity**. The unlimited in number, space, time and God. `potential` = Infinite only in potency; `universe` = The boundless universe; `divine` = God's infinity; `paradox` = Paradoxes of the infinite; `terror` = The terror of infinite spaces; `mathematical` = Infinity tamed by mathematics; `bad` = Endless progression against true infinity
+- `judgment` **Judgment**. Affirming, denying and discerning. `proposition` = Judgment as affirmation or denial; `practical` = Judging what to do; `suspend` = Suspending judgment; `synthetic` = Kinds of judgment and their grounds; `taste` = The judgment of taste; `will` = Error as misuse of judgment; `last` = Divine judgment
+- `justice` **Justice**. What is owed, and what makes a soul or a city rightly ordered. `harmony` = Right order of soul and city; `due` = Giving to each what is due; `stronger` = Justice as the interest of the stronger; `natural` = Justice by nature or natural law; `divine` = Justice as God's righteousness; `contract` = Justice as agreement; `utility` = Justice serves the general welfare; `fairness` = Justice as equality or fairness; `mercy` = Justice tempered by mercy; `retribution` = Blood for blood; `unmasked` = Justice as a mask of power; `denied` = Justice denied to the excluded
+- `knowledge` **Knowledge**. What it is to know, and what can be known. `ignorance` = Knowing that one does not know; `forms` = Knowledge of the unchanging; `causes` = Knowing through causes; `senses` = Knowledge from the senses; `certainty` = Certainty founded in the thinking self; `limits` = The limits of human knowledge; `power` = Knowledge is power; `revelation` = Knowledge by faith or illumination; `skeptic` = Doubt whether we know at all; `direct` = Liberating insight; `construct` = Knowledge shaped by its makers; `forbidden` = Forbidden or ruinous knowledge
+- `labor` **Labor**. Work, toil and those who do it. `curse` = Toil as curse or necessity; `slavish` = Labor beneath the free; `property` = Labor founds property; `value` = Labor as the measure of value; `division` = The division of labor; `alienated` = Alienated and exploited labor; `calling` = Work as calling; `dignity` = The dignity and discipline of work; `action` = Labor, work and action distinguished
+- `language` **Language**. Words, meaning and their power. `names` = Whether names are natural or conventional; `signs` = Words as signs of thoughts; `abuse` = Abuse of words breeds error; `limits` = What cannot be said; `use` = Meaning as use; `origin` = The origin of speech; `power` = Language as an instrument of power; `poetic` = Language as creative; `babel` = The confusion of tongues; `rectify` = Setting names right
+- `law` **Law**. Rules that bind: their source and authority. `natural` = A natural law above human law; `divine` = Law revealed by God; `command` = Law as the sovereign's command; `reason` = Law as reason without passion; `spirit` = Laws fitted to a people; `rule-of-law` = The rule of law, not of men; `unjust` = An unjust law is no law; `spirit-letter` = The letter against the spirit; `self-legislation` = Law as self-legislation; `instrument` = Law as an instrument of control; `rites` = Rule by rites rather than penalties
+- `liberty` **Liberty**. Freedom: of the will, the person and the people. `self-rule` = Freedom as the self-rule of a people; `inner` = Inner freedom no one can take; `from-sin` = Freedom from sin through grace; `natural-right` = Liberty as natural right; `non-interference` = The sphere others may not invade; `autonomy` = Freedom as obeying one's own law; `necessity` = Freedom as understanding necessity; `emancipation` = Liberation from bondage; `burden` = Freedom as burden or dread; `licence` = Liberty degenerating into licence; `spontaneity` = Free and easy wandering
+- `life-death` **Life and Death**. What it is to be alive, and how to face dying. `mortality` = Mortality defines the human; `nothing` = Death is nothing to us; `practice` = Philosophy as practice for dying; `soul-life` = Life as the activity of soul; `mechanism` = Life as mechanism or chemistry; `toward-death` = Being toward death; `vanity` = All is passing; `drive` = Life and death drives; `sacrifice` = A death that gives life; `afterliving` = The dead among the living
+- `logic` **Logic**. The art and science of valid reasoning. `syllogism` = The syllogism; `organon` = Logic as instrument of the sciences; `new-method` = A new logic of discovery; `transcendental` = The logic of the conditions of thought; `language` = Logic and the limits of language; `beyond` = Beyond the four alternatives
+- `love` **Love**. Eros, friendship, charity: what binds us to others and to the good. `eros` = Erotic love as ascent; `friendship` = The friendship of the good; `charity` = Love of God and neighbor; `madness` = Love as madness and ruin; `courtly` = Love that ennobles; `self-love` = Self-love and its kinds; `marriage` = Love and marriage; `compassion` = Universal compassion; `cosmic` = Love as a cosmic force; `illusion` = Love as illusion or projection; `devotion` = Loving devotion to the divine
+- `man` **Man**. What a human being is. `rational` = The rational animal; `political` = The political animal; `image` = Made in God's image; `fallen` = A fallen, divided creature; `measure` = Man the measure; `good-by-nature` = Good by nature; `bad-by-nature` = Selfish or bad by nature; `self-making` = The being that makes itself; `animal` = An animal among animals; `microcosm` = Midpoint or microcosm of creation; `wretched-great` = Greatness and wretchedness; `historical` = A product of history and society
+- `mathematics` **Mathematics**. Number, figure and proof. `demonstration` = The model of demonstration; `forms` = Mathematical objects are real and eternal; `abstraction` = Mathematics abstracts from bodies; `language-nature` = The language of nature; `synthetic` = Constructed in pure intuition; `convention` = Mathematics as rule-following; `education` = Mathematics trains the mind
+- `matter` **Matter**. The stuff of which things are made. `potency` = Matter as pure potency; `atoms` = Only atoms and void; `extension` = Matter as extension; `evil` = Matter as source of evil or illusion; `denied` = No matter apart from mind; `dialectical` = Material conditions come first; `energy` = Matter dissolved into energy and field
+- `mechanics` **Mechanics**. The science of motion and force. `natural-violent` = Natural and violent motion; `inertia` = Inertia and uniform motion; `gravitation` = Universal gravitation; `mathematical` = Motion mathematized; `world-machine` = The world as machine; `relativity` = Motion relative to the observer; `quantum` = The limits of classical description
+- `medicine` **Medicine**. The art of healing and the idea of health. `nature-heals` = Helping nature heal; `balance` = Health as balance; `art` = Medicine as the model of an art; `experiment` = Anatomy and experiment; `soul` = Healing the soul; `ethics` = The physician's duty
+- `memory` **Memory and Imagination**. Holding the absent in mind. `recollection` = Knowing as recollecting; `storehouse` = Memory as storehouse of the self; `image` = Imagination between sense and thought; `deceiver` = Imagination as deceiver; `creative` = Creative imagination; `involuntary` = The past returning unbidden; `collective` = Shared and haunted memory; `dream` = Dreams and their meaning
+- `metaphysics` **Metaphysics**. The study of first things, and whether it is possible. `first-philosophy` = First philosophy; `theology` = Metaphysics as natural theology; `critique` = Metaphysics put on trial; `rejected` = Metaphysics as illusion or nonsense; `renewed` = Asking the question anew
+- `mind` **Mind**. Intellect, thought and consciousness. `intellect` = Intellect as the highest part of soul; `separable` = Mind distinct from body; `cosmic` = A cosmic mind; `blank` = Mind as blank slate; `bundle` = Mind as bundle or stream; `active` = Mind structures its world; `embodied` = Mind as function of body; `spirit` = Mind realized in history; `machine` = Whether machines can think; `heart-mind` = Thinking and feeling as one; `empty` = The still, mirror-like mind
+- `monarchy` **Monarchy**. Rule by one. `best` = Kingship as the best regime; `philosopher-king` = The philosopher-king; `divine-right` = Kings by divine sanction; `absolute` = Absolute sovereignty; `limited` = Monarchy bound by law; `sage-king` = The sage-king; `fall` = The fall and folly of kings; `prince` = The new prince
+- `nature` **Nature**. What exists and acts of itself: as norm, as order, as origin. `norm` = Nature as the standard of right; `inner-principle` = Nature as inner principle of motion; `order` = Nature as rational or divine order; `machine` = Nature as mechanism; `mastered` = Nature to be mastered; `state` = The state of nature; `sublime` = Nature as teacher and consolation; `indifferent` = Nature indifferent or hostile; `spontaneous` = Nature as what is so of itself; `human-nature` = Human nature good or bad; `convention` = Nature against convention; `struggle` = Nature as struggle and selection
+- `necessity` **Necessity and Contingency**. What must be, and what might not have been. `logical` = The necessity of demonstration; `natural` = All things follow necessarily; `contingent` = Real contingency in things; `freedom` = Necessity and free will reconciled; `necessary-being` = A necessary being; `compulsion` = Necessity as compulsion or need; `sufficient` = Sufficient reason
+- `oligarchy` **Oligarchy**. Rule by the wealthy few. `wealth-rule` = Rule of the rich for the rich; `faction` = Rich and poor as two cities; `decay` = How oligarchies arise and fall; `capital` = Capital as ruling class; `party` = The ruling elite
+- `one-many` **One and Many**. How unity and plurality belong together. `monism` = All is one; `participation` = The many share in one; `emanation` = The many flow from the One; `plural` = Irreducibly many; `unity-of-city` = Unity and plurality in the city; `nondual` = Neither one nor many; `e-pluribus` = One people out of many
+- `opinion` **Opinion**. Belief short of knowledge, and its role in life. `vs-knowledge` = Opinion against knowledge; `true-opinion` = True opinion without an account; `probable` = Probable belief as the guide of life; `public` = Public opinion and its tyranny; `free` = The free contest of opinions; `cave` = The many live among shadows; `ideology` = Opinion as ideology
+- `opposition` **Opposition**. Contraries, contradiction and conflict. `contraries` = Contraries as principles; `strife` = Strife as father of all; `logical` = Contradiction and the excluded middle; `dialectical` = Opposites reconciled in a higher unity; `complement` = Opposites complete each other; `tragic` = Irreconcilable goods; `class` = Opposed classes or wills
+- `philosophy` **Philosophy**. The love of wisdom: its task and its worth. `examined` = The examined life; `dying` = Preparation for death; `handmaid` = Handmaid of theology; `therapy` = Therapy of the soul; `science` = Philosophy as rigorous science; `critique` = Philosophy as critique; `mocked` = The philosopher mocked or condemned; `change` = Not to interpret the world but to change it; `harmony` = Philosophy in harmony with revelation; `way-of-life` = A way of life, not a doctrine
+- `physics` **Physics**. The study of nature and its principles. `principles` = The principles of natural things; `teleological` = Nature acts for an end; `atomist` = Atoms, void and motion; `mathematical` = Mathematical principles of nature; `experimental` = Nature interrogated by experiment; `field` = Space, time and field; `observer` = The observer in the description
+- `pleasure` **Pleasure and Pain**. Whether pleasure is the good, and what pain teaches. `highest` = Pleasure as the good; `ranked` = Higher and lower pleasures; `completion` = Pleasure completes activity; `indifferent` = Pleasure and pain as indifferent; `suspect` = Pleasure as snare; `calculus` = Pleasure measured and summed; `suffering` = Suffering as teacher; `principle` = The pleasure principle and beyond
+- `poetry` **Poetry**. Song, story and drama: their truth and their power. `imitation` = Poetry as imitation of action; `inspired` = The poet inspired or possessed; `banished` = Poets banished or censured; `teaches` = Poetry teaches and delights; `tragedy` = Tragedy and its effect; `truer` = More philosophical than history; `prophetic` = The poet as prophet and maker; `self` = Poetry of the self; `comic` = The comic and satiric; `about-fiction` = Fiction reflecting on fiction
+- `principle` **Principle**. Starting points of being and of knowing. `first` = First principles grasped, not proved; `axioms` = Axioms and common notions; `origin` = The source of all things; `self-evident` = Self-evident truths; `sufficient-reason` = Non-contradiction and sufficient reason; `practical` = First principles of action
+- `progress` **Progress**. Whether things get better. `decline` = Decline from a better age; `knowledge` = The advance of knowledge and the arts; `moral` = Moral and political improvement; `dialectical` = Progress through conflict; `doubted` = Progress doubted or mocked; `corrupts` = Civilization corrupts; `evolution` = Progress as natural law
+- `prophecy` **Prophecy**. Foreknowledge and speech on behalf of the divine. `oracle` = Oracles and their riddles; `prophet` = The prophet as God's messenger; `fulfilled` = Prophecy fulfilled; `natural` = Prophecy explained by nature; `ignored` = The seer unheeded; `social` = The prophetic voice for justice
+- `prudence` **Prudence**. Practical wisdom: knowing how to act here and now. `phronesis` = Practical wisdom as master virtue; `cunning` = Cunning and resourcefulness; `statecraft` = The prudence of the statesman; `self-interest` = Prudence as enlightened self-interest; `timing` = Knowing the moment; `lower` = Mere prudence below morality; `folly` = Folly and its instruction
+- `punishment` **Punishment**. Why and how wrongdoing is answered. `retribution` = Retribution: the wrong repaid; `cure` = Punishment as cure of the soul; `deterrence` = Deterrence and public safety; `divine` = Divine punishment and hell; `inner` = Guilt as its own punishment; `discipline` = Punishment as social discipline; `forgiveness` = Forgiveness in place of penalty; `two-handles` = Reward and punishment as tools of rule
+- `quality` **Quality**. How things are qualified. `category` = Quality as a kind of predicate; `primary-secondary` = Primary and secondary qualities; `sensible` = Qualities exist as perceived; `quantified` = Qualities reduced to quantities
+- `quantity` **Quantity**. Magnitude and multitude. `category` = Quantity as a kind of predicate; `continuous-discrete` = Continuous and discrete; `ratio` = Ratio and proportion; `measure` = The world as measurable
+- `reasoning` **Reasoning**. Moving from what is known to what follows. `demonstration` = Demonstration from principles; `discursive` = Reason as discursive, below insight; `method` = A method for rightly conducting reason; `slave` = Reason the servant of passion; `limits` = Reason's limits and antinomies; `practical` = Practical reason; `heart` = Reasons of the heart; `calculation` = Reasoning as reckoning; `instrumental` = The rationalization of life; `logos` = Reason as cosmic order
+- `relation` **Relation**. How things stand toward one another. `category` = Relation as a kind of predicate; `internal` = Things constituted by their relations; `ideas` = Relations of ideas and matters of fact; `social` = Persons defined by their relations
+- `religion` **Religion**. Worship, faith and the bond between human and divine. `piety` = Piety toward the gods; `faith` = Faith seeking understanding; `faith-alone` = Justification by faith; `reason` = Religion within reason; `superstition` = Religion as superstition or fear; `civil` = Religion as civic bond; `inner` = Inward religion against outward forms; `opium` = Religion as illusion or opiate; `tolerance` = Toleration of differing faiths; `absurd` = Faith as a leap beyond the ethical; `law` = Religion as revealed law; `experience` = Religious experience
+- `revolution` **Revolution**. Overturning a political order. `stasis` = Faction and civil strife; `right` = The right to resist tyranny; `conservative` = Revolution condemned; `class` = Class revolution; `nonviolent` = Nonviolent resistance; `violence` = Violence as cleansing or founding; `scientific` = Revolutions in thought; `betrayed` = The revolution betrayed; `mandate` = Loss of the mandate to rule
+- `rhetoric` **Rhetoric**. The power of persuasion. `flattery` = Rhetoric as flattery; `art` = An art of finding the persuasive; `true` = A true rhetoric serving the soul; `political` = Speech that moves cities; `sophistry` = Making the weaker argument the stronger; `eloquence` = Eloquence joined to wisdom; `propaganda` = Mass persuasion
+- `same-other` **Same and Other**. Identity, difference and likeness. `kinds` = Sameness and difference as great kinds; `identity` = The identity of a thing through time; `analogy` = Likeness and analogy; `indiscernibles` = The identity of indiscernibles; `double` = Doubles and mistaken identity; `the-other` = The other as constitutive
+- `science` **Science**. Organized knowledge of nature and its method. `demonstrative` = Science as demonstrated knowledge; `experimental` = Experiment and observation; `mathematical` = The mathematization of nature; `utility` = Science for the relief of the human estate; `limits` = What science cannot reach; `revolutions` = Science changes by revolution; `hubris` = The overreaching scientist; `disenchant` = Science disenchants the world; `hierarchy` = A hierarchy of sciences
+- `sense` **Sense**. Perception and its trustworthiness. `reception` = Receiving form without matter; `deceive` = The senses deceive; `origin` = Nothing in the intellect not first in sense; `qualities` = Sensation and its objects; `intuition` = Sensibility has its own forms; `attention` = The discipline of attention; `guard` = Guarding the sense doors
+- `sign` **Sign and Symbol**. How one thing stands for another. `natural-conventional` = Natural and conventional signs; `scripture` = Reading signs in scripture; `allegory` = Allegory and levels of meaning; `symbol` = Symbols that exceed explanation; `dream` = Symptoms and dream symbols; `omens` = Omens and portents; `nature-book` = The world as a book
+- `sin` **Sin**. Wrong before God. `original` = Original sin; `pride` = Pride as the root of sin; `disobedience` = Sin as disobedience; `disorder` = Sin as disordered love; `grace` = Sin overcome only by grace; `pollution` = Pollution and blood-guilt; `invention` = Sin as an invention of priests; `repentance` = Repentance and return; `ignorance` = Wrong as ignorance, not sin
+- `slavery` **Slavery**. Bondage of one human being to another. `natural` = Slaves by nature; `conventional` = Slavery by force and law only; `inner` = The true slave is ruled by passion; `wage` = Wage slavery; `abolition` = Slavery as absolute wrong; `master-slave` = The dialectic of master and slave; `afterlife` = The afterlife of slavery; `war` = Slavery from conquest
+- `soul` **Soul**. The principle of life, thought and selfhood. `immortal` = An immortal soul distinct from body; `form-of-body` = Soul as form of the body; `tripartite` = A soul of parts; `material` = A mortal, material soul; `thinking-thing` = Soul as thinking substance; `world-soul` = A soul of the world; `no-self` = No abiding soul; `atman` = The self identical with the absolute; `care` = Care of the soul; `psyche` = Soul become psyche; `monad` = Souls as simple substances
+- `space` **Space**. Place, void and extension. `place` = Place as boundary of body; `void` = The void; `absolute` = Absolute space; `relational` = Space as an order of relations; `intuition` = Space as a form of intuition; `curved` = Space-time shaped by matter; `geometry` = The space of the geometers
+- `state` **State**. The political community as such. `natural` = The city exists by nature; `contract` = The state founded by contract; `organism` = The state as organic whole; `leviathan` = The state as artificial person; `ideal` = The city in speech; `two-cities` = The earthly city and the city of God; `class` = The state as instrument of a class; `ethical` = The state as realized freedom; `minimal` = The state as necessary evil; `solidarity` = Group feeling founds dynasties; `small` = The small, simple community; `nation` = Nation, empire and self-rule
+- `temperance` **Temperance**. Moderation and mastery of appetite. `self-mastery` = Rule of the better part; `mean` = Moderation as a mean; `nothing-excess` = Nothing in excess; `ascetic` = Ascetic renunciation; `middle-way` = A middle way between extremes; `excess` = Excess and its wreckage; `critique` = Asceticism as denial of life
+- `theology` **Theology**. Reasoned discourse about God. `natural` = What reason can know of God; `sacred` = Theology founded on revelation; `negative` = Saying only what God is not; `poets` = The theology of the poets; `queen` = Theology as queen of the sciences; `critique` = Theology dismantled; `harmonized` = Reason and revelation harmonized
+- `time` **Time**. What time is and how we live in it. `number` = Time as the measure of motion; `image` = Time as the image of eternity; `mind` = Time as a distention of the mind; `absolute` = Absolute, true time; `intuition` = Time as the form of inner sense; `relative` = Time relative to the observer; `lived` = Lived time and duration; `devouring` = Time the destroyer; `temporality` = Existence as temporal; `cyclical` = Cyclical time; `being-time` = Being as time
+- `truth` **Truth**. What it is for thought or speech to be true. `correspondence` = Agreement of thought and thing; `unchanging` = Truth as eternal; `divine` = God as truth; `coherence` = Truth as the whole; `pragmatic` = Truth as what works; `disclosure` = Truth as unconcealment; `perspective` = Truth as perspective or will; `two` = Conventional and ultimate truth; `parrhesia` = Speaking truth at risk; `subjective` = Truth as inwardness; `power` = Truth made by power; `lie` = The noble lie and the useful fiction
+- `tyranny` **Tyranny and Despotism**. Lawless rule for the ruler's sake. `worst` = The worst regime; `soul` = The tyrant enslaved to his desires; `hybris` = Tyranny as overreach punished; `techniques` = How power is seized and held; `resist` = Tyrannicide and resistance; `soft` = Soft or mild despotism; `total` = Total domination; `fear` = Despotism rules by fear
+- `universal` **Universal and Particular**. The general and the individual. `real` = Universals are real; `in-things` = Universals exist in particulars; `names` = Universals are only names; `concrete` = The concrete universal; `individual` = The irreducible individual; `law` = Universal law and the particular case
+- `virtue` **Virtue and Vice**. Excellence of character and its opposites. `knowledge` = Virtue is knowledge; `mean` = Virtue as a mean fixed by reason; `unity` = The virtues are one; `only-good` = Virtue the only good; `theological` = Faith, hope and charity; `virtu` = Virtue as prowess; `sentiment` = Virtue rooted in sentiment; `good-will` = Only a good will is good; `sprouts` = Virtue grown from inborn sprouts; `ritual` = Virtue through ritual and learning; `revalued` = Virtues revalued; `hypocrisy` = Vice under the mask of virtue; `teachable` = Whether virtue can be taught; `potency` = Virtue as effortless potency
+- `war` **War and Peace**. Why we fight and how peace is made. `glory` = War as the field of glory; `tragedy` = The pity of war; `natural` = War as the natural condition; `just` = Just war; `politics` = War as politics by other means; `art` = The art of war; `perpetual-peace` = Perpetual peace; `inner` = The inner war of the soul; `nonviolence` = Nonviolence; `empire` = Conquest and empire; `peace-order` = Peace as the tranquility of order
+- `wealth` **Wealth**. Property, money and their place in a good life. `external` = Wealth as an external good; `corrupting` = Love of money corrupts; `property` = Private property and its right; `common` = Goods held in common; `nations` = The wealth of nations; `capital` = Capital and accumulation; `poverty` = Poverty blessed; `inequality` = Property as the source of inequality; `status` = Wealth as status; `usury` = Money breeding money
+- `will` **Will**. Choice, volition and whether it is free. `free` = Free choice of the will; `bound` = The will in bondage; `choice` = Deliberate choice; `weakness` = Weakness of will; `denied` = Free will an illusion; `general` = The general will; `good-will` = The good will; `blind` = Will as blind striving; `power` = Will to power; `surrender` = Surrender of the will; `assent` = What is up to us
+- `wisdom` **Wisdom**. Knowing what matters most. `ignorance` = Wisdom as knowing one's ignorance; `highest` = Knowledge of the highest causes; `fear-lord` = The fear of the Lord; `folly` = The wisdom of folly; `practical` = Wisdom shown in living; `sage` = The sage; `suffering` = Wisdom through suffering; `unknowing` = Unlearning; `gift` = Wisdom as divine gift
+- `world` **World**. The whole: its origin, order and worth. `created` = Created from nothing; `eternal` = Without beginning; `ordered` = A cosmos crafted by reason; `best` = The best of possible worlds; `machine` = A world-machine; `illusion` = The world as appearance; `fallen` = A fallen or absurd world; `many` = Many worlds; `disenchanted` = A disenchanted world; `living` = A living whole; `being-in` = Being-in-the-world
+- `equality` **Equality**. In what respects persons are or should be equal. `natural` = All are equal by nature; `proportional` = Equality in proportion to merit; `before-god` = Equal before God; `conditions` = Equality of conditions; `sexes` = Equality of the sexes; `racial` = Equality across the color line; `origin` = How inequality arose; `levelling` = Levelling and its costs; `things` = The equality of all things
+- `power` **Power**. The capacity to command, compel and shape. `might` = Might makes right; `sovereign` = Sovereign power; `restless` = A restless desire of power after power; `checked` = Power must check power; `corrupts` = Power corrupts; `disciplinary` = Power that disciplines and produces; `will` = Will to power; `soft` = The power of the weak and yielding; `legitimate` = Power made legitimate
+- `self` **Self**. The I: its unity, knowledge and making. `know` = Know thyself; `inward` = The inward turn; `cogito` = The thinking I; `bundle` = The self as bundle or fiction; `no-self` = No self; `true-self` = The true self as the absolute; `reliance` = Self-reliance; `social` = The self formed through others; `divided` = The divided self; `narrative` = The self as told; `authentic` = Authenticity
+- `suffering` **Suffering**. Pain, affliction and what they mean. `truth` = Existence is marked by suffering; `learning` = Learning through suffering; `innocent` = The suffering of the innocent; `redemptive` = Redemptive suffering; `consolation` = Consolation by philosophy; `historical` = Suffering inflicted by history; `compassion` = Compassion for all that suffer
+- `liberation` **Liberation and Salvation**. Release from the human predicament. `grace` = Salvation by grace; `knowledge` = Release through knowledge; `nirvana` = The cessation of craving; `works` = Salvation through law and works; `devotion` = Release through devotion; `ascent` = The soul's return to its source; `earthly` = Redemption sought within history
+- `ritual` **Ritual**. Rite, ceremony and sacrifice. `order` = Ritual orders persons and society; `sacrifice` = Sacrifice binds gods and mortals; `empty` = Empty ritual condemned; `burial` = Rites owed to the dead; `sacrament` = Rites that convey grace; `practice` = Practice as realization
+- `way` **The Way**. The path or order to which a good life conforms. `cosmic` = The nameless source and course of things; `human` = The way of the sages and kings; `path` = A path of practice; `logos` = An order that speaks through all things; `christ` = The way, the truth and the life
+- `emptiness` **Emptiness and Nothingness**. Void, absence and the nothing. `sunyata` = All things empty of own-being; `useful` = The usefulness of what is not; `abyss` = The abyss and dread; `nihilism` = Nihilism; `creation` = Creation from nothing; `void` = The physical void
+- `gender` **Gender**. Woman and man: nature, role and justice between them. `hierarchy` = Woman subordinated by nature or law; `equal-capacity` = The same virtues and capacities; `made` = One becomes a woman; `transgressive` = Women who defy their place; `marriage` = Marriage as woman's fate; `voice` = A room and a voice of one's own; `complement` = Male and female as complements
+- `race` **Race**. Human difference made into hierarchy, and the answer to it. `veil` = Life behind the veil; `barbarian` = Greek and barbarian; `dehumanize` = Race as dehumanization; `invisibility` = Being unseen; `colonial` = Colonizer and colonized; `one-blood` = Humanity as one
+- `technology` **Technology**. Tools, machines and their mastery over us. `promethean` = Fire stolen from the gods; `mastery` = Technique as mastery of nature; `machine` = Machinery and the worker; `creature` = The made thing turns on its maker; `enframing` = Technology as a way of seeing; `thinking-machine` = Thinking machines; `simplicity` = Refusing the machine
+- `alienation` **Alienation**. Estrangement from self, others, work or world. `labor` = Estranged labor; `spirit` = Spirit estranged from itself; `exile` = Exile and homelessness; `absurd` = A stranger in the world; `society` = Society against the natural self; `metamorphosis` = Estranged from one's own body and kin
+- `unconscious` **The Unconscious**. What moves the mind without its knowledge. `repressed` = The repressed and its return; `dream` = Dreams as the royal road; `self-deception` = Hidden motives and self-deception; `will` = Blind will beneath reason; `petites` = Perceptions below awareness; `collective` = The buried memory of a people
+- `recognition` **Recognition**. Being seen and acknowledged by another. `struggle` = The struggle for recognition; `scene` = Recognition scenes; `double-consciousness` = Seeing oneself through another's eyes; `look` = The gaze of the other; `dignity` = Equal recognition; `guest` = Stranger, guest and host
+- `empire` **Empire**. Rule over other peoples. `mission` = Empire as civilizing mission; `hybris` = Imperial overreach; `decline` = Decline and fall; `critique` = Empire as plunder; `decolonize` = Decolonization; `universal` = Universal monarchy and peace
+
+## Works, in chronological order (183)
+
+Format: `work-id` year. Author, Title. A link may only point to a work with an earlier or equal year.
+
+- `gilgamesh` -1200. Anonymous (Standard Babylonian version), The Epic of Gilgamesh
+- `iliad` -750. Homer, Iliad
+- `odyssey` -725. Homer, Odyssey
+- `upanishads` -600. Anonymous sages, The Principal Upanishads
+- `genesis` -550. Hebrew Bible, Genesis
+- `oresteia` -458. Aeschylus, Oresteia
+- `analects` -450. Confucius, Analects
+- `job` -450. Hebrew Bible, The Book of Job
+- `antigone` -441. Sophocles, Antigone
+- `medea` -431. Euripides, Medea
+- `herodotus` -430. Herodotus, Histories
+- `oedipus` -429. Sophocles, Oedipus the King
+- `clouds` -423. Aristophanes, Clouds
+- `bacchae` -405. Euripides, Bacchae
+- `thucydides` -400. Thucydides, History of the Peloponnesian War
+- `hippocrates` -400. Hippocrates and his school, Hippocratic Writings
+- `sunzi` -400. Sunzi, The Art of War
+- `plato-apology` -395. Plato, Apology
+- `plato-meno` -385. Plato, Meno
+- `plato-gorgias` -382. Plato, Gorgias
+- `plato-phaedo` -380. Plato, Phaedo
+- `plato-symposium` -378. Plato, Symposium
+- `plato-republic` -375. Plato, Republic
+- `plato-phaedrus` -370. Plato, Phaedrus
+- `plato-timaeus` -360. Plato, Timaeus
+- `daodejing` -350. Laozi, Daodejing
+- `aristotle-organon` -345. Aristotle, Organon: Categories and Posterior Analytics
+- `aristotle-physics` -335. Aristotle, Physics
+- `aristotle-rhetoric` -335. Aristotle, Rhetoric
+- `aristotle-poetics` -333. Aristotle, Poetics
+- `aristotle-de-anima` -330. Aristotle, On the Soul
+- `aristotle-metaphysics` -328. Aristotle, Metaphysics
+- `aristotle-ethics` -325. Aristotle, Nicomachean Ethics
+- `aristotle-politics` -323. Aristotle, Politics
+- `euclid` -300. Euclid, Elements
+- `mencius` -300. Mencius, Mencius
+- `zhuangzi` -290. Zhuangzi, Zhuangzi
+- `buddha` -250. Pali Canon, Discourses of the Buddha and the Dhammapada
+- `xunzi` -250. Xunzi, Xunzi
+- `ecclesiastes` -250. Hebrew Bible, Ecclesiastes
+- `hanfeizi` -235. Han Feizi, Han Feizi
+- `gita` -200. Anonymous (Mahabharata), Bhagavad Gita
+- `sima-qian` -91. Sima Qian, Records of the Grand Historian
+- `lucretius` -55. Lucretius, On the Nature of Things
+- `cicero` -44. Cicero, On Duties
+- `aeneid` -19. Virgil, Aeneid
+- `ovid` 8. Ovid, Metamorphoses
+- `romans` 57. Paul, Letter to the Romans
+- `matthew` 85. New Testament, Gospel of Matthew
+- `john` 95. New Testament, Gospel of John
+- `plutarch` 100. Plutarch, Parallel Lives
+- `epictetus` 108. Epictetus, Discourses and Handbook
+- `tacitus` 116. Tacitus, Annals
+- `ptolemy` 150. Ptolemy, Almagest
+- `marcus` 175. Marcus Aurelius, Meditations
+- `nagarjuna` 200. Nāgārjuna, Fundamental Verses on the Middle Way
+- `plotinus` 270. Plotinus, Enneads
+- `augustine-confessions` 400. Augustine, Confessions
+- `augustine-city` 426. Augustine, The City of God
+- `boethius` 524. Boethius, The Consolation of Philosophy
+- `quran` 632. Islamic scripture, The Qur'an
+- `shankara` 800. Śaṅkara, Commentary on the Brahma Sutras
+- `murasaki` 1010. Murasaki Shikibu, The Tale of Genji
+- `avicenna` 1027. Ibn Sīnā (Avicenna), The Healing: Metaphysics
+- `anselm` 1078. Anselm, Proslogion
+- `ghazali` 1108. al-Ghazālī, Deliverance from Error
+- `ibn-tufayl` 1170. Ibn Ṭufayl, Hayy ibn Yaqzan
+- `averroes` 1180. Ibn Rushd (Averroes), The Decisive Treatise
+- `maimonides` 1190. Maimonides, The Guide of the Perplexed
+- `dogen` 1240. Dōgen, Shōbōgenzō
+- `rumi` 1265. Rūmī, Masnavi
+- `aquinas` 1270. Thomas Aquinas, Summa Theologiae
+- `dante` 1320. Dante, The Divine Comedy
+- `ibn-khaldun` 1377. Ibn Khaldūn, The Muqaddimah
+- `chaucer` 1400. Chaucer, The Canterbury Tales
+- `pizan` 1405. Christine de Pizan, The Book of the City of Ladies
+- `erasmus` 1511. Erasmus, The Praise of Folly
+- `machiavelli` 1513. Machiavelli, The Prince
+- `more` 1516. Thomas More, Utopia
+- `luther` 1520. Martin Luther, The Freedom of a Christian
+- `calvin` 1536. John Calvin, Institutes of the Christian Religion
+- `copernicus` 1543. Copernicus, On the Revolutions of the Heavenly Spheres
+- `montaigne` 1580. Montaigne, Essays
+- `hamlet` 1601. Shakespeare, Hamlet
+- `cervantes` 1605. Cervantes, Don Quixote
+- `lear` 1606. Shakespeare, King Lear
+- `macbeth` 1606. Shakespeare, Macbeth
+- `tempest` 1611. Shakespeare, The Tempest
+- `bacon` 1620. Francis Bacon, Novum Organum
+- `harvey` 1628. William Harvey, On the Motion of the Heart and Blood
+- `descartes-discourse` 1637. Descartes, Discourse on Method
+- `galileo` 1638. Galileo, Two New Sciences
+- `descartes-meditations` 1641. Descartes, Meditations on First Philosophy
+- `hobbes` 1651. Hobbes, Leviathan
+- `milton` 1667. Milton, Paradise Lost
+- `pascal` 1670. Pascal, Pensées
+- `spinoza` 1677. Spinoza, Ethics
+- `newton` 1687. Newton, Mathematical Principles of Natural Philosophy
+- `locke-treatise` 1689. Locke, Second Treatise of Government
+- `locke-essay` 1689. Locke, An Essay Concerning Human Understanding
+- `sor-juana` 1691. Sor Juana Inés de la Cruz, Reply to Sor Filotea
+- `basho` 1694. Bashō, The Narrow Road to the Deep North
+- `berkeley` 1710. Berkeley, A Treatise Concerning the Principles of Human Knowledge
+- `leibniz` 1714. Leibniz, Monadology
+- `swift` 1726. Swift, Gulliver's Travels
+- `hume` 1748. Hume, An Enquiry Concerning Human Understanding
+- `montesquieu` 1748. Montesquieu, The Spirit of the Laws
+- `rousseau-inequality` 1755. Rousseau, Discourse on the Origin of Inequality
+- `voltaire` 1759. Voltaire, Candide
+- `rousseau-contract` 1762. Rousseau, The Social Contract
+- `smith` 1776. Adam Smith, The Wealth of Nations
+- `declaration` 1776. Jefferson and the Continental Congress, Declaration of Independence
+- `gibbon` 1776. Gibbon, The Decline and Fall of the Roman Empire
+- `kant-pure` 1781. Kant, Critique of Pure Reason
+- `kant-groundwork` 1785. Kant, Groundwork of the Metaphysics of Morals
+- `federalist` 1788. Hamilton, Madison and Jay, The Federalist
+- `burke` 1790. Burke, Reflections on the Revolution in France
+- `wollstonecraft` 1792. Mary Wollstonecraft, A Vindication of the Rights of Woman
+- `wordsworth` 1805. Wordsworth, The Prelude
+- `hegel-phenomenology` 1807. Hegel, Phenomenology of Spirit
+- `faust` 1808. Goethe, Faust
+- `austen` 1813. Jane Austen, Pride and Prejudice
+- `frankenstein` 1818. Mary Shelley, Frankenstein
+- `schopenhauer` 1818. Schopenhauer, The World as Will and Representation
+- `clausewitz` 1832. Clausewitz, On War
+- `tocqueville` 1835. Tocqueville, Democracy in America
+- `hegel-history` 1837. Hegel, Lectures on the Philosophy of History
+- `emerson` 1841. Emerson, Essays
+- `kierkegaard` 1843. Kierkegaard, Fear and Trembling
+- `douglass` 1845. Frederick Douglass, Narrative of the Life of Frederick Douglass
+- `manifesto` 1848. Marx and Engels, The Communist Manifesto
+- `moby-dick` 1851. Melville, Moby-Dick
+- `whitman` 1855. Walt Whitman, Leaves of Grass
+- `darwin` 1859. Darwin, On the Origin of Species
+- `mill-liberty` 1859. John Stuart Mill, On Liberty
+- `mill-utilitarianism` 1863. John Stuart Mill, Utilitarianism
+- `lincoln` 1863. Abraham Lincoln, Gettysburg Address and Second Inaugural
+- `dickinson` 1863. Emily Dickinson, Poems
+- `crime-punishment` 1866. Dostoevsky, Crime and Punishment
+- `capital` 1867. Marx, Capital, Volume One
+- `war-and-peace` 1869. Tolstoy, War and Peace
+- `middlemarch` 1871. George Eliot, Middlemarch
+- `dolls-house` 1879. Ibsen, A Doll's House
+- `karamazov` 1880. Dostoevsky, The Brothers Karamazov
+- `huck-finn` 1884. Mark Twain, Adventures of Huckleberry Finn
+- `nietzsche-bge` 1886. Nietzsche, Beyond Good and Evil
+- `nietzsche-genealogy` 1887. Nietzsche, On the Genealogy of Morals
+- `james-psychology` 1890. William James, The Principles of Psychology
+- `heart-of-darkness` 1899. Joseph Conrad, Heart of Darkness
+- `freud-dreams` 1900. Freud, The Interpretation of Dreams
+- `du-bois` 1903. W. E. B. Du Bois, The Souls of Black Folk
+- `weber` 1905. Max Weber, The Protestant Ethic and the Spirit of Capitalism
+- `james-pragmatism` 1907. William James, Pragmatism
+- `gandhi` 1909. Mohandas K. Gandhi, Hind Swaraj
+- `proust` 1913. Proust, Swann's Way
+- `kafka` 1915. Kafka, The Metamorphosis
+- `einstein` 1916. Einstein, Relativity: The Special and the General Theory
+- `dewey` 1916. John Dewey, Democracy and Education
+- `waste-land` 1922. T. S. Eliot, The Waste Land
+- `ulysses` 1922. James Joyce, Ulysses
+- `to-the-lighthouse` 1927. Virginia Woolf, To the Lighthouse
+- `heidegger` 1927. Heidegger, Being and Time
+- `room` 1929. Virginia Woolf, A Room of One's Own
+- `freud-civilization` 1930. Freud, Civilization and Its Discontents
+- `keynes` 1936. John Maynard Keynes, The General Theory of Employment, Interest and Money
+- `borges` 1944. Jorge Luis Borges, Ficciones
+- `second-sex` 1949. Simone de Beauvoir, The Second Sex
+- `orwell` 1949. George Orwell, Nineteen Eighty-Four
+- `turing` 1950. Alan Turing, Computing Machinery and Intelligence
+- `invisible-man` 1952. Ralph Ellison, Invisible Man
+- `godot` 1953. Samuel Beckett, Waiting for Godot
+- `wittgenstein` 1953. Wittgenstein, Philosophical Investigations
+- `heisenberg` 1958. Werner Heisenberg, Physics and Philosophy
+- `arendt` 1958. Hannah Arendt, The Human Condition
+- `achebe` 1958. Chinua Achebe, Things Fall Apart
+- `fanon` 1961. Frantz Fanon, The Wretched of the Earth
+- `kuhn` 1962. Thomas Kuhn, The Structure of Scientific Revolutions
+- `king` 1963. Martin Luther King Jr., Letter from Birmingham Jail
+- `baldwin` 1963. James Baldwin, The Fire Next Time
+- `garcia-marquez` 1967. Gabriel García Márquez, One Hundred Years of Solitude
+- `rawls` 1971. John Rawls, A Theory of Justice
+- `foucault` 1975. Michel Foucault, Discipline and Punish
+- `morrison` 1987. Toni Morrison, Beloved
+
+## Terms already in the lexicon (331)
+
+Format: `term-id` term (language).
+
+- **grc**: `logos` λόγος, `arete` ἀρετή, `eudaimonia` εὐδαιμονία, `psyche` ψυχή, `nous` νοῦς, `physis` φύσις, `nomos` νόμος, `dike` δίκη, `dikaiosyne` δικαιοσύνη, `polis` πόλις, `politeia` πολιτεία, `eidos` εἶδος, `idea-gr` ἰδέα, `ousia` οὐσία, `to-on` τὸ ὄν, `episteme` ἐπιστήμη, `doxa` δόξα, `techne` τέχνη, `phronesis` φρόνησις, `sophia` σοφία, `sophrosyne` σωφροσύνη, `andreia` ἀνδρεία, `thymos` θυμός, `eros` ἔρως, `philia` φιλία, `agape` ἀγάπη, `kalon` τὸ καλόν, `agathon` τὸ ἀγαθόν, `aletheia` ἀλήθεια, `hybris` ὕβρις, `moira` μοῖρα, `tyche` τύχη, `ananke` ἀνάγκη, `kosmos` κόσμος, `arche` ἀρχή, `telos` τέλος, `aitia` αἰτία, `hyle` ὕλη, `energeia` ἐνέργεια, `dynamis` δύναμις, `entelecheia` ἐντελέχεια, `kinesis` κίνησις, `mimesis` μίμησις, `katharsis` κάθαρσις, `hamartia` ἁμαρτία, `pathos` πάθος, `ethos` ἦθος, `hexis` ἕξις, `mesotes` μεσότης, `akrasia` ἀκρασία, `hedone` ἡδονή, `dialektike` διαλεκτική, `elenchos` ἔλεγχος, `aporia` ἀπορία, `anamnesis` ἀνάμνησις, `theoria` θεωρία, `praxis` πρᾶξις, `poiesis` ποίησις, `ergon` ἔργον, `chronos` χρόνος, `aion` αἰών, `apeiron` ἄπειρον, `stoicheion` στοιχεῖον, `atomos` ἄτομος, `ataraxia` ἀταραξία, `apatheia` ἀπάθεια, `prohairesis` προαίρεσις, `pneuma` πνεῦμα, `sarx` σάρξ, `pistis` πίστις, `charis` χάρις, `metanoia` μετάνοια, `kleos` κλέος, `time-honor` τιμή, `xenia` ξενία, `nostos` νόστος, `metis` μῆτις, `demokratia` δημοκρατία, `tyrannis` τυραννίς, `stasis` στάσις, `eleutheria` ἐλευθερία, `isonomia` ἰσονομία, `parrhesia` παρρησία, `paideia` παιδεία, `hypothesis-gr` ὑπόθεσις, `apodeixis` ἀπόδειξις, `syllogismos` συλλογισμός, `epagoge` ἐπαγωγή, `kategoria` κατηγορία, `katholou` καθόλου, `historia` ἱστορία, `daimon` δαίμων, `autarkeia` αὐτάρκεια, `oikos` οἶκος, `chrematistike` χρηματιστική, `zoon-politikon` ζῷον πολιτικόν, `hen` τὸ ἕν, `phantasia` φαντασία, `aisthesis` αἴσθησις, `miasma` μίασμα, `anagnorisis` ἀναγνώρισις, `barbaros` βάρβαρος
+- **lat**: `virtus` virtus, `ratio` ratio, `verbum` Verbum, `natura` natura, `lex` lex, `ius` ius, `lex-naturalis` lex naturalis, `iustitia` iustitia, `res-publica` res publica, `civitas` civitas, `libertas` libertas, `liberum-arbitrium` liberum arbitrium, `voluntas` voluntas, `caritas` caritas, `amor` amor, `cupiditas` cupiditas, `gratia` gratia, `peccatum` peccatum, `superbia` superbia, `fides` fides, `beatitudo` beatitudo, `summum-bonum` summum bonum, `esse` esse, `essentia` essentia, `substantia` substantia, `causa` causa, `anima` anima, `animus` animus, `mens` mens, `intellectus` intellectus, `scientia` scientia, `sapientia` sapientia, `prudentia` prudentia, `pietas` pietas, `fatum` fatum, `fortuna` fortuna, `officium` officium, `honestum` honestum, `imperium` imperium, `conatus` conatus, `cogito` cogito, `deus-sive-natura` Deus sive Natura, `clinamen` clinamen, `religio` religio, `lumen-naturale` lumen naturale, `tabula-rasa` tabula rasa, `habitus` habitus, `actus-potentia` actus et potentia, `libido-dominandi` libido dominandi, `ordo-amoris` ordo amoris, `privatio-boni` privatio boni, `fides-quaerens` fides quaerens intellectum, `sola-fide` sola fide, `idola` idola, `hypotheses-non-fingo` hypotheses non fingo, `bellum-omnium` bellum omnium contra omnes, `persona` persona, `vita-activa` vita activa, `utopia` Utopia, `stultitia` stultitia
+- **heb**: `tzedek` צֶדֶק, `mishpat` מִשְׁפָּט, `hesed` חֶסֶד, `torah` תּוֹרָה, `berit` בְּרִית, `ruach` רוּחַ, `nefesh` נֶפֶשׁ, `hokhmah` חָכְמָה, `hevel` הֶבֶל, `tselem` צֶלֶם אֱלֹהִים, `yhwh` יהוה, `satan` שָׂטָן, `adam` אָדָם, `teshuvah` תְּשׁוּבָה
+- **ara**: `tawhid` توحيد, `sharia` شريعة, `aql` عقل, `ilm` علم, `asabiyyah` عصبية, `umran` عمران, `nafs` نفس, `islam` إسلام, `fitra` فطرة, `wujud` وجود, `mahiyya` ماهية, `wajib-al-wujud` واجب الوجود, `falsafa` فلسفة, `hikma` حكمة, `taqlid` تقليد, `dhawq` ذوق, `ishq` عشق, `fana` فناء, `khalifa` خليفة, `adl` عدل, `rahma` رحمة, `tawil` تأويل
+- **san**: `dharma` धर्म, `karma` कर्म, `atman` आत्मन्, `brahman` ब्रह्मन्, `moksha` मोक्ष, `maya` माया, `yoga` योग, `bhakti` भक्ति, `jnana` ज्ञान, `avidya` अविद्या, `samsara` संसार, `guna` गुण, `nishkama-karma` निष्काम कर्म, `neti-neti` नेति नेति, `tat-tvam-asi` तत् त्वम् असि, `sunyata` शून्यता, `pratityasamutpada` प्रतीत्यसमुत्पाद, `svabhava` स्वभाव, `nirvana` निर्वाण, `ahimsa` अहिंसा, `satyagraha` सत्याग्रह, `swaraj` स्वराज, `satya` सत्य
+- **pli**: `dukkha` दुक्ख, `anatta` अनत्ता, `anicca` अनिच्च, `tanha` तण्हा, `sati` सति, `majjhima-patipada` मज्झिमा पटिपदा
+- **lzh**: `dao` 道, `de` 德, `ren` 仁, `li-ritual` 禮, `yi` 義, `junzi` 君子, `tian` 天, `tianming` 天命, `wuwei` 無為, `xing` 性, `xin` 心, `fa` 法, `ziran` 自然, `xiao` 孝, `zhengming` 正名, `xue` 學, `shi-power` 勢, `wu-nothing` 無, `zhi-knowing` 知, `wen` 文, `sheng` 聖, `qi` 氣, `wei-artifice` 偽
+- **jpn**: `mono-no-aware` 物の哀れ, `mujo` 無常, `zazen` 坐禅, `uji` 有時, `shinjin-datsuraku` 身心脱落, `bussho` 仏性, `sabi` 寂び
+- **ita**: `virtu` virtù, `fortuna-it` fortuna, `stato` lo stato, `contrapasso` contrapasso
+- **spa**: `desengano` desengaño
+- **fra**: `que-sais-je` Que sais-je ?, `coeur` le cœur, `divertissement` divertissement, `volonte-generale` volonté générale, `amour-propre` amour-propre, `amour-de-soi` amour de soi, `pitie` pitié, `moeurs` mœurs, `theodicee` théodicée, `ressentiment` ressentiment, `l-autre` l'Autre, `mauvaise-foi` mauvaise foi, `discipline-fr` la discipline
+- **deu**: `geist` Geist, `aufhebung` Aufhebung, `vernunft` Vernunft, `verstand` Verstand, `anschauung` Anschauung, `ding-an-sich` Ding an sich, `pflicht` Pflicht, `kategorischer-imperativ` kategorischer Imperativ, `wille` Wille, `vorstellung` Vorstellung, `bildung` Bildung, `anerkennung` Anerkennung, `herr-knecht` Herr und Knecht, `sittlichkeit` Sittlichkeit, `weltgeist` Weltgeist, `streben` Streben, `entfremdung` Entfremdung, `mehrwert` Mehrwert, `warenfetisch` Warenfetischismus, `klassenkampf` Klassenkampf, `wille-zur-macht` Wille zur Macht, `ubermensch` Übermensch, `herrenmoral` Herrenmoral und Sklavenmoral, `schlechtes-gewissen` schlechtes Gewissen, `ewige-wiederkunft` ewige Wiederkunft, `es-ich` das Es, das Ich, das Über-Ich, `trieb` Trieb, `verdrangung` Verdrängung, `unbehagen` Unbehagen, `beruf` Beruf, `entzauberung` Entzauberung, `dasein` Dasein, `sein-zum-tode` Sein zum Tode, `angst` Angst, `das-man` das Man, `eigentlichkeit` Eigentlichkeit, `sprachspiel` Sprachspiel, `lebensform` Lebensform, `aufklarung` Aufklärung
+- **dan**: `troens-ridder` Troens Ridder
+- **rus**: `vse-pozvoleno` всё позволено
+- **eng**: `state-of-nature` state of nature, `invisible-hand` invisible hand, `natural-selection` natural selection, `pursuit-of-happiness` pursuit of happiness, `tyranny-of-the-majority` tyranny of the majority, `harm-principle` harm principle, `double-consciousness` double-consciousness, `the-veil` the Veil, `stream-of-thought` stream of thought, `imitation-game` imitation game, `doublethink` doublethink, `paradigm` paradigm, `veil-of-ignorance` veil of ignorance, `rememory` rememory, `self-reliance` self-reliance

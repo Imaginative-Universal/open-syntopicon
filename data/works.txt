@@ -1,0 +1,196 @@
+# The works.
+#
+# id | Title | Short title (blank = same) | Author | year (~ = circa, negative = BCE) | lang | place | kind | canons | note
+#
+# kind follows the four bindings of the 1952 set:
+#   lit  = imaginative literature        sci = mathematics and natural science
+#   soc  = history and social thought    phil = philosophy and theology
+# canons: g1 = Great Books of the Western World, 1952     g2 = same, 2nd edition, 1990
+#         sj = St. John's College seminar list             ec = St. John's Eastern Classics
+#         cc = Columbia Core (Lit Hum + Contemporary Civilization)
+#         hc = Harvard Classics, 1909                      bl = Harold Bloom's Western Canon (26 central authors)
+# A work with no canon code sits "beyond the lists".
+
+gilgamesh | The Epic of Gilgamesh | Gilgamesh | Anonymous (Standard Babylonian version) | ~-1200 | akk | Mesopotamia | lit | cc | A few entries draw on the older Babylonian tablets and say so.
+iliad | Iliad || Homer | ~-750 | grc | Greece | lit | g1 g2 sj cc |
+odyssey | Odyssey || Homer | ~-725 | grc | Greece | lit | g1 g2 sj cc hc |
+upanishads | The Principal Upanishads | Upanishads | Anonymous sages | ~-600 | san | India | phil | ec |
+genesis | Genesis || Hebrew Bible | ~-550 | heb | Israel | phil | g1 g2 sj cc | The Syntopicon indexed the Bible, though the Great Books set did not print it.
+oresteia | Oresteia || Aeschylus | -458 | grc | Greece | lit | g1 g2 sj cc hc |
+analects | Analects || Confucius | ~-450 | lzh | China | phil | ec hc |
+job | The Book of Job | Job | Hebrew Bible | ~-450 | heb | Israel | phil | g1 g2 sj hc | The Syntopicon indexed the Bible, though the Great Books set did not print it.
+antigone | Antigone || Sophocles | ~-441 | grc | Greece | lit | g1 g2 sj cc hc |
+medea | Medea || Euripides | -431 | grc | Greece | lit | g1 g2 cc |
+herodotus | Histories | Herodotus, Histories | Herodotus | ~-430 | grc | Greece | soc | g1 g2 sj cc |
+oedipus | Oedipus the King | Oedipus | Sophocles | ~-429 | grc | Greece | lit | g1 g2 sj cc hc |
+clouds | Clouds || Aristophanes | -423 | grc | Greece | lit | g1 g2 sj |
+bacchae | Bacchae || Euripides | -405 | grc | Greece | lit | g1 g2 sj cc hc |
+thucydides | History of the Peloponnesian War | Thucydides | Thucydides | ~-400 | grc | Greece | soc | g1 g2 sj cc |
+hippocrates | Hippocratic Writings | Hippocrates | Hippocrates and his school | ~-400 | grc | Greece | sci | g1 g2 hc | The Harvard Classics print only the Oath and the Law.
+sunzi | The Art of War | Art of War | Sunzi | ~-400 | lzh | China | soc ||
+plato-apology | Apology || Plato | ~-395 | grc | Greece | phil | g1 g2 sj hc |
+plato-meno | Meno || Plato | ~-385 | grc | Greece | phil | g1 g2 sj |
+plato-gorgias | Gorgias || Plato | ~-382 | grc | Greece | phil | g1 g2 sj |
+plato-phaedo | Phaedo || Plato | ~-380 | grc | Greece | phil | g1 g2 sj hc |
+plato-symposium | Symposium || Plato | ~-378 | grc | Greece | phil | g1 g2 sj cc |
+plato-republic | Republic || Plato | ~-375 | grc | Greece | phil | g1 g2 sj cc |
+plato-phaedrus | Phaedrus || Plato | ~-370 | grc | Greece | phil | g1 g2 sj |
+plato-timaeus | Timaeus || Plato | ~-360 | grc | Greece | phil | g1 g2 sj |
+daodejing | Daodejing || Laozi | ~-350 | lzh | China | phil | ec |
+aristotle-organon | Organon: Categories and Posterior Analytics | Organon | Aristotle | ~-345 | grc | Greece | phil | g1 g2 sj |
+aristotle-physics | Physics | Aristotle, Physics | Aristotle | ~-335 | grc | Greece | phil | g1 g2 sj |
+aristotle-rhetoric | Rhetoric | Aristotle, Rhetoric | Aristotle | ~-335 | grc | Greece | phil | g1 g2 |
+aristotle-poetics | Poetics || Aristotle | ~-333 | grc | Greece | phil | g1 g2 sj |
+aristotle-de-anima | On the Soul || Aristotle | ~-330 | grc | Greece | phil | g1 g2 sj |
+aristotle-metaphysics | Metaphysics | Aristotle, Metaphysics | Aristotle | ~-328 | grc | Greece | phil | g1 g2 sj |
+aristotle-ethics | Nicomachean Ethics || Aristotle | ~-325 | grc | Greece | phil | g1 g2 sj cc |
+aristotle-politics | Politics | Aristotle, Politics | Aristotle | ~-323 | grc | Greece | phil | g1 g2 sj cc |
+euclid | Elements | Euclid, Elements | Euclid | ~-300 | grc | Greece | sci | g1 g2 sj |
+mencius | Mencius || Mencius | ~-300 | lzh | China | phil | ec |
+zhuangzi | Zhuangzi || Zhuangzi | ~-290 | lzh | China | phil | ec |
+buddha | Discourses of the Buddha and the Dhammapada | Discourses of the Buddha | Pali Canon | ~-250 | pli | India | phil | ec hc | The Harvard Classics print a different selection of Buddhist writings.
+xunzi | Xunzi || Xunzi | ~-250 | lzh | China | phil | ec |
+ecclesiastes | Ecclesiastes || Hebrew Bible | ~-250 | heb | Israel | phil | g1 g2 sj hc | The Syntopicon indexed the Bible, though the Great Books set did not print it.
+hanfeizi | Han Feizi || Han Feizi | ~-235 | lzh | China | soc | ec |
+gita | Bhagavad Gita || Anonymous (Mahabharata) | ~-200 | san | India | phil | ec hc |
+sima-qian | Records of the Grand Historian | Sima Qian | Sima Qian | ~-91 | lzh | China | soc | ec |
+lucretius | On the Nature of Things | Lucretius | Lucretius | ~-55 | lat | Rome | phil | g1 g2 sj |
+cicero | On Duties || Cicero | -44 | lat | Rome | phil || The Harvard Classics print other works of Cicero; the Great Books set omits him.
+aeneid | Aeneid || Virgil | -19 | lat | Rome | lit | g1 g2 sj cc hc |
+ovid | Metamorphoses | Ovid, Metamorphoses | Ovid | 8 | lat | Rome | lit | cc |
+romans | Letter to the Romans | Romans | Paul | ~57 | grc | Rome | phil | g1 g2 sj cc | The Syntopicon indexed the Bible, though the Great Books set did not print it.
+matthew | Gospel of Matthew | Matthew | New Testament | ~85 | grc | Israel | phil | g1 g2 sj cc | The Syntopicon indexed the Bible, though the Great Books set did not print it.
+john | Gospel of John | John | New Testament | ~95 | grc | Israel | phil | g1 g2 sj cc | The Syntopicon indexed the Bible, though the Great Books set did not print it.
+plutarch | Parallel Lives | Plutarch, Lives | Plutarch | ~100 | grc | Greece | soc | g1 g2 sj hc |
+epictetus | Discourses and Handbook | Epictetus | Epictetus | ~108 | grc | Rome | phil | g1 g2 sj hc |
+tacitus | Annals | Tacitus, Annals | Tacitus | ~116 | lat | Rome | soc | g1 g2 sj |
+ptolemy | Almagest || Ptolemy | ~150 | grc | Alexandria | sci | g1 g2 sj |
+marcus | Meditations | Marcus Aurelius | Marcus Aurelius | ~175 | grc | Rome | phil | g1 g2 hc |
+nagarjuna | Fundamental Verses on the Middle Way | Nāgārjuna | Nāgārjuna | ~200 | san | India | phil | ec |
+plotinus | Enneads || Plotinus | ~270 | grc | Rome | phil | g1 g2 sj |
+augustine-confessions | Confessions | Augustine, Confessions | Augustine | ~400 | lat | Roman Africa | phil | g1 g2 sj cc hc |
+augustine-city | The City of God | City of God | Augustine | 426 | lat | Roman Africa | phil | g1 g2 cc |
+boethius | The Consolation of Philosophy | Boethius | Boethius | 524 | lat | Italy | phil ||
+quran | The Qur'an | Qur'an | Islamic scripture | ~632 | ara | Arabia | phil | cc hc | The Harvard Classics print selected chapters.
+shankara | Commentary on the Brahma Sutras | Śaṅkara | Śaṅkara | ~800 | san | India | phil | ec |
+murasaki | The Tale of Genji | Tale of Genji | Murasaki Shikibu | ~1010 | jpn | Japan | lit | ec |
+avicenna | The Healing: Metaphysics | Avicenna | Ibn Sīnā (Avicenna) | 1027 | ara | Persia | phil ||
+anselm | Proslogion || Anselm | 1078 | lat | Normandy | phil | sj |
+ghazali | Deliverance from Error | al-Ghazālī | al-Ghazālī | ~1108 | ara | Persia | phil | cc |
+ibn-tufayl | Hayy ibn Yaqzan || Ibn Ṭufayl | ~1170 | ara | al-Andalus | phil | cc |
+averroes | The Decisive Treatise | Averroes | Ibn Rushd (Averroes) | ~1180 | ara | al-Andalus | phil ||
+maimonides | The Guide of the Perplexed | Maimonides | Maimonides | 1190 | ara | Egypt | phil | sj | Written in Judeo-Arabic.
+dogen | Shōbōgenzō || Dōgen | ~1240 | jpn | Japan | phil | ec |
+rumi | Masnavi || Rūmī | ~1265 | fas | Anatolia | lit ||
+aquinas | Summa Theologiae || Thomas Aquinas | ~1270 | lat | Italy | phil | g1 g2 sj cc |
+dante | The Divine Comedy | Divine Comedy | Dante | ~1320 | ita | Italy | lit | g1 g2 sj cc hc bl |
+ibn-khaldun | The Muqaddimah | Muqaddimah | Ibn Khaldūn | 1377 | ara | North Africa | soc ||
+chaucer | The Canterbury Tales | Canterbury Tales | Chaucer | ~1400 | enm | England | lit | g1 g2 sj hc bl | The Harvard Classics print the Prologue and one tale.
+pizan | The Book of the City of Ladies | City of Ladies | Christine de Pizan | 1405 | frm | France | soc | cc | Read in some years of the Columbia Core.
+erasmus | The Praise of Folly | Praise of Folly | Erasmus | 1511 | lat | Netherlands | lit | g2 |
+machiavelli | The Prince || Machiavelli | 1513 | ita | Florence | soc | g1 g2 sj cc hc |
+more | Utopia || Thomas More | 1516 | lat | England | soc | hc |
+luther | The Freedom of a Christian | Freedom of a Christian | Martin Luther | 1520 | lat | Germany | phil | sj cc hc |
+calvin | Institutes of the Christian Religion | Calvin, Institutes | John Calvin | 1536 | lat | Geneva | phil | g2 | Entries cite the final 1559 edition by book, chapter and section.
+copernicus | On the Revolutions of the Heavenly Spheres | Copernicus | Copernicus | 1543 | lat | Poland | sci | g1 g2 |
+montaigne | Essays | Montaigne, Essays | Montaigne | 1580 | fra | France | phil | g1 g2 sj cc hc bl |
+hamlet | Hamlet || Shakespeare | ~1601 | eng | England | lit | g1 g2 sj hc bl |
+cervantes | Don Quixote || Cervantes | 1605 | spa | Spain | lit | g1 g2 sj cc hc bl | The Harvard Classics print Part One.
+lear | King Lear || Shakespeare | ~1606 | eng | England | lit | g1 g2 sj cc hc bl |
+macbeth | Macbeth || Shakespeare | ~1606 | eng | England | lit | g1 g2 sj hc bl |
+tempest | The Tempest || Shakespeare | ~1611 | eng | England | lit | g1 g2 sj hc bl |
+bacon | Novum Organum || Francis Bacon | 1620 | lat | England | phil | g1 g2 sj |
+harvey | On the Motion of the Heart and Blood | Harvey | William Harvey | 1628 | lat | England | sci | g1 g2 sj hc |
+descartes-discourse | Discourse on Method || Descartes | 1637 | fra | France | phil | g1 g2 sj cc hc |
+galileo | Two New Sciences | Galileo | Galileo | 1638 | ita | Italy | sci | g1 g2 sj |
+descartes-meditations | Meditations on First Philosophy | Descartes, Meditations | Descartes | 1641 | lat | France | phil | g1 g2 sj cc |
+hobbes | Leviathan || Hobbes | 1651 | eng | England | soc | g1 g2 sj cc hc | The Harvard Classics print Part One, "Of Man".
+milton | Paradise Lost || Milton | 1667 | eng | England | lit | g1 g2 sj cc hc bl |
+pascal | Pensées || Pascal | 1670 | fra | France | phil | g1 g2 sj hc |
+spinoza | Ethics | Spinoza, Ethics | Spinoza | 1677 | lat | Netherlands | phil | g1 g2 | St. John's reads the Theological-Political Treatise instead.
+newton | Mathematical Principles of Natural Philosophy | Newton, Principia | Newton | 1687 | lat | England | sci | g1 g2 sj | The Rules of Reasoning and the General Scholium, cited here, were added in the later editions.
+locke-treatise | Second Treatise of Government | Locke, Second Treatise | Locke | 1689 | eng | England | soc | g1 g2 sj cc |
+locke-essay | An Essay Concerning Human Understanding | Locke, Essay | Locke | 1689 | eng | England | phil | g1 g2 |
+sor-juana | Reply to Sor Filotea || Sor Juana Inés de la Cruz | 1691 | spa | New Spain | phil ||
+basho | The Narrow Road to the Deep North | Narrow Road | Bashō | 1694 | jpn | Japan | lit | ec |
+berkeley | A Treatise Concerning the Principles of Human Knowledge | Berkeley, Principles | Berkeley | 1710 | eng | Ireland | phil | g1 g2 |
+leibniz | Monadology || Leibniz | 1714 | fra | Germany | phil | sj | The Great Books set omits Leibniz.
+swift | Gulliver's Travels || Swift | 1726 | eng | Ireland | lit | g1 g2 sj |
+hume | An Enquiry Concerning Human Understanding | Hume, Enquiry | Hume | 1748 | eng | Scotland | phil | g1 g2 hc | St. John's reads the Treatise of Human Nature instead.
+montesquieu | The Spirit of the Laws | Spirit of the Laws | Montesquieu | 1748 | fra | France | soc | g1 g2 |
+rousseau-inequality | Discourse on the Origin of Inequality | Rousseau, Inequality | Rousseau | 1755 | fra | Geneva | soc | g1 g2 sj cc hc |
+voltaire | Candide || Voltaire | 1759 | fra | France | lit | g2 |
+rousseau-contract | The Social Contract | Social Contract | Rousseau | 1762 | fra | Geneva | soc | g1 g2 sj cc |
+smith | The Wealth of Nations | Wealth of Nations | Adam Smith | 1776 | eng | Scotland | soc | g1 g2 sj cc hc |
+declaration | Declaration of Independence || Jefferson and the Continental Congress | 1776 | eng | United States | soc | g1 g2 sj cc hc |
+gibbon | The Decline and Fall of the Roman Empire | Gibbon | Gibbon | 1776 | eng | England | soc | g1 g2 |
+kant-pure | Critique of Pure Reason || Kant | 1781 | deu | Prussia | phil | g1 g2 sj |
+kant-groundwork | Groundwork of the Metaphysics of Morals | Kant, Groundwork | Kant | 1785 | deu | Prussia | phil | g1 g2 sj cc hc |
+federalist | The Federalist || Hamilton, Madison and Jay | 1788 | eng | United States | soc | g1 g2 sj |
+burke | Reflections on the Revolution in France | Burke, Reflections | Burke | 1790 | eng | Britain | soc | cc hc |
+wollstonecraft | A Vindication of the Rights of Woman | Vindication | Mary Wollstonecraft | 1792 | eng | Britain | soc | cc |
+wordsworth | The Prelude || Wordsworth | 1805 | eng | England | lit | sj bl | St. John's reads the two-part Prelude of 1799.
+hegel-phenomenology | Phenomenology of Spirit || Hegel | 1807 | deu | Germany | phil | sj |
+faust | Faust || Goethe | 1808 | deu | Germany | lit | g1 g2 hc bl | Part One 1808, Part Two 1832.
+austen | Pride and Prejudice || Jane Austen | 1813 | eng | England | lit | sj cc bl | The 1990 Great Books set prints Emma instead.
+frankenstein | Frankenstein || Mary Shelley | 1818 | eng | England | lit ||
+schopenhauer | The World as Will and Representation | Schopenhauer | Schopenhauer | 1818 | deu | Germany | phil || The Great Books set omits Schopenhauer.
+clausewitz | On War || Clausewitz | 1832 | deu | Prussia | soc ||
+tocqueville | Democracy in America || Tocqueville | 1835 | fra | France | soc | g2 sj cc |
+hegel-history | Lectures on the Philosophy of History | Hegel, Philosophy of History | Hegel | 1837 | deu | Germany | phil | g1 g2 cc |
+emerson | Essays | Emerson, Essays | Emerson | 1841 | eng | United States | phil | hc |
+kierkegaard | Fear and Trembling || Kierkegaard | 1843 | dan | Denmark | phil | g2 sj |
+douglass | Narrative of the Life of Frederick Douglass | Douglass, Narrative | Frederick Douglass | 1845 | eng | United States | soc | sj | St. John's reads Douglass in selected speeches and writings.
+manifesto | The Communist Manifesto | Communist Manifesto | Marx and Engels | 1848 | deu | Germany | soc | g1 g2 cc |
+moby-dick | Moby-Dick || Melville | 1851 | eng | United States | lit | g1 g2 | St. John's reads Benito Cereno instead.
+whitman | Leaves of Grass || Walt Whitman | 1855 | eng | United States | lit | bl |
+darwin | On the Origin of Species | Origin of Species | Darwin | 1859 | eng | England | sci | g1 g2 sj cc hc |
+mill-liberty | On Liberty || John Stuart Mill | 1859 | eng | England | soc | g1 g2 cc hc |
+mill-utilitarianism | Utilitarianism || John Stuart Mill | 1863 | eng | England | soc | g1 g2 |
+lincoln | Gettysburg Address and Second Inaugural | Lincoln, Speeches | Abraham Lincoln | 1863 | eng | United States | soc | sj hc | The Second Inaugural dates from 1865.
+dickinson | Poems | Dickinson, Poems | Emily Dickinson | ~1863 | eng | United States | lit | bl |
+crime-punishment | Crime and Punishment || Dostoevsky | 1866 | rus | Russia | lit | cc |
+capital | Capital, Volume One | Capital | Marx | 1867 | deu | Germany | soc | g1 g2 sj cc |
+war-and-peace | War and Peace || Tolstoy | 1869 | rus | Russia | lit | g1 g2 sj bl |
+middlemarch | Middlemarch || George Eliot | 1871 | eng | England | lit | g2 sj bl |
+dolls-house | A Doll's House || Ibsen | 1879 | nor | Norway | lit | g2 bl |
+karamazov | The Brothers Karamazov | Brothers Karamazov | Dostoevsky | 1880 | rus | Russia | lit | g1 g2 sj |
+huck-finn | Adventures of Huckleberry Finn | Huckleberry Finn | Mark Twain | 1884 | eng | United States | lit | g2 sj |
+nietzsche-bge | Beyond Good and Evil || Nietzsche | 1886 | deu | Germany | phil | g2 sj |
+nietzsche-genealogy | On the Genealogy of Morals | Genealogy of Morals | Nietzsche | 1887 | deu | Germany | phil | cc |
+james-psychology | The Principles of Psychology | James, Psychology | William James | 1890 | eng | United States | sci | g1 g2 sj | St. John's reads the Briefer Course.
+heart-of-darkness | Heart of Darkness || Joseph Conrad | 1899 | eng | Britain | lit | g2 sj |
+freud-dreams | The Interpretation of Dreams | Interpretation of Dreams | Freud | 1900 | deu | Austria | sci | g1 g2 bl |
+du-bois | The Souls of Black Folk | Souls of Black Folk | W. E. B. Du Bois | 1903 | eng | United States | soc | sj cc |
+weber | The Protestant Ethic and the Spirit of Capitalism | Protestant Ethic | Max Weber | 1905 | deu | Germany | soc || The 1990 Great Books set prints other essays by Weber. Entries follow the revised text of 1920.
+james-pragmatism | Pragmatism || William James | 1907 | eng | United States | phil | g2 |
+gandhi | Hind Swaraj || Mohandas K. Gandhi | 1909 | guj | India | soc | cc |
+proust | Swann's Way || Proust | 1913 | fra | France | lit | g2 bl | The 1990 Great Books set prints the "Swann in Love" section.
+kafka | The Metamorphosis | Metamorphosis | Kafka | 1915 | deu | Bohemia | lit | g2 bl |
+einstein | Relativity: The Special and the General Theory | Einstein, Relativity | Einstein | 1916 | deu | Germany | sci | g2 sj |
+dewey | Democracy and Education || John Dewey | 1916 | eng | United States | soc || The 1990 Great Books set prints Experience and Education instead.
+waste-land | The Waste Land || T. S. Eliot | 1922 | eng | England | lit | g2 sj |
+ulysses | Ulysses || James Joyce | 1922 | eng | Ireland | lit | bl | The 1990 Great Books set prints A Portrait of the Artist as a Young Man instead.
+to-the-lighthouse | To the Lighthouse || Virginia Woolf | 1927 | eng | England | lit | g2 cc bl | St. John's reads Mrs. Dalloway instead.
+heidegger | Being and Time || Heidegger | 1927 | deu | Germany | phil | sj | St. John's reads Heidegger in the Basic Writings; the 1990 Great Books set prints "What Is Metaphysics?".
+room | A Room of One's Own || Virginia Woolf | 1929 | eng | England | soc | bl |
+freud-civilization | Civilization and Its Discontents || Freud | 1930 | deu | Austria | soc | g1 g2 cc bl |
+keynes | The General Theory of Employment, Interest and Money | Keynes, General Theory | John Maynard Keynes | 1936 | eng | England | soc | g2 |
+borges | Ficciones || Jorge Luis Borges | 1944 | spa | Argentina | lit | bl |
+second-sex | The Second Sex || Simone de Beauvoir | 1949 | fra | France | phil ||
+orwell | Nineteen Eighty-Four || George Orwell | 1949 | eng | England | lit || The 1990 Great Books set prints Animal Farm instead.
+turing | Computing Machinery and Intelligence | Turing | Alan Turing | 1950 | eng | England | sci ||
+invisible-man | Invisible Man || Ralph Ellison | 1952 | eng | United States | lit ||
+godot | Waiting for Godot || Samuel Beckett | 1953 | fra | France | lit | g2 bl |
+wittgenstein | Philosophical Investigations || Wittgenstein | 1953 | deu | England | phil | g2 |
+heisenberg | Physics and Philosophy || Werner Heisenberg | 1958 | eng | Germany | sci | g2 |
+arendt | The Human Condition || Hannah Arendt | 1958 | eng | United States | soc | cc | The Columbia Core's Arendt selection varies by year.
+achebe | Things Fall Apart || Chinua Achebe | 1958 | eng | Nigeria | lit ||
+fanon | The Wretched of the Earth | Wretched of the Earth | Frantz Fanon | 1961 | fra | Martinique and Algeria | soc | cc |
+kuhn | The Structure of Scientific Revolutions | Kuhn | Thomas Kuhn | 1962 | eng | United States | sci ||
+king | Letter from Birmingham Jail || Martin Luther King Jr. | 1963 | eng | United States | soc ||
+baldwin | The Fire Next Time || James Baldwin | 1963 | eng | United States | soc ||
+garcia-marquez | One Hundred Years of Solitude || Gabriel García Márquez | 1967 | spa | Colombia | lit ||
+rawls | A Theory of Justice || John Rawls | 1971 | eng | United States | soc ||
+foucault | Discipline and Punish || Michel Foucault | 1975 | fra | France | soc | cc |
+morrison | Beloved || Toni Morrison | 1987 | eng | United States | lit || The Columbia Core reads Song of Solomon instead.

@@ -1,0 +1,50 @@
+// About: what the Syntopicon was, what this version changes, and how far to trust it.
+
+import { h } from '../util.js';
+import { db } from '../store.js';
+
+export function mount(root) {
+  const n = (x) => x.toLocaleString();
+  const links = db.treatments.reduce((sum, t) => sum + t.links.length, 0);
+  const added = db.ideas.filter((i) => !i.adler);
+  const strands = db.ideas.reduce((sum, i) => sum + i.strands.length, 0);
+  const langs = new Set(db.lexicon.map((t) => t.lang)).size;
+  const indexed = db.works.filter((w) => db.byWork.has(w.id)).length;
+
+  root.append(h('div.view',
+    h('article.prose',
+      h('h1', 'About this index'),
+
+      h('h2', 'What the Syntopicon was'),
+      h('p', 'In 1952 Encyclopaedia Britannica published Great Books of the Western World in fifty-four volumes. Volumes two and three were the Syntopicon, a word Mortimer Adler coined for “a collection of topics”. He and a large staff at the University of Chicago spent about eight years reading the set and filing passages under 102 Great Ideas, from Angel to World, divided into roughly 3,000 topics and carrying some 163,000 references.'),
+      h('p', 'Its purpose was to let a reader follow one idea across every author in the set. Robert Hutchins and Adler called the exchange between those authors the Great Conversation.'),
+
+      h('h2', 'What this version changes'),
+      h('ul',
+        h('li', h('strong', 'Original-language terms are indexed. '), 'The original was built from English translations and filed under English headings, so ἀρετή, virtus, virtù and 德 were all filed under “Virtue”. Here an entry can cite the terms a book uses, in their own script, and the Terms view searches them with or without accents.'),
+        h('li', h('strong', 'The canon can be changed. '), 'Adler indexed 74 authors, all Western, ending with Freud. The 1990 edition, the St. John’s College program and its Eastern Classics, the Columbia Core, the Harvard Classics and Bloom’s canon each include a different set of books. Here each list can be turned on or off, and any single book can be added or removed. The map, the comparisons and every idea page then show only the books you have included.'),
+        h('li', h('strong', 'Entries state a position. '), 'The Syntopicon told you where an idea is discussed and, on principle, not what is said there. Each entry here states the book’s position in a line and tags it with one or more of the positions that recur under that idea. The tags are what let the site show where two books agree, how long a position was held, and when a new position first appears.'),
+        h('li', h('strong', 'Replies are recorded. '), 'Where a book develops, transforms or rejects an earlier one, the link is kept with a note, so a line of argument can be followed forward and back.'),
+        h('li', h('strong', 'The list of ideas can grow. '), `Adler came to regret leaving Equality out of the 102. It is added here with ${added.length - 1} others needed for the added books: ${added.filter((i) => i.id !== 'equality').map((i) => i.name).join(', ')}.`)),
+
+      h('h2', 'How it was made, and how far to trust it'),
+      h('p', 'The entries were drafted by Claude, an AI model, from its general knowledge of these books. They were not produced by reading the texts line by line, and no human reader has checked them. A script checked the format of each entry: that it names a real book, idea, position and term, and that a reply points to an earlier book. No entry was checked against the text. The short account at the top of each idea’s page, “How the argument developed”, was drafted the same way and separately from the entries, so it sometimes names a book that has no entry under that idea.'),
+      h('ul',
+        h('li', 'A position stated in one line is an interpretation. Many are contested, and a different reader would file some books differently.'),
+        h('li', 'A recorded reply does not always mean the later author read the earlier book. Some replies mark a position that reached the later author through intermediaries, and the note on the reply says so where that is known.'),
+        h('li', 'The passages named in an entry are the places usually cited for the point. Treat them as where to start reading, not as verified references.'),
+        h('li', 'Coverage is selective: each book has entries for the ideas most central to it, usually ten to twenty, not for every idea it touches. A missing entry does not mean the book says nothing on the idea.'),
+        h('li', 'Reading lists change. St. John’s and Columbia revise theirs regularly, and some lists name authors rather than works, so membership here is approximate. Where a list prints a different work by the same author, the book’s page says so.'),
+        h('li', 'Dates for ancient works are conventional, and the time axis gives crowded centuries extra room, so distances on it are not to scale.')),
+      h('p', 'The quickest way to judge the index is to open the page of a book you know well and see whether you agree with the positions it gives.'),
+
+      h('h2', 'How closeness is measured'),
+      h('p', 'Two books are joined on the map when they treat the same ideas. Sharing a rare idea counts for more than sharing a common one, an idea central to both books counts for more than one treated in passing, and taking the same position counts for more again. The map draws only each book’s strongest few ties, which you can raise or lower. Switching to direct replies shows only recorded answers from a later book to an earlier one.'),
+
+      h('h2', 'What is in it now'),
+      h('p', `${n(db.works.length)} books (${n(indexed)} with entries), ${n(db.ideas.length)} ideas divided into ${n(strands)} positions, ${n(db.treatments.length)} entries, ${n(links)} recorded replies, and ${n(db.lexicon.length)} terms in ${langs} languages, across ${db.canons.length} reading lists.`),
+
+      h('h2', 'Extending it'),
+      h('p', 'The index is plain text. Books, ideas, terms and lists are each one line in a file, entries are JSON, and a small script checks them and builds the site’s data. Adding a book takes one line in the book list and a few entries. Adding a reading list takes one line and a tag on each book it includes. The new material then appears in every view.'))));
+  return () => {};
+}

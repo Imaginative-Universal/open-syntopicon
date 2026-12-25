@@ -1,0 +1,2872 @@
+{
+  "works": [
+    {
+      "work": "aristotle-organon",
+      "blurb": "The Categories sorts what can be said of things. The Posterior Analytics states what it takes to know by demonstration from first principles.",
+      "treatments": [
+        {
+          "idea": "science",
+          "weight": 3,
+          "stance": "Science is demonstrated knowledge of what cannot be otherwise.",
+          "note": "We know a thing without qualification when we know its cause and that it cannot be otherwise. Such knowledge comes by demonstration from principles proper to one genus. Proofs do not cross from one genus to another, as from arithmetic to geometry.",
+          "strands": [
+            "demonstrative"
+          ],
+          "terms": [
+            "episteme",
+            "apodeixis"
+          ],
+          "loci": "Post. An. I.2, 71b9-25; I.7, 75a38-b20",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 3,
+          "stance": "Demonstration is deduction from true, primary, immediate premises.",
+          "note": "A demonstration is a syllogism that produces knowledge. Its premises must be true, primary, immediate, better known than the conclusion, prior to it and causes of it. Chapter I.13 separates proof of the fact from proof of the reason why.",
+          "strands": [
+            "demonstration"
+          ],
+          "terms": [
+            "apodeixis",
+            "syllogismos"
+          ],
+          "loci": "Post. An. I.2, 71b17-72a8; I.13, 78a22-b4",
+          "links": []
+        },
+        {
+          "idea": "logic",
+          "weight": 2,
+          "stance": "The syllogism is the form every demonstration takes.",
+          "note": "The treatise assumes the figures of the syllogism and asks which yield knowledge. The first figure is the most scientific, since mathematics and every inquiry into the reason why use it. Later editors named these logical works the Organon, the instrument.",
+          "strands": [
+            "syllogism",
+            "organon"
+          ],
+          "terms": [
+            "syllogismos"
+          ],
+          "loci": "Post. An. I.14, 79a17-32",
+          "links": []
+        },
+        {
+          "idea": "definition",
+          "weight": 3,
+          "stance": "A definition is an account of what a thing is.",
+          "note": "Book II asks how what a thing is can be shown. A definition cannot be demonstrated, yet demonstration makes it plain: thunder is noise of fire quenched in cloud. One hunts definitions by dividing a genus through its differences.",
+          "strands": [
+            "essence",
+            "genus"
+          ],
+          "terms": [
+            "horismos",
+            "logos"
+          ],
+          "loci": "Post. An. II.3-10, 90a35-94a19; II.13, 96a20-97b39",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "Socrates' demand for the one form common to all cases becomes a theory of definition and its tie to proof."
+            },
+            {
+              "to": "plato-phaedrus",
+              "type": "transforms",
+              "note": "Division by kinds is kept as a way to hunt definitions, but it proves nothing."
+            }
+          ]
+        },
+        {
+          "idea": "induction",
+          "weight": 2,
+          "stance": "Universals reach the soul from perception by induction.",
+          "note": "No knowledge of principles is innate. Perception leaves memory, many memories make one experience, and from experience the universal comes to rest in the soul, as a rout ends when one soldier makes a stand. Induction supplies the primary premises.",
+          "strands": [
+            "to-universal"
+          ],
+          "terms": [
+            "epagoge",
+            "katholou",
+            "empeiria"
+          ],
+          "loci": "Post. An. II.19, 99b15-100b17; I.18, 81a38-b9",
+          "links": []
+        },
+        {
+          "idea": "principle",
+          "weight": 2,
+          "stance": "Not everything can be proved. First principles are immediate.",
+          "note": "If every premise needed proof, proof would regress without end or run in a circle. So demonstration starts from indemonstrable principles: axioms common to all sciences, and the definitions and hypotheses proper to each. Intellect, not science, grasps them.",
+          "strands": [
+            "first",
+            "axioms"
+          ],
+          "terms": [
+            "arche",
+            "nous"
+          ],
+          "loci": "Post. An. I.3, 72b5-25; I.10, 76a31-b23; II.19, 100b5-17",
+          "links": []
+        },
+        {
+          "idea": "hypothesis",
+          "weight": 1,
+          "stance": "A hypothesis assumes that something is or is not.",
+          "note": "Among a science's immediate starting points, a thesis that takes one side of a contradiction, saying that something is, is a hypothesis. A definition asserts nothing of the kind. A postulate differs again: it is assumed against the learner's opinion.",
+          "strands": [
+            "postulate"
+          ],
+          "terms": [
+            "hypothesis-gr",
+            "aitema"
+          ],
+          "loci": "Post. An. I.2, 72a14-24; I.10, 76b23-34",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "transforms",
+              "note": "No longer a provisional account tested by its consequences, a hypothesis is a science's fixed assumption that something exists."
+            }
+          ]
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "To know is to grasp the cause and its necessity.",
+          "note": "Knowing differs from the sophist's accidental way of knowing. We know when we have the cause and see the thing cannot be otherwise. Perception gives only the particular here and now, and opinion is of what could be otherwise.",
+          "strands": [
+            "causes"
+          ],
+          "terms": [
+            "episteme",
+            "aitia",
+            "doxa"
+          ],
+          "loci": "Post. An. I.2, 71b9-16; I.31, 87b28-39; I.33, 88b30-89a3",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "transforms",
+              "note": "Meno's tying-down by causal reasoning is kept as demonstration, while recollection gives way to learning from perception."
+            }
+          ]
+        },
+        {
+          "idea": "cause",
+          "weight": 2,
+          "stance": "The middle term of a demonstration states the cause.",
+          "note": "To ask why is to seek a middle term. The moon is eclipsed because the earth comes between. All four kinds of cause, the essence, the necessitating conditions, the first mover and the purpose, are shown through a middle.",
+          "strands": [
+            "four-causes"
+          ],
+          "terms": [
+            "aitia"
+          ],
+          "loci": "Post. An. II.2, 90a5-23; II.11, 94a20-b26",
+          "links": []
+        },
+        {
+          "idea": "being",
+          "weight": 3,
+          "stance": "Primary substance is the individual: this man, this horse.",
+          "note": "Things said without combination signify substance, quantity, quality, relation or one of six other categories. The individual man is neither said of nor present in a subject, so it is substance most of all. Species and genera are secondary substances.",
+          "strands": [
+            "substance"
+          ],
+          "terms": [
+            "ousia",
+            "kategoria"
+          ],
+          "loci": "Cat. 4-5, 1b25-4b19",
+          "links": []
+        },
+        {
+          "idea": "quality",
+          "weight": 2,
+          "stance": "Quality is that by which things are called such-and-such.",
+          "note": "Four kinds are listed: states and conditions, natural capacities, affective qualities such as sweetness or pallor, and shape. Qualities admit contraries and degrees. Their proper mark is that things are called like or unlike in respect of them.",
+          "strands": [
+            "category"
+          ],
+          "terms": [
+            "kategoria",
+            "hexis"
+          ],
+          "loci": "Cat. 8, 8b25-11a38",
+          "links": []
+        },
+        {
+          "idea": "quantity",
+          "weight": 2,
+          "stance": "Quantity is discrete or continuous and has no contrary.",
+          "note": "Number and speech are discrete: their parts share no common boundary. Line, surface, body, time and place are continuous. A quantity has no contrary and admits no more or less. Its proper mark is to be called equal or unequal.",
+          "strands": [
+            "category",
+            "continuous-discrete"
+          ],
+          "terms": [
+            "kategoria"
+          ],
+          "loci": "Cat. 6, 4b20-6a35",
+          "links": []
+        },
+        {
+          "idea": "relation",
+          "weight": 2,
+          "stance": "Relatives are what they are of or toward another.",
+          "note": "Double is double of a half, a slave is slave of a master, knowledge is of the knowable. Relatives reciprocate when properly stated and mostly arise together. Yet the knowable exists before knowledge of it. No primary substance is a relative.",
+          "strands": [
+            "category"
+          ],
+          "terms": [
+            "pros-ti",
+            "kategoria"
+          ],
+          "loci": "Cat. 7, 6a36-8b24",
+          "links": []
+        },
+        {
+          "idea": "opposition",
+          "weight": 2,
+          "stance": "Things are opposed in four ways.",
+          "note": "Opposites are relatives, contraries, privation and possession, or affirmation and negation. Sight and blindness belong to one subject at the natural time. Only affirmation and negation must always divide true and false between them. Some contraries have intermediates and some have none.",
+          "strands": [
+            "logical",
+            "contraries"
+          ],
+          "terms": [
+            "enantion",
+            "steresis"
+          ],
+          "loci": "Cat. 10-11, 11b15-14a25",
+          "links": []
+        },
+        {
+          "idea": "universal",
+          "weight": 2,
+          "stance": "The universal is one thing true of many.",
+          "note": "Demonstration does not need Forms, a one beside the many. It needs one thing truly said of many. Universal proof is better than particular because it shows the cause. Perception is of the particular, while knowledge is of the universal.",
+          "strands": [
+            "in-things"
+          ],
+          "terms": [
+            "katholou"
+          ],
+          "loci": "Post. An. I.11, 77a5-9; I.24, 85b23-86a30; I.31, 87b28-39",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "aristotle-physics",
+      "blurb": "A study of nature as an inner source of change: its principles and causes, then the infinite, place, void, time, the continuum and the unmoved first mover.",
+      "treatments": [
+        {
+          "idea": "nature",
+          "weight": 3,
+          "stance": "Nature is an inner source of motion and rest.",
+          "note": "Animals, plants and the simple bodies have in themselves a source of change and of staying the same. A bed has none as a bed: bury it and what sprouts is wood. Nature is said of matter, but more properly of form.",
+          "strands": [
+            "inner-principle"
+          ],
+          "terms": [
+            "physis",
+            "arche"
+          ],
+          "loci": "II.1, 192b8-193b21",
+          "links": []
+        },
+        {
+          "idea": "change",
+          "weight": 3,
+          "stance": "Motion is the actuality of the potential as such.",
+          "note": "Motion is the actuality of what exists potentially, insofar as it is potential: building is the actuality of the buildable while it is being built. It is in the thing moved. Change occurs in substance, quality, quantity and place.",
+          "strands": [
+            "potency-act"
+          ],
+          "terms": [
+            "kinesis",
+            "dynamis",
+            "entelecheia"
+          ],
+          "loci": "III.1-3, 200b12-202b29; V.1-2",
+          "links": []
+        },
+        {
+          "idea": "cause",
+          "weight": 3,
+          "stance": "To know a thing is to grasp its four causes.",
+          "note": "Why is asked in four ways: that out of which, as bronze of a statue, the form or account, the first source of the change, and that for the sake of which, as health of walking. The student of nature must know all four.",
+          "strands": [
+            "four-causes",
+            "final"
+          ],
+          "terms": [
+            "aitia",
+            "telos",
+            "hyle"
+          ],
+          "loci": "II.3, 194b16-195b30; II.7, 198a14-b9",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "Socrates' complaint that Anaxagoras named only bones and sinews, not the best, grows into a fourfold scheme of causes."
+            }
+          ]
+        },
+        {
+          "idea": "physics",
+          "weight": 3,
+          "stance": "Natural science studies changing things through form and matter.",
+          "note": "Inquiry moves from what is clearer to us toward what is clearer by nature, the principles. The student of nature treats form as the snub is treated, never apart from matter. Nature acts for an end, so the end too is a cause.",
+          "strands": [
+            "principles",
+            "teleological"
+          ],
+          "terms": [
+            "physis",
+            "arche",
+            "eidos"
+          ],
+          "loci": "I.1, 184a10-b14; II.2, 193b22-194b15; II.8, 198b10-199b33",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "transforms",
+              "note": "The Timaeus' likely story about the visible world becomes a science of nature with principles of its own."
+            }
+          ]
+        },
+        {
+          "idea": "chance",
+          "weight": 2,
+          "stance": "Chance is an accidental cause among things done for ends.",
+          "note": "A man goes to market for another reason and meets his debtor. Luck is such a coincidence in what could have been chosen. The spontaneous is wider and covers beasts and lifeless things. Both presuppose nature and intellect as prior causes.",
+          "strands": [
+            "accident"
+          ],
+          "terms": [
+            "tyche",
+            "automaton"
+          ],
+          "loci": "II.4-6, 195b31-198a13",
+          "links": []
+        },
+        {
+          "idea": "necessity",
+          "weight": 1,
+          "stance": "Natural necessity is conditional on the end.",
+          "note": "A wall does not arise because heavy stones sink and light wood rises. If there is to be a saw, it must be of iron. The necessity lies in the matter and runs back from the end, as premises are needed for a conclusion.",
+          "strands": [
+            "hypothetical"
+          ],
+          "terms": [
+            "ananke",
+            "hypothesis-gr",
+            "hyle"
+          ],
+          "loci": "II.9, 199b34-200b8",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "Timaeus' necessity persuaded by intelligence becomes matter required on the hypothesis of an end."
+            }
+          ]
+        },
+        {
+          "idea": "matter",
+          "weight": 2,
+          "stance": "Matter is the subject that underlies every coming to be.",
+          "note": "When an unmusical man becomes musical, the man persists and the lack does not. So coming to be needs a subject, a form and a privation. Matter is not privation: it is non-being only by accident and reaches toward form.",
+          "strands": [
+            "potency"
+          ],
+          "terms": [
+            "hyle",
+            "hypokeimenon",
+            "steresis"
+          ],
+          "loci": "I.7, 189b30-191a22; I.9, 191b35-192a34",
+          "links": []
+        },
+        {
+          "idea": "opposition",
+          "weight": 2,
+          "stance": "The principles of change are contraries and a subject.",
+          "note": "Earlier thinkers all made contraries their principles, and rightly: white comes from not-white, not from anything at random. But contraries do not act on each other. A third thing underlies them, so the principles are two in one sense and three in another.",
+          "strands": [
+            "contraries"
+          ],
+          "terms": [
+            "enantion",
+            "arche"
+          ],
+          "loci": "I.5-7, 188a19-191a22",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "The Phaedo's rule that opposites come from opposites gains a third term, the subject that changes."
+            }
+          ]
+        },
+        {
+          "idea": "infinity",
+          "weight": 2,
+          "stance": "The infinite exists potentially, never as a completed whole.",
+          "note": "No body is actually infinite. Yet magnitudes divide without end, number can always be added to, and time does not run out. The infinite is like a day or the games, always another and another. It always has something outside it.",
+          "strands": [
+            "potential"
+          ],
+          "terms": [
+            "apeiron",
+            "dynamis"
+          ],
+          "loci": "III.4-8, 202b30-208a23; III.6, 206a9-207a14",
+          "links": []
+        },
+        {
+          "idea": "space",
+          "weight": 2,
+          "stance": "Place is the first unmoved boundary of what contains.",
+          "note": "Place is not form, matter or an interval between the walls of a vessel. It is the innermost motionless limit of the containing body, like a vessel that cannot be moved. Each element has its natural place, up or down.",
+          "strands": [
+            "place"
+          ],
+          "terms": [
+            "topos",
+            "chora"
+          ],
+          "loci": "IV.1-5, 208a27-213a11; IV.4, 212a2-21",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "rejects",
+              "note": "Place is not the Timaeus' receptacle, which made it the same as matter. It is the container's boundary."
+            }
+          ]
+        },
+        {
+          "idea": "emptiness",
+          "weight": 1,
+          "stance": "There is no void, apart from bodies or within them.",
+          "note": "Motion needs no void, since bodies can yield place to one another. In a void nothing could move one way rather than another, or stop here rather than there. Speed varies with the medium, and a void would bear no ratio to any.",
+          "strands": [
+            "plenum"
+          ],
+          "terms": [
+            "kenon"
+          ],
+          "loci": "IV.6-9, 213a12-217b28",
+          "links": []
+        },
+        {
+          "idea": "time",
+          "weight": 2,
+          "stance": "Time is the number of motion by before and after.",
+          "note": "Time is not motion, yet not without it: we notice time when we mark a before and after in change. The now divides and joins it, as a point does a line. Whether time could exist with no soul to count is raised.",
+          "strands": [
+            "number"
+          ],
+          "terms": [
+            "chronos",
+            "kinesis"
+          ],
+          "loci": "IV.10-14, 217b29-224a17; IV.11, 219b1-2",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "rejects",
+              "note": "Time is not the revolving heaven or eternity's image. It is what is counted in any change."
+            }
+          ]
+        },
+        {
+          "idea": "quantity",
+          "weight": 2,
+          "stance": "Magnitude, motion and time are continuous, divisible without end.",
+          "note": "Nothing continuous is made of indivisibles: a line is not made of points, nor time of nows. Whatever moves has already moved. Zeno's Achilles and arrow fail because time, like length, is infinitely divisible, though not infinite in extent.",
+          "strands": [
+            "continuous-discrete"
+          ],
+          "terms": [
+            "apeiron"
+          ],
+          "loci": "VI.1-2, 231a21-233b32; VI.9, 239b5-240a18",
+          "links": []
+        },
+        {
+          "idea": "mechanics",
+          "weight": 2,
+          "stance": "Bodies move by nature to their places or by force.",
+          "note": "Earth moves naturally down and fire up. Other motion is forced, and whatever is moved is moved by something. A thrown thing keeps moving because the air passes on the power to move. Speed is proportioned to the mover and the resistance.",
+          "strands": [
+            "natural-violent"
+          ],
+          "terms": [
+            "kinesis",
+            "physis",
+            "topos"
+          ],
+          "loci": "IV.8, 215a1-216a11; VII.5, 249b27-250a28; VIII.10, 266b27-267a20",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "A first mover, itself unmoved, keeps the world in motion.",
+          "note": "Whatever is moved is moved by something, and the series cannot go on without end. Self-movers divide into a moved part and an unmoved part. So there is a first unmoved mover, eternal and without magnitude, causing one continuous circular motion.",
+          "strands": [
+            "mover"
+          ],
+          "terms": [
+            "kinesis",
+            "arche"
+          ],
+          "loci": "VIII.5-6, 256a4-260a19; VIII.10, 266a10-267b26",
+          "links": []
+        },
+        {
+          "idea": "eternity",
+          "weight": 2,
+          "stance": "Motion and time have no beginning and no end.",
+          "note": "A first motion would need an earlier change to bring mover and moved together. Time cannot begin either, since every now is a middle between past and future. Plato alone is named as having generated time. So motion is everlasting.",
+          "strands": [
+            "world-eternal"
+          ],
+          "terms": [
+            "chronos",
+            "kinesis"
+          ],
+          "loci": "VIII.1-2, 250b11-253a21",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "rejects",
+              "note": "Time did not come to be with the heaven. Neither time nor motion ever began."
+            }
+          ]
+        },
+        {
+          "idea": "art",
+          "weight": 1,
+          "stance": "Art imitates nature and completes what nature leaves unfinished.",
+          "note": "If a house grew by nature it would grow as art now builds it, each step for the next. Art either imitates nature or finishes what nature cannot. Nature is like a doctor doctoring himself: the maker is inside the thing.",
+          "strands": [
+            "imitation",
+            "completes"
+          ],
+          "terms": [
+            "techne",
+            "physis",
+            "mimesis"
+          ],
+          "loci": "II.8, 199a8-20; 199b26-32; II.2, 194a21-27",
+          "links": []
+        },
+        {
+          "idea": "evolution",
+          "weight": 1,
+          "stance": "Fit parts arise for an end, not by chance.",
+          "note": "Empedocles is made to say that teeth and other parts arose by coincidence, and that creatures fitly formed survived while man-faced oxen perished. This is rejected: what happens always or for the most part is not chance but for something.",
+          "strands": [
+            "fixity"
+          ],
+          "terms": [
+            "telos",
+            "tyche"
+          ],
+          "loci": "II.8, 198b16-199a8",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "aristotle-rhetoric",
+      "blurb": "A treatise on the art of finding what persuades: proof by argument, by the speaker's character and by the hearer's emotions, followed by style and arrangement.",
+      "treatments": [
+        {
+          "idea": "rhetoric",
+          "weight": 3,
+          "stance": "Rhetoric finds the available means of persuasion in each case.",
+          "note": "Rhetoric is the counterpart of dialectic. Its proofs come from the speaker's character, the hearer's emotion and the argument itself. Three kinds of speech answer three kinds of hearer: deliberative on the useful, forensic on the just, display on the noble.",
+          "strands": [
+            "art"
+          ],
+          "terms": [
+            "pistis",
+            "ethos",
+            "logos"
+          ],
+          "loci": "I.1-3, 1354a1-1359a29",
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "rejects",
+              "note": "Rhetoric is an art with a method, the counterpart of dialectic, not a knack of flattery matched to cookery."
+            },
+            {
+              "to": "plato-phaedrus",
+              "type": "develops",
+              "note": "Supplies the art the Phaedrus asked for: kinds of argument fitted to kinds of hearer and their emotions."
+            }
+          ]
+        },
+        {
+          "idea": "emotion",
+          "weight": 3,
+          "stance": "Emotions alter judgment and rest on how things appear.",
+          "note": "Emotions are what change people so as to alter their judgments, with pain or pleasure. Anger is desire for revenge at an apparent slight. Each emotion is analysed by the person's state, its objects and its grounds, from fear and pity to envy.",
+          "strands": [
+            "judgment"
+          ],
+          "terms": [
+            "pathos",
+            "orexis"
+          ],
+          "loci": "II.1-11, 1378a19-1388b30",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "develops",
+              "note": "Achilles' anger at being slighted, sweeter than dripping honey, is quoted to define anger."
+            }
+          ]
+        },
+        {
+          "idea": "dialectic",
+          "weight": 2,
+          "stance": "Rhetoric and dialectic argue both sides from common opinions.",
+          "note": "Neither belongs to a definite science. Both can argue opposite conclusions, start from what people accept, and draw on topics common to every subject, such as the more and the less. The more a speaker uses special principles, the more he leaves rhetoric.",
+          "strands": [
+            "probable"
+          ],
+          "terms": [
+            "dialektike",
+            "endoxa",
+            "topos"
+          ],
+          "loci": "I.1, 1354a1-11; 1355a29-b21; I.2, 1358a2-35",
+          "links": [
+            {
+              "to": "plato-phaedrus",
+              "type": "transforms",
+              "note": "Dialectic stays rhetoric's partner, but as argument from accepted opinions, not collection and division toward Forms."
+            }
+          ]
+        },
+        {
+          "idea": "logic",
+          "weight": 2,
+          "stance": "The enthymeme is a rhetorical syllogism, the example an induction.",
+          "note": "Persuasion proves or seems to prove. The enthymeme reasons from likelihoods and signs, with premises few and often left unsaid, since the hearer supplies them. The example argues from like to like. Chapter II.23 lists twenty-eight topics for enthymemes.",
+          "strands": [
+            "syllogism"
+          ],
+          "terms": [
+            "syllogismos",
+            "enthymema",
+            "epagoge"
+          ],
+          "loci": "I.2, 1356a35-1358a2; II.20-24",
+          "links": []
+        },
+        {
+          "idea": "opinion",
+          "weight": 1,
+          "stance": "Whoever guesses well at likelihoods guesses well at truth.",
+          "note": "The true and what resembles it are seen by the same capacity, and people have a natural bent toward truth. Rhetoric's premises are likelihoods, what happens for the most part among things that could be otherwise, since deliberation concerns such things.",
+          "strands": [
+            "probable"
+          ],
+          "terms": [
+            "eikos",
+            "endoxa"
+          ],
+          "loci": "I.1, 1355a14-18; I.2, 1357a22-b1",
+          "links": []
+        },
+        {
+          "idea": "sign",
+          "weight": 1,
+          "stance": "Some signs prove necessarily, but most only suggest.",
+          "note": "A sign relates to its conclusion as particular to universal or the reverse. Fever shows illness and milk shows a birth: such a necessary sign is a tekmerion. That Socrates was wise and just is a refutable sign that the wise are just.",
+          "strands": [
+            "natural-conventional"
+          ],
+          "terms": [
+            "semeion"
+          ],
+          "loci": "I.2, 1357b1-25",
+          "links": [
+            {
+              "to": "hippocrates",
+              "type": "develops",
+              "note": "Medical symptoms supply the model cases: fever signals illness, and a necessary sign earns the name tekmerion."
+            }
+          ]
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Good style is clear, fitting and alive with metaphor.",
+          "note": "The virtue of style is clarity without meanness, suited to the subject. Metaphor above all gives clearness, charm and strangeness, and cannot be learned from another. Lively sayings teach us something quickly and set things before the eyes in action.",
+          "strands": [
+            "poetic"
+          ],
+          "terms": [
+            "metaphora",
+            "energeia"
+          ],
+          "loci": "III.2, 1404b1-1405a13; III.10-11, 1410b6-1412a10",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Beside written law stands a common law by nature.",
+          "note": "Law is particular, written by each city, or common, according to nature. Antigone's burial of Polyneices is cited as just by nature. Equity makes up for the gaps of the written law and looks to the lawgiver's intent, not his words.",
+          "strands": [
+            "natural",
+            "spirit-letter"
+          ],
+          "terms": [
+            "nomos",
+            "physis",
+            "epieikeia"
+          ],
+          "loci": "I.10, 1368b7-9; I.13, 1373b1-1374b23; I.15, 1375a27-b8",
+          "links": [
+            {
+              "to": "antigone",
+              "type": "develops",
+              "note": "Antigone's appeal to unwritten, everlasting laws is quoted as the model argument from a law common by nature."
+            }
+          ]
+        },
+        {
+          "idea": "happiness",
+          "weight": 1,
+          "stance": "All deliberation aims at happiness and its parts.",
+          "note": "For the adviser's use happiness is defined loosely: doing well with virtue, or self-sufficiency, or the pleasantest secure life, or thriving in property and body. Its parts are listed: good birth, friends, wealth, children, health, honor, good luck and virtue.",
+          "strands": [
+            "activity",
+            "fortune"
+          ],
+          "terms": [
+            "eudaimonia",
+            "autarkeia"
+          ],
+          "loci": "I.5, 1360b4-1362a14",
+          "links": []
+        },
+        {
+          "idea": "constitution",
+          "weight": 1,
+          "stance": "Each regime has its own end, which advisers must know.",
+          "note": "Four regimes are listed: democracy, oligarchy, aristocracy and monarchy. Democracy aims at freedom, oligarchy at wealth, aristocracy at education and what the law prescribes, tyranny at the ruler's protection. A speaker persuades best who knows the character of each.",
+          "strands": [
+            "regime"
+          ],
+          "terms": [
+            "politeia",
+            "telos"
+          ],
+          "loci": "I.8, 1365b21-1366a16",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 1,
+          "stance": "To love is to wish another good for his sake.",
+          "note": "Friendly feeling is wishing for someone what one thinks good, for that person's sake and not one's own, and doing it as far as one can. A friend shares our pleasures and pains. Enmity and hatred are analysed as its opposites.",
+          "strands": [
+            "friendship"
+          ],
+          "terms": [
+            "philia"
+          ],
+          "loci": "II.4, 1380b35-1382a19",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 1,
+          "stance": "Shame is pain at what seems to bring disrepute.",
+          "note": "Shame concerns evils, past, present or future, that seem to dishonor us. We feel it before those whose opinion we respect, who admire us or are our rivals, and more when we must live in their sight. Shamelessness is indifference to these.",
+          "strands": [
+            "shame"
+          ],
+          "terms": [
+            "doxa"
+          ],
+          "loci": "II.6, 1383b12-1385a15",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "aristotle-poetics",
+      "blurb": "An analysis of poetry as imitation, centered on tragedy: its plot and characters, its effect through pity and fear, and what makes the best kind.",
+      "treatments": [
+        {
+          "idea": "poetry",
+          "weight": 3,
+          "stance": "Tragedy imitates a complete action, and plot is its soul.",
+          "note": "Tragedy imitates a serious and complete action, acted not narrated. Plot, the arrangement of events, is its first principle and character comes second. Because the poet tells what would happen by likelihood or necessity, poetry is more philosophical than history.",
+          "strands": [
+            "imitation",
+            "tragedy",
+            "truer"
+          ],
+          "terms": [
+            "mimesis",
+            "mythos",
+            "poiesis"
+          ],
+          "loci": "6, 1449b21-1450b20; 9, 1451a36-b11",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "rejects",
+              "note": "Tragedy is defended, not banished: imitation teaches, and arousing pity and fear is its proper work."
+            }
+          ]
+        },
+        {
+          "idea": "art",
+          "weight": 3,
+          "stance": "Imitation is natural to humans and gives pleasure in learning.",
+          "note": "Epic, tragedy, comedy, dithyramb and most flute and lyre music are all imitations. They differ in medium, object and manner. Humans are the most imitative animals and learn first by imitating. We enjoy accurate likenesses even of corpses, because we learn from them.",
+          "strands": [
+            "imitation"
+          ],
+          "terms": [
+            "mimesis",
+            "poiesis"
+          ],
+          "loci": "1-4, 1447a13-1448b24",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "Imitation stays the genus of poetry and painting, but it is a natural way of learning, not deception."
+            }
+          ]
+        },
+        {
+          "idea": "emotion",
+          "weight": 3,
+          "stance": "Tragedy accomplishes through pity and fear their catharsis.",
+          "note": "Pity is for one who suffers undeservedly, fear for one like ourselves. The plot itself should stir them, without spectacle, best when kin harm kin in ignorance. Catharsis is named once in the definition and nowhere explained in the text we have.",
+          "strands": [
+            "catharsis"
+          ],
+          "terms": [
+            "katharsis",
+            "pathos"
+          ],
+          "loci": "6, 1449b24-28; 13-14, 1452b28-1454a15",
+          "links": [
+            {
+              "to": "medea",
+              "type": "develops",
+              "note": "Medea's knowing murder of her children is cited as one mode of tragic deed, ranked below acts done in ignorance."
+            }
+          ]
+        },
+        {
+          "idea": "recognition",
+          "weight": 2,
+          "stance": "Recognition is a change from ignorance to knowledge.",
+          "note": "Recognition turns persons marked for good or bad fortune toward love or enmity. It is finest when it coincides with reversal, as in the Oedipus. Recognition by tokens such as Odysseus' scar is least artful. Best is one that arises from the events themselves.",
+          "strands": [
+            "scene"
+          ],
+          "terms": [
+            "anagnorisis",
+            "peripeteia"
+          ],
+          "loci": "11, 1452a22-b8; 16, 1454b19-1455a21",
+          "links": [
+            {
+              "to": "odyssey",
+              "type": "develops",
+              "note": "The nurse knowing Odysseus by his scar is the stock case of recognition by tokens."
+            }
+          ]
+        },
+        {
+          "idea": "history",
+          "weight": 1,
+          "stance": "History tells what happened, poetry what would happen.",
+          "note": "Herodotus put into verse would still be history. The historian relates particulars, such as what Alcibiades did or suffered. The poet relates the kind of thing a certain kind of person would say or do, and so speaks more of universals.",
+          "strands": [
+            "particular"
+          ],
+          "terms": [
+            "historia",
+            "katholou"
+          ],
+          "loci": "9, 1451a36-b11",
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "transforms",
+              "note": "Herodotus' inquiry is taken as the type of history: a record of particulars, whatever its form."
+            }
+          ]
+        },
+        {
+          "idea": "sin",
+          "weight": 1,
+          "stance": "The tragic fall comes from a great error, not wickedness.",
+          "note": "The best tragic figure is neither outstanding in virtue nor villainous. He is someone of high repute, like Oedipus or Thyestes, who passes from good fortune to bad through some great mistake. The fall of a wholly good man would only shock.",
+          "strands": [
+            "ignorance"
+          ],
+          "terms": [
+            "hamartia"
+          ],
+          "loci": "13, 1452b34-1453a17",
+          "links": [
+            {
+              "to": "oedipus",
+              "type": "transforms",
+              "note": "Oedipus' ruin is read as the result of a great error, not of pollution or wickedness."
+            }
+          ]
+        },
+        {
+          "idea": "happiness",
+          "weight": 1,
+          "stance": "Happiness and misery lie in action, not in character.",
+          "note": "Tragedy imitates action and life, not persons. People are of a certain sort by their characters, but happy or the reverse by what they do. So the agents take on character for the sake of the action, and plot outranks character.",
+          "strands": [
+            "activity"
+          ],
+          "terms": [
+            "praxis",
+            "eudaimonia",
+            "ethos"
+          ],
+          "loci": "6, 1450a15-23",
+          "links": []
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Mastery of metaphor is the mark of natural gift.",
+          "note": "Metaphor applies a name belonging to something else, from genus to species, species to genus, species to species, or by analogy. Good diction is clear without being flat, mixing ordinary words with rare ones. Metaphor alone cannot be learned from others.",
+          "strands": [
+            "poetic"
+          ],
+          "terms": [
+            "metaphora"
+          ],
+          "loci": "21, 1457b6-33; 22, 1458a18-1459a8",
+          "links": []
+        },
+        {
+          "idea": "same-other",
+          "weight": 1,
+          "stance": "To make good metaphors is to see likeness.",
+          "note": "In metaphor by analogy the second term is to the first as the fourth to the third. Old age is to life as evening to day, so evening is the old age of day. A good eye for metaphor is an eye for resemblance.",
+          "strands": [
+            "analogy"
+          ],
+          "terms": [
+            "metaphora",
+            "analogia"
+          ],
+          "loci": "21, 1457b16-33; 22, 1459a5-8",
+          "links": []
+        },
+        {
+          "idea": "beauty",
+          "weight": 1,
+          "stance": "Beauty lies in magnitude and order.",
+          "note": "A beautiful thing, animal or any whole made of parts, needs its parts ordered and a size the eye can take in. A creature a thousand miles long would lose its unity for the viewer. So a plot needs a length that memory can hold.",
+          "strands": [
+            "form"
+          ],
+          "terms": [
+            "kalon"
+          ],
+          "loci": "7, 1450b34-1451a15",
+          "links": []
+        },
+        {
+          "idea": "chance",
+          "weight": 1,
+          "stance": "Even chance events strike most when they seem designed.",
+          "note": "Pity and fear are strongest when events come unexpectedly yet because of one another. Mere coincidences amaze most when they look purposed, as when the statue of Mitys at Argos fell on his murderer. Plots of this kind are finer.",
+          "strands": [
+            "accident"
+          ],
+          "terms": [
+            "tyche"
+          ],
+          "loci": "9, 1452a1-11",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "aristotle-de-anima",
+      "blurb": "An inquiry into soul as the form of a living body, moving through its powers in order: nutrition, perception, imagination, intellect and desire.",
+      "treatments": [
+        {
+          "idea": "soul",
+          "weight": 3,
+          "stance": "Soul is the first actuality of a natural organic body.",
+          "note": "Soul is substance as form of a natural body that has life potentially. If the eye were an animal, sight would be its soul. So soul is not separable from body, unless some part of it is the actuality of no bodily part.",
+          "strands": [
+            "form-of-body"
+          ],
+          "terms": [
+            "psyche",
+            "entelecheia",
+            "eidos"
+          ],
+          "loci": "II.1, 412a3-413a10",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "rejects",
+              "note": "Soul is not a separate thing lodged in a body. It is the body's own form and actuality."
+            },
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "The Republic's three parts become a series of capacities, with desire running through all of them."
+            }
+          ]
+        },
+        {
+          "idea": "life-death",
+          "weight": 2,
+          "stance": "To live is, at the least, to nourish oneself.",
+          "note": "Living is said in many ways: thought, perception, movement, nutrition and growth. The nutritive power alone can exist without the others and belongs to plants. Its work is to reproduce, so that mortal things share in the eternal by leaving another like themselves.",
+          "strands": [
+            "soul-life"
+          ],
+          "terms": [
+            "psyche"
+          ],
+          "loci": "II.2, 413a20-b13; II.4, 415a22-b7",
+          "links": []
+        },
+        {
+          "idea": "sense",
+          "weight": 3,
+          "stance": "Sense receives sensible forms without the matter.",
+          "note": "Perception is being affected: the sense becomes like its object. It takes on form without matter, as wax takes the signet's design without the iron or gold. Each sense has proper objects about which it does not err. Motion, number and shape are common.",
+          "strands": [
+            "reception",
+            "qualities"
+          ],
+          "terms": [
+            "aisthesis",
+            "eidos"
+          ],
+          "loci": "II.5-6, 416b32-418a25; II.12, 424a17-28",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "rejects",
+              "note": "The senses are not deceivers to flee: each is true of its own proper object."
+            }
+          ]
+        },
+        {
+          "idea": "mind",
+          "weight": 3,
+          "stance": "Intellect is potentially all thinkable things, actually none before thinking.",
+          "note": "The part of soul that thinks must be unmixed with body, having no nature but capacity, like a tablet with nothing yet written on it. A second intellect makes all things actual, as light makes colors. It is separate, unaffected and in essence activity.",
+          "strands": [
+            "intellect",
+            "separable"
+          ],
+          "terms": [
+            "nous",
+            "dynamis",
+            "energeia"
+          ],
+          "loci": "III.4-5, 429a10-430a25",
+          "links": []
+        },
+        {
+          "idea": "immortality",
+          "weight": 1,
+          "stance": "Only the intellect that makes is immortal and eternal.",
+          "note": "Once separated, this intellect alone is just what it is, and it alone is deathless and everlasting. We do not remember, because it is unaffected, while the intellect that is affected perishes. Chapter I.4 adds that intellect seems not to be destroyed.",
+          "strands": [
+            "intellect"
+          ],
+          "terms": [
+            "nous"
+          ],
+          "loci": "III.5, 430a17-25; I.4, 408b18-29",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "transforms",
+              "note": "The Phaedo's deathless soul narrows to the active intellect alone, which carries no memory with it."
+            }
+          ]
+        },
+        {
+          "idea": "memory",
+          "weight": 2,
+          "stance": "Imagination is a motion arising from actual perception.",
+          "note": "Imagination differs from perception, which is true of its proper objects, and from belief, which involves conviction. It is a movement left by perception in act, and its images persist and can be false. The soul never thinks without an image.",
+          "strands": [
+            "image"
+          ],
+          "terms": [
+            "phantasia",
+            "aisthesis"
+          ],
+          "loci": "III.3, 427b14-429a9; III.7, 431a14-17; III.8, 432a3-10",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "Desire moves the animal, and thought moves only with it.",
+          "note": "What moves an animal from place to place is desire together with practical thought or imagination. The object of desire moves without being moved. Dividing the soul into three scatters desire, since wish is in the reasoning part and appetite and spirit in the other.",
+          "strands": [
+            "appetite"
+          ],
+          "terms": [
+            "orexis",
+            "epithymia",
+            "thymos"
+          ],
+          "loci": "III.9-11, 432a15-434a21",
+          "links": []
+        },
+        {
+          "idea": "animal",
+          "weight": 2,
+          "stance": "Perception makes the animal, and touch comes first.",
+          "note": "The powers of soul form a series like the figures, each containing the one before. Plants have nutrition only. Animals add perception, and all have at least touch, without which none can live. Some add movement, and a few reasoning.",
+          "strands": [
+            "kinds",
+            "continuity"
+          ],
+          "terms": [
+            "aisthesis",
+            "psyche"
+          ],
+          "loci": "II.2-3, 413b1-415a13; III.12-13",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "The soul is in a way all things.",
+          "note": "Knowledge in act is the same as its object. Not the stone but its form is in the soul, so intellect is a form of forms as the hand is a tool of tools. Yet without perception no one could learn or understand anything.",
+          "strands": [
+            "senses"
+          ],
+          "terms": [
+            "episteme",
+            "eidos",
+            "nous"
+          ],
+          "loci": "III.8, 431b20-432a10; III.4, 430a3-5",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "rejects",
+              "note": "The forms known are not separate: they are in sensible things and reach the soul through perception."
+            }
+          ]
+        },
+        {
+          "idea": "emotion",
+          "weight": 1,
+          "stance": "The passions of soul are accounts in matter.",
+          "note": "Anger, fear, pity and joy all involve the body. So a student of nature defines anger as a boiling of blood around the heart, a dialectician as desire to return pain. The full account states the form in this kind of matter.",
+          "strands": [
+            "bodily"
+          ],
+          "terms": [
+            "pathos",
+            "logos",
+            "hyle"
+          ],
+          "loci": "I.1, 403a3-b19",
+          "links": []
+        },
+        {
+          "idea": "definition",
+          "weight": 1,
+          "stance": "A definition should show the cause, not only the fact.",
+          "note": "The inquiry opens by asking how to reach what soul is. Knowing the essence helps explain the attributes, and the attributes help toward the essence. A proper definition, like that of squaring by the mean proportional, reveals the reason and not just the result.",
+          "strands": [
+            "essence"
+          ],
+          "terms": [
+            "horismos",
+            "aitia"
+          ],
+          "loci": "I.1, 402a10-403a2; II.2, 413a11-20",
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "The Analytics' rule that a definition displays the cause is applied to the hard case of soul."
+            }
+          ]
+        },
+        {
+          "idea": "judgment",
+          "weight": 1,
+          "stance": "Falsehood arises only where thoughts are combined.",
+          "note": "Thinking of indivisibles admits no falsehood. Truth and falsity come with a putting together of thoughts as one, as in thinking that Cleon is pale. Saying something of something is always true or false, while grasping what a thing is is not.",
+          "strands": [
+            "proposition"
+          ],
+          "terms": [
+            "aletheia"
+          ],
+          "loci": "III.6, 430a26-b30",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "aristotle-metaphysics",
+      "blurb": "The search for wisdom as knowledge of first causes: being as being, substance as form, potency and act, and an unmoved mover that is thought thinking itself.",
+      "treatments": [
+        {
+          "idea": "metaphysics",
+          "weight": 3,
+          "stance": "One science studies being as being and its first causes.",
+          "note": "The special sciences cut off a part of being. First philosophy studies being as being and what belongs to it as such. If there is an unchanging, separate substance, this science is theology, and it is universal because it is first.",
+          "strands": [
+            "first-philosophy",
+            "theology"
+          ],
+          "terms": [
+            "to-on",
+            "prote-philosophia"
+          ],
+          "loci": "IV.1, 1003a21-32; VI.1, 1025b3-1026a32",
+          "links": []
+        },
+        {
+          "idea": "being",
+          "weight": 3,
+          "stance": "Being is said in many ways, all referred to substance.",
+          "note": "As everything healthy is so called with reference to health, whatever is is so called with reference to substance. Hence the old question, what is being, is the question what is substance. Book VII tests four candidates: essence, universal, genus and subject.",
+          "strands": [
+            "many-senses",
+            "substance"
+          ],
+          "terms": [
+            "to-on",
+            "ousia"
+          ],
+          "loci": "IV.2, 1003a33-b19; VII.1-3, 1028a10-1029a34",
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "The Categories' individual substance is analysed into matter and form, and form becomes primary substance."
+            }
+          ]
+        },
+        {
+          "idea": "form",
+          "weight": 3,
+          "stance": "Form is each thing's substance, not a separate Idea.",
+          "note": "Separate Forms explain neither motion nor knowledge, and to call them patterns in which things share is empty talk and poetic metaphor. Form is the cause by which matter is a definite thing, as the syllable is more than its letters.",
+          "strands": [
+            "immanent"
+          ],
+          "terms": [
+            "eidos",
+            "ousia",
+            "to-ti-en-einai"
+          ],
+          "loci": "I.9, 990a33-993a10; VII.17, 1041a6-b33",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "rejects",
+              "note": "The Phaedo's Forms as causes of being and becoming are named and denied: nothing arises without a mover."
+            }
+          ]
+        },
+        {
+          "idea": "god",
+          "weight": 3,
+          "stance": "God is thinking that thinks itself and moves as beloved.",
+          "note": "There must be an eternal substance whose very being is activity, or motion could fail. It moves as the object of desire and thought moves, without being moved. Its life is the best we enjoy briefly. Its thinking is a thinking of thinking.",
+          "strands": [
+            "mover"
+          ],
+          "terms": [
+            "nous",
+            "energeia"
+          ],
+          "loci": "XII.6-7, 1071b3-1073a13; XII.9, 1074b15-35",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "The unmoved first mover of Physics VIII becomes a living intellect that moves as final cause."
+            },
+            {
+              "to": "plato-timaeus",
+              "type": "rejects",
+              "note": "No craftsman god plans or makes the world. God only thinks, and the heavens have always moved."
+            }
+          ]
+        },
+        {
+          "idea": "cause",
+          "weight": 2,
+          "stance": "Wisdom seeks the first causes, and they are four.",
+          "note": "Book I reviews earlier thinkers by the four causes. The first philosophers saw only matter, some added a source of motion, the Platonists glimpsed form, and none stated the final cause clearly. Book II shows that no chain of causes is infinite.",
+          "strands": [
+            "four-causes",
+            "first-cause"
+          ],
+          "terms": [
+            "aitia",
+            "arche"
+          ],
+          "loci": "I.3-10, 983a24-993a27; II.2, 994a1-b31",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "The four causes of Physics II become the measure by which all earlier philosophy is judged."
+            }
+          ]
+        },
+        {
+          "idea": "wisdom",
+          "weight": 2,
+          "stance": "Wisdom is knowledge of first causes, sought for itself.",
+          "note": "All humans by nature desire to know. The wise person knows the causes and the most universal things. Such knowledge began in wonder, serves no further use and is the only free science. It is the most divine, yet not beyond human reach.",
+          "strands": [
+            "highest"
+          ],
+          "terms": [
+            "sophia",
+            "episteme"
+          ],
+          "loci": "I.1-2, 980a21-983a23",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "transforms",
+              "note": "The wisdom Socrates left to the god is claimed for humans: the divine is not jealous."
+            }
+          ]
+        },
+        {
+          "idea": "principle",
+          "weight": 2,
+          "stance": "The firmest principle: nothing both is and is not.",
+          "note": "The same attribute cannot at once belong and not belong to the same thing in the same respect. This cannot be demonstrated, but its denier is refuted once he says something meaningful. One who will say nothing is no better than a plant.",
+          "strands": [
+            "first",
+            "sufficient-reason"
+          ],
+          "terms": [
+            "arche",
+            "elenchos"
+          ],
+          "loci": "IV.3-4, 1005b8-1006a28",
+          "links": []
+        },
+        {
+          "idea": "opposition",
+          "weight": 1,
+          "stance": "Contrariety is the greatest difference within one genus.",
+          "note": "Between contradictories there is no middle: of one subject any one thing must be either affirmed or denied. Contraries are the extremes of a genus, and the primary contrariety is possession and privation. Intermediates are composed of the contraries and lie in the same genus.",
+          "strands": [
+            "logical",
+            "contraries"
+          ],
+          "terms": [
+            "enantion",
+            "steresis"
+          ],
+          "loci": "IV.7, 1011b23-29; X.4, 1055a3-b29; X.7",
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "The four opposites of the Categories are ordered: contradiction is first, and contrariety is a complete privation."
+            }
+          ]
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "To say of what is that it is, is true.",
+          "note": "To say of what is that it is not, or of what is not that it is, is false. Truth lies in thought's combining and dividing, not in things. You are not pale because we truly think so. We speak truly because you are pale.",
+          "strands": [
+            "correspondence"
+          ],
+          "terms": [
+            "aletheia"
+          ],
+          "loci": "IV.7, 1011b25-28; VI.4, 1027b17-1028a5; IX.10, 1051a34-b9",
+          "links": []
+        },
+        {
+          "idea": "change",
+          "weight": 2,
+          "stance": "Actuality is prior to potentiality in account and in substance.",
+          "note": "Potency is a source of change in another or in oneself as other. Against the Megarians, a builder can build while not building. Actuality is known by analogy, as waking to sleeping. It is prior to potency: man begets man, and eternal things are actual.",
+          "strands": [
+            "potency-act"
+          ],
+          "terms": [
+            "dynamis",
+            "energeia",
+            "entelecheia"
+          ],
+          "loci": "IX.1-9, 1045b27-1051a33",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "Potency and act, used to define motion, are carried beyond motion to every kind of being."
+            }
+          ]
+        },
+        {
+          "idea": "matter",
+          "weight": 2,
+          "stance": "Matter is what is potentially a this, not substance alone.",
+          "note": "Strip away every attribute and only matter is left. Yet matter cannot be substance in the chief sense, because substance is separable and a this. Matter is potentially what form makes it actually, and that is why a composite is one thing.",
+          "strands": [
+            "potency"
+          ],
+          "terms": [
+            "hyle",
+            "hypokeimenon",
+            "dynamis"
+          ],
+          "loci": "VII.3, 1028b33-1029a34; VIII.1, 1042a24-b8; VIII.6, 1045a7-b23",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "The underlying subject of Physics I is tested as a candidate for substance and found wanting."
+            }
+          ]
+        },
+        {
+          "idea": "universal",
+          "weight": 2,
+          "stance": "Nothing said universally of many is a substance.",
+          "note": "A substance is peculiar to its thing, while a universal is common. So neither the universal nor the genus is substance. Socrates rightly sought universals for the sake of definition. The mistake was to separate them and call them Ideas.",
+          "strands": [
+            "in-things"
+          ],
+          "terms": [
+            "katholou",
+            "ousia"
+          ],
+          "loci": "VII.13, 1038b1-1039a23; XIII.4, 1078b17-32; XIII.9, 1086a31-b13",
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "transforms",
+              "note": "Species and genera, secondary substances in the Categories, here lose the title of substance."
+            }
+          ]
+        },
+        {
+          "idea": "definition",
+          "weight": 2,
+          "stance": "Definition is the account of the essence.",
+          "note": "Essence is what a thing is said to be in virtue of itself, and only substances have it primarily. A definition is one because the last difference contains the rest: footed, two-footed. Matter and form make a definition one as potency and act.",
+          "strands": [
+            "essence",
+            "genus"
+          ],
+          "terms": [
+            "to-ti-en-einai",
+            "horismos",
+            "logos"
+          ],
+          "loci": "VII.4-6, 1029b1-1032a11; VII.12, 1037b8-1038a35; VIII.6",
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "Definition by genus and difference is kept. Its unity is now explained: the final difference is the form."
+            }
+          ]
+        },
+        {
+          "idea": "one-many",
+          "weight": 1,
+          "stance": "One is said in as many ways as being.",
+          "note": "The one is not a substance apart, as the Pythagoreans and Plato held. To be one is to be indivisible, and above all to be the first measure of a kind, as the unit measures number. Being and one imply each other.",
+          "strands": [
+            "plural"
+          ],
+          "terms": [
+            "hen",
+            "to-on"
+          ],
+          "loci": "X.1-2, 1052a15-1054a19; IV.2, 1003b22-34",
+          "links": []
+        },
+        {
+          "idea": "mathematics",
+          "weight": 2,
+          "stance": "Mathematical objects are not separate but sensibles taken abstractly.",
+          "note": "The mathematician studies sensible things, but not as sensible: he sets aside weight, heat and motion and keeps quantity and continuity. So numbers and figures exist, though not apart. Mathematics also shows the chief forms of beauty: order, symmetry and definiteness.",
+          "strands": [
+            "abstraction"
+          ],
+          "terms": [
+            "aphairesis"
+          ],
+          "loci": "XIII.2-3, 1076a38-1078b6; XI.3, 1061a28-b3",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "rejects",
+              "note": "Mathematical objects are not a realm of beings between Forms and bodies. They are bodies considered as quantities."
+            }
+          ]
+        },
+        {
+          "idea": "experience",
+          "weight": 1,
+          "stance": "Experience knows the fact, and art knows the cause.",
+          "note": "From perception comes memory, and many memories of the same thing make one experience. Art arises when one universal judgment forms from many notions of experience. For action the experienced often succeed better, yet the artist is wiser because he knows why.",
+          "strands": [
+            "source",
+            "practical"
+          ],
+          "terms": [
+            "empeiria",
+            "techne"
+          ],
+          "loci": "I.1, 980a27-981b9",
+          "links": [
+            {
+              "to": "hippocrates",
+              "type": "develops",
+              "note": "The physician's case, what helped Callias and Socrates, illustrates how art's universal grows from experience."
+            }
+          ]
+        },
+        {
+          "idea": "astronomy",
+          "weight": 1,
+          "stance": "Each heavenly motion has its own unmoved mover.",
+          "note": "Besides the first mover there must be as many unmoved substances as there are motions of the planets. Using the sphere systems of Eudoxus and Callippus, with added counteracting spheres, the count is fifty-five or forty-seven. The number is offered as reasonable, not as proved.",
+          "strands": [
+            "spheres"
+          ],
+          "terms": [],
+          "loci": "XII.8, 1073a14-1074b14",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "The circles of the Same and the Different become nested spheres, each needing an unmoved mover."
+            }
+          ]
+        },
+        {
+          "idea": "element",
+          "weight": 1,
+          "stance": "An element is a first, indivisible constituent.",
+          "note": "Element means the primary component present in a thing and not divisible into other kinds: the letters of speech, the simple bodies, the basic proofs in geometry. A syllable is not just its letters. The cause that makes them one is not an element.",
+          "strands": [
+            "principles"
+          ],
+          "terms": [
+            "stoicheion"
+          ],
+          "loci": "V.3, 1014a26-b15; VII.17, 1041b11-33",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "aristotle-ethics",
+      "blurb": "Lectures on the human good: happiness as activity of soul in accord with virtue, the virtues of character and of thought, friendship, pleasure and contemplation.",
+      "treatments": [
+        {
+          "idea": "happiness",
+          "weight": 3,
+          "stance": "Happiness is activity of soul in accord with virtue.",
+          "note": "The human good is found from the human function, activity of soul with reason, done well over a complete life. It needs some external goods, and great disasters like Priam's can spoil it. Its highest form is contemplation, the activity of intellect.",
+          "strands": [
+            "activity",
+            "contemplation",
+            "fortune"
+          ],
+          "terms": [
+            "eudaimonia",
+            "energeia",
+            "ergon"
+          ],
+          "loci": "I.7, 1097a15-1098a20; I.10; X.7-8",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The function argument of Republic I is reworked: the human work is activity of reason."
+            },
+            {
+              "to": "herodotus",
+              "type": "transforms",
+              "note": "Solon's rule to call no one happy before death is weighed and limited: virtuous activity is stable."
+            }
+          ]
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "The good is that at which all things aim.",
+          "note": "Every art, inquiry and action aims at some good, and the highest is the end of political science. A separate Form of the Good is rejected: good is said in every category, and such a Form could neither be done nor possessed.",
+          "strands": [
+            "end"
+          ],
+          "terms": [
+            "agathon",
+            "telos"
+          ],
+          "loci": "I.1-2, 1094a1-b11; I.6, 1096a11-1097a14",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "rejects",
+              "note": "There is no single Form of the Good. Friends are dear, but truth must be honored first."
+            }
+          ]
+        },
+        {
+          "idea": "virtue",
+          "weight": 3,
+          "stance": "Virtue is a settled state of choosing the mean.",
+          "note": "Virtue of character is a state concerned with choice, lying in a mean relative to us, fixed by reason as the prudent person would fix it. It lies between two vices, of excess and defect. Some acts, like adultery and murder, have no mean.",
+          "strands": [
+            "mean"
+          ],
+          "terms": [
+            "arete",
+            "mesotes",
+            "hexis"
+          ],
+          "loci": "II.5-9, 1105b19-1109b26; II.6, 1106b36-1107a8",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "rejects",
+              "note": "Virtue is not knowledge. It is a trained state of desire that needs prudence."
+            },
+            {
+              "to": "analects",
+              "type": "parallels",
+              "note": "The Master too holds that going too far is as bad as falling short (11.16)."
+            }
+          ]
+        },
+        {
+          "idea": "habit",
+          "weight": 2,
+          "stance": "We become just by doing just acts.",
+          "note": "Virtue of character comes neither by nature nor against it. We are fitted to receive it and are completed by habit, as builders become builders by building. A stone cannot be trained to rise. So it matters greatly how we are habituated from youth.",
+          "strands": [
+            "virtue"
+          ],
+          "terms": [
+            "ethos",
+            "hexis"
+          ],
+          "loci": "II.1-4, 1103a14-1105b18",
+          "links": [
+            {
+              "to": "analects",
+              "type": "parallels",
+              "note": "Analects 17.2 likewise says people are close by nature and set apart by practice."
+            }
+          ]
+        },
+        {
+          "idea": "education",
+          "weight": 1,
+          "stance": "Right education trains pleasure and pain from childhood.",
+          "note": "We should be brought up from youth, as Plato says, to enjoy and be pained by the right things. Argument alone cannot make the many good: the soul must first be prepared by habits, like soil for seed. That needs laws.",
+          "strands": [
+            "habituation"
+          ],
+          "terms": [
+            "paideia",
+            "hedone"
+          ],
+          "loci": "II.3, 1104b3-13; X.9, 1179b4-1180a24",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "Plato's point that the young must learn to love and hate rightly before reason comes is adopted."
+            }
+          ]
+        },
+        {
+          "idea": "prudence",
+          "weight": 3,
+          "stance": "Prudence is true reasoning about what is good to do.",
+          "note": "Prudence is a truthful state, with reason, of acting on human goods. It differs from science, since action concerns what can be otherwise, and from art, since acting is not making. It perceives particulars. No one is good without it, or prudent without virtue.",
+          "strands": [
+            "phronesis"
+          ],
+          "terms": [
+            "phronesis",
+            "praxis"
+          ],
+          "loci": "VI.5, 1140a24-b30; VI.8; VI.12-13, 1143b18-1145a11",
+          "links": []
+        },
+        {
+          "idea": "wisdom",
+          "weight": 2,
+          "stance": "Wisdom joins intellect and science about the highest things.",
+          "note": "Five states reach truth: art, science, prudence, wisdom and intellect. Wisdom is the most exact, knowing principles and what follows from them. Thales and Anaxagoras were wise but not prudent, since what they knew was wonderful and divine but useless for human goods.",
+          "strands": [
+            "highest"
+          ],
+          "terms": [
+            "sophia",
+            "nous",
+            "episteme"
+          ],
+          "loci": "VI.3, 1139b14-18; VI.6-7, 1140b31-1141b23",
+          "links": [
+            {
+              "to": "aristotle-metaphysics",
+              "type": "develops",
+              "note": "The wisdom of Metaphysics I is ranked against prudence: higher in object, yet no guide to action."
+            }
+          ]
+        },
+        {
+          "idea": "courage",
+          "weight": 2,
+          "stance": "Courage holds the mean in fear for the noble's sake.",
+          "note": "The brave person fears what is right to fear and stands firm for the sake of the noble, above all before death in battle. Five likenesses fall short: citizen courage from shame, experience, spirit, hopefulness and ignorance. Courage is painful, yet its end is pleasant.",
+          "strands": [
+            "mean",
+            "battlefield"
+          ],
+          "terms": [
+            "andreia",
+            "kalon",
+            "mesotes"
+          ],
+          "loci": "III.6-9, 1115a6-1117b22",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Hector's dread of Polydamas' reproach is cited as citizen courage: like the true kind, but moved by shame."
+            }
+          ]
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "Temperance is a mean in pleasures of touch and taste.",
+          "note": "Temperance concerns the bodily pleasures we share with animals, chiefly of touch. The self-indulgent pursue them beyond reason, while insensibility is hardly found. In the temperate the appetitive part agrees with reason, as a child should live by its tutor's direction.",
+          "strands": [
+            "mean"
+          ],
+          "terms": [
+            "sophrosyne",
+            "mesotes",
+            "epithymia"
+          ],
+          "loci": "III.10-12, 1117b23-1119b18",
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "transforms",
+              "note": "Socrates' self-rule over pleasures splits in two: temperance has no bad appetites, continence merely masters them."
+            }
+          ]
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Justice is the lawful and the equal, toward another.",
+          "note": "General justice is complete virtue toward others. Particular justice is distributive, by geometric proportion to merit, or corrective, restoring arithmetic equality after a wrong. Reciprocity holds exchange together, with money as measure. Political justice is partly natural and partly legal.",
+          "strands": [
+            "due",
+            "fairness",
+            "natural"
+          ],
+          "terms": [
+            "dikaiosyne",
+            "nomos",
+            "analogia"
+          ],
+          "loci": "V.1-7, 1129a3-1135a15",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "Justice moves from the inner order of the soul to fair dealing with others. Justice toward oneself is only metaphor."
+            }
+          ]
+        },
+        {
+          "idea": "law",
+          "weight": 1,
+          "stance": "Equity corrects law where its generality fails.",
+          "note": "Law speaks universally, but some cases cannot be stated rightly in universal terms. The equitable is just, and better than legal justice, because it says what the lawgiver would have said had he been present. It bends like the Lesbian builders' leaden rule.",
+          "strands": [
+            "spirit-letter"
+          ],
+          "terms": [
+            "epieikeia",
+            "nomos"
+          ],
+          "loci": "V.10, 1137a31-1138a3",
+          "links": [
+            {
+              "to": "aristotle-rhetoric",
+              "type": "develops",
+              "note": "Equity, a speaker's plea in the Rhetoric, is given its ground: law's universality cannot fit every case."
+            }
+          ]
+        },
+        {
+          "idea": "will",
+          "weight": 2,
+          "stance": "Choice is deliberate desire of what is in our power.",
+          "note": "An act is voluntary when its source is in an agent who knows the particulars. We deliberate about means, not ends, and choose what deliberation settles. The incontinent act against choice: passion blocks their knowledge of the particular, as in sleep or drink.",
+          "strands": [
+            "choice",
+            "weakness",
+            "assent"
+          ],
+          "terms": [
+            "prohairesis",
+            "akrasia",
+            "hekousion"
+          ],
+          "loci": "III.1-5, 1109b30-1115a3; VII.1-3, 1145a15-1147b19",
+          "links": [
+            {
+              "to": "medea",
+              "type": "develops",
+              "note": "Medea knowing the evil she does yet ruled by anger is the phenomenon here explained."
+            }
+          ]
+        },
+        {
+          "idea": "reasoning",
+          "weight": 2,
+          "stance": "Thought alone moves nothing. Practical thought aims at action.",
+          "note": "Deliberation works back from an end to what can be done here and now. Its truth is agreement with right desire, and choice is desiring thought or thinking desire. In action a universal premise meets a particular one, and the conclusion is the deed.",
+          "strands": [
+            "practical"
+          ],
+          "terms": [
+            "praxis",
+            "nous",
+            "orexis"
+          ],
+          "loci": "III.3, 1112a18-1113a14; VI.2, 1139a17-b13; VII.3, 1147a24-b5",
+          "links": []
+        },
+        {
+          "idea": "pleasure",
+          "weight": 2,
+          "stance": "Pleasure completes activity like the bloom on youth.",
+          "note": "Pleasure is not a process or a filling up. It is whole at each moment, like seeing, and completes an unimpeded activity as an added end. Pleasures differ in kind as activities do, and those of the good person are the standard.",
+          "strands": [
+            "completion",
+            "ranked"
+          ],
+          "terms": [
+            "hedone",
+            "energeia"
+          ],
+          "loci": "VII.11-14, 1152a36-1154b34; X.1-5, 1172a19-1176a29",
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "rejects",
+              "note": "Pleasure is not the refilling of a lack, as with the leaky jars. It supervenes on activity."
+            }
+          ]
+        },
+        {
+          "idea": "love",
+          "weight": 3,
+          "stance": "Complete friendship joins the good, each for the other's sake.",
+          "note": "Friendship rests on use, pleasure or virtue. Only the last wishes the friend good for himself, and it lasts as long as virtue does. A friend is another self. Even the happy need friends, and cities hold together by friendship more than justice.",
+          "strands": [
+            "friendship",
+            "self-love"
+          ],
+          "terms": [
+            "philia"
+          ],
+          "loci": "VIII.1-4, 1155a3-1157b5; IX.4, 1166a1-b29; IX.8-9",
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "transforms",
+              "note": "Love still aims at the good, but its best form is shared life between equals, not erotic ascent."
+            }
+          ]
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Honor is the greatest external good and virtue's prize.",
+          "note": "The great-souled man thinks himself worthy of great things and is worthy. Honor is his field, yet he takes even honor moderately and scorns it from small people. Honor cannot be the human good, since it depends on those who give it.",
+          "strands": [
+            "prize"
+          ],
+          "terms": [
+            "time-honor",
+            "megalopsychia"
+          ],
+          "loci": "IV.3, 1123a34-1125a35; I.5, 1095b22-30",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Honor remains the prize of excellence, but the great-souled man holds even honor a small thing."
+            }
+          ]
+        },
+        {
+          "idea": "wealth",
+          "weight": 1,
+          "stance": "Wealth is useful, for the sake of something else.",
+          "note": "The money-making life is under constraint, and wealth is only a means. Liberality is the mean in giving and taking. In exchange, coin measures all things as a stand-in for need. It exists by convention, which is why it is called nomisma.",
+          "strands": [
+            "external"
+          ],
+          "terms": [
+            "chrematistike",
+            "nomos"
+          ],
+          "loci": "I.5, 1096a5-10; IV.1; V.5, 1133a19-b28",
+          "links": []
+        },
+        {
+          "idea": "science",
+          "weight": 1,
+          "stance": "Seek only the precision the subject admits.",
+          "note": "The educated person asks for exactness only as far as the matter allows: proofs from a mathematician, likelihood from an orator. Ethics holds for the most part. Science proper is demonstrative and concerns what cannot be otherwise, as the Analytics defined it.",
+          "strands": [
+            "demonstrative",
+            "limits"
+          ],
+          "terms": [
+            "episteme",
+            "apodeixis"
+          ],
+          "loci": "I.3, 1094b11-27; VI.3, 1139b18-36",
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "develops",
+              "note": "Demonstrative science as the Analytics defined it is marked off from prudence, art and the outline ethics allows."
+            }
+          ]
+        },
+        {
+          "idea": "god",
+          "weight": 1,
+          "stance": "The gods' only activity is contemplation.",
+          "note": "It would be absurd for gods to make contracts, face dangers or restrain appetites. Take away action and making, and contemplation remains. So the human activity most akin to this is happiest, and the wise person is dearest to the gods.",
+          "strands": [
+            "mover"
+          ],
+          "terms": [
+            "theoria",
+            "nous"
+          ],
+          "loci": "X.8, 1178b7-32; 1179a22-32",
+          "links": [
+            {
+              "to": "aristotle-metaphysics",
+              "type": "develops",
+              "note": "The self-thinking god of Metaphysics XII becomes the measure of the best human life."
+            }
+          ]
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "The human function is activity of soul with reason.",
+          "note": "As flute-player and eye have a function, so has a human being. It is not mere living or perceiving, which plants and beasts share, but a life of the part that has reason. Each person is intellect most of all, and is political by nature.",
+          "strands": [
+            "rational",
+            "political"
+          ],
+          "terms": [
+            "ergon",
+            "logos",
+            "nous"
+          ],
+          "loci": "I.7, 1097b22-1098a18; X.7, 1177b26-1178a8",
+          "links": []
+        },
+        {
+          "idea": "soul",
+          "weight": 1,
+          "stance": "The soul has a rational and a nonrational part.",
+          "note": "The nonrational part is double. The nutritive has no share in reason. The appetitive and desiring part can listen to reason as to a father, and resists it in the incontinent. Virtues divide accordingly into those of thought and those of character.",
+          "strands": [
+            "tripartite"
+          ],
+          "terms": [
+            "psyche",
+            "logos"
+          ],
+          "loci": "I.13, 1102a5-1103a10",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "The Republic's three parts become two, with desire able to listen to reason."
+            }
+          ]
+        },
+        {
+          "idea": "emotion",
+          "weight": 1,
+          "stance": "Feel at the right time, toward the right people.",
+          "note": "Fear, anger, pity and appetite can be felt too much or too little. To feel them when one should, about the right things, toward the right people, for the right end and in the right way is the mean and best. Mildness governs anger.",
+          "strands": [
+            "trained"
+          ],
+          "terms": [
+            "pathos",
+            "mesotes"
+          ],
+          "loci": "II.5-6, 1105b19-1106b28; IV.5, 1125b26-1126b10",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "aristotle-politics",
+      "blurb": "An inquiry into the city: its natural origin, its citizens and regimes, what preserves and destroys them, and the best constitution with its education.",
+      "treatments": [
+        {
+          "idea": "state",
+          "weight": 3,
+          "stance": "The city exists by nature and for living well.",
+          "note": "Household joins household into village, and villages into a city, which is self-sufficient. It comes to be for life and exists for living well. It is prior by nature to the individual, as whole to part. It is no mere alliance for trade.",
+          "strands": [
+            "natural"
+          ],
+          "terms": [
+            "polis",
+            "autarkeia",
+            "koinonia"
+          ],
+          "loci": "I.1-2, 1252a1-1253a39; III.9, 1280a25-1281a8",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "Keeps the city born of need, but rejects the Republic's utmost unity: a city is a plurality."
+            }
+          ]
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "A human being is by nature a political animal.",
+          "note": "Bees and herds have voice for pleasure and pain. Humans alone have speech, which shows the useful and the harmful, the just and the unjust. One who needs no city is a beast or a god. Homer's man without clan, law or hearth is cited.",
+          "strands": [
+            "political",
+            "rational"
+          ],
+          "terms": [
+            "zoon-politikon",
+            "logos"
+          ],
+          "loci": "I.2, 1253a1-39",
+          "links": []
+        },
+        {
+          "idea": "citizen",
+          "weight": 3,
+          "stance": "A citizen shares in judging and in holding office.",
+          "note": "Citizenship is not residence or birth but sharing in deliberation and judgment. Free equals rule and are ruled in turn. A good citizen's virtue depends on the regime and equals a good man's only in a ruler. The best city makes no mechanic a citizen.",
+          "strands": [
+            "ruling-ruled",
+            "excluded"
+          ],
+          "terms": [
+            "politeia",
+            "arche"
+          ],
+          "loci": "III.1-5, 1274b32-1278b5",
+          "links": []
+        },
+        {
+          "idea": "constitution",
+          "weight": 3,
+          "stance": "The regime is the city's form: its ordering of offices.",
+          "note": "A city is the same while its regime is the same. Three correct forms, kingship, aristocracy and polity, have three deviations: tyranny, oligarchy and democracy. For most cities the best practicable regime is a polity resting on a large middle class.",
+          "strands": [
+            "regime",
+            "mixed"
+          ],
+          "terms": [
+            "politeia"
+          ],
+          "loci": "III.3, 1276b1-13; III.6-7, 1278b6-1279b10; IV.11, 1295a25-1296b12",
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "develops",
+              "note": "The Persian debate on rule by one, few or many grows into a table of correct and deviant regimes."
+            },
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "Regimes are still ranked by ends, but sorted by who rules and for whom, with no fixed order of decay."
+            }
+          ]
+        },
+        {
+          "idea": "government",
+          "weight": 2,
+          "stance": "Right rule aims at the common good, not the rulers'.",
+          "note": "Rule over slaves, household and fellow citizens differs in kind, not in number. Political rule is over the free and equal. Whether one, few or many rule, the regime is correct if it serves the common advantage and deviant if it serves the rulers.",
+          "strands": [
+            "common-good",
+            "forms"
+          ],
+          "terms": [
+            "arche"
+          ],
+          "loci": "I.1, 1252a7-16; I.7, 1255b16-20; III.6-7, 1278b30-1279b10",
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "The Gorgias' test of statesmanship by the good of the ruled becomes the mark dividing correct regimes from deviant."
+            }
+          ]
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Justice gives office by contribution to the city's end.",
+          "note": "The claim to office must rest on what the city is for. If it existed for property, the rich would rightly rule. It exists for noble action, so those who contribute most to that deserve most. The best flutes go to the best players.",
+          "strands": [
+            "due",
+            "fairness"
+          ],
+          "terms": [
+            "dikaiosyne",
+            "telos"
+          ],
+          "loci": "III.9, 1280a7-1281a8; III.12, 1282b14-1283a22",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "develops",
+              "note": "The distributive justice of Ethics V is applied to the question of who should hold office."
+            }
+          ]
+        },
+        {
+          "idea": "equality",
+          "weight": 2,
+          "stance": "Equality is of two kinds, by number and by worth.",
+          "note": "Everyone agrees that justice is equality in proportion to worth, and disputes what worth is. Democrats take equal freedom for equality in everything, and oligarchs take unequal wealth for inequality in everything. Faction everywhere springs from inequality so understood.",
+          "strands": [
+            "proportional"
+          ],
+          "terms": [],
+          "loci": "V.1, 1301a25-1302a8; III.9, 1280a7-25",
+          "links": []
+        },
+        {
+          "idea": "slavery",
+          "weight": 2,
+          "stance": "Some are slaves by nature, though not all who serve.",
+          "note": "A slave is a living tool for action and another's possession. Whoever can perceive reason but not possess it is a slave by nature. Slavery by mere conquest and law is contested. If shuttles wove of themselves, masters would need no slaves.",
+          "strands": [
+            "natural"
+          ],
+          "terms": [
+            "doulos",
+            "physis"
+          ],
+          "loci": "I.3-7, 1253b1-1255b40",
+          "links": []
+        },
+        {
+          "idea": "race",
+          "weight": 1,
+          "stance": "Greeks unite the spirit and intelligence other peoples divide.",
+          "note": "Among barbarians, female and slave hold the same rank, so the poets say Greeks should rule them. Cold Europe breeds spirit without skill, and Asia skill without spirit. The Greek race lies between, is free, and could rule all if united.",
+          "strands": [
+            "barbarian"
+          ],
+          "terms": [
+            "barbaros",
+            "thymos"
+          ],
+          "loci": "I.2, 1252b5-9; VII.7, 1327b18-33",
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "transforms",
+              "note": "The contrast of Greek and barbarian, which Herodotus traced through customs, is hardened into a difference of nature."
+            }
+          ]
+        },
+        {
+          "idea": "family",
+          "weight": 2,
+          "stance": "The household is the city's first part and must remain.",
+          "note": "The household arises from the pairings of male and female, master and slave. It contains three kinds of rule: over slaves, over wife, over children. Sharing wives and children would water down affection. What is common to the most people gets the least care.",
+          "strands": [
+            "household",
+            "patriarchy"
+          ],
+          "terms": [
+            "oikos",
+            "philia"
+          ],
+          "loci": "I.2-3, 1252a24-1253b14; I.12; II.3-4, 1261b16-1262b36",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "rejects",
+              "note": "Republic V's sharing of wives, children and property would dilute affection and care instead of uniting the city."
+            }
+          ]
+        },
+        {
+          "idea": "gender",
+          "weight": 1,
+          "stance": "The male is by nature fitter to command.",
+          "note": "A husband rules his wife politically, but permanently. The slave lacks the deliberative faculty, the woman has it without authority, the child has it undeveloped. So courage and temperance differ in men and women, against what Socrates held. Sophocles on women's silence is quoted.",
+          "strands": [
+            "hierarchy"
+          ],
+          "terms": [
+            "andreia",
+            "sophrosyne"
+          ],
+          "loci": "I.5, 1254b13-14; I.12-13, 1259a37-1260a33",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "rejects",
+              "note": "Against Republic V, the virtues and tasks of men and women are not the same."
+            }
+          ]
+        },
+        {
+          "idea": "wealth",
+          "weight": 2,
+          "stance": "Household acquisition has a limit, and money-making has none.",
+          "note": "Every possession has two uses: a shoe is worn or exchanged. Trade for coin seeks gain without limit, and usury is most against nature, since money breeds money. Property should be privately owned and made common in use, by friends and good laws.",
+          "strands": [
+            "usury",
+            "property",
+            "external"
+          ],
+          "terms": [
+            "chrematistike",
+            "oikos"
+          ],
+          "loci": "I.8-10, 1256a1-1258b8; II.5, 1262b37-1263b29",
+          "links": []
+        },
+        {
+          "idea": "one-many",
+          "weight": 2,
+          "stance": "A city is by nature a plurality, not a unit.",
+          "note": "Socrates wants the city as one as possible. But push unity far enough and the city becomes a household, then one man, and is destroyed. A city needs members different in kind. It should be made one by education, not as harmony reduced to unison.",
+          "strands": [
+            "unity-of-city"
+          ],
+          "terms": [
+            "polis",
+            "paideia"
+          ],
+          "loci": "II.2, 1261a10-b15; II.5, 1263b29-40",
+          "links": []
+        },
+        {
+          "idea": "democracy",
+          "weight": 2,
+          "stance": "Democracy is rule by the free poor for themselves.",
+          "note": "What divides democracy from oligarchy is poverty and wealth, not number. Democracy prizes ruling in turn and living as one likes. Where decrees override law, the people become a many-headed monarch led by demagogues. Yet the many together may judge better than a few.",
+          "strands": [
+            "freedom",
+            "equality"
+          ],
+          "terms": [
+            "demokratia",
+            "eleutheria"
+          ],
+          "loci": "III.8, 1279b11-1280a6; III.11, 1281a39-b21; IV.4, 1291b30-1292a38; VI.2",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "Democracy stays a deviant regime of license, but the many pooled together gain a claim to judge."
+            }
+          ]
+        },
+        {
+          "idea": "oligarchy",
+          "weight": 2,
+          "stance": "Oligarchy is rule by the rich for the rich.",
+          "note": "Oligarchy exists wherever the wealthy rule, few or many. Its kinds run from a moderate property qualification to a hereditary clique above the law. It falls when rulers wrong the multitude or quarrel. A city of rich and poor alone holds masters and slaves.",
+          "strands": [
+            "wealth-rule",
+            "faction",
+            "decay"
+          ],
+          "terms": [
+            "oligarchia"
+          ],
+          "loci": "III.8, 1279b17-1280a6; IV.5-6; IV.11, 1295b13-25; V.6",
+          "links": []
+        },
+        {
+          "idea": "monarchy",
+          "weight": 2,
+          "stance": "Kingship is just only where one surpasses all in virtue.",
+          "note": "Five kinds of kingship are listed, from Spartan generalship to absolute rule. A man as far above others as a god among men cannot be made a part and should be obeyed. Democracies ostracize such men. Otherwise many under law judge better than one.",
+          "strands": [
+            "best",
+            "limited"
+          ],
+          "terms": [
+            "arete"
+          ],
+          "loci": "III.13, 1284a3-b34; III.14-17, 1284b35-1288a32",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "The philosopher-king becomes a limiting case: obey a godlike man if he appears, otherwise let law rule."
+            }
+          ]
+        },
+        {
+          "idea": "tyranny",
+          "weight": 2,
+          "stance": "Tyranny is the worst deviation, ruling for the ruler alone.",
+          "note": "Tyranny joins the vices of oligarchy and democracy and rules unwilling subjects for the ruler's gain. It is kept in two ways. One is Periander's: cut down the outstanding, breed distrust, keep subjects poor and busy. The other is to play the king.",
+          "strands": [
+            "worst",
+            "techniques"
+          ],
+          "terms": [
+            "tyrannis"
+          ],
+          "loci": "IV.10, 1295a1-24; V.10-11, 1310a39-1315b10",
+          "links": [
+            {
+              "to": "herodotus",
+              "type": "develops",
+              "note": "The lopping of the tallest ears of grain, told of Periander and Thrasybulus, becomes the tyrant's standing rule."
+            },
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "The Republic's portrait of the tyrant's soul gives way to an account of how tyrannies are kept."
+            }
+          ]
+        },
+        {
+          "idea": "revolution",
+          "weight": 3,
+          "stance": "Faction springs from competing claims to equality.",
+          "note": "Faction arises when men think their share unequal to their worth. Causes include gain, honor, insolence, fear and contempt, and small occasions set off great changes. Regimes last by guarding the laws in small matters and educating citizens in the spirit of the regime.",
+          "strands": [
+            "stasis"
+          ],
+          "terms": [
+            "stasis"
+          ],
+          "loci": "V.1-4, 1301a19-1304b18; V.8-9, 1307b26-1310a38; V.12",
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "develops",
+              "note": "The stasis Thucydides anatomized at Corcyra is given a general theory of causes and remedies."
+            }
+          ]
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Law is intellect without desire.",
+          "note": "To bid law rule is to bid god and intellect alone rule. A man's rule adds a beast, since appetite and spirit warp even the best. Good laws should be sovereign, and rulers decide only what law cannot state. Law's force comes from habit.",
+          "strands": [
+            "reason",
+            "rule-of-law"
+          ],
+          "terms": [
+            "nomos",
+            "nous"
+          ],
+          "loci": "III.11, 1282b1-13; III.15-16, 1286a7-1287b35; II.8, 1269a8-24",
+          "links": []
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Education must be public, common to all, aimed at leisure.",
+          "note": "Since the city has one end, the training of all citizens should be one and a public concern, as at Sparta. The young learn letters, gymnastic, music and drawing. Music is not for use but for leisure, and it shapes character through imitation.",
+          "strands": [
+            "liberal",
+            "habituation"
+          ],
+          "terms": [
+            "paideia",
+            "schole"
+          ],
+          "loci": "VIII.1-3, 1337a11-1338b8; VIII.5-7",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The Republic's public schooling in music and gymnastic is kept, now directed to the leisure of free citizens."
+            }
+          ]
+        },
+        {
+          "idea": "labor",
+          "weight": 1,
+          "stance": "Mechanical work unfits body and mind for virtue.",
+          "note": "Any task that makes a free person's body or thought useless for virtue is vulgar, as is all paid work that robs the mind of leisure. In the best city citizens are not artisans, traders or farmers, since virtue and politics need leisure.",
+          "strands": [
+            "slavish"
+          ],
+          "terms": [
+            "banausos",
+            "schole"
+          ],
+          "loci": "VII.9, 1328b33-1329a26; VIII.2, 1337b4-21",
+          "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 1,
+          "stance": "War is for the sake of peace.",
+          "note": "Life divides into work and leisure, war and peace, and the lower exists for the higher. Sparta trained only for war and lost its edge once it had an empire. A lawgiver should train citizens to use peace well, not to master neighbors.",
+          "strands": [
+            "just"
+          ],
+          "terms": [
+            "schole"
+          ],
+          "loci": "VII.14-15, 1333a30-1334b5; II.9, 1271b1-10",
+          "links": []
+        }
+      ]
+    }
+  ],
+  "newTerms": [
+    {
+      "id": "horismos",
+      "term": "ὁρισμός",
+      "translit": "horismós",
+      "lang": "grc",
+      "ideas": [
+        "definition"
+      ],
+      "gloss": "A marking of boundaries: the account that fences off what a thing is."
+    },
+    {
+      "id": "to-ti-en-einai",
+      "term": "τὸ τί ἦν εἶναι",
+      "translit": "tò tí ên eînai",
+      "lang": "grc",
+      "ideas": [
+        "definition",
+        "being",
+        "form"
+      ],
+      "gloss": "Literally the what-it-was-to-be: Aristotle's phrase for essence, which Latin turned into quidditas and essentia."
+    },
+    {
+      "id": "pros-ti",
+      "term": "πρός τι",
+      "translit": "prós ti",
+      "lang": "grc",
+      "ideas": [
+        "relation"
+      ],
+      "gloss": "Toward something: Aristotle's name for the relative, a preposition and a pronoun rather than an abstract noun."
+    },
+    {
+      "id": "enantion",
+      "term": "ἐναντίον",
+      "translit": "enantíon",
+      "lang": "grc",
+      "ideas": [
+        "opposition"
+      ],
+      "gloss": "What stands facing: the contrary, the farthest remove within one kind, as distinct from mere contradiction."
+    },
+    {
+      "id": "steresis",
+      "term": "στέρησις",
+      "translit": "stérēsis",
+      "lang": "grc",
+      "ideas": [
+        "opposition",
+        "change",
+        "matter"
+      ],
+      "gloss": "Deprivation: the absence of a form in what could naturally have it. Latin privatio."
+    },
+    {
+      "id": "hypokeimenon",
+      "term": "ὑποκείμενον",
+      "translit": "hypokeímenon",
+      "lang": "grc",
+      "ideas": [
+        "matter",
+        "being"
+      ],
+      "gloss": "What lies under: the subject of predicates and of change. Latin subiectum and substratum."
+    },
+    {
+      "id": "automaton",
+      "term": "τὸ αὐτόματον",
+      "translit": "tò autómaton",
+      "lang": "grc",
+      "ideas": [
+        "chance"
+      ],
+      "gloss": "What happens of itself: the spontaneous, wider than luck, which belongs only to agents who choose."
+    },
+    {
+      "id": "topos",
+      "term": "τόπος",
+      "translit": "tópos",
+      "lang": "grc",
+      "ideas": [
+        "space",
+        "rhetoric",
+        "dialectic"
+      ],
+      "gloss": "Place: where a body is. Also a 'place' where arguments are found, whence topic and commonplace."
+    },
+    {
+      "id": "kenon",
+      "term": "τὸ κενόν",
+      "translit": "tò kenón",
+      "lang": "grc",
+      "ideas": [
+        "emptiness",
+        "space"
+      ],
+      "gloss": "The empty: the atomists' void, which Aristotle denies exists."
+    },
+    {
+      "id": "enthymema",
+      "term": "ἐνθύμημα",
+      "translit": "enthýmēma",
+      "lang": "grc",
+      "ideas": [
+        "rhetoric",
+        "reasoning",
+        "logic"
+      ],
+      "gloss": "A consideration held in mind: the rhetorical syllogism, argued from likelihoods and signs."
+    },
+    {
+      "id": "endoxa",
+      "term": "ἔνδοξα",
+      "translit": "éndoxa",
+      "lang": "grc",
+      "ideas": [
+        "dialectic",
+        "opinion"
+      ],
+      "gloss": "Things held in repute: views accepted by everyone, by most, or by the wise. The premises of dialectic."
+    },
+    {
+      "id": "eikos",
+      "term": "εἰκός",
+      "translit": "eikós",
+      "lang": "grc",
+      "ideas": [
+        "opinion",
+        "rhetoric"
+      ],
+      "gloss": "The likely: what happens for the most part, hence what is plausible in argument and in plot."
+    },
+    {
+      "id": "metaphora",
+      "term": "μεταφορά",
+      "translit": "metaphorá",
+      "lang": "grc",
+      "ideas": [
+        "language",
+        "poetry"
+      ],
+      "gloss": "A carrying-across: the transfer of a name from one thing to another."
+    },
+    {
+      "id": "epieikeia",
+      "term": "ἐπιείκεια",
+      "translit": "epieíkeia",
+      "lang": "grc",
+      "ideas": [
+        "justice",
+        "law"
+      ],
+      "gloss": "Reasonableness: equity, the fairness that corrects a law where its general wording goes wrong."
+    },
+    {
+      "id": "mythos",
+      "term": "μῦθος",
+      "translit": "mŷthos",
+      "lang": "grc",
+      "ideas": [
+        "poetry"
+      ],
+      "gloss": "Story or tale: in the Poetics the plot, the arrangement of the events."
+    },
+    {
+      "id": "peripeteia",
+      "term": "περιπέτεια",
+      "translit": "peripéteia",
+      "lang": "grc",
+      "ideas": [
+        "poetry",
+        "recognition"
+      ],
+      "gloss": "A falling round: the sudden turn of the action to its opposite."
+    },
+    {
+      "id": "orexis",
+      "term": "ὄρεξις",
+      "translit": "órexis",
+      "lang": "grc",
+      "ideas": [
+        "desire",
+        "emotion"
+      ],
+      "gloss": "A reaching-out: Aristotle's general word for desire, covering wish, spirit and appetite."
+    },
+    {
+      "id": "prote-philosophia",
+      "term": "πρώτη φιλοσοφία",
+      "translit": "prṓtē philosophía",
+      "lang": "grc",
+      "ideas": [
+        "metaphysics",
+        "philosophy"
+      ],
+      "gloss": "First philosophy: Aristotle's own name for what editors later called metaphysics."
+    },
+    {
+      "id": "aphairesis",
+      "term": "ἀφαίρεσις",
+      "translit": "aphaíresis",
+      "lang": "grc",
+      "ideas": [
+        "mathematics"
+      ],
+      "gloss": "A taking-away: abstraction, considering a body's quantity apart from its other features."
+    },
+    {
+      "id": "hekousion",
+      "term": "ἑκούσιον",
+      "translit": "hekoúsion",
+      "lang": "grc",
+      "ideas": [
+        "will"
+      ],
+      "gloss": "The willing or voluntary: an act whose source is in an agent who knows what he does."
+    },
+    {
+      "id": "megalopsychia",
+      "term": "μεγαλοψυχία",
+      "translit": "megalopsychía",
+      "lang": "grc",
+      "ideas": [
+        "honor",
+        "virtue"
+      ],
+      "gloss": "Greatness of soul: rightly claiming great honor. Latin magnanimitas, without its modern sense of generosity."
+    },
+    {
+      "id": "koinonia",
+      "term": "κοινωνία",
+      "translit": "koinōnía",
+      "lang": "grc",
+      "ideas": [
+        "state",
+        "family"
+      ],
+      "gloss": "A sharing in common: partnership, community; in the New Testament, fellowship and communion."
+    },
+    {
+      "id": "doulos",
+      "term": "δοῦλος",
+      "translit": "doûlos",
+      "lang": "grc",
+      "ideas": [
+        "slavery"
+      ],
+      "gloss": "Slave: one owned by another. Paul later calls himself a doulos of Christ."
+    },
+    {
+      "id": "oligarchia",
+      "term": "ὀλιγαρχία",
+      "translit": "oligarchía",
+      "lang": "grc",
+      "ideas": [
+        "oligarchy"
+      ],
+      "gloss": "Rule of the few, which in practice means the rich."
+    },
+    {
+      "id": "schole",
+      "term": "σχολή",
+      "translit": "scholḗ",
+      "lang": "grc",
+      "ideas": [
+        "education",
+        "labor"
+      ],
+      "gloss": "Leisure: time free for what is worth doing for itself. The root of 'school'."
+    },
+    {
+      "id": "banausos",
+      "term": "βάναυσος",
+      "translit": "bánausos",
+      "lang": "grc",
+      "ideas": [
+        "labor"
+      ],
+      "gloss": "Of a craftsman at the furnace: mechanical, hence vulgar and unfit for a free man."
+    },
+    {
+      "id": "semeion",
+      "term": "σημεῖον",
+      "translit": "sēmeîon",
+      "lang": "grc",
+      "ideas": [
+        "sign",
+        "medicine",
+        "definition"
+      ],
+      "gloss": "Sign or mark: a symptom to the physician, evidence to the historian, and Euclid's word for a point."
+    },
+    {
+      "id": "aitema",
+      "term": "αἴτημα",
+      "translit": "aítēma",
+      "lang": "grc",
+      "ideas": [
+        "hypothesis",
+        "principle"
+      ],
+      "gloss": "A request: the postulate as something the learner is asked to grant, not a self-evident truth."
+    },
+    {
+      "id": "empeiria",
+      "term": "ἐμπειρία",
+      "translit": "empeiría",
+      "lang": "grc",
+      "ideas": [
+        "experience",
+        "art"
+      ],
+      "gloss": "Experience, and in Plato a mere knack: practice that succeeds without being able to state the cause."
+    },
+    {
+      "id": "chora",
+      "term": "χώρα",
+      "translit": "chṓra",
+      "lang": "grc",
+      "ideas": [
+        "space",
+        "matter"
+      ],
+      "gloss": "Room, land, territory: the receptacle in which becoming takes place, later read as matter or as space."
+    },
+    {
+      "id": "analogia",
+      "term": "ἀναλογία",
+      "translit": "analogía",
+      "lang": "grc",
+      "ideas": [
+        "mathematics",
+        "quantity",
+        "same-other"
+      ],
+      "gloss": "Proportion: equality of ratios, the bond that makes several terms one. English analogy keeps only the likeness."
+    },
+    {
+      "id": "epithymia",
+      "term": "ἐπιθυμία",
+      "translit": "epithymía",
+      "lang": "grc",
+      "ideas": [
+        "desire",
+        "soul",
+        "temperance"
+      ],
+      "gloss": "Appetite: desire set upon food, drink, sex and money. The lowest and largest of the three parts of soul."
+    }
+  ],
+  "newStrands": [
+    {
+      "idea": "necessity",
+      "id": "hypothetical",
+      "label": "Necessary only if the end is to be"
+    },
+    {
+      "idea": "emptiness",
+      "id": "plenum",
+      "label": "No void: the world is full"
+    },
+    {
+      "idea": "immortality",
+      "id": "intellect",
+      "label": "Only the intellect is immortal"
+    },
+    {
+      "idea": "history",
+      "id": "particular",
+      "label": "History records particulars, not universals"
+    }
+  ]
+}

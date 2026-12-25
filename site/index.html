@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Syntopicon</title>
+<meta name="claude:search" content="An interactive index of ideas across the great books, after Mortimer Adler's Syntopicon. A network map links books by the ideas they share. You can compare chosen books, see how one idea was treated over time, look up terms in Greek, Latin, Sanskrit, Chinese and other original languages, and turn reading lists such as the Great Books of the Western World and the St. John's College program on and off. Pale blue-grey page with four colors for kinds of book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Fanwood+Text:ital@0;1&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <a class="wordmark" href="#map" aria-label="Open Syntopicon, home">Syntopicon</a>
+  <nav class="views" aria-label="Views">
+    <a href="#map" data-view="map">Map</a>
+    <a href="#compare" data-view="compare">Compare</a>
+    <a href="#ideas" data-view="ideas">Ideas</a>
+    <a href="#terms" data-view="terms">Terms</a>
+    <a href="#books" data-view="books">Books</a>
+    <a href="#about" data-view="about">About</a>
+  </nav>
+</header>
+
+<section class="canonbar" id="canonbar" aria-label="Canon"></section>
+
+<main id="main" tabindex="-1">
+  <p class="loading">Loading the index…</p>
+</main>
+
+<footer class="colophon">
+  <p>Entries were drafted by an AI model from general knowledge of the books. Their format was checked but they were not checked against the texts. Treat the passages named as places to start reading. <a href="#about">How this index was made</a></p>
+</footer>
+
+<aside class="tray" id="tray" aria-label="Books chosen for comparison" hidden></aside>
+<div class="tip" id="tip" role="status" aria-live="polite" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

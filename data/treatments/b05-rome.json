@@ -1,0 +1,4660 @@
+{
+  "works": [
+    {
+      "work": "lucretius",
+      "blurb": "A Latin poem that sets out Epicurus' physics of atoms and void in order to free its reader from fear of the gods and of death.",
+      "treatments": [
+        {
+          "idea": "matter",
+          "weight": 3,
+          "stance": "Nothing exists but bodies and void.",
+          "note": "Nothing comes from nothing and nothing passes into nothing. So there must be solid, everlasting first bodies, too small to see, whose shapes, motions and combinations make every compound thing. Wind, scent and worn rings prove that unseen bodies act.",
+          "strands": [
+            "atoms"
+          ],
+          "terms": [
+            "primordia",
+            "inane"
+          ],
+          "loci": "DRN 1.146-634",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 3,
+          "stance": "Nature does everything of herself, without gods.",
+          "note": "The title renders the Greek Peri physeos. Nature is the sum of atoms and void, bound by fixed pacts that set what each thing can and cannot do. She was not arranged for us: the earth is mostly sea, rock and wild beasts.",
+          "strands": [
+            "machine",
+            "indifferent"
+          ],
+          "terms": [
+            "natura",
+            "physis"
+          ],
+          "loci": "DRN 1.54-61; 1.584-598; 2.1090-1104; 5.195-234",
+          "links": []
+        },
+        {
+          "idea": "element",
+          "weight": 2,
+          "stance": "Atoms are to things as letters to words.",
+          "note": "Fire, water, air and earth cannot be the first things, against Heraclitus and Empedocles, and Anaxagoras' like-parted seeds fail too. The same atoms, differently ordered, make sky, sea and crops, as the same letters make different verses. Elementa means both.",
+          "strands": [
+            "atoms"
+          ],
+          "terms": [
+            "primordia",
+            "stoicheion"
+          ],
+          "loci": "DRN 1.635-920; 1.196-198; 2.688-699; 2.1013-1022",
+          "links": []
+        },
+        {
+          "idea": "space",
+          "weight": 2,
+          "stance": "Without void nothing could move.",
+          "note": "Empty space is as real as body. If all were packed solid nothing could begin to move, water could not seep through rock and equal volumes could not differ in weight. A javelin thrown from any supposed edge shows space has no boundary.",
+          "strands": [
+            "void"
+          ],
+          "terms": [
+            "inane"
+          ],
+          "loci": "DRN 1.329-417; 1.951-1007",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "Aristotle's Physics IV denies void. Here void is the very condition of motion and of difference in weight."
+            }
+          ]
+        },
+        {
+          "idea": "world",
+          "weight": 2,
+          "stance": "Our world is one of many and will die.",
+          "note": "In infinite space with infinite atoms, other worlds with other peoples must exist. Ours was born, has grown old and will fall in ruin like a breached wall. It is too faulty to have been made for us by gods.",
+          "strands": [
+            "many"
+          ],
+          "terms": [],
+          "loci": "DRN 2.1048-1174; 5.91-109; 5.156-234",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "rejects",
+              "note": "Plato's single, ageless, living cosmos becomes one mortal heap among countless others."
+            }
+          ]
+        },
+        {
+          "idea": "change",
+          "weight": 2,
+          "stance": "Things change by the rearrangement of changeless atoms.",
+          "note": "Whatever changes and leaves its own limits is at once the death of what it was. So the first bodies must be unchangeable, and all alteration is their shifting order, position and motion. The sum of things stays the same while each thing perishes.",
+          "strands": [
+            "atoms"
+          ],
+          "terms": [
+            "primordia"
+          ],
+          "loci": "DRN 1.670-671; 1.782-802; 2.62-79; 2.294-307",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "Nothing passes from potency to act in a persisting subject. Only the arrangement of actual bodies alters."
+            }
+          ]
+        },
+        {
+          "idea": "cause",
+          "weight": 2,
+          "stance": "Things come about by bodies and motion, not purpose.",
+          "note": "Every event has a material cause in the motion and collision of atoms. Eyes were not made for seeing nor tongues for speech. What is born creates its own use. To explain by purpose puts effect before cause.",
+          "strands": [
+            "mechanism"
+          ],
+          "terms": [
+            "causa"
+          ],
+          "loci": "DRN 4.823-857; 1.146-214; 5.416-431",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "The final cause is struck out. Organs precede their function instead of existing for its sake."
+            }
+          ]
+        },
+        {
+          "idea": "chance",
+          "weight": 2,
+          "stance": "A tiny unpredictable swerve lets atoms meet.",
+          "note": "Atoms falling straight down through void at equal speed would never collide. So at no fixed time or place they swerve by the least possible amount. Without it nature would have produced nothing, and the chain of fate would never be broken.",
+          "strands": [
+            "swerve"
+          ],
+          "terms": [
+            "clinamen"
+          ],
+          "loci": "DRN 2.216-293",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "transforms",
+              "note": "Chance is no longer an accidental cause beside purpose. It is uncaused motion at the root of things."
+            }
+          ]
+        },
+        {
+          "idea": "will",
+          "weight": 2,
+          "stance": "Free will is wrested from fate by the swerve.",
+          "note": "Living creatures move where pleasure leads, not as a blow drives them. Racehorses at the opened gate show will gathering the body's matter before motion. This power needs a beginning of motion that no earlier motion fixes, and the swerve supplies it.",
+          "strands": [
+            "free"
+          ],
+          "terms": [
+            "voluntas",
+            "clinamen"
+          ],
+          "loci": "DRN 2.251-293",
+          "links": []
+        },
+        {
+          "idea": "soul",
+          "weight": 2,
+          "stance": "The soul is bodily and dies with the body.",
+          "note": "Mind and spirit are made of very fine, round atoms spread through the limbs. They are born, grow, sicken, get drunk and age with the body. Some thirty proofs conclude that the soul disperses like smoke when its vessel breaks.",
+          "strands": [
+            "material"
+          ],
+          "terms": [
+            "anima",
+            "animus"
+          ],
+          "loci": "DRN 3.94-829",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "rejects",
+              "note": "Soul is not a simple thing akin to the Forms. It is a compound and scatters at death."
+            }
+          ]
+        },
+        {
+          "idea": "life-death",
+          "weight": 3,
+          "stance": "Death is nothing to us.",
+          "note": "Since the soul is mortal, no self remains to suffer. The time after death will be like the time before birth. Nature rebukes the old man who will not leave the feast, and life is granted on loan to all, in freehold to none.",
+          "strands": [
+            "nothing"
+          ],
+          "terms": [],
+          "loci": "DRN 3.830-1094",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "rejects",
+              "note": "Socrates dies calmly because the soul departs intact. Here calm rests on nothing being left to suffer."
+            }
+          ]
+        },
+        {
+          "idea": "religion",
+          "weight": 3,
+          "stance": "Religion crushes human life with fear.",
+          "note": "Human life lay prostrate under religion until a Greek dared look up. The sacrifice of Iphigenia at Aulis shows to what evils it could persuade. True piety is not veiling the head at altars but surveying all things with a mind at peace.",
+          "strands": [
+            "superstition"
+          ],
+          "terms": [
+            "religio",
+            "pietas"
+          ],
+          "loci": "DRN 1.62-101; 5.1161-1203",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "The gods live in peace and ignore us.",
+          "note": "Divine nature enjoys immortal life in deepest peace, far removed from our affairs, needing nothing, unmoved by merit or anger. Thunderbolts strike temples and deserts alike. Belief in ruling gods arose from dream visions and from ignorance of the causes of the sky.",
+          "strands": [
+            "remote"
+          ],
+          "terms": [],
+          "loci": "DRN 2.646-651; 5.146-199; 5.1161-1240; 6.379-422",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "rejects",
+              "note": "Homer's gods take sides and answer prayer. These neither reward nor punish nor made the world."
+            }
+          ]
+        },
+        {
+          "idea": "pleasure",
+          "weight": 2,
+          "stance": "Pleasure guides life, and nature asks little.",
+          "note": "Divine pleasure is the guide of life. Nature barks for only two things: a body free of pain and a mind free of care. It is sweet to watch from shore another's struggle at sea, and sweeter to hold the calm heights of the wise.",
+          "strands": [
+            "highest"
+          ],
+          "terms": [
+            "voluptas",
+            "ataraxia"
+          ],
+          "loci": "DRN 2.1-61; 2.172; 5.1117-1119; 6.9-34",
+          "links": [
+            {
+              "to": "plato-gorgias",
+              "type": "transforms",
+              "note": "Pleasure is the good, but as limit and calm. The leaky jar of Gorgias 493 is the life to avoid."
+            }
+          ]
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "Passionate love is a wound fed by images.",
+          "note": "Venus opens the poem as the generative power of all living things. Book 4 then treats sexual passion as a festering sore. Lovers clutch and bite yet cannot merge, and the lover gives pet names to every defect. Avoid the snare or study her faults.",
+          "strands": [
+            "madness",
+            "illusion",
+            "cosmic"
+          ],
+          "terms": [
+            "amor"
+          ],
+          "loci": "DRN 1.1-43; 4.1037-1287",
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "rejects",
+              "note": "Desire for union leads up to nothing. Aristophanes' wish to fuse is shown as bodily frustration."
+            }
+          ]
+        },
+        {
+          "idea": "sense",
+          "weight": 2,
+          "stance": "The senses never lie. Error is added by mind.",
+          "note": "Thin films stream from the surfaces of things and strike the eye. All reasoning rests on the senses, so whoever rejects them has nothing left to argue from. The square tower seen round from afar is misjudged by opinion, not sight.",
+          "strands": [
+            "origin",
+            "qualities"
+          ],
+          "terms": [],
+          "loci": "DRN 4.26-268; 4.353-363; 4.469-521",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "rejects",
+              "note": "The senses, which the Phaedo calls a hindrance to truth, become the one criterion that cannot be refuted."
+            }
+          ]
+        },
+        {
+          "idea": "progress",
+          "weight": 2,
+          "stance": "Need and trial taught the arts step by step.",
+          "note": "The first humans lived like beasts. Fire, huts, pacts, speech, kings, law, metals, weaving and song came by experience and need, with no divine giver. Yet gold bred ambition and envy, and the same ingenuity that tamed fire perfected war.",
+          "strands": [
+            "knowledge",
+            "corrupts"
+          ],
+          "terms": [],
+          "loci": "DRN 5.925-1457",
+          "links": []
+        },
+        {
+          "idea": "poetry",
+          "weight": 1,
+          "stance": "Verse is honey on the rim of the cup.",
+          "note": "The doctrine is bitter and the crowd shrinks from it. So the poet coats it with the sweetness of the Muses, as doctors smear honey on a cup of wormwood for children. The deception heals, and the reader takes in the nature of things.",
+          "strands": [
+            "teaches"
+          ],
+          "terms": [],
+          "loci": "DRN 1.921-950; 4.1-25",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "cicero",
+      "blurb": "Written to his son after Caesar's murder, a Stoic-derived manual on what is honorable, what is useful, and why the two never truly conflict.",
+      "treatments": [
+        {
+          "idea": "duty",
+          "weight": 3,
+          "stance": "Every part of life has its fitting action.",
+          "note": "Following Panaetius, Cicero renders the Stoic kathekon as officium. Perfect duty belongs to the sage alone. The book treats the middle duties open to anyone, those for which a reasonable account can be given, and ranks them when they compete.",
+          "strands": [
+            "station"
+          ],
+          "terms": [
+            "officium",
+            "kathekon"
+          ],
+          "loci": "Off. 1.4-10; 1.152-161; 3.13-17",
+          "links": []
+        },
+        {
+          "idea": "virtue",
+          "weight": 3,
+          "stance": "The honorable has four parts, bound together.",
+          "note": "Honestum, his Latin for to kalon, springs from four sources: discernment of truth, justice with generosity, greatness of spirit, and seemliness. They are intertwined, yet each generates its own class of duties. If its face could be seen it would rouse wondrous love.",
+          "strands": [
+            "unity",
+            "only-good"
+          ],
+          "terms": [
+            "honestum",
+            "virtus",
+            "kalon"
+          ],
+          "loci": "Off. 1.11-17; 1.152",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "Plato's four virtues are kept, but as sources of social duties rather than the order of the soul's parts."
+            }
+          ]
+        },
+        {
+          "idea": "good",
+          "weight": 3,
+          "stance": "Nothing is useful that is not honorable.",
+          "note": "Book III supplies a rule for apparent clashes of the honorable and the expedient. To profit by another's loss is more against nature than death or pain. Gyges' ring, the grain dealer at Rhodes and Regulus returning to Carthage test it.",
+          "strands": [
+            "natural"
+          ],
+          "terms": [
+            "honestum",
+            "utile"
+          ],
+          "loci": "Off. 2.9-10; 3.11-39; 3.50-57; 3.99-115",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "Glaucon's ring of Gyges is retold. The good man would not use it even if certain of secrecy."
+            }
+          ]
+        },
+        {
+          "idea": "justice",
+          "weight": 3,
+          "stance": "Harm no one. Keep faith. Serve the common good.",
+          "note": "Justice, with good faith as its foundation, forbids harm unless provoked and assigns common things to common use. Injustice is done by force or by fraud, and also by failing to defend the wronged. It is owed even to enemies and slaves.",
+          "strands": [
+            "due",
+            "natural"
+          ],
+          "terms": [
+            "iustitia",
+            "fides"
+          ],
+          "loci": "Off. 1.20-41",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "rejects",
+              "note": "Plato's philosophers who shun public affairs commit injustice by omission: they desert those they should defend."
+            },
+            {
+              "to": "aristotle-ethics",
+              "type": "develops",
+              "note": "Giving each his own is worked out as concrete duties of property, promise and beneficence."
+            }
+          ]
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Nature's law binds all humans in one fellowship.",
+          "note": "Nature's reason is law divine and human. It forbids one person to rob another, as limbs cannot thrive by draining their neighbors. Civil law should follow it, but we possess only shadow and outline of true law, not its solid form.",
+          "strands": [
+            "natural"
+          ],
+          "terms": [
+            "ius",
+            "lex",
+            "natura"
+          ],
+          "loci": "Off. 3.21-28; 3.69-72",
+          "links": [
+            {
+              "to": "antigone",
+              "type": "develops",
+              "note": "The unwritten law above decrees becomes a rational law of nature common to all peoples."
+            }
+          ]
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Reason and speech set humans above beasts.",
+          "note": "Beasts are moved by sense toward what is present. Humans grasp causes, foresee a whole life and are joined by reason and speech. Each person wears four roles: common rational nature, individual temperament, circumstance, and the career one chooses.",
+          "strands": [
+            "rational",
+            "political"
+          ],
+          "terms": [
+            "ratio",
+            "persona",
+            "logos"
+          ],
+          "loci": "Off. 1.11-14; 1.50; 1.105-121",
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "Aristotle's single word logos is unfolded as ratio et oratio, reason and speech, the bond of society."
+            }
+          ]
+        },
+        {
+          "idea": "state",
+          "weight": 2,
+          "stance": "Fellowship widens by degrees. The commonwealth is dearest.",
+          "note": "Human society has circles: all humankind, nation and tongue, city, kin. One's country embraces every affection, here called caritas, and a good man would die for it. Cities were founded above all so that each might keep what is his.",
+          "strands": [
+            "natural"
+          ],
+          "terms": [
+            "res-publica",
+            "civitas",
+            "caritas"
+          ],
+          "loci": "Off. 1.50-58; 2.73",
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "transforms",
+              "note": "Natural sociability is kept but stretched past the city to a fellowship of the whole human race."
+            }
+          ]
+        },
+        {
+          "idea": "citizen",
+          "weight": 2,
+          "stance": "Those able to govern must not refuse.",
+          "note": "Withdrawal into study or estate management is excused only for rare talent or ill health. Whoever governs should keep two rules of Plato: serve the citizens' interest and not one's own, and care for the whole body, not a faction.",
+          "strands": [
+            "duty",
+            "civic-virtue"
+          ],
+          "terms": [
+            "res-publica"
+          ],
+          "loci": "Off. 1.69-73; 1.85-86",
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "Citizenship as a share in ruling becomes an obligation. Those fit for office may not decline it."
+            }
+          ]
+        },
+        {
+          "idea": "courage",
+          "weight": 2,
+          "stance": "Greatness of spirit must fight for justice.",
+          "note": "Greatness of spirit means contempt for externals and the doing of hard, useful deeds. Cut off from justice it is savagery and lust for supremacy. Civil achievements outrank military ones: let arms yield to the toga.",
+          "strands": [
+            "moral"
+          ],
+          "terms": [
+            "animus",
+            "virtus"
+          ],
+          "loci": "Off. 1.61-92",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "transforms",
+              "note": "Megalopsychia becomes magnitudo animi and is tied to public service. The claim to honor is made suspect."
+            }
+          ]
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "What is fitting cannot be parted from what is honorable.",
+          "note": "Decorum, Latin for the Greek prepon, is the order and measure visible in everything said and done. Appetite obeys reason. It extends to jokes, gait, dress, conversation, house and choice of trade, with farming ranked above all paid work.",
+          "strands": [
+            "self-mastery",
+            "mean"
+          ],
+          "terms": [
+            "decorum"
+          ],
+          "loci": "Off. 1.93-151",
+          "links": []
+        },
+        {
+          "idea": "wisdom",
+          "weight": 2,
+          "stance": "Knowledge must serve the fellowship of men.",
+          "note": "Sapientia, Greek sophia, is knowledge of things divine and human. Prudentia, Greek phronesis, knows what to seek and avoid. Duties of justice outrank study: no one counting stars would keep at it if his country or a friend were in danger.",
+          "strands": [
+            "practical"
+          ],
+          "terms": [
+            "sapientia",
+            "prudentia",
+            "phronesis"
+          ],
+          "loci": "Off. 1.18-19; 1.153-158",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "rejects",
+              "note": "Contemplation loses the first place given it in Ethics X. Action for the community ranks higher."
+            }
+          ]
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "True glory rests on justice, not show.",
+          "note": "Glory comes when the people love, trust and admire a man, and justice wins all three. Pretence drops as quickly as blossom. The shortcut, credited to Socrates, is to be what one wishes to be thought.",
+          "strands": [
+            "prize"
+          ],
+          "terms": [
+            "gloria",
+            "honestum"
+          ],
+          "loci": "Off. 2.31-51",
+          "links": []
+        },
+        {
+          "idea": "wealth",
+          "weight": 2,
+          "stance": "Property is each man's own, and the state guards it.",
+          "note": "Nothing is private by nature, but long occupancy, conquest, law and contract make it so, and to seize it breaks human fellowship. Land redistribution and cancelling of debts undermine the commonwealth. Generosity must never exceed means or injure anyone.",
+          "strands": [
+            "property",
+            "external"
+          ],
+          "terms": [],
+          "loci": "Off. 1.21; 1.42-60; 2.72-85",
+          "links": []
+        },
+        {
+          "idea": "tyranny",
+          "weight": 2,
+          "stance": "No fellowship binds us to a tyrant.",
+          "note": "Fear is a poor guard of lasting power and good will the best. Caesar, who overturned all law for a mistaken idea of supremacy, is the example. To kill a tyrant, even a friend, is honorable, as one amputates a diseased limb.",
+          "strands": [
+            "resist",
+            "fear"
+          ],
+          "terms": [],
+          "loci": "Off. 2.23-29; 3.19; 3.32; 3.82-85",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The tyrant as beast in human shape is kept, and the conclusion drawn that he may be killed."
+            }
+          ]
+        },
+        {
+          "idea": "war",
+          "weight": 2,
+          "stance": "War is justified only to secure peace without injury.",
+          "note": "Disputes are settled by discussion, which is human, or by force, which belongs to beasts. War needs a just cause and formal declaration under the fetial law. The conquered are to be spared, and oaths sworn to an enemy kept.",
+          "strands": [
+            "just"
+          ],
+          "terms": [
+            "fides"
+          ],
+          "loci": "Off. 1.34-40; 1.80; 3.107-108",
+          "links": []
+        },
+        {
+          "idea": "empire",
+          "weight": 1,
+          "stance": "Rome once protected the world rather than ruled it.",
+          "note": "While Roman power rested on benefits and the senate was a haven for kings and peoples, it deserved the name protectorate more than empire. Once cruelty to allies went unpunished at home, the city lost its own liberty.",
+          "strands": [
+            "mission",
+            "decline"
+          ],
+          "terms": [
+            "imperium"
+          ],
+          "loci": "Off. 2.26-29",
+          "links": []
+        },
+        {
+          "idea": "opinion",
+          "weight": 1,
+          "stance": "We follow the probable, claiming no certainty.",
+          "note": "As an Academic, Cicero denies that anything can be perceived with certainty but holds that some things are probable and others not. This leaves him free to argue Stoic ethics here without swearing to the school.",
+          "strands": [
+            "probable"
+          ],
+          "terms": [],
+          "loci": "Off. 2.7-8; 3.20",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "aeneid",
+      "blurb": "A Trojan refugee, driven by fate and by Juno's anger, fights his way to Italy to found the people who will become Rome.",
+      "treatments": [
+        {
+          "idea": "duty",
+          "weight": 3,
+          "stance": "The hero's duty outranks his own desire.",
+          "note": "Aeneas' epithet is pius. He carries his father and household gods out of burning Troy and leaves Dido on Jupiter's order, saying he seeks Italy not of his own will. Pietas binds him to gods, father, son and descendants unborn.",
+          "strands": [
+            "filial",
+            "divine",
+            "conflict"
+          ],
+          "terms": [
+            "pietas"
+          ],
+          "loci": "Aen. 1.378; 2.707-729; 4.331-361; 4.393-396",
+          "links": [
+            {
+              "to": "cicero",
+              "type": "develops",
+              "note": "Cicero's ranking of duties to gods, country and parents is embodied in one man, and its cost shown."
+            }
+          ]
+        },
+        {
+          "idea": "fate",
+          "weight": 3,
+          "stance": "Fate has decreed Rome, and no god can undo it.",
+          "note": "Aeneas is an exile by fate from the second line. Jupiter unrolls the fates to Venus: Lavinium, Alba, Rome, Augustus. Juno knows she cannot win and can only delay and raise the price. Individuals are free to resist and are broken.",
+          "strands": [
+            "decree",
+            "historical"
+          ],
+          "terms": [
+            "fatum"
+          ],
+          "loci": "Aen. 1.1-33; 1.257-296; 7.293-322; 12.791-842",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "The portion that fixed one warrior's death becomes a plan for a people across a thousand years."
+            }
+          ]
+        },
+        {
+          "idea": "empire",
+          "weight": 3,
+          "stance": "Rome's art is to rule the nations with law.",
+          "note": "Jupiter grants Rome empire without end. In the underworld Anchises concedes sculpture, oratory and astronomy to others and names the Roman arts: to impose the habit of peace, spare the conquered and war down the proud. Vulcan's shield ends at Actium.",
+          "strands": [
+            "mission",
+            "universal"
+          ],
+          "terms": [
+            "imperium"
+          ],
+          "loci": "Aen. 1.278-296; 6.791-807; 6.847-853; 8.626-731",
+          "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 3,
+          "stance": "Rome is founded on the young and the defeated.",
+          "note": "The second half is an Italian Iliad fought between peoples fated to merge. The deaths of Nisus and Euryalus, Pallas, Lausus and Camilla are mourned on both sides. Aeneas ends the poem by killing the suppliant Turnus in a blaze of anger.",
+          "strands": [
+            "tragedy",
+            "empire"
+          ],
+          "terms": [],
+          "loci": "Aen. 7.37-45; 9.176-449; 10.439-509; 10.791-832; 12.919-952",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "The Iliad's pity for the fallen is kept. The closing mercy of Achilles to Priam is withheld."
+            }
+          ]
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Rage opposes duty, and even the dutiful succumb.",
+          "note": "Furor drives Juno, Dido, Amata and Turnus, whom the Fury Allecto sets on fire. Jupiter promises that impious Furor will sit chained within the gates of war. Yet Aeneas, seeing Pallas' belt, kills Turnus inflamed by furies.",
+          "strands": [
+            "tragic",
+            "disturbance"
+          ],
+          "terms": [
+            "furor",
+            "pietas"
+          ],
+          "loci": "Aen. 1.148-153; 1.294-296; 7.341-474; 12.945-952",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "Passion is a wound and a fire that destroys.",
+          "note": "Dido's love is described as hidden wound, flame and madness. She wanders like a deer struck by an arrow, and the towers of Carthage stop rising. Abandoned, she curses Aeneas' descendants and dies on his sword. Her shade later refuses to speak.",
+          "strands": [
+            "madness"
+          ],
+          "terms": [
+            "amor",
+            "furor"
+          ],
+          "loci": "Aen. 4.1-5; 4.66-89; 4.584-705; 6.450-476",
+          "links": [
+            {
+              "to": "medea",
+              "type": "transforms",
+              "note": "The abandoned foreign queen turns her fury on herself and on history, not on her children."
+            }
+          ]
+        },
+        {
+          "idea": "immortality",
+          "weight": 2,
+          "stance": "The dead are purged and return as Rome's future.",
+          "note": "Aeneas descends with the Sibyl past unburied shades, suicides and Tartarus to Elysium. Anchises explains a fiery spirit within all things, souls cleansed of bodily stain and sent back after a thousand years, then shows the unborn heroes of Rome.",
+          "strands": [
+            "shade",
+            "rebirth"
+          ],
+          "terms": [
+            "anima"
+          ],
+          "loci": "Aen. 6.264-901; 6.724-751",
+          "links": [
+            {
+              "to": "odyssey",
+              "type": "transforms",
+              "note": "Odysseus' visit to strengthless shades becomes a journey through a moral geography of punishment and reward."
+            },
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The purification and rebirth of the myth of Er are given a national purpose."
+            }
+          ]
+        },
+        {
+          "idea": "prophecy",
+          "weight": 2,
+          "stance": "Oracles come true, but only after being misread.",
+          "note": "Apollo at Delos orders the Trojans to seek their ancient mother, and Anchises wrongly chooses Crete. The Harpy's threat of eating tables is fulfilled harmlessly in Latium. Cassandra and Laocoon are not believed. The largest prophecies speak of Augustus.",
+          "strands": [
+            "oracle",
+            "fulfilled",
+            "ignored"
+          ],
+          "terms": [
+            "fatum"
+          ],
+          "loci": "Aen. 2.40-56; 2.246-247; 3.84-120; 3.245-257; 7.107-134",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "The gods take sides, and Jupiter guards the outcome.",
+          "note": "The poem asks whether heavenly minds can hold such anger. Juno persecutes a man marked by his piety, Venus protects her son, and Jupiter stands for fate. Their quarrel ends in a bargain: the Trojan name dies and Latin speech remains.",
+          "strands": [
+            "many-gods",
+            "theodicy"
+          ],
+          "terms": [],
+          "loci": "Aen. 1.8-11; 1.223-296; 10.1-117; 12.791-842",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "develops",
+              "note": "Homer's partisan Olympians remain, now ranged for and against a destiny that Jupiter guarantees."
+            }
+          ]
+        },
+        {
+          "idea": "suffering",
+          "weight": 2,
+          "stance": "So great a labor it was to found Rome.",
+          "note": "Founding costs Troy, Creusa, Dido, Palinurus, Pallas and the Italian dead. Aeneas weeps before the Trojan war painted on Juno's temple: there are tears for things. He hides his own despair and tells his men that one day they may recall this gladly.",
+          "strands": [
+            "historical"
+          ],
+          "terms": [],
+          "loci": "Aen. 1.33; 1.198-209; 1.453-463",
+          "links": []
+        },
+        {
+          "idea": "alienation",
+          "weight": 2,
+          "stance": "The exile seeks a home he has never seen.",
+          "note": "The Trojans are refugees for seven years, building and abandoning cities in Thrace and Crete. Buthrotum in Epirus is a toy Troy that looks backward. Italy keeps receding. Aeneas envies those who died under the walls of home.",
+          "strands": [
+            "exile"
+          ],
+          "terms": [],
+          "loci": "Aen. 1.1-7; 1.94-101; 3.1-12; 3.294-355; 3.493-497",
+          "links": []
+        },
+        {
+          "idea": "family",
+          "weight": 2,
+          "stance": "Fathers and sons carry the line and its burden.",
+          "note": "Aeneas leaves Troy with his father on his shoulders and his son by the hand while his wife is lost behind. Later he lifts the shield showing his descendants' deeds. Evander and Pallas, Mezentius and Lausus repeat the bond in grief.",
+          "strands": [
+            "filial",
+            "inheritance"
+          ],
+          "terms": [
+            "pietas"
+          ],
+          "loci": "Aen. 2.707-795; 8.729-731; 10.791-856; 11.139-181",
+          "links": [
+            {
+              "to": "odyssey",
+              "type": "transforms",
+              "note": "Odysseus returns to wife, son and father. Aeneas loses his wife and carries father and son toward a home."
+            }
+          ]
+        },
+        {
+          "idea": "state",
+          "weight": 2,
+          "stance": "A people is made by merging victors and vanquished.",
+          "note": "The poem's stated goal is the founding of a city. Aeneas admires Carthage rising like a hive and walks the future site of Rome with Evander. Juno's final terms make one nation of mixed blood, Latin in name, dress and speech.",
+          "strands": [
+            "nation"
+          ],
+          "terms": [],
+          "loci": "Aen. 1.5-7; 1.421-437; 8.306-369; 12.819-840",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "ovid",
+      "blurb": "Some two hundred and fifty myths of bodies changed into new shapes, woven into one continuous song from the world's beginning to Ovid's own day.",
+      "treatments": [
+        {
+          "idea": "change",
+          "weight": 3,
+          "stance": "Everything changes shape. Nothing perishes.",
+          "note": "The opening lines announce forms changed into new bodies. Daphne becomes laurel, Arachne a spider, Niobe weeping stone, and each keeps a trace of the old self. Pythagoras in Book 15 states the law: all things flow and every shape is a passing one.",
+          "strands": [
+            "metamorphosis",
+            "flux"
+          ],
+          "terms": [
+            "forma"
+          ],
+          "loci": "Met. 1.1-4; 1.545-567; 15.165-185; 15.252-258",
+          "links": [
+            {
+              "to": "lucretius",
+              "type": "transforms",
+              "note": "Lucretius' fixed pacts on what each thing can become are lifted. Any body may turn into any other."
+            }
+          ]
+        },
+        {
+          "idea": "love",
+          "weight": 3,
+          "stance": "Love overpowers gods and mortals alike.",
+          "note": "Cupid's arrow defeats Apollo, fresh from killing the Python, and sets the pattern of pursuit and flight. Desire drives Narcissus, Medea, Byblis and Myrrha to ruin. Faithful married love appears too, in Baucis and Philemon and in Ceyx and Alcyone.",
+          "strands": [
+            "madness",
+            "marriage"
+          ],
+          "terms": [
+            "amor"
+          ],
+          "loci": "Met. 1.452-567; 4.55-166; 8.611-724; 10.298-502; 11.410-748",
+          "links": [
+            {
+              "to": "aeneid",
+              "type": "transforms",
+              "note": "In Virgil love is the obstacle that duty overcomes. Here no duty or god stands above it."
+            }
+          ]
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "The gods are lustful, jealous and unanswerable.",
+          "note": "Jupiter rapes Io and Callisto, and Juno punishes the victims. Actaeon is torn by his hounds for an accidental glimpse of Diana. Arachne weaves the crimes of the gods without a flaw, and Minerva destroys the work and its maker.",
+          "strands": [
+            "many-gods"
+          ],
+          "terms": [],
+          "loci": "Met. 1.568-746; 2.401-530; 3.138-252; 6.1-145",
+          "links": [
+            {
+              "to": "aeneid",
+              "type": "rejects",
+              "note": "Virgil's gods serve fate and Rome. These serve appetite and wounded pride, and mortals pay."
+            }
+          ]
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "The maker rivals nature and is punished or rewarded.",
+          "note": "Pygmalion carves an ivory woman so lifelike that art hides its own art, and Venus makes her live. Arachne's tapestry matches a goddess's. Daedalus alters nature with wings and loses his son. Orpheus' song moves trees and the dead.",
+          "strands": [
+            "completes"
+          ],
+          "terms": [],
+          "loci": "Met. 6.1-145; 8.183-235; 10.1-85; 10.243-297",
+          "links": []
+        },
+        {
+          "idea": "self",
+          "weight": 2,
+          "stance": "He will live long if he never knows himself.",
+          "note": "Tiresias' prophecy about Narcissus reverses the Delphic command. The boy loves an image in a pool, then understands that it is himself and wastes away, wishing he could leave his own body. Echo, who can only repeat, is his counterpart.",
+          "strands": [
+            "know",
+            "divided"
+          ],
+          "terms": [],
+          "loci": "Met. 3.339-510",
+          "links": [
+            {
+              "to": "oedipus",
+              "type": "transforms",
+              "note": "Tiresias again foretells ruin through self-discovery. What is found is a reflection, not a crime."
+            }
+          ]
+        },
+        {
+          "idea": "world",
+          "weight": 2,
+          "stance": "A god, or kinder nature, sorted chaos into order.",
+          "note": "Before sea and land there was a shapeless heap of warring seeds. An unnamed god parts the elements, shapes the globe and makes man upright to look at the sky. Four ages decline from gold to iron, and a flood leaves one pious couple.",
+          "strands": [
+            "ordered"
+          ],
+          "terms": [],
+          "loci": "Met. 1.5-150; 1.253-415",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "parallels",
+              "note": "Order by separation, man in the image of the divine, and a flood sparing the righteous."
+            },
+            {
+              "to": "lucretius",
+              "type": "rejects",
+              "note": "The first humans do not climb from brutishness. The earliest age was the best."
+            }
+          ]
+        },
+        {
+          "idea": "gender",
+          "weight": 2,
+          "stance": "Sex can change, and silenced women find a voice.",
+          "note": "Tiresias lives as both sexes and judges between them. Iphis, raised as a boy, is made one before her wedding, and Caenis asks to become a man so as never to be raped again. Philomela, her tongue cut out, weaves her accusation.",
+          "strands": [
+            "transgressive",
+            "voice"
+          ],
+          "terms": [],
+          "loci": "Met. 3.316-338; 6.424-674; 9.666-797; 12.189-209",
+          "links": []
+        },
+        {
+          "idea": "animal",
+          "weight": 1,
+          "stance": "Do not eat flesh. Souls pass between bodies.",
+          "note": "Pythagoras teaches that the soul never dies but moves from beast to human and back, like wax taking new stamps. To slaughter the ox that ploughed for you may be to drive out a kindred soul. The earth offers grain and fruit.",
+          "strands": [
+            "kinship"
+          ],
+          "terms": [
+            "anima"
+          ],
+          "loci": "Met. 15.75-175; 15.453-478",
+          "links": []
+        },
+        {
+          "idea": "time",
+          "weight": 1,
+          "stance": "Time devours all things.",
+          "note": "Hours, seasons and the ages of a human life slide into one another. Helen weeps at her mirror, and Milo at his slack arms. Troy, Sparta and Mycenae are names, while Rome is rising. Envious age gnaws everything away by slow degrees.",
+          "strands": [
+            "devouring"
+          ],
+          "terms": [],
+          "loci": "Met. 15.176-236; 15.418-452",
+          "links": []
+        },
+        {
+          "idea": "immortality",
+          "weight": 1,
+          "stance": "The poet's better part will outlive his body.",
+          "note": "After Caesar's soul is made a star, the epilogue claims a higher lasting for the poem. Neither Jupiter's anger, fire, sword nor time can destroy it. Wherever Roman power reaches it will be read, and its last word is that the poet will live.",
+          "strands": [
+            "fame"
+          ],
+          "terms": [],
+          "loci": "Met. 15.745-851; 15.871-879",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "transforms",
+              "note": "Undying fame passes from the warrior who is sung to the poet who sings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work": "romans",
+      "blurb": "Paul's fullest statement of his gospel: Jew and Gentile alike stand guilty, and both are set right with God through faith in Christ.",
+      "treatments": [
+        {
+          "idea": "sin",
+          "weight": 3,
+          "stance": "All have sinned. Sin reigns as a power.",
+          "note": "Hamartia, the Greek word for missing the mark, becomes a ruler with wages and slaves. Gentiles and Jews are alike under it. It entered the world through one man and death with it, and it uses even the good commandment to kill.",
+          "strands": [
+            "original",
+            "grace"
+          ],
+          "terms": [
+            "hamartia",
+            "sarx"
+          ],
+          "loci": "Rom. 1.18-3.20; 3.23; 5.12-21; 7.7-13",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "transforms",
+              "note": "Adam's single disobedience in Eden becomes the entry of sin and death into all humanity."
+            }
+          ]
+        },
+        {
+          "idea": "liberation",
+          "weight": 3,
+          "stance": "We are set right freely, by grace, as a gift.",
+          "note": "No one earns standing before God. Christ died for the ungodly while they were still enemies, and where sin increased grace overflowed. Those in Christ are no longer condemned, and nothing in creation can separate them from God's love.",
+          "strands": [
+            "grace"
+          ],
+          "terms": [
+            "charis"
+          ],
+          "loci": "Rom. 3.21-26; 5.1-21; 6.23; 8.1-39",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 3,
+          "stance": "The righteous shall live by faith.",
+          "note": "A person is justified by faith apart from works of law. Abraham is the proof: he believed God and it was counted to him as righteousness before he was circumcised. He is therefore father of all who trust, circumcised or not.",
+          "strands": [
+            "faith-alone"
+          ],
+          "terms": [
+            "pistis",
+            "dikaiosyne"
+          ],
+          "loci": "Rom. 1.16-17; 3.27-4.25; 10.5-17",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "develops",
+              "note": "Genesis 15.6 on Abraham's trust is made the rule for all, ahead of the covenant of circumcision."
+            }
+          ]
+        },
+        {
+          "idea": "law",
+          "weight": 3,
+          "stance": "The law is holy, yet it cannot make us right.",
+          "note": "The law gives knowledge of sin and even provokes it, though the commandment is holy and good. Gentiles without it show its work written on their hearts. Believers serve in the new way of the Spirit, and love is the law's fulfilment.",
+          "strands": [
+            "spirit-letter",
+            "divine",
+            "natural"
+          ],
+          "terms": [
+            "nomos",
+            "pneuma"
+          ],
+          "loci": "Rom. 2.12-29; 3.19-20; 7.1-13; 10.4; 13.8-10",
+          "links": [
+            {
+              "to": "cicero",
+              "type": "parallels",
+              "note": "A law known without statute, written in human nature. Paul adds that knowing it does not secure obeying it."
+            }
+          ]
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "God's righteousness is given, not achieved.",
+          "note": "The Greek word for justice, dikaiosyne, here names God's own saving rightness and the status he confers. In putting Christ forward as atonement God shows himself both just and the one who justifies the person who has faith.",
+          "strands": [
+            "divine",
+            "mercy"
+          ],
+          "terms": [
+            "dikaiosyne"
+          ],
+          "loci": "Rom. 1.17; 3.21-26; 9.30-10.4",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "Dikaiosyne is no longer the soul's achieved inner order. It is a standing God grants to the ungodly."
+            },
+            {
+              "to": "job",
+              "type": "develops",
+              "note": "As from the whirlwind, God's justice is not answerable to a human measure."
+            }
+          ]
+        },
+        {
+          "idea": "will",
+          "weight": 2,
+          "stance": "I do not do the good I want.",
+          "note": "The speaker of chapter 7 agrees with the law in his mind yet does the evil he hates, because sin dwells in his flesh. Willing is present and doing is not. He cries out for rescue from this body of death.",
+          "strands": [
+            "bound",
+            "weakness"
+          ],
+          "terms": [
+            "sarx",
+            "hamartia"
+          ],
+          "loci": "Rom. 7.14-25; 8.5-8",
+          "links": [
+            {
+              "to": "medea",
+              "type": "parallels",
+              "note": "Medea too knows the better course and does the worse. She blames passion, Paul an indwelling power."
+            },
+            {
+              "to": "aristotle-ethics",
+              "type": "transforms",
+              "note": "Akrasia is no lapse that habit can cure. The whole self is captive and needs deliverance."
+            }
+          ]
+        },
+        {
+          "idea": "fate",
+          "weight": 2,
+          "stance": "Those he foreknew he also predestined and called.",
+          "note": "God chose Jacob over Esau before either had done good or evil, and hardened Pharaoh. The potter has a right over the clay, and the creature may not answer back. Yet the argument ends with mercy intended for all and a hymn to unsearchable judgments.",
+          "strands": [
+            "predestination",
+            "providence"
+          ],
+          "terms": [],
+          "loci": "Rom. 8.28-30; 9.6-24; 11.25-36",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "develops",
+              "note": "The preference for the younger son Jacob is read as election that owes nothing to merit."
+            }
+          ]
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "God's love is poured out on the undeserving.",
+          "note": "Agape is shown in that Christ died for sinners, not for the good. It is poured into hearts by the Spirit. In return love must be unfeigned: bless persecutors, feed the enemy, overcome evil with good. Whoever loves the neighbor has fulfilled the law.",
+          "strands": [
+            "charity"
+          ],
+          "terms": [
+            "agape",
+            "pneuma"
+          ],
+          "loci": "Rom. 5.5-8; 8.35-39; 12.9-21; 13.8-10",
+          "links": []
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "Freed from sin, we become slaves of righteousness.",
+          "note": "Everyone serves a master. To be free of righteousness is to be owned by sin, whose wage is death. Grace transfers the believer to a new lord and to adoption as God's child. Creation itself will share that freedom.",
+          "strands": [
+            "from-sin"
+          ],
+          "terms": [
+            "eleutheria",
+            "charis"
+          ],
+          "loci": "Rom. 6.15-23; 8.1-2; 8.14-21",
+          "links": []
+        },
+        {
+          "idea": "life-death",
+          "weight": 2,
+          "stance": "Death came by sin and is undone by a death.",
+          "note": "Death reigned from Adam. Baptism buries the believer with Christ so that the old self dies and a new life is walked. Creation, subjected to futility, groans like a woman in labor, awaiting the redemption of the body.",
+          "strands": [
+            "sacrifice"
+          ],
+          "terms": [
+            "pneuma"
+          ],
+          "loci": "Rom. 5.12-21; 6.3-11; 8.10-23",
+          "links": [
+            {
+              "to": "ecclesiastes",
+              "type": "transforms",
+              "note": "The Preacher's vanity, in Greek mataiotes, is kept as creation's present state but as a subjection in hope."
+            }
+          ]
+        },
+        {
+          "idea": "equality",
+          "weight": 2,
+          "stance": "There is no distinction between Jew and Greek.",
+          "note": "God shows no partiality. Both peoples are under sin and the same Lord is rich to all who call on him. Gentiles are wild branches grafted into Israel's olive tree and must not boast over the root that carries them.",
+          "strands": [
+            "before-god"
+          ],
+          "terms": [],
+          "loci": "Rom. 2.9-11; 3.22-30; 10.12; 11.17-24",
+          "links": []
+        },
+        {
+          "idea": "theology",
+          "weight": 1,
+          "stance": "God's unseen power is plain from what he made.",
+          "note": "Since the creation God's eternal power and deity have been perceived through the things that are made, so idolaters are without excuse. They exchanged the creator for images of creatures, and God gave them over to their desires.",
+          "strands": [
+            "natural"
+          ],
+          "terms": [],
+          "loci": "Rom. 1.18-32",
+          "links": []
+        },
+        {
+          "idea": "government",
+          "weight": 1,
+          "stance": "The governing authorities are instituted by God.",
+          "note": "Every person should be subject to the ruling powers, since none exists except from God. The ruler bears the sword as God's servant against the wrongdoer. So obey for conscience's sake and pay taxes, revenue, respect and honor where due.",
+          "strands": [
+            "divine"
+          ],
+          "terms": [],
+          "loci": "Rom. 13.1-7",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "matthew",
+      "blurb": "The life, teaching, death and rising of Jesus told as the fulfilment of Israel's scriptures, with the Sermon on the Mount at its center.",
+      "treatments": [
+        {
+          "idea": "law",
+          "weight": 3,
+          "stance": "Not one stroke of the law passes. It is deepened.",
+          "note": "Jesus comes to fulfil the law and the prophets, not abolish them. Six antitheses carry each command inward: murder to anger, adultery to the lustful look, oaths to plain yes and no. All hangs on love of God and of neighbor.",
+          "strands": [
+            "divine",
+            "spirit-letter"
+          ],
+          "terms": [
+            "nomos",
+            "dikaiosyne"
+          ],
+          "loci": "Matt. 5.17-48; 12.1-14; 22.34-40",
+          "links": []
+        },
+        {
+          "idea": "liberation",
+          "weight": 3,
+          "stance": "Only those who do the Father's will enter the kingdom.",
+          "note": "The kingdom of heaven is at hand and is likened to seed, leaven, treasure and a net. Saying Lord, Lord is not enough. One must hear and do, become like a child, and keep the commandments. The gate is narrow and few find it.",
+          "strands": [
+            "works"
+          ],
+          "terms": [
+            "basileia",
+            "metanoia"
+          ],
+          "loci": "Matt. 4.17; 7.13-27; 13.1-52; 18.1-4; 19.16-17",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 3,
+          "stance": "Love your enemies and pray for your persecutors.",
+          "note": "The Father sends rain on just and unjust, so his children must love beyond their friends. The golden rule sums up law and prophets. At the judgment the king counts whatever was done for the hungry, the stranger and the prisoner as done to himself.",
+          "strands": [
+            "charity",
+            "compassion"
+          ],
+          "terms": [
+            "agape"
+          ],
+          "loci": "Matt. 5.43-48; 7.12; 22.34-40; 25.31-46",
+          "links": [
+            {
+              "to": "buddha",
+              "type": "parallels",
+              "note": "Hatred is to be met with love, not hatred, and goodwill reaches enemies as well as friends."
+            }
+          ]
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "Blessed are the poor, the mourners, the persecuted.",
+          "note": "The Beatitudes use makarios, a Greek word for the happy and fortunate, for those the world counts wretched: the poor in spirit, the meek, the merciful, the pure in heart. Their happiness is a promise of comfort, of seeing God, of the kingdom.",
+          "strands": [
+            "beatitude"
+          ],
+          "terms": [
+            "makarios",
+            "basileia"
+          ],
+          "loci": "Matt. 5.3-12",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Seek first the kingdom and its righteousness.",
+          "note": "Dikaiosyne here is conduct that exceeds that of scribes and Pharisees. Eye for eye gives way to turning the other cheek and going the second mile. The vineyard owner pays the last hired the same as the first, and calls it his right.",
+          "strands": [
+            "divine",
+            "mercy"
+          ],
+          "terms": [
+            "dikaiosyne"
+          ],
+          "loci": "Matt. 5.6; 5.20; 5.38-42; 6.33; 20.1-16",
+          "links": [
+            {
+              "to": "job",
+              "type": "develops",
+              "note": "That God's dealings do not track desert is kept, and read as generosity rather than riddle."
+            }
+          ]
+        },
+        {
+          "idea": "punishment",
+          "weight": 2,
+          "stance": "Forgive, as you ask to be forgiven.",
+          "note": "The Lord's Prayer ties God's pardon to ours. Peter must forgive seventy-seven times. A servant released from a debt of ten thousand talents chokes a fellow servant over a hundred denarii and is handed to the torturers.",
+          "strands": [
+            "forgiveness",
+            "divine"
+          ],
+          "terms": [],
+          "loci": "Matt. 6.12-15; 18.21-35",
+          "links": []
+        },
+        {
+          "idea": "judgment",
+          "weight": 2,
+          "stance": "Judge not. The Son of Man will judge all.",
+          "note": "Remove the log from your own eye before the speck in your brother's. Wheat and weeds grow together until the harvest. At the end the nations are parted like sheep from goats by a single test: how each treated the least.",
+          "strands": [
+            "last"
+          ],
+          "terms": [],
+          "loci": "Matt. 7.1-5; 13.24-43; 25.31-46",
+          "links": []
+        },
+        {
+          "idea": "wealth",
+          "weight": 2,
+          "stance": "You cannot serve God and mammon.",
+          "note": "Lay up treasure in heaven, where moth and rust do not consume. Consider the birds and lilies and do not be anxious. The rich young man goes away sad. A camel passes a needle's eye more easily than the rich enter the kingdom.",
+          "strands": [
+            "poverty",
+            "corrupting"
+          ],
+          "terms": [],
+          "loci": "Matt. 6.19-34; 19.16-30",
+          "links": [
+            {
+              "to": "ecclesiastes",
+              "type": "develops",
+              "note": "The Preacher's verdict that riches do not satisfy is kept and given a remedy: treasure laid up elsewhere."
+            }
+          ]
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "Piety is done in secret, not to be seen.",
+          "note": "Give alms, pray and fast unseen by others, and the Father who sees in secret will reward. Hypocrites tithe mint and neglect justice, mercy and faith. They are whitewashed tombs. What defiles comes out of the heart, not into the mouth.",
+          "strands": [
+            "inner"
+          ],
+          "terms": [],
+          "loci": "Matt. 6.1-18; 9.13; 15.1-20; 23.1-36",
+          "links": []
+        },
+        {
+          "idea": "prophecy",
+          "weight": 2,
+          "stance": "All this took place to fulfil the prophets.",
+          "note": "A recurring formula ties each event to scripture: the virgin birth, the flight to Egypt, the entry on a donkey, the thirty pieces of silver. The opening genealogy runs from Abraham through David, and Jesus goes up a mountain like Moses.",
+          "strands": [
+            "fulfilled",
+            "prophet"
+          ],
+          "terms": [],
+          "loci": "Matt. 1.1-23; 2.15; 5.1; 21.4-5; 27.9",
+          "links": []
+        },
+        {
+          "idea": "suffering",
+          "weight": 2,
+          "stance": "The Son of Man gives his life as a ransom.",
+          "note": "Disciples must take up the cross and lose life to find it. In Gethsemane Jesus prays that the cup pass, yet not as he wills. On the cross he cries the psalm of abandonment. The temple curtain tears and a centurion confesses.",
+          "strands": [
+            "redemptive",
+            "innocent"
+          ],
+          "terms": [],
+          "loci": "Matt. 16.21-26; 20.28; 26.36-46; 27.45-54",
+          "links": [
+            {
+              "to": "job",
+              "type": "transforms",
+              "note": "The innocent sufferer no longer demands an answer from God. He accepts the cup on behalf of others."
+            }
+          ]
+        },
+        {
+          "idea": "sin",
+          "weight": 2,
+          "stance": "Repent. He came to call sinners, not the righteous.",
+          "note": "The child is named Jesus because he will save his people from their sins. The Baptist and Jesus open with the same summons to a change of mind. Sin begins in the heart's intent, and the cup is blood poured out for forgiveness.",
+          "strands": [
+            "repentance"
+          ],
+          "terms": [
+            "metanoia",
+            "hamartia"
+          ],
+          "loci": "Matt. 1.21; 3.1-12; 4.17; 5.27-30; 9.9-13; 26.28",
+          "links": []
+        },
+        {
+          "idea": "government",
+          "weight": 1,
+          "stance": "Give Caesar what is Caesar's, and God what is God's.",
+          "note": "Asked whether the tax is lawful, Jesus has his questioners produce the coin with the emperor's image. The answer grants the ruler his coin and reserves a higher claim. Elsewhere rulers lord it over others, but among disciples the great must serve.",
+          "strands": [
+            "limited"
+          ],
+          "terms": [],
+          "loci": "Matt. 22.15-22; 20.25-28",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "john",
+      "blurb": "The fourth gospel presents Jesus as the eternal Word made flesh, revealed in seven signs and long discourses, and glorified on the cross.",
+      "treatments": [
+        {
+          "idea": "god",
+          "weight": 3,
+          "stance": "The Word was God, and the Word became flesh.",
+          "note": "The prologue places the Logos with God before creation, as the one through whom all things were made, then says he became flesh and dwelt among us. No one has seen God. The only Son, one with the Father, has made him known.",
+          "strands": [
+            "creator",
+            "love",
+            "hidden"
+          ],
+          "terms": [
+            "logos",
+            "sarx",
+            "doxa"
+          ],
+          "loci": "John 1.1-18; 3.16; 10.30; 14.8-11",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "transforms",
+              "note": "In the beginning is said again. God's creating speech is now a person who is with God."
+            }
+          ]
+        },
+        {
+          "idea": "truth",
+          "weight": 3,
+          "stance": "Truth is a person, and it sets free.",
+          "note": "Aletheia runs through the gospel. The Word is full of grace and truth, the Spirit of truth guides into all truth, and Jesus tells Pilate he was born to bear witness to it. Pilate's question, what is truth, receives no reply.",
+          "strands": [
+            "divine"
+          ],
+          "terms": [
+            "aletheia",
+            "charis",
+            "pneuma"
+          ],
+          "loci": "John 1.14-17; 8.31-32; 14.6; 16.13; 18.37-38",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 3,
+          "stance": "Love one another as I have loved you.",
+          "note": "God so loved the world that he gave his Son. Jesus washes his disciples' feet and gives a new commandment measured by his own death: no greater love than to die for friends. Risen, he asks Peter three times whether he loves him.",
+          "strands": [
+            "charity"
+          ],
+          "terms": [
+            "agape",
+            "philia"
+          ],
+          "loci": "John 3.16; 13.1-17; 13.34-35; 15.9-17; 21.15-17",
+          "links": [
+            {
+              "to": "matthew",
+              "type": "transforms",
+              "note": "The command to love neighbor and enemy becomes love within the community, measured by Jesus' own death."
+            }
+          ]
+        },
+        {
+          "idea": "life-death",
+          "weight": 3,
+          "stance": "Whoever believes has eternal life already.",
+          "note": "Life is the gospel's stated purpose. Eternal life is defined as knowing the only true God, and the believer has already passed from death to life. Jesus calls himself the resurrection and the life before raising Lazarus, and lays down his own life freely.",
+          "strands": [
+            "sacrifice"
+          ],
+          "terms": [
+            "zoe",
+            "psyche"
+          ],
+          "loci": "John 5.24-29; 10.10-18; 11.1-44; 12.24-25; 17.3; 20.31",
+          "links": []
+        },
+        {
+          "idea": "way",
+          "weight": 2,
+          "stance": "I am the way, the truth and the life.",
+          "note": "Thomas asks how the disciples can know the way. The answer is not a teaching or a path of practice but Jesus himself: no one comes to the Father except through him. The same claim is made as door, shepherd and vine.",
+          "strands": [
+            "christ"
+          ],
+          "terms": [
+            "aletheia",
+            "zoe"
+          ],
+          "loci": "John 14.1-11; 10.7-11; 15.1-8",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "The light shines, and the darkness resists it.",
+          "note": "The Word is the true light that enlightens everyone. Jesus says he is the light of the world and gives sight to a man born blind, while those who claim to see are shown to be blind. People loved darkness because their deeds were evil.",
+          "strands": [
+            "revelation"
+          ],
+          "terms": [
+            "logos"
+          ],
+          "loci": "John 1.4-9; 3.19-21; 8.12; 9.1-41",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "develops",
+              "note": "The light of the first day becomes the life in the Word, shining in a darkness that cannot overcome it."
+            },
+            {
+              "to": "plato-republic",
+              "type": "parallels",
+              "note": "As in the cave, light comes from the highest source and those used to darkness turn on its bringer."
+            }
+          ]
+        },
+        {
+          "idea": "sign",
+          "weight": 2,
+          "stance": "The works are signs pointing to who he is.",
+          "note": "The miracles are called semeia. Water made wine reveals glory, the loaves lead to the bread of life, the blind man's cure to the light of the world. Crowds want the bread and miss the sign. Those who believe without seeing are blessed.",
+          "strands": [
+            "symbol"
+          ],
+          "terms": [
+            "semeion"
+          ],
+          "loci": "John 2.1-11; 6.26-35; 9.1-7; 20.24-31",
+          "links": []
+        },
+        {
+          "idea": "world",
+          "weight": 2,
+          "stance": "The world was made through him and knew him not.",
+          "note": "Kosmos has two faces. It is the creation God loves and sends his Son to save, and it is the human order that hates the light. The disciples are in the world but not of it. Jesus' kingdom is not from this world.",
+          "strands": [
+            "created",
+            "fallen"
+          ],
+          "terms": [
+            "kosmos"
+          ],
+          "loci": "John 1.9-11; 3.16-17; 15.18-19; 16.33; 17.14-18; 18.36",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "transforms",
+              "note": "The creation God called good is still his and loved, yet it has become a realm that rejects him."
+            }
+          ]
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "Everyone who sins is a slave. The Son frees.",
+          "note": "Jesus tells those who believed him that the truth will make them free. They protest that as Abraham's children they have never been enslaved. He answers that the slave has no lasting place in the house, but the Son does and can free them.",
+          "strands": [
+            "from-sin"
+          ],
+          "terms": [
+            "eleutheria",
+            "aletheia",
+            "hamartia"
+          ],
+          "loci": "John 8.31-36",
+          "links": [
+            {
+              "to": "romans",
+              "type": "develops",
+              "note": "Paul's slavery to sin recurs. Release now comes through abiding in the Son's word and knowing the truth."
+            }
+          ]
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "True worship is in spirit and truth.",
+          "note": "Jesus tells the Samaritan woman that the Father will be worshipped neither on her mountain nor in Jerusalem. Nicodemus learns that one must be born from above, of water and Spirit. To believe in the one sent is the work God requires.",
+          "strands": [
+            "inner",
+            "faith"
+          ],
+          "terms": [
+            "pneuma",
+            "aletheia"
+          ],
+          "loci": "John 3.1-21; 4.19-24; 6.28-29",
+          "links": []
+        },
+        {
+          "idea": "one-many",
+          "weight": 2,
+          "stance": "That they may be one as we are one.",
+          "note": "The Son is in the Father and the Father in him. The farewell prayer asks that believers share this unity. The image is a vine: branches live only by abiding in it, and apart from it they wither and bear nothing.",
+          "strands": [
+            "participation"
+          ],
+          "terms": [],
+          "loci": "John 10.30; 14.10-11; 15.1-8; 17.20-23",
+          "links": []
+        },
+        {
+          "idea": "judgment",
+          "weight": 1,
+          "stance": "Judgment happens now, in the response to the light.",
+          "note": "God sent the Son not to condemn the world but to save it. Whoever does not believe is condemned already, because light has come and was refused. The Father has handed all judgment to the Son, and a final resurrection to judgment is also affirmed.",
+          "strands": [
+            "last"
+          ],
+          "terms": [],
+          "loci": "John 3.17-21; 5.22-30; 12.46-48",
+          "links": [
+            {
+              "to": "matthew",
+              "type": "transforms",
+              "note": "The final separation of sheep and goats is brought into the present encounter with Jesus."
+            }
+          ]
+        },
+        {
+          "idea": "honor",
+          "weight": 1,
+          "stance": "Seek the glory that comes from God alone.",
+          "note": "Doxa, Greek for reputation, here means divine glory seen in the incarnate Word. Opponents cannot believe because they accept glory from one another. The hour of Jesus' glorification is his lifting up on the cross.",
+          "strands": [
+            "true"
+          ],
+          "terms": [
+            "doxa"
+          ],
+          "loci": "John 1.14; 5.41-44; 12.23-33; 12.42-43; 17.1-5",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "plutarch",
+      "blurb": "Paired biographies of Greek and Roman statesmen and generals, each pair weighed for what its character has to teach.",
+      "treatments": [
+        {
+          "idea": "history",
+          "weight": 3,
+          "stance": "I write lives, not histories.",
+          "note": "A chance remark or a jest often reveals character better than battles with thousands dead. So the biographer, like a portrait painter, attends to the signs of the soul. History is a mirror before which he arranges his own life.",
+          "strands": [
+            "exemplary",
+            "great-men"
+          ],
+          "terms": [
+            "historia",
+            "ethos"
+          ],
+          "loci": "Alex. 1; Aem. 1; Nic. 1; Sol. 27",
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "transforms",
+              "note": "Thucydides' events are reused, but the question shifts from the causes of a war to the character of a man."
+            },
+            {
+              "to": "herodotus",
+              "type": "transforms",
+              "note": "The tale of Solon and Croesus is kept against the chronologers because it fits Solon's character."
+            }
+          ]
+        },
+        {
+          "idea": "virtue",
+          "weight": 3,
+          "stance": "Seeing virtue in action makes us want to act.",
+          "note": "A statue pleases without making us sculptors, but a virtuous deed implants the impulse to do likewise. Each pair ends with a formal comparison of merits and faults. Bad lives, such as Demetrius and Antony, are included as cautions.",
+          "strands": [
+            "teachable"
+          ],
+          "terms": [
+            "arete",
+            "ethos"
+          ],
+          "loci": "Per. 1-2; Demetr. 1; Aem. 1",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "develops",
+              "note": "Character as a settled state shown in choice is kept and turned into a method of biography."
+            }
+          ]
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Great natures go wrong without training.",
+          "note": "Lycurgus made the rearing of children the whole work of the lawgiver. Coriolanus shows a noble nature turned harsh for want of education. Alcibiades is pulled between Socrates and his flatterers. Alexander said he owed living to Philip and living well to Aristotle.",
+          "strands": [
+            "habituation",
+            "corruption"
+          ],
+          "terms": [
+            "paideia"
+          ],
+          "loci": "Lyc. 14-25; Cor. 1; Alc. 4-6; Alex. 7-8",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The city that is first of all a school is found in history. Plato is said to have copied Lycurgus."
+            }
+          ]
+        },
+        {
+          "idea": "constitution",
+          "weight": 2,
+          "stance": "A senate steadies a state like ballast.",
+          "note": "Lycurgus set a council of elders between the kings and the people, so that the state leaned neither to tyranny nor to democracy. The ephors were added later as a curb. Sparta kept this order for five hundred years.",
+          "strands": [
+            "mixed"
+          ],
+          "terms": [
+            "politeia"
+          ],
+          "loci": "Lyc. 5-7; Lyc. 29-30",
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "The Spartan mixture analysed in the Politics is told as the design of one founder."
+            }
+          ]
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Laws hold only where character holds them.",
+          "note": "Lycurgus forbade written laws and trusted habits fixed by upbringing. Solon wrote his on tablets, and Anacharsis warned that they were spider webs that catch the weak. Asked whether his laws were the best, Solon said the best the Athenians would accept.",
+          "strands": [
+            "spirit"
+          ],
+          "terms": [
+            "nomos"
+          ],
+          "loci": "Lyc. 13; Sol. 5; Sol. 15",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Love of glory makes great men and unmakes them.",
+          "note": "Themistocles cannot sleep for the trophy of Miltiades. Caesar weeps that Alexander at his age had conquered so much. Alexander keeps the Iliad under his pillow. Cineas asks Pyrrhus what he will do after the last conquest, and why not rest now.",
+          "strands": [
+            "spring",
+            "vanity"
+          ],
+          "terms": [
+            "philotimia"
+          ],
+          "loci": "Them. 3; Caes. 11; Alex. 8; Alex. 15; Pyrrh. 14",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "develops",
+              "note": "Achilles becomes a model that historical men imitate. Alexander envies him for having Homer as herald."
+            }
+          ]
+        },
+        {
+          "idea": "chance",
+          "weight": 2,
+          "stance": "Fortune gives nothing unmixed, yet virtue can bear it.",
+          "note": "Aemilius Paullus, having beaten Perseus, lectures his officers on the instability of fortune. Then two sons die in the week of his triumph, and he tells Rome the envy of heaven has fallen on his house and spared the city.",
+          "strands": [
+            "fortune",
+            "mastery"
+          ],
+          "terms": [
+            "tyche",
+            "arete"
+          ],
+          "loci": "Aem. 27; Aem. 34-36; Sol. 27-28",
+          "links": []
+        },
+        {
+          "idea": "tyranny",
+          "weight": 2,
+          "stance": "Philosophy arms men against tyrants and rarely reforms them.",
+          "note": "Dion and Brutus are paired as pupils of the Academy who overthrew a tyranny. Plato's visits to Syracuse fail to turn the younger Dionysius. Caesar's desire for the title of king gives his enemies their pretext. Both liberators end badly.",
+          "strands": [
+            "resist"
+          ],
+          "terms": [
+            "tyrannis"
+          ],
+          "loci": "Dion 1; Dion 10-20; Caes. 57-66; Brut. 7-10",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The hope of joining philosophy to power is tested at Syracuse with Plato as actor, and it fails."
+            }
+          ]
+        },
+        {
+          "idea": "democracy",
+          "weight": 2,
+          "stance": "The people need a guide and turn on their best.",
+          "note": "Under Pericles Athens was a democracy in name and the rule of its first citizen in fact. He led the people like a physician, by turns indulging and constraining. The same people ostracize Aristides for being called the Just and execute Phocion.",
+          "strands": [
+            "mob"
+          ],
+          "terms": [
+            "demokratia"
+          ],
+          "loci": "Per. 9; Per. 15; Arist. 7; Phoc. 34-36",
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "develops",
+              "note": "The verdict on Periclean Athens is quoted, then tested against the fates of other leaders."
+            }
+          ]
+        },
+        {
+          "idea": "wealth",
+          "weight": 2,
+          "stance": "Equal lots and plain living keep a city sound.",
+          "note": "Lycurgus redivides the land, replaces gold with iron money and makes all eat at common tables. Gold returning after Lysander ruins Sparta. Tiberius Gracchus says the beasts of Italy have dens while the men who fight for her have only air and light.",
+          "strands": [
+            "corrupting",
+            "common",
+            "inequality"
+          ],
+          "terms": [],
+          "loci": "Lyc. 8-10; Lys. 17; Agis 5; TG 8-9",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "Passion can hand a commander's soul to another.",
+          "note": "Antony's love for Cleopatra is called the crowning evil that roused his hidden passions. She arrives on the Cydnus dressed as Aphrodite. At Actium he abandons his fleet to follow her ship, proving that a lover's soul lives in another's body.",
+          "strands": [
+            "madness"
+          ],
+          "terms": [
+            "eros"
+          ],
+          "loci": "Ant. 25-29; Ant. 36; Ant. 66",
+          "links": [
+            {
+              "to": "plato-phaedrus",
+              "type": "develops",
+              "note": "Plato's unruly horse of the soul is named as what dragged Antony back to her."
+            }
+          ]
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "Piety steadies a people. Superstition destroys an army.",
+          "note": "Numa tames warlike Rome with rites and the fiction of a nymph's counsel. Pericles calms a helmsman at an eclipse by holding up his cloak. Nicias, terrified by the moon's eclipse, delays the retreat from Syracuse and loses everything.",
+          "strands": [
+            "civil",
+            "superstition"
+          ],
+          "terms": [],
+          "loci": "Numa 4; Numa 8; Per. 6; Per. 35; Nic. 23",
+          "links": []
+        },
+        {
+          "idea": "same-other",
+          "weight": 1,
+          "stance": "Like set beside like shows what each is.",
+          "note": "Each Greek is matched with a Roman of similar fortune or temper: Theseus with Romulus, Alexander with Caesar, Demosthenes with Cicero. A closing comparison then lists where they differ. The method treats Greek and Roman virtue as one measure.",
+          "strands": [
+            "analogy"
+          ],
+          "terms": [],
+          "loci": "Thes. 1-2; Dem. 3; Comp. Dem. et Cic.",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "epictetus",
+      "blurb": "A freed slave's Stoic teaching, taken down by his pupil Arrian: master the one thing that is yours, your own judgment and choice.",
+      "treatments": [
+        {
+          "idea": "will",
+          "weight": 3,
+          "stance": "Some things are up to us and others are not.",
+          "note": "Up to us are judgment, impulse, desire and aversion. Not up to us are body, property, reputation and office. Prohairesis, the faculty of choice, is the self, and not even Zeus can overpower it. Misery comes from treating what is alien as one's own.",
+          "strands": [
+            "assent"
+          ],
+          "terms": [
+            "eph-hemin",
+            "prohairesis"
+          ],
+          "loci": "Ench. 1; Disc. 1.1; 1.17; 2.2",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "transforms",
+              "note": "Prohairesis was a deliberate choice of means. It becomes the whole moral person, which nothing external can compel."
+            }
+          ]
+        },
+        {
+          "idea": "liberty",
+          "weight": 3,
+          "stance": "He is free who wants only what is his.",
+          "note": "The free man lives as he wills, unhindered and uncompelled. That is possible only for one who desires nothing another controls. A senator who fears Caesar is a slave in a purple hem. Diogenes and Socrates are the examples.",
+          "strands": [
+            "inner"
+          ],
+          "terms": [
+            "eleutheria",
+            "prohairesis"
+          ],
+          "loci": "Disc. 4.1; 1.1.23-25; Ench. 14",
+          "links": [
+            {
+              "to": "romans",
+              "type": "parallels",
+              "note": "Both deny that legal status decides who is free. Paul's freedom is given, Epictetus' is trained."
+            }
+          ]
+        },
+        {
+          "idea": "emotion",
+          "weight": 3,
+          "stance": "Not things disturb us, but our judgments about them.",
+          "note": "Death is not dreadful, or Socrates would have found it so. The dreadful thing is the judgment that it is. So when distressed we should blame our own opinions. Removing false judgments yields freedom from passion and a smooth flow of life.",
+          "strands": [
+            "judgment",
+            "disturbance"
+          ],
+          "terms": [
+            "apatheia",
+            "ataraxia",
+            "pathos"
+          ],
+          "loci": "Ench. 5; Ench. 16; Ench. 20; Disc. 1.11; 3.2",
+          "links": []
+        },
+        {
+          "idea": "judgment",
+          "weight": 2,
+          "stance": "Test every impression before you assent to it.",
+          "note": "The gods gave one power wholly to us: the right use of impressions. To each harsh appearance say that it is an appearance and not what it seems, then ask whether it concerns things up to us. If not, it is nothing to you.",
+          "strands": [
+            "will",
+            "practical"
+          ],
+          "terms": [
+            "phantasia"
+          ],
+          "loci": "Ench. 1.5; Disc. 1.1.7-12; 1.20; 2.18; 3.12",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "Good and evil lie only in our choice.",
+          "note": "Health, wealth and reputation are neither good nor evil but material for choice. Hence no one can harm another. The wrongdoer injures only himself, and does so unwillingly, through a mistaken judgment about what is good.",
+          "strands": [
+            "will",
+            "knowledge"
+          ],
+          "terms": [
+            "agathon",
+            "prohairesis"
+          ],
+          "loci": "Disc. 1.29; 2.16; 2.26; Ench. 19; Ench. 53",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "develops",
+              "note": "That no one wants what is bad, only mistakes it for good, is kept. Externals are then struck off."
+            }
+          ]
+        },
+        {
+          "idea": "slavery",
+          "weight": 2,
+          "stance": "The slave is your brother, a child of Zeus.",
+          "note": "A master angry at a slave who brings tepid water is told to remember whom he rules: kinsmen, offspring of the same seed. Legal ownership rests on the laws of the dead. Real slavery is being compellable through what one fears or wants.",
+          "strands": [
+            "inner",
+            "conventional"
+          ],
+          "terms": [],
+          "loci": "Disc. 1.13; 4.1.6-40",
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "rejects",
+              "note": "There are no slaves by nature. All share reason and descent from Zeus."
+            }
+          ]
+        },
+        {
+          "idea": "fate",
+          "weight": 2,
+          "stance": "Wish for things to happen as they do happen.",
+          "note": "You are an actor in a play the author chose: play the beggar or the magistrate well. The Handbook ends with Cleanthes' prayer to be led by Zeus and Destiny. Whoever follows willingly is wise, and whoever resists is dragged all the same.",
+          "strands": [
+            "accept",
+            "providence"
+          ],
+          "terms": [
+            "pronoia"
+          ],
+          "loci": "Ench. 8; Ench. 17; Ench. 53; Disc. 1.6; 1.12",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "You carry a fragment of God within you.",
+          "note": "Zeus is father of gods and men, and human reason is a portion of his. Each person has a guardian daimon within, so no one is ever alone. A lame old man can do nothing better than sing hymns to God.",
+          "strands": [
+            "within",
+            "nature"
+          ],
+          "terms": [
+            "daimon",
+            "logos"
+          ],
+          "loci": "Disc. 1.3; 1.14; 1.16; 2.8",
+          "links": []
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "The philosopher's school is a hospital.",
+          "note": "Students should leave in pain, not pleasure, since they came in sick. Being able to expound Chrysippus is no achievement. Progress shows in desire and aversion, not in books. One trains like an athlete, and the sheep shows its fodder by its wool.",
+          "strands": [
+            "therapy",
+            "way-of-life"
+          ],
+          "terms": [],
+          "loci": "Disc. 1.4; 3.12; 3.23.30; Ench. 46; Ench. 49; Ench. 51",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "Socrates is the constant model. His line that accusers can kill but not harm him is quoted as a rule."
+            }
+          ]
+        },
+        {
+          "idea": "life-death",
+          "weight": 2,
+          "stance": "Keep death daily before your eyes.",
+          "note": "When you kiss your child, say that you kiss a mortal. Life is shore leave, and when the captain calls you run back to the ship. Things are given back, not lost. If the room is too smoky, the door stands open.",
+          "strands": [
+            "practice",
+            "mortality"
+          ],
+          "terms": [],
+          "loci": "Ench. 3; Ench. 7; Ench. 11; Ench. 21; Disc. 1.25.18",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "Socrates' calm at death is the example, reduced to exercises that need no proof of immortality."
+            }
+          ]
+        },
+        {
+          "idea": "duty",
+          "weight": 2,
+          "stance": "Duties are measured by our relations.",
+          "note": "Appropriate acts are found by asking what one is: son, brother, citizen, councillor. A bad father is still a father, and nature bound you to a father, not a good one. Look to your own part, not to what the other does.",
+          "strands": [
+            "station"
+          ],
+          "terms": [
+            "kathekon"
+          ],
+          "loci": "Ench. 30; Disc. 2.10",
+          "links": []
+        },
+        {
+          "idea": "citizen",
+          "weight": 1,
+          "stance": "You are a citizen of the universe.",
+          "note": "Asked his country, Socrates never said Athenian or Corinthian but of the world. Whoever understands the government of the cosmos knows that the greatest community is that of men and God. A citizen treats nothing as private interest apart from the whole.",
+          "strands": [
+            "cosmopolitan"
+          ],
+          "terms": [
+            "kosmos",
+            "polis"
+          ],
+          "loci": "Disc. 1.9; 2.10.3-4",
+          "links": []
+        },
+        {
+          "idea": "habit",
+          "weight": 1,
+          "stance": "Every habit is fed by its own acts.",
+          "note": "Walking strengthens walking, and anger indulged strengthens anger. To break a habit, give it nothing to feed on and count the days you have gone without. Set a contrary habit against it, and against impressions bring trained ones.",
+          "strands": [
+            "practice"
+          ],
+          "terms": [
+            "hexis"
+          ],
+          "loci": "Disc. 2.18; 3.12",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "develops",
+              "note": "States arise from like activities, as in Ethics II. The exercise is moved from action to assent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work": "tacitus",
+      "blurb": "A year-by-year history of Rome under Tiberius, Claudius and Nero, recording how liberty died while its outward forms were kept.",
+      "treatments": [
+        {
+          "idea": "tyranny",
+          "weight": 3,
+          "stance": "The tyrant rules by suspicion and is tortured by it.",
+          "note": "Tiberius hides his mind, revives the treason law and lets informers thrive. Nero kills brother, mother, wife and tutor. A letter of Tiberius confessing daily ruin prompts the remark that a tyrant's soul, laid open, would show wounds like a flogged body.",
+          "strands": [
+            "techniques",
+            "fear",
+            "soul"
+          ],
+          "terms": [
+            "principatus"
+          ],
+          "loci": "Ann. 1.72-74; 4.1-3; 6.6; 6.51; 14.1-13; 15.48-74",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The tyrant's soul, full of fear and torment in Republic IX, is confirmed from Tiberius' own letter."
+            },
+            {
+              "to": "cicero",
+              "type": "transforms",
+              "note": "Cicero praised tyrannicide as the cure. Here the plot against Nero fails and the plotters are made to die."
+            }
+          ]
+        },
+        {
+          "idea": "liberty",
+          "weight": 3,
+          "stance": "Rome rushed into servitude of its own accord.",
+          "note": "Brutus founded liberty and the consulship. Augustus won over soldiers with gifts, the people with grain and everyone with the sweetness of peace. Consuls, senators and knights then raced to be slaves. Even Tiberius left the senate muttering that they were men fit for slavery.",
+          "strands": [
+            "self-rule"
+          ],
+          "terms": [
+            "libertas"
+          ],
+          "loci": "Ann. 1.1-2; 1.7; 3.65",
+          "links": []
+        },
+        {
+          "idea": "monarchy",
+          "weight": 3,
+          "stance": "One man rules behind the old republican names.",
+          "note": "Augustus took all power under the title of first citizen. The magistracies kept their names while equality was stripped away and all looked to one man's orders. The opening chapters weigh his reign in two rival verdicts and show succession decided inside a household.",
+          "strands": [
+            "absolute"
+          ],
+          "terms": [
+            "principatus",
+            "imperium"
+          ],
+          "loci": "Ann. 1.1-10; 3.56; 4.33",
+          "links": []
+        },
+        {
+          "idea": "history",
+          "weight": 3,
+          "stance": "History's task is to make evil fear posterity.",
+          "note": "The author writes without anger or partiality, since earlier accounts were falsified by fear and then by hatred. The chief duty of annals is that virtue not go unrecorded and that base words and deeds dread infamy. His own matter is narrow and inglorious.",
+          "strands": [
+            "exemplary",
+            "inquiry"
+          ],
+          "terms": [],
+          "loci": "Ann. 1.1; 3.65; 4.32-33",
+          "links": [
+            {
+              "to": "thucydides",
+              "type": "develops",
+              "note": "The severe political history with paired speeches is kept. Its field shrinks from a war of cities to one court."
+            }
+          ]
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Under one master, speech is flattery or a crime.",
+          "note": "Cremutius Cordus is prosecuted for a history that praised Brutus and called Cassius the last Roman. He defends free writing and starves himself. His books are burned but survive, and punished talent grows in authority.",
+          "strands": [
+            "parrhesia",
+            "power"
+          ],
+          "terms": [
+            "libertas"
+          ],
+          "loci": "Ann. 1.1; 4.34-35; 14.12",
+          "links": []
+        },
+        {
+          "idea": "courage",
+          "weight": 2,
+          "stance": "Under tyranny courage is shown in how one dies.",
+          "note": "Seneca, ordered to die, opens his veins, dictates, and takes hemlock. Thrasea Paetus, who walked out of the senate rather than applaud a matricide, pours his blood as a libation to Jupiter the Liberator. The freedwoman Epicharis outlasts torture when senators betray their kin.",
+          "strands": [
+            "moral",
+            "endurance"
+          ],
+          "terms": [
+            "virtus"
+          ],
+          "loci": "Ann. 14.12; 15.57; 15.60-64; 16.21-35",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "Socrates' steadiness before an unjust sentence is the model that Seneca and Thrasea deliberately imitate."
+            }
+          ]
+        },
+        {
+          "idea": "empire",
+          "weight": 2,
+          "stance": "The conquered fight for the liberty Rome has lost.",
+          "note": "Augustus advised keeping the empire within its bounds. Arminius is called beyond doubt the liberator of Germany. Caratacus before Claudius and Boudicca before battle speak for freedom against Roman greed and outrage, in speeches the historian composes for them.",
+          "strands": [
+            "critique"
+          ],
+          "terms": [
+            "imperium",
+            "libertas"
+          ],
+          "loci": "Ann. 1.11; 2.88; 12.33-37; 14.29-39",
+          "links": [
+            {
+              "to": "aeneid",
+              "type": "transforms",
+              "note": "Virgil's mission to spare the conquered is heard from the other side, where it is called slavery."
+            }
+          ]
+        },
+        {
+          "idea": "power",
+          "weight": 2,
+          "stance": "Absolute power deranged even an experienced ruler.",
+          "note": "Arruntius, about to die, says that Tiberius after long experience of affairs was shaken and changed by the force of domination. The obituary of Tiberius divides his life into stages, each worse as a restraint was removed, until he was left to his own nature.",
+          "strands": [
+            "corrupts"
+          ],
+          "terms": [],
+          "loci": "Ann. 6.48; 6.51",
+          "links": []
+        },
+        {
+          "idea": "chance",
+          "weight": 2,
+          "stance": "Human affairs look like a mockery.",
+          "note": "The more the historian reviews events old and recent, the more he sees a mockery in mortal affairs: Claudius, the last man anyone expected, was being kept for empire. A digression leaves open whether fate, the stars or chance governs our lives.",
+          "strands": [
+            "fortune"
+          ],
+          "terms": [
+            "fortuna",
+            "fatum"
+          ],
+          "loci": "Ann. 3.18; 4.20; 6.22",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "The more corrupt the state, the more laws.",
+          "note": "The first humans lived without penalty because without crime. Laws came with ambition and violence, and after the Twelve Tables were passed by force and for factions. Under Tiberius the treason law is stretched from deeds to words.",
+          "strands": [
+            "instrument"
+          ],
+          "terms": [
+            "lex"
+          ],
+          "loci": "Ann. 1.72; 3.25-28",
+          "links": []
+        },
+        {
+          "idea": "constitution",
+          "weight": 1,
+          "stance": "A mixed constitution is easier praised than achieved.",
+          "note": "Every nation or city is ruled by the people, the leading men or one person. A form blended from these can be commended more readily than produced, and if produced it does not last. So one must study the single ruler.",
+          "strands": [
+            "regime"
+          ],
+          "terms": [
+            "res-publica"
+          ],
+          "loci": "Ann. 4.33",
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "rejects",
+              "note": "The mixture of regimes recommended as most stable is judged rare and short-lived."
+            }
+          ]
+        },
+        {
+          "idea": "punishment",
+          "weight": 1,
+          "stance": "Terror alone keeps a slave household in check.",
+          "note": "When a city prefect is killed by a slave, old custom demands the death of all four hundred in his house. Cassius argues that every great example contains some injustice, repaid by public advantage. The crowd protests and troops line the road.",
+          "strands": [
+            "deterrence"
+          ],
+          "terms": [],
+          "loci": "Ann. 14.42-45",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 1,
+          "stance": "Nero made scapegoats of the Christians.",
+          "note": "To end the rumor that he had ordered the fire of Rome, Nero punished a group named from Christus, executed under Pontius Pilate. The historian calls their belief a deadly superstition yet reports pity for victims destroyed to glut one man's cruelty.",
+          "strands": [
+            "superstition"
+          ],
+          "terms": [],
+          "loci": "Ann. 15.44",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "ptolemy",
+      "blurb": "The mathematical treatise that derives, from recorded observations and geometry, circular models and tables predicting the positions of sun, moon, stars and planets.",
+      "treatments": [
+        {
+          "idea": "astronomy",
+          "weight": 3,
+          "stance": "The heavens turn as a sphere around a central earth.",
+          "note": "Book I argues that the heaven is spherical and rotates, that the earth is a sphere at its center, a mere point in size beside it, and unmoving. Two primary motions follow: the daily rotation and the contrary motion along the ecliptic.",
+          "strands": [
+            "spheres",
+            "saving"
+          ],
+          "terms": [
+            "phainomena"
+          ],
+          "loci": "Alm. I.3-8",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "The circles of the Same and the Different return as two primary motions, now measured."
+            },
+            {
+              "to": "aristotle-metaphysics",
+              "type": "transforms",
+              "note": "The nested concentric spheres of Metaphysics XII.8 give way to eccentrics and epicycles. Uniform circular motion is kept."
+            }
+          ]
+        },
+        {
+          "idea": "hypothesis",
+          "weight": 3,
+          "stance": "Choose the simplest circles that fit the appearances.",
+          "note": "The sun's anomaly can be produced by an eccentric circle or by an epicycle, and the two are proved equivalent. The simplest is preferred. The planets need a point of uniform motion off center, and human notions of simplicity may not bind the heavens.",
+          "strands": [
+            "save"
+          ],
+          "terms": [
+            "hypothesis-gr",
+            "phainomena"
+          ],
+          "loci": "Alm. III.1; III.3-4; IX.2; IX.5-6; XIII.2",
+          "links": [
+            {
+              "to": "euclid",
+              "type": "transforms",
+              "note": "Euclid's postulates are simply granted. Ptolemy's hypotheses answer to observation and can be replaced."
+            }
+          ]
+        },
+        {
+          "idea": "mathematics",
+          "weight": 3,
+          "stance": "Only mathematics yields sure and unshakeable knowledge.",
+          "note": "The preface accepts the division of theoretical philosophy into physics, mathematics and theology. Theology is guesswork because its object is unseen, and physics because matter is unstable. Mathematics proceeds by the indisputable methods of arithmetic and geometry, and its heavenly objects never change.",
+          "strands": [
+            "demonstration"
+          ],
+          "terms": [
+            "apodeixis"
+          ],
+          "loci": "Alm. I.1",
+          "links": [
+            {
+              "to": "aristotle-metaphysics",
+              "type": "transforms",
+              "note": "The threefold division of Metaphysics VI.1 is kept, but mathematics takes theology's place as the most certain."
+            }
+          ]
+        },
+        {
+          "idea": "science",
+          "weight": 2,
+          "stance": "From observed periods to geometric model to table.",
+          "note": "Each body is treated in the same order. Periods are fixed from observations far apart in time, the size of the anomaly is deduced geometrically, and tables are computed for any date. Earlier results, especially those of Hipparchus, are tested and corrected.",
+          "strands": [
+            "mathematical",
+            "experimental"
+          ],
+          "terms": [],
+          "loci": "Alm. I.2; III.1; IV.2; VII.1-3; IX.2",
+          "links": []
+        },
+        {
+          "idea": "experience",
+          "weight": 2,
+          "stance": "Records kept over centuries correct what one observer sees.",
+          "note": "Instruments are described so that readers can repeat the measurements: the meridian ring, the plinth, the armillary astrolabe. Babylonian eclipse records and Hipparchus' equinoxes are compared with the author's own observations, because small errors show only across long intervals.",
+          "strands": [
+            "experiment"
+          ],
+          "terms": [],
+          "loci": "Alm. I.12; III.1; IV.6; V.1; VII.1-3",
+          "links": []
+        },
+        {
+          "idea": "quantity",
+          "weight": 2,
+          "stance": "Arcs are measured through their chords.",
+          "note": "With the circle's diameter set at 120 parts, a table gives the chord of every arc by half degrees, in sexagesimal fractions. It is built from inscribed polygons and a theorem on cyclic quadrilaterals. Menelaus' theorem extends the reckoning to arcs on a sphere.",
+          "strands": [
+            "measure",
+            "ratio"
+          ],
+          "terms": [],
+          "loci": "Alm. I.10-11; I.13",
+          "links": [
+            {
+              "to": "euclid",
+              "type": "develops",
+              "note": "The sides of inscribed polygons from the Elements are turned into numbers for calculation."
+            }
+          ]
+        },
+        {
+          "idea": "time",
+          "weight": 2,
+          "stance": "Time is reckoned from the uniform motion of the heavens.",
+          "note": "The length of the year is fixed from equinoxes observed centuries apart. Because the sun moves unevenly on an oblique circle, true solar days differ in length. They are corrected to mean days so that all computations share one uniform measure.",
+          "strands": [
+            "number"
+          ],
+          "terms": [
+            "chronos"
+          ],
+          "loci": "Alm. III.1; III.9",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "Time as the number of motion is made operational: a mean motion is constructed to serve as the measure."
+            }
+          ]
+        },
+        {
+          "idea": "mechanics",
+          "weight": 1,
+          "stance": "If the earth turned, loose things would be left behind.",
+          "note": "Heavy bodies fall toward the center of the whole, so the earth rests there. A daily rotation, though simpler for the appearances, would be the most violent of motions. Clouds and thrown objects would always seem to drift westward.",
+          "strands": [
+            "natural-violent"
+          ],
+          "terms": [],
+          "loci": "Alm. I.7",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "The natural motion of heavy bodies to the center is used to decide an astronomical question."
+            }
+          ]
+        },
+        {
+          "idea": "god",
+          "weight": 1,
+          "stance": "Astronomy is the best road toward the divine.",
+          "note": "The first cause of the first motion is an invisible, unmoved deity. Only the study of eternal, orderly motions can form a good conjecture about it. That study also makes its students lovers of divine beauty and shapes their conduct to a like order.",
+          "strands": [
+            "mover"
+          ],
+          "terms": [
+            "theoria"
+          ],
+          "loci": "Alm. I.1",
+          "links": [
+            {
+              "to": "aristotle-metaphysics",
+              "type": "develops",
+              "note": "The unmoved mover is accepted as cause of the first motion, though held to be beyond sure knowledge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work": "marcus",
+      "blurb": "A Roman emperor's private notebook, written in Greek on campaign: Stoic exercises for accepting change, serving others and facing death.",
+      "treatments": [
+        {
+          "idea": "nature",
+          "weight": 3,
+          "stance": "Live as nature requires. Nothing natural is evil.",
+          "note": "Each person is a part of the whole, with a nature fitted to it. Whatever the seasons of the cosmos bring is fruit to one in tune with it. At dawn one rises to do a human being's work, as bees and ants do theirs.",
+          "strands": [
+            "order",
+            "norm"
+          ],
+          "terms": [
+            "physis",
+            "logos",
+            "kosmos"
+          ],
+          "loci": "Med. 2.9; 4.23; 5.1; 9.1; 10.6",
+          "links": [
+            {
+              "to": "lucretius",
+              "type": "rejects",
+              "note": "Nature is not a purposeless sum of atoms but one rational order. Yet the duty holds on either view."
+            }
+          ]
+        },
+        {
+          "idea": "change",
+          "weight": 3,
+          "stance": "The universe is change. Life is opinion.",
+          "note": "Substance is a river in perpetual flow. Nature loves nothing so much as to alter what exists and make new things like it. Wood cannot heat a bath, nor food nourish, without change. To fear it is to fear what keeps the whole young.",
+          "strands": [
+            "flux",
+            "impermanence"
+          ],
+          "terms": [],
+          "loci": "Med. 4.3; 4.36; 5.23; 6.15; 7.18; 7.25",
+          "links": [
+            {
+              "to": "buddha",
+              "type": "parallels",
+              "note": "Repeated contemplation of the passing of every compound thing, used to loosen attachment."
+            }
+          ]
+        },
+        {
+          "idea": "life-death",
+          "weight": 3,
+          "stance": "Death is a work of nature, not to be feared.",
+          "note": "Death is a dissolving of the elements each creature is made of. Alexander and his mule driver came to the same end. Hippocrates cured many and died himself. One loses only the present moment, so depart graciously, as the one who releases you is gracious.",
+          "strands": [
+            "mortality",
+            "practice"
+          ],
+          "terms": [],
+          "loci": "Med. 2.12; 2.14; 2.17; 3.3; 4.48; 6.24; 12.36",
+          "links": [
+            {
+              "to": "lucretius",
+              "type": "parallels",
+              "note": "Both cure the fear by calling death a natural dispersal. Here the nature that disperses is also providential."
+            }
+          ]
+        },
+        {
+          "idea": "self",
+          "weight": 2,
+          "stance": "Retreat into yourself. The mind is a citadel.",
+          "note": "People seek retreats in the country, yet one may withdraw at any hour into one's own soul. The ruling part, free of passions, is a fortress with no stronger refuge. Dig within, where the spring of good is. A daimon dwells there.",
+          "strands": [
+            "inward"
+          ],
+          "terms": [
+            "hegemonikon",
+            "daimon"
+          ],
+          "loci": "Med. 2.13; 3.5-6; 4.3; 7.59; 8.48; 12.3",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Remove the opinion and the injury is gone.",
+          "note": "Distress comes from one's judgment of a thing, and that can be erased at once. The day begins by expecting the meddler, the ingrate and the bully, who err through ignorance of good. Nine reflections against anger end with this: gentleness is invincible.",
+          "strands": [
+            "judgment",
+            "disturbance"
+          ],
+          "terms": [
+            "ataraxia",
+            "phantasia"
+          ],
+          "loci": "Med. 2.1; 4.7; 8.47; 11.18",
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "develops",
+              "note": "The rule that judgments, not things, disturb us is applied to an emperor's daily irritations."
+            }
+          ]
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "We were born to work together.",
+          "note": "Human beings exist for cooperation like feet, hands, eyelids and the two rows of teeth. To turn against another is contrary to nature. What does not benefit the hive does not benefit the bee. Teach people, then, or bear with them.",
+          "strands": [
+            "political",
+            "rational"
+          ],
+          "terms": [
+            "zoon-politikon",
+            "logos"
+          ],
+          "loci": "Med. 2.1; 5.16; 6.54; 8.59; 9.1",
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "develops",
+              "note": "The rational and political animal is kept as the definition from which all social duties follow."
+            }
+          ]
+        },
+        {
+          "idea": "citizen",
+          "weight": 2,
+          "stance": "As Antoninus my city is Rome, as man the world.",
+          "note": "If mind is common to us, so is reason, and so is the law that tells us what to do. Then we are fellow citizens and the universe is a kind of city. Only what is useful to both cities is good for him.",
+          "strands": [
+            "cosmopolitan",
+            "duty"
+          ],
+          "terms": [
+            "polis",
+            "kosmos"
+          ],
+          "loci": "Med. 3.11; 4.4; 6.44",
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "develops",
+              "note": "The teaching that each is a citizen of the cosmos is taken up by the man who rules the empire."
+            }
+          ]
+        },
+        {
+          "idea": "fate",
+          "weight": 2,
+          "stance": "Love what is woven into your lot.",
+          "note": "Whatever happens was prepared from eternity and threaded into one's being by the web of causes. Events are prescribed as a doctor prescribes for health. Give yourself to Clotho willingly. Whether there is providence or only atoms, the ruling mind can keep its course.",
+          "strands": [
+            "accept",
+            "providence"
+          ],
+          "terms": [
+            "pronoia"
+          ],
+          "loci": "Med. 4.34; 5.8; 6.10; 7.57; 10.5; 12.14",
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "develops",
+              "note": "Wishing events to be as they are becomes loving them as one's own portion."
+            }
+          ]
+        },
+        {
+          "idea": "world",
+          "weight": 2,
+          "stance": "The cosmos is one living being with one soul.",
+          "note": "Think of the universe as a single animal with one substance and one soul. All things are interwoven, and the bond is sacred. There is one world out of all things, one god through all, one substance, one law and one truth.",
+          "strands": [
+            "living",
+            "ordered"
+          ],
+          "terms": [
+            "kosmos",
+            "logos"
+          ],
+          "loci": "Med. 4.40; 6.38; 7.9",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "The world as one ensouled living creature is kept, with the maker now immanent in it as reason."
+            }
+          ]
+        },
+        {
+          "idea": "time",
+          "weight": 2,
+          "stance": "Time is a river. Only the present is ours.",
+          "note": "Each thing is carried past as soon as it appears, with an abyss of past and future on either side. The longest and the shortest life lose the same thing, the present. All has been the same from eternity and comes round in a circle.",
+          "strands": [
+            "devouring",
+            "cyclical"
+          ],
+          "terms": [
+            "aion"
+          ],
+          "loci": "Med. 2.14; 3.10; 4.43; 4.50; 5.23; 7.1",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Fame is a small noise among people soon dead.",
+          "note": "Those who remember you will die, and those after them. Praise adds nothing to an emerald. The once famous are now words in a glossary. Homer's leaves scattered by the wind are quoted for the generations of men and for their applause.",
+          "strands": [
+            "vanity"
+          ],
+          "terms": [],
+          "loci": "Med. 3.10; 4.19; 4.33; 7.6; 7.15; 10.34",
+          "links": [
+            {
+              "to": "iliad",
+              "type": "rejects",
+              "note": "The Iliad's simile of the leaves is turned against the undying glory its heroes die for."
+            }
+          ]
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "Stop discussing the good man and be one.",
+          "note": "In the flux of body, time and fame one thing can escort us, philosophy, which keeps the inner daimon unharmed. The art of living resembles wrestling more than dancing. Return to it not as to a schoolmaster but as sore eyes to a sponge.",
+          "strands": [
+            "way-of-life",
+            "therapy"
+          ],
+          "terms": [],
+          "loci": "Med. 2.17; 5.9; 7.61; 10.16",
+          "links": [
+            {
+              "to": "plato-apology",
+              "type": "develops",
+              "note": "Socrates' care of the soul is the model. Philosophy is daily self-examination, not a body of doctrine."
+            }
+          ]
+        },
+        {
+          "idea": "monarchy",
+          "weight": 2,
+          "stance": "Rule justly, and do not expect Plato's Republic.",
+          "note": "From Antoninus Pius he learned to rule without pomp, hear advice and put the common good first. His ideal is a state of equal law and a kingship that honors the liberty of the governed. Take care not to be turned into a Caesar.",
+          "strands": [
+            "philosopher-king",
+            "limited"
+          ],
+          "terms": [],
+          "loci": "Med. 1.14; 1.16; 6.30; 9.29",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "A ruler trained in philosophy gives up the ideal city and asks only that small things go forward."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work": "plotinus",
+      "blurb": "Fifty-four treatises, edited by Porphyry into six sets of nine, that derive all reality from the One through Intellect and Soul and teach the soul's return.",
+      "treatments": [
+        {
+          "idea": "one-many",
+          "weight": 3,
+          "stance": "Everything flows from the One, which stays undiminished.",
+          "note": "The One is all things and none of them. Being perfect it overflows, as light radiates from the sun, and what comes forth turns back and becomes Intellect. From Intellect comes Soul, and from Soul the sensible world. Each level is one less perfectly.",
+          "strands": [
+            "emanation"
+          ],
+          "terms": [
+            "hen",
+            "hypostasis"
+          ],
+          "loci": "Enn. V.1.6-7; V.2.1; V.4.1-2; VI.9.1-3",
+          "links": [
+            {
+              "to": "aristotle-metaphysics",
+              "type": "rejects",
+              "note": "Unity is not convertible with being. Beings are what they are by the One, which is prior."
+            }
+          ]
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "The First is beyond being, thought and speech.",
+          "note": "The One has no need, no form and no thinking, since thought requires a duality of thinker and object. We say what it is not. It is known not by science but by presence, when the soul's center meets the center of all.",
+          "strands": [
+            "the-one",
+            "hidden",
+            "within"
+          ],
+          "terms": [
+            "hen",
+            "agathon"
+          ],
+          "loci": "Enn. V.3.13-14; V.6; VI.7.37-41; VI.9.3-11",
+          "links": [
+            {
+              "to": "aristotle-metaphysics",
+              "type": "rejects",
+              "note": "A god who is thought thinking itself is already two and so cannot be first. It takes second place."
+            }
+          ]
+        },
+        {
+          "idea": "mind",
+          "weight": 3,
+          "stance": "Intellect and what it thinks are one.",
+          "note": "Nous is the second hypostasis: a divine mind that thinks all the Forms at once, not one after another. It possesses its objects and does not seek them. Discursive reason belongs to soul. We are kings when we act in accord with Intellect.",
+          "strands": [
+            "cosmic",
+            "intellect"
+          ],
+          "terms": [
+            "nous"
+          ],
+          "loci": "Enn. V.1.4; V.3.3-5; V.5.1-2; V.9.5-8",
+          "links": [
+            {
+              "to": "aristotle-de-anima",
+              "type": "develops",
+              "note": "The identity of actual intellect with its object is taken from the soul and made a cosmic principle."
+            }
+          ]
+        },
+        {
+          "idea": "form",
+          "weight": 2,
+          "stance": "The Forms are not outside Intellect.",
+          "note": "If the intelligibles lay outside Intellect it would hold only impressions and could never be sure of truth. So each Form is itself an intellect, and together they are one living thought. Truth is therefore not agreement with something else.",
+          "strands": [
+            "divine-ideas"
+          ],
+          "terms": [
+            "eidos",
+            "nous"
+          ],
+          "loci": "Enn. V.5.1-2; V.9.5-8; VI.7.1-14",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "transforms",
+              "note": "The model the craftsman looks to is moved inside the divine mind."
+            }
+          ]
+        },
+        {
+          "idea": "soul",
+          "weight": 3,
+          "stance": "Soul is an immortal reality that never wholly descends.",
+          "note": "Soul is the third hypostasis and maker of all living things. It is neither body, harmony nor the body's form. Individual souls descend through boldness and forget their father. Yet a part of each stays above, in Intellect, even when we do not notice.",
+          "strands": [
+            "immortal",
+            "world-soul"
+          ],
+          "terms": [
+            "psyche"
+          ],
+          "loci": "Enn. IV.3; IV.7; IV.8.1-8; V.1.1-2",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "The world soul is kept, and individual souls are made its sisters, not its parts."
+            },
+            {
+              "to": "aristotle-de-anima",
+              "type": "rejects",
+              "note": "Soul cannot be the entelechy of a body, or it could not withdraw into thought or survive."
+            }
+          ]
+        },
+        {
+          "idea": "liberation",
+          "weight": 3,
+          "stance": "Flee alone to the Alone.",
+          "note": "The soul returns by stripping away what it put on in descent, as initiates lay aside their clothes. Like Odysseus leaving Circe it must fly to its fatherland, not on foot but by waking another kind of sight. Union is brief and beyond speech.",
+          "strands": [
+            "ascent"
+          ],
+          "terms": [
+            "epistrophe",
+            "hen"
+          ],
+          "loci": "Enn. I.6.7-9; IV.8.1; VI.9.7-11",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "Philosophy as the soul's separation from body is extended into a return beyond the Forms to the One."
+            }
+          ]
+        },
+        {
+          "idea": "beauty",
+          "weight": 2,
+          "stance": "Beauty is form shining through, not symmetry.",
+          "note": "Symmetry cannot define beauty, since light, gold and a single tone are beautiful without parts. A thing is beautiful by sharing in form. The lover climbs from bodies to ways of life to virtue to Intellect, and must carve his own soul like a statue.",
+          "strands": [
+            "ascent",
+            "good"
+          ],
+          "terms": [
+            "kalon",
+            "eidos"
+          ],
+          "loci": "Enn. I.6; V.8.1-2",
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "develops",
+              "note": "Diotima's ladder is kept. The climber now turns inward, and beauty's source lies beyond beauty in the Good."
+            }
+          ]
+        },
+        {
+          "idea": "matter",
+          "weight": 2,
+          "stance": "Matter is privation, a mere shadow of being.",
+          "note": "Matter has no size, quality or form of its own. It is the last and weakest outflow, where the light from above gives out. It never truly receives form but stays what it was, like a mirror. As utter lack it is evil itself.",
+          "strands": [
+            "evil",
+            "potency"
+          ],
+          "terms": [
+            "hyle"
+          ],
+          "loci": "Enn. II.4; III.6.7-19; I.8.3-5",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "transforms",
+              "note": "Aristotle kept matter and privation apart. Here they are identified, so matter never becomes what it receives."
+            }
+          ]
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "Evil is not a nature but the absence of good.",
+          "note": "The Good is that on which all depends and toward which all turn. Evil cannot be among beings. It is unmeasure, formlessness and lack, found first in matter, and vice in souls is secondary. Since procession must have a last term, evil is necessary.",
+          "strands": [
+            "privation",
+            "form"
+          ],
+          "terms": [
+            "agathon",
+            "hyle"
+          ],
+          "loci": "Enn. I.8; VI.7.15-36",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The Good beyond being of Republic 509b is identified with the One, on which everything depends."
+            }
+          ]
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "The sage is happy even on the rack.",
+          "note": "Well-being is the perfect life, and that is the life of Intellect, which each of us has potentially. Whoever lives it needs nothing external. Illness, his city's fall or the bull of Phalaris do not lessen it. Nor does length of time increase it.",
+          "strands": [
+            "contemplation",
+            "virtue-suffices"
+          ],
+          "terms": [
+            "eudaimonia",
+            "nous"
+          ],
+          "loci": "Enn. I.4; I.5",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "transforms",
+              "note": "Happiness as contemplative activity is kept. Aristotle's further demand for external goods and a full lifetime is dropped."
+            }
+          ]
+        },
+        {
+          "idea": "virtue",
+          "weight": 2,
+          "stance": "The higher virtues are purifications that make us godlike.",
+          "note": "The civic virtues set measure on the passions. Above them stand the same four as purifications, by which the soul acts alone and becomes like god. The divine itself has no virtues. The aim is not to be without sin but to be god.",
+          "strands": [
+            "purification"
+          ],
+          "terms": [
+            "arete",
+            "katharsis"
+          ],
+          "loci": "Enn. I.2",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "The four virtues of Republic IV are ranked as a lower, civic grade."
+            },
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "The remark that true virtue is a purification becomes a doctrine of two levels of virtue."
+            }
+          ]
+        },
+        {
+          "idea": "eternity",
+          "weight": 2,
+          "stance": "Eternity is life whole, all at once, without extension.",
+          "note": "Eternity is not endless duration. It is the life of Intellect, complete in a single present with nothing past or to come. It is what being is when it lacks nothing, and so it can be called god showing himself as he is.",
+          "strands": [
+            "timeless"
+          ],
+          "terms": [
+            "aion"
+          ],
+          "loci": "Enn. III.7.1-6",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "The eternity of the model, of which time is the image, is defined as the life of Intellect."
+            }
+          ]
+        },
+        {
+          "idea": "time",
+          "weight": 2,
+          "stance": "Time is soul's life passing from state to state.",
+          "note": "Time is not motion, nor the number or measure of motion, since those presuppose it. It arose when a restless power in Soul chose to unfold one thing after another. The heavens' circuit shows time and does not make it.",
+          "strands": [
+            "image",
+            "mind"
+          ],
+          "terms": [
+            "chronos",
+            "psyche"
+          ],
+          "loci": "Enn. III.7.7-13",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "Number of motion tells how time is measured, not what it is. Its seat is soul, not the heavens."
+            }
+          ]
+        },
+        {
+          "idea": "self",
+          "weight": 2,
+          "stance": "We are not the body. Our true self lies above.",
+          "note": "The first treatise asks who we are. The compound of body and lower soul feels and desires. The self proper begins with reasoning and reaches into Intellect. The author reports often waking out of the body into himself and seeing great beauty.",
+          "strands": [
+            "inward",
+            "true-self"
+          ],
+          "terms": [
+            "psyche",
+            "nous"
+          ],
+          "loci": "Enn. I.1.7-13; IV.8.1; VI.4.14; VI.9.10",
+          "links": [
+            {
+              "to": "upanishads",
+              "type": "parallels",
+              "note": "The innermost self, reached by turning within, coincides with the ground of all things."
+            }
+          ]
+        },
+        {
+          "idea": "world",
+          "weight": 2,
+          "stance": "This world is a beautiful image of the intelligible.",
+          "note": "Against the Gnostics, the cosmos has no evil or ignorant maker and no beginning. It is the best possible likeness of its model, and whoever despises it does not know the higher world either. Its conflicts belong to one drama, as in a play.",
+          "strands": [
+            "eternal",
+            "living",
+            "ordered"
+          ],
+          "terms": [
+            "kosmos"
+          ],
+          "loci": "Enn. II.9; III.2.15-17; V.8.7",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "transforms",
+              "note": "The cosmos stays a fair image of a model, but no craftsman deliberates and it never began."
+            }
+          ]
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "The soul's love is its longing for the Good.",
+          "note": "Eros is born of Poverty and Plenty because soul both lacks and has a share in the good. Every soul is an Aphrodite. The heavenly one loves God as a daughter loves a noble father. Earthly loves are its images.",
+          "strands": [
+            "eros"
+          ],
+          "terms": [
+            "eros",
+            "agathon"
+          ],
+          "loci": "Enn. III.5; VI.7.22; VI.7.31-35; VI.9.9",
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "develops",
+              "note": "The myth of Poros and Penia is read as soul's own nature. Love's goal is set beyond beauty."
+            }
+          ]
+        },
+        {
+          "idea": "being",
+          "weight": 2,
+          "stance": "True being is Intellect. The One lies beyond it.",
+          "note": "Three treatises test Aristotle's ten categories and find that they describe only the sensible world. The intelligible has five highest kinds: being, motion, rest, sameness and otherness. Sensible substance is being only by a shared name.",
+          "strands": [
+            "permanence"
+          ],
+          "terms": [
+            "ousia",
+            "to-on",
+            "kategoria"
+          ],
+          "loci": "Enn. VI.1-3; V.2.1",
+          "links": [
+            {
+              "to": "aristotle-organon",
+              "type": "rejects",
+              "note": "The categories cannot be the kinds of being, since they do not hold of intelligible reality."
+            }
+          ]
+        },
+        {
+          "idea": "art",
+          "weight": 1,
+          "stance": "Art goes back to the principles nature comes from.",
+          "note": "The arts do not simply copy what is seen. They return to the forming principles and add where nature falls short. Phidias made his Zeus from no sensible model but by grasping how Zeus would appear if he chose to become visible.",
+          "strands": [
+            "completes"
+          ],
+          "terms": [
+            "techne",
+            "logos"
+          ],
+          "loci": "Enn. V.8.1",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "rejects",
+              "note": "The artist does not make a copy of a copy. He has direct access to the intelligible form."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "work": "augustine-confessions",
+      "blurb": "A bishop's prayer to God that retells his own life up to conversion, then turns to memory, time and the opening of Genesis.",
+      "treatments": [
+        {
+          "idea": "god",
+          "weight": 3,
+          "stance": "You made us for yourself.",
+          "note": "The whole book is addressed to God as you. He is unchangeable being and truth, more inward than the speaker's inmost part and higher than his highest. Sought outside among beautiful things, he was within all along: beauty so ancient and so new.",
+          "strands": [
+            "creator",
+            "within",
+            "love"
+          ],
+          "terms": [],
+          "loci": "Conf. 1.1-4; 3.6; 7.10-11; 10.6; 10.27",
+          "links": [
+            {
+              "to": "plotinus",
+              "type": "transforms",
+              "note": "The inward turn to a source above the mind is kept. The One becomes a you who calls."
+            },
+            {
+              "to": "john",
+              "type": "develops",
+              "note": "The Word with God is what the Platonists also saw. The Word made flesh is what they lacked."
+            }
+          ]
+        },
+        {
+          "idea": "will",
+          "weight": 3,
+          "stance": "The will commands itself and is not obeyed.",
+          "note": "Before conversion two wills, old and new, tear the soul apart. Habit unresisted has become necessity, a chain of links. The mind orders the body and is obeyed, orders itself and is resisted, since it does not will wholly. Give me chastity, but not yet.",
+          "strands": [
+            "bound",
+            "weakness"
+          ],
+          "terms": [
+            "voluntas"
+          ],
+          "loci": "Conf. 8.5; 8.7-12",
+          "links": [
+            {
+              "to": "romans",
+              "type": "develops",
+              "note": "Paul's I do what I hate is analysed from inside as one will divided against itself by habit."
+            }
+          ]
+        },
+        {
+          "idea": "memory",
+          "weight": 3,
+          "stance": "Memory is a vast inner palace, and it is I.",
+          "note": "Book 10 walks through the fields and caverns of memory: images of things sensed, the principles of numbers, past feelings, even forgetting. The mind is too narrow to contain itself. God is not found outside memory, yet he exceeds it.",
+          "strands": [
+            "storehouse",
+            "recollection"
+          ],
+          "terms": [
+            "memoria",
+            "animus"
+          ],
+          "loci": "Conf. 10.8-26",
+          "links": [
+            {
+              "to": "plato-meno",
+              "type": "transforms",
+              "note": "Learning as recollecting is kept without pre-existence. Truths are found already present within memory."
+            }
+          ]
+        },
+        {
+          "idea": "time",
+          "weight": 3,
+          "stance": "Time is a stretching out of the mind.",
+          "note": "If no one asks, he knows what time is. Asked, he does not. Past and future do not exist, and the present has no length. So there are three presents in the soul: memory, attention and expectation. Reciting a psalm shows how they are measured.",
+          "strands": [
+            "mind"
+          ],
+          "terms": [
+            "distentio",
+            "animus"
+          ],
+          "loci": "Conf. 11.14-28",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "rejects",
+              "note": "Time is not the motion of any body, the heavens included. It is measured in the mind."
+            },
+            {
+              "to": "plotinus",
+              "type": "develops",
+              "note": "Time as the life of soul is brought down from the world soul to the single remembering mind."
+            }
+          ]
+        },
+        {
+          "idea": "eternity",
+          "weight": 2,
+          "stance": "God's years are a single today.",
+          "note": "To those who ask what God did before making heaven and earth, the reply is that there was no before, since time itself was made. In eternity nothing passes and all is present. At Ostia mother and son reach toward it for one moment.",
+          "strands": [
+            "timeless"
+          ],
+          "terms": [
+            "aeternitas"
+          ],
+          "loci": "Conf. 9.10; 11.10-13",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "That time came to be together with the heavens is kept and used to dissolve the question."
+            },
+            {
+              "to": "plotinus",
+              "type": "develops",
+              "note": "Eternity as life possessed whole and at once becomes the eternal today of a personal God."
+            }
+          ]
+        },
+        {
+          "idea": "sin",
+          "weight": 2,
+          "stance": "I loved my own undoing.",
+          "note": "At sixteen he stole pears he did not want and threw them to pigs. He would not have done it alone. The motive was the wrong itself, a counterfeit of God's freedom. Even infants show jealousy at the breast.",
+          "strands": [
+            "disorder",
+            "pride",
+            "original"
+          ],
+          "terms": [
+            "peccatum",
+            "superbia"
+          ],
+          "loci": "Conf. 1.7; 2.4-10",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "develops",
+              "note": "The theft of fruit from a tree, done for company, replays Eden in one boy's life."
+            }
+          ]
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "Our heart is restless until it rests in you.",
+          "note": "He came to Carthage in love with loving, and sought in honors, sex and friends what only God supplies. Every body tends by its weight to its place. His weight is his love, and it carries him wherever he goes.",
+          "strands": [
+            "for-god",
+            "restless"
+          ],
+          "terms": [
+            "amor",
+            "cupiditas"
+          ],
+          "loci": "Conf. 1.1; 3.1; 10.27-29; 13.9",
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "transforms",
+              "note": "Desire still aims past every finite beauty. It finds rest only when God comes down to it."
+            }
+          ]
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "Whatever is, is good. Evil is no substance.",
+          "note": "Against the Manichees, evil is not a rival nature. Things that can be corrupted must be good, or there would be nothing to corrupt. Asked what wickedness is, he finds no substance but a will twisted away from God toward lower things.",
+          "strands": [
+            "privation",
+            "will"
+          ],
+          "terms": [
+            "privatio-boni",
+            "voluntas"
+          ],
+          "loci": "Conf. 3.7; 7.3-5; 7.12-16",
+          "links": [
+            {
+              "to": "plotinus",
+              "type": "transforms",
+              "note": "Evil as privation is kept. Its seat moves from matter to the turning of a free will."
+            }
+          ]
+        },
+        {
+          "idea": "self",
+          "weight": 2,
+          "stance": "I have become a question to myself.",
+          "note": "He tells his life to one who already knows it, so that he and his readers may know it too. Grief, temptation and memory each show a self that cannot grasp itself. Admonished by the Platonists, he enters his inmost part with God as guide.",
+          "strands": [
+            "inward",
+            "divided",
+            "narrative"
+          ],
+          "terms": [
+            "confessio"
+          ],
+          "loci": "Conf. 4.4; 7.10; 10.1-5; 10.33",
+          "links": [
+            {
+              "to": "plotinus",
+              "type": "develops",
+              "note": "The command to return into oneself is obeyed, and what is found is not divinity but need."
+            }
+          ]
+        },
+        {
+          "idea": "liberation",
+          "weight": 2,
+          "stance": "Give what you command, and command what you will.",
+          "note": "In a Milan garden a child's voice chants take and read. He opens Paul at random, reads the call to put on Christ, and all doubt leaves. Continence is itself a gift. His whole hope rests on great mercy, not on his own strength.",
+          "strands": [
+            "grace"
+          ],
+          "terms": [
+            "gratia"
+          ],
+          "loci": "Conf. 8.12; 9.1; 10.29",
+          "links": [
+            {
+              "to": "romans",
+              "type": "develops",
+              "note": "The verses that convert him are Romans 13.13-14, and Paul's grace becomes the story of a life."
+            }
+          ]
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "The Platonists saw the homeland but not the way.",
+          "note": "Cicero's Hortensius first fired him with love of wisdom. In the books of the Platonists he found, in other words, that the Word was with God. He did not find there that the Word became flesh. They lack humility and tears of confession.",
+          "strands": [
+            "handmaid"
+          ],
+          "terms": [
+            "sapientia",
+            "verbum"
+          ],
+          "loci": "Conf. 3.4; 7.9; 7.18-21",
+          "links": []
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "The happy life is joy in the truth.",
+          "note": "Everyone wants to be happy, so some notion of happiness must lie in memory. No one wants to be deceived. The happy life is therefore joy over truth, which is joy in God. People love truth when it shines and hate it when it accuses.",
+          "strands": [
+            "beatitude"
+          ],
+          "terms": [
+            "beatitudo"
+          ],
+          "loci": "Conf. 10.20-23",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "transforms",
+              "note": "That all seek happiness is the shared premise. The end is no achieved activity but God enjoyed."
+            }
+          ]
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "Only one loved in God is never lost.",
+          "note": "When an unnamed friend dies, everything turns to death. The friend was half his soul, and he had poured himself out on sand by loving a mortal as if immortal. Blessed is whoever loves God, the friend in God and the enemy for God's sake.",
+          "strands": [
+            "friendship",
+            "charity"
+          ],
+          "terms": [
+            "amor",
+            "caritas"
+          ],
+          "loci": "Conf. 4.4-12",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "transforms",
+              "note": "The friend as another self is kept, but such love is secure only when referred to God."
+            }
+          ]
+        },
+        {
+          "idea": "world",
+          "weight": 2,
+          "stance": "Heaven and earth cry out that they were made.",
+          "note": "Things change, so they did not make themselves. God made them in his Word, not from his own substance and not from prior stuff, but from nothing. Even formless matter, next to nothing, was created. The last books read Genesis 1 line by line.",
+          "strands": [
+            "created"
+          ],
+          "terms": [
+            "verbum"
+          ],
+          "loci": "Conf. 11.4-9; 12.3-8; 13.1-11",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "develops",
+              "note": "The first verse is read with philosophical tools: creation through the Word, from nothing, of matter and time alike."
+            }
+          ]
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Free curiosity teaches better than frightening compulsion.",
+          "note": "Boys are beaten into letters by adults whose own business is play under another name. He hated Greek, which was forced on him, and learned Latin without fear amid caresses and games. Schooling in rhetoric aimed at pleasing men and winning praise.",
+          "strands": [
+            "corruption"
+          ],
+          "terms": [],
+          "loci": "Conf. 1.9-19",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 1,
+          "stance": "We weep at fictions and not at ourselves.",
+          "note": "As a boy he cried for Dido dying of love while dry-eyed at his own distance from God. At Carthage he loved stage plays that made him grieve. Why enjoy sorrow one would hate to suffer? Such pity relieves no one and feeds on itself.",
+          "strands": [
+            "disturbance"
+          ],
+          "terms": [],
+          "loci": "Conf. 1.13; 3.2",
+          "links": [
+            {
+              "to": "aeneid",
+              "type": "rejects",
+              "note": "Dido's death, Virgil's height of pathos, is cited as tears spent on a fiction."
+            }
+          ]
+        },
+        {
+          "idea": "language",
+          "weight": 1,
+          "stance": "I learned words by watching what adults pointed at.",
+          "note": "No one taught him speech by rule. He saw elders name a thing and move toward it, read their faces and gestures, the natural language of all peoples, and gradually collected which sounds were signs of which things.",
+          "strands": [
+            "signs"
+          ],
+          "terms": [],
+          "loci": "Conf. 1.8",
+          "links": []
+        },
+        {
+          "idea": "sign",
+          "weight": 1,
+          "stance": "One scripture can hold many true meanings.",
+          "note": "Ambrose's preaching showed that passages offensive in the letter could be read spiritually. Later, weighing rival readings of in the beginning, he holds that any sense which is true may be meant, and that charity forbids quarrelling over Moses' intention.",
+          "strands": [
+            "scripture",
+            "allegory"
+          ],
+          "terms": [
+            "caritas"
+          ],
+          "loci": "Conf. 5.14; 6.4; 12.18; 12.30-32",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "augustine-city",
+      "blurb": "Begun after the sack of Rome in 410: a defense of Christianity against the charge of ruining the empire, widened into a history of two cities from creation to judgment.",
+      "treatments": [
+        {
+          "idea": "state",
+          "weight": 3,
+          "stance": "Two loves have made two cities.",
+          "note": "The earthly city is formed by love of self reaching contempt of God, the heavenly by love of God reaching contempt of self. Cain founded a city and Abel was a pilgrim. The two are mingled in this age and separated only at the judgment.",
+          "strands": [
+            "two-cities"
+          ],
+          "terms": [
+            "civitas",
+            "amor",
+            "peregrinatio"
+          ],
+          "loci": "Civ. Dei 1.35; 14.28; 15.1; 19.17",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "transforms",
+              "note": "The city laid up in heaven becomes a real society, defined by what its members love, not by classes."
+            }
+          ]
+        },
+        {
+          "idea": "love",
+          "weight": 3,
+          "stance": "Virtue is rightly ordered love.",
+          "note": "A person's love is the weight that moves him, and a people is known by what it loves. Scripture uses amor, dilectio and caritas without fixed difference. What matters is the object and the order: God above all, creatures in their rank.",
+          "strands": [
+            "charity",
+            "self-love"
+          ],
+          "terms": [
+            "amor",
+            "caritas",
+            "ordo-amoris"
+          ],
+          "loci": "Civ. Dei 14.7; 14.28; 15.22; 19.24",
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "transforms",
+              "note": "Love still drives the soul toward its good. The single ladder of eros becomes two opposed loves."
+            }
+          ]
+        },
+        {
+          "idea": "history",
+          "weight": 3,
+          "stance": "History runs once, under providence, toward judgment.",
+          "note": "Kingdoms rise and fall by God's providence, not by chance or the stars. History is divided into six ages, like the six days, followed by a sabbath without evening. It runs one course from creation to the last judgment.",
+          "strands": [
+            "providential"
+          ],
+          "terms": [
+            "providentia"
+          ],
+          "loci": "Civ. Dei 5.1; 5.11; 5.21; 22.30",
+          "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 3,
+          "stance": "Peace is the tranquillity of order.",
+          "note": "Everyone desires peace, and even those who make war fight for a peace that suits them. Robbers keep peace with their gang. Peace is defined at every level, from body to household to city to heaven. The wise wage just wars and lament the need.",
+          "strands": [
+            "peace-order",
+            "just"
+          ],
+          "terms": [
+            "pax"
+          ],
+          "loci": "Civ. Dei 19.7; 19.11-13; 19.17",
+          "links": [
+            {
+              "to": "cicero",
+              "type": "develops",
+              "note": "That war is waged only for peace is kept and grounded in an order running through all nature."
+            }
+          ]
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Without justice kingdoms are great robber bands.",
+          "note": "A captured pirate tells Alexander that he does with one ship what the king does with a fleet. By the definition of a commonwealth as a people joined by agreement about right, Rome never was one, for it did not give God his due.",
+          "strands": [
+            "due",
+            "divine",
+            "harmony"
+          ],
+          "terms": [
+            "iustitia",
+            "res-publica"
+          ],
+          "loci": "Civ. Dei 2.21; 4.4; 19.21; 19.24",
+          "links": [
+            {
+              "to": "cicero",
+              "type": "transforms",
+              "note": "Cicero's own rule of giving each his due is turned on Rome by adding the debt owed to God."
+            },
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "Justice as right order within is kept and extended upward: soul under God, body under soul."
+            }
+          ]
+        },
+        {
+          "idea": "empire",
+          "weight": 2,
+          "stance": "Rome was ruled by its own lust to rule.",
+          "note": "The preface quotes Virgil on sparing the subject and beating down the proud, and claims that right for God alone. Rome's wars sprang from lust for domination. Many small kingdoms living as neighbors would have been happier than one empire won by provoking war.",
+          "strands": [
+            "critique",
+            "hybris"
+          ],
+          "terms": [
+            "libido-dominandi",
+            "imperium"
+          ],
+          "loci": "Civ. Dei 1.pref; 2.29; 3.14; 4.3; 4.15",
+          "links": [
+            {
+              "to": "aeneid",
+              "type": "rejects",
+              "note": "Anchises' Roman mission is quoted as usurping God's office, and empire without end is promised to heaven instead."
+            }
+          ]
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "The Romans loved glory and have had their reward.",
+          "note": "God granted empire to men who for the sake of praise suppressed greed and other vices. Love of glory is itself a vice, though it checks worse ones. They have received their reward, and their devotion should shame citizens of the eternal city.",
+          "strands": [
+            "vanity",
+            "spring",
+            "true"
+          ],
+          "terms": [
+            "gloria",
+            "virtus"
+          ],
+          "loci": "Civ. Dei 5.12-20",
+          "links": [
+            {
+              "to": "cicero",
+              "type": "transforms",
+              "note": "Glory, for Cicero the fruit of justice, is reclassed as a vice useful only for restraining others."
+            }
+          ]
+        },
+        {
+          "idea": "sin",
+          "weight": 2,
+          "stance": "Pride is the beginning of all sin.",
+          "note": "The first humans had already fallen inwardly before they ate, by wishing to be their own ground. The flesh is not the cause. The sinful soul made the flesh corruptible. The fitting penalty is that the body, above all in lust, disobeys the will.",
+          "strands": [
+            "pride",
+            "original",
+            "disobedience"
+          ],
+          "terms": [
+            "superbia",
+            "peccatum"
+          ],
+          "loci": "Civ. Dei 13.13-15; 14.3; 14.11-24",
+          "links": [
+            {
+              "to": "genesis",
+              "type": "develops",
+              "note": "The eating in Eden is read as outward sign of a prior turning of the will."
+            },
+            {
+              "to": "romans",
+              "type": "develops",
+              "note": "Paul's flesh is read as living by one's own standard, not as the body."
+            }
+          ]
+        },
+        {
+          "idea": "will",
+          "weight": 2,
+          "stance": "An evil will has no efficient cause.",
+          "note": "God foreknows everything, and our wills are among the causes he foreknows, so foreknowledge does not remove choice. To seek the cause of the first evil will is like trying to see darkness. It is a defection from the highest good, not an effect.",
+          "strands": [
+            "free"
+          ],
+          "terms": [
+            "voluntas",
+            "liberum-arbitrium"
+          ],
+          "loci": "Civ. Dei 5.9-10; 12.6-9",
+          "links": [
+            {
+              "to": "augustine-confessions",
+              "type": "develops",
+              "note": "The divided will of the garden is traced back to the first defection of angels and of Adam."
+            }
+          ]
+        },
+        {
+          "idea": "fate",
+          "weight": 2,
+          "stance": "What is called fate is the will of God.",
+          "note": "Astrological fate is refuted by twins with different lives. If the Stoics mean by fate the chain of causes depending on the highest God, the thing is true and only the word misleads. Human wills belong within that order of causes.",
+          "strands": [
+            "providence"
+          ],
+          "terms": [
+            "fatum",
+            "providentia"
+          ],
+          "loci": "Civ. Dei 5.1-11",
+          "links": [
+            {
+              "to": "epictetus",
+              "type": "transforms",
+              "note": "The Stoic chain of destiny, with Cleanthes' prayer to be led, is accepted once renamed providence."
+            }
+          ]
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "In this life we are happy only in hope.",
+          "note": "Varro counted 288 possible schools on the highest good. All place it in this life, and all are wrong. The virtues themselves are a constant war with vice. A sage who may be driven to suicide by pain is not happy.",
+          "strands": [
+            "beatitude"
+          ],
+          "terms": [
+            "beatitudo",
+            "summum-bonum"
+          ],
+          "loci": "Civ. Dei 19.1-4; 19.10-11; 19.20",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "rejects",
+              "note": "Happiness as virtuous activity in a complete life here is denied. Virtue on earth is unfinished war."
+            },
+            {
+              "to": "plotinus",
+              "type": "rejects",
+              "note": "The sage happy even under torture is called a proud fiction. Blessedness waits on a life without death."
+            }
+          ]
+        },
+        {
+          "idea": "slavery",
+          "weight": 2,
+          "stance": "Sin, not nature, made one man slave to another.",
+          "note": "God gave humans dominion over beasts, not over one another, so the first just men were shepherds rather than kings. Slavery is a penalty that follows from sin and is ordered by law. The master enslaved to lust for rule is worse off.",
+          "strands": [
+            "conventional",
+            "inner"
+          ],
+          "terms": [
+            "libido-dominandi"
+          ],
+          "loci": "Civ. Dei 19.15",
+          "links": [
+            {
+              "to": "aristotle-politics",
+              "type": "rejects",
+              "note": "No one is a slave by nature as first created. The condition is penal and historical."
+            }
+          ]
+        },
+        {
+          "idea": "government",
+          "weight": 2,
+          "stance": "Those who rule justly serve those they command.",
+          "note": "In the just household command is a form of care. The pilgrim city obeys the laws of the earthly one and uses its peace, so long as worship is not hindered. A judge must sometimes torture the innocent in ignorance, and should pray for deliverance.",
+          "strands": [
+            "necessity",
+            "common-good"
+          ],
+          "terms": [
+            "pax"
+          ],
+          "loci": "Civ. Dei 5.24; 19.6; 19.14-17",
+          "links": [
+            {
+              "to": "romans",
+              "type": "develops",
+              "note": "Paul's order to be subject to the powers is given a reason: earthly peace is a good both cities use."
+            }
+          ]
+        },
+        {
+          "idea": "theology",
+          "weight": 2,
+          "stance": "The poets' and the city's gods are equally false.",
+          "note": "Varro's three theologies, of poets, philosophers and the city, are examined. The civic rites merely stage what the fables tell, and Varro knew it. The Platonists come nearest to the truth about God but still allow worship of many.",
+          "strands": [
+            "sacred",
+            "critique"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 2.14; 6.5-12; 8.1-12",
+          "links": [
+            {
+              "to": "romans",
+              "type": "develops",
+              "note": "Paul's claim that God is known from creation is used to credit the Platonists and to convict them."
+            }
+          ]
+        },
+        {
+          "idea": "angel",
+          "weight": 2,
+          "stance": "Demons are no mediators. Angels fell by their own will.",
+          "note": "Against Apuleius, spirits of the air subject to passion cannot carry prayers between gods and men. The one mediator is Christ. Angels were created as light, and some turned from God through pride. The two cities begin with that division.",
+          "strands": [
+            "fallen",
+            "messengers"
+          ],
+          "terms": [
+            "daimon",
+            "superbia"
+          ],
+          "loci": "Civ. Dei 8.14-22; 9.15; 11.9; 11.33; 12.1-9",
+          "links": [
+            {
+              "to": "plato-symposium",
+              "type": "rejects",
+              "note": "Diotima's daimon who carries messages between gods and mortals is denied that office."
+            }
+          ]
+        },
+        {
+          "idea": "immortality",
+          "weight": 2,
+          "stance": "The body will rise and share the soul's blessedness.",
+          "note": "The last book defends bodily resurrection against Porphyry's rule that all body must be fled, and cites Plato's own promise that the gods keep their bodies forever. The saints will see God, and there will be rest, sight, love and praise without end.",
+          "strands": [
+            "resurrection"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 13.16-20; 22.4-5; 22.25-30",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "transforms",
+              "note": "The soul's immortality is granted. Its goal is not release from body but reunion with a spiritual one."
+            }
+          ]
+        },
+        {
+          "idea": "time",
+          "weight": 1,
+          "stance": "The world was made with time, not in time.",
+          "note": "There was no time before creation, since time needs change and change needs creatures. The philosophers' cycles, in which the same Plato would teach the same pupils again, are rejected. Christ died once, and the blessed do not return to misery.",
+          "strands": [
+            "number"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 11.4-6; 12.14-21",
+          "links": [
+            {
+              "to": "ecclesiastes",
+              "type": "transforms",
+              "note": "Nothing new under the sun is read as recurring kinds of things, not cycles of the same events."
+            },
+            {
+              "to": "marcus",
+              "type": "rejects",
+              "note": "The Stoic teaching that all things come round in a circle is denied. Events happen once."
+            }
+          ]
+        },
+        {
+          "idea": "race",
+          "weight": 1,
+          "stance": "All humans descend from one and are kin.",
+          "note": "God made the race from a single man so that it would be bound by kinship as well as by likeness. Reports of monstrous peoples at the edges of the world change nothing: whoever is a rational mortal animal descends from Adam.",
+          "strands": [
+            "one-blood"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 12.22; 12.28; 16.8",
+          "links": []
+        }
+      ]
+    },
+    {
+      "work": "boethius",
+      "blurb": "A Roman statesman awaiting execution is visited in prison by Lady Philosophy, who argues him from grief to an understanding of fortune, happiness and providence.",
+      "treatments": [
+        {
+          "idea": "chance",
+          "weight": 3,
+          "stance": "Fortune's only constancy is her turning wheel.",
+          "note": "Fortune defends herself: wealth and office were hers to lend and to take back. Adverse fortune is the better teacher, since it shows which friends are true. Chance is later defined, after Aristotle, as an unexpected outcome of causes that meet, like finding buried gold.",
+          "strands": [
+            "fortune",
+            "accident"
+          ],
+          "terms": [
+            "fortuna"
+          ],
+          "loci": "Cons. 2.1-2; 2.8; 5.1",
+          "links": [
+            {
+              "to": "aristotle-physics",
+              "type": "develops",
+              "note": "The Physics account of chance as coincidence of causes is adopted by name and placed under providence."
+            }
+          ]
+        },
+        {
+          "idea": "happiness",
+          "weight": 3,
+          "stance": "True happiness is God, and the happy share divinity.",
+          "note": "Wealth, office, power, fame and pleasure each promise one part of a good that is whole only when undivided: sufficiency, respect, strength, renown and joy at once. That perfect good exists and is God. So everyone happy is a god by participation.",
+          "strands": [
+            "beatitude"
+          ],
+          "terms": [
+            "beatitudo",
+            "summum-bonum"
+          ],
+          "loci": "Cons. 3.2; 3.9-10; 4.4",
+          "links": [
+            {
+              "to": "aristotle-ethics",
+              "type": "transforms",
+              "note": "The review of rival goods and the test of self-sufficiency are kept. The complete good is identified with God."
+            },
+            {
+              "to": "plato-gorgias",
+              "type": "develops",
+              "note": "That the wicked are wretched, and more so when unpunished, is taken over in Book 4."
+            }
+          ]
+        },
+        {
+          "idea": "fate",
+          "weight": 3,
+          "stance": "Fate is providence unfolded in time.",
+          "note": "Providence is the divine reason itself, seeing all things together. Fate is the same order worked out in moving things through causes. On turning circles what lies nearest the center moves least, and so a mind close to God is freer of fate.",
+          "strands": [
+            "providence"
+          ],
+          "terms": [
+            "providentia",
+            "fatum"
+          ],
+          "loci": "Cons. 4.6",
+          "links": [
+            {
+              "to": "augustine-city",
+              "type": "develops",
+              "note": "Fate allowed only as a name for God's ordering is given an exact definition."
+            }
+          ]
+        },
+        {
+          "idea": "eternity",
+          "weight": 3,
+          "stance": "Eternity is the whole possession of endless life at once.",
+          "note": "What lives in time has lost yesterday and lacks tomorrow. Even a world without beginning or end would be perpetual, not eternal. God holds the whole of unending life in a single present, and sees all times as we see what is before us.",
+          "strands": [
+            "timeless"
+          ],
+          "terms": [
+            "aeternitas"
+          ],
+          "loci": "Cons. 5.6",
+          "links": [
+            {
+              "to": "plotinus",
+              "type": "develops",
+              "note": "The definition of eternity as life whole and all at once is put into the Latin formula later ages quote."
+            },
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "Plato's everlasting world is granted and named perpetual, to keep eternal for God alone."
+            }
+          ]
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "Philosophy is a physician who restores a man to himself.",
+          "note": "Philosophy appears as a woman whose robe has been torn by quarrelling schools. She diagnoses the prisoner: he has forgotten what he is. She begins with gentle remedies and moves to stronger ones. She says she stood by Socrates when he won his unjust death.",
+          "strands": [
+            "therapy"
+          ],
+          "terms": [],
+          "loci": "Cons. 1.1-3; 1.5-6; 2.1",
+          "links": [
+            {
+              "to": "plato-phaedo",
+              "type": "develops",
+              "note": "The condemned philosopher reasoning in his cell is kept. Philosophy herself now takes the part of Socrates."
+            }
+          ]
+        },
+        {
+          "idea": "will",
+          "weight": 2,
+          "stance": "God foresees free acts without making them necessary.",
+          "note": "If God foreknows all, it seems nothing can happen otherwise and prayer and merit are empty. The answer is that knowledge follows the power of the knower. God's knowing is the sight of an eternal present, and seeing a thing done does not force it.",
+          "strands": [
+            "free"
+          ],
+          "terms": [
+            "liberum-arbitrium",
+            "providentia"
+          ],
+          "loci": "Cons. 5.2-6",
+          "links": [
+            {
+              "to": "augustine-city",
+              "type": "develops",
+              "note": "Augustine held foreknowledge and free will together. Here the timeless mode of divine knowing explains how."
+            }
+          ]
+        },
+        {
+          "idea": "necessity",
+          "weight": 2,
+          "stance": "Necessity is of two kinds, simple and conditional.",
+          "note": "That all men are mortal is necessary in itself. That a man walks, if you know he is walking, is necessary only on that condition and leaves the act free. Future free acts, seen by God as present, are necessary in the second way alone.",
+          "strands": [
+            "freedom",
+            "contingent"
+          ],
+          "terms": [],
+          "loci": "Cons. 5.6",
+          "links": []
+        },
+        {
+          "idea": "mind",
+          "weight": 2,
+          "stance": "Things are known according to the knower's power.",
+          "note": "Sense grasps shape in matter, imagination shape without matter, reason the universal, and intelligence the simple form in one glance. Each higher power contains the lower. Human reason should not deny what divine intelligence sees merely because it cannot see that way.",
+          "strands": [
+            "intellect"
+          ],
+          "terms": [
+            "ratio"
+          ],
+          "loci": "Cons. 5.4-5",
+          "links": [
+            {
+              "to": "plotinus",
+              "type": "develops",
+              "note": "The ranking of intuitive Intellect above step-by-step reasoning is kept as a scale of four powers."
+            }
+          ]
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "The wicked are powerless, and evil is nothing.",
+          "note": "All seek the good, and the wicked fail to reach it, so they lack real power. Since God, who can do everything, cannot do evil, evil is nothing. The vicious lose human nature and become beasts, and they are more wretched when they escape punishment.",
+          "strands": [
+            "privation",
+            "end"
+          ],
+          "terms": [
+            "summum-bonum"
+          ],
+          "loci": "Cons. 3.12; 4.2-4",
+          "links": [
+            {
+              "to": "augustine-confessions",
+              "type": "develops",
+              "note": "Evil as privation is kept from Augustine and proved anew from God's omnipotence."
+            }
+          ]
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "God is the good itself and steers all by goodness.",
+          "note": "Imperfect goods imply a perfect one from which they fall short, and nothing better than God can be thought. The central hymn asks the father who rules the world by lasting reason to let the mind rise to his seat. He disposes all things sweetly.",
+          "strands": [
+            "proofs",
+            "theodicy"
+          ],
+          "terms": [
+            "ratio"
+          ],
+          "loci": "Cons. 3.m9; 3.10; 3.12; 4.5-6",
+          "links": [
+            {
+              "to": "plato-timaeus",
+              "type": "develops",
+              "note": "The hymn compresses the Timaeus: a good maker, a world soul, souls sown and returning."
+            }
+          ]
+        },
+        {
+          "idea": "suffering",
+          "weight": 2,
+          "stance": "All fortune is good, whether it rewards or corrects.",
+          "note": "The prisoner recites his services and asks why the innocent are crushed while the guilty prosper. Philosophy replies that hardship tests the good and corrects the wavering, as a physician gives bitter drugs. The worst kind of misfortune is to have been happy.",
+          "strands": [
+            "consolation",
+            "learning"
+          ],
+          "terms": [
+            "fortuna"
+          ],
+          "loci": "Cons. 1.4; 1.m5; 2.4; 4.5-7",
+          "links": [
+            {
+              "to": "job",
+              "type": "parallels",
+              "note": "A just man ruined indicts the governance of the world. He is answered by argument, Job by a voice."
+            }
+          ]
+        },
+        {
+          "idea": "poetry",
+          "weight": 1,
+          "stance": "The Muses of lament are sent away. Song may heal.",
+          "note": "Philosophy finds the poetic Muses dictating elegies at the bedside and drives them out as stage harlots who feed grief with sweet poison. Her own Muses take their place, and thirty-nine poems then alternate with the prose as lighter medicine.",
+          "strands": [
+            "banished",
+            "teaches"
+          ],
+          "terms": [],
+          "loci": "Cons. 1.1; 2.1; 4.6",
+          "links": [
+            {
+              "to": "plato-republic",
+              "type": "develops",
+              "note": "The banishing of poetry that waters the passions is re-enacted, with verse allowed back in reason's service."
+            }
+          ]
+        },
+        {
+          "idea": "love",
+          "weight": 1,
+          "stance": "One love binds the stars, the sea and human faith.",
+          "note": "A poem closing Book 2 praises the love that keeps the elements in their bounds and holds peoples, marriages and friends in sacred bond. If it slackened, all would be at war. Men would be happy if that love ruled their hearts.",
+          "strands": [
+            "cosmic"
+          ],
+          "terms": [
+            "amor"
+          ],
+          "loci": "Cons. 2.m8; 4.m6",
+          "links": []
+        }
+      ]
+    }
+  ],
+  "newTerms": [
+    {
+      "id": "primordia",
+      "term": "primordia rerum",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "element",
+        "matter"
+      ],
+      "gloss": "First-beginnings of things: Lucretius' Latin for atoms, a Greek word he never uses."
+    },
+    {
+      "id": "inane",
+      "term": "inane",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "space",
+        "emptiness"
+      ],
+      "gloss": "The empty: void as a real constituent of nature, not mere absence."
+    },
+    {
+      "id": "voluptas",
+      "term": "voluptas",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "pleasure",
+        "happiness"
+      ],
+      "gloss": "Pleasure: Latin for hēdonē, already tinged with self-indulgence, a sense Epicureans had to argue against."
+    },
+    {
+      "id": "kathekon",
+      "term": "καθῆκον",
+      "translit": "kathêkon",
+      "lang": "grc",
+      "ideas": [
+        "duty"
+      ],
+      "gloss": "What falls to one: an act fitting a creature's nature, short of perfect virtue. Cicero's officium."
+    },
+    {
+      "id": "utile",
+      "term": "utile",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "good"
+      ],
+      "gloss": "The useful or expedient: Cicero's rendering of Greek sympheron, set beside honestum."
+    },
+    {
+      "id": "decorum",
+      "term": "decorum",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "temperance",
+        "virtue",
+        "beauty"
+      ],
+      "gloss": "The fitting: Cicero's Latin for to prepon, propriety as the visible face of moral goodness."
+    },
+    {
+      "id": "gloria",
+      "term": "gloria",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "honor"
+      ],
+      "gloss": "Renown among one's fellow citizens: for Romans the reward of virtue, for Augustine a vice."
+    },
+    {
+      "id": "furor",
+      "term": "furor",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "emotion",
+        "war",
+        "love"
+      ],
+      "gloss": "Raging madness: the frenzy of love, battle and civil strife that pietas must master."
+    },
+    {
+      "id": "forma",
+      "term": "forma",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "form",
+        "change",
+        "beauty"
+      ],
+      "gloss": "Shape, outward figure, beauty: also the Latin for eidos, the form that makes a thing what it is."
+    },
+    {
+      "id": "basileia",
+      "term": "βασιλεία τῶν οὐρανῶν",
+      "translit": "basileía tôn ouranôn",
+      "lang": "grc",
+      "ideas": [
+        "liberation",
+        "state",
+        "god"
+      ],
+      "gloss": "Kingdom of heaven: God's reign as an event arriving, more than a place or realm."
+    },
+    {
+      "id": "makarios",
+      "term": "μακάριος",
+      "translit": "makários",
+      "lang": "grc",
+      "ideas": [
+        "happiness"
+      ],
+      "gloss": "Blessed, fortunate: the gods' happiness in older Greek, promised in the Beatitudes to the poor. Latin beatus."
+    },
+    {
+      "id": "zoe",
+      "term": "ζωὴ αἰώνιος",
+      "translit": "zōḕ aiṓnios",
+      "lang": "grc",
+      "ideas": [
+        "life-death",
+        "immortality",
+        "liberation"
+      ],
+      "gloss": "Life of the age to come: in John a present possession, not only endless duration."
+    },
+    {
+      "id": "semeion",
+      "term": "σημεῖον",
+      "translit": "sēmeîon",
+      "lang": "grc",
+      "ideas": [
+        "sign",
+        "medicine",
+        "definition"
+      ],
+      "gloss": "Sign or mark: a symptom to the physician, evidence to the historian, Euclid's point, and John's word for a miracle."
+    },
+    {
+      "id": "philotimia",
+      "term": "φιλοτιμία",
+      "translit": "philotimía",
+      "lang": "grc",
+      "ideas": [
+        "honor"
+      ],
+      "gloss": "Love of honor: ambition as both the spur of great deeds and a disease of the soul."
+    },
+    {
+      "id": "eph-hemin",
+      "term": "ἐφ' ἡμῖν",
+      "translit": "eph' hēmîn",
+      "lang": "grc",
+      "ideas": [
+        "will",
+        "liberty"
+      ],
+      "gloss": "Up to us: what lies in our power. The Stoic phrase from before there was a word for will."
+    },
+    {
+      "id": "pronoia",
+      "term": "πρόνοια",
+      "translit": "prónoia",
+      "lang": "grc",
+      "ideas": [
+        "fate",
+        "god"
+      ],
+      "gloss": "Forethought: the Stoic and Platonic name for divine care ordering the world. Latin providentia."
+    },
+    {
+      "id": "providentia",
+      "term": "providentia",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "fate",
+        "god",
+        "history"
+      ],
+      "gloss": "Foresight: God's ordering of all things, distinguished by Boethius from fate, its unfolding in time."
+    },
+    {
+      "id": "principatus",
+      "term": "principatus",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "monarchy",
+        "tyranny"
+      ],
+      "gloss": "Rule of the first citizen: Augustus' name for sole power kept under republican forms."
+    },
+    {
+      "id": "phainomena",
+      "term": "φαινόμενα",
+      "translit": "phainómena",
+      "lang": "grc",
+      "ideas": [
+        "astronomy",
+        "hypothesis",
+        "science"
+      ],
+      "gloss": "The appearances: what is observed in the sky, which a hypothesis must save."
+    },
+    {
+      "id": "hegemonikon",
+      "term": "ἡγεμονικόν",
+      "translit": "hēgemonikón",
+      "lang": "grc",
+      "ideas": [
+        "mind",
+        "self",
+        "soul"
+      ],
+      "gloss": "The ruling part: the Stoic command center of the soul, seat of judgment and assent."
+    },
+    {
+      "id": "hypostasis",
+      "term": "ὑπόστασις",
+      "translit": "hypóstasis",
+      "lang": "grc",
+      "ideas": [
+        "being",
+        "one-many",
+        "god"
+      ],
+      "gloss": "What stands under: a level of reality. Plotinus' One, Intellect and Soul. Later the persons of the Trinity."
+    },
+    {
+      "id": "epistrophe",
+      "term": "ἐπιστροφή",
+      "translit": "epistrophḗ",
+      "lang": "grc",
+      "ideas": [
+        "liberation",
+        "one-many"
+      ],
+      "gloss": "Turning back: the return of what has proceeded toward its source."
+    },
+    {
+      "id": "memoria",
+      "term": "memoria",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "memory",
+        "self"
+      ],
+      "gloss": "Memory: for Augustine the whole inner space of the mind, holding even itself and its forgetting."
+    },
+    {
+      "id": "distentio",
+      "term": "distentio animi",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "time",
+        "mind"
+      ],
+      "gloss": "A stretching apart of the mind: Augustine's account of time, with a note of being torn."
+    },
+    {
+      "id": "aeternitas",
+      "term": "aeternitas",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "eternity",
+        "god"
+      ],
+      "gloss": "Eternity as a standing present, not endless time. Boethius: whole and simultaneous possession of boundless life."
+    },
+    {
+      "id": "confessio",
+      "term": "confessio",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "self",
+        "religion",
+        "truth"
+      ],
+      "gloss": "Confession: at once admission of sin, profession of faith and praise of God."
+    },
+    {
+      "id": "peregrinatio",
+      "term": "peregrinatio",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "alienation",
+        "state"
+      ],
+      "gloss": "Sojourning abroad: the heavenly city's condition on earth, a resident alien more than a pilgrim on tour."
+    },
+    {
+      "id": "pax",
+      "term": "pax",
+      "translit": "",
+      "lang": "lat",
+      "ideas": [
+        "war"
+      ],
+      "gloss": "Peace: from pacisci, to make a pact. Augustine widens it to the ordered rest of all things."
+    }
+  ],
+  "newStrands": [
+    {
+      "idea": "god",
+      "id": "remote",
+      "label": "Gods remote and indifferent to us"
+    },
+    {
+      "idea": "virtue",
+      "id": "purification",
+      "label": "Virtue as purification and likeness to God"
+    }
+  ]
+}
