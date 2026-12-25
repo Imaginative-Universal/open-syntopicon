@@ -13,6 +13,11 @@ on:
         description: Most this run may cost, in dollars
         default: "2"
         required: true
+      task:
+        description: "read: read the books. check: judge the entries added from the reading against the text (books may be: all)"
+        type: choice
+        options: [read, check, plan-check]
+        default: read
 
 permissions:
   contents: write
@@ -41,9 +46,14 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           BOOKS: ${{ inputs.books }}
           CAP: ${{ inputs.cap }}
+          TASK: ${{ inputs.task }}
         run: |
           set -f
-          python -u scripts/read_books.py --out ../results --cap "$CAP" -- $BOOKS
+          case "$TASK" in
+            check) python -u scripts/check_entries.py --out ../results --cap "$CAP" -- $BOOKS ;;
+            plan-check) python -u scripts/check_entries.py --plan --out ../results -- $BOOKS ;;
+            *) python -u scripts/read_books.py --out ../results --cap "$CAP" -- $BOOKS ;;
+          esac
       - name: Save results
         if: always()
         working-directory: ../results

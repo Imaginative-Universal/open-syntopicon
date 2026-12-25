@@ -25,6 +25,7 @@ scripts/
   check-batch.mjs     checks one treatments file
   check-arcs.mjs      checks one arcs file
   reference.mjs       regenerates data/reference.md
+  check_entries.py    judges entries added from the reading against the text (paid, run by hand)
   read_books.py       reads books through the Claude API and compares them with their entries
   check-gutenberg.mjs compares gutenberg.txt with Gutenberg's catalog
 site/                 the website: index.html, css/, js/, data/ (generated)
