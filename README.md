@@ -14,6 +14,7 @@ data/                 the index, as plain text you can edit
   canons.json         the reading lists
   treatments/*.json   the entries: what a book says on an idea (see data/BRIEF.md for the format)
   gutenberg.txt       which Project Gutenberg ebook holds each book, and what is missing from it
+  gitenberg.txt       where read_books.py gets each Gutenberg text
   arcs/*.json         optional short accounts of how each idea developed: [{ idea, turns: [{ text, works: [ids] }] }]
   BRIEF.md            the instructions the entries were written to
   ARCS.md             the instructions the per-idea accounts were written to
@@ -23,6 +24,7 @@ scripts/
   check-batch.mjs     checks one treatments file
   check-arcs.mjs      checks one arcs file
   reference.mjs       regenerates data/reference.md
+  read_books.py       reads books through the Claude API and compares them with their entries
   check-gutenberg.mjs compares gutenberg.txt with Gutenberg's catalog
 site/                 the website: index.html, css/, js/, data/ (generated)
 ```
@@ -43,6 +45,13 @@ three typefaces from Google Fonts; everything else is in `site/`.
 ## Publishing
 
 Each push to `main` publishes `site/` to GitHub Pages through `.github/workflows/pages.yml`.
+
+## Checking entries against the texts
+
+The "Read books" workflow reads books through the Claude API and compares them with their entries.
+It costs money, so it starts only by hand, from the Actions tab. Give it book ids and a spending cap.
+It needs a repository secret named `ANTHROPIC_API_KEY`. Results go to the `readings` branch and change
+nothing on the site until someone edits the entries.
 
 ## Extending it
 

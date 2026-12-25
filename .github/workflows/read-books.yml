@@ -1,0 +1,55 @@
+# Reads books against the index through the Claude API. Costs money, so it runs only when started by hand.
+# Needs the repository secret ANTHROPIC_API_KEY. Results go to the "readings" branch, not to the site.
+name: Read books
+
+on:
+  workflow_dispatch:
+    inputs:
+      books:
+        description: Book ids, separated by spaces
+        default: plato-apology
+        required: true
+      cap:
+        description: Most this run may cost, in dollars
+        default: "2"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: read-books
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v7
+      - name: Fetch earlier results
+        run: |
+          if git ls-remote --exit-code --heads origin readings; then
+            git fetch origin readings
+            git worktree add -B readings ../results origin/readings
+          else
+            git worktree add --orphan -b readings ../results
+          fi
+      - run: pip install anthropic==2.25.0
+      - name: Read
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BOOKS: ${{ inputs.books }}
+          CAP: ${{ inputs.cap }}
+        run: |
+          set -f
+          python -u scripts/read_books.py --out ../results --cap "$CAP" -- $BOOKS
+      - name: Save results
+        if: always()
+        working-directory: ../results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Reading results"
+          git push origin readings
