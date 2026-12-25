@@ -1,0 +1,368 @@
+{
+ "entries": [
+  {
+   "idea": "chance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    535,
+    542,
+    543,
+    544,
+    545
+   ]
+  },
+  {
+   "idea": "constitution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    76,
+    77,
+    110
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    304,
+    316,
+    339,
+    633,
+    635,
+    1439,
+    1441
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    85,
+    153,
+    219,
+    387,
+    390,
+    425,
+    426,
+    439,
+    1253
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    470,
+    988,
+    1244,
+    1245,
+    1481
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    220,
+    233,
+    422,
+    762,
+    1250,
+    1254,
+    1346
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    84,
+    85,
+    154,
+    159,
+    168
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1763,
+    1778,
+    1800,
+    1803
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    122,
+    125,
+    133,
+    340,
+    1011,
+    1014,
+    1334
+   ]
+  },
+  {
+   "idea": "same-other",
+   "verdict": "partly",
+   "problem": "The pairing and closing comparison are stated as universal, but some lives stand unpaired, such as Aratus and Artaxerxes, and Alexander and Caesar, cited here, have no closing comparison.",
+   "stance": "Like set beside like shows what each is.",
+   "note": "Most lives pair a Greek with a Roman of similar fortune or temper, as Theseus with Romulus and Demosthenes with Cicero. Many pairs close with a comparison of differences. Phocion's Life says virtues of one name still differ between persons.",
+   "evidence": [
+    64,
+    1409,
+    1623,
+    1687,
+    1933,
+    1975
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1390,
+    1824,
+    1828,
+    1833,
+    1837,
+    1881,
+    1929
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "partly",
+   "problem": "Not every pair ends with a formal comparison; Alexander and Caesar, and Phocion and Cato, for example, have none.",
+   "stance": "Seeing virtue in action makes us want to act.",
+   "note": "A statue pleases without making us sculptors, but a virtuous deed stirs the impulse to do likewise. Many pairs end with a formal comparison of merits and faults. Bad lives, such as Demetrius and Antony, are included as cautions.",
+   "evidence": [
+    289,
+    290,
+    291,
+    1695,
+    1696
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    78,
+    80,
+    82,
+    112,
+    837,
+    851,
+    1520,
+    1579,
+    1582
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "government",
+   "weight": 3,
+   "stance": "Rulers govern best by example, skill and goodwill.",
+   "note": "Numa's visible virtue leads Romans to virtue without force. Pericles steers Athens like a pilot who ignores frightened passengers. Phocion's Life says safe statecraft blends concession with authority. Agis's Life warns that leaders who follow applause become the multitude's underlings.",
+   "positions": [
+    "by-virtue",
+    "art",
+    "common-good"
+   ],
+   "where": "Numa; Pericles; Phocion, opening; Agis, opening; Aratus",
+   "evidence": [
+    66,
+    140,
+    336,
+    1406,
+    1517,
+    1937,
+    1950
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 3,
+   "stance": "Knowing when to wait and when to strike decides outcomes.",
+   "note": "Fabius refuses battle and lets Hannibal's strength waste away. Lucullus beats two kings, one by haste and one by delay. Nicias keeps delaying when he should act. Pompey yields to his officers' taunts and offers battle against his own judgment.",
+   "positions": [
+    "timing",
+    "statecraft",
+    "cunning"
+   ],
+   "where": "Fabius; Lucullus; Nicias; Pompey; Caesar; Comparison of Pompey and Agesilaus",
+   "evidence": [
+    352,
+    371,
+    842,
+    969,
+    1004,
+    1222,
+    1242,
+    1372
+   ]
+  },
+  {
+   "idea": "courage",
+   "weight": 3,
+   "stance": "True courage fears disgrace more than danger and obeys reason.",
+   "note": "Pelopidas's Life separates prizing valor from holding life cheap. Cleomenes's Life calls bravery a fear of blame. Fabius bears the name of coward to keep his country safe. Marius, undaunted in battle, turns timid before the people.",
+   "positions": [
+    "mean",
+    "moral",
+    "battlefield"
+   ],
+   "where": "Pelopidas, opening; Cleomenes; Fabius; Marius; Comparison of Pelopidas with Marcellus",
+   "evidence": [
+    357,
+    550,
+    563,
+    619,
+    810,
+    1544
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 3,
+   "stance": "Justice is the most divine virtue and draws most envy.",
+   "note": "Aristides insists that even an enemy be heard, and he calls a plan to burn the Greek arsenal useful but unjust. Plutarch ranks justice above power and immortality. Brennus claims instead that ancient law gives the weak's goods to the strong.",
+   "positions": [
+    "fairness",
+    "stronger"
+   ],
+   "where": "Aristides; Camillus; Cato the Younger; Agesilaus",
+   "evidence": [
+    260,
+    626,
+    630,
+    631,
+    632,
+    649,
+    1135,
+    1487
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 3,
+   "stance": "War among kindred ruins even those who win it.",
+   "note": "Flamininus's Life says that, apart from the Persian wars, Greece fought to enslave herself. Agesilaus mourns the Greek dead after a Spartan victory. Otho dies to end a war of Romans against Romans. Camillus holds that good men keep laws even in war.",
+   "positions": [
+    "tragedy",
+    "just"
+   ],
+   "where": "Flamininus; Agesilaus; Otho; Camillus; Cato the Younger",
+   "evidence": [
+    256,
+    729,
+    1125,
+    1127,
+    1498,
+    2039,
+    2040
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "Governing oneself is more kingly than conquering enemies.",
+   "note": "Alexander keeps away from Darius's captive women, thinking self-rule more royal than victory. Pericles is praised for mastering envy and passion while holding immense power. Cleomenes teaches Sparta by his frugal life. Antony's drinking and extravagance discredit his authority.",
+   "positions": [
+    "self-mastery",
+    "excess"
+   ],
+   "where": "Alexander; Pericles, end; Cleomenes; Antony; Lucullus",
+   "evidence": [
+    346,
+    979,
+    1270,
+    1292,
+    1552,
+    1749,
+    1821
+   ]
+  },
+  {
+   "idea": "liberty",
+   "weight": 2,
+   "stance": "Freedom is worth dying for, yet hard to use.",
+   "note": "Cato refuses to owe his life to Caesar and argues that only the good man is free. Brutus rejects even a gentle master. Flamininus has Greek self-rule proclaimed. The Syracusans, long under despotism, stumble when they try to act as free men.",
+   "positions": [
+    "self-rule",
+    "inner",
+    "licence"
+   ],
+   "where": "Cato the Younger, end; Brutus; Flamininus; Dion; Timoleon",
+   "evidence": [
+    509,
+    726,
+    1508,
+    1510,
+    1853,
+    1856,
+    1895
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "weight": 2,
+   "stance": "Speech governs souls and cities, for good or ruin.",
+   "note": "Pericles shows oratory to be the government of souls through hope and fear. Demosthenes moves Thebes to choose honor over safety. Antony's funeral speech turns the crowd against Caesar's killers. Phocion's Life says a trusted man's nod outweighs a thousand arguments.",
+   "positions": [
+    "true",
+    "political",
+    "flattery"
+   ],
+   "where": "Pericles; Demosthenes; Cicero; Antony; Brutus; Phocion; Caius Gracchus",
+   "evidence": [
+    317,
+    1411,
+    1603,
+    1631,
+    1655,
+    1754,
+    1893
+   ]
+  }
+ ]
+}

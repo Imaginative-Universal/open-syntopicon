@@ -206,5 +206,33 @@
    "output": 40070
   },
   "dollars": 2.763
+ },
+ {
+  "stage": "read",
+  "model": "claude-sonnet-5-6",
+  "batch": "msgbatch_01L5xZkfNQWf4iVy7DZBEL3G",
+  "answered": 598,
+  "failed": {},
+  "tokens": {
+   "input": 7696765,
+   "cache_write": 18569,
+   "cache_read": 11085693,
+   "output": 1612852
+  },
+  "dollars": 16.8928
+ },
+ {
+  "stage": "edit",
+  "model": "claude-opus-5-6",
+  "batch": "msgbatch_01W4gTH4NVvuUMjFJFYGTUKy",
+  "answered": 4,
+  "failed": {},
+  "tokens": {
+   "input": 1401097,
+   "cache_write": 19815,
+   "cache_read": 59445,
+   "output": 21470
+  },
+  "dollars": 3.0783
  }
 ]

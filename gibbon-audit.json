@@ -1,0 +1,318 @@
+{
+ "entries": [
+  {
+   "idea": "empire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1816,
+    1817,
+    71,
+    253
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    98,
+    203,
+    521,
+    522,
+    687,
+    3613
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2111,
+    2112,
+    2126,
+    2145
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    97,
+    101,
+    103,
+    110
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    139,
+    141,
+    144,
+    145,
+    170
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1821,
+    1823,
+    1824,
+    1828,
+    1830
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    36,
+    523,
+    593,
+    1818
+   ]
+  },
+  {
+   "idea": "theology",
+   "verdict": "partly",
+   "problem": "The diphthong separated the Nicene party from the Semi-Arians, not from the Arians as a whole, and the jibe is one Gibbon reports from the profane while noting that near-identical words can mark opposite ideas.",
+   "stance": "Disputes over incomprehensible mysteries inflamed faction and exceeded human reason.",
+   "note": "The Arian controversy is told through councils, exiles and court intrigue. The profane mocked the single diphthong dividing Catholics from Semi-Arians. Gibbon replies that similar words can mark opposite ideas, but doubts that any real difference separated these two parties.",
+   "evidence": [
+    902,
+    908,
+    910,
+    911,
+    915,
+    918,
+    936
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "war",
+   "weight": 3,
+   "stance": "Discipline wins wars, and luxury and long peace destroy it.",
+   "note": "The legions owed their strength to exercise and discipline. Severus relaxed both to secure his rule. Later emperors hired barbarians in place of unwarlike subjects. Belisarius and Heraclius win by skill, while Gibbon counts the ruin that even victory brings.",
+   "positions": [
+    "art",
+    "armies",
+    "tragedy"
+   ],
+   "where": "ch. 1; ch. 5; ch. 17; ch. 38 (General Observations); ch. 41; ch. 43; ch. 46",
+   "evidence": [
+    21,
+    156,
+    176,
+    198,
+    1651,
+    1824,
+    2034,
+    2057,
+    2300,
+    2317,
+    3168
+   ]
+  },
+  {
+   "idea": "government",
+   "weight": 3,
+   "stance": "Government exists for the people's happiness, and oppression ruins it.",
+   "note": "The Antonines made their people's happiness the sole object of rule. Later courts multiplied offices and taxes until fields lay deserted and subjects preferred barbarian masters. Majorian tried to reform the abuses, but officials who profited from them turned against him.",
+   "positions": [
+    "common-good",
+    "limited",
+    "art"
+   ],
+   "where": "ch. 3; ch. 13-14; ch. 17; ch. 31; ch. 35-36",
+   "evidence": [
+    97,
+    464,
+    466,
+    492,
+    727,
+    1489,
+    1498,
+    1627,
+    1628,
+    1644,
+    1653,
+    3101
+   ]
+  },
+  {
+   "idea": "citizen",
+   "weight": 2,
+   "stance": "Citizenship strengthened Rome until it lost its civic spirit.",
+   "note": "Rome grew by adopting merit from slaves, strangers and enemies, where Athens and Sparta kept their blood pure. Caracalla then gave citizenship to all free provincials in order to tax them. By the last Western reigns, oppressed subjects abhorred the Roman name.",
+   "positions": [
+    "civic-virtue",
+    "duty"
+   ],
+   "where": "ch. 1-2; ch. 6-7; ch. 30; ch. 35",
+   "evidence": [
+    15,
+    17,
+    40,
+    44,
+    205,
+    213,
+    252,
+    1381,
+    1629,
+    2154
+   ]
+  },
+  {
+   "idea": "cause",
+   "weight": 2,
+   "stance": "Great events have many human causes, both deep and accidental.",
+   "note": "Gibbon leaves the first cause of Christianity's success to Providence and examines five secondary ones. He traces the Gothic invasions back to movements in remote Asia. He lists four causes for the ruin of the city and ranks Roman civil strife the strongest.",
+   "positions": [
+    "historical",
+    "overdetermined"
+   ],
+   "where": "ch. 15; ch. 26; ch. 30; ch. 38 (General Observations); ch. 58; ch. 71",
+   "evidence": [
+    523,
+    593,
+    1186,
+    1394,
+    1816,
+    3016,
+    3030,
+    3591,
+    3599
+   ]
+  },
+  {
+   "idea": "revolution",
+   "weight": 2,
+   "stance": "Civil strife destroys states more surely than foreign enemies.",
+   "note": "Armies that made and murdered emperors loosened allegiance and consumed the legions. Persecution turned the Paulicians and other sects into rebels. Greek civil wars opened the way to the Turks. Yet Gibbon grants that the senate's revolt against Maximin answered real oppression.",
+   "positions": [
+    "stasis",
+    "right"
+   ],
+   "where": "ch. 7; ch. 10-11; ch. 47; ch. 54; ch. 63-64; ch. 71",
+   "evidence": [
+    231,
+    233,
+    317,
+    367,
+    2374,
+    2875,
+    3256,
+    3265,
+    3300,
+    3602
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Industry and trade enrich nations, while idle luxury corrupts them.",
+   "note": "In the prosperous empire the luxury of the rich returns wealth to industrious workers. Among the late Roman nobles it becomes ostentation and avarice. Amalfi and Venice show commerce creating greatness, while Justinian's monopolies and unproductive servants drain his people.",
+   "positions": [
+    "nations",
+    "corrupting",
+    "property"
+   ],
+   "where": "ch. 2; ch. 31; ch. 40; ch. 44; ch. 56; ch. 60",
+   "evidence": [
+    67,
+    1311,
+    1426,
+    1435,
+    1899,
+    1904,
+    2173,
+    2950,
+    3140
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "Moderate enjoyment is wiser than ascetic renunciation or excess.",
+   "note": "Gibbon praises Julian's sober habits and condemns the appetites of Elagabalus. Against the church fathers he defends innocent, moderate pleasure. Chapter 37 presents the monks' fasting and self-torment as fanaticism that hardened feeling and withdrew people from the empire's service.",
+   "positions": [
+    "mean",
+    "critique",
+    "excess"
+   ],
+   "where": "ch. 6; ch. 15; ch. 19; ch. 22; ch. 37",
+   "evidence": [
+    187,
+    570,
+    572,
+    822,
+    985,
+    989,
+    1692,
+    1699,
+    1702,
+    1712
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "weight": 2,
+   "stance": "Prophetic inspiration arises in the human mind, not from heaven.",
+   "note": "Gibbon explains Mahomet's revelations as long thought on one object, felt as an angel's voice. Enthusiasm then slid toward imposture as power grew. Elsewhere the Sibylline keepers frame ambiguous answers, and confident predictions help to bring about their own fulfilment.",
+   "positions": [
+    "natural",
+    "oracle"
+   ],
+   "where": "ch. 1; ch. 14; ch. 20; ch. 50",
+   "evidence": [
+    13,
+    501,
+    849,
+    2574,
+    2583,
+    2625,
+    2627,
+    2628
+   ]
+  }
+ ]
+}
