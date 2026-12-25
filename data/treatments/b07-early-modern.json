@@ -458,8 +458,7 @@
           "stance": "Leave illness to nature; physicians' art is uncertain and harmful.",
           "note": "Montaigne, who suffers from the stone, argues that those who take most physic are soonest sick. Physicians credit themselves with cures owed to nature or fortune. Chance trials cannot establish a certain remedy. He keeps his accustomed way of living and lets diseases run their course.",
           "strands": [
-            "nature-heals",
-            "experiment"
+            "nature-heals"
           ],
           "terms": [],
           "loci": "",
@@ -939,7 +938,7 @@
           "idea": "duty",
           "weight": 2,
           "stance": "A knight is bound to help all who suffer.",
-          "note": "Don Quixote says his calling obliges him to aid the weak and redress wrongs. He helps men in chains without asking what they deserve. He puts his pledged word before his wish to see Dulcinea. A chaplain replies that his duty lies at home.",
+          "note": "Don Quixote says his calling obliges him to aid the weak and redress wrongs. He hears the galley slaves' crimes and frees them anyway. He puts his pledged word before his wish to see Dulcinea. A chaplain replies that his duty lies at home.",
           "strands": [
             "station",
             "conflict"
@@ -1506,8 +1505,8 @@
         {
           "idea": "memory",
           "weight": 2,
-          "stance": "A fearful mind sees what is not there.",
-          "note": "Before the murder Macbeth sees a dagger and suspects it is a false creation of his heated brain. At the banquet he sees an apparition. Lady Macbeth calls it the painting of his fear, like the dagger before it.",
+          "stance": "A fearful mind may create what it sees.",
+          "note": "Before the murder Macbeth sees a dagger and suspects it is a false creation of his heated brain. At the banquet he sees a ghost others do not. Lady Macbeth calls it the painting of his fear, but the stage directions include it.",
           "strands": [
             "deceiver"
           ],
@@ -1740,7 +1739,7 @@
           "idea": "nature",
           "weight": 2,
           "stance": "Whether nature is innocent or vile remains in dispute.",
-          "note": "Gonzalo imagines nature feeding an innocent people without toil or crime. Prospero says Caliban's inborn nature defeats all teaching. Yet Gonzalo finds the strange islanders gentler than most Europeans, and Prospero agrees that some men present are worse than devils.",
+          "note": "Gonzalo imagines nature feeding an innocent people without toil or crime. Prospero says Caliban's inborn nature defeats all teaching. Yet Gonzalo finds the strange islanders gentler than almost any human beings, and Prospero agrees that some men present are worse than devils.",
           "strands": [
             "human-nature",
             "state"
@@ -2125,9 +2124,7 @@
           "weight": 2,
           "stance": "Natural philosophy supports faith but must not mix with it.",
           "note": "Bacon calls natural philosophy the surest remedy against superstition after the Word of God. Nature shows God's power, as scripture shows his will. But building philosophy on scripture yields fantastic philosophy and heresy. Faith should receive only what belongs to faith.",
-          "strands": [
-            "superstition"
-          ],
+          "strands": [],
           "terms": [],
           "loci": "",
           "links": []
@@ -2308,8 +2305,7 @@
           "stance": "Nature does nothing in vain and outranks every ancient authority.",
           "note": "Nature gives a heart only where one is needed. She adds a right ventricle to send blood through the lungs. Against defenders of Galen, Harvey answers that nothing is older or of higher authority than nature.",
           "strands": [
-            "order",
-            "norm"
+            "order"
           ],
           "terms": [],
           "loci": "",
@@ -2382,9 +2378,7 @@
           "weight": 2,
           "stance": "Vital spirits are the blood's own power, not separate substances.",
           "note": "Harvey denies that an aerial spirit exists apart from the blood. Blood and spirit are one thing, like wine and its spirit. He says physicians who cannot find a cause invoke spirits, as the unlearned invoke God.",
-          "strands": [
-            "material"
-          ],
+          "strands": [],
           "terms": [],
           "loci": "",
           "links": []
@@ -2684,7 +2678,7 @@
           "idea": "medicine",
           "weight": 2,
           "stance": "Knowledge of nature should yield surer rules of medicine.",
-          "note": "Descartes ranks health as the first good. Because the mind depends on bodily organs, he expects medicine to make men wiser. He supports the circulation of the blood with ligatures and venous valves, and resolves to devote his life to such knowledge.",
+          "note": "Descartes ranks health as the first good. Since the mind depends on bodily organs, he believes any means of making men wiser must be sought in medicine. He supports blood circulation with ligatures and venous valves, and resolves to devote his life to such knowledge.",
           "strands": [
             "experiment"
           ],
@@ -2999,8 +2993,8 @@
         {
           "idea": "logic",
           "weight": 1,
-          "stance": "Logic tests arguments, but geometry teaches how to discover them.",
-          "note": "After the demonstrations on beams, Sagredo praises geometry as the most powerful instrument for training the mind. He and Simplicio agree that logic tests arguments already found. It does not teach their discovery, as geometry does.",
+          "stance": "Logic tests arguments; geometry better stimulates their discovery.",
+          "note": "After a demonstration on breaking beams, Sagredo praises geometry as the most powerful instrument for training the mind. Simplicio says logic guides discourse but cannot match geometry in stimulating discovery. Sagredo adds that logic tests finished arguments but does not teach their discovery.",
           "strands": [
             "new-method"
           ],
@@ -3313,7 +3307,7 @@
         {
           "idea": "being",
           "weight": 2,
-          "stance": "Substances exist of themselves; only God's essence includes existence.",
+          "stance": "Substances can exist by themselves; only God's essence includes existence.",
           "note": "A stone and a mind are both substances, though one is extended and the other thinks. Sensing and imagining are modes that need a substance. Reality has degrees, from modes through finite substances to infinite substance. Only God's essence includes existence.",
           "strands": [
             "substance",
@@ -3388,9 +3382,7 @@
           "weight": 1,
           "stance": "Reasoning joins the things signified, not mere words.",
           "note": "Hobbes suggests that reasoning only links names by the word \"is\" and tells nothing of the nature of things. Descartes replies that it joins what words signify. Speakers of different languages can reason about the same things.",
-          "strands": [
-            "calculation"
-          ],
+          "strands": [],
           "terms": [
             "lumen-naturale"
           ],
@@ -3769,7 +3761,7 @@
           "idea": "matter",
           "weight": 2,
           "stance": "Whatever exists is body; incorporeal substance is a contradiction.",
-          "note": "Substance and body mean the same thing. Every part of the universe is body, and what is not body is no part of it. Spirits and angels, where real, are subtle bodies. Calling a spirit incorporeal is only a term of honour.",
+          "note": "Substance and body mean the same thing. Every part of the universe is body, and what is not body is no part of it. Spirits and angels, where real, are subtle bodies. Incorporeal, said of God, expresses honour, not his nature.",
           "strands": [
             "all"
           ],
@@ -4165,9 +4157,7 @@
           "weight": 2,
           "stance": "Death enters through sin and becomes a mercy.",
           "note": "Death is born of Satan and Sin at Hell's gates. After the fall Adam longs to die, yet rejects suicide. God calls death a final remedy, since immortality would prolong woe. Michael counsels Adam neither to love nor hate life, but live well.",
-          "strands": [
-            "mortality"
-          ],
+          "strands": [],
           "terms": [],
           "loci": "",
           "links": [
@@ -4586,7 +4576,7 @@
           "idea": "prophecy",
           "weight": 2,
           "stance": "Fulfilled prophecy is the strongest proof of Jesus Christ.",
-          "note": "For four thousand years a succession of men foretold one event. The conversion of the Gentiles fulfilled it at the time announced. The Jews kept the prophetic books yet rejected Christ, which makes them unsuspected witnesses. Fulfilled prophecy is a lasting miracle.",
+          "note": "For four thousand years a succession of men foretold the coming of Christ. The Gentiles also turned to God at the time foretold. The Jews kept the prophetic books yet rejected Christ, which makes them unsuspected witnesses. Fulfilled prophecy is a lasting miracle.",
           "strands": [
             "fulfilled"
           ],
@@ -4628,8 +4618,7 @@
           "stance": "Truth is veiled, and only its lovers know it.",
           "note": "Truth wanders unknown among men, covered by a veil. Self-love hates it, and princes seldom hear it. Truth without charity becomes an idol. Against the Jesuits and Rome's censure, Pascal says that the saints were never silent.",
           "strands": [
-            "parrhesia",
-            "divine"
+            "parrhesia"
           ],
           "terms": [
             "deus-absconditus"
@@ -5795,8 +5784,7 @@
           "stance": "Force without right makes a state of war.",
           "note": "Force used without right begins a state of war, with or without a common judge. The victim may kill an aggressor when no appeal can come in time. A ruler who uses lawless force makes war on his own people.",
           "strands": [
-            "just",
-            "social"
+            "just"
           ],
           "terms": [
             "state-of-nature"
@@ -5834,8 +5822,7 @@
           "stance": "No one can transfer more power than he has.",
           "note": "Legislative power is only the pooled power of members, who never had arbitrary power to give. Even absolute military command is limited by its purpose and gives no right to a soldier's goods. Prerogative is legitimate only for doing good.",
           "strands": [
-            "legitimate",
-            "for-good"
+            "legitimate"
           ],
           "terms": [],
           "loci": "",
@@ -6344,7 +6331,6 @@
           "stance": "Custom makes acquired opinions pass for innate truths.",
           "note": "Nations feel remorse over opposite things, so moral rules are not innate. Doctrines from a nurse grow into sacred principles. Custom also joins unrelated ideas until they seem inseparable, and this association feeds the disputes of sects.",
           "strands": [
-            "relativity",
             "critique"
           ],
           "terms": [
@@ -6596,7 +6582,7 @@
           "idea": "emotion",
           "weight": 2,
           "stance": "Envy hates whoever stands out and dims others.",
-          "note": "She explains persecution by envy and cites a maxim she gives to Machiavelli. The Pharisees hated Christ despite his beauty and miracles. People concede another's rank, wealth or beauty, but hardly a greater intellect. Envy is worse than pride wounded by rebuke.",
+          "note": "She explains persecution by envy, citing a maxim she gives to Machiavelli. The Pharisees hated Christ despite his beauty, because of his miracles. People concede another's rank, wealth or beauty, but hardly a greater intellect. Envy bears miracles less easily than pride bears rebuke.",
           "strands": [
             "envy"
           ],
@@ -6611,9 +6597,7 @@
           "weight": 2,
           "stance": "My inclination to study acts in me by necessity.",
           "note": "Her drive toward letters began with the first light of reason. Neither others' reproofs nor her own reflections could stop it. Even asleep she argues and composes verses. Because it works by necessity, she claims no merit and accepts no blame.",
-          "strands": [
-            "essence"
-          ],
+          "strands": [],
           "terms": [
             "inclinacion"
           ],

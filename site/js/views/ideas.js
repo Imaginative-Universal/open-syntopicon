@@ -68,6 +68,9 @@ function index(root) {
 
 // ---------- one idea through time ----------
 
+const OTHER = 'none';
+const onRow = (t, strand) => !!t && (strand === OTHER ? !t.strands.length : t.strands.includes(strand));
+
 function trace(root, id) {
   const idea = db.idea.get(id);
   if (!idea) {
@@ -150,6 +153,9 @@ function trace(root, id) {
     const items = entries.filter((t) => t.strands.includes(st.id));
     return items.length ? { st, items, first: items[0], last: items.at(-1), span: yr(items.at(-1)) - yr(items[0]) } : null;
   }).filter(Boolean).sort((a, b) => yr(a.first) - yr(b.first) || b.items.length - a.items.length);
+  // entries that fit none of the listed positions still get a row
+  const loose = entries.filter((t) => !t.strands.length);
+  if (loose.length) lanes.push({ st: { id: OTHER, label: 'None of these positions' }, items: loose, first: loose[0], last: loose.at(-1), span: 0 });
   if (ui.strand && !lanes.some((l) => l.st.id === ui.strand)) ui.strand = null;
 
   const links = [];
@@ -172,11 +178,11 @@ function trace(root, id) {
       typesUsed.map((t) => h('span.key', h('i.linekey.' + t), `${LINK_VERB[t]}: ${LINK_GLOSS[t]}`)),
       h('span.key', h('span.weight', { 'aria-hidden': 'true' }, h('i.on'), h('i.on'), h('i.on')), 'Larger dots where the idea is central to the book'))));
 
-  view.append(account, insights(idea, entries, lanes, links, yr));
+  view.append(account, insights(idea, entries, lanes.filter((l) => l.st.id !== OTHER), links, yr));
   view.append(listBox);
 
   function goTo(workId) {
-    if (ui.strand && !db.entry.get(`${workId}|${id}`)?.strands.includes(ui.strand)) { ui.strand = null; drawChart(); drawList(); }
+    if (ui.strand && !onRow(db.entry.get(`${workId}|${id}`), ui.strand)) { ui.strand = null; drawChart(); drawList(); }
     const el = document.getElementById(`e-${workId}`);
     if (!el) return;
     el.scrollIntoView({ block: 'center', behavior: reducedMotion() ? 'auto' : 'smooth' });
@@ -263,7 +269,7 @@ function trace(root, id) {
       label.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setStrand(lane.st.id); } });
       const row = s('g.row', { class: on ? 'on' : ui.strand ? 'dim' : null },
         s('rect.row-hit', { x: 0, y: y - laneH / 2 + 1, width: W, height: laneH - 2, rx: 10 }), label,
-        s('rect.span', { x: X(lane.first.work) - barH / 2, y: y - barH / 2, width: X(lane.last.work) - X(lane.first.work) + barH, height: barH, rx: barH / 2 }),
+        lane.st.id === OTHER ? null : s('rect.span', { x: X(lane.first.work) - barH / 2, y: y - barH / 2, width: X(lane.last.work) - X(lane.first.work) + barH, height: barH, rx: barH / 2 }),
         s('text.strand-count', { x: x1 + 36, y: y + 4.5, 'text-anchor': 'middle' }, lane.items.length));
       row.addEventListener('click', () => setStrand(lane.st.id));
       svg.append(row);
@@ -301,9 +307,9 @@ function trace(root, id) {
     const lane = ui.strand && lanes.find((l) => l.st.id === ui.strand);
     const shown = lane ? lane.items : entries;
     const head = h('div.stack',
-      h('h2', lane ? `One tradition: ${lane.st.label}` : 'Entries, book by book'),
+      h('h2', lane?.st.id === OTHER ? 'Books that hold none of the listed positions' : lane ? `One tradition: ${lane.st.label}` : 'Entries, book by book'),
       lane
-        ? h('p.muted', `${plural(shown.length, 'book')} over ${lane.span ? `${lane.span.toLocaleString()} years` : 'a single moment'}. `,
+        ? h('p.muted', `${plural(shown.length, 'book')}${lane.span ? ` over ${lane.span.toLocaleString()} years` : ''}. `,
           h('button.linkish', { type: 'button', onclick: () => setStrand(lane.st.id) }, `Show all ${entries.length} books`))
         : h('p.muted', 'Oldest first. Each entry gives the book’s position in a line, then how it argues it, the words it uses, and what it answers.'));
     const eras = ERAS.map((era) => {

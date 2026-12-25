@@ -875,7 +875,6 @@
           "note": "Wise speech is better than silent speculation because it benefits others. Eloquence wins glory, above all in defending clients, and turning it against the innocent is criminal. An advocate may sometimes plead what is merely plausible. Conversation deserves rules as oratory does.",
           "strands": [
             "eloquence",
-            "true",
             "political"
           ],
           "terms": [
@@ -1497,7 +1496,7 @@
         {
           "idea": "punishment",
           "weight": 3,
-          "stance": "Gods punish slights and crimes, often beyond what is deserved.",
+          "stance": "Gods punish slights and crimes, sometimes with disputed severity.",
           "note": "Jupiter drowns a corrupt humanity after Lycaon's crime. Apollo and Diana kill Niobe's children for her boast. Marsyas is flayed though he repents. Erisicthon starves for felling Ceres' oak. Opinion divides on whether Diana was too severe with Actaeon.",
           "strands": [
             "divine",
@@ -2314,7 +2313,7 @@
           "idea": "knowledge",
           "weight": 2,
           "stance": "The Father reveals to babes what the wise miss.",
-          "note": "Jesus says the Father hid these things from the wise and revealed them to babes. Parables open the kingdom's mysteries to some and leave others without understanding. The day and hour of the end are known to the Father alone.",
+          "note": "Jesus says the Father hid these things from the wise and revealed them to babes. His disciples are given the kingdom's mysteries. Others hear parables without understanding. The day and hour of the end are known to the Father alone.",
           "strands": [
             "revelation",
             "limits"
@@ -2678,7 +2677,7 @@
         {
           "idea": "law",
           "weight": 2,
-          "stance": "The law must be judged rightly, not by appearances.",
+          "stance": "Those who judge must judge righteously, not by appearances.",
           "note": "Jesus defends healing on the sabbath by noting that circumcision is allowed that day. Nicodemus reminds the Pharisees that their law hears a man before judging him. When accusers bring an adulteress, Jesus lets only the sinless cast the first stone.",
           "strands": [
             "spirit-letter",
@@ -3722,7 +3721,7 @@
           "idea": "war",
           "weight": 2,
           "stance": "War brings glory abroad and horror to those who fight.",
-          "note": "Germanicus's army finds the bleached bones of Varus's legions and buries them. Mutineers slaughter their own comrades in camp. The Marsians are massacred without regard to sex or age. Tiberius prefers policy to battle and leaves the Germans to their own feuds.",
+          "note": "Germanicus's army finds the bleached bones of Varus's legions and buries them. Loyal soldiers slaughter mutinous comrades in camp. The Marsians are massacred without regard to sex or age. Tiberius prefers policy to battle and leaves the Germans to their own feuds.",
           "strands": [
             "tragedy",
             "empire",
@@ -3737,7 +3736,7 @@
         {
           "idea": "revolution",
           "weight": 2,
-          "stance": "Soldiers mutiny once they know the empire rests on them.",
+          "stance": "A change of rulers gives soldiers an opening to mutiny.",
           "note": "At the change of rulers the legions in Pannonia and Germany revolt. Percennius inflames the crowd, and Vibulenus invents a murdered brother. The German legions boast that Rome's fate is in their hands. Later Florus and Sacrovir raise Gaul against tribute and debt.",
           "strands": [
             "stasis",
@@ -3797,7 +3796,7 @@
         {
           "idea": "honor",
           "weight": 2,
-          "stance": "Lasting honor lives in memory, not in titles or temples.",
+          "stance": "Tiberius seeks honor in memory, but critics doubt his motives.",
           "note": "Tiberius declines divine worship and wants his temples in people's hearts. His critics answer that scorning fame means scorning virtue. Arminius mocks Roman military decorations as wages of servitude. Maroboduus loses his renown by clinging to life in exile.",
           "strands": [
             "glory",
@@ -4034,7 +4033,7 @@
           "idea": "progress",
           "weight": 2,
           "stance": "Astronomy grows more exact as records and corrections accumulate.",
-          "note": "Hipparchus improved the older lunar periods by using Chaldean observations. Ptolemy confirms the motion of the fixed stars that Hipparchus only suspected. He records new star alignments for later observers and expects future researchers to correct his own planetary values.",
+          "note": "Hipparchus improved the older lunar periods by using Chaldean observations. Ptolemy confirms the motion of the fixed stars that Hipparchus only suspected. He records new star alignments for later observers. Later researchers can adjust his greatest elongations as the apogees shift.",
           "strands": [
             "knowledge"
           ],
@@ -4548,9 +4547,7 @@
           "weight": 2,
           "stance": "Reason should rule the flesh and the breath.",
           "note": "Marcus divides himself into flesh, breath and ruling reason. Only the mind is properly his own, and it must not be enslaved to impulse. The rational soul sees itself, shapes itself, and is complete whenever life ends.",
-          "strands": [
-            "tripartite"
-          ],
+          "strands": [],
           "terms": [
             "hegemonikon",
             "pneuma"
@@ -5588,8 +5585,7 @@
           "stance": "Providence governs our lives. The stars do not.",
           "note": "Astrology shifts blame from the sinner to the Creator. Firminus and a slave were born at the same instant but lived unlike lives, as did Esau and Jacob. Augustine instead sees God's hidden providence in his disappointment with Faustus and his move to Rome.",
           "strands": [
-            "providence",
-            "defied"
+            "providence"
           ],
           "terms": [
             "providentia"
@@ -6202,8 +6198,7 @@
           "stance": "Emotions are right when the love behind them is right.",
           "note": "Augustine says the Stoics and Peripatetics differ mainly in words about the passions. Desire, joy, fear and grief are acts of will. The question is why a person is angry or sad. Christ himself truly felt emotion, and total insensibility is a worse condition.",
           "strands": [
-            "trained",
-            "judgment"
+            "trained"
           ],
           "terms": [
             "ordo-amoris"
@@ -6502,7 +6497,7 @@
           "idea": "self",
           "weight": 2,
           "stance": "Misery comes from forgetting what one is.",
-          "note": "The prisoner can say that he is a rational mortal, but Philosophy finds that he no longer knows his own nature. This is the cause of his sickness. Humans excel other things only when they know themselves, and otherwise sink below the beasts.",
+          "note": "The prisoner can say that he is a rational mortal, but Philosophy finds that he no longer knows his own nature. This is one grave cause of his sickness. Humans excel other things only when they know themselves, and otherwise sink below the beasts.",
           "strands": [
             "know"
           ],

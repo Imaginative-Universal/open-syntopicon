@@ -120,7 +120,7 @@ export function checkBatch(batch, { ideas, works, lexicon }, { strict = true } =
       if (!t.stance || words(t.stance) > 12 || t.stance.length > 90) problems.push(`${here} stance missing or too long (max 12 words)`);
       if (!t.note) problems.push(`${here} note missing`);
       else if (strict && (words(t.note) < 18 || words(t.note) > 60)) problems.push(`${here} note should be 18 to 60 words (has ${words(t.note)})`);
-      if (!Array.isArray(t.strands) || t.strands.length < 1 || t.strands.length > 3) problems.push(`${here} needs 1 to 3 strands`);
+      if (!Array.isArray(t.strands) || t.strands.length > 3) problems.push(`${here} needs a list of at most 3 strands`);
       for (const s of t.strands ?? []) {
         if (!idea.strands.some((x) => x.id === s) && !newStrands.has(`${t.idea}/${s}`)) {
           problems.push(`${here} unknown strand "${s}" (options: ${idea.strands.map((x) => x.id).join(', ')})`);
