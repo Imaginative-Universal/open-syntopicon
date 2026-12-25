@@ -41,11 +41,11 @@ const copies = (rows) => h('ul', rows.map(([id, ...rest]) => {
 
 export function mount(root) {
   const n = (x) => x.toLocaleString();
-  const links = db.treatments.reduce((sum, t) => sum + t.links.length, 0);
-  const added = db.ideas.filter((i) => !i.adler);
-  const strands = db.ideas.reduce((sum, i) => sum + i.strands.length, 0);
+  const links = db.all.treatments.reduce((sum, t) => sum + t.links.length, 0);
+  const added = db.all.ideas.filter((i) => !i.adler);
+  const strands = db.all.ideas.reduce((sum, i) => sum + i.strands.length, 0);
   const langs = new Set(db.lexicon.map((t) => t.lang)).size;
-  const indexed = db.works.filter((w) => db.byWork.has(w.id)).length;
+  const indexed = new Set(db.all.treatments.map((t) => t.work)).size;
 
   root.append(h('div.view',
     h('article.prose',
@@ -58,6 +58,7 @@ export function mount(root) {
       h('section', h('h2', 'What this version changes'), h('div',
       h('ul',
         h('li', h('strong', 'Original-language terms are indexed. '), 'The original was built from English translations and filed under English headings, so ἀρετή, virtus, virtù and 德 were all filed under “Virtue”. Here an entry can cite the terms a book uses, in their own script, and the Terms view searches them with or without accents.'),
+        h('li', h('strong', 'The old index can be compared with the new. '), 'The switch at the top of every page flips between “1952 Syntopicon”, which keeps only Adler’s 102 ideas and the books here that belong to the 1952 set, and “Expanded”, which has everything. Both show the entries written for this site. Adler’s own references are not reproduced.'),
         h('li', h('strong', 'The canon can be changed. '), 'Adler indexed 74 authors, all Western, ending with Freud. The 1990 edition, the St. John’s College program and its Eastern Classics, the Columbia Core, the Harvard Classics and Bloom’s canon each include a different set of books. Here each list can be turned on or off, and any single book can be added or removed. The map, the comparisons and every idea page then show only the books you have included.'),
         h('li', h('strong', 'Entries state a position. '), 'The Syntopicon told you where an idea is discussed and, on principle, not what is said there. Each entry here states the book’s position in a line and tags it with one or more of the positions that recur under that idea. The tags are what let the site show where two books agree, how long a position was held, and when a new position first appears.'),
         h('li', h('strong', 'Replies are recorded. '), 'Where a book develops, transforms or rejects an earlier one, the link is kept with a note, so a line of argument can be followed forward and back.'),
@@ -92,7 +93,7 @@ export function mount(root) {
       h('p', 'Two books are joined on the map when they treat the same ideas. Sharing a rare idea counts for more than sharing a common one, an idea central to both books counts for more than one treated in passing, and taking the same position counts for more again. The flat map draws only each book’s strongest few ties, which you can raise or lower. In the cloud, each book is drawn toward the ideas it treats, most strongly toward those central to it. Switching to direct replies shows only recorded answers from a later book to an earlier one.'))),
 
       h('section', h('h2', 'What is in it now'), h('div',
-      h('p', `${n(db.works.length)} books (${n(indexed)} with entries), ${n(db.ideas.length)} ideas divided into ${n(strands)} positions, ${n(db.treatments.length)} entries, ${n(links)} recorded replies, and ${n(db.lexicon.length)} terms in ${langs} languages, across ${db.canons.length} reading lists.`))),
+      h('p', `${n(db.works.length)} books (${n(indexed)} with entries), ${n(db.all.ideas.length)} ideas divided into ${n(strands)} positions, ${n(db.all.treatments.length)} entries, ${n(links)} recorded replies, and ${n(db.lexicon.length)} terms in ${langs} languages, across ${db.canons.length} reading lists.`))),
 
       h('section', h('h2', 'Extending it'), h('div',
       h('p', 'The index is plain text. Books, ideas, terms and lists are each one line in a file, entries are JSON, and a small script checks them and builds the site’s data. Adding a book takes one line in the book list and a few entries. Adding a reading list takes one line and a tag on each book it includes. The new material then appears in every view.'))))));

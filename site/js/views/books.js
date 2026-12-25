@@ -3,7 +3,7 @@
 
 import { CHECKED } from '../checked.js';
 import { h, fold, yearOf, plural, spell, KINDS, LINK_VERB } from '../util.js';
-import { db, state, isActive, byLists, setWorkActive, togglePick, setPick, entriesOfWork, entriesOfIdea, kinOf, repliesFrom, repliesTo,
+import { db, state, isActive, byLists, only1952, setIndex, setWorkActive, togglePick, setPick, entriesOfWork, entriesOfIdea, kinOf, repliesFrom, repliesTo,
   langName, workLabel, authorShort, byline, activeIds } from '../store.js';
 import { dropdown, segmented, field } from '../controls.js';
 import { entryCard, editionsOf, librarySearches, outLink } from '../parts.js';
@@ -58,10 +58,10 @@ function table(root) {
       h('th', { scope: 'col' }, 'Compare'));
     const body = rows.map((w) => {
       const on = isActive(w), picked = state.pick.includes(w.id);
-      const hand = on !== byLists(w);
+      const old = only1952(), hand = !old && on !== byLists(w);
       return h('tr' + (on ? '' : '.off'),
-        h('td', h('input', { type: 'checkbox', checked: on, id: `in-${w.id}`, 'aria-label': `${w.title} in the canon`,
-          title: hand ? (on ? 'Added by hand' : 'Removed by hand') : null,
+        h('td', h('input', { type: 'checkbox', checked: on, disabled: old, id: `in-${w.id}`, 'aria-label': `${w.title} in the canon`,
+          title: old ? 'Switch to the expanded index to choose books' : hand ? (on ? 'Added by hand' : 'Removed by hand') : null,
           onchange: (e) => { ui.focus = w.id; setWorkActive(w.id, e.target.checked); } }),
           hand ? h('span.small.muted', { title: on ? 'Added by hand' : 'Removed by hand' }, on ? ' +' : ' −') : null),
         h('td', h('a.title-i', { href: `#work-${w.id}` }, w.title)),
@@ -81,7 +81,9 @@ function table(root) {
   root.append(h('div.view',
     h('section.lede',
       h('h1', 'The books'),
-      h('p', 'Every book in the index and the lists that include it. The reading lists above add or remove books in bulk. The checkboxes here add or remove one book at a time.')),
+      h('p', 'Every book in the index and the lists that include it. ' + (only1952()
+        ? 'The 1952 index is showing, so its books are fixed. Switch to the expanded index above to choose reading lists and books.'
+        : 'The reading lists above add or remove books in bulk. The checkboxes here add or remove one book at a time.'))),
     h('div.controls',
       h('label.ctl', { for: 'book-filter' }, h('span', 'Find a book'), search),
       field('Kind', kind),
@@ -111,7 +113,8 @@ function page(root, id) {
     const picked = state.pick.includes(id);
     actions.replaceChildren(
       h('button.btn', { type: 'button', 'aria-pressed': String(picked), onclick: () => togglePick(id) }, picked ? 'In the comparison' : 'Add to comparison'),
-      h('button.btn.quiet', { type: 'button', onclick: () => setWorkActive(id, !on) }, on ? 'Leave it out of the canon' : 'Bring it into the canon'),
+      only1952() ? (on ? null : h('button.btn.quiet', { type: 'button', onclick: () => setIndex('all') }, 'Show the expanded index'))
+        : h('button.btn.quiet', { type: 'button', onclick: () => setWorkActive(id, !on) }, on ? 'Leave it out of the canon' : 'Bring it into the canon'),
       h('a.btn.quiet', { href: '#map' }, 'See it on the map'));
   };
   drawActions();
@@ -122,7 +125,8 @@ function page(root, id) {
     h('p.by', w.author),
     w.blurb ? h('p', w.blurb) : null,
     w.note ? h('p.small.muted', w.note) : null,
-    on ? null : h('p.small', h('strong', 'Outside the current canon. '), 'Its entries are below, but it is left out of the map, the comparisons and the idea pages until you add it.'),
+    on ? null : only1952() ? h('p.small', h('strong', 'Not in the 1952 set. '), 'Its entries under Adler’s ideas are below, but it is left out of the map, the comparisons and the idea pages of the 1952 index.')
+      : h('p.small', h('strong', 'Outside the current canon. '), 'Its entries are below, but it is left out of the map, the comparisons and the idea pages until you add it.'),
     actions),
     h('dl.facts.sheet', [['Written', yearOf(w)], ['Language', langName(w.lang)], ['Place', w.place],
       ['Kind', h('span.key', h('i.sw.' + w.kind), KINDS[w.kind])],
@@ -156,7 +160,7 @@ function page(root, id) {
             h('span.sub', pair.shared.slice(0, 3).map((x) => db.idea.get(x.idea).name).join(', '),
               pair.shared.length > 3 ? ` and ${pair.shared.length - 3} more` : '')),
           h('button.linkish.small', { type: 'button', onclick: () => { setPick([id, o.id]); location.hash = 'compare'; } }, 'compare'));
-      })) : h('p.muted', on ? 'No other book in the current canon shares an idea with it.' : 'Add the book to the canon to see which books are closest to it.')),
+      })) : h('p.muted', on ? 'No other book in the current canon shares an idea with it.' : only1952() ? 'The closest books are shown in the expanded index.' : 'Add the book to the canon to see which books are closest to it.')),
     h('div.work-col', h('h3', 'It answers'),
       out.length ? h('ul.kin', out.map((r) => replyItem(db.work.get(r.to), r.links)))
         : h('p.muted', 'No direct reply to an earlier book in the current canon is recorded.')),

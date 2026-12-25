@@ -2,7 +2,7 @@
 // begin, persist, change and fall silent from book to book.
 
 import { h, s, fold, year, yearOf, plural, ERAS, eraOf, LINK_VERB, LINK_GLOSS, timeAxis, yearTicks, tip, debounce, reducedMotion } from '../util.js';
-import { db, activeIds, entriesOfIdea, ideaCount, termsOfIdea, langRank, langName, authorShort, cite } from '../store.js';
+import { db, activeIds, only1952, setIndex, entriesOfIdea, ideaCount, termsOfIdea, langRank, langName, authorShort, cite } from '../store.js';
 import { dropdown, segmented, field } from '../controls.js';
 import { entryCard } from '../parts.js';
 
@@ -54,11 +54,11 @@ function index(root) {
   }
   draw();
 
-  const added = db.ideas.filter((i) => !i.adler).length;
+  const added = db.all.ideas.filter((i) => !i.adler).length;
   root.append(h('div.view',
     h('section.lede',
       h('h1', 'The ideas'),
-      h('p', `Adler’s 102 Great Ideas, and ${added} more needed for the books added since, marked +. Each bar counts the books in the current canon that treat the idea. Open an idea to see how it was treated over time.`)),
+      h('p', `${only1952() ? `Adler’s 102 Great Ideas. The expanded index has ${added} more.` : `Adler’s 102 Great Ideas, and ${added} more needed for the books added since, marked +.`} Each bar counts the books in the current canon that treat the idea. Open an idea to see how it was treated over time.`)),
     h('div.controls',
       h('label.ctl', { for: 'idea-filter' }, h('span', 'Find an idea, in English or its own language'), search),
       field('Order', seg)),
@@ -82,7 +82,7 @@ function trace(root, id) {
   root.append(view);
 
   // header
-  const sorted = [...db.ideas].sort((a, b) => a.name.localeCompare(b.name));
+  const sorted = (idea.adler ? [...db.ideas] : [...db.all.ideas]).sort((a, b) => a.name.localeCompare(b.name));
   const at = sorted.indexOf(idea), prev = sorted[at - 1], next = sorted[at + 1];
   const jump = dropdown({ id: 'idea-jump', label: 'Go to another idea', search: 'Type an idea', value: id,
     options: sorted.map((i) => ({ value: i.id, text: i.name, count: ideaCount(i.id) })), onchange: (v) => { location.hash = `idea-${v}`; } });
@@ -111,6 +111,15 @@ function trace(root, id) {
         h('span.translit', t.translit),
         h('span.lang', langName(t.lang))))) : null;
 
+  if (!entries.length && only1952()) {
+    if (words) account.append(words);
+    const n = db.all.treatments.filter((t) => t.idea === id).length;
+    view.append(h('div.empty',
+      h('h2', idea.adler ? 'No book of the 1952 set takes this up' : 'Not in the 1952 Syntopicon'),
+      h('p', `The expanded index has ${plural(n, 'entry', 'entries')} under ${idea.name}.`),
+      h('button.btn', { type: 'button', onclick: () => setIndex('all') }, 'Show the expanded index')), account);
+    return () => {};
+  }
   if (!entries.length) {
     if (words) account.append(words);
     view.append(h('div.empty',

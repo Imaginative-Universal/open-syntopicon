@@ -1,4 +1,4 @@
-// Loads the index, keeps the reader's choices (which canon, which books to compare),
+// Loads the index, keeps the reader's choices (which index, which canon, which books to compare),
 // and answers the questions the views ask of the data.
 
 import { fold } from './util.js';
@@ -7,6 +7,7 @@ export const db = {
   works: [], ideas: [], canons: [], lexicon: [], treatments: [], arcs: [], langs: [],
   work: new Map(), idea: new Map(), term: new Map(), canon: new Map(), lang: new Map(), arc: new Map(),
   byWork: new Map(), byIdea: new Map(), byTerm: new Map(), entry: new Map(),
+  all: { ideas: [], treatments: [] },   // everything, whichever index is showing
 };
 
 export async function load() {
@@ -28,6 +29,17 @@ export async function load() {
   for (const c of db.canons) db.canon.set(c.id, c);
   for (const l of db.langs) db.lang.set(l.id, l.name);
   for (const a of db.arcs) db.arc.set(a.idea, a);
+  db.all = { ideas: db.ideas, treatments: db.treatments };
+  restore();
+  file();
+}
+
+/** File the entries under book, idea and word. The 1952 index leaves out the ideas Adler did not have. */
+function file() {
+  const all = state.index === 'all', { ideas, treatments } = db.all;
+  db.ideas = all ? ideas : ideas.filter((i) => i.adler);
+  db.treatments = all ? treatments : treatments.filter((t) => db.idea.get(t.idea).adler);
+  for (const m of [db.byWork, db.byIdea, db.byTerm, db.entry]) m.clear();
   for (const t of db.treatments) {
     push(db.byWork, t.work, t); push(db.byIdea, t.idea, t);
     for (const term of t.terms) push(db.byTerm, term, t);
@@ -36,7 +48,6 @@ export async function load() {
   // How rare an idea is across the whole index: sharing "God" says less than sharing "Hypothesis".
   const N = db.works.length;
   for (const i of db.ideas) i.rarity = Math.log(1 + N / (1 + (db.byIdea.get(i.id)?.length ?? 0)));
-  restore();
 }
 
 function push(map, key, value) { if (!map.has(key)) map.set(key, []); map.get(key).push(value); }
@@ -44,6 +55,7 @@ function push(map, key, value) { if (!map.has(key)) map.set(key, []); map.get(ke
 // ---------- the reader's choices ----------
 
 export const state = {
+  index: 'all',        // 'all', or '1952' for Adler's ideas and the books of the 1952 set
   canons: new Set(),   // reading lists switched on
   plus: new Set(),     // books added by hand
   minus: new Set(),    // books removed by hand
@@ -57,6 +69,7 @@ export const subscribe = (fn) => { listeners.add(fn); return () => listeners.del
 function restore() {
   let saved = null;
   try { saved = JSON.parse(localStorage.getItem(KEY) ?? 'null'); } catch { /* storage may be unavailable */ }
+  if (saved?.index === '1952') state.index = '1952';
   const known = (ids, map) => (ids ?? []).filter((id) => map.has(id));
   if (saved && Array.isArray(saved.canons)) {
     state.canons = new Set(known(saved.canons, db.canon));
@@ -70,10 +83,19 @@ function restore() {
 
 function changed(what) {
   try {
-    localStorage.setItem(KEY, JSON.stringify({ canons: [...state.canons], plus: [...state.plus], minus: [...state.minus], pick: state.pick }));
+    localStorage.setItem(KEY, JSON.stringify({ index: state.index, canons: [...state.canons], plus: [...state.plus], minus: [...state.minus], pick: state.pick }));
   } catch { /* fine without it */ }
   for (const fn of listeners) fn(what);
 }
+
+/** Switch between the 1952 index and the expanded one. The reading lists chosen for the expanded one are kept. */
+export function setIndex(index) {
+  if (index === state.index) return;
+  state.index = index; file();
+  changed('canon');
+}
+export const only1952 = () => state.index === '1952';
+export const in1952 = (w) => w.canons.includes('g1');
 
 export function toggleCanon(id) {
   state.canons.has(id) ? state.canons.delete(id) : state.canons.add(id);
@@ -84,7 +106,7 @@ export function setCanons(ids) {
   changed('canon');
 }
 export const byLists = (w) => w.canons.some((c) => state.canons.has(c));
-export const isActive = (w) => (byLists(w) || state.plus.has(w.id)) && !state.minus.has(w.id);
+export const isActive = (w) => (only1952() ? in1952(w) : (byLists(w) || state.plus.has(w.id)) && !state.minus.has(w.id));
 export function setWorkActive(id, on) {
   const w = db.work.get(id);
   state.plus.delete(id); state.minus.delete(id);

@@ -11,7 +11,7 @@ Each batch is sent only if its worst possible cost fits under what is left of th
 already has results in the folder is not paid for twice, and an unfinished batch is picked up again.
 Needs ANTHROPIC_API_KEY. Run it from .github/workflows/read-books.yml.
 """
-import argparse, json, re, sys, time, unicodedata, urllib.parse, urllib.request
+import argparse, html, json, re, sys, time, unicodedata, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -43,6 +43,49 @@ def fetch(number, repo):
         if m: t = t[:m.start()]
         return t.strip()
     raise SystemExit(f'no text found for ebook {number} in {repo}')
+
+
+def page(url):
+    """The text of one file elsewhere on the web: plain text, a scan's text, or a page with its tags removed."""
+    for wait in (5, 20, 60, 0):
+        try:
+            raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'open-syntopicon-reader/1.0'}), timeout=90).read(); break
+        except (urllib.error.URLError, TimeoutError) as e:
+            if not wait or getattr(e, 'code', 0) in (401, 403, 404): raise SystemExit(f'{url}: {e}')
+            time.sleep(wait)
+    try: t = raw.decode('utf-8')
+    except UnicodeDecodeError: t = raw.decode('cp1252', 'replace')
+    t = t.replace('\r\n', '\n')
+    if re.match(r'\s*<', t):
+        if m := re.search(r'(?s)<pre\b[^>]*>(.{5000,})</pre>', t): t = m.group(1)
+        t = re.sub(r'(?is)<(script|style|head|teiHeader)\b.*?</\1>', '', t)
+        t = re.sub(r'(?i)</?(p|div|h\d|li|tr|br|blockquote|head|l|lg|section|dd|dt)\b[^>]*>', '\n\n', t)
+        t = html.unescape(re.sub(r'<[^>]+>', '', t))
+    m = re.search(r'\*\*\*\s*START OF (THE|THIS) PROJECT[^\n]*', t)
+    if m: t = t[m.end():]
+    m = re.search(r'\*\*\*\s*END OF (THE|THIS) PROJECT', t)
+    return t[:m.start()] if m else t
+
+
+def cut(t, start, end, where):
+    """The part of a text between two patterns; a pattern that is given must be found."""
+    for pattern, tail in ((start, True), (end, False)):
+        if not pattern: continue
+        m = re.search(pattern, t)
+        if not m: raise SystemExit(f'{where}: "{pattern}" not found')
+        t = t[m.start():] if tail else t[:m.start()]
+    return t
+
+
+def gather(source):
+    """A book whose text is not at GITenberg, put together as data/sources.json describes."""
+    out = []
+    for s in source['texts']:
+        t = '\n\n'.join(cut(page(u), *(s.get('page') or (None, None)), u) for u in s['urls'])
+        t = cut(t, s.get('start'), s.get('end'), s['urls'][0])
+        if s.get('drop'): t = re.sub(s['drop'], '', t)
+        out.append(re.sub(r'(?<=[^\W\d_])[-¬]\s*\n\s*(?=[^\W\d_])', '', t))  # words broken across lines
+    return '\n\n'.join(out)
 
 
 def split(text):
@@ -131,12 +174,12 @@ def main():
     works = {w['id']: w for w in load(ROOT / 'site/data/works.json')}
     ideas = load(ROOT / 'site/data/ideas.json'); entries = load(ROOT / 'site/data/treatments.json')
     repos = dict(re.split(r'\s*\|\s*', l.strip(), maxsplit=1) for l in (ROOT / 'data/gitenberg.txt').read_text().splitlines() if l.strip() and l[0] != '#')
-    books = {}
+    sources = load(ROOT / 'data/sources.json'); books = {}
     for k in dict.fromkeys(a.works):
         if k not in works: raise SystemExit(f'unknown book {k}')
         nums = [str(e['id']) for e in (works[k].get('gutenberg') or {}).get('editions', [])]
-        if not nums or any(n not in repos for n in nums): raise SystemExit(f'{k}: no source text recorded')
-        text = '\n\n'.join(fetch(n, repos[n]) for n in nums)
+        if k not in sources and (not nums or any(n not in repos for n in nums)): raise SystemExit(f'{k}: no source text recorded')
+        text = gather(sources[k]) if k in sources else '\n\n'.join(fetch(n, repos[n]) for n in nums)
         books[k] = dict(parts=split(text), plain=plain(text))
         print(f"{k}: {len(text.split()):,} words, {len(books[k]['parts'])} parts")
     if a.plan: return
@@ -152,7 +195,7 @@ def main():
         'numbered paragraphs. Read all of it and note each passage that takes a position on one of the ideas below. Record what is really there, '
         'usually 10 to 25 passages in a part, and do not pad. Skip an editor\'s or translator\'s introduction, notes and contents, and any other '
         'work printed in the same volume.\n\nFor each passage give: idea, its id; where, the book, chapter, act, scene or section as the text '
-        'names it, then the paragraph number; quote, 8 to 25 words copied exactly; stance, one plain sentence saying what position is taken and, '
+        'names it, then the paragraph number; quote, 8 to 25 words copied exactly, in the language of the text; stance, one plain English sentence saying what position is taken and, '
         'in a play, story or dialogue, who takes it; position, the id of a listed position under that idea that fits, or null; weight, 3 for an '
         'organizing theme, 2 for a substantial treatment, 1 for a brief but notable one.\n\nThe ideas and their positions:\n' + listing)
     notes_schema = obj(notes=arr(obj(idea=IDEA, where=STR, quote=STR, stance=STR, position=NULLSTR, weight=WEIGHT)))

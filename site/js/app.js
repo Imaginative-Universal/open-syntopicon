@@ -1,8 +1,8 @@
 // Boot, routing, the canon bar and the comparison tray.
 
 import { h, $, fill, plural, tip } from './util.js';
-import { db, load, state, subscribe, toggleCanon, setCanons, activeWorks, handEdits, clearHandEdits, togglePick, setPick, workLabel } from './store.js';
-import { slider } from './controls.js';
+import { db, load, state, subscribe, setIndex, only1952, toggleCanon, setCanons, activeWorks, handEdits, clearHandEdits, togglePick, setPick, workLabel } from './store.js';
+import { slider, segmented } from './controls.js';
 import * as map from './views/map.js';
 import * as compare from './views/compare.js';
 import * as ideas from './views/ideas.js';
@@ -48,24 +48,34 @@ const placeTab = slider($('.views'), () => $('.views [aria-current]'));
 
 // ---------- canon bar ----------
 
+let which = null;
 function drawCanonBar() {
-  const bar = $('#canonbar');
+  const bar = $('#canonbar'), old = only1952();
+  which ??= segmented('Which index', [['1952', '1952 Syntopicon'], ['all', 'Expanded']], state.index, setIndex);
+  which.value = state.index;
+  const inSwitch = which.contains(document.activeElement) ? document.activeElement : null;
   const counts = new Map(db.canons.map((c) => [c.id, 0]));
   for (const w of db.works) for (const c of w.canons) counts.set(c, (counts.get(c) ?? 0) + 1);
   const edits = handEdits();
   const total = () => [h('strong', activeWorks().length), ` of ${db.works.length} books`];
-  const actions = () => [
+  const actions = () => old ? [] : [
     edits ? h('span', `${plural(edits, 'book')} changed by hand, `, h('button.linkish', { type: 'button', onclick: clearHandEdits }, 'undo')) : null,
     h('button', { type: 'button', onclick: () => setCanons(db.canons.map((c) => c.id)) }, 'All lists'),
-    h('button', { type: 'button', onclick: () => setCanons(['g1']) }, 'Only 1952'),
     h('a', { href: '#books' }, 'Choose book by book'),
   ];
   fill($('#canon-actions'), h('p.canon-count', total()), actions());
+  if (old) {
+    bar.classList.remove('open');
+    bar.replaceChildren(which, h('p.index-note', `Adler’s ${db.ideas.length} ideas and the ${activeWorks().length} books here that belong to the 1952 set. The entries are this site’s own, not Adler’s references.`));
+    inSwitch?.focus({ preventScroll: true });
+    return;
+  }
   // On a narrow screen the lists fold behind one line; `open` survives a redraw.
   const toggle = h('button.canon-toggle', { type: 'button', 'aria-expanded': String(bar.classList.contains('open')), 'aria-controls': 'canon-lists',
     onclick: () => toggle.setAttribute('aria-expanded', String(bar.classList.toggle('open'))) }, h('b', total()), h('span', 'Reading lists'));
   const held = document.activeElement?.closest?.('.list-chip')?.dataset.list;
   bar.replaceChildren(
+    which,
     toggle,
     h('div.canon-lists', { role: 'group', id: 'canon-lists', 'aria-label': 'Reading lists' },
       db.canons.map((c) => h('button.list-chip', {
@@ -74,6 +84,7 @@ function drawCanonBar() {
       }, c.name, h('span.n', counts.get(c.id))))),
     h('div.canon-actions', actions()),
   );
+  inSwitch?.focus({ preventScroll: true });
   if (held) bar.querySelector(`[data-list="${held}"]`)?.focus({ preventScroll: true });
 }
 
@@ -96,6 +107,9 @@ function drawTray() {
 }
 
 // ---------- boot ----------
+
+// Headings that stick below the bar need its real height, which changes with its contents and the width.
+new ResizeObserver(([e]) => document.documentElement.style.setProperty('--stuck', `${e.target.offsetHeight}px`)).observe($('#canonbar'));
 
 $('.skip').addEventListener('click', (e) => { e.preventDefault(); main.focus(); main.scrollIntoView(); });
 

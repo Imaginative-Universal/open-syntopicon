@@ -2,7 +2,7 @@
 // and where they part.
 
 import { h, fold, yearOf, plural, spell, Spell, spelled, listing, LINK_VERB } from '../util.js';
-import { db, state, activeWorks, isActive, togglePick, setPick, setWorkActive, workLabel, authorShort, byline } from '../store.js';
+import { db, state, activeWorks, isActive, only1952, setIndex, togglePick, setPick, setWorkActive, workLabel, authorShort, byline } from '../store.js';
 import { specimen } from '../parts.js';
 
 const ui = { open: null };
@@ -50,7 +50,8 @@ function picker(picks) {
     const on = isActive(w);
     return h('span.pick-chip' + (on ? '' : '.out'),
       h('span', h('span.title-i', workLabel(w)), h('span.muted.small', ` ${byline(w)}`)),
-      on ? null : h('button.linkish.small', { type: 'button', onclick: () => setWorkActive(w.id, true), title: 'This book is outside the current canon' }, 'bring into canon'),
+      on ? null : h('button.linkish.small', { type: 'button', onclick: () => only1952() ? setIndex('all') : setWorkActive(w.id, true),
+        title: only1952() ? 'This book is not in the 1952 set' : 'This book is outside the current canon' }, only1952() ? 'show expanded index' : 'bring into canon'),
       h('button', { type: 'button', 'aria-label': `Remove ${w.title}`, onclick: () => togglePick(w.id) }, '×'));
   });
   const ids = new Set(activeWorks().map((w) => w.id));

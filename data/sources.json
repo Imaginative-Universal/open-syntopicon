@@ -1,0 +1,377 @@
+{
+ "euclid": {
+  "texts": [
+   {
+    "urls": [
+     "https://www.gutenberg.org/cache/epub/21076/pg21076-images.html"
+    ]
+   }
+  ]
+ },
+ "maimonides": {
+  "texts": [
+   {
+    "urls": [
+     "https://www.gutenberg.org/cache/epub/73584/pg73584.txt"
+    ]
+   }
+  ]
+ },
+ "newton": {
+  "texts": [
+   {
+    "urls": [
+     "https://www.gutenberg.org/cache/epub/76404/pg76404-images.html"
+    ]
+   }
+  ]
+ },
+ "einstein": {
+  "texts": [
+   {
+    "urls": [
+     "https://www.gutenberg.org/cache/epub/30155/pg30155.txt"
+    ]
+   }
+  ]
+ },
+ "freud-civilization": {
+  "texts": [
+   {
+    "urls": [
+     "https://www.gutenberg.org/cache/epub/78221/pg78221.txt"
+    ]
+   }
+  ]
+ },
+ "aristotle-de-anima": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/aristotledeanima005947mbp/aristotledeanima005947mbp_djvu.txt"
+    ],
+    "start": "Cognition is in our eyes",
+    "end": "NOTES\\.\\s+Book I\\. CHAPTER I"
+   }
+  ]
+ },
+ "aristotle-metaphysics": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/worksofaristotle0008jasm/worksofaristotle0008jasm_djvu.txt"
+    ],
+    "start": "ALL men by nature desire",
+    "end": "\\n\\s*INDEX\\s*\\n"
+   }
+  ]
+ },
+ "xunzi": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/in.ernet.dli.2015.103953/2015.103953.Works-Of-Hsuntze_djvu.txt"
+    ]
+   }
+  ]
+ },
+ "nagarjuna": {
+  "texts": [
+   {
+    "urls": [
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79715.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79716.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79717.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79718.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79719.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79720.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79721.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79722.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79723.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79724.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79725.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79726.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79727.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79728.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79729.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79730.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79731.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79732.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79733.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79734.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79735.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79736.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79737.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79738.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79739.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79740.html",
+     "https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english/d/doc79741.html"
+    ],
+    "page": [
+     "\\(index\\)",
+     "Article published on"
+    ],
+    "drop": "[\\u0f00-\\u0fff]+|(?m)^.*/ *$"
+   }
+  ]
+ },
+ "anselm": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/stanselmeproslog00anseuoft/stanselmeproslog00anseuoft_djvu.txt"
+    ],
+    "start": "ANSELM'S\\s+PROSLOGIUM\\s+OR",
+    "end": "ANSELM'S\\s+MONOLOGIUM\\s+ON"
+   }
+  ]
+ },
+ "pizan": {
+  "texts": [
+   {
+    "urls": [
+     "https://raw.githubusercontent.com/textcreationpartnership/A20897/master/A20897.xml"
+    ]
+   }
+  ]
+ },
+ "galileo": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/dialoguesconcern00galiuoft/dialoguesconcern00galiuoft_djvu.txt"
+    ],
+    "start": "TWO\\s+NEW\\s+SCIENCES\\s+BY\\s+GALILEO\\s+FIRST",
+    "end": "\\n\\s*INDEX\\s*\\n"
+   }
+  ]
+ },
+ "leibniz": {
+  "texts": [
+   {
+    "urls": [
+     "https://en.wikisource.org/w/index.php?title=Monadology_(Leibniz,_tr._Latta)&action=raw"
+    ],
+    "start": "<div class=prose>"
+   }
+  ]
+ },
+ "montesquieu": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/spiritoflawsinc01mont/spiritoflawsinc01mont_djvu.txt"
+    ],
+    "start": "MONTESQUIEU’S\\s+PREFACE"
+   },
+   {
+    "urls": [
+     "https://archive.org/stream/spiritoflawsincl02montuoft/spiritoflawsincl02montuoft_djvu.txt"
+    ],
+    "end": "\\n\\s*INDEX\\s*\\n"
+   }
+  ]
+ },
+ "hegel-phenomenology": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/cu31924097557171/cu31924097557171_djvu.txt"
+    ],
+    "start": "PHENOMENOLOGY\\s+OF\\s+MIND\\s+PREFACE"
+   },
+   {
+    "urls": [
+     "https://archive.org/stream/phenomenologyof02hege/phenomenologyof02hege_djvu.txt"
+    ]
+   }
+  ]
+ },
+ "hegel-history": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/lecturesonphilos01hege_0/lecturesonphilos01hege_0_djvu.txt"
+    ],
+    "start": "The\\s+subject\\s+of\\s+this\\s+course\\s+of"
+   }
+  ]
+ },
+ "capital": {
+  "texts": [
+   {
+    "urls": [
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch01.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch02.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch03.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch04.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch05.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch06.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch08.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch09.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch11.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch12.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch13.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch14.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch16.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch17.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch18.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch19.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch20.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch21.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch22.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch23.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch24.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch26.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch27.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch28.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch29.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch30.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch31.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch32.htm",
+     "https://www.marxists.org/archive/marx/works/1867-c1/ch33.htm"
+    ]
+   }
+  ]
+ },
+ "weber": {
+  "texts": [
+   {
+    "urls": [
+     "https://raw.githubusercontent.com/standardebooks/max-weber_the-protestant-ethic-and-the-spirit-of-capitalism_talcott-parsons/master/src/epub/text/introduction.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/max-weber_the-protestant-ethic-and-the-spirit-of-capitalism_talcott-parsons/master/src/epub/text/chapter-1.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/max-weber_the-protestant-ethic-and-the-spirit-of-capitalism_talcott-parsons/master/src/epub/text/chapter-2.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/max-weber_the-protestant-ethic-and-the-spirit-of-capitalism_talcott-parsons/master/src/epub/text/chapter-3.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/max-weber_the-protestant-ethic-and-the-spirit-of-capitalism_talcott-parsons/master/src/epub/text/chapter-4.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/max-weber_the-protestant-ethic-and-the-spirit-of-capitalism_talcott-parsons/master/src/epub/text/chapter-5.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/max-weber_the-protestant-ethic-and-the-spirit-of-capitalism_talcott-parsons/master/src/epub/text/endnotes.xhtml"
+    ]
+   }
+  ]
+ },
+ "to-the-lighthouse": {
+  "texts": [
+   {
+    "urls": [
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-1.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-2.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-3.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-4.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-5.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-6.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-7.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-8.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-9.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-10.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-11.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-12.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-13.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-14.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-15.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-16.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-17.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-18.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-1-19.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-2-1.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-2-2.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-2-3.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-2-4.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-2-5.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-2-6.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-2-7.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-2-8.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-2-9.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-2-10.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-1.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-2.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-3.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-4.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-5.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-6.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-7.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-8.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-9.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-10.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-11.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-12.xhtml",
+     "https://raw.githubusercontent.com/standardebooks/virginia-woolf_to-the-lighthouse/master/src/epub/text/chapter-3-13.xhtml"
+    ]
+   }
+  ]
+ },
+ "sima-qian": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/lesmemoireshisto0001edou/lesmemoireshisto0001edou_djvu.txt"
+    ]
+   }
+  ]
+ },
+ "ptolemy": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/desclaudiusptole01ptoluoft/desclaudiusptole01ptoluoft_djvu.txt"
+    ],
+    "start": "Mit\\s+Fug\\s+und\\s+Recht"
+   },
+   {
+    "urls": [
+     "https://archive.org/stream/desclaudiusptole02ptoluoft/desclaudiusptole02ptoluoft_djvu.txt"
+    ]
+   }
+  ]
+ },
+ "avicenna": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/diemetaphysikavi00avicuoft/diemetaphysikavi00avicuoft_djvu.txt"
+    ]
+   }
+  ]
+ },
+ "ibn-khaldun": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/lesprolgomne01abdauoft/lesprolgomne01abdauoft_djvu.txt"
+    ]
+   },
+   {
+    "urls": [
+     "https://archive.org/stream/lesprolgomne02abdauoft/lesprolgomne02abdauoft_djvu.txt"
+    ]
+   },
+   {
+    "urls": [
+     "https://archive.org/stream/lesprolgomne03abdauoft/lesprolgomne03abdauoft_djvu.txt"
+    ]
+   }
+  ]
+ },
+ "copernicus": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/nicolaicopernici00cope_1/nicolaicopernici00cope_1_djvu.txt"
+    ]
+   }
+  ]
+ },
+ "sor-juana": {
+  "texts": [
+   {
+    "urls": [
+     "https://archive.org/stream/famayobrasposthu00juan/famayobrasposthu00juan_djvu.txt"
+    ],
+    "start": "Mi\\s+voluntad,\\s+mi\\s+poca"
+   }
+  ]
+ }
+}
