@@ -1,0 +1,463 @@
+{
+ "entries": [
+  {
+   "idea": "angel",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    37,
+    42,
+    87,
+    110,
+    128,
+    181,
+    340,
+    347,
+    348,
+    424
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    71,
+    81,
+    185,
+    196,
+    233,
+    383,
+    461,
+    502,
+    514
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    116,
+    138,
+    152,
+    292,
+    298,
+    379,
+    450,
+    541,
+    549,
+    639
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    47,
+    74,
+    88,
+    117,
+    133,
+    180,
+    214,
+    358,
+    576
+   ]
+  },
+  {
+   "idea": "judgment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    33,
+    63,
+    154,
+    158,
+    198,
+    221,
+    387,
+    402,
+    483
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    231,
+    323,
+    400,
+    435,
+    522,
+    538,
+    596,
+    625
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    435,
+    436,
+    443,
+    457,
+    459,
+    518,
+    543,
+    621,
+    634,
+    636
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    38,
+    109,
+    172,
+    182,
+    242,
+    311,
+    344,
+    414,
+    415,
+    559
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    78,
+    97,
+    147,
+    184,
+    205,
+    260,
+    284,
+    309,
+    318,
+    515,
+    540,
+    556
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    334,
+    428,
+    434,
+    451,
+    481,
+    488,
+    536
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    60,
+    89,
+    130,
+    217,
+    241,
+    391,
+    432,
+    479,
+    507
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    94,
+    293,
+    298,
+    342,
+    349,
+    402,
+    416,
+    534
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "partly",
+   "problem": "It presents Sura 9 as stern only toward treaty-breakers, but the sura also commands war on polytheists not protected by treaty and on People of the Book until they pay tribute.",
+   "stance": "Fight attackers without aggression, and fight for God's cause.",
+   "note": "Sura 2 forbids striking first, and Sura 22 permits the wronged to fight. Peace offers should be accepted. Sura 9 goes further. It commands war on polytheists without treaties, and on People of the Book until they pay tribute.",
+   "evidence": [
+    437,
+    473,
+    475,
+    525,
+    526,
+    583,
+    601,
+    602,
+    603,
+    605
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    18,
+    45,
+    66,
+    96,
+    176,
+    403,
+    455,
+    457,
+    458,
+    607
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    69,
+    83,
+    125,
+    155,
+    156,
+    210,
+    357,
+    372,
+    376,
+    388
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "punishment",
+   "weight": 3,
+   "stance": "God punishes justly after warning; human penalties have fixed limits.",
+   "note": "Hell awaits those who reject the warning, and leaders and followers blame each other there. God says the punished wronged themselves. Earthly law sets equal retaliation, flogging for fornication and amputation for theft. Forgiving an injury is called better.",
+   "positions": [
+    "divine",
+    "deterrence",
+    "forgiveness"
+   ],
+   "where": "Suras 2, 5, 7, 11, 17, 24, 34 and 42",
+   "evidence": [
+    173,
+    252,
+    323,
+    338,
+    355,
+    435,
+    562,
+    632,
+    635
+   ]
+  },
+  {
+   "idea": "history",
+   "weight": 3,
+   "stance": "Ruined peoples show what follows when messengers are rejected.",
+   "note": "Noah's people, Ad, Themoud, Lot's people and Pharaoh reject their messengers and are destroyed. Listeners are told to travel and see the ruins. God destroys no city unwarned, and changes a people's fortunes when their hearts change.",
+   "positions": [
+    "exemplary",
+    "providential"
+   ],
+   "where": "Suras 7, 8, 11, 12, 26, 28, 30 and 54",
+   "evidence": [
+    72,
+    98,
+    104,
+    238,
+    256,
+    275,
+    303,
+    361,
+    474
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "Piety is faith shown in giving, patience and kept promises.",
+   "note": "Sura 2 says piety is not turning east or west but believing, giving, praying and enduring. The just feed the poor, orphan and captive without seeking thanks. Alms given for show are void. Joseph forgives his brothers.",
+   "positions": [
+    "hypocrisy"
+   ],
+   "where": "Q 2:177; 2:264; 3:134; 12:90-92; 49:11-12; 76:8-9",
+   "evidence": [
+    20,
+    80,
+    273,
+    434,
+    454,
+    499,
+    510,
+    598
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "Honor parents and kin, but put God above them.",
+   "note": "Kindness to aged parents is commanded directly after worship of God. Suras 2 and 4 regulate divorce, maintenance and inheritance. Faith still outranks blood. Noah's unbelieving son is not counted as his family, and Abraham separates from his idolatrous father.",
+   "positions": [
+    "filial",
+    "marriage",
+    "inheritance"
+   ],
+   "where": "Suras 2, 4, 9, 11, 17, 19, 46 and 58",
+   "evidence": [
+    115,
+    175,
+    249,
+    305,
+    374,
+    443,
+    444,
+    518,
+    575,
+    604
+   ]
+  },
+  {
+   "idea": "ritual",
+   "weight": 2,
+   "stance": "Prayer, fasting, pilgrimage and sacrifice are owed to God.",
+   "note": "Prayer has stated hours and a set direction, toward the sacred Mosque. Fasting is prescribed, with relief for the sick and travelers. Pilgrimage is due from those able to make it. In sacrifice, piety reaches God, not flesh or blood.",
+   "positions": [
+    "order",
+    "sacrifice",
+    "practice"
+   ],
+   "where": "Q 2:142-150; 2:183-187; 3:96-97; 4:101-103; 5:6; 22:37; 29:45",
+   "evidence": [
+    307,
+    429,
+    436,
+    469,
+    495,
+    531,
+    582,
+    623
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "God teaches humans what they know and keeps the unseen.",
+   "note": "God teaches by the pen and teaches Adam the names, which the angels do not know. Humans are born knowing nothing. The Hour and the unseen belong to God alone. Moses cannot bear patiently acts whose meaning he does not grasp.",
+   "positions": [
+    "revelation",
+    "limits"
+   ],
+   "where": "Q 96:4-5; 2:31-33; 7:187; 16:78; 17:85; 18:65-82; 31:34",
+   "evidence": [
+    2,
+    183,
+    191,
+    201,
+    230,
+    317,
+    370,
+    415
+   ]
+  },
+  {
+   "idea": "custom",
+   "weight": 2,
+   "stance": "Following one's fathers is no defense against revealed truth.",
+   "note": "Peoples answer their messengers that they found their fathers worshipping so. Abraham tells his people that they and their fathers were plainly mistaken. The killing of children and invented food taboos are condemned as ignorance falsely ascribed to God.",
+   "positions": [
+    "critique"
+   ],
+   "where": "Q 2:170; 5:104; 6:138-140; 7:28; 7:70-71; 21:52-54; 26:70-77; 31:21; 43:22-24",
+   "evidence": [
+    99,
+    134,
+    159,
+    315,
+    351,
+    359,
+    397,
+    433,
+    642
+   ]
+  },
+  {
+   "idea": "equality",
+   "weight": 2,
+   "stance": "Before God only piety ranks one person above another.",
+   "note": "Sura 49 says peoples and tribes exist to know one another, and the most God-fearing is most honored. Believing men and women receive the same reward. Yet worldly ranks are God's doing, and Sura 4 sets men above women.",
+   "positions": [
+    "before-god"
+   ],
+   "where": "Q 49:13; 33:35; 3:195; 4:34; 4:124; 16:97; 43:32; 80:1-10",
+   "evidence": [
+    26,
+    136,
+    234,
+    403,
+    508,
+    521,
+    535,
+    553,
+    599
+   ]
+  }
+ ]
+}

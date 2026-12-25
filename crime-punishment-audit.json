@@ -1,0 +1,341 @@
+{
+ "entries": [
+  {
+   "idea": "alienation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    80,
+    90,
+    141,
+    165,
+    169,
+    329,
+    343
+   ]
+  },
+  {
+   "idea": "eternity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    213,
+    214
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    55,
+    107,
+    108,
+    111,
+    291,
+    366
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    184,
+    185,
+    186,
+    192,
+    308,
+    367
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    242,
+    243,
+    244,
+    422,
+    425
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    235,
+    285,
+    295,
+    296,
+    315,
+    401,
+    422
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    299,
+    301,
+    307,
+    308
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    73,
+    91,
+    95,
+    250,
+    251,
+    308,
+    412,
+    425
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    50,
+    55,
+    61,
+    181,
+    183,
+    335,
+    419,
+    423
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    309,
+    399,
+    400,
+    404,
+    409,
+    412
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    234,
+    310,
+    313,
+    334,
+    342
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    46,
+    49,
+    50,
+    51,
+    53,
+    62,
+    204
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "power",
+   "weight": 3,
+   "stance": "The dream of power over others destroys the dreamer.",
+   "note": "Raskolnikov tells Sonia that power belongs to the man who dares to stoop and take it. He admires the Napoleonic master to whom all is permitted. In prison he still argues that success alone separates such men from criminals.",
+   "positions": [
+    "might",
+    "will"
+   ],
+   "where": "III.6; IV.4; V.4; Epilogue II",
+   "evidence": [
+    198,
+    246,
+    303,
+    304,
+    308,
+    414
+   ]
+  },
+  {
+   "idea": "will",
+   "weight": 3,
+   "stance": "The will that claims mastery fails in the deed.",
+   "note": "Raskolnikov thinks his reason and will must stay intact because his design is no crime. Yet he feels his freedom vanish when he learns the pawnbroker will be alone. He strikes almost mechanically, and later feels confession as an inevitable compulsion.",
+   "positions": [
+    "bound",
+    "weakness",
+    "power"
+   ],
+   "where": "I.5-7; II.7; V.4",
+   "evidence": [
+    53,
+    60,
+    63,
+    64,
+    68,
+    137,
+    290
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 3,
+   "stance": "Faith in God sustains life where misery seems to refute Him.",
+   "note": "Raskolnikov tells Sonia that God lets children be ruined and may not exist. She asks what she would be without God. Katerina Ivanovna says He is merciful, but not to them. Marmeladov imagines a judge who forgives even drunkards.",
+   "positions": [
+    "theodicy",
+    "love",
+    "wager"
+   ],
+   "where": "I.2; II.7; IV.4; V.5; VI.2",
+   "evidence": [
+    18,
+    20,
+    21,
+    130,
+    233,
+    240,
+    320,
+    337
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "Family love can become a sacrifice its beneficiary cannot bear.",
+   "note": "His mother's letter shows Dounia taking a humiliating post partly to send Raskolnikov money. He sees her engagement to Luzhin as a sale made for his sake and refuses it. Sonia likewise sells herself to feed her stepmother's children.",
+   "positions": [
+    "love",
+    "marriage"
+   ],
+   "where": "I.2-4; III.1; III.3; V.3",
+   "evidence": [
+    27,
+    31,
+    33,
+    36,
+    142,
+    171,
+    285
+   ]
+  },
+  {
+   "idea": "life-death",
+   "weight": 2,
+   "stance": "Life is worth holding, even at its narrowest.",
+   "note": "Raskolnikov reflects that living forever on a narrow ledge would be better than dying at once. Porfiry urges him not to disdain life. Convicts treasure sunshine and a hidden spring. Svidrigaïlov, who fears death, shoots himself after joking about America.",
+   "positions": [
+    "clinging"
+   ],
+   "where": "II.6; VI.2-3; VI.6; Epilogue II",
+   "evidence": [
+    115,
+    336,
+    338,
+    351,
+    383,
+    416
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Wounded pride can hurt more than guilt or hardship.",
+   "note": "In prison Raskolnikov falls ill from wounded pride at his failure, not from hardship or disgrace. Katerina Ivanovna spends scarce money on a memorial dinner and boasts of noble birth. Luzhin's rejection gnaws at him as injured vanity.",
+   "positions": [
+    "vanity",
+    "shame"
+   ],
+   "where": "V.1-2; VI.5; VI.7; Epilogue II",
+   "evidence": [
+    262,
+    274,
+    276,
+    368,
+    387,
+    409
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Destitution degrades people and gives the rich power over them.",
+   "note": "Marmeladov says poverty may leave nobility of soul, but beggary never does. Honest work cannot support Sonia. Luzhin wants a poor bride who will stay grateful and obedient, and claims that enriching himself enriches everyone.",
+   "positions": [
+    "nations",
+    "status"
+   ],
+   "where": "I.2; II.5; IV.3",
+   "evidence": [
+    6,
+    14,
+    108,
+    112,
+    224,
+    226
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Human justice fails the helpless; mercy must temper judgment.",
+   "note": "Luzhin frames Sonia for theft and uses her social position against her. Katerina Ivanovna, evicted on the funeral day, runs out seeking justice. Marmeladov imagines a final judge who forgives all, and Raskolnikov's own court gives a merciful sentence.",
+   "positions": [
+    "denied",
+    "mercy"
+   ],
+   "where": "I.2; V.3; Epilogue I",
+   "evidence": [
+    21,
+    280,
+    286,
+    289,
+    407
+   ]
+  }
+ ]
+}

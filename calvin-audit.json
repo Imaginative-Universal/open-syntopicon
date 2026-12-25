@@ -1,0 +1,388 @@
+{
+ "entries": [
+  {
+   "idea": "chance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    206,
+    207,
+    211,
+    216,
+    228,
+    748
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    735,
+    737,
+    741,
+    744,
+    749
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1001,
+    1010,
+    1020,
+    1028,
+    1064
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    33,
+    92,
+    96,
+    97,
+    106,
+    120,
+    121
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1569,
+    1571,
+    1575,
+    1598,
+    1607,
+    1609,
+    1610,
+    1611
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    28,
+    30,
+    36,
+    45,
+    46,
+    66,
+    159
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    777,
+    778
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    298,
+    381,
+    384,
+    388,
+    392,
+    399,
+    1589
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    904,
+    906,
+    908,
+    909,
+    915,
+    1567
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    191,
+    192,
+    283,
+    284,
+    289,
+    291,
+    647
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    591,
+    592,
+    780,
+    781,
+    785,
+    802
+   ]
+  },
+  {
+   "idea": "ritual",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1372,
+    1390,
+    1393,
+    1416,
+    1466,
+    1470,
+    1549
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    261,
+    264,
+    266,
+    283,
+    362
+   ]
+  },
+  {
+   "idea": "theology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    71,
+    72,
+    74,
+    85,
+    1262
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    274,
+    276,
+    277,
+    278,
+    313,
+    314,
+    316,
+    339
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "liberation",
+   "weight": 3,
+   "stance": "Christ the Mediator accomplishes the whole of salvation.",
+   "note": "The Son takes human nature so that he can obey and suffer in our place. Our guilt is transferred to him on the cross. His work helps no one who remains separated from him. The Holy Spirit is the bond that unites believers to Christ.",
+   "positions": [
+    "grace"
+   ],
+   "where": "Inst. II.12; II.16; III.1",
+   "evidence": [
+    514,
+    515,
+    517,
+    552,
+    571,
+    579
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 3,
+   "stance": "God's will is the highest rule of justice.",
+   "note": "Before God's tribunal no human work is pure enough to stand. Calvin also answers those who call election unjust. All are guilty, so God may pardon some and punish others, like a creditor remitting one debt. His reasons exceed human measure, but he is not lawless.",
+   "positions": [
+    "divine",
+    "mercy"
+   ],
+   "where": "Inst. III.12; III.23",
+   "evidence": [
+    807,
+    1029,
+    1030,
+    1034,
+    1043,
+    1045
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 2,
+   "stance": "One undivided God subsists in three distinct Persons.",
+   "note": "Father, Son and Spirit share one simple essence and differ by properties that cannot be transferred. Calvin defends this against Arius, Sabellius and Servetus. The Church is also one. Its many members form a single body with Christ as its only head.",
+   "positions": [
+    "whole"
+   ],
+   "where": "Inst. I.13; IV.1-2; IV.6",
+   "evidence": [
+    122,
+    126,
+    140,
+    148,
+    152,
+    1102,
+    1203
+   ]
+  },
+  {
+   "idea": "power",
+   "weight": 3,
+   "stance": "Church power is bound to God's word.",
+   "note": "Authority belongs to the ministry of the word, not to the persons who hold office. The keys given to Peter are the preaching of the gospel, shared by all the apostles. Popes and councils may not add articles of faith or bind consciences beyond Scripture.",
+   "positions": [
+    "checked",
+    "legitimate"
+   ],
+   "where": "Inst. III.4; IV.6; IV.8-11",
+   "evidence": [
+    688,
+    1198,
+    1233,
+    1234,
+    1239,
+    1240,
+    1246,
+    1263
+   ]
+  },
+  {
+   "idea": "immortality",
+   "weight": 2,
+   "stance": "The soul survives death, and the same body will rise.",
+   "note": "Calvin takes conscience and the mind's powers as proofs of an immortal soul. Resurrection needs Scripture and God's power to be believed. Christ's rising is the pledge of ours. Present bodies will rise with the same substance but a changed quality.",
+   "positions": [
+    "soul",
+    "resurrection"
+   ],
+   "where": "Inst. I.15.2; III.25",
+   "evidence": [
+    188,
+    189,
+    1079,
+    1080,
+    1087,
+    1092,
+    1093
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 2,
+   "stance": "Believers bear the cross as a father's discipline.",
+   "note": "Affliction conforms believers to Christ and teaches them their weakness, as it taught David. It trains patience and turns the mind to the life to come. Calvin rejects Stoic insensibility. Christ himself wept and felt dread, so grief is lawful.",
+   "positions": [
+    "learning",
+    "redemptive"
+   ],
+   "where": "Inst. III.8-9",
+   "evidence": [
+    750,
+    752,
+    753,
+    754,
+    759,
+    763
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 2,
+   "stance": "Love every neighbor for the image of God in them.",
+   "note": "The whole law is summed up as love of God and neighbor. Charity is owed to strangers, enemies and the unworthy, because God's image in them counts and not their merit. Faith produces this love, but love does not justify.",
+   "positions": [
+    "charity"
+   ],
+   "where": "Inst. II.8.51-55; III.2.41; III.7.6; III.11.20",
+   "evidence": [
+    412,
+    459,
+    461,
+    634,
+    743,
+    804
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "God avenges the wicked but chastens his children to correct them.",
+   "note": "A judge's vengeance answers the crime, while a father's chastisement corrects for the future. Christ bore the penalty for believers, so penance and purgatory have nothing left to pay. Church discipline likewise seeks the offender's repentance and uses no civil force.",
+   "positions": [
+    "divine",
+    "cure",
+    "discipline"
+   ],
+   "where": "Inst. III.4.30-33; III.5.6; IV.11-12",
+   "evidence": [
+    705,
+    707,
+    709,
+    721,
+    1300,
+    1317,
+    1320
+   ]
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "entries": [
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    195,
+    196,
+    221,
+    227,
+    229,
+    251,
+    376,
+    378
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    18,
+    59,
+    204,
+    268,
+    277
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    90,
+    104,
+    105,
+    418,
+    419,
+    422,
+    424
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    285,
+    287,
+    288,
+    296,
+    396,
+    401
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "partly",
+   "problem": "The note says the father's leniency felt like a defeat of the boy's own will, but the narrator sees it as a defeat of his mother's will and of her hopes for him.",
+   "stance": "A child's need of his mother's kiss foreshadows love.",
+   "note": "On a night Swann dines, the boy defies punishment to win his mother's kiss. His father yields by whim, not principle. The boy feels he has relaxed his mother's will and defeated her hopes. His anguish anticipates that of later love.",
+   "evidence": [
+    11,
+    20,
+    27,
+    29,
+    31,
+    34,
+    201
+   ]
+  },
+  {
+   "idea": "habit",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    120,
+    382
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    208,
+    233,
+    236,
+    241,
+    250,
+    316,
+    333,
+    414
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    42,
+    47,
+    49,
+    51,
+    368
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    3,
+    14,
+    321,
+    403,
+    408,
+    409
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    32,
+    61,
+    457,
+    458,
+    459
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "language",
+   "weight": 3,
+   "stance": "Proper names hold imagined worlds that common words cannot.",
+   "note": "Common words give clear, typical pictures. Names make towns and persons seem unique through their sound. The syllable \"antes\" colours the Guermantes with orange light. When Gilberte first uses the narrator's first name, he feels stripped of his social identity.",
+   "positions": [
+    "poetic",
+    "power"
+   ],
+   "where": "Combray II (Guermantes, Gilberte's name); Place-Names: The Name",
+   "evidence": [
+    133,
+    149,
+    185,
+    418,
+    425,
+    435
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "weight": 3,
+   "stance": "We hide our real motives behind more decent ones.",
+   "note": "Legrandin denounces snobs without knowing he is one. Swann invents an interest in architecture to follow Odette to Pierrefonds. While he abuses the Verdurins aloud, his hidden thoughts seek a new invitation. Imagination supplies the respectable motive in place of the true one.",
+   "positions": [
+    "self-deception"
+   ],
+   "where": "Combray II (Legrandin); Swann in Love (Pierrefonds, the Verdurins)",
+   "evidence": [
+    134,
+    135,
+    280,
+    306,
+    313,
+    314,
+    355
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 3,
+   "stance": "Another person's life can never be fully known.",
+   "note": "One small report of Odette seen elsewhere shows Swann that she exists apart from him. He fills her hidden hours with the pattern of what he knows. Her lies give only traces of the truth, and her confessions never match his suspicions.",
+   "positions": [
+    "limits"
+   ],
+   "where": "Swann in Love",
+   "evidence": [
+    132,
+    256,
+    296,
+    387,
+    401
+   ]
+  },
+  {
+   "idea": "beauty",
+   "weight": 2,
+   "stance": "Beauty depends on the faith the beholder brings.",
+   "note": "The boy gazes at the hawthorns, whose charm never yields its secret. Years later, in the Bois, he finds the new fashions without beauty. He has lost the belief that once gave Mme. Swann's elegance the unity of a work of art.",
+   "positions": [
+    "subjective",
+    "transient"
+   ],
+   "where": "Combray II (the hawthorns); Place-Names: The Name (the Bois)",
+   "evidence": [
+    143,
+    155,
+    449,
+    454,
+    462
+   ]
+  },
+  {
+   "idea": "mind",
+   "weight": 2,
+   "stance": "The mind partly makes whatever it perceives.",
+   "note": "Seeing an acquaintance is partly an intellectual act, since we fill his outline with our ideas of him. The boy's awareness of seeing stands between him and any object. His mind also gives the two Combray walks their separate unity.",
+   "positions": [
+    "active"
+   ],
+   "where": "Combray I (Swann's visits); Combray II (reading, the two ways)",
+   "evidence": [
+    4,
+    15,
+    84,
+    139,
+    345
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "Things hide a truth the mind must bring out.",
+   "note": "After tasting the tea, the narrator finds that the truth he seeks lies in himself, not the cup. On the Guermantes walks, sights seem to conceal something behind them. He feels bound to uncover it, though the effort is hard.",
+   "positions": [
+    "disclosure"
+   ],
+   "where": "Combray I (the madeleine); Combray II (the Guermantes way)",
+   "evidence": [
+    44,
+    45,
+    166,
+    194,
+    195
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 2,
+   "stance": "Indifference to suffering we cause is the lasting cruelty.",
+   "note": "At Montjouvain Mlle. Vinteuil joins her friend in profaning her dead father. The narrator judges her an artist in evil, not a wicked person, because she still reveres what she profanes. True cruelty is common indifference to the pain one causes.",
+   "positions": [
+    "banal"
+   ],
+   "where": "Combray II (Montjouvain)",
+   "evidence": [
+    173,
+    174,
+    175,
+    176,
+    178
+   ]
+  },
+  {
+   "idea": "opinion",
+   "weight": 2,
+   "stance": "Facts neither create nor destroy our cherished beliefs.",
+   "note": "Vinteuil's adoration of his daughter survives what he knows of her conduct. Swann finds the Verdurins magnanimous while they serve his love, then absurd and immoral once they exclude him. His verdicts follow his passion, not their merits.",
+   "positions": [],
+   "where": "Combray II (Vinteuil); Swann in Love (the Verdurins)",
+   "evidence": [
+    157,
+    264,
+    267,
+    303,
+    307,
+    346
+   ]
+  }
+ ]
+}

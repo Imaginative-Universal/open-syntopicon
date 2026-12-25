@@ -1,0 +1,424 @@
+{
+ "entries": [
+  {
+   "idea": "angel",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    600,
+    601,
+    602,
+    611,
+    618,
+    646
+   ]
+  },
+  {
+   "idea": "beauty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    105,
+    106,
+    108
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    114,
+    164,
+    177,
+    179,
+    185,
+    201,
+    374,
+    650
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    142,
+    570,
+    586,
+    589,
+    644,
+    645,
+    656,
+    734
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "partly",
+   "problem": "Alyosha does answer Ivan's rebellion in words, appealing to Christ who can forgive everything, and the kiss belongs to the later Grand Inquisitor scene.",
+   "stance": "Ivan accepts God but returns the ticket to his world.",
+   "note": "Ivan grants God and even a final harmony, then refuses a harmony bought with children's unatoned tears. Alyosha answers that Christ gave innocent blood and can forgive everything. Zosima, speaking of Job, later calls such suffering a mystery.",
+   "evidence": [
+    228,
+    244,
+    245,
+    248,
+    271,
+    294
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    59,
+    60,
+    61,
+    595,
+    621
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    59,
+    60,
+    74,
+    296,
+    738
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    252,
+    258,
+    260,
+    261,
+    271
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    43,
+    45,
+    334,
+    342
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    101,
+    106,
+    107,
+    662,
+    674
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    293,
+    731,
+    732,
+    733
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "partly",
+   "problem": "The claim that exile and hard labor reform no one is Zosima's rather than Ivan's, and the note omits that Mitya later finds he cannot bear Siberia and plans to escape.",
+   "stance": "The only effectual punishment is conscience recognizing its own sin.",
+   "note": "Ivan argues that a Church-state would seek the criminal's regeneration. Zosima says exile and hard labor reform no one, and only conscience punishes effectually. Mitya first accepts punishment for meaning to kill, then admits he is not ready and plans escape.",
+   "evidence": [
+    51,
+    52,
+    53,
+    490,
+    492,
+    714,
+    717
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    220,
+    221,
+    223,
+    227
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "partly",
+   "problem": "The narrator says Alyosha kept believing steadfastly and thirsted for justice rather than miracles, so his faith did not simply lapse and return.",
+   "stance": "Miracles are born of faith, not faith of miracles.",
+   "note": "Zosima's body decays early, and hostile monks call it a sign. Alyosha murmurs against God but still believes, wanting justice more than miracles. After dreaming of Cana he embraces the earth and rises a resolute champion.",
+   "evidence": [
+    13,
+    349,
+    357,
+    360,
+    378,
+    382,
+    384
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    291,
+    306,
+    336,
+    492,
+    556,
+    586,
+    591
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    233,
+    239,
+    241,
+    244,
+    247,
+    486,
+    538,
+    556
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    252,
+    253,
+    255,
+    265,
+    266,
+    267,
+    269,
+    270
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    279,
+    282,
+    570,
+    571,
+    585,
+    589,
+    593,
+    611,
+    619
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "honor",
+   "weight": 3,
+   "stance": "A scoundrel may still keep honor by not being a thief.",
+   "note": "Mitya hides that he kept half of Katerina's money, because this shame seems worse to him than a charge of parricide. Returning it would have left him a scoundrel but no thief. Captain Snegiryov tramples banknotes rather than sell his honor.",
+   "positions": [
+    "shame",
+    "true",
+    "dignity"
+   ],
+   "where": "III.5; III.11; IV.7; IX.7; XII.11",
+   "evidence": [
+    118,
+    154,
+    201,
+    453,
+    467,
+    475,
+    479,
+    691
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 3,
+   "stance": "Human courts miss the truth; mercy may restore the guilty.",
+   "note": "Ivan demands justice on earth, not in some remote infinity. At Mitya's trial the prosecutor asks the jury to defend Russia and the family. Fetyukovitch answers that Russian courts exist also to save the criminal. The jury convicts an innocent man.",
+   "positions": [
+    "mercy",
+    "denied"
+   ],
+   "where": "V.4; XII.9; XII.13-14",
+   "evidence": [
+    243,
+    678,
+    705,
+    706,
+    711,
+    715
+   ]
+  },
+  {
+   "idea": "happiness",
+   "weight": 3,
+   "stance": "Life is paradise already, if people would only see it.",
+   "note": "Dying Markel says we are all in paradise but refuse to see it, and Zosima repeats the teaching. At Cana Alyosha sees Christ visit human joy. The Inquisitor offers a rival happiness, childlike and bought by submission.",
+   "positions": [
+    "beatitude",
+    "activity"
+   ],
+   "where": "II.4; V.5; VI.2; VII.4; Epilogue 3",
+   "evidence": [
+    41,
+    265,
+    289,
+    309,
+    378,
+    737
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "Whoever lies to himself loses truth, respect and love.",
+   "note": "Zosima tells Fyodor that a man who believes his own lies can no longer discern truth. The Inquisitor defends deceiving the many for their happiness. Zosima urges a secret murderer to confess, because everything passes and only truth remains.",
+   "positions": [
+    "lie",
+    "unchanging",
+    "parrhesia"
+   ],
+   "where": "II.2; II.4; IV.5; V.5; VI.2",
+   "evidence": [
+    29,
+    46,
+    184,
+    255,
+    267,
+    316
+   ]
+  },
+  {
+   "idea": "liberation",
+   "weight": 2,
+   "stance": "One small act of giving may open the way to salvation.",
+   "note": "Grushenka tells of a wicked woman offered rescue from the burning lake by one onion she once gave. She claims it for herself alone and it breaks. In Alyosha's dream Zosima says many reached the feast by giving one onion.",
+   "positions": [
+    "grace"
+   ],
+   "where": "VII.3-4; XI.4",
+   "evidence": [
+    367,
+    368,
+    376,
+    380,
+    555
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "God cannot be proved, but active love brings conviction.",
+   "note": "Zosima tells Madame Hohlakov that active love convinces where proof fails. Ivan says his earthly mind cannot settle God's existence. At the trial Fetyukovitch shows that psychology can prove anything, while Alyosha trusts his brother's face without proof.",
+   "positions": [
+    "direct",
+    "limits"
+   ],
+   "where": "II.4; V.3; XII.4; XII.10",
+   "evidence": [
+    43,
+    227,
+    638,
+    686
+   ]
+  },
+  {
+   "idea": "judgment",
+   "weight": 2,
+   "stance": "No one may judge a criminal without owning equal guilt.",
+   "note": "Zosima teaches that a judge must first see himself as just such a criminal as the man before him. Alyosha refuses to judge anyone. Mitya, under questioning, says his own faults gave him no right to find his father repulsive.",
+   "positions": [
+    "suspend"
+   ],
+   "where": "I.4; VI.3; IX.3",
+   "evidence": [
+    9,
+    338,
+    340,
+    455
+   ]
+  },
+  {
+   "idea": "state",
+   "weight": 2,
+   "stance": "The State should become the Church, not the Church a State.",
+   "note": "In Zosima's cell Ivan argues that the Church should take in the whole State. Father Païssy says a Church turned into a State is Rome's dream. The Inquisitor's Church has taken Caesar's sword to give people universal unity.",
+   "positions": [
+    "two-cities"
+   ],
+   "where": "II.5; V.5",
+   "evidence": [
+    47,
+    49,
+    55,
+    56,
+    263
+   ]
+  }
+ ]
+}

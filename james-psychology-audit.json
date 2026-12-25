@@ -1,0 +1,415 @@
+{
+ "entries": [
+  {
+   "idea": "animal",
+   "verdict": "partly",
+   "problem": "The note says instincts are not blind, but James holds that each impulse taken in itself is blind and gains foresight only through memory and inference.",
+   "stance": "Man has more instincts than any other animal.",
+   "note": "Instincts are reflex impulses called forth by particular perceptions. Each is blind in itself, but memory and inference add foresight of results. Habits and contrary impulses inhibit them, and many fade after ripening. Man hesitates because he has so many.",
+   "evidence": [
+    1015,
+    1020,
+    1021,
+    1022,
+    1024,
+    1025,
+    1027,
+    1073
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1081,
+    1083,
+    1089,
+    1090
+   ]
+  },
+  {
+   "idea": "evolution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    114,
+    116,
+    117,
+    119
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    254,
+    391,
+    392,
+    478
+   ]
+  },
+  {
+   "idea": "habit",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    77,
+    82,
+    92,
+    93,
+    95
+   ]
+  },
+  {
+   "idea": "idea",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    470,
+    965,
+    966,
+    968,
+    1004
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    193,
+    194,
+    226,
+    661
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    210,
+    621,
+    622,
+    623,
+    626,
+    631
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    197,
+    202,
+    212,
+    215,
+    217
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    965,
+    979,
+    980,
+    981,
+    988,
+    989
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    161,
+    164,
+    172
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    268,
+    273,
+    276,
+    314,
+    347,
+    372
+   ]
+  },
+  {
+   "idea": "sense",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    661,
+    663,
+    671,
+    732,
+    744,
+    780
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    152,
+    319,
+    320,
+    328,
+    373
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    581,
+    582,
+    584,
+    592,
+    601
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    138,
+    142,
+    177,
+    180,
+    184,
+    369
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1145,
+    1178,
+    1182,
+    1190,
+    1191
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "space",
+   "weight": 3,
+   "stance": "Every sensation is spatial from the first.",
+   "note": "James finds a vague felt vastness in every sensation, depth included. The mind then measures, selects and joins these separate extents into one real space. He rejects Kant's ready-made intuition and Helmholtz's unconscious inference. Infinite unitary space is only a notion.",
+   "positions": [],
+   "where": "Principles ch. XX",
+   "evidence": [
+    780,
+    786,
+    801,
+    819,
+    837,
+    850,
+    874,
+    881,
+    882,
+    884,
+    885
+   ]
+  },
+  {
+   "idea": "being",
+   "weight": 3,
+   "stance": "Reality means relation to our emotional and active life.",
+   "note": "Whatever is thought of uncontradicted is believed real. James lists many worlds, including sense, science, fiction and madness, each real while attended to. Most people take sensible things as ultimate. All belief hangs finally from the felt reality of the Self.",
+   "positions": [
+    "many-senses",
+    "appearance"
+   ],
+   "where": "Principles ch. XXI",
+   "evidence": [
+    915,
+    917,
+    918,
+    919,
+    920,
+    921,
+    922,
+    927,
+    936
+   ]
+  },
+  {
+   "idea": "necessity",
+   "weight": 3,
+   "stance": "Necessary truths come from the mind's structure, not from experience.",
+   "note": "Logic, arithmetic and classification rest on comparing ideal terms. That black differs from white needs no outer test. Neither personal nor ancestral experience explains such truths, against Mill and Spencer. They say nothing about what exists. Nature must be found to fit them.",
+   "positions": [
+    "logical"
+   ],
+   "where": "Principles ch. XXVIII",
+   "evidence": [
+    1241,
+    1267,
+    1269,
+    1280,
+    1281,
+    1287,
+    1288,
+    1289,
+    1304,
+    1311
+   ]
+  },
+  {
+   "idea": "relation",
+   "weight": 2,
+   "stance": "Relations are felt as directly as qualities are.",
+   "note": "Sensationalists deny feelings of relation, and intellectualists assign relations to pure thought. James rejects both. Transitive states and the fringe around each image make relations known. In space, the relation between two points is itself a sensed line.",
+   "positions": [],
+   "where": "Principles ch. IX; ch. XVII; ch. XX",
+   "evidence": [
+    217,
+    222,
+    226,
+    263,
+    331,
+    684,
+    791,
+    892
+   ]
+  },
+  {
+   "idea": "same-other",
+   "weight": 2,
+   "stance": "We mean the same thing through states that always differ.",
+   "note": "James calls the sense of sameness the keel of our thinking. The same object returns, but never the same mental state. Personal identity is likewise a judgment of sameness, resting on resemblance and continuity among feelings, and it is only relative.",
+   "positions": [
+    "identity",
+    "analogy"
+   ],
+   "where": "Principles ch. IX; ch. X; ch. XII; ch. XIII",
+   "evidence": [
+    143,
+    204,
+    308,
+    311,
+    348,
+    448,
+    466,
+    512,
+    515
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Speech serves thought but misleads psychology about it.",
+   "note": "Words name outer things, so psychologists overlook unnamed states and give thoughts the parts of their objects. Yet a word's meaning is a felt fringe, and an intention to speak precedes the words. The deaf instructor Ballard's recollections show thought without conventional language.",
+   "positions": [
+    "limits",
+    "abuse",
+    "origin"
+   ],
+   "where": "Principles ch. VII; ch. IX; ch. XXII",
+   "evidence": [
+    168,
+    169,
+    208,
+    218,
+    224,
+    234,
+    248,
+    459,
+    983
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 2,
+   "stance": "Make the nervous system our ally instead of our enemy.",
+   "note": "Useful actions should become automatic early. Teachers must catch each instinctive interest while it is ripe and join new matter to what pupils already know. Cramming fails because it forms few associations. The best education would strengthen the power to recall wandering attention.",
+   "positions": [
+    "habituation",
+    "nature"
+   ],
+   "where": "Principles ch. IV; ch. XI; ch. XVI; ch. XXIV",
+   "evidence": [
+    94,
+    410,
+    426,
+    632,
+    1028,
+    1030,
+    1074
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "weight": 2,
+   "stance": "Pleasure and pain influence action but are not its only springs.",
+   "note": "Present pleasures reinforce action and pains inhibit it. But instincts, emotions and bare ideas also move us with no thought of pleasure. James says hedonists confuse a pleasure pursued with the pleasure of success, which results from an impulse already under way.",
+   "positions": [
+    "completion"
+   ],
+   "where": "Principles ch. XXVI, Pleasure and Pain as Springs of Action; ch. V",
+   "evidence": [
+    119,
+    1171,
+    1172,
+    1173,
+    1175,
+    1176,
+    1217
+   ]
+  }
+ ]
+}

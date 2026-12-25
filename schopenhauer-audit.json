@@ -1,0 +1,418 @@
+{
+ "entries": [
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    247,
+    258,
+    260,
+    317,
+    347,
+    348
+   ]
+  },
+  {
+   "idea": "beauty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    248,
+    281,
+    289,
+    290
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    28,
+    32,
+    57,
+    122,
+    233,
+    605
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    235,
+    273,
+    275,
+    407,
+    417
+   ]
+  },
+  {
+   "idea": "form",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    184,
+    191,
+    221,
+    238,
+    242,
+    272
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    424,
+    425,
+    508,
+    1413
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    379,
+    513,
+    514,
+    517,
+    524,
+    535,
+    561
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    354,
+    370,
+    371,
+    373,
+    494,
+    537,
+    538
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    501,
+    503,
+    506,
+    509,
+    536
+   ]
+  },
+  {
+   "idea": "one-many",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    160,
+    182,
+    446,
+    471,
+    475,
+    492
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    273,
+    409,
+    413,
+    419,
+    435
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "partly",
+   "problem": "The last sentence denies any human exception, but the book says that in genius, art and resignation human knowledge can free itself from the will, as animal knowledge never can.",
+   "stance": "The will acts before and beneath knowledge.",
+   "note": "The will works blindly in natural forces, instinct and our own vital processes. Knowledge appears late, as an instrument for preserving individual and species. In animals it always serves the will. In rare human cases, such as genius, it breaks free.",
+   "evidence": [
+    163,
+    213,
+    217,
+    218,
+    245,
+    246,
+    869
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    363,
+    364,
+    390,
+    404,
+    495,
+    496,
+    498
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    142,
+    148,
+    155,
+    157,
+    235,
+    368,
+    428
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    21,
+    27,
+    35,
+    52,
+    573
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "knowledge",
+   "weight": 3,
+   "stance": "Perception is the source of all genuine knowledge.",
+   "note": "Concepts are abstracted from perception and draw all their worth from it. Book I faults Euclid for replacing intuition with proof. The Appendix faults Kant for confusing intuitive with abstract knowledge. Neither kind reaches the inner nature of things from outside.",
+   "positions": [
+    "senses",
+    "limits",
+    "direct"
+   ],
+   "where": "§8-15; §17-21; Appendix; Supplements, ch. 7 and 18",
+   "evidence": [
+    70,
+    97,
+    105,
+    124,
+    140,
+    155,
+    601,
+    639,
+    787,
+    946
+   ]
+  },
+  {
+   "idea": "mind",
+   "weight": 3,
+   "stance": "The intellect is secondary, a tool of the will.",
+   "note": "Earlier philosophers placed the human essence in knowing. Schopenhauer makes intellect a brain function that serves the will. It tires, ages and sleeps, while the will does not. Hope, fear and interest distort its judgments. Its forms also construct the perceived world.",
+   "positions": [
+    "embodied",
+    "active",
+    "distorts"
+   ],
+   "where": "§4; §27; §33; §55; Supplements, ch. 15, 19, 20 and 22",
+   "evidence": [
+    32,
+    245,
+    387,
+    725,
+    952,
+    954,
+    966,
+    973,
+    999,
+    1010
+   ]
+  },
+  {
+   "idea": "necessity",
+   "weight": 3,
+   "stance": "Every act is necessary; only the will itself is free.",
+   "note": "Each action follows from character and motive as strictly as a stone falls. People feel free because the intellect learns the will's decisions only afterwards. Freedom lies in being, not acting. It enters appearance only when the will denies itself.",
+   "positions": [
+    "freedom",
+    "natural",
+    "sufficient"
+   ],
+   "where": "§23; §55; §70; Appendix; Supplements, ch. 25",
+   "evidence": [
+    110,
+    161,
+    180,
+    381,
+    383,
+    385,
+    546,
+    548,
+    1086,
+    1112
+   ]
+  },
+  {
+   "idea": "metaphysics",
+   "weight": 3,
+   "stance": "Metaphysics interprets experience as a whole; it does not transcend it.",
+   "note": "Kant ended the old dogmatic metaphysics but wrongly barred experience as a source. Schopenhauer joins outer perception to inner awareness of will and reads the world like a cipher. Man alone, wondering at existence and knowing death, needs such an account.",
+   "positions": [
+    "renewed",
+    "critique"
+   ],
+   "where": "Appendix; Supplements, ch. 17 and 50",
+   "evidence": [
+    577,
+    586,
+    901,
+    902,
+    931,
+    932,
+    933,
+    1074,
+    1085,
+    1512
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Nature is one will at war with itself.",
+   "note": "Gravity, crystals, plants and animals show the same will at different grades. Higher forms arise by overcoming lower ones, and creatures live by devouring others. Nature works purposively without any conceived purpose. It preserves the species and abandons the individual.",
+   "positions": [
+    "inner-principle",
+    "struggle",
+    "indifferent"
+   ],
+   "where": "§23-28; §54; Supplements, ch. 23, 26 and 28",
+   "evidence": [
+    157,
+    179,
+    204,
+    208,
+    209,
+    229,
+    371,
+    1124,
+    1150,
+    1155
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Wrong is primary, and eternal justice rules the world.",
+   "note": "Wrong means asserting one's will so far as to deny another's. Right is merely its negation. The state restrains wrong through a contract of prudent egoism. Eternal justice needs no state, because the will that inflicts suffering is the will that bears it.",
+   "positions": [
+    "contract",
+    "retribution"
+   ],
+   "where": "§60-66; Supplements, ch. 47",
+   "evidence": [
+    444,
+    451,
+    456,
+    460,
+    462,
+    471,
+    472,
+    475,
+    499
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "Religions clothe philosophical truth in myth for the many.",
+   "note": "Religion is the people's metaphysics and is true only as allegory. Christianity, Brahmanism and Buddhism share one ethical core, renunciation of the will. Adam's fall figures its assertion and Christ its denial. Optimism, not the number of gods, divides religions.",
+   "positions": [
+    "myth",
+    "inner",
+    "superstition"
+   ],
+   "where": "§63; §68; §70; Supplements, ch. 17 and 48",
+   "evidence": [
+    477,
+    522,
+    524,
+    550,
+    551,
+    907,
+    911,
+    1456,
+    1482,
+    1490
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "weight": 2,
+   "stance": "Reason forms concepts; it creates neither knowledge nor virtue.",
+   "note": "Reason has one function, forming abstract concepts from what perception supplies. It gives humans speech, planning, science and foreknowledge of death, which animals lack. Against Kant, practical reason is only conduct guided by concepts. It serves great wickedness as readily as goodness.",
+   "positions": [
+    "discursive",
+    "practical"
+   ],
+   "where": "§8-16; Appendix; Supplements, ch. 5-7 and 16",
+   "evidence": [
+    64,
+    67,
+    68,
+    82,
+    126,
+    600,
+    692,
+    693,
+    777,
+    886
+   ]
+  }
+ ]
+}
