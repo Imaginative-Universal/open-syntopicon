@@ -1,0 +1,339 @@
+{
+ "entries": [
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    336,
+    338,
+    357,
+    365,
+    366,
+    367
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    29,
+    34,
+    35,
+    36,
+    371,
+    409
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    17,
+    25,
+    43,
+    611
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    36
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    5,
+    22,
+    29,
+    69,
+    83
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    21,
+    22,
+    47,
+    138
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    19,
+    85,
+    96,
+    99,
+    100
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "partly",
+   "problem": "The note likens spirit to the phoenix, but Hegel uses the phoenix as a contrast, since it returns in the same form while spirit rises to a higher one.",
+   "stance": "Spirit advances by overcoming its own earlier forms.",
+   "note": "Nature repeats its cycle and brings nothing new. Spirit advances through hard conflict with itself. Hegel contrasts it with the phoenix, which returns in the same form. Spirit consumes its existing shape and comes forth as a higher, purer spirit.",
+   "evidence": [
+    70,
+    72,
+    98,
+    108
+   ]
+  },
+  {
+   "idea": "race",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    113,
+    125,
+    133,
+    134,
+    137
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    27,
+    29,
+    39
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    442,
+    495,
+    498,
+    542,
+    545,
+    547,
+    549
+   ]
+  },
+  {
+   "idea": "revolution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    588,
+    590,
+    597,
+    598,
+    600
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    45,
+    62,
+    79,
+    448
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "nature",
+   "weight": 3,
+   "stance": "Spirit becomes free only by emerging from nature.",
+   "note": "The state of nature is one of injustice and violence, not freedom. The Sphinx, a human head on a brute body, shows spirit beginning to emerge. Judaism makes nature a created, undivine thing. The Greeks transform it into something spiritual.",
+   "positions": [
+    "state"
+   ],
+   "where": "Introduction; Part I (Egypt, Judaea); Part II, sect. I",
+   "evidence": [
+    49,
+    112,
+    131,
+    234,
+    261,
+    266,
+    312
+   ]
+  },
+  {
+   "idea": "opposition",
+   "weight": 3,
+   "stance": "Spirit needs opposition and grows by overcoming it.",
+   "note": "Persian dualism of light and darkness is defended because spirit demands antithesis. Its defect is that the unity of the two is not fully recognized. European history later turns on the antithesis of Church and State and its final reconciliation.",
+   "positions": [
+    "dialectical"
+   ],
+   "where": "Introduction; Part I, sect. III (Persia); Part IV, Introduction",
+   "evidence": [
+    76,
+    103,
+    238,
+    239,
+    303,
+    456
+   ]
+  },
+  {
+   "idea": "constitution",
+   "weight": 3,
+   "stance": "A constitution lives only in the spirit of its people.",
+   "note": "A constitution belongs with a people's religion and culture, and ancient ones cannot serve as modern models. Charlemagne's looked excellent but vanished after him, because the people's spirit had not made it their own. A rational constitution lets distinct powers work together.",
+   "positions": [
+    "cycle",
+    "separation"
+   ],
+   "where": "Introduction; Part IV, sect. I, ch. III and sect. II, ch. I; Part IV, sect. III, ch. III",
+   "evidence": [
+    54,
+    56,
+    57,
+    58,
+    59,
+    482,
+    485,
+    595
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "Law is free only when inwardly recognized as rational.",
+   "note": "Chinese law commands morality from outside and prescribes even family feeling. Rome separates legal right from disposition and founds abstract personality and property. In the modern age right is grounded in the present human will, not in external command or old privilege.",
+   "positions": [
+    "reason",
+    "self-legislation"
+   ],
+   "where": "Part I, sect. I (China); Part III, Introduction and sect. I; Part IV, sect. III, ch. III",
+   "evidence": [
+    150,
+    168,
+    375,
+    388,
+    579
+   ]
+  },
+  {
+   "idea": "democracy",
+   "weight": 2,
+   "stance": "Democracy suited Greece but cannot be a modern model.",
+   "note": "Athenian democracy rested on customary devotion to the common good, small cities and slave labour. Citizens took part with their whole personality. Once private conviction arose, that basis was lost. In a large state like revolutionary France, the republic became despotism under democracy's mask.",
+   "positions": [
+    "way-of-life"
+   ],
+   "where": "Introduction; Part II, sect. II, ch. III; Part IV, sect. III, ch. III",
+   "evidence": [
+    53,
+    334,
+    335,
+    337,
+    343,
+    345,
+    346,
+    593
+   ]
+  },
+  {
+   "idea": "slavery",
+   "weight": 2,
+   "stance": "Slavery is unjust, yet humanity matured through it.",
+   "note": "Greek democracy required slaves, because the Greeks did not know that man as such is free. Christianity makes slavery impossible in principle. Yet Hegel calls medieval serfdom a discipline that led to freedom, and prefers gradual abolition to sudden removal.",
+   "positions": [
+    "abolition",
+    "master-slave"
+   ],
+   "where": "Introduction (Africa); Part II, sect. II, ch. III; Part III, sect. III; Part IV, sect. II",
+   "evidence": [
+    20,
+    129,
+    132,
+    343,
+    344,
+    443,
+    535
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "weight": 2,
+   "stance": "Thought dissolves an age and then comprehends it.",
+   "note": "Philosophy ranks above art and religious feeling because it grasps truth in thought. In Greece reflection undermined the city's religion and politics. Philosophy also gave the French Revolution its first impulse, though still as abstract thought. The lectures end in contemplation of the Idea.",
+   "positions": [],
+   "where": "Introduction; Part II, sect. II (Peloponnesian War); Part IV, sect. III, ch. III",
+   "evidence": [
+    65,
+    90,
+    360,
+    362,
+    588,
+    610
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 2,
+   "stance": "Art makes spirit visible in sensuous form.",
+   "note": "Egypt built colossal works in stone from an impulse to understand itself. The Greek spirit shapes the stone so that the sensuous only expresses spirit. Later, Christian art gives devotion a form with soul and so passes beyond the medieval Church's principle.",
+   "positions": [
+    "expression"
+   ],
+   "where": "Introduction; Part I, sect. III (Egypt); Part II, sect. I; Part IV, sect. II (Art and Science)",
+   "evidence": [
+    64,
+    283,
+    284,
+    321,
+    322,
+    537
+   ]
+  }
+ ]
+}

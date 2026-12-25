@@ -266,5 +266,36 @@
    "output": 75591
   },
   "dollars": 2.9031
+ },
+ {
+  "stage": "read",
+  "model": "claude-sonnet-5-6",
+  "batch": "msgbatch_0135RtU4US7WcZNTYHTp4S45",
+  "answered": 1,
+  "failed": {
+   "copernicus__11": "refusal",
+   "ptolemy__11": "refusal"
+  },
+  "tokens": {
+   "input": 70354,
+   "cache_write": 18636,
+   "cache_read": 37272,
+   "output": 3642
+  },
+  "dollars": 0.1156
+ },
+ {
+  "stage": "edit",
+  "model": "claude-opus-5-6",
+  "batch": "msgbatch_013LoWExed4NWqdK63HF8a1M",
+  "answered": 1,
+  "failed": {},
+  "tokens": {
+   "input": 68756,
+   "cache_write": 19882,
+   "cache_read": 0,
+   "output": 3566
+  },
+  "dollars": 0.2229
  }
 ]
