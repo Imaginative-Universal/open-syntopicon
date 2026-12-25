@@ -4061,8 +4061,8 @@
         {
           "idea": "matter",
           "weight": 2,
-          "stance": "Matter is privation, a mere shadow of being.",
-          "note": "Matter has no size, quality or form of its own. It is the last and weakest outflow, where the light from above gives out. It never truly receives form but stays what it was, like a mirror. As utter lack it is evil itself.",
+          "stance": "Matter here is mere lack. Intelligible matter is real.",
+          "note": "Bodily matter has no size, quality or form of its own. Images pass through it as through a mirror and leave it unchanged. As utter lack it is evil itself. Among the intelligibles there is another matter, always formed and truly being.",
           "strands": [
             "evil",
             "potency"
@@ -4082,8 +4082,8 @@
         {
           "idea": "good",
           "weight": 2,
-          "stance": "Evil is not a nature but the absence of good.",
-          "note": "The Good is that on which all depends and toward which all turn. Evil cannot be among beings. It is unmeasure, formlessness and lack, found first in matter, and vice in souls is secondary. Since procession must have a last term, evil is necessary.",
+          "stance": "All depends on the Good. Evil is its utter lack.",
+          "note": "The Good is what all things need and seek. Evil is no form or true being but lack of measure and form. Matter is this lack, and so is primary evil. Vice in souls is secondary. The procession from the Good must have a last term.",
           "strands": [
             "privation",
             "form"
@@ -4260,7 +4260,7 @@
           "idea": "being",
           "weight": 2,
           "stance": "True being is Intellect. The One lies beyond it.",
-          "note": "Three treatises test Aristotle's ten categories and find that they describe only the sensible world. The intelligible has five highest kinds: being, motion, rest, sameness and otherness. Sensible substance is being only by a shared name.",
+          "note": "Aristotle's ten categories pass over the highest beings. Even for sensible things several are faulted, and \"when\" is called superfluous. The intelligible has five primary kinds: being, motion, rest, sameness and otherness. Sensible things are called being only by a figure of speech.",
           "strands": [
             "permanence"
           ],
@@ -4298,6 +4298,110 @@
               "note": "The artist does not make a copy of a copy. He has direct access to the intelligible form."
             }
           ]
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "To know truly is to become what is known.",
+          "note": "Sense gives only images of outer things. In Intellect knower and known are identical, so its knowledge cannot err. The One lies beyond even this. It is met in a presence or sudden light, when the soul has stopped thinking.",
+          "strands": [
+            "forms",
+            "direct"
+          ],
+          "terms": [],
+          "loci": "Enn. V.3.5-8; V.3.17; V.5.1-2; VI.7.34-36; VI.9.4",
+          "links": []
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "We are free when intellect leads us to the Good.",
+          "note": "Acts driven by passion or bodily imagination are not free. Freedom is the inner activity of thought, not outward deeds. Following the Good is no servitude. The One is freest of all, for it is what it willed to be.",
+          "strands": [
+            "inner",
+            "autonomy"
+          ],
+          "terms": [],
+          "loci": "Enn. III.1.9-10; VI.8.1-7; VI.8.13-20",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Nature makes things by silent contemplation.",
+          "note": "Nature uses no levers and does not deliberate. In an imagined speech she says that bodily forms fall from her as she contemplates. She is a soul born of a higher soul. Her vision is weak, like a sleeper's awareness, so her products are weak too.",
+          "strands": [
+            "inner-principle",
+            "order"
+          ],
+          "terms": [],
+          "loci": "Enn. III.8.1-4; IV.4.11-13",
+          "links": []
+        },
+        {
+          "idea": "fate",
+          "weight": 2,
+          "stance": "Providence orders all things without abolishing our own action.",
+          "note": "The Stoic chain of causes would make freedom a mere word. Providence is like a general whose plan includes our choices. Souls receive roles fitted to their character, as in a drama. Wrongs done in one life are repaid in another.",
+          "strands": [
+            "providence",
+            "character",
+            "karma"
+          ],
+          "terms": [],
+          "loci": "Enn. III.1.7-10; III.2.9-17; III.3.1-5",
+          "links": []
+        },
+        {
+          "idea": "sense",
+          "weight": 2,
+          "stance": "Sensation is the soul's judgment, not an imprint upon it.",
+          "note": "The bodily organ is affected, and the soul judges the affection without suffering it. Sight is no seal pressed in wax, or we could not judge distance. Distant things are perceived because the universe is one sympathetic organism. Those who trust sense alone are like dreamers.",
+          "strands": [
+            "reception",
+            "deceive"
+          ],
+          "terms": [],
+          "loci": "Enn. III.6.1; III.6.6; IV.4.23; IV.5; IV.6.1-2",
+          "links": []
+        },
+        {
+          "idea": "memory",
+          "weight": 2,
+          "stance": "Memory is a power of soul that higher souls outgrow.",
+          "note": "Memory is not a store of imprints, since exercise strengthens it. It belongs to soul, and imagination keeps the images of absent things. Intellect, being outside time, has no memory. The good soul rising to it willingly forgets earthly concerns, even friends and family.",
+          "strands": [
+            "image",
+            "forgetting"
+          ],
+          "terms": [],
+          "loci": "Enn. IV.3.25-32; IV.4.1-8; IV.6.3",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 2,
+          "stance": "Reasoning step by step marks a lack of full understanding.",
+          "note": "The embodied soul reasons because it must search. Intellect already possesses its objects and has nothing to find. The World Soul governs without deliberating, and the world was not planned beforehand. Discursive reason runs through parts, so it cannot grasp the simple One.",
+          "strands": [
+            "discursive"
+          ],
+          "terms": [],
+          "loci": "Enn. IV.3.18; IV.4.6-12; V.3.17; V.8.6-7; VI.7.1-3",
+          "links": []
+        },
+        {
+          "idea": "astronomy",
+          "weight": 2,
+          "stance": "The stars signify events but do not cause them all.",
+          "note": "The stars are like letters written in the heavens, which the wise can read because all things are linked. They are divine living beings and bear us no malice. They may influence the body, but they do not cause our character or vices.",
+          "strands": [
+            "heavens-declare",
+            "spheres"
+          ],
+          "terms": [],
+          "loci": "Enn. II.2; II.3.1-9; II.9.8; II.9.13; III.1.5-6; IV.4.30-39",
+          "links": []
         }
       ]
     },
@@ -5160,6 +5264,113 @@
           ],
           "terms": [],
           "loci": "Civ. Dei 12.22; 12.28; 16.8",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "One unchanging God made all things and governs all kingdoms.",
+          "note": "Varro makes God the soul of the world. Augustine answers that God made every soul and is no part of the world. He created freely, out of goodness. He is one simple Trinity, wholly present everywhere, and he turns evil wills to good.",
+          "strands": [
+            "creator",
+            "unity",
+            "theodicy"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 4.31; 7.5; 7.30; 11.10; 11.17; 11.24; 22.1",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "Evil is no nature, only the loss of good.",
+          "note": "Against the Manichaeans, Augustine says harmful things are good in their place. Even the devil's nature is not evil as such. Evil begins when a will abandons a greater good for a lesser. The supreme good is union with God in eternal peace.",
+          "strands": [
+            "privation",
+            "will",
+            "end"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 10.3; 11.9; 11.22; 12.3-8; 19.11-13; 19.27",
+          "links": []
+        },
+        {
+          "idea": "virtue",
+          "weight": 2,
+          "stance": "There is no true virtue without true worship of God.",
+          "note": "Roman virtue served glory and checked worse vices, so it was useful to the earthly city. It was not true virtue. Virtues sought without reference to God swell with pride and are really vices. Chastity belongs to the will, so rape cannot destroy it.",
+          "strands": [
+            "theological",
+            "hypocrisy"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 1.16-18; 5.12-20; 19.4; 19.25",
+          "links": []
+        },
+        {
+          "idea": "liberation",
+          "weight": 2,
+          "stance": "Only the grace of Christ the Mediator delivers the soul.",
+          "note": "Porphyry said he had not found a universal way of freeing the soul. Augustine answers that it is Christ, both God and man, open to all nations. Theurgy cleanses nothing. From a condemned race God rescues some by grace, not by merit.",
+          "strands": [
+            "grace"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 9.15-17; 10.9-10; 10.22-32; 14.26; 22.22",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "Worship belongs to the one true God alone.",
+          "note": "Pagans blamed Rome's sack on the ban on their rites. Augustine lists the disasters Rome suffered while its altars still burned. Its gods gave no moral law and demanded obscene plays. True worship offers the self to God, and even martyrs receive no sacrifice.",
+          "strands": [
+            "inner",
+            "civil",
+            "superstition"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 2.4-13; 3.17-31; 4.31-32; 8.27; 10.3-6; 22.10",
+          "links": []
+        },
+        {
+          "idea": "punishment",
+          "weight": 2,
+          "stance": "The punishment of the damned is just and endless.",
+          "note": "Book 21 argues that bodies can burn without being consumed. Human laws do not match a penalty's length to the time a crime took. Some pains purify, but the final fire does not. Eternal life and eternal punishment are equally endless.",
+          "strands": [
+            "divine",
+            "retribution",
+            "cure"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 19.28; 20.25; 21.3-13; 21.16-17; 21.23-27",
+          "links": []
+        },
+        {
+          "idea": "prophecy",
+          "weight": 2,
+          "stance": "Israel's scriptures foretold Christ, and events have confirmed them.",
+          "note": "Nathan's promise to David is fulfilled in Christ, not Solomon. Jonah in the whale prefigures the resurrection. The converted nations show that prophecy came true, so its remaining promises deserve trust. Demons only guess the future from signs and are often deceived.",
+          "strands": [
+            "fulfilled",
+            "prophet"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 9.22; 10.32; 16-17; 18.27-44; 20.30",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Emotions are right when the love behind them is right.",
+          "note": "Augustine says the Stoics and Peripatetics differ mainly in words about the passions. Desire, joy, fear and grief are acts of will. The question is why a person is angry or sad. Christ himself truly felt emotion, and total insensibility is a worse condition.",
+          "strands": [
+            "trained",
+            "judgment"
+          ],
+          "terms": [],
+          "loci": "Civ. Dei 9.4-5; 14.6-9; 19.8",
           "links": []
         }
       ]

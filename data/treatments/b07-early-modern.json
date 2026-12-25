@@ -235,8 +235,8 @@
         {
           "idea": "virtue",
           "weight": 2,
-          "stance": "Easy, ordinary goodness outranks strained heroic virtue.",
-          "note": "Of Cruelty separates virtue, which needs struggle, from easy natural goodness, and claims only the second for himself. Of Repentance refuses to disown a life lived in its own order. Socrates's ease is ranked above Cato's strain.",
+          "stance": "True virtue is orderly habit, not mere innocence or display.",
+          "note": "Of Cruelty ranks virtue made habitual, as in Socrates and Cato, above hard-won self-mastery, and both above easy good nature. Of Repentance places the soul's greatness in orderly private life. Socrates at home is ranked above Alexander's public exploits.",
           "strands": [
             "mean"
           ],
@@ -320,13 +320,113 @@
         {
           "idea": "justice",
           "weight": 1,
-          "stance": "Justice changes at every river and mountain.",
-          "note": "If justice were natural it would be the same everywhere. Yet what is lawful here is a crime beyond the mountain, and nothing is so variable as the laws. Philosophers seeking natural laws cannot agree on a single one.",
+          "stance": "Human justice varies by country and falls below natural justice.",
+          "note": "The Apology mocks a justice that mountains can limit and finds no natural law that all nations accept. Of the Useful and the Honest still ranks natural, universal justice above national justice. Montaigne also condemns judicial torture and courts that sacrifice the innocent.",
           "strands": [
             "unmasked"
           ],
           "terms": [],
           "loci": "II.12",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Passions bend judgment; divert them early rather than fight them.",
+          "note": "Fear quickly unseats judgment, and anger makes faults look larger. Montaigne denies that passions can be wholly suppressed. He checks his own at their first stirring. In Of Diversion he leads grief elsewhere, as love once rescued him from it.",
+          "strands": [
+            "disturbance",
+            "trained"
+          ],
+          "terms": [],
+          "loci": "I.18; II.2; II.31; III.4; III.10",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Glory is empty; true honor lies in heart and conscience.",
+          "note": "Montaigne calls the pursuit of glory the most widespread folly. Fame attaches only to a name, a sound shared by many. Fortune hands out renown, even Caesar's and Alexander's. A person's worth lies in heart and will, not in others' approval.",
+          "strands": [
+            "vanity",
+            "true"
+          ],
+          "terms": [],
+          "loci": "I.31; I.39; I.41; I.46; II.16; III.2",
+          "links": []
+        },
+        {
+          "idea": "soul",
+          "weight": 2,
+          "stance": "Soul and body are one partnership and must not divorce.",
+          "note": "The Apology surveys philosophers' conflicting accounts of the soul and finds none established. Montaigne insists on its union with the body. Of Presumption compares the two to spouses. Of Experience asks the mind to rouse the body and the body to steady the mind.",
+          "strands": [
+            "embodied",
+            "care"
+          ],
+          "terms": [],
+          "loci": "I.39; II.12; II.17; III.5; III.13",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "Faith is God's gift and should show in conduct.",
+          "note": "The Apology holds that faith comes from grace and authority, not from reasoning. Christians ought to be known by their virtue, yet they fail to surpass pagans and Muslims. Of Prayers condemns devotion without amendment. Both parties in the civil wars bend religion to ambition.",
+          "strands": [
+            "inner"
+          ],
+          "terms": [],
+          "loci": "I.56; II.12; II.19; III.12",
+          "links": []
+        },
+        {
+          "idea": "revolution",
+          "weight": 2,
+          "stance": "Changing an established state is worse than enduring its faults.",
+          "note": "Having seen France's civil wars, Montaigne distrusts all innovation in church and state. He admits that many laws are barbarous but fears the ruin that follows disturbing them. In Pacuvius's stratagem, a mutinous people cannot agree on better rulers than those they have.",
+          "strands": [
+            "conservative"
+          ],
+          "terms": [],
+          "loci": "I.23; II.17; III.9; III.12",
+          "links": []
+        },
+        {
+          "idea": "pleasure",
+          "weight": 2,
+          "stance": "Receive natural pleasures gladly, with moderation; do not despise them.",
+          "note": "Montaigne says pleasure is our aim even in virtue. Of Experience holds that natural pleasures should be neither chased nor fled, but received. Temperance seasons them. No human pleasure is free of pain, and relief from the stone makes health sweeter.",
+          "strands": [
+            "ranked"
+          ],
+          "terms": [],
+          "loci": "I.20; I.30; II.20; III.5; III.13",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "We are born to seek truth, not to possess it.",
+          "note": "Of the Art of Conference welcomes truth from any opponent and leaves its possession to a greater power. Montaigne makes truthfulness the foundation of virtue. Lying betrays society, because speech is what binds people. The number of believers is no test of truth.",
+          "strands": [
+            "sought"
+          ],
+          "terms": [],
+          "loci": "I.9; II.17; II.18; III.8; III.11",
+          "links": []
+        },
+        {
+          "idea": "medicine",
+          "weight": 2,
+          "stance": "Leave illness to nature; physicians' art is uncertain and harmful.",
+          "note": "Montaigne, who suffers from the stone, argues that those who take most physic are soonest sick. Physicians credit themselves with cures owed to nature or fortune. Chance trials cannot establish a certain remedy. He keeps his accustomed way of living and lets diseases run their course.",
+          "strands": [
+            "nature-heals",
+            "experiment"
+          ],
+          "terms": [],
+          "loci": "I.24; II.37; III.13",
           "links": []
         }
       ]
@@ -6879,6 +6979,11 @@
       "idea": "honor",
       "id": "power",
       "label": "Honor as the opinion of power"
+    },
+    {
+      "idea": "truth",
+      "id": "sought",
+      "label": "Truth sought rather than possessed"
     }
   ]
 }

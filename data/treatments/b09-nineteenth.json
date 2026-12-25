@@ -3153,6 +3153,111 @@
      "terms": [],
      "loci": "IV.1",
      "links": []
+    },
+    {
+     "idea": "power",
+     "weight": 3,
+     "stance": "The dream of power over others destroys the dreamer.",
+     "note": "Raskolnikov tells Sonia that power belongs to the man who dares to stoop and take it. He admires the Napoleonic master to whom all is permitted. In prison he still argues that success alone separates such men from criminals.",
+     "strands": [
+      "might",
+      "will"
+     ],
+     "terms": [],
+     "loci": "III.6; IV.4; V.4; Epilogue II",
+     "links": []
+    },
+    {
+     "idea": "will",
+     "weight": 2,
+     "stance": "The will that claims mastery fails in the deed.",
+     "note": "Raskolnikov thinks his reason and will must stay intact because his design is no crime. Yet he feels his freedom vanish when he learns the pawnbroker will be alone. He strikes almost mechanically, and later feels confession as an inevitable compulsion.",
+     "strands": [
+      "bound",
+      "weakness",
+      "power"
+     ],
+     "terms": [],
+     "loci": "I.5-7; II.7; V.4",
+     "links": []
+    },
+    {
+     "idea": "god",
+     "weight": 2,
+     "stance": "Faith sustains life where misery seems to refute God.",
+     "note": "Raskolnikov tells Sonia that God lets children be ruined and may not exist. She asks what she would be without God. Katerina Ivanovna says He is merciful, but not to them. Marmeladov imagines a judge who forgives even drunkards.",
+     "strands": [
+      "theodicy",
+      "love",
+      "wager"
+     ],
+     "terms": [],
+     "loci": "I.2; II.7; IV.4; V.5; VI.2",
+     "links": []
+    },
+    {
+     "idea": "family",
+     "weight": 2,
+     "stance": "Family love can become a sacrifice its beneficiary cannot bear.",
+     "note": "His mother's letter shows Dounia taking a humiliating post partly to send Raskolnikov money. He sees her engagement to Luzhin as a sale made for his sake and refuses it. Sonia likewise sells herself to feed her stepmother's children.",
+     "strands": [
+      "love",
+      "marriage"
+     ],
+     "terms": [],
+     "loci": "I.2-4; III.1; III.3; V.3",
+     "links": []
+    },
+    {
+     "idea": "life-death",
+     "weight": 2,
+     "stance": "Life is worth holding, even at its narrowest.",
+     "note": "Raskolnikov reflects that living forever on a narrow ledge would be better than dying at once. Porfiry urges him not to disdain life. Convicts treasure sunshine and a hidden spring. Svidrigaïlov, who fears death, shoots himself after joking about America.",
+     "strands": [
+      "clinging"
+     ],
+     "terms": [],
+     "loci": "II.6; VI.2-3; VI.6; Epilogue II",
+     "links": []
+    },
+    {
+     "idea": "honor",
+     "weight": 2,
+     "stance": "Wounded pride can hurt more than guilt or hardship.",
+     "note": "In prison Raskolnikov falls ill from wounded pride at his failure, not from hardship or disgrace. Katerina Ivanovna spends scarce money on a memorial dinner and boasts of noble birth. Luzhin's rejection gnaws at him as injured vanity.",
+     "strands": [
+      "vanity",
+      "shame"
+     ],
+     "terms": [],
+     "loci": "V.1-2; VI.5; VI.7; Epilogue II",
+     "links": []
+    },
+    {
+     "idea": "wealth",
+     "weight": 2,
+     "stance": "Destitution degrades people and gives the rich power over them.",
+     "note": "Marmeladov says poverty may leave nobility of soul, but beggary never does. Honest work cannot support Sonia. Luzhin wants a poor bride who will stay grateful and obedient, and claims that enriching himself enriches everyone.",
+     "strands": [
+      "nations",
+      "status"
+     ],
+     "terms": [],
+     "loci": "I.2; II.5; IV.3",
+     "links": []
+    },
+    {
+     "idea": "justice",
+     "weight": 2,
+     "stance": "Human justice fails the helpless; mercy must temper judgment.",
+     "note": "Luzhin frames Sonia for theft and uses her social position against her. Katerina Ivanovna, evicted on the funeral day, runs out seeking justice. Marmeladov imagines a final judge who forgives all, and Raskolnikov's own court gives a merciful sentence.",
+     "strands": [
+      "denied",
+      "mercy"
+     ],
+     "terms": [],
+     "loci": "I.2; V.3; Epilogue I",
+     "links": []
     }
    ]
   },
@@ -4178,8 +4283,8 @@
     {
      "idea": "god",
      "weight": 3,
-     "stance": "I accept God but return the ticket to his world.",
-     "note": "Ivan grants God and even a final harmony, then refuses it. If the price is one tortured child's unavenged tears, he respectfully returns the ticket. Alyosha's answer is not an argument but a kiss, and the life of Zosima follows as the reply.",
+     "stance": "Ivan accepts God but returns the ticket to his world.",
+     "note": "Ivan grants God and even a final harmony, then refuses a harmony bought with children's unatoned tears. Alyosha answers that Christ gave innocent blood and can forgive everything. Zosima, speaking of Job, later calls such suffering a mystery.",
      "strands": [
       "theodicy"
      ],
@@ -4278,8 +4383,8 @@
     {
      "idea": "punishment",
      "weight": 2,
-     "stance": "Only a conscience that owns its guilt is truly punished.",
-     "note": "In the elder's cell Ivan's article and Zosima agree that exile and hard labor reform no one. Only the consciousness of having sinned against Christ's society does. Mitya accepts Siberia to be purified by suffering, though the court convicts the wrong man.",
+     "stance": "The only effectual punishment is conscience recognizing its own sin.",
+     "note": "Ivan argues that a Church-state would seek the criminal's regeneration. Zosima says exile and hard labor reform no one, and only conscience punishes effectually. Mitya first accepts punishment for meaning to kill, then admits he is not ready and plans escape.",
      "strands": [
       "inner"
      ],
@@ -4297,7 +4402,7 @@
      "idea": "religion",
      "weight": 2,
      "stance": "Miracles are born of faith, not faith of miracles.",
-     "note": "The town expects wonders at Zosima's death, and his body decays early. Alyosha's faith wavers, then returns in the vision of Cana, when he falls on the earth and rises a fighter. The Inquisitor's church rests on the miracle Christ refused.",
+     "note": "Zosima's body decays early, and hostile monks call it a sign. Alyosha murmurs against God but still believes, wanting justice more than miracles. After dreaming of Cana he embraces the earth and rises a resolute champion.",
      "strands": [
       "experience"
      ],
@@ -4436,6 +4541,109 @@
      ],
      "terms": [],
      "loci": "Epilogue 3",
+     "links": []
+    },
+    {
+     "idea": "honor",
+     "weight": 2,
+     "stance": "A scoundrel may keep honor by not being a thief.",
+     "note": "Mitya hides that he kept half of Katerina's money, because this shame seems worse to him than a charge of parricide. Returning it would have left him a scoundrel but no thief. Captain Snegiryov tramples banknotes rather than sell his honor.",
+     "strands": [
+      "shame",
+      "true",
+      "dignity"
+     ],
+     "terms": [],
+     "loci": "III.5; III.11; IV.7; IX.7; XII.11",
+     "links": []
+    },
+    {
+     "idea": "justice",
+     "weight": 2,
+     "stance": "Human courts miss the truth; mercy may restore the guilty.",
+     "note": "Ivan demands justice on earth, not in some remote infinity. At Mitya's trial the prosecutor asks the jury to defend Russia and the family. Fetyukovitch answers that Russian courts exist also to save the criminal. The jury convicts an innocent man.",
+     "strands": [
+      "mercy",
+      "denied"
+     ],
+     "terms": [],
+     "loci": "V.4; XII.9; XII.13-14",
+     "links": []
+    },
+    {
+     "idea": "happiness",
+     "weight": 2,
+     "stance": "Life is paradise already, if people would only see it.",
+     "note": "Dying Markel says we are all in paradise but refuse to see it, and Zosima repeats the teaching. At Cana Alyosha sees Christ visit human joy. The Inquisitor offers a rival happiness, childlike and bought by submission.",
+     "strands": [
+      "beatitude",
+      "activity"
+     ],
+     "terms": [],
+     "loci": "II.4; V.5; VI.2; VII.4; Epilogue 3",
+     "links": []
+    },
+    {
+     "idea": "truth",
+     "weight": 2,
+     "stance": "Whoever lies to himself loses truth, respect and love.",
+     "note": "Zosima tells Fyodor that a man who believes his own lies can no longer discern truth. The Inquisitor defends deceiving the many for their happiness. Zosima urges a secret murderer to confess, because everything passes and only truth remains.",
+     "strands": [
+      "lie",
+      "unchanging",
+      "parrhesia"
+     ],
+     "terms": [],
+     "loci": "II.2; II.4; IV.5; V.5; VI.2",
+     "links": []
+    },
+    {
+     "idea": "liberation",
+     "weight": 2,
+     "stance": "One small act of giving may open salvation.",
+     "note": "Grushenka tells of a wicked woman offered rescue from the burning lake by one onion she once gave. She claims it for herself alone and it breaks. In Alyosha's dream Zosima says many reached the feast by giving one onion.",
+     "strands": [
+      "grace"
+     ],
+     "terms": [],
+     "loci": "VII.3-4; XI.4",
+     "links": []
+    },
+    {
+     "idea": "knowledge",
+     "weight": 2,
+     "stance": "God cannot be proved, but active love brings conviction.",
+     "note": "Zosima tells Madame Hohlakov that active love convinces where proof fails. Ivan says his earthly mind cannot settle God's existence. At the trial Fetyukovitch shows that psychology can prove anything, while Alyosha trusts his brother's face without proof.",
+     "strands": [
+      "direct",
+      "limits"
+     ],
+     "terms": [],
+     "loci": "II.4; V.3; XII.4; XII.10",
+     "links": []
+    },
+    {
+     "idea": "judgment",
+     "weight": 2,
+     "stance": "No one may judge a criminal without owning equal guilt.",
+     "note": "Zosima teaches that a judge must first see himself as just such a criminal as the man before him. Alyosha refuses to judge anyone. Mitya, under questioning, says his own faults gave him no right to find his father repulsive.",
+     "strands": [
+      "suspend"
+     ],
+     "terms": [],
+     "loci": "I.4; VI.3; IX.3",
+     "links": []
+    },
+    {
+     "idea": "state",
+     "weight": 2,
+     "stance": "The State should become the Church, not the reverse.",
+     "note": "In Zosima's cell Ivan argues that the Church should take in the whole State. Father Païssy says a Church turned into a State is Rome's dream. The Inquisitor's Church has taken Caesar's sword to give people universal unity.",
+     "strands": [
+      "two-cities"
+     ],
+     "terms": [],
+     "loci": "II.5; V.5",
      "links": []
     }
    ]
@@ -5600,7 +5808,7 @@
      "idea": "animal",
      "weight": 2,
      "stance": "Man has more instincts than any other animal.",
-     "note": "Instincts are impulses to act on perceiving certain objects, functional correlates of structure. They are neither blind nor invariable. They are inhibited by habits and by one another and fade if unused at the ripe moment. Human reason works among many such impulses.",
+     "note": "Instincts are reflex impulses called forth by particular perceptions. Each is blind in itself, but memory and inference add foresight of results. Habits and contrary impulses inhibit them, and many fade after ripening. Man hesitates because he has so many.",
      "strands": [
       "continuity"
      ],
@@ -5699,6 +5907,107 @@
      ],
      "terms": [],
      "loci": "Principles ch. XVII; ch. XIX-XX",
+     "links": []
+    },
+    {
+     "idea": "space",
+     "weight": 2,
+     "stance": "Every sensation is spatial from the first.",
+     "note": "James finds a vague felt vastness in every sensation, depth included. The mind then measures, selects and joins these separate extents into one real space. He rejects Kant's ready-made intuition and Helmholtz's unconscious inference. Infinite unitary space is only a notion.",
+     "strands": [
+      "felt"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XX",
+     "links": []
+    },
+    {
+     "idea": "being",
+     "weight": 2,
+     "stance": "Reality means relation to our emotional and active life.",
+     "note": "Whatever is thought of uncontradicted is believed real. James lists many worlds, including sense, science, fiction and madness, each real while attended to. Most people take sensible things as ultimate. All belief hangs finally from the felt reality of the Self.",
+     "strands": [
+      "many-senses",
+      "appearance"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XXI",
+     "links": []
+    },
+    {
+     "idea": "necessity",
+     "weight": 2,
+     "stance": "Necessary truths come from the mind's structure, not from experience.",
+     "note": "Logic, arithmetic and classification rest on comparing ideal terms. That black differs from white needs no outer test. Neither personal nor ancestral experience explains such truths, against Mill and Spencer. They say nothing about what exists. Nature must be found to fit them.",
+     "strands": [
+      "logical"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XXVIII",
+     "links": []
+    },
+    {
+     "idea": "relation",
+     "weight": 2,
+     "stance": "Relations are felt as directly as qualities are.",
+     "note": "Sensationalists deny feelings of relation, and intellectualists assign relations to pure thought. James rejects both. Transitive states and the fringe around each image make relations known. In space, the relation between two points is itself a sensed line.",
+     "strands": [
+      "felt"
+     ],
+     "terms": [],
+     "loci": "Principles ch. IX; ch. XVII; ch. XX",
+     "links": []
+    },
+    {
+     "idea": "same-other",
+     "weight": 2,
+     "stance": "We mean the same thing through states that always differ.",
+     "note": "James calls the sense of sameness the keel of our thinking. The same object returns, but never the same mental state. Personal identity is likewise a judgment of sameness, resting on resemblance and continuity among feelings, and it is only relative.",
+     "strands": [
+      "identity",
+      "analogy"
+     ],
+     "terms": [],
+     "loci": "Principles ch. IX; ch. X; ch. XII; ch. XIII",
+     "links": []
+    },
+    {
+     "idea": "language",
+     "weight": 2,
+     "stance": "Speech serves thought but misleads psychology about it.",
+     "note": "Words name outer things, so psychologists overlook unnamed states and give thoughts the parts of their objects. Yet a word's meaning is a felt fringe, and an intention to speak precedes the words. The deaf instructor Ballard's recollections show thought without conventional language.",
+     "strands": [
+      "limits",
+      "abuse",
+      "origin"
+     ],
+     "terms": [],
+     "loci": "Principles ch. VII; ch. IX; ch. XXII",
+     "links": []
+    },
+    {
+     "idea": "education",
+     "weight": 2,
+     "stance": "Make the nervous system our ally instead of our enemy.",
+     "note": "Useful actions should become automatic early. Teachers must catch each instinctive interest while it is ripe and join new matter to what pupils already know. Cramming fails because it forms few associations. The best education would strengthen the power to recall wandering attention.",
+     "strands": [
+      "habituation",
+      "nature"
+     ],
+     "terms": [],
+     "loci": "Principles ch. IV; ch. XI; ch. XVI; ch. XXIV",
+     "links": []
+    },
+    {
+     "idea": "pleasure",
+     "weight": 2,
+     "stance": "Pleasure and pain are not the only springs of action.",
+     "note": "Present pleasures reinforce action and pains inhibit it. But instincts, emotions and bare ideas also move us with no thought of pleasure. James says hedonists confuse a pleasure pursued with the pleasure of success, which results from an impulse already under way.",
+     "strands": [
+      "completion"
+     ],
+     "terms": [],
+     "loci": "Principles ch. XXVI, Pleasure and Pain as Springs of Action; ch. V",
      "links": []
     }
    ]
@@ -6163,6 +6472,16 @@
    "idea": "history",
    "id": "nature",
    "label": "Nature has a history"
+  },
+  {
+   "idea": "space",
+   "id": "felt",
+   "label": "Space given in sensation"
+  },
+  {
+   "idea": "relation",
+   "id": "felt",
+   "label": "Relations felt directly in experience"
   }
  ]
 }
