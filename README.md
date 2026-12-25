@@ -70,8 +70,9 @@ four entries, and anything in an entry that does not match the sources.
 
 ## What the data is
 
-The entries were drafted by an AI model from general knowledge of the books and validated for form
-only. Positions are interpretations, passage references are the places usually cited and have not
+The entries were drafted by an AI model from general knowledge of the books. A model then read the 159
+books that have a usable free text, corrected the entries those texts did not bear out and added others
+from them. The other 25 books are unchecked, no person has checked any of it, passage numbers have not
 been checked against editions, and membership of the reading lists is approximate. The About page
 of the site says the same thing at more length.
 

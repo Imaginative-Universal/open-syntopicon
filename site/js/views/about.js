@@ -70,7 +70,7 @@ export function mount(root) {
         h('li', 'A position stated in one line is an interpretation. Many are contested, and a different reader would file some books differently.'),
         h('li', 'A recorded reply does not always mean the later author read the earlier book. Some replies mark a position that reached the later author through intermediaries, and the note on the reply says so where that is known.'),
         h('li', 'The passages named in an entry are the places usually cited for the point. Treat them as where to start reading, not as verified references. Where Project Gutenberg has an English text of a book, its page here links to it, and each passage does too. The link opens the book, not the passage.'),
-        h('li', 'Coverage is selective: each book has entries for the ideas most central to it, usually ten to twenty-five, not for every idea it touches. A missing entry does not mean the book says nothing on the idea.'),
+        h('li', 'Coverage is selective: each book has entries for the ideas most central to it, usually thirteen to twenty-six, not for every idea it touches. A missing entry does not mean the book says nothing on the idea.'),
         h('li', 'Reading lists change. St. John’s and Columbia revise theirs regularly, and some lists name authors rather than works, so membership here is approximate. Where a list prints a different work by the same author, the book’s page says so.'),
         h('li', 'Dates for ancient works are conventional, and the time axis gives crowded centuries extra room, so distances on it are not to scale.')),
       h('p', 'The quickest way to judge the index is to open the page of a book you know well and see whether you agree with the positions it gives.'))),
@@ -81,7 +81,7 @@ export function mount(root) {
       h('p', `${n(Object.values(VERDICTS).reduce((a, b) => a + b))} entries written from memory were judged: ${n(VERDICTS.supported)} supported, ${n(VERDICTS.partly)} partly right, ${VERDICTS.wrong ? n(VERDICTS.wrong) : 'none'} wrong, and ${n(VERDICTS.unsettled)} that the notes could not settle, often because the free text holds only part of the work. Entries found partly right or wrong have been corrected.`),
       h('p', `The reading also turned up ideas these books treat that had no entry, and ${n(ADDED)} were added from the passages noted. Seventeen of those additions were checked by a second reading, which supported them all. No person has checked any of this.`),
       h('p', 'The comparison was made against notes, so a small error could have been missed. Most section and line numbers, and the links between books, still come from memory. The Rousseau text lacks his preface and notes, and one sentence on animals in his entries rests on that preface.'),
-      h('p', `The entries for the other ${n(indexed - CHECKED.size)} books were written from memory and have not been checked. Where no free text of a book can be found, its entries will stay that way.`))),
+      h('p', `The entries for the other ${n(indexed - CHECKED.size)} books were written from memory and have not been checked, because no free text of them was found.`))),
 
       h('section', h('h2', 'Free copies of the older books'), h('div',
       h('p', `Project Gutenberg has an English text of ${n(db.works.filter((w) => w.gutenberg).length)} of the books here. These are free copies of others, found in December 2026. They are the copies Claude read for the comparison above. Some are scans with errors in the machine-read text.`),

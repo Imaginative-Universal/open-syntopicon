@@ -7361,7 +7361,7 @@
           "idea": "progress",
           "weight": 2,
           "stance": "Spirit advances by overcoming its own earlier forms.",
-          "note": "In nature change is a cycle and nothing new arises under the sun. Changes in spirit are advances, because spirit is at war with itself and must overcome its own existing shape. Like the phoenix it rises from its ashes, but rejuvenated and transfigured.",
+          "note": "Nature repeats its cycle and brings nothing new. Spirit advances through hard conflict with itself. Hegel contrasts it with the phoenix, which returns in the same form. Spirit consumes its existing shape and comes forth as a higher, purer spirit.",
           "strands": [
             "dialectical"
           ],
@@ -7456,6 +7456,105 @@
           ],
           "terms": [],
           "loci": "Introduction (geographical basis)",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Spirit becomes free only by emerging from nature.",
+          "note": "The state of nature is one of injustice and violence, not freedom. The Sphinx, a human head on a brute body, shows spirit beginning to emerge. Judaism makes nature a created, undivine thing. The Greeks transform it into something spiritual.",
+          "strands": [
+            "state"
+          ],
+          "terms": [],
+          "loci": "Introduction; Part I (Egypt, Judaea); Part II, sect. I",
+          "links": []
+        },
+        {
+          "idea": "opposition",
+          "weight": 2,
+          "stance": "Spirit needs opposition and grows by overcoming it.",
+          "note": "Persian dualism of light and darkness is defended because spirit demands antithesis. Its defect is that the unity of the two is not fully recognized. European history later turns on the antithesis of Church and State and its final reconciliation.",
+          "strands": [
+            "dialectical"
+          ],
+          "terms": [],
+          "loci": "Introduction; Part I, sect. III (Persia); Part IV, Introduction",
+          "links": []
+        },
+        {
+          "idea": "constitution",
+          "weight": 2,
+          "stance": "A constitution lives only in the spirit of its people.",
+          "note": "A constitution belongs with a people's religion and culture, and ancient ones cannot serve as modern models. Charlemagne's looked excellent but vanished after him, because the people's spirit had not made it their own. A rational constitution lets distinct powers work together.",
+          "strands": [
+            "cycle",
+            "separation"
+          ],
+          "terms": [],
+          "loci": "Introduction; Part IV, sect. I, ch. III and sect. II, ch. I; Part IV, sect. III",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Law is free only when inwardly recognized as rational.",
+          "note": "Chinese law commands morality from outside and prescribes even family feeling. Rome separates legal right from disposition and founds abstract personality and property. In the modern age right is grounded in the present human will, not in external command or old privilege.",
+          "strands": [
+            "reason",
+            "self-legislation"
+          ],
+          "terms": [],
+          "loci": "Part I, sect. I (China); Part III, Introduction and sect. I; Part IV, sect. III",
+          "links": []
+        },
+        {
+          "idea": "democracy",
+          "weight": 2,
+          "stance": "Democracy suited Greece but cannot be a modern model.",
+          "note": "Athenian democracy rested on customary devotion to the common good, small cities and slave labour. Citizens took part with their whole personality. Once private conviction arose, that basis was lost. In a large state like revolutionary France, the republic became despotism under democracy's mask.",
+          "strands": [
+            "way-of-life"
+          ],
+          "terms": [],
+          "loci": "Introduction; Part II, sect. II, ch. III; Part IV, sect. III, ch. III",
+          "links": []
+        },
+        {
+          "idea": "slavery",
+          "weight": 2,
+          "stance": "Slavery is unjust, yet humanity matured through it.",
+          "note": "Greek democracy required slaves, because the Greeks did not know that man as such is free. Christianity makes slavery impossible in principle. Yet Hegel calls medieval serfdom a discipline that led to freedom, and prefers gradual abolition to sudden removal.",
+          "strands": [
+            "abolition",
+            "master-slave"
+          ],
+          "terms": [],
+          "loci": "Introduction (Africa); Part II, sect. II, ch. III; Part III, sect. III; Part IV",
+          "links": []
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "Thought dissolves an age and then comprehends it.",
+          "note": "Philosophy ranks above art and religious feeling because it grasps truth in thought. In Greece reflection undermined the city's religion and politics. Philosophy also gave the French Revolution its first impulse, though still as abstract thought. The lectures end in contemplation of the Idea.",
+          "strands": [
+            "age"
+          ],
+          "terms": [],
+          "loci": "Introduction; Part II, sect. II (Peloponnesian War); Part IV, sect. III, ch. III",
+          "links": []
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "Art makes spirit visible in sensuous form.",
+          "note": "Egypt built colossal works in stone from an impulse to understand itself. The Greek spirit shapes the stone so that the sensuous only expresses spirit. Later, Christian art gives devotion a form with soul and so passes beyond the medieval Church's principle.",
+          "strands": [
+            "expression"
+          ],
+          "terms": [],
+          "loci": "Introduction; Part I, sect. III (Egypt); Part II, sect. I; Part IV",
           "links": []
         }
       ]
@@ -7996,6 +8095,11 @@
       "idea": "good",
       "id": "reconciled",
       "label": "Evil passed through and reconciled"
+    },
+    {
+      "idea": "philosophy",
+      "id": "age",
+      "label": "An age understood in thought"
     }
   ]
 }

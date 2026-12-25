@@ -3544,8 +3544,8 @@
         {
           "idea": "science",
           "weight": 2,
-          "stance": "From observed periods to geometric model to table.",
-          "note": "Each body is treated in the same order. Periods are fixed from observations far apart in time, the size of the anomaly is deduced geometrically, and tables are computed for any date. Earlier results, especially those of Hipparchus, are tested and corrected.",
+          "stance": "Reliable observations and geometrical proof together establish and correct theory.",
+          "note": "Models are derived from selected observations and checked by recomputing what was seen. For the planets, periodic motions are then corrected by pairing ancient records with recent ones. Tables make calculation practical. Hipparchus' results are tested, and some are corrected.",
           "strands": [
             "mathematical",
             "experimental"
@@ -3642,6 +3642,103 @@
               "note": "The unmoved mover is accepted as cause of the first motion, though held to be beyond sure knowledge."
             }
           ]
+        },
+        {
+          "idea": "knowledge",
+          "weight": 3,
+          "stance": "Knowledge of the heavens has limits that must be admitted.",
+          "note": "The exact length of the year cannot be fixed with absolute certainty. The order of the planets cannot be proved, because they show no perceptible parallax. Short records make distant predictions unsure. Human ideas of simplicity cannot judge the heavens.",
+          "strands": [
+            "limits"
+          ],
+          "terms": [],
+          "loci": "Alm. I.1; II.6; III.1; V.11; IX.1-2; XIII.2",
+          "links": []
+        },
+        {
+          "idea": "progress",
+          "weight": 2,
+          "stance": "Astronomy grows more exact as records and corrections accumulate.",
+          "note": "Hipparchus improved the older lunar periods by using Chaldean observations. Ptolemy confirms the motion of the fixed stars that Hipparchus only suspected. He records new star alignments for later observers and expects future researchers to correct his own planetary values.",
+          "strands": [
+            "knowledge"
+          ],
+          "terms": [],
+          "loci": "Alm. I.1; IV.2; IV.9; VII.1; VII.3; XII.9; XIII.11",
+          "links": []
+        },
+        {
+          "idea": "sense",
+          "weight": 2,
+          "stance": "Sight supplies the evidence but needs correction by reasoning.",
+          "note": "The moon's apparent place differs from its true place because the observer stands on the earth's surface. Equal distances look larger near the horizon. Eye and air make a star's first sighting uncertain. Differences too small to perceive may be neglected.",
+          "strands": [
+            "deceive"
+          ],
+          "terms": [],
+          "loci": "Alm. III.1; IV.1; V.11; V.14; VIII.6; IX.2; XIII.4",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 2,
+          "stance": "Begin from an approximation and correct it by repeated proof.",
+          "note": "The eccentricities of the outer planets depend on quantities that are themselves unknown. Ptolemy starts from a simplified model, computes corrections and repeats the proof. He then checks that the result returns the observed intervals. A doubtful calculation cannot overturn its own premises.",
+          "strands": [
+            "method",
+            "demonstration"
+          ],
+          "terms": [],
+          "loci": "Alm. III.1; VI.6; X.7; XI.1; XI.5",
+          "links": []
+        },
+        {
+          "idea": "change",
+          "weight": 2,
+          "stance": "Even the fixed stars move, slowly and by rule.",
+          "note": "The stars keep their mutual positions, yet their whole sphere advances eastward about the ecliptic poles, about one degree in a century. Latitudes stay constant while longitudes increase uniformly. Declinations and lunar occultations recorded centuries apart supply the proof.",
+          "strands": [
+            "laws"
+          ],
+          "terms": [],
+          "loci": "Alm. III.1; VII.1-4",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Love of truth means correcting predecessors and oneself.",
+          "note": "Hipparchus is said to have reported a troubling discrepancy out of love of truth. Ptolemy revises lunar assumptions he once shared with him and finds no shame in correction by others. Fussing over negligible amounts belongs to the pedant, not the genuine inquirer.",
+          "strands": [
+            "sought"
+          ],
+          "terms": [],
+          "loci": "Alm. III.1; IV.9; VI.7",
+          "links": []
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "Theory differs from practice and deserves the fullest effort.",
+          "note": "The preface approves the division of philosophy into theoretical and practical parts. Some moral excellence can come without teaching, but knowledge of the universe cannot. Conduct should be well ordered, and effort given chiefly to theory. Planetary theory is later called mathematical science's final goal.",
+          "strands": [
+            "science"
+          ],
+          "terms": [],
+          "loci": "Alm. I.1; IX.2",
+          "links": []
+        },
+        {
+          "idea": "eternity",
+          "weight": 2,
+          "stance": "Heavenly bodies are everlasting and admit no real irregularity.",
+          "note": "Imperishable bodies move in circles, while perishable things move in straight lines. Nothing contrary to their eternal nature can occur in the heavens, so irregularity is only apparent. Book XIII contrasts these unchanging beings, moving without toil, with unstable earthly creatures.",
+          "strands": [
+            "everlasting"
+          ],
+          "terms": [],
+          "loci": "Alm. I.1; I.8; III.3; IX.2; XIII.2",
+          "links": []
         }
       ]
     },
