@@ -76,7 +76,7 @@ export function mount(root) {
       h('p', 'The quickest way to judge the index is to open the page of a book you know well and see whether you agree with the positions it gives.'))),
 
       h('section', h('h2', 'What has been checked against the texts'), h('div',
-      h('p', `Adler had a staff of readers. Here Claude is reading the books, in free English texts, noting each passage that takes a position on an idea and comparing the entries with those notes. ${n(CHECKED.size)} books have been read so far:`),
+      h('p', `Adler had a staff of readers. Here Claude read the books that have a usable free text, nearly all in English, noting each passage that takes a position on an idea and comparing the entries with those notes. ${n(CHECKED.size)} have been read:`),
       h('p', db.works.filter((w) => CHECKED.has(w.id)).flatMap((w, i) => [i ? ', ' : '', h('a', { href: `#work-${w.id}` }, w.title)]), '.'),
       h('p', `${n(Object.values(VERDICTS).reduce((a, b) => a + b))} entries written from memory were judged: ${n(VERDICTS.supported)} supported, ${n(VERDICTS.partly)} partly right, ${VERDICTS.wrong ? n(VERDICTS.wrong) : 'none'} wrong, and ${n(VERDICTS.unsettled)} that the notes could not settle, often because the free text holds only part of the work. Entries found partly right or wrong have been corrected.`),
       h('p', `The reading also turned up ideas these books treat that had no entry, and ${n(ADDED)} were added from the passages noted. Seventeen of those additions were checked by a second reading, which supported them all. No person has checked any of this.`),
@@ -84,7 +84,7 @@ export function mount(root) {
       h('p', `The entries for the other ${n(indexed - CHECKED.size)} books were written from memory and have not been checked. Where no free text of a book can be found, its entries will stay that way.`))),
 
       h('section', h('h2', 'Free copies of the older books'), h('div',
-      h('p', `Project Gutenberg has an English text of ${n(db.works.filter((w) => w.gutenberg).length)} of the books here. These are free copies of others, found in December 2026. They are listed so that you can read them; the entries were not written from them. Some are scans with errors in the machine-read text.`),
+      h('p', `Project Gutenberg has an English text of ${n(db.works.filter((w) => w.gutenberg).length)} of the books here. These are free copies of others, found in December 2026. They are the copies Claude read for the comparison above. Some are scans with errors in the machine-read text.`),
       h('p', h('strong', 'In English')), copies(ENGLISH),
       h('p', h('strong', 'In another language only')), copies(OTHER),
       h('p', 'Most were published before 1931 and are out of copyright in the United States. The rules differ elsewhere, so check your own country’s before copying one.'))),

@@ -4133,8 +4133,8 @@
         {
           "idea": "hypothesis",
           "weight": 2,
-          "stance": "Some truths must be requested, since they cannot be proved.",
-          "note": "The fifth postulate asks that two lines meet on the side where a crossing line makes angles less than two right angles. Euclid delays using it until proposition 29. Later geometers tried to prove it, and denying it produced the non-Euclidean geometries.",
+          "stance": "Some constructions and claims must be granted without proof.",
+          "note": "Book I asks that a line may be drawn between any two points and extended to any length. It also assumes that lines making angles less than two right angles with a transversal will meet. Proposition 29 uses this to prove the properties of parallels.",
           "strands": [
             "postulate"
           ],
@@ -4174,8 +4174,8 @@
         {
           "idea": "space",
           "weight": 2,
-          "stance": "Geometry studies figures, and postulates fix what can be drawn.",
-          "note": "The Elements never speaks of space as such. There are points, lines, surfaces and solids, constructed as the first three postulates allow. The parallel postulate gives the plane its character: angle sums of two right angles and similar figures of any size.",
+          "stance": "Lines, planes and solids obey fixed limits on their arrangement.",
+          "note": "Space is not defined, but its properties are assumed and proved. Two straight lines cannot enclose a space. A line cannot lie partly in a plane and partly outside it. The plane angles forming a solid angle total less than four right angles.",
           "strands": [
             "geometry"
           ],
@@ -4206,8 +4206,8 @@
         {
           "idea": "same-other",
           "weight": 1,
-          "stance": "Things that coincide are equal, and same ratio makes similarity.",
-          "note": "Equality is tested by fitting one figure onto another, as in the first congruence theorem. Proportion is defined as sameness of ratio. Similar figures have equal angles and proportional sides, so they share a shape without sharing a size.",
+          "stance": "Coinciding figures are equal; similar figures share angles and proportions.",
+          "note": "Equality is tested by laying one figure on another, as in proposition 4 of Book I. Book VI defines similar figures by equal angles and proportional sides together. Similar figures need not be equal in size. Figures similar to the same figure are similar to each other.",
           "strands": [
             "analogy"
           ],
@@ -4215,6 +4215,42 @@
             "analogia"
           ],
           "loci": "I, Common Notion 4; I.4; V, Definition 6; VI, Definition 1",
+          "links": []
+        },
+        {
+          "idea": "logic",
+          "weight": 2,
+          "stance": "A claim is proved when its denial leads to absurdity.",
+          "note": "Proposition 6 of Book I supposes two sides unequal and finds a lesser triangle equal to a greater. Book III refutes a rival centre of the circle the same way. A converse needs its own proof, as proposition 48 of Book I shows.",
+          "strands": [
+            "reductio"
+          ],
+          "terms": [],
+          "loci": "I.6; I.14; I.27; I.48; III.1; VI.7",
+          "links": []
+        },
+        {
+          "idea": "relation",
+          "weight": 2,
+          "stance": "Ratio is a relation between magnitudes of the same kind.",
+          "note": "Book V defines ratio as a mutual relation of two magnitudes in respect of quantity. Ratios can themselves be compared. Those equal to the same ratio are equal to one another. Proportion is therefore a likeness between relations, not between the things related.",
+          "strands": [
+            "category"
+          ],
+          "terms": [],
+          "loci": "V, Definitions 3 and 8; V.11",
+          "links": []
+        },
+        {
+          "idea": "universal",
+          "weight": 1,
+          "stance": "What is proved of one figure holds for all.",
+          "note": "Proposition 32 of Book I proves the angle sum for every triangle from one lettered figure. Proposition 47 relates the squares on the sides of any right-angled triangle. Book VI extends that result from squares to all similar figures described on the sides.",
+          "strands": [
+            "law"
+          ],
+          "terms": [],
+          "loci": "I.32; I.47; VI.31",
           "links": []
         }
       ]
@@ -4607,6 +4643,11 @@
       "idea": "courage",
       "id": "climate",
       "label": "Climate and institutions make peoples brave"
+    },
+    {
+      "idea": "logic",
+      "id": "reductio",
+      "label": "Proof by refuting the contrary"
     }
   ]
 }

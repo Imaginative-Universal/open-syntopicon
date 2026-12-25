@@ -1,7 +1,7 @@
 // Books: the whole shelf as a table, where any book can be moved in or out of the canon
 // by hand; and a page for each book.
 
-import { CHECKED } from '../checked.js';
+import { CHECKED, READ_FROM } from '../checked.js';
 import { h, fold, yearOf, plural, spell, KINDS, LINK_VERB } from '../util.js';
 import { db, state, isActive, byLists, only1952, setIndex, setWorkActive, togglePick, setPick, entriesOfWork, entriesOfIdea, kinOf, repliesFrom, repliesTo,
   langName, workLabel, authorShort, byline, activeIds } from '../store.js';
@@ -176,7 +176,7 @@ function page(root, id) {
   };
   view.append(h('section.stack',
     h('h2', `What it says, under ${spell(entries.length)} ${entries.length === 1 ? 'idea' : 'ideas'}`),
-    h('p.muted', `The ideas most central to the book come first. Each entry states a position and names passages where you can start reading. ${CHECKED.has(w.id) ? `Claude compared the positions with a free English text${w.gutenberg?.note ? ', which holds only part of the work or differs from it' : ''}. The passage numbers have not been checked.` : 'Neither has been checked against the text.'}`),
+    h('p.muted', `The ideas most central to the book come first. Each entry states a position and names passages where you can start reading. ${CHECKED.has(w.id) ? `Claude compared the positions with ${READ_FROM[w.id] ?? `a free English text${w.gutenberg?.note ? ', which holds only part of the work or differs from it' : ''}`}. The passage numbers have not been checked.` : 'Neither has been checked against the text.'}`),
     h('div', entries.map((t) => entryCard(t, { headedBy: 'idea', answeredBy: answeredBy(t) })))));
 
   return Object.assign(() => {}, { onPick: drawActions });

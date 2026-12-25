@@ -2630,8 +2630,8 @@
         {
           "idea": "matter",
           "weight": 2,
-          "stance": "Solids cohere by minute voids between their particles.",
-          "note": "Why solids cohere is traced to nature's resistance to a void, perhaps to countless minute vacua between the smallest particles. The Second Day shows that resistance to fracture does not grow with size, so giants and great ships need thicker frames.",
+          "stance": "Minute voids between particles may hold solids together.",
+          "note": "Salviati conjectures that countless minute vacua between the smallest particles make solids cohere. He calls this a passing thought, not an absolute fact. Fire particles may melt metals by filling these voids. Fluids seem to be matter resolved into indivisible atoms.",
           "strands": [
             "atoms"
           ],
@@ -2698,6 +2698,94 @@
           ],
           "terms": [],
           "loci": "First Day, opening",
+          "links": []
+        },
+        {
+          "idea": "science",
+          "weight": 3,
+          "stance": "Well-chosen experiments establish principles; demonstration builds the science on them.",
+          "note": "Salviati doubts that Aristotle ever tested his claim about falling stones. He says principles confirmed by well-chosen experiments become the foundation of the whole structure. Theorems are proved for motion without resistance, then applied within limits that experience teaches.",
+          "strands": [
+            "demonstrative",
+            "experimental",
+            "mathematical"
+          ],
+          "terms": [],
+          "loci": "First Day; Third Day, on accelerated motion; Fourth Day, after Theorem I",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Nature works by simple means and within necessary limits.",
+          "note": "The Author takes nature's use of the simplest means as his guide to the law of fall. Salviati argues that neither art nor nature can enlarge structures without limit. Hollow bird bones and reeds show how nature gains strength without weight.",
+          "strands": [
+            "order"
+          ],
+          "terms": [],
+          "loci": "First Day, opening; Second Day; Third Day, on naturally accelerated motion",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 2,
+          "stance": "Demonstration can refute what seems probable, even without further experiment.",
+          "note": "Salviati joins a heavy stone to a light one in thought and refutes the claim that heavier bodies fall faster. He also shows that speed proportional to distance fallen, a view that won everyone's assent, is impossible.",
+          "strands": [
+            "demonstration"
+          ],
+          "terms": [],
+          "loci": "First Day, on falling bodies; Third Day, on accelerated motion",
+          "links": []
+        },
+        {
+          "idea": "definition",
+          "weight": 2,
+          "stance": "Definitions are free, but physical ones must fit nature.",
+          "note": "Salviati says mathematical definitions merely impose names. The Author grants that anyone may invent a motion and study its properties. He seeks instead a definition matching the acceleration found in nature. Sagredo doubts whether the proposed one does.",
+          "strands": [
+            "nominal",
+            "axiomatic"
+          ],
+          "terms": [],
+          "loci": "First Day; Third Day, on uniform and naturally accelerated motion",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "Knowing one fact through its causes opens up others.",
+          "note": "Gunners' reports say a shot carries farthest at forty-five degrees. Salviati says that knowing the cause also reveals facts perhaps never observed, such as equal ranges at angles equally above and below it. Sagredo prefers first-hand knowledge to another's word.",
+          "strands": [
+            "causes",
+            "limits"
+          ],
+          "terms": [],
+          "loci": "Fourth Day, after Proposition VII; Second Day; First Day",
+          "links": []
+        },
+        {
+          "idea": "beauty",
+          "weight": 2,
+          "stance": "Consonance pleases because its pulses strike the ear in order.",
+          "note": "Sagredo rejects string length as a sufficient ground for musical ratios. Salviati traces intervals to ratios of vibration frequency. Tones agree when their pulses reach the ear in commensurable numbers. Irregular pulses pain the ear, and pendulums can make such patterns visible.",
+          "strands": [
+            "form"
+          ],
+          "terms": [],
+          "loci": "First Day, closing discussion of strings and musical intervals",
+          "links": []
+        },
+        {
+          "idea": "logic",
+          "weight": 1,
+          "stance": "Logic tests arguments, but geometry teaches how to discover them.",
+          "note": "After the demonstrations on beams, Sagredo praises geometry as the most powerful instrument for training the mind. He and Simplicio agree that logic tests arguments already found. It does not teach their discovery, as geometry does.",
+          "strands": [
+            "new-method"
+          ],
+          "terms": [],
+          "loci": "Second Day, after the propositions on beams",
           "links": []
         }
       ]
@@ -4850,7 +4938,7 @@
           "idea": "mathematics",
           "weight": 2,
           "stance": "Geometry is the exact part of universal mechanics.",
-          "note": "Geometry is founded in mechanical practice and is that part of universal mechanics which demonstrates the art of measuring. The book uses synthetic geometry throughout, and offers mathematical principles on which reasoning in natural philosophy may rest.",
+          "note": "The Preface founds geometry in mechanical practice, as the part of universal mechanics that demonstrates measuring. Proofs are mainly geometrical and rest on limiting ratios. Newton also uses equations, converging series and approximations. Book III builds natural philosophy on these mathematical principles.",
           "strands": [
             "language-nature",
             "demonstration"
@@ -4927,6 +5015,80 @@
               "note": "Bacon's experimental philosophy gains the mathematics it lacked."
             }
           ]
+        },
+        {
+          "idea": "quantity",
+          "weight": 2,
+          "stance": "Quantities grow by continuous flux, and their ratios have limits.",
+          "note": "Book II, Lemma II treats quantities as variable, increasing or decreasing by a perpetual flux. Moments are their nascent beginnings, not small finite parts. Book I, Lemma I holds that ratios converging within any given difference become ultimately equal.",
+          "strands": [
+            "ratio",
+            "measure"
+          ],
+          "terms": [],
+          "loci": "Book I, Section I, Lemma I; Book II, Section II, Lemma II",
+          "links": []
+        },
+        {
+          "idea": "principle",
+          "weight": 2,
+          "stance": "Laws of motion are axioms confirmed by experiment.",
+          "note": "Newton sets down the three laws as axioms. The Scholium says mathematicians have received them and many experiments confirm them. Book III calls such principles mathematical rather than philosophical, and from them deduces the motions of the heavens.",
+          "strands": [
+            "axioms"
+          ],
+          "terms": [],
+          "loci": "Axioms, or Laws of Motion, with Scholium; Book III, Introduction and Prop. XIII",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "We know properties and motions, not inner substances.",
+          "note": "In bodies we see only figures and colours, and their real substance is unknown. True motions are hard to tell from apparent ones, but forces give evidence. The tension in a cord joining two globes can reveal their true motion.",
+          "strands": [
+            "limits",
+            "causes"
+          ],
+          "terms": [],
+          "loci": "Scholium to the Definitions; General Scholium",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Nature is simple and does nothing in vain.",
+          "note": "Rule I grounds economy of explanation in nature itself, which is pleased with simplicity. Rule II therefore assigns like effects to like causes, as with the light of a fire and of the sun. Rule III relies on nature's uniformity.",
+          "strands": [
+            "order"
+          ],
+          "terms": [],
+          "loci": "Book III, Rules of Reasoning in Philosophy, Rules I-III",
+          "links": []
+        },
+        {
+          "idea": "sense",
+          "weight": 1,
+          "stance": "Philosophy must look past sensible measures to things themselves.",
+          "note": "The parts of absolute space cannot be seen, so common life uses sensible measures instead. Philosophy must abstract from the senses. Later, Newton says the mutual gravitation of ordinary bodies is real though too weak for the senses to observe.",
+          "strands": [
+            "beyond"
+          ],
+          "terms": [],
+          "loci": "Scholium to the Definitions; Book III, Prop. VII, Cor. 1",
+          "links": []
+        },
+        {
+          "idea": "theology",
+          "weight": 1,
+          "stance": "Discourse about God from appearances belongs to natural philosophy.",
+          "note": "The General Scholium places reasoning about God within natural philosophy when it starts from appearances. Newton argues from contrivances and final causes. He also sets a limit: we do not know the substance of bodies, and much less that of God.",
+          "strands": [
+            "natural"
+          ],
+          "terms": [],
+          "loci": "Book III, General Scholium",
+          "links": []
         }
       ]
     },
@@ -5850,8 +6012,8 @@
         {
           "idea": "self",
           "weight": 2,
-          "stance": "A life is told as one vocation to learn.",
-          "note": "The defense takes the form of a life: childhood hunger for letters, entry into the convent as the least unsuitable state, years of solitary study without teacher or fellow students. The self presented is a mind with a vocation.",
+          "stance": "I fled myself and brought my worst enemy along.",
+          "note": "She tells her life from childhood study to the convent, chosen because she was averse to marriage. She hoped there to flee herself. Instead she brought herself along, with her inclination to study as her greatest enemy.",
           "strands": [
             "narrative",
             "inward"
@@ -5867,6 +6029,69 @@
               "note": "Confessional self-narrative is turned from sin and conversion to the defense of a mind."
             }
           ]
+        },
+        {
+          "idea": "knowledge",
+          "weight": 3,
+          "stance": "I study only to be less ignorant.",
+          "note": "She claims neither to write nor to teach by study, only to lessen her ignorance. Understanding Scripture also needs prayer and purity of life. Learning in arrogant minds is a sword in a madman's hands and has bred heresies.",
+          "strands": [
+            "ignorance",
+            "revelation",
+            "forbidden"
+          ],
+          "terms": [],
+          "loci": "Reply",
+          "links": []
+        },
+        {
+          "idea": "poetry",
+          "weight": 2,
+          "stance": "Verse is harmless; only its misuse is at fault.",
+          "note": "She defends her verses against those who blame them. The prophets, Scripture, the Church's hymns and the Virgin's Magnificat all use verse. Where poetry does harm, the fault lies with the bad practitioner and not with the art.",
+          "strands": [
+            "misused"
+          ],
+          "terms": [],
+          "loci": "Reply",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Envy hates whoever stands out and dims others.",
+          "note": "She explains persecution by envy and cites a maxim she gives to Machiavelli. The Pharisees hated Christ despite his beauty and miracles. People concede another's rank, wealth or beauty, but hardly a greater intellect. Envy is worse than pride wounded by rebuke.",
+          "strands": [
+            "envy"
+          ],
+          "terms": [],
+          "loci": "Reply",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "My inclination to study acts in me by necessity.",
+          "note": "Her drive toward letters began with the first light of reason. Neither others' reproofs nor her own reflections could stop it. Even asleep she argues and composes verses. Because it works by necessity, she claims no merit and accepts no blame.",
+          "strands": [
+            "essence"
+          ],
+          "terms": [],
+          "loci": "Reply",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Applause is more dangerous than slander.",
+          "note": "Slanders have pained her but never harmed her. Applause is riskier, because human weakness claims what belongs to God and steals his honor. Roman triumphs mixed insults and reminders of death with praise to steady the victor.",
+          "strands": [
+            "vanity",
+            "true"
+          ],
+          "terms": [],
+          "loci": "Reply",
+          "links": []
         }
       ]
     },
@@ -6432,6 +6657,81 @@
               "note": "Experience gives only what beasts have; necessary truths need reason and reflection."
             }
           ]
+        },
+        {
+          "idea": "infinity",
+          "weight": 2,
+          "stance": "Matter is actually divided without end.",
+          "note": "The ancients saw that matter can be divided infinitely. Leibniz adds that each portion is actually subdivided without end. Every particle therefore holds a world of living creatures. Living bodies are likewise machines in their smallest parts.",
+          "strands": [
+            "actual"
+          ],
+          "terms": [],
+          "loci": "§§64-67",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Eternal truths depend on God's understanding, not his will.",
+          "note": "Descartes held that eternal truths are arbitrary and depend on God's will. Leibniz rejects this. Necessary truths depend on God's understanding alone. Only contingent truths rest on his will, which chooses the best.",
+          "strands": [
+            "unchanging",
+            "divine"
+          ],
+          "terms": [],
+          "loci": "§46",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "Perfection comes from God, imperfection from the creature's limits.",
+          "note": "Created beings receive their perfections from the influence of God. Their imperfections come from their own nature, which cannot be without limits. This limitation belongs to being created and distinguishes creatures from God.",
+          "strands": [
+            "privation"
+          ],
+          "terms": [],
+          "loci": "§§41-42",
+          "links": []
+        },
+        {
+          "idea": "punishment",
+          "weight": 2,
+          "stance": "Sins bring their penalty through the order of nature.",
+          "note": "Nature and grace are in harmony, so sins carry their penalty through the mechanical structure of things. Good actions gain their rewards in the same way, though not always at once. Under God's government none goes unanswered.",
+          "strands": [
+            "divine"
+          ],
+          "terms": [],
+          "loci": "§§88-90",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Rational minds are images of God, not only mirrors.",
+          "note": "All souls mirror the universe, but rational minds are also images of its author. They can know the system of the universe and imitate its design. Each mind is like a small divinity in its own sphere.",
+          "strands": [
+            "image",
+            "rational"
+          ],
+          "terms": [],
+          "loci": "§§29-30; §83",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "Pure love takes pleasure in the happiness of the beloved.",
+          "note": "The closing section describes the good members of God's state. They love and imitate the author of all good and take pleasure in contemplating his perfections. They do their duty, trust Providence and rest content with what God brings about.",
+          "strands": [
+            "charity",
+            "devotion"
+          ],
+          "terms": [],
+          "loci": "§90",
+          "links": []
         }
       ]
     }
@@ -6984,6 +7284,26 @@
       "idea": "truth",
       "id": "sought",
       "label": "Truth sought rather than possessed"
+    },
+    {
+      "idea": "sense",
+      "id": "beyond",
+      "label": "Looking past what the senses measure"
+    },
+    {
+      "idea": "poetry",
+      "id": "misused",
+      "label": "Poetry is blameless, only its misuse at fault"
+    },
+    {
+      "idea": "emotion",
+      "id": "envy",
+      "label": "Envy of those who excel"
+    },
+    {
+      "idea": "infinity",
+      "id": "actual",
+      "label": "Matter actually divided without end"
     }
   ]
 }

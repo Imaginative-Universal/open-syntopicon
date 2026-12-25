@@ -484,8 +484,8 @@
         {
           "idea": "angel",
           "weight": 2,
-          "stance": "The separate intellects that move the spheres are the angels.",
-          "note": "Each heavenly sphere has a soul that desires and a separate intellect that is desired. These intellects are what revelation calls angels, ranked in a descending order. The last, the Active Intellect, gives forms to matter and intelligibles to human minds.",
+          "stance": "Angels are pure intellects and the souls moving the spheres.",
+          "note": "Pure intellects form the first rank of angels and celestial souls the second. Each sphere's soul moves it out of longing for its own intellect. The series ends in the Active Intellect, which pours intelligible contents into human souls.",
           "strands": [
             "intelligences",
             "hierarchy"
@@ -614,6 +614,105 @@
               "note": "The intellect that alone is separable becomes each person's surviving rational soul."
             }
           ]
+        },
+        {
+          "idea": "form",
+          "weight": 3,
+          "stance": "Form makes matter actual; there are no Platonic Ideas.",
+          "note": "Form is prior to matter and mediates its existence, together with a separate cause. Avicenna rejects Plato's Ideas: thinking an essence without matter does not prove it exists apart. A separate intelligence gives forms to matter once it is disposed.",
+          "strands": [
+            "immanent"
+          ],
+          "terms": [],
+          "loci": "Ilahiyyat II.4; VII.2-3; IX.5",
+          "links": []
+        },
+        {
+          "idea": "matter",
+          "weight": 2,
+          "stance": "Matter is pure receptivity and never exists without form.",
+          "note": "Dividing a continuous body destroys one continuity and produces others, so a substrate must receive both. This prime matter is only potential in itself. It cannot cause form. Whatever begins in time needs matter to bear its prior possibility.",
+          "strands": [
+            "potency"
+          ],
+          "terms": [],
+          "loci": "Ilahiyyat II.2-4; IV.2",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "God knows particulars universally, through himself as their cause.",
+          "note": "Human knowledge of material things is abstracted from them. God's knowledge precedes and produces things, as a builder's design does. Someone who knew all heavenly motions would know every eclipse without change. So God knows each individual timelessly, through its causes.",
+          "strands": [
+            "causes"
+          ],
+          "terms": [],
+          "loci": "Ilahiyyat III.8; VIII.6-7",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 2,
+          "stance": "The heavens move from love of the First.",
+          "note": "The immaterial mover moves a sphere without changing, as the beloved moves the lover. The sphere's soul longs to resemble the First, and its endless rotation is that imitation. God, knowing his own perfection, is himself the highest lover and beloved.",
+          "strands": [
+            "cosmic"
+          ],
+          "terms": [],
+          "loci": "Ilahiyyat VIII.7; IX.2-3",
+          "links": []
+        },
+        {
+          "idea": "definition",
+          "weight": 2,
+          "stance": "Definition states one essence; primary notions and God have none.",
+          "note": "Rational animal does not name a sum of two things. Man is the very animal that is rational. Being, thing and one can only be pointed to, since defining them is circular. Individuals cannot be defined, and God lacks genus and difference.",
+          "strands": [
+            "essence",
+            "genus",
+            "limits"
+          ],
+          "terms": [],
+          "loci": "Ilahiyyat I.5; V.7-9; VIII.4-5",
+          "links": []
+        },
+        {
+          "idea": "mathematics",
+          "weight": 2,
+          "stance": "Mathematical objects are accidents of things, not separate substances.",
+          "note": "Number is composed of units, and unity is an accident, so number is one too. Lines and surfaces exist only in bodies. The mind may consider them apart, but against Pythagoreans and Platonists this does not make them separate principles of nature.",
+          "strands": [
+            "abstraction"
+          ],
+          "terms": [],
+          "loci": "Ilahiyyat I.2-3; III.3-5; VII.2-3",
+          "links": []
+        },
+        {
+          "idea": "principle",
+          "weight": 2,
+          "stance": "Nothing lies between affirmation and negation; all proof rests here.",
+          "note": "This is the first true statement, to which all analysis returns. The metaphysician must defend it. The honest doubter has his difficulties solved. The sophist must admit that a word signifies something definite. The obstinate denier is answered with fire and blows.",
+          "strands": [
+            "first",
+            "axioms"
+          ],
+          "terms": [],
+          "loci": "Ilahiyyat I.8",
+          "links": []
+        },
+        {
+          "idea": "state",
+          "weight": 2,
+          "stance": "The lawgiver orders the city by ranks, marriage and law.",
+          "note": "The city has rulers, workers and guardians, each with an assigned place. Idleness, gambling and usury are forbidden, and a common fund serves general needs. Marriage is the lawgiver's first concern. The prophet's successor rules alone, and citizens must fight a usurper.",
+          "strands": [
+            "ideal"
+          ],
+          "terms": [],
+          "loci": "Ilahiyyat X.4-5",
+          "links": []
         }
       ]
     },
@@ -759,6 +858,91 @@
             "summum-bonum"
           ],
           "loci": "Proslogion 24-26",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 3,
+          "stance": "Desire the one good that contains every good.",
+          "note": "In chapter 1 the speaker longs to see God, the end for which he was made and has not reached. Chapter 25 tells those who seek many goods of soul and body to desire the one simple good, which suffices.",
+          "strands": [
+            "for-god"
+          ],
+          "terms": [],
+          "loci": "Proslogion 1; 25",
+          "links": []
+        },
+        {
+          "idea": "sin",
+          "weight": 2,
+          "stance": "All fell in the first man and lost God's sight.",
+          "note": "Chapter 1 laments that the first man's loss brought his descendants exile, blindness and death. Chapter 18 returns to this when the search falters. Anselm says he was conceived in darkness, and asks God to cleanse and heal his mind's eye.",
+          "strands": [
+            "original"
+          ],
+          "terms": [],
+          "loci": "Proslogion 1; 18",
+          "links": []
+        },
+        {
+          "idea": "one-many",
+          "weight": 2,
+          "stance": "Whatever has parts is not truly one.",
+          "note": "A thing made of parts is in some way plural and can be broken up, in fact or in thought. God cannot be. His life and wisdom are therefore not parts. Each is the whole of him, and so is each person of the Trinity.",
+          "strands": [
+            "simple"
+          ],
+          "terms": [],
+          "loci": "Proslogion 18; 23",
+          "links": []
+        },
+        {
+          "idea": "idea",
+          "weight": 2,
+          "stance": "Being in the understanding differs from being understood to exist.",
+          "note": "Chapter 2 uses the example of a painter. Before he paints, he has the picture in his understanding but does not yet understand it to exist. The distinction lets Anselm ask whether the greatest conceivable being could be in the understanding alone.",
+          "strands": [
+            "in-mind"
+          ],
+          "terms": [],
+          "loci": "Proslogion 2",
+          "links": []
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Thinking a word is not understanding the thing.",
+          "note": "Chapter 4 asks how the fool could say in his heart what cannot be thought. Anselm separates thinking the words from understanding the thing. One who understands what fire and water are cannot think fire is water. The fool only has the words.",
+          "strands": [
+            "signs"
+          ],
+          "terms": [],
+          "loci": "Proslogion 4",
+          "links": []
+        },
+        {
+          "idea": "power",
+          "weight": 2,
+          "stance": "Being able to do evil is weakness, not power.",
+          "note": "Chapter 7 asks how God can be omnipotent if he cannot lie or be corrupted. Anselm answers that such abilities are really impotence. God is more truly omnipotent because he can do nothing through lack of power.",
+          "strands": [
+            "for-good"
+          ],
+          "terms": [],
+          "loci": "Proslogion 7",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Humans were made to see God but lost that happiness.",
+          "note": "Chapter 1 says humans were created in God's image to remember, know and love him. They lost the blessedness they were made for and found misery instead. Vice has worn the image away, and only God can renew it.",
+          "strands": [
+            "image",
+            "fallen"
+          ],
+          "terms": [],
+          "loci": "Proslogion 1",
           "links": []
         }
       ]
@@ -1932,6 +2116,116 @@
             "ishq"
           ],
           "loci": "Guide III.51-52",
+          "links": []
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Metaphysics must come last, and only to the prepared few.",
+          "note": "The student proceeds from logic to mathematics, then physics, then metaphysics. Moral refinement is also required. Starting with metaphysics is like giving an infant solid food. The multitude is taught God's incorporeality on authority, while the deeper secrets are passed on by hints.",
+          "strands": [
+            "restricted",
+            "turning"
+          ],
+          "terms": [],
+          "loci": "Guide, Introduction; I.5; I.33-35; III.51",
+          "links": []
+        },
+        {
+          "idea": "matter",
+          "weight": 2,
+          "stance": "Matter is the source of all decay, defect and sin.",
+          "note": "Matter always lacks some form it could receive, so it never keeps one. Solomon's adulterous woman stands for this restlessness. Bodies perish through matter, not form. Human vices come from it too, and it screens the mind from God.",
+          "strands": [
+            "potency",
+            "evil"
+          ],
+          "terms": [],
+          "loci": "Guide, Introduction; I.17; III.8-9",
+          "links": []
+        },
+        {
+          "idea": "astronomy",
+          "weight": 2,
+          "stance": "Astronomy fits appearances but cannot reveal the heavens' nature.",
+          "note": "Epicycles and eccentrics predict eclipses accurately yet contradict Aristotle's physics. The astronomer therefore offers hypotheses, not the real structure of the spheres. Aristotle is reliable below the moon only. The unexplained variety of spheres and stars points to a Creator's design.",
+          "strands": [
+            "saving",
+            "spheres",
+            "heavens-declare"
+          ],
+          "terms": [],
+          "loci": "Guide II.4-11; II.19; II.22; II.24",
+          "links": []
+        },
+        {
+          "idea": "memory",
+          "weight": 2,
+          "stance": "Imagination misleads reason, yet serves as the organ of prophecy.",
+          "note": "Imagination combines sense impressions and pictures God and angels as bodies. The Kalam theologians wrongly make it the test of what is possible. Intellect must correct it. Yet when the senses rest, a perfect imagination receives true dreams and prophetic images.",
+          "strands": [
+            "deceiver",
+            "dream",
+            "image"
+          ],
+          "terms": [],
+          "loci": "Guide I.49; I.73; II.12; II.36-38",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "The Law uproots idolatry and leads toward inward worship.",
+          "note": "Maimonides studies Sabean star worship to explain obscure commandments as remedies against it. Prayer stands nearer the Law's aim than sacrifice. True worship needs correct notions of God. Commandments performed only with the limbs are like digging in the ground.",
+          "strands": [
+            "law",
+            "inner",
+            "superstition"
+          ],
+          "terms": [],
+          "loci": "Guide III.29-32; III.37; III.49; III.51",
+          "links": []
+        },
+        {
+          "idea": "cause",
+          "weight": 2,
+          "stance": "Every chain of causes ends in God, working through intermediaries.",
+          "note": "God is the efficient, formal and final cause of the universe. He acts through Intelligences, spheres and elements, so prophets may omit the intermediate causes. Maimonides opposes the Kalam view that God recreates every accident each instant and that natural causation is mere habit.",
+          "strands": [
+            "first-cause",
+            "four-causes",
+            "final"
+          ],
+          "terms": [],
+          "loci": "Guide I.69; I.73; II.4; II.12; II.48",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Intellect makes us human, but the universe is not ours.",
+          "note": "The image of God in Genesis means intellect, not bodily shape. Someone without this form is an animal in human shape. Yet man ranks far below the spheres and Intelligences, and the measured size of the heavens shows they do not exist for him.",
+          "strands": [
+            "image",
+            "rational",
+            "limits"
+          ],
+          "terms": [],
+          "loci": "Guide I.1; I.7; III.12-14; III.54",
+          "links": []
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "Bodily desires must be reduced to what necessity requires.",
+          "note": "Eating, drinking and sex should serve need, not pleasure. The laws on forbidden unions, vows and circumcision train this restraint. Maimonides still invokes the golden mean and says the Law avoids a hermit's excesses. Weakened passion leaves the intellect freer to know God.",
+          "strands": [
+            "ascetic",
+            "self-mastery",
+            "mean"
+          ],
+          "terms": [],
+          "loci": "Guide II.39; III.8; III.33; III.48-49; III.51",
           "links": []
         }
       ]
@@ -3855,6 +4149,111 @@
           "terms": [],
           "loci": "Muqaddimah ch. 1, sixth prefatory discussion; ch. 6",
           "links": []
+        },
+        {
+          "idea": "habit",
+          "weight": 3,
+          "stance": "Repeated acts give the soul a second nature.",
+          "note": "An act done once leaves a passing quality. Repetition turns it into a state, then a rooted faculty. Crafts, speech, virtue and faith are all formed this way. A soul already colored by one skill rarely masters a second equally well.",
+          "strands": [
+            "second-nature",
+            "practice",
+            "virtue"
+          ],
+          "terms": [],
+          "loci": "Muqaddimah ch. 2 (character); ch. 5 (crafts); ch. 6 (kalam, teaching, language)",
+          "links": []
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Language is a skill gained by practice, like a craft.",
+          "note": "Arabs seemed to speak correctly by instinct, but they had learned by hearing. Contact with foreigners corrupted their speech, so grammar arose to protect understanding of scripture. Knowing its rules is not speaking well. Memorizing and imitating old models forms the skill.",
+          "strands": [
+            "signs",
+            "use"
+          ],
+          "terms": [],
+          "loci": "Muqaddimah ch. 6 (sections on grammar, the Arabic language, taste and poetry)",
+          "links": []
+        },
+        {
+          "idea": "cause",
+          "weight": 2,
+          "stance": "Events have ordered causes, and all causes end in God.",
+          "note": "Social events are explained by causes, as the Barmakids fell because they seized the caliph's authority. Victory often turns on hidden causes. Yet how a cause produces its effect is known only through customary experience, and every chain leads back to God, the sole agent.",
+          "strands": [
+            "historical",
+            "first-cause",
+            "habit"
+          ],
+          "terms": [],
+          "loci": "Muqaddimah, Introduction; ch. 3 (on war); ch. 6 (on kalam",
+          "links": []
+        },
+        {
+          "idea": "progress",
+          "weight": 2,
+          "stance": "Settled civilization is the peak where decline begins.",
+          "note": "Peoples move from bare necessity in the countryside to comfort and luxury in cities. Crafts and sciences grow with this movement. Luxury then multiplies wants, raises expenses and corrupts character. City life is the limit of advance, and decay follows as in a living body.",
+          "strands": [
+            "corrupts",
+            "decline",
+            "knowledge"
+          ],
+          "terms": [],
+          "loci": "Muqaddimah ch. 2; ch. 4 (on sedentary culture as the goal of civilization)",
+          "links": []
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "Crafts are learned skills that grow with city life.",
+          "note": "A craft is an acquired capacity for work guided by thought, best learned by watching a master. Demand, wealth and the ruling dynasty's purchases bring crafts to perfection. Building, weaving, midwifery, writing and song are surveyed. Song appears last and disappears first.",
+          "strands": [
+            "techne",
+            "useful-fine"
+          ],
+          "terms": [],
+          "loci": "Muqaddimah ch. 5",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Revealed law serves human welfare here and hereafter.",
+          "note": "Rational codes serve only this world, while revealed law also serves the next. Its rulings have purposes, including preserving religion, intellect, life, offspring and property. Jurists draw them from Quran, Sunna, consensus and analogy. Without a strong party to enforce it, law has no effect.",
+          "strands": [
+            "divine"
+          ],
+          "terms": [],
+          "loci": "Muqaddimah ch. 3 (caliphate, injustice)",
+          "links": []
+        },
+        {
+          "idea": "race",
+          "weight": 2,
+          "stance": "Climate, not Ham's curse, explains skin color.",
+          "note": "The tale that Noah's curse blackened Ham's descendants is rejected, since heat causes dark skin and traits change with place over generations. Yet peoples of the extreme climates, Black Africans and Slavs among them, are described as close to beasts, partly on hearsay.",
+          "strands": [
+            "dehumanize"
+          ],
+          "terms": [],
+          "loci": "Muqaddimah ch. 1, second and third prefatory discussions; ch. 2",
+          "links": []
+        },
+        {
+          "idea": "theology",
+          "weight": 2,
+          "stance": "Theology defends revealed dogma and does not discover it.",
+          "note": "Kalam takes the articles of faith from revelation and uses rational proofs against innovators. Al-Ashari held a middle path between likening God to creatures and denying his attributes. Later theologians wrongly merged it with philosophy. With heretics gone, students no longer need it.",
+          "strands": [
+            "sacred",
+            "harmonized"
+          ],
+          "terms": [],
+          "loci": "Muqaddimah ch. 6 (on kalam; on ambiguous verses; on metaphysics)",
+          "links": []
         }
       ]
     },
@@ -4292,6 +4691,111 @@
           ],
           "terms": [],
           "loci": "City of Ladies III.3-III.10",
+          "links": []
+        },
+        {
+          "idea": "virtue",
+          "weight": 3,
+          "stance": "Men demand of women a constancy they lack themselves.",
+          "note": "Men call women frail yet demand more constancy from them than they show themselves. Rectitude defines inconstancy as acting against reason. She sets Nero and other emperors against Griselda and Florence. Christine ends by asking women to grow humbler as their virtues increase.",
+          "strands": [
+            "hypocrisy",
+            "unity"
+          ],
+          "terms": [],
+          "loci": "Part I, Justice's speech; Part II, the emperors, Griselda and Florence; Part III",
+          "links": []
+        },
+        {
+          "idea": "love",
+          "weight": 3,
+          "stance": "Women love faithfully, but illicit passion ruins them.",
+          "note": "Hypsicratea cuts her hair and follows her husband to war. Xanthippe reveres the old Socrates. Lisabetta's grief for her murdered lover keeps growing. Rectitude still warns that illicit passion harms body, goods, honour and soul. Christine's closing address tells women to flee it.",
+          "strands": [
+            "marriage",
+            "madness",
+            "illusion"
+          ],
+          "terms": [],
+          "loci": "Part II, the faithful wives and the constant lovers; Part III, conclusion",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Women were wronged because no one answered their accusers.",
+          "note": "Reason says an unjust case can be won when no one contests it. Lady Justice declares that friendship, pity and threats never move her. Rectitude argues that writers claiming to serve the common good should have warned women against men too.",
+          "strands": [
+            "due",
+            "denied"
+          ],
+          "terms": [],
+          "loci": "Part I, speeches of the three ladies; Part II, on Ovid and the common good",
+          "links": []
+        },
+        {
+          "idea": "opinion",
+          "weight": 2,
+          "stance": "Slander of women springs from men's passions, not from truth.",
+          "note": "Christine finds philosophers and poets agreeing that women are vicious, and she believes them. Reason rebukes her for trusting the opinions of others. She traces old men's attacks to frustrated appetite and envy of the young. Rectitude adds that women did not write these books.",
+          "strands": [
+            "passion",
+            "vs-knowledge"
+          ],
+          "terms": [],
+          "loci": "Part I, opening and Reason's answers; Part II, on marriage",
+          "links": []
+        },
+        {
+          "idea": "prophecy",
+          "weight": 2,
+          "stance": "God has often revealed his secrets through women.",
+          "note": "Rectitude says God gave the ten Sibyls, though pagan, prophecy equal to or greater than that of his prophets. Erythraea foretold Christian mysteries plainly, where the prophets used figures. Cassandra foretold Troy's ruin and was mocked. Hector died after scorning Andromache's warning.",
+          "strands": [
+            "prophet",
+            "ignored"
+          ],
+          "terms": [],
+          "loci": "Part II, the Sibyls, Cassandra, Queen Basine and Andromache",
+          "links": []
+        },
+        {
+          "idea": "sign",
+          "weight": 2,
+          "stance": "Fables and images must be read for hidden meaning.",
+          "note": "Reason says poets often mean the opposite of what they say, so attacks on women can be read in reverse. Christine digs with the pickaxe of inquiry and builds with a trowel. Minerva's statue signifies wisdom and knighthood. Medusa's fable signifies a beauty that held beholders fast.",
+          "strands": [
+            "allegory"
+          ],
+          "terms": [],
+          "loci": "Part I, Reason's first speech, the building and Minerva; Part II, Medusa",
+          "links": []
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "Force cannot reach the spirit, though subjection may sometimes help.",
+          "note": "The Amazons resolve to rule themselves without men. Saint Christine tells her father he can torment her flesh but not touch her spirit. Lucy says the soul is not defiled without consent. Yet the conclusion tells wives that freedom from subjection is not always best.",
+          "strands": [
+            "self-rule",
+            "inner",
+            "licence"
+          ],
+          "terms": [],
+          "loci": "Part I, the Amazons; Part III, Saint Lucy, Saint Christine and the conclusion",
+          "links": []
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Women's speech is God's gift and deserves trust.",
+          "note": "Reason answers mockery of women's talk by recalling that Christ chose a woman to announce his resurrection. Carmentis invents the Latin letters, which preserve deeds and join distant friends. Saint Christine speaks more clearly after a tyrant has her tongue cut out.",
+          "strands": [
+            "origin",
+            "power"
+          ],
+          "terms": [],
+          "loci": "Part I, Reason's answers and Carmentis; Part III, Saint Christine",
           "links": []
         }
       ]
@@ -6870,6 +7374,16 @@
       "idea": "truth",
       "id": "troth",
       "label": "Keeping one's word"
+    },
+    {
+      "idea": "one-many",
+      "id": "simple",
+      "label": "What is truly one has no parts"
+    },
+    {
+      "idea": "idea",
+      "id": "in-mind",
+      "label": "Being in the mind and being in reality"
     }
   ]
 }

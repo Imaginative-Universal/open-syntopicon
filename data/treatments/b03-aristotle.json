@@ -547,7 +547,7 @@
           "idea": "quantity",
           "weight": 2,
           "stance": "Magnitude, motion and time are continuous, divisible without end.",
-          "note": "Nothing continuous is made of indivisibles: a line is not made of points, nor time of nows. Whatever moves has already moved. Zeno's Achilles and arrow fail because time, like length, is infinitely divisible, though not infinite in extent.",
+          "note": "A line is not made of points, nor time of instants. Zeno's arrow fails because it assumes time is composed of instants. His Achilles fails because endless division of a finite distance does not prevent overtaking. Number, by contrast, has a least unit.",
           "strands": [
             "continuous-discrete"
           ],
@@ -639,6 +639,107 @@
             "tyche"
           ],
           "loci": "II.8, 198b16-199a8",
+          "links": []
+        },
+        {
+          "idea": "principle",
+          "weight": 2,
+          "stance": "First principles are underived, finite in number, and not proved.",
+          "note": "Everything comes from the principles, and they come from nothing else. They are neither one nor infinite. A science cannot argue with someone who denies its principles. Book VIII calls it bad judgement to demand proof that motion exists.",
+          "strands": [
+            "first",
+            "origin"
+          ],
+          "terms": [],
+          "loci": "I.2; I.5-7; VIII.1; VIII.3",
+          "links": []
+        },
+        {
+          "idea": "form",
+          "weight": 2,
+          "stance": "Form is a thing's nature more than its matter is.",
+          "note": "A thing is more properly called what it is when it has reached fulfilment. Natural form is separable only in statement. Believers in separate Forms wrongly detach natural things from matter. Every mover carries a form, as a man begets a man.",
+          "strands": [
+            "immanent"
+          ],
+          "terms": [],
+          "loci": "II.1-2; III.2",
+          "links": []
+        },
+        {
+          "idea": "being",
+          "weight": 2,
+          "stance": "Being has many senses, and substance underlies the rest.",
+          "note": "Quantity and quality are predicated of substance, which alone is independent. Against Parmenides, not-being need not be absolute. A thing comes to be from privation, which is not-being in a qualified sense. This answers those who denied all becoming.",
+          "strands": [
+            "substance",
+            "many-senses",
+            "nothing"
+          ],
+          "terms": [],
+          "loci": "I.2-3; I.7-8; III.1; V.1",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "We know a thing when we grasp its primary causes.",
+          "note": "Inquiry starts from what is clearer to us and moves to what is clearer by nature. A learner knows potentially in one sense, an idle knower in another. Coming to understand is the intellect settling into rest, not a motion.",
+          "strands": [
+            "causes",
+            "use"
+          ],
+          "terms": [],
+          "loci": "I.1; II.3; VII.3; VIII.4",
+          "links": []
+        },
+        {
+          "idea": "astronomy",
+          "weight": 2,
+          "stance": "Only circular motion can be single, continuous and eternal.",
+          "note": "Motion on a straight line must stop before turning back. A rotating sphere has no such break and keeps the same place. Its regular motion best measures time. The first mover is placed at the circumference, where motion is quickest.",
+          "strands": [
+            "spheres"
+          ],
+          "terms": [],
+          "loci": "IV.14; VIII.8-10",
+          "links": []
+        },
+        {
+          "idea": "one-many",
+          "weight": 2,
+          "stance": "The same thing can be one and also many.",
+          "note": "Against those who make all being one, a thing may have several attributes, or be one potentially and many actually. Continuous things are one because their touching limits become one. A motion is strictly one when its subject, kind and time are one.",
+          "strands": [
+            "whole"
+          ],
+          "terms": [],
+          "loci": "I.2; III.6; V.3-4",
+          "links": []
+        },
+        {
+          "idea": "mathematics",
+          "weight": 2,
+          "stance": "Mathematicians separate figures from motion in thought, without error.",
+          "note": "The mathematician studies the surfaces and lines of physical bodies, but apart from motion. No falsity results. Denying an actual infinite does not harm the science, since proofs need only finite lines extended as far as one wishes.",
+          "strands": [
+            "abstraction"
+          ],
+          "terms": [],
+          "loci": "II.2; III.7",
+          "links": []
+        },
+        {
+          "idea": "same-other",
+          "weight": 1,
+          "stance": "Things the same in subject may differ in definition.",
+          "note": "Teaching and learning share one motion but are not the same in definition. The now is one in its subject and different in succession. A shared name can hide differences, so a pen, a wine and a note cannot be compared in sharpness.",
+          "strands": [
+            "identity",
+            "analogy"
+          ],
+          "terms": [],
+          "loci": "III.3; IV.11; VII.4",
           "links": []
         }
       ]
@@ -863,6 +964,103 @@
             "doxa"
           ],
           "loci": "II.6, 1383b12-1385a15",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 3,
+          "stance": "Equity is justice that goes beyond the written law.",
+          "note": "Justice assigns each his due in conformity with law. Equity supplies what general rules omit. Wrongdoing requires a voluntary agent, and people do wrong when they expect to escape detection or penalty, or to gain more than they lose.",
+          "strands": [
+            "due",
+            "natural"
+          ],
+          "terms": [],
+          "loci": "I.9; I.12-14; II.23",
+          "links": []
+        },
+        {
+          "idea": "virtue",
+          "weight": 3,
+          "stance": "Virtue is a power of providing and preserving good things.",
+          "note": "For the speaker who praises, virtue is a faculty of conferring benefits. Justice, courage and self-control are among its parts. The greatest virtues are those most useful to others. Deeds are signs of character, and speech shows character by revealing moral purpose.",
+          "strands": [
+            "benefit"
+          ],
+          "terms": [],
+          "loci": "I.9; III.16",
+          "links": []
+        },
+        {
+          "idea": "pleasure",
+          "weight": 2,
+          "stance": "Pleasure is a perceptible return to the soul's natural state.",
+          "note": "Aristotle assumes this definition for the orator's use. Pleasure lies in present sensation, memory or hope. Habit, honor and imitation all please. Even anger carries pleasure, because the angry person hopes for revenge and pictures it.",
+          "strands": [
+            "return"
+          ],
+          "terms": [],
+          "loci": "I.11; II.2",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "The good is what is desirable for its own sake.",
+          "note": "Book I gives the adviser accepted tests of what is good and which good is greater. Ends outrank means. What more people desire, or the wise prefer, counts as greater. Later the useful is good for oneself, the noble good absolutely.",
+          "strands": [
+            "end"
+          ],
+          "terms": [],
+          "loci": "I.6-7; II.13",
+          "links": []
+        },
+        {
+          "idea": "judgment",
+          "weight": 2,
+          "stance": "Persuasive speech aims at a judgment, and feeling alters judgment.",
+          "note": "Whoever is to be persuaded is a judge, even a spectator. Things appear different to those who love or hate. Well-made laws should therefore leave judges little to decide, since verdicts are hasty and swayed by feeling.",
+          "strands": [
+            "practical"
+          ],
+          "terms": [],
+          "loci": "I.1; II.1; II.18",
+          "links": []
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "Persuasion can be made an art, but art must hide.",
+          "note": "Some people persuade by habit or chance. Studying why they succeed yields a system. In Book III the speaker must conceal his art, because what seems natural persuades and evident artifice arouses suspicion. Voice, features and words should not all match.",
+          "strands": [
+            "techne"
+          ],
+          "terms": [],
+          "loci": "I.1; III.2; III.7",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "Easy learning is naturally pleasant to everyone.",
+          "note": "Metaphors and smart sayings please because they teach quickly. Surprise makes the hearer more aware of having learned, as in riddles and wordplay. The speaker also needs knowledge: without the facts of his subject he has nothing to argue from.",
+          "strands": [
+            "pleasant"
+          ],
+          "terms": [],
+          "loci": "II.22; III.10-11",
+          "links": []
+        },
+        {
+          "idea": "will",
+          "weight": 1,
+          "stance": "Guilt lies in the purpose, not in the bare act.",
+          "note": "Voluntary acts are done knowingly and without compulsion. Premeditated acts are a narrower class. Terms such as theft and outrage imply a purpose, so an admitted act may still be disputed. We deliberate only about what lies in our power.",
+          "strands": [
+            "choice"
+          ],
+          "terms": [],
+          "loci": "I.4; I.10; I.13",
           "links": []
         }
       ]
@@ -1369,6 +1567,91 @@
           ],
           "loci": "III.6, 430a26-b30",
           "links": []
+        },
+        {
+          "idea": "cause",
+          "weight": 3,
+          "stance": "Soul causes the living body as mover, end and substance.",
+          "note": "Soul is cause of the living body in three senses: source of motion, end and substance. Fire only assists in nutrition and growth. Nature acts for a purpose, using breath and tongue for both survival and living well.",
+          "strands": [
+            "four-causes",
+            "final"
+          ],
+          "terms": [],
+          "loci": "II.4; II.8; III.12",
+          "links": []
+        },
+        {
+          "idea": "change",
+          "weight": 2,
+          "stance": "Perceiving makes actual what the sense already is potentially.",
+          "note": "Motion is an incomplete actuality, brought about by an agent already actual. The sense organ is potentially like its object and becomes actually like it. Exercising sense or knowledge is not ordinary alteration, just as a builder is not altered by building.",
+          "strands": [
+            "potency-act"
+          ],
+          "terms": [],
+          "loci": "II.5; II.11; III.2; III.7",
+          "links": []
+        },
+        {
+          "idea": "form",
+          "weight": 2,
+          "stance": "Form is the actuality that makes matter a determinate thing.",
+          "note": "Matter is potentiality and form is actuality. An eye without sight is an eye in name only. Flesh, like the snub-nosed, is a particular form in a particular matter. The thinking soul is a place of forms, but holds them only potentially.",
+          "strands": [
+            "immanent"
+          ],
+          "terms": [],
+          "loci": "II.1-2; III.4; III.8",
+          "links": []
+        },
+        {
+          "idea": "element",
+          "weight": 2,
+          "stance": "Soul is not composed of the elements it knows.",
+          "note": "Empedocles and Plato built soul from the elements so that like could know like. Aristotle replies that elements alone cannot explain knowledge of bone or man, which depend on proportion. The theory would also make God the least intelligent of beings.",
+          "strands": [
+            "four"
+          ],
+          "terms": [],
+          "loci": "I.2; I.5; III.13",
+          "links": []
+        },
+        {
+          "idea": "reasoning",
+          "weight": 2,
+          "stance": "Practical reasoning calculates toward an end and measures goods.",
+          "note": "Practical intellect differs from speculative intellect by its end. Deliberation weighs actions by a single standard and combines many images into one. The particular judgment moves to action more than the universal does. In incontinence, appetite prevails over rational wish.",
+          "strands": [
+            "practical"
+          ],
+          "terms": [],
+          "loci": "III.7; III.10-11",
+          "links": []
+        },
+        {
+          "idea": "pleasure",
+          "weight": 2,
+          "stance": "Pleasure and pain are sense responding to good and bad.",
+          "note": "Sense is a kind of proportion, so sensible things please when they fall within it, and excess pains or destroys. Feeling pleasure or pain resembles affirming or denying, and leads to pursuit or avoidance. Whatever has sensation has both, and therefore desire.",
+          "strands": [
+            "sensed"
+          ],
+          "terms": [],
+          "loci": "II.2; III.2; III.7; III.11",
+          "links": []
+        },
+        {
+          "idea": "one-many",
+          "weight": 1,
+          "stance": "Soul and body are one, as wax and imprint are.",
+          "note": "Asking whether soul and body are one is needless, since matter and its actuality are one. Segments of divided plants and insects each keep all the soul's parts. The faculty that tells sweet from white is, like a point, both one and divisible.",
+          "strands": [
+            "whole"
+          ],
+          "terms": [],
+          "loci": "I.5; II.1; III.2",
+          "links": []
         }
       ]
     },
@@ -1732,6 +2015,107 @@
             "stoicheion"
           ],
           "loci": "V.3, 1014a26-b15; VII.17, 1041b11-33",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "To know a thing is to grasp its cause.",
+          "note": "Knowledge is of universals, yet substances are individuals. This makes first principles seem either unknowable or not substances. Book XIII answers that potential knowledge is of the universal and indefinite, while actual knowledge is of a definite object.",
+          "strands": [
+            "causes"
+          ],
+          "terms": [],
+          "loci": "I.1; II.2; III.6; VII.1; XIII.10",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "The good is an end and belongs to first principles.",
+          "note": "An infinite series of ends would destroy the good and all action. Book XII compares the universe to an army, whose good lies in its order but more in its leader. Nothing bad exists among eternal things.",
+          "strands": [
+            "end"
+          ],
+          "terms": [],
+          "loci": "I.2; II.2; IX.9; XII.10; XIV.4",
+          "links": []
+        },
+        {
+          "idea": "dialectic",
+          "weight": 2,
+          "stance": "Inquiry must first work through the difficulties on both sides.",
+          "note": "Book III sets out opposing arguments, since no one can untie an unknown knot. Book IV says dialectic tests where philosophy claims to know. Refutation still serves philosophy: whoever denies non-contradiction is answered once he says something meaningful.",
+          "strands": [
+            "elenchus",
+            "probable"
+          ],
+          "terms": [],
+          "loci": "III.1; IV.2; IV.4-5; XI.5",
+          "links": []
+        },
+        {
+          "idea": "necessity",
+          "weight": 2,
+          "stance": "The necessary cannot be otherwise, but not everything is necessary.",
+          "note": "Book V distinguishes compulsion, demonstration and the simple, which is necessary in the primary sense. The first mover exists necessarily. Yet some causal chains start from a fresh point, and a thing able to walk may not walk.",
+          "strands": [
+            "necessary-being",
+            "contingent",
+            "logical"
+          ],
+          "terms": [],
+          "loci": "V.5; VI.2-3; IX.3; XI.8; XII.7",
+          "links": []
+        },
+        {
+          "idea": "chance",
+          "weight": 2,
+          "stance": "The accidental is real but has no definite cause.",
+          "note": "The accidental happens neither always nor for the most part, so no science studies it. Matter that can be otherwise makes it possible. Luck is an accidental cause in events usually brought about by will. Reason and nature are prior to it.",
+          "strands": [
+            "accident"
+          ],
+          "terms": [],
+          "loci": "V.30; VI.2-3; XI.8",
+          "links": []
+        },
+        {
+          "idea": "soul",
+          "weight": 2,
+          "stance": "Soul is the substance and form of a living body.",
+          "note": "A human being is a compound, with soul as primary substance and body as matter. No extra bond is needed to join them. A dead finger is a finger only in name. Reason alone may perhaps survive the compound.",
+          "strands": [
+            "form-of-body"
+          ],
+          "terms": [],
+          "loci": "V.8; VII.10-11; VIII.3; VIII.6; XII.3",
+          "links": []
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "Art makes things from a form in the maker's soul.",
+          "note": "A house comes from the house in the builder's mind. The physician reasons back from health to a first step he can take. Because art works by a rational account, medicine can produce both health and disease, while heat only heats.",
+          "strands": [
+            "techne"
+          ],
+          "terms": [],
+          "loci": "VII.7; IX.2; XII.3",
+          "links": []
+        },
+        {
+          "idea": "same-other",
+          "weight": 2,
+          "stance": "Difference, unlike mere otherness, requires something shared.",
+          "note": "Things different in species share a genus that is itself varied in each. Only contrariety in the formula makes such a difference, not contrariety in matter. So Callias and Socrates differ in matter but are the same in form.",
+          "strands": [
+            "kinds",
+            "identity",
+            "analogy"
+          ],
+          "terms": [],
+          "loci": "V.9; VII.8; X.3; X.8-9",
           "links": []
         }
       ]
@@ -3235,6 +3619,26 @@
       "idea": "knowledge",
       "id": "use",
       "label": "Having knowledge and using it"
+    },
+    {
+      "idea": "virtue",
+      "id": "benefit",
+      "label": "Virtue as the power to confer benefits"
+    },
+    {
+      "idea": "pleasure",
+      "id": "return",
+      "label": "Pleasure as return to a natural state"
+    },
+    {
+      "idea": "knowledge",
+      "id": "pleasant",
+      "label": "Learning as a natural pleasure"
+    },
+    {
+      "idea": "pleasure",
+      "id": "sensed",
+      "label": "Pleasure as the sense's response to good"
     }
   ]
 }

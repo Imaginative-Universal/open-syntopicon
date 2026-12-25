@@ -3518,6 +3518,107 @@
      "terms": [],
      "loci": "ch. 15 §9",
      "links": []
+    },
+    {
+     "idea": "liberty",
+     "weight": 2,
+     "stance": "The worker is free to sell himself and forced to.",
+     "note": "The wage worker owns his labor-power and lacks all means to use it. Contract hides his dependence on the capitalist class. Legal limits on the working day give him some time of his own. Freely associated producers would control production by plan.",
+     "strands": [
+      "emancipation",
+      "under-law"
+     ],
+     "terms": [],
+     "loci": "ch. 1 §4; ch. 6; ch. 10 §7; ch. 23; ch. 26",
+     "links": []
+    },
+    {
+     "idea": "opposition",
+     "weight": 2,
+     "stance": "Capitalism develops through contradictions and the struggle of classes.",
+     "note": "Each commodity contains an opposition of use value and value, which exchange turns into commodity and money. Sale and purchase split apart, and crisis reasserts their unity. In production, capitalist and worker face each other as classes and fight over hours and wages.",
+     "strands": [
+      "dialectical",
+      "class"
+     ],
+     "terms": [],
+     "loci": "ch. 1 §3; ch. 3 §2; ch. 10 §1; ch. 13; ch. 21",
+     "links": []
+    },
+    {
+     "idea": "relation",
+     "weight": 2,
+     "stance": "Capital is a social relation between persons, not a thing.",
+     "note": "Wakefield found in the colonies that means of production are not capital without dependent wage workers. Marx applies the point widely. Value appears only between commodities. A man is king only because others are subjects. Flax becomes capital without one fibre changing.",
+     "strands": [
+      "social",
+      "internal"
+     ],
+     "terms": [],
+     "loci": "ch. 1 §3 and notes; ch. 16; ch. 30; ch. 33",
+     "links": []
+    },
+    {
+     "idea": "progress",
+     "weight": 2,
+     "stance": "Capitalist progress ruins workers yet prepares a higher society.",
+     "note": "Manufacture is both a necessary advance and a refined method of exploitation. Progress in capitalist agriculture robs the laborer and the soil. Yet a form of production dissolves only through its own antagonisms, and accumulation creates the material basis of a higher society.",
+     "strands": [
+      "dialectical",
+      "doubted"
+     ],
+     "terms": [],
+     "loci": "ch. 14 §5; ch. 15 §9-10; ch. 24 §3; ch. 25 §5; ch. 32",
+     "links": []
+    },
+    {
+     "idea": "science",
+     "weight": 2,
+     "stance": "Science must find the hidden relations behind economic appearances.",
+     "note": "Marx compares the analysis of competition to astronomy, which explains apparent motions by real ones. Wages look like payment for all labor and hide the unpaid part. Vulgar economy clings to such appearances. Classical economy came near the truth without knowing it.",
+     "strands": [
+      "hidden"
+     ],
+     "terms": [],
+     "loci": "ch. 11; ch. 12; ch. 19",
+     "links": []
+    },
+    {
+     "idea": "necessity",
+     "weight": 2,
+     "stance": "Competition imposes capital's laws on every capitalist and worker.",
+     "note": "The capitalist must extend hours, adopt new methods and accumulate, whatever his own will. Marx calls him a wheel in the social mechanism. The worker submits to the dull compulsion of economic relations. Direct force is then used only exceptionally.",
+     "strands": [
+      "compulsion"
+     ],
+     "terms": [],
+     "loci": "ch. 10 §5; ch. 12; ch. 24 §3; ch. 28",
+     "links": []
+    },
+    {
+     "idea": "power",
+     "weight": 2,
+     "stance": "Capital turns workers' collective power into command over them.",
+     "note": "Cooperation creates a new collective power that capital does not pay for. It appears as capital's own. Managers and foremen direct workers like an army. In the factory the owner legislates privately and enforces his code with fines instead of the lash.",
+     "strands": [
+      "in-concert",
+      "disciplinary"
+     ],
+     "terms": [],
+     "loci": "ch. 11; ch. 13; ch. 15 §4; ch. 25 §3",
+     "links": []
+    },
+    {
+     "idea": "nature",
+     "weight": 2,
+     "stance": "Capitalist relations are products of history, not laws of nature.",
+     "note": "Economists call bourgeois institutions natural and all others artificial. Marx answers that value is purely social and that propertyless workers were produced by history. What is lasting is the exchange of matter between man and nature, which capitalist farming and town growth disturb.",
+     "strands": [
+      "convention"
+     ],
+     "terms": [],
+     "loci": "ch. 1 §2-4 and notes; ch. 6; ch. 15 §10; ch. 16; ch. 31",
+     "links": []
     }
    ]
   },
@@ -6589,6 +6690,11 @@
    "idea": "good",
    "id": "simplicity",
    "label": "No greatness without goodness"
+  },
+  {
+   "idea": "science",
+   "id": "hidden",
+   "label": "Science finds what appearances conceal"
   }
  ]
 }

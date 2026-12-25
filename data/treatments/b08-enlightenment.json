@@ -839,7 +839,7 @@
           "idea": "man",
           "weight": 2,
           "stance": "Climate and institutions shape the character of peoples.",
-          "note": "Cold air tightens the body's fibres and heat relaxes them, as a frozen sheep's tongue shows under the microscope. Northern peoples are thus vigorous and bold, southern ones sensitive and passive. Good legislators oppose the vices of the climate, bad ones favor them.",
+          "note": "Cold strengthens the body's fibres and makes northern peoples brave and frank. Heat makes southern ones timid. A frozen sheep's tongue shows cold sheltering the nerves and dulling sensation. Good legislators oppose the vices of climate, as China's did.",
           "strands": [
             "historical"
           ],
@@ -908,7 +908,7 @@
           "idea": "war",
           "weight": 1,
           "stance": "Only self-preservation gives a state the right of war.",
-          "note": "States, like men, may kill in natural defence, so the right of war derives from necessity and strict justice. Conquest carries a duty to preserve the conquered, never a right to destroy or enslave them. Between trading nations the natural effect of commerce is peace.",
+          "note": "The right of war derives from necessity and strict justice, never from a prince's glory. Conquest aims at preservation. It permits servitude only as a temporary necessity, after which the conquered must be freed. Trade naturally leads nations to peace.",
           "strands": [
             "just"
           ],
@@ -951,6 +951,106 @@
               "note": "The war of all against all is denied to the first men and placed after society forms."
             }
           ]
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "The spirit of a legislator should be moderation.",
+          "note": "Book XXIX declares that proving this is the aim of the whole work. Political good, like moral good, lies between two extremes. Rome's severe usury laws show excess producing evil. Even the highest refinement of reason is not always desirable.",
+          "strands": [
+            "mean"
+          ],
+          "terms": [],
+          "loci": "XI.6; XXII.21-22; XXIX.1-2",
+          "links": []
+        },
+        {
+          "idea": "equality",
+          "weight": 2,
+          "stance": "True equality means obeying and commanding only one's equals.",
+          "note": "Men are born equal but lose this in society and recover it only through laws. A democracy must guard equal land division by rules on dowries, gifts and succession. Where exact equality is impossible, taxes should burden the rich and relieve the poor.",
+          "strands": [
+            "natural",
+            "conditions"
+          ],
+          "terms": [],
+          "loci": "V.5; VIII.3; XV.7",
+          "links": []
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Education must follow the principle of each government.",
+          "note": "Education aims at honor in monarchies, virtue in republics and fear in despotisms. Despotic education debases the mind to make a good slave. A republic needs education's full power to instil love of country, and parents teach it best by example.",
+          "strands": [
+            "habituation",
+            "corruption"
+          ],
+          "terms": [],
+          "loci": "IV.1-5",
+          "links": []
+        },
+        {
+          "idea": "aristocracy",
+          "weight": 2,
+          "stance": "Aristocracy survives by the moderation of its nobles.",
+          "note": "A few hold power, so the laws must restrain the nobles and lessen the inequality between rulers and ruled. Aristocracy is best when it approaches democracy. It decays when the nobles' power becomes arbitrary or hereditary, which makes a despotism of many princes.",
+          "strands": [
+            "decay"
+          ],
+          "terms": [],
+          "loci": "II.3; III.4; V.8; VIII.5",
+          "links": []
+        },
+        {
+          "idea": "empire",
+          "weight": 2,
+          "stance": "Conquest obliges the conqueror to repair the harm done.",
+          "note": "Alexander is praised for uniting victors and vanquished and keeping local customs. The Spanish in Mexico are condemned. Rome had liberty at its centre and tyranny in its provinces. A monarchy that enlarges too far breaks apart or turns despotic.",
+          "strands": [
+            "hybris",
+            "critique"
+          ],
+          "terms": [],
+          "loci": "VIII.17; X.4; X.14; XI.19",
+          "links": []
+        },
+        {
+          "idea": "gender",
+          "weight": 2,
+          "stance": "Women's condition follows the form of government.",
+          "note": "Republics leave women free by law but restrained by manners. Monarchies restrain them little, and despotisms keep them in servitude. The book calls women naturally dependent and unfit to rule households, yet suited to govern empires. It also grants wives an equal right of repudiation.",
+          "strands": [
+            "hierarchy"
+          ],
+          "terms": [],
+          "loci": "VII.9; VII.17; XVI.2; XVI.9; XVI.15; XIX.15",
+          "links": []
+        },
+        {
+          "idea": "history",
+          "weight": 2,
+          "stance": "Laws and history must be used to explain each other.",
+          "note": "The closing books trace French feudal law from German customs to hereditary fiefs. They reject Du Bos's claim that the Franks came as friends of the Romans. Applying present ideas to distant ages is named the most fruitful source of error.",
+          "strands": [
+            "inquiry"
+          ],
+          "terms": [],
+          "loci": "XXVIII.3; XXX.1-24; XXXI.2; XXXI.32",
+          "links": []
+        },
+        {
+          "idea": "family",
+          "weight": 2,
+          "stance": "Nature requires feeding children, but civil law decides inheritance.",
+          "note": "Marriage arises from the father's natural duty to provide for his children. Succession depends on political or civil law. Early Roman inheritance followed Romulus's division of land, and French primogeniture followed from perpetual fiefs. In republics, paternal authority helps preserve morals.",
+          "strands": [
+            "household",
+            "inheritance"
+          ],
+          "terms": [],
+          "loci": "V.7; XXIII.2; XXVI.6; XXVII.1; XXXI.33",
+          "links": []
         }
       ]
     },
@@ -5096,7 +5196,7 @@
           "idea": "philosophy",
           "weight": 2,
           "stance": "Philosophy must cease loving knowledge and become science.",
-          "note": "Philosophy should drop the name love of knowing and become actual knowing, a system. Edifying intuition gives an absolute like the night in which all cows are black. To examine cognition before trusting it already claims knowledge, and fear of error is fear of truth.",
+          "note": "The Preface asks philosophy to drop the name love of knowledge and become systematic science. It must not aim to edify. An Absolute in which all is simply one is a night where all cows are black. Science demands the labour of concepts.",
           "strands": [
             "science"
           ],
@@ -5171,6 +5271,104 @@
             "geist"
           ],
           "loci": "§801-808",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "Absolute knowledge is spirit comprehending itself through concepts.",
+          "note": "Knowledge begins in poor sense-consciousness and must travel a long road. No intuition or leap can replace conceptual labour. In the last chapter spirit keeps the content of religion but gives it the form of self. The object no longer stands over against consciousness.",
+          "strands": [
+            "absolute"
+          ],
+          "terms": [],
+          "loci": "Preface; Introduction; VIII Absolute Knowledge",
+          "links": []
+        },
+        {
+          "idea": "being",
+          "weight": 2,
+          "stance": "What truly is must be grasped as subject too.",
+          "note": "The Preface calls ultimate reality a self-moving subject as well as substance. The chapter on Understanding finds no separate reality behind appearance. Behind the curtain consciousness meets only itself. In revealed religion the mediator's death turns lifeless substance into subject.",
+          "strands": [
+            "becoming",
+            "appearance"
+          ],
+          "terms": [],
+          "loci": "Preface; III Force and Understanding; Revealed Religion",
+          "links": []
+        },
+        {
+          "idea": "experience",
+          "weight": 2,
+          "stance": "Experience is consciousness changing its object by testing its knowledge.",
+          "note": "The Introduction defines experience as a movement consciousness performs on its knowledge and its object. A new and truer object arises from it. Perception shows this when contradictions in the thing unfold. The final chapter adds that nothing is known outside experience.",
+          "strands": [
+            "source"
+          ],
+          "terms": [],
+          "loci": "Preface; Introduction; II Perception; VIII Absolute Knowledge",
+          "links": []
+        },
+        {
+          "idea": "language",
+          "weight": 2,
+          "stance": "Language gives the self existence for others.",
+          "note": "In sense-certainty, words utter only universals and refute what we mean. In the world of culture, speech makes the pure self present to others, and flattery makes the monarch. Conscience wins recognition by declaring its conviction. The hymn gives the god living existence.",
+          "strands": [
+            "power",
+            "limits"
+          ],
+          "terms": [],
+          "loci": "I Sense-certainty; Culture; Conscience; The Abstract Work of Art",
+          "links": []
+        },
+        {
+          "idea": "sense",
+          "weight": 2,
+          "stance": "Sense-certainty seems the richest knowledge but is the poorest.",
+          "note": "Sense-certainty claims to grasp this thing, here and now. It can say only that something is. Now and Here persist while their contents change, so its truth is a universal. Enlightenment later returns to sense-certainty and holds it as absolute truth.",
+          "strands": [
+            "poorest"
+          ],
+          "terms": [],
+          "loci": "I Sense-certainty; The Struggle of Enlightenment with Superstition",
+          "links": []
+        },
+        {
+          "idea": "good",
+          "weight": 2,
+          "stance": "Evil is self-centred withdrawal, necessary to spirit and reconcilable.",
+          "note": "Hegel reads the Fall as innocent consciousness turning into itself. This withdrawal is evil, yet spirit requires it. In the section on conscience the wrongdoer confesses and the hard-hearted judge must forgive. Good and evil are both the same and absolutely different.",
+          "strands": [
+            "reconciled"
+          ],
+          "terms": [],
+          "loci": "Conscience: Evil and Forgiveness; Revealed Religion",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "A person's true being is what he does.",
+          "note": "Physiognomy looks for character in the face and phrenology looks for it in the skull. Hegel rejects both. The deed counts, not bodily shape or supposed inner capacity. A person can become other than his original nature, and circumstances alone cannot explain him.",
+          "strands": [
+            "self-making"
+          ],
+          "terms": [],
+          "loci": "Observation of Self-consciousness; Physiognomy and Phrenology",
+          "links": []
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "In art spirit comes to see itself in its work.",
+          "note": "The artificer works by instinct on pyramids and sphinx-like hybrids. The Greek artist gives spirit clearer form in statue, hymn, festival, epic, tragedy and comedy. Once their ethical world is gone, the surviving works are like fruit broken from the tree.",
+          "strands": [
+            "expression"
+          ],
+          "terms": [],
+          "loci": "The Artificer; Religion in the Form of Art; Revealed Religion",
           "links": []
         }
       ]
@@ -7783,6 +7981,21 @@
       "idea": "honor",
       "id": "class",
       "label": "Honor as the code of a class"
+    },
+    {
+      "idea": "knowledge",
+      "id": "absolute",
+      "label": "Spirit knowing itself"
+    },
+    {
+      "idea": "sense",
+      "id": "poorest",
+      "label": "Sense-certainty grasps only the universal"
+    },
+    {
+      "idea": "good",
+      "id": "reconciled",
+      "label": "Evil passed through and reconciled"
     }
   ]
 }
