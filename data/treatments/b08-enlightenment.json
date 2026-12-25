@@ -2338,7 +2338,7 @@
           "idea": "duty",
           "weight": 3,
           "stance": "Only action done from duty has moral worth.",
-          "note": "A shopkeeper who gives honest change because it pays acts in conformity with duty, not from it. Moral worth shows when a man whose sympathy is deadened by grief still does good. Duty is the necessity of an action from respect for the law.",
+          "note": "A dealer who charges fairly for his own advantage acts in conformity with duty, not from it. Moral worth shows when a man whose sympathy is deadened by grief still helps. Duty is the necessity of acting from respect for the law.",
           "strands": [
             "law-within"
           ],
@@ -2385,7 +2385,7 @@
             {
               "to": "matthew",
               "type": "transforms",
-              "note": "The golden rule is called a derivative and limited version of the universal law, unfit to be the principle."
+              "note": "The common maxim of not doing to others is called derivative, since it omits duties to oneself and of benevolence."
             }
           ]
         },
@@ -2540,7 +2540,7 @@
           "idea": "state",
           "weight": 1,
           "stance": "Rational beings form an ideal realm of mutual lawgivers.",
-          "note": "A kingdom of ends is the systematic union of rational beings under common laws. Each belongs to it as a member, subject to its laws, and as sovereign, giving them. It is only an ideal, yet every maxim ought to harmonize with it.",
+          "note": "A kingdom of ends is the systematic union of rational beings under common laws. Each member gives those laws and is also subject to them. Only a wholly independent being without wants could be its sovereign. It is an ideal that maxims should harmonize with.",
           "strands": [
             "ideal"
           ],
@@ -2552,7 +2552,7 @@
             {
               "to": "rousseau-contract",
               "type": "transforms",
-              "note": "The republic whose members are at once sovereign and subject becomes a moral realm of all rational beings."
+              "note": "Obeying only laws one gives oneself moves from the citizens of a republic to all rational beings."
             }
           ]
         },
@@ -2573,6 +2573,141 @@
               "note": "Love of neighbour and enemy is kept as a command and relocated from feeling to will."
             }
           ]
+        },
+        {
+          "idea": "will",
+          "weight": 2,
+          "stance": "A free will and a will under moral laws coincide.",
+          "note": "Will is the capacity to act on the idea of laws, and so is practical reason itself. It is good through its willing, not its results. A holy will would need no ought. Every rational being must act under the idea of freedom.",
+          "strands": [
+            "good-will",
+            "free"
+          ],
+          "terms": [
+            "wille"
+          ],
+          "loci": "4:393-394; 4:412-414; 4:446-448",
+          "links": []
+        },
+        {
+          "idea": "universal",
+          "weight": 2,
+          "stance": "A maxim is tested by whether it could be universal.",
+          "note": "The one categorical imperative says to act only on a maxim you can will as universal law. A lying promise fails, because if everyone made such promises none would be believed. The wrongdoer wants the law to hold and an exception for himself.",
+          "strands": [
+            "law"
+          ],
+          "terms": [
+            "kategorischer-imperativ"
+          ],
+          "loci": "4:402-403; 4:420-424",
+          "links": []
+        },
+        {
+          "idea": "experience",
+          "weight": 2,
+          "stance": "No experience can yield an unconditional moral law.",
+          "note": "A precept that rests on experience even in its motive may be a practical rule but never a moral law. Experience cannot show one certain case of action from pure duty. The law must hold for all rational beings, so it comes from reason.",
+          "strands": [
+            "insufficient"
+          ],
+          "terms": [],
+          "loci": "4:389; 4:406-408",
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "develops",
+              "note": "The claim that experience cannot supply necessity is carried from knowledge of nature into morals."
+            }
+          ]
+        },
+        {
+          "idea": "metaphysics",
+          "weight": 2,
+          "stance": "Morals need a metaphysics before they can be made popular.",
+          "note": "Metaphysics is pure philosophy about definite objects, so there is one of nature and one of morals. The second must come before popular teaching and be kept free of anthropology. Reason must also mark its limit and not lose itself in empty concepts.",
+          "strands": [
+            "critique"
+          ],
+          "terms": [],
+          "loci": "4:388-390; 4:409-410; 4:462",
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "develops",
+              "note": "A metaphysics of morals is set beside the metaphysics of nature, under the same limits on reason."
+            }
+          ]
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "Everyone knows their duty. No one knows things in themselves.",
+          "note": "Common reason needs no science or philosophy to know how to be honest and good. The senses give only appearances, never things in themselves. So philosophy cannot explain how the moral law binds us. It can only comprehend why that is incomprehensible.",
+          "strands": [
+            "limits"
+          ],
+          "terms": [
+            "ding-an-sich"
+          ],
+          "loci": "4:403-405; 4:450-452; 4:463",
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "develops",
+              "note": "The limit drawn around theoretical knowledge now leaves room for freedom without explaining it."
+            }
+          ]
+        },
+        {
+          "idea": "cause",
+          "weight": 1,
+          "stance": "Freedom is a causality with laws of its own.",
+          "note": "Natural necessity is a causality set in motion by foreign causes. Freedom is the will's power to act independently of them, yet not lawlessly. Experience requires that every event be fixed by natural law, so the two hold of the same person in two respects.",
+          "strands": [
+            "category"
+          ],
+          "terms": [],
+          "loci": "4:446-447; 4:455-457",
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "develops",
+              "note": "Causality stays a condition of experience, and freedom is placed outside experience as a second kind of causality."
+            }
+          ]
+        },
+        {
+          "idea": "self",
+          "weight": 2,
+          "stance": "My proper self is the rational will, not my desires.",
+          "note": "Inner sense shows a person only how they appear to themselves, so the ego as it is in itself stays unknown. As intelligence a person belongs to a world of understanding. There lies the proper self, which does not answer for inclinations.",
+          "strands": [
+            "divided"
+          ],
+          "terms": [],
+          "loci": "4:451-453; 4:457-458",
+          "links": [
+            {
+              "to": "kant-pure",
+              "type": "develops",
+              "note": "The self unknown in itself is now identified, for practical purposes, with the rational will."
+            }
+          ]
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Feeling cannot be the standard of right and wrong.",
+          "note": "Helping others from sympathy is amiable but has no true moral worth. Moral feeling, which Hutcheson made the principle, differs endlessly in degree and gives no uniform standard. Moral feeling is the effect the law has on the will, not its measure.",
+          "strands": [
+            "not-ground"
+          ],
+          "terms": [
+            "achtung"
+          ],
+          "loci": "4:398-399; 4:442; 4:460",
+          "links": []
         }
       ]
     },
@@ -5668,6 +5803,11 @@
       "idea": "liberty",
       "id": "under-law",
       "label": "Liberty as security under settled law"
+    },
+    {
+      "idea": "emotion",
+      "id": "not-ground",
+      "label": "Feeling cannot be the ground of morals"
     }
   ]
 }

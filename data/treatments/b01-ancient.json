@@ -1823,7 +1823,7 @@
           "idea": "philosophy",
           "weight": 3,
           "stance": "The thinker is a fraud hanging in a basket.",
-          "note": "Socrates runs a Thinkery where pale students measure a flea's jump and study things under the earth. He enters swinging in a basket, treading air and looking down on the sun. He teaches for pay, denies the gods and trains debtors to cheat.",
+          "note": "Socrates runs a Thinkery where he measures a flea's jump in wax slippers and pale students study things under the earth. He enters swinging in a basket, treading air. He denies the gods, and a debtor comes to him to learn cheating.",
           "strands": [
             "mocked"
           ],
@@ -1869,9 +1869,9 @@
           "idea": "custom",
           "weight": 2,
           "stance": "Appeals to nature against custom end in beating one's father.",
-          "note": "The Weaker Argument tells the boy to indulge his nature and think nothing shameful. Pheidippides then argues that the law against striking fathers was made by a man and can be remade, and that cocks peck their fathers. Strepsiades ends by conceding.",
+          "note": "The Weaker Argument tells the boy to indulge his nature and think nothing shameful. Pheidippides then argues that a man made the law against striking fathers, so a man can remake it. Strepsiades concedes, until his son offers to beat his mother too.",
           "strands": [
-            "tradition"
+            "nomos-physis"
           ],
           "terms": [
             "nomos",
@@ -1914,6 +1914,78 @@
           ],
           "terms": [],
           "loci": "518-562",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Whoever learns to argue justice away suffers for it.",
+          "note": "The Weaker Argument denies that justice exists, since Zeus bound his own father and was not punished. Strepsiades uses the new art to cheat his creditors. The Chorus foretells that he will pay, and his son then proves it just to beat him.",
+          "strands": [
+            "retribution"
+          ],
+          "terms": [
+            "dike"
+          ],
+          "loci": "98-118; 900-907; 1303-1320; 1331-1446",
+          "links": [
+            {
+              "to": "oresteia",
+              "type": "transforms",
+              "note": "The Furies' point that Zeus bound his own father becomes a proof that there is no justice."
+            }
+          ]
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "The Clouds serve the old gods they seemed to replace.",
+          "note": "Socrates says there is no Zeus and has his pupil honor only Chaos, the Clouds and the Tongue. Strepsiades tells his son that Vortex rules in Zeus's place. At the end the Clouds say they ruin wrongdoers to teach them fear of the gods.",
+          "strands": [
+            "many-gods"
+          ],
+          "terms": [],
+          "loci": "365-411; 423-426; 825-830; 1452-1464",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "If men made the law, clever men can unmake it.",
+          "note": "Strepsiades plans to melt the letters of a lawsuit with a burning glass. Pheidippides voids a summons by reading the lawgiver's intention into the words Old and New day. Then he argues that a man proposed the law on beating, so he may propose another.",
+          "strands": [
+            "spirit-letter"
+          ],
+          "terms": [
+            "nomos"
+          ],
+          "loci": "764-774; 1036-1045; 1178-1200; 1420-1429",
+          "links": []
+        },
+        {
+          "idea": "wealth",
+          "weight": 1,
+          "stance": "Interest makes a debt grow every day and month.",
+          "note": "Strepsiades lies awake as the moon brings on the day when interest is due. Later he asks a creditor what interest is, and is told that money always grows with time. The sea does not grow, he answers, though rivers run into it.",
+          "strands": [
+            "usury"
+          ],
+          "terms": [],
+          "loci": "12-24; 1285-1297",
+          "links": []
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "Modest old habits lose the argument to pleasure.",
+          "note": "The Stronger Argument praises boys who walked in order, kept silent and felt shame at what is shameful. The Weaker asks whom modesty ever did any good and lists the pleasures it costs. He wins the contest, and the winner's teaching ruins the household.",
+          "strands": [
+            "self-mastery"
+          ],
+          "terms": [
+            "sophrosyne"
+          ],
+          "loci": "961-1023; 1060-1104",
           "links": []
         }
       ]
