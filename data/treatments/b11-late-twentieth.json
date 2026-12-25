@@ -3473,6 +3473,143 @@
      "links": []
     }
    ]
+  },
+  {
+   "work": "heidegger-philosophy",
+   "blurb": "A short lecture that asks what philosophy is by listening to the Greek word for it.",
+   "treatments": [
+    {
+     "idea": "philosophy",
+     "weight": 3,
+     "stance": "Philosophy is an answering to the being of beings.",
+     "note": "The word philosophia is Greek, and so is the thing, so the question already stands inside what it asks about. Philosophy is not defined from outside by comparing opinions. It is a corresponding to the being of beings, taken up in conversation with earlier thinkers.",
+     "strands": [
+      "answering"
+     ],
+     "terms": [
+      "philosophia",
+      "entsprechen"
+     ],
+     "loci": "",
+     "links": [
+      {
+       "to": "aristotle-metaphysics",
+       "type": "transforms",
+       "note": "Aristotle's seeking of first principles is treated as one historical answer, not as the definition of philosophy."
+      }
+     ]
+    },
+    {
+     "idea": "emotion",
+     "weight": 2,
+     "stance": "Astonishment carries philosophy from start to finish.",
+     "note": "Plato and Aristotle call wonder a pathos and the beginning of philosophy. Heidegger reads pathos as attunement, not as a passing feeling. Later thinking has its own attunement. In Descartes it is doubt, which looks for certainty.",
+     "strands": [
+      "disclosive"
+     ],
+     "terms": [
+      "thaumazein",
+      "pathos"
+     ],
+     "loci": "",
+     "links": [
+      {
+       "to": "heidegger",
+       "type": "develops",
+       "note": "Mood as a way things are disclosed now marks whole ages of philosophy."
+      }
+     ]
+    },
+    {
+     "idea": "being",
+     "weight": 2,
+     "stance": "Philosophy asks what a being is, insofar as it is.",
+     "note": "For Heraclitus all being is gathered as one, and thinking was at home in that. The Sophists' ready talk forced a few to seek it, and seeking became Aristotle's question of what a being is. Philosophy begins with that step.",
+     "strands": [
+      "question"
+     ],
+     "terms": [],
+     "loci": "",
+     "links": [
+      {
+       "to": "aristotle-metaphysics",
+       "type": "develops",
+       "note": "Aristotle's ever-sought question about beings is taken up and asked again historically."
+      }
+     ]
+    },
+    {
+     "idea": "language",
+     "weight": 2,
+     "stance": "Thinking serves language, not language thinking.",
+     "note": "In Greek, Heidegger says, the word puts us directly before the thing named. We now treat language as a tool for expressing thought. He reverses this. The answering that is philosophy happens in speech, so it is near poetry yet apart from it.",
+     "strands": [
+      "poetic"
+     ],
+     "terms": [
+      "logos"
+     ],
+     "loci": "",
+     "links": []
+    },
+    {
+     "idea": "principle",
+     "weight": 2,
+     "stance": "A beginning goes on governing what it begins.",
+     "note": "The Greek arche names both where something starts and what rules it afterward. So calling wonder the arche of philosophy does not make it a first stage to be left behind, as a surgeon washes before operating. Wonder sustains every step.",
+     "strands": [
+      "origin"
+     ],
+     "terms": [
+      "arche"
+     ],
+     "loci": "",
+     "links": [
+      {
+       "to": "aristotle-metaphysics",
+       "type": "transforms",
+       "note": "Wonder, which Aristotle has knowledge replace, is said to remain in force throughout."
+      }
+     ]
+    },
+    {
+     "idea": "definition",
+     "weight": 2,
+     "stance": "Asking what something is is already a Greek question.",
+     "note": "The form 'What is that?' was shaped by Socrates, Plato and Aristotle. What the 'what' means was itself answered differently by Plato, Aristotle, Kant and Hegel. So the question about philosophy cannot be settled by a formula that fits every period.",
+     "strands": [
+      "socratic",
+      "limits"
+     ],
+     "terms": [],
+     "loci": "",
+     "links": [
+      {
+       "to": "aristotle-metaphysics",
+       "type": "transforms",
+       "note": "The search for what a thing is becomes itself something with a history."
+      }
+     ]
+    },
+    {
+     "idea": "history",
+     "weight": 1,
+     "stance": "To dismantle the tradition is to free it to speak.",
+     "note": "Philosophy's history is not a series of opinions to be reported, nor a necessary dialectical march. Heidegger recalls the 'destruction' of Being and Time and says it means clearing away merely historical assertions, so that one can hear what the tradition says.",
+     "strands": [
+      "critique"
+     ],
+     "terms": [],
+     "loci": "",
+     "links": [
+      {
+       "to": "heidegger",
+       "type": "develops",
+       "note": "The dismantling of ontology's history is explained as listening, not demolition."
+      }
+     ]
+    }
+   ]
   }
  ],
  "newTerms": [
@@ -3808,6 +3945,28 @@
     "education"
    ],
    "gloss": "Training as of horses or recruits: the breaking-in of bodies to exact movements."
+  },
+  {
+   "id": "thaumazein",
+   "term": "θαυμάζειν",
+   "translit": "thaumázein",
+   "lang": "grc",
+   "ideas": [
+    "philosophy",
+    "emotion"
+   ],
+   "gloss": "To wonder, to be astonished: where Plato and Aristotle say philosophy begins."
+  },
+  {
+   "id": "entsprechen",
+   "term": "Entsprechen",
+   "translit": "",
+   "lang": "deu",
+   "ideas": [
+    "philosophy",
+    "language"
+   ],
+   "gloss": "Corresponding: contains sprechen, to speak, so to correspond is also to answer."
   }
  ],
  "newStrands": [
@@ -3835,6 +3994,11 @@
    "idea": "equality",
    "id": "difference",
    "label": "Inequality only to benefit the worst off"
+  },
+  {
+   "idea": "philosophy",
+   "id": "answering",
+   "label": "Philosophy as answering to being"
   }
  ]
 }

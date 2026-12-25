@@ -122,7 +122,7 @@ Format: `idea-id` Name. Then each strand as `strand-id` = label.
 - `recognition` **Recognition**. Being seen and acknowledged by another. `struggle` = The struggle for recognition; `scene` = Recognition scenes; `double-consciousness` = Seeing oneself through another's eyes; `look` = The gaze of the other; `dignity` = Equal recognition; `guest` = Stranger, guest and host
 - `empire` **Empire**. Rule over other peoples. `mission` = Empire as civilizing mission; `hybris` = Imperial overreach; `decline` = Decline and fall; `critique` = Empire as plunder; `decolonize` = Decolonization; `universal` = Universal monarchy and peace
 
-## Works, in chronological order (183)
+## Works, in chronological order (184)
 
 Format: `work-id` year. Author, Title. A link may only point to a work with an earlier or equal year.
 
@@ -298,6 +298,7 @@ Format: `work-id` year. Author, Title. A link may only point to a work with an e
 - `invisible-man` 1952. Ralph Ellison, Invisible Man
 - `godot` 1953. Samuel Beckett, Waiting for Godot
 - `wittgenstein` 1953. Wittgenstein, Philosophical Investigations
+- `heidegger-philosophy` 1955. Heidegger, What Is Philosophy?
 - `heisenberg` 1958. Werner Heisenberg, Physics and Philosophy
 - `arendt` 1958. Hannah Arendt, The Human Condition
 - `achebe` 1958. Chinua Achebe, Things Fall Apart
