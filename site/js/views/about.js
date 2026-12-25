@@ -2,6 +2,41 @@
 
 import { h } from '../util.js';
 import { db } from '../store.js';
+import { outLink } from '../parts.js';
+
+// Free copies of books Project Gutenberg lacks in English, found December 2026.
+// Each row: work id, [url, what the copy is], ..., then an optional remark.
+const ia = (id) => `https://archive.org/details/${id}`;
+const ENGLISH = [
+  ['aristotle-physics', [ia('worksofaristotle0002wdro_q4j2'), 'Hardie and Gaye, 1930']],
+  ['aristotle-rhetoric', ['https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0086/tlg038', 'Freese, 1926']],
+  ['aristotle-de-anima', [ia('aristotledeanima005947mbp'), 'Hicks, 1907, with the Greek']],
+  ['aristotle-metaphysics', [ia('worksofaristotle0008jasm'), 'Ross, 1908']],
+  ['xunzi', [ia('in.ernet.dli.2015.103953'), 'Dubs, 1928'], 'a selection of its books'],
+  ['nagarjuna', ['https://www.wisdomlib.org/buddhism/book/mulamadhyamaka-karika-english', 'Batchelor'], 'a modern version under a Creative Commons license'],
+  ['anselm', [ia('stanselmeproslog00anseuoft'), 'Deane, 1903']],
+  ['pizan', ['https://github.com/textcreationpartnership/A20897', 'Anslay, 1521'], 'in the spelling of its time'],
+  ['galileo', [ia('dialoguesconcern00galiuoft'), 'Crew and de Salvio, 1914']],
+  ['leibniz', ['https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Latta)', 'Latta, 1898']],
+  ['montesquieu', [ia('spiritoflawsinc01mont'), 'Nugent, volume 1'], [ia('spiritoflawsincl02montuoft'), 'volume 2']],
+  ['hegel-phenomenology', [ia('cu31924097557171'), 'Baillie, 1910, volume 1'], [ia('phenomenologyof02hege'), 'volume 2']],
+  ['hegel-history', [ia('lecturesonphilos01hege_0'), 'Sibree, 1872 printing']],
+  ['capital', ['https://www.marxists.org/archive/marx/works/1867-c1/index.htm', 'Moore and Aveling, 1887']],
+  ['weber', ['https://standardebooks.org/ebooks/max-weber/the-protestant-ethic-and-the-spirit-of-capitalism/talcott-parsons', 'Parsons, 1930']],
+  ['to-the-lighthouse', ['https://standardebooks.org/ebooks/virginia-woolf/to-the-lighthouse', 'Standard Ebooks']],
+];
+const OTHER = [
+  ['sima-qian', [ia('lesmemoireshisto0001edou'), 'French, Chavannes, volume 1'], 'he translated only part of the work'],
+  ['ptolemy', [ia('desclaudiusptole01ptoluoft'), 'German, Manitius, 1912, volume 1'], [ia('desclaudiusptole02ptoluoft'), 'volume 2']],
+  ['avicenna', [ia('diemetaphysikavi00avicuoft'), 'German, Horten, 1907']],
+  ['ibn-khaldun', [ia('lesprolgomne01abdauoft'), 'French, de Slane, 1863, part 1'], [ia('lesprolgomne02abdauoft'), 'part 2'], [ia('lesprolgomne03abdauoft'), 'part 3']],
+  ['copernicus', [ia('nicolaicopernici00cope_1'), 'Latin, 1543']],
+  ['sor-juana', [ia('famayobrasposthu00juan'), 'Spanish, 1700']],
+];
+const copies = (rows) => h('ul', rows.map(([id, ...rest]) => {
+  const w = db.work.get(id), links = rest.filter(Array.isArray), remark = rest.find((r) => typeof r === 'string');
+  return h('li', h('a', { href: `#work-${id}` }, w.title), ', ', links.map(([url, label], i) => [i ? ', ' : '', outLink({ url, label })]), remark ? ` (${remark})` : '', '.');
+}));
 
 export function mount(root) {
   const n = (x) => x.toLocaleString();
@@ -28,7 +63,7 @@ export function mount(root) {
         h('li', h('strong', 'The list of ideas can grow. '), `Adler came to regret leaving Equality out of the 102. It is added here with ${added.length - 1} others needed for the added books: ${added.filter((i) => i.id !== 'equality').map((i) => i.name).join(', ')}.`)))),
 
       h('section', h('h2', 'How it was made, and how far to trust it'), h('div',
-      h('p', 'The entries were drafted by Claude, an AI model, from its general knowledge of these books. They were not produced by reading the texts line by line, and no human reader has checked them. A script checked the format of each entry: that it names a real book, idea, position and term, and that a reply points to an earlier book. No entry was checked against the text. The short account at the top of each idea’s page, “How the argument developed”, was drafted the same way and separately from the entries, so it sometimes names a book that has no entry under that idea.'),
+      h('p', 'The entries were drafted by Claude, an AI model, from its general knowledge of these books. Apart from the trial described below, they have not been compared with the books, and no human reader has checked them. A script checked the format of each entry: that it names a real book, idea, position and term, and that a reply points to an earlier book. The short account at the top of each idea’s page, “How the argument developed”, was drafted the same way and separately from the entries, so it sometimes names a book that has no entry under that idea.'),
       h('ul',
         h('li', 'A position stated in one line is an interpretation. Many are contested, and a different reader would file some books differently.'),
         h('li', 'A recorded reply does not always mean the later author read the earlier book. Some replies mark a position that reached the later author through intermediaries, and the note on the reply says so where that is known.'),
@@ -37,6 +72,16 @@ export function mount(root) {
         h('li', 'Reading lists change. St. John’s and Columbia revise theirs regularly, and some lists name authors rather than works, so membership here is approximate. Where a list prints a different work by the same author, the book’s page says so.'),
         h('li', 'Dates for ancient works are conventional, and the time axis gives crowded centuries extra room, so distances on it are not to scale.')),
       h('p', 'The quickest way to judge the index is to open the page of a book you know well and see whether you agree with the positions it gives.'))),
+
+      h('section', h('h2', 'What has been checked against the texts'), h('div',
+      h('p', 'In December 2026 Claude read three books in full, in English translation, and compared their entries with what they say: Kant’s ', h('a', { href: '#work-kant-groundwork' }, 'Groundwork'), ', Aristophanes’ ', h('a', { href: '#work-clouds' }, 'Clouds'), ' and ', h('a', { href: '#work-manifesto' }, 'The Communist Manifesto'), '. Of their 33 entries, 29 were judged fully supported, four partly right and none wrong. The four have not been corrected yet. They are State and Duty in Kant, Custom in Clouds, and Technology in the Manifesto. The reading also found ideas these books treat at length that have no entry here, among them will in Kant and justice in Clouds.'),
+      h('p', `The entries for the other ${n(indexed - 3)} books were written from memory and have not been checked. Where no free text of a book can be found, its entries will stay that way.`))),
+
+      h('section', h('h2', 'Free copies of the older books'), h('div',
+      h('p', `Project Gutenberg has an English text of ${n(db.works.filter((w) => w.gutenberg).length)} of the books here. These are free copies of others, found in December 2026. They are listed so that you can read them; the entries were not written from them. Some are scans with errors in the machine-read text.`),
+      h('p', h('strong', 'In English')), copies(ENGLISH),
+      h('p', h('strong', 'In another language only')), copies(OTHER),
+      h('p', 'Most were published before 1931 and are out of copyright in the United States. The rules differ elsewhere, so check your own country’s before copying one.'))),
 
       h('section', h('h2', 'How closeness is measured'), h('div',
       h('p', 'Two books are joined on the map when they treat the same ideas. Sharing a rare idea counts for more than sharing a common one, an idea central to both books counts for more than one treated in passing, and taking the same position counts for more again. The flat map draws only each book’s strongest few ties, which you can raise or lower. In the cloud, each book is drawn toward the ideas it treats, most strongly toward those central to it. Switching to direct replies shows only recorded answers from a later book to an earlier one.'))),
