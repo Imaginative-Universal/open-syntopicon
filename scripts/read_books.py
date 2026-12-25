@@ -199,13 +199,14 @@ def main():
         'in a play, story or dialogue, who takes it; position, the id of a listed position under that idea that fits, or null; weight, 3 for an '
         'organizing theme, 2 for a substantial treatment, 1 for a brief but notable one.\n\nThe ideas and their positions:\n' + listing)
     notes_schema = obj(notes=arr(obj(idea=IDEA, where=STR, quote=STR, stance=STR, position=NULLSTR, weight=WEIGHT)))
+    without = {k: set(sources.get(k, {}).get('without', [])) for k in books}  # parts the reader declined, twice
     todo = {}
     for k, b in books.items():
         f = run.out / f'{k}-notes.json'
         b['old'] = load(f) if f.exists() else dict(read=[], notes=[])
         if len(b['old']['read']) == len(b['parts']): print(f'{k}: already read')
         for i, p in enumerate(b['parts'], 1):
-            if i in b['old']['read']: continue
+            if i in b['old']['read'] or i in without[k]: continue
             todo[f'{k}__{i}'] = (read_sys, f"The book is {title(k)}. This is part {i} of {len(b['parts'])}.\n\n<text>\n{p}\n</text>", notes_schema)
     got = run.batch('read', READER, todo)
     for k, b in books.items():
@@ -238,10 +239,11 @@ def main():
         f = run.out / f'{k}-notes.json'
         if (run.out / f'{k}-audit.json').exists() or not f.exists(): continue
         n = load(f)
-        if len(n['read']) < n['parts']: print(f'{k}: not every part was read, so its entries are not judged'); continue
+        if len({*n['read'], *without[k]}) < n['parts']: print(f'{k}: not every part was read, so its entries are not judged'); continue
         rows = '\n'.join(f"{i}. {x['idea']} ({x['position']}, {x['weight']}) {x['where']}: \"{x['quote']}\" {x['stance']}" for i, x in enumerate(n['notes'], 1) if x['found'])
         now = [{q: e[q] for q in ('idea', 'stance', 'note', 'strands', 'loci')} for e in entries if e['work'] == k]
         todo[k] = (edit_sys, f"The book is {title(k)}.\n\n<present_entries>\n{json.dumps(now, ensure_ascii=False)}\n</present_entries>\n\n<notes>\n{rows}\n</notes>\n\n"
+            + (f"Part {', '.join(map(str, sorted(without[k])))} of {n['parts']} could not be read, so the notes have a gap there.\n\n" if without[k] else '') +
             'evidence is a list of the note numbers you relied on.', edit_schema)
     for k, v in run.batch('edit', EDITOR, todo).items():
         save(run.out / f'{k}-audit.json', v)
