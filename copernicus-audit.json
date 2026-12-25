@@ -1,0 +1,252 @@
+{
+ "entries": [
+  {
+   "idea": "astronomy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    15,
+    23,
+    24,
+    29,
+    47,
+    78
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    5,
+    6,
+    7,
+    24,
+    39
+   ]
+  },
+  {
+   "idea": "infinity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    18,
+    40,
+    78
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    12,
+    31,
+    34,
+    35
+   ]
+  },
+  {
+   "idea": "mechanics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    20,
+    22
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    3,
+    5,
+    7,
+    96
+   ]
+  },
+  {
+   "idea": "sense",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    15,
+    19
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    11,
+    27,
+    28
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "beauty",
+   "weight": 3,
+   "stance": "A true account of the heavens shows symmetry and harmony.",
+   "note": "The preface says earlier astronomers missed the symmetry of the world's parts. Book I finds a fixed harmony between the motions and sizes of the orbs once the sun is central. Book V repeats that the earth's motion binds the planets in sure symmetry.",
+   "positions": [
+    "form"
+   ],
+   "where": "Rev. Preface to Paul III; I.10; V, proem",
+   "evidence": [
+    4,
+    8,
+    28,
+    112
+   ]
+  },
+  {
+   "idea": "principle",
+   "weight": 3,
+   "stance": "Heavenly motion must be uniform and circular, or compounded so.",
+   "note": "Copernicus faults the ancients for letting circles move uniformly about a foreign center, as with Mercury's equant. This breach led him to consider a moving earth, so that the principles of the art could stand. He defends librations by composing them from circles.",
+   "positions": [
+    "axioms"
+   ],
+   "where": "Rev. I.4; III.4; IV.2; V.2; V.25",
+   "evidence": [
+    12,
+    13,
+    63,
+    64,
+    97,
+    116,
+    117,
+    140
+   ]
+  },
+  {
+   "idea": "experience",
+   "weight": 2,
+   "stance": "Observations old and new must test every model.",
+   "note": "Copernicus sets his own sightings beside ancient records. He measures Spica at Frauenburg and times the moon covering Venus. Observed lunar parallaxes refute the ancient circles. When Ptolemy's Saturn no longer matches the sky, he seeks new observations to find the error.",
+   "positions": [
+    "experiment"
+   ],
+   "where": "Rev. III.2; IV.2; IV.16; V.6; V.23",
+   "evidence": [
+    57,
+    84,
+    98,
+    104,
+    123,
+    139
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Nature makes nothing superfluous and keeps a certain order.",
+   "note": "Book I prefers one cause with many effects to a multitude of spheres that keep the earth central. Circular motion belongs to whole bodies in their natural place, straight motion to displaced ones. Mercury's varied motion still follows a perpetual, unchanging order.",
+   "positions": [
+    "order",
+    "inner-principle"
+   ],
+   "where": "Rev. I.8; I.10; V.32",
+   "evidence": [
+    20,
+    25,
+    149
+   ]
+  },
+  {
+   "idea": "change",
+   "weight": 2,
+   "stance": "Slow changes in the heavens follow regular, compounded motions.",
+   "note": "Ptolemy thought the tilt of the ecliptic fixed, but observations show it has decreased within limits. The precession of the equinoxes has also run unevenly. Copernicus traces this to a deflection of the earth's axis, while the ecliptic stays unchanged.",
+   "positions": [
+    "laws"
+   ],
+   "where": "Rev. II.2; III.1-3; III.6",
+   "evidence": [
+    43,
+    53,
+    58,
+    59,
+    60,
+    66
+   ]
+  },
+  {
+   "idea": "time",
+   "weight": 2,
+   "stance": "Uniform time must be measured against the fixed stars.",
+   "note": "The daily revolution is the unit from which months and years arise. The seasonal year varies because the equinoxes shift, so Copernicus follows Thabit and measures the year by the stars. Apparent days are also unequal, so he adopts a mean day.",
+   "positions": [
+    "number"
+   ],
+   "where": "Rev. II, preface; III.13; III.26",
+   "evidence": [
+    36,
+    73,
+    74,
+    75,
+    93
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "Appearances cannot always show which arrangement is real.",
+   "note": "An epicycle on a concentric circle and a matching eccentric give the same solar appearances. Copernicus says it is not easy to discern which exists in the heavens. Precession long escaped notice because it is slow, and the solar apogee rests on barely perceptible quantities.",
+   "positions": [
+    "limits"
+   ],
+   "where": "Rev. III.1; III.15; III.20",
+   "evidence": [
+    55,
+    81,
+    82,
+    88,
+    90
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 1,
+   "stance": "The best and most orderly maker built the world.",
+   "note": "The preface says the world machine was made for us by the best craftsman, so its motions should admit a certain account. Book I calls the vast universe a divine work. Gravity is a striving implanted in parts by the maker's providence.",
+   "positions": [
+    "creator"
+   ],
+   "where": "Rev. Preface to Paul III; I.9; I.10",
+   "evidence": [
+    6,
+    22,
+    26
+   ]
+  }
+ ]
+}

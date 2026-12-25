@@ -297,5 +297,19 @@
    "output": 3566
   },
   "dollars": 0.2229
+ },
+ {
+  "stage": "edit",
+  "model": "claude-opus-5-6",
+  "batch": "msgbatch_01GK8Hx1xTyyLr33sqzv3A4a",
+  "answered": 2,
+  "failed": {},
+  "tokens": {
+   "input": 60334,
+   "cache_write": 20249,
+   "cache_read": 20249,
+   "output": 6669
+  },
+  "dollars": 0.242
  }
 ]
