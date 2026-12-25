@@ -1,0 +1,540 @@
+{
+ "parts": 3,
+ "read": [
+  1,
+  2,
+  3
+ ],
+ "notes": [
+  {
+   "idea": "rhetoric",
+   "where": "Apology, par. 36",
+   "quote": "unless by the force of eloquence they mean the force of truth; for it such is their meaning, I admit that I am eloquent.",
+   "stance": "Socrates disclaims ornamented persuasion and says the only eloquence he will own is speaking the truth.",
+   "position": "true",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Apology, par. 36",
+   "quote": "think only of the truth of my words, and give heed to that: let the speaker speak truly and the judge decide justly.",
+   "stance": "Socrates holds that a just trial requires truth from the speaker and judgment on substance rather than manner from the judge.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Apology, par. 37",
+   "quote": "began when you were children, and took possession of your minds with their falsehoods, telling of one Socrates, a wise man",
+   "stance": "Socrates says long-standing rumour, absorbed in impressionable youth and never answered, is more dangerous than any formal prosecution.",
+   "position": "public",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Apology, par. 37",
+   "quote": "I cannot have them up here, and cross-examine them, and therefore I must simply fight with shadows in my own defence",
+   "stance": "Socrates holds that anonymous slander is hard to answer because there is no one to question and no one who replies.",
+   "position": "elenchus",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Apology, par. 38",
+   "quote": "And so leaving the event with God, in obedience to the law I will now make my defence.",
+   "stance": "Socrates makes his defence out of obedience to the law while leaving its outcome to God.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Apology, par. 39",
+   "quote": "But the simple truth is, O Athenians, that I have nothing to do with physical speculations.",
+   "stance": "Socrates denies that he studies nature or the heavens, though he says he does not disparage those who do.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Apology, par. 40",
+   "quote": "we should hire a trainer of horses, or a farmer probably, who would improve and perfect them in their own proper virtue and excellence",
+   "stance": "Socrates asks who has expert knowledge to perfect the young in human and political virtue, as trainers perfect animals, and disclaims that knowledge himself.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Apology, par. 41",
+   "quote": "wisdom such as may perhaps be attained by man, for to that extent I am inclined to believe that I am wise",
+   "stance": "Socrates claims only a human wisdom, in contrast with the superhuman wisdom that others profess or attribute to him.",
+   "position": "ignorance",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Apology, par. 41",
+   "quote": "he asked the oracle to tell him whether anyone was wiser than I was, and the Pythian prophetess answered, that there was no man wiser.",
+   "stance": "Socrates calls the God of Delphi as his witness, whose oracle declared that no one was wiser than he.",
+   "position": "oracle",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Apology, par. 42",
+   "quote": "And yet he is a god, and cannot lie; that would be against his nature.",
+   "stance": "Socrates holds that the god's nature excludes falsehood, so the puzzling oracle must have a true meaning.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Apology, par. 42",
+   "quote": "for he knows nothing, and thinks that he knows; I neither know nor think that I know.",
+   "stance": "Socrates concludes that he is better off than a reputed wise man only in not supposing he knows what he does not.",
+   "position": "ignorance",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Apology, par. 42",
+   "quote": "I tried to explain to him that he thought himself wise, but was not really wise; and the consequence was that he hated me",
+   "stance": "Socrates reports that testing others' claims to wisdom, undertaken to understand the oracle, earned him enemies.",
+   "position": "examined",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Apology, 43",
+   "quote": "not by wisdom do poets write poetry, but by a sort of genius and inspiration; they are like diviners or soothsayers",
+   "stance": "Socrates concludes that poets compose by inspiration rather than wisdom and do not understand the fine things they say.",
+   "position": "inspired",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Apology, 44",
+   "quote": "because they were good workmen they thought that they also knew all sorts of high matters, and this defect in them overshadowed their wisdom",
+   "stance": "Socrates holds that the artisans' real craft knowledge is outweighed by their false belief that it extends to the highest matters, so his own ignorance is better.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Apology, 45",
+   "quote": "God only is wise; and by his answer he intends to show that the wisdom of men is worth little or nothing",
+   "stance": "Socrates interprets the oracle to mean that only God is wise and the wisest human is one who knows his wisdom is worthless.",
+   "position": "ignorance",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Apology, 46",
+   "quote": "I know that my plainness of speech makes them hate me, and what is their hatred but a proof that I am speaking the truth?",
+   "stance": "Socrates claims that his frank speech provokes hatred, and that the hatred itself is evidence of its truth.",
+   "position": "parrhesia",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Apology, 66",
+   "quote": "One man is able to do them good, or at least not many;--the trainer of horses, that is to say, does them good",
+   "stance": "Socrates argues against Meletus that improving the young, like training horses, is the skill of a few and not of the many.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Apology, 73",
+   "quote": "you ought to have taken me privately, and warned and admonished me; for if I had been better advised, I should have left off",
+   "stance": "Socrates argues that unintentional wrongdoing calls for private instruction and admonition, not punishment in court.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Apology, 73",
+   "quote": "if a man with whom I have to live is corrupted by me, I am very likely to be harmed by him",
+   "stance": "Socrates argues that no one would knowingly corrupt his neighbours and so harm himself, hence any corruption by him must be unintentional.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Apology, 88",
+   "quote": "no one who has a particle of understanding will ever be convinced by you that the same men can believe in divine and superhuman things",
+   "stance": "Socrates argues that belief in divine agencies entails belief in spirits and therefore in gods, so the charge of atheism contradicts itself.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Apology, 90",
+   "quote": "he ought only to consider whether in doing anything he is doing right or wrong--acting the part of a good man or of a bad",
+   "stance": "Socrates holds that a worthy man weighs only the rightness of an act, not the risk of death, and must keep his post.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Apology, 90",
+   "quote": "instead of fearing them, feared rather to live in dishonour, and not to avenge his friend",
+   "stance": "Socrates holds up Achilles as rightly fearing disgrace more than death.",
+   "position": "shame",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Apology, 91",
+   "quote": "the fear of death is indeed the pretence of wisdom, and not real wisdom, being a pretence of knowing the unknown",
+   "stance": "Socrates holds that fearing death is false knowledge, since no one knows whether it may be the greatest good.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Apology, 91",
+   "quote": "remained where they placed me, like any other man, facing death--if now, when, as I conceive and imagine, God orders me",
+   "stance": "Socrates likens his philosophic mission to a soldier's post, which fear of death must not make him desert.",
+   "position": "moral",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Apology, 91",
+   "quote": "Men of Athens, I honour and love you; but I shall obey God rather than you",
+   "stance": "Socrates declares he would disobey a court's condition that he stop philosophizing, placing God's command above the city's.",
+   "position": "dissent",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Apology, 91",
+   "quote": "I shall never cease from the practice and teaching of philosophy, exhorting any one whom I meet",
+   "stance": "Socrates presents philosophy as a divinely commanded life of examining others and urging them to care for their souls.",
+   "position": "examined",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Apology, 91",
+   "quote": "virtue is not given by money, but that from virtue comes money and every other good of man, public as well as private",
+   "stance": "Socrates teaches that virtue is the source of wealth and all other human goods, not their product.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Apology, 91",
+   "quote": "not to take thought for your persons or your properties, but first and chiefly to care about the greatest improvement of the soul",
+   "stance": "Socrates urges that the improvement of the soul must come before body and property.",
+   "position": "care",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Apology, 92",
+   "quote": "Nothing will injure me, not Meletus nor yet Anytus--they cannot, for a bad man is not permitted to injure a better",
+   "stance": "Socrates holds that a bad man cannot truly harm a better one, and that unjustly killing is a far greater evil than suffering death.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Apology, 93",
+   "quote": "the state is a great and noble steed who is tardy in his motions owing to his very size, and requires to be stirred",
+   "stance": "Socrates pictures the city as a sluggish noble horse that needs a god-sent gadfly to rouse and reproach it.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Apology, 94",
+   "quote": "This sign, which is a kind of voice, first began to come to me when I was a child; it always forbids",
+   "stance": "Socrates reports a divine voice that only forbids, and which has kept him out of politics.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Apology, 94",
+   "quote": "no man who goes to war with you or any other multitude, honestly striving against the many lawless and unrighteous deeds",
+   "stance": "Socrates holds that anyone who openly opposes the multitude's injustice will perish, so a fighter for right must stay in private life.",
+   "position": "mob",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Apology, 95",
+   "quote": "I made up my mind that I would run the risk, having law and justice with me, rather than take part in your injustice",
+   "stance": "Socrates recounts that he alone upheld the law against the assembly's illegal collective trial of the generals.",
+   "position": "rule-of-law",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Apology, 95",
+   "quote": "the strong arm of that oppressive power did not frighten me into doing wrong",
+   "stance": "Socrates recounts refusing the Thirty's order to arrest Leon, a command meant to implicate others in their crimes.",
+   "position": "resist",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Apology, 99",
+   "quote": "there seems to be something wrong in asking a favour of a judge, and thus procuring an acquittal, instead of informing and convincing him",
+   "stance": "Socrates refuses appeals to pity, holding that a judge should be informed and convinced and should judge by law, not favour.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Apology, 99",
+   "quote": "his duty is, not to make a present of justice, but to give judgment; and he has sworn that he will judge according to the laws",
+   "stance": "Socrates holds that justice is not a favour to be granted but a judgment owed under oath according to the laws.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Apology, 102",
+   "quote": "he only gives you the appearance of happiness, and I give you the reality",
+   "stance": "Socrates claims that his exhortation to virtue gives the city real happiness, unlike an Olympic victor, and so merits public maintenance.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Apology, par. 103",
+   "quote": "as I am convinced that I never wronged another, I will assuredly not wrong myself.",
+   "stance": "Socrates holds that since he has wronged no one, he would do himself an injustice by proposing a penalty as if he deserved evil.",
+   "position": "due",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Apology, par. 103",
+   "quote": "When I do not know whether death is a good or an evil, why should I propose a penalty which would certainly be an evil?",
+   "stance": "Socrates refuses to trade an uncertain evil for a certain one, acting on his acknowledged ignorance about death.",
+   "position": "ignorance",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Apology, par. 104",
+   "quote": "daily to discourse about virtue, and of those other things about which you hear me examining myself and others, is the greatest good of man",
+   "stance": "Socrates declares that daily examination of virtue is the greatest human good and that the unexamined life is not worth living.",
+   "position": "examined",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Apology, par. 104",
+   "quote": "to do as you say would be a disobedience to the God, and therefore that I cannot hold my tongue",
+   "stance": "Socrates says he cannot buy safety with silence because questioning is a duty of obedience to the god.",
+   "position": "divine",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Apology, par. 106",
+   "quote": "I would rather die having spoken after my manner, than speak in your manner and live.",
+   "stance": "Socrates maintains that neither in war nor at law should one do or say anything whatever to escape death, and he will not plead basely.",
+   "position": "moral",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Apology, par. 106",
+   "quote": "The difficulty, my friends, is not to avoid death, but to avoid unrighteousness; for that runs faster than death.",
+   "stance": "Socrates holds that avoiding wickedness is harder and more urgent than avoiding death, and that it has overtaken his accusers.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Apology, par. 107",
+   "quote": "for I am about to die, and in the hour of death men are gifted with prophetic power.",
+   "stance": "Socrates claims the foresight of the dying and foretells that more and harsher critics will arise against those who condemned him.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Apology, par. 107",
+   "quote": "the easiest and the noblest way is not to be disabling others, but to be improving yourselves.",
+   "stance": "Socrates warns his condemners that killing critics will not free them from reproach, and that only self-improvement can.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Apology, par. 108",
+   "quote": "the divine faculty of which the internal oracle is the source has constantly been in the habit of opposing me even about trifles",
+   "stance": "Socrates reports a divine sign that checks him from error, and reads its silence during the trial as showing that what has happened is good.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Apology, par. 108",
+   "quote": "It is an intimation that what has happened to me is a good, and that those of us who think that death is an evil are in error.",
+   "stance": "Socrates concludes from the silence of his sign that death is not the evil it is generally believed to be.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Apology, par. 109",
+   "quote": "either death is a state of nothingness and utter unconsciousness, or, as men say, there is a change and migration of the soul",
+   "stance": "Socrates leaves open whether death is dreamless unconsciousness or the soul's migration, and argues that either would be a gain.",
+   "position": "postulate",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Apology, par. 109",
+   "quote": "Above all, I shall then be able to continue my search into true and false knowledge; as in this world, so also in the next",
+   "stance": "Socrates imagines the greatest joy of an afterlife as going on examining the dead to learn who is truly wise.",
+   "position": "examined",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Apology, par. 110",
+   "quote": "know of a certainty, that no evil can happen to a good man, either in life or after death.",
+   "stance": "Socrates affirms that a good man cannot be truly harmed, since the gods do not neglect him.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Apology, par. 110",
+   "quote": "nor has my own approaching end happened by mere chance.",
+   "stance": "Socrates holds that his death has not come by chance but at the time when it was better for him to be released.",
+   "position": "providence",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Apology, par. 111",
+   "quote": "I would have you trouble them, as I have troubled you, if they seem to care about riches, or anything, more than about virtue",
+   "stance": "Socrates asks that his sons be reproved as he reproved others, so that they care for virtue above wealth and do not pretend to be what they are not.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Apology, par. 112",
+   "quote": "we go our ways--I to die, and you to live. Which is better God only knows.",
+   "stance": "Socrates ends by reserving to God alone the knowledge of whether death or life is better.",
+   "position": "limits",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  }
+ ]
+}

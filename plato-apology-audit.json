@@ -1,0 +1,360 @@
+{
+ "entries": [
+  {
+   "idea": "citizen",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    30,
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    22,
+    23,
+    24,
+    42
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    12,
+    13,
+    14,
+    20,
+    44
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    49
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    13,
+    14,
+    23,
+    39
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    6,
+    12,
+    26,
+    37,
+    40
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    10,
+    12,
+    15
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    24,
+    31,
+    41,
+    46
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    16,
+    35,
+    42
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    9,
+    11,
+    15
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "life-death",
+   "weight": 3,
+   "stance": "To fear death is to pretend to know the unknown.",
+   "note": "Socrates says no one knows whether death may be the greatest good. After the sentence he notes that his divine sign never opposed him during the trial. He infers that those who think death an evil are mistaken.",
+   "positions": [
+    "nothing"
+   ],
+   "where": "29a-b; 40a-41d; 42a",
+   "evidence": [
+    23,
+    39,
+    47,
+    48,
+    53
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 3,
+   "stance": "Weigh only whether an act is right, never the danger.",
+   "note": "Socrates says a good man asks only whether he acts rightly. He must keep the post the god gave him, as he kept his post in war. He cannot buy safety with silence, because silence would disobey the god.",
+   "positions": [
+    "divine",
+    "station"
+   ],
+   "where": "28b-30b; 37e-38a",
+   "evidence": [
+    21,
+    24,
+    25,
+    41
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 3,
+   "stance": "No evil can happen to a good man.",
+   "note": "Socrates tells the court that Meletus and Anytus cannot injure him, since a bad man may not harm a better. Killing unjustly is a greater evil than dying. He repeats to the friendly jurors that the gods do not neglect a good man.",
+   "positions": [],
+   "where": "30c-d; 41c-d",
+   "evidence": [
+    29,
+    50
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 2,
+   "stance": "Virtue is the source of every other human good.",
+   "note": "Socrates teaches that virtue does not come from money, but money and other goods from virtue. He tells his condemners that wickedness is harder to escape than death. He asks that his sons be reproved if they prefer riches to virtue.",
+   "positions": [],
+   "where": "29d-30b; 39a-b; 41e",
+   "evidence": [
+    27,
+    40,
+    43,
+    52
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "A judge owes judgment by law, not favors.",
+   "note": "Socrates refuses to beg for acquittal. A judge has sworn to decide according to the laws, so he must be informed and convinced. Having wronged no one, Socrates also refuses to wrong himself by proposing a penalty he does not deserve.",
+   "positions": [
+    "due"
+   ],
+   "where": "18a; 35b-d; 37a-b",
+   "evidence": [
+    2,
+    35,
+    36,
+    38
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "Stand with the law even against the assembly.",
+   "note": "Socrates makes his defense in obedience to the law. He recalls that he alone opposed the illegal collective trial of the generals, at personal risk. He reminds the judges that their oath binds them to the laws.",
+   "positions": [
+    "rule-of-law"
+   ],
+   "where": "19a; 32a-c; 35c",
+   "evidence": [
+    5,
+    33,
+    36
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 2,
+   "stance": "The god cannot lie and does not neglect the good.",
+   "note": "Socrates reasons that the Delphic god cannot lie, so the oracle must have a true meaning. Only the god is truly wise. Against Meletus he argues that belief in divine agencies entails belief in gods.",
+   "positions": [],
+   "where": "21b; 23a; 27b-28a; 41d",
+   "evidence": [
+    10,
+    15,
+    20,
+    46,
+    50
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "weight": 2,
+   "stance": "The only true eloquence is speaking the truth.",
+   "note": "Socrates opens by disclaiming ornamented speech. He admits to eloquence only if the word means the force of truth. He later refuses to win acquittal by appeals to pity, and would rather die than speak in that manner.",
+   "positions": [
+    "true"
+   ],
+   "where": "17a-18a; 34b-35d; 38d-e",
+   "evidence": [
+    1,
+    2,
+    35,
+    42
+   ]
+  },
+  {
+   "idea": "opinion",
+   "weight": 2,
+   "stance": "Old rumor is more dangerous than a formal charge.",
+   "note": "Socrates answers his earliest accusers first. They told the jurors false tales about him when they were children, and no one replied. He cannot call these accusers up for questioning, so he says he must fight with shadows.",
+   "positions": [
+    "public"
+   ],
+   "where": "18a-19d",
+   "evidence": [
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Unwilling wrongs call for instruction, not punishment.",
+   "note": "Socrates tells Meletus that no one knowingly corrupts neighbors who could then harm him. An unintended wrong deserves private warning and advice. He later warns his condemners that killing critics will not end reproach, and that they should improve themselves.",
+   "positions": [],
+   "where": "25c-26a; 39c-d",
+   "evidence": [
+    18,
+    19,
+    45
+   ]
+  },
+  {
+   "idea": "democracy",
+   "weight": 2,
+   "stance": "Whoever openly opposes the multitude's injustice will perish.",
+   "note": "Socrates explains why he kept to private life. No one who honestly fights the lawless deeds of a multitude survives for long. His example is the assembly's illegal trial of the generals, which he alone opposed.",
+   "positions": [
+    "mob"
+   ],
+   "where": "31c-32c",
+   "evidence": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "weight": 1,
+   "stance": "Oppressive power cannot frighten a just man into wrongdoing.",
+   "note": "Socrates recalls that the Thirty ordered him to help arrest Leon of Salamis. Such orders were meant to implicate others in their crimes. He refused, and says their power did not frighten him into doing wrong.",
+   "positions": [
+    "resist"
+   ],
+   "where": "32c-e",
+   "evidence": [
+    34
+   ]
+  },
+  {
+   "idea": "poetry",
+   "weight": 1,
+   "stance": "Poets compose by inspiration, not by wisdom.",
+   "note": "Testing the oracle, Socrates turns to the poets. He finds that they do not understand the fine things they say. He compares them to diviners and soothsayers, who also speak by inspiration and not from wisdom.",
+   "positions": [
+    "inspired"
+   ],
+   "where": "22a-c",
+   "evidence": [
+    13
+   ]
+  }
+ ]
+}
