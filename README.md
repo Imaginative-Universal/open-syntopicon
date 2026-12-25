@@ -65,3 +65,7 @@ The entries were drafted by an AI model from general knowledge of the books and 
 only. Positions are interpretations, passage references are the places usually cited and have not
 been checked against editions, and membership of the reading lists is approximate. The About page
 of the site says the same thing at more length.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
