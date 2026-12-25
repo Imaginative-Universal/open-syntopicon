@@ -1,0 +1,178 @@
+{
+ "entries": [
+  {
+   "idea": "alienation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    10,
+    17
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    3,
+    13
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    19
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    20
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9
+   ]
+  },
+  {
+   "idea": "way",
+   "verdict": "partly",
+   "problem": "Not every command is answered by a confession of failure, since the reply to 'give' affirms a real surrender and the reply to 'control' pictures a heart answering gladly.",
+   "stance": "The thunder teaches: give, sympathize, control.",
+   "note": "The thunder's one syllable is heard as three commands. To give is answered by a moment's surrender, the only way we have existed. To sympathize is answered by each self in its prison. To control is answered by a boat obeying expert hands.",
+   "evidence": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    14,
+    20
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "love",
+   "weight": 3,
+   "stance": "Couples share rooms and beds but do not meet.",
+   "note": "In Part II a woman's frantic questions to her partner get no real answer. In Part III the clerk's vanity requires no response from the typist. Part V sets against this the daring of a moment's surrender, by which alone we have existed.",
+   "positions": [],
+   "where": "II. A Game of Chess; III. The Fire Sermon; V. What the Thunder Said",
+   "evidence": [
+    4,
+    8,
+    16
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "Burning desire calls for restraint, and control can be glad.",
+   "note": "Eliot's notes say Part III deliberately culminates in two ascetics, the Buddha and Augustine. In Part V the thunder commands control. The speaker compares a governed heart to a boat that would have responded gaily to controlling hands.",
+   "positions": [
+    "ascetic",
+    "self-mastery"
+   ],
+   "where": "III. The Fire Sermon, close, with Eliot's note; V. What the Thunder Said, 418-422",
+   "evidence": [
+    11,
+    18
+   ]
+  },
+  {
+   "idea": "gender",
+   "weight": 2,
+   "stance": "All the women are one woman; Tiresias joins both sexes.",
+   "note": "Eliot's note makes the poem's women a single figure and has the two sexes meet in Tiresias. The women include violated Philomel, Lil worn out by childbearing, the indifferent typist and the undone Thames-daughter. Tiresias has foresuffered what the typist undergoes.",
+   "positions": [],
+   "where": "II. A Game of Chess; III. The Fire Sermon; Eliot's note on Tiresias",
+   "evidence": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "Old rites of death and renewal underlie the modern poem.",
+   "note": "Eliot says the poem's plan and symbolism draw on the Grail legend and that it refers to vegetation ceremonies. His notes also present the Buddha and Augustine together, as representatives of eastern and western asceticism, at the culmination of Part III.",
+   "positions": [],
+   "where": "Notes, headnote and note on the close of III. The Fire Sermon",
+   "evidence": [
+    11,
+    20
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 1,
+   "stance": "Marriage is a demand that wears the wife out.",
+   "note": "In the pub a woman recounts her talk with Lil, whose health is wrecked by childbearing and abortion. She says marriage entails children and a husband's demands. She asks why Lil married if she did not want children.",
+   "positions": [
+    "marriage"
+   ],
+   "where": "II. A Game of Chess, pub scene",
+   "evidence": [
+    6
+   ]
+  }
+ ]
+}

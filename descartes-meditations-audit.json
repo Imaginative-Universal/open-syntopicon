@@ -1,0 +1,305 @@
+{
+ "entries": [
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    31,
+    38,
+    41,
+    42
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    41,
+    44,
+    45,
+    58
+   ]
+  },
+  {
+   "idea": "idea",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    31,
+    44,
+    57,
+    98
+   ]
+  },
+  {
+   "idea": "infinity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    35,
+    37
+   ]
+  },
+  {
+   "idea": "judgment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    26,
+    49,
+    53,
+    55
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "partly",
+   "problem": "The note credits every doubt to the demon, though errors of sense, dreaming and a possibly deceiving creator supply the grounds, and it omits that lasting certainty depends on knowing God.",
+   "stance": "Doubt finds a first certainty; God secures lasting knowledge.",
+   "note": "The First Meditation doubts the senses for past errors, waking life because of dreams, and arithmetic because an omnipotent creator might deceive. The Second finds one certainty, my existence. The Fifth holds that all perfect knowledge depends on knowing the true God.",
+   "evidence": [
+    1,
+    3,
+    4,
+    7,
+    11,
+    12,
+    25,
+    61,
+    63,
+    111
+   ]
+  },
+  {
+   "idea": "matter",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    32,
+    56,
+    69,
+    72
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "partly",
+   "problem": "The stance presents as the book's claim a doubt from the First Meditation that the Sixth Meditation rejects.",
+   "stance": "Memory connects waking life and so separates it from dreams.",
+   "note": "The First Meditation finds sleep hard to distinguish from waking. The Sixth dismisses this doubt: memory never joins dreams with the other actions of life. Replying to Hobbes, Descartes adds that a dreamer cannot really connect dreams with ideas of past things.",
+   "evidence": [
+    4,
+    80,
+    110
+   ]
+  },
+  {
+   "idea": "metaphysics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    11,
+    12,
+    58,
+    67
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    20,
+    21,
+    23,
+    77
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    15,
+    18
+   ]
+  },
+  {
+   "idea": "sense",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    66,
+    73
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    67,
+    71,
+    77
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    25,
+    52,
+    61
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    50,
+    51,
+    99
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "mathematics",
+   "weight": 3,
+   "stance": "Mathematical natures are eternal and not made by me.",
+   "note": "Arithmetic and geometry treat the simplest things, whether or not these exist. A triangle has a fixed and eternal nature even if no triangle exists. Hobbes objects that only the names last. Descartes replies that names cannot replace eternal truth.",
+   "positions": [
+    "demonstration",
+    "forms"
+   ],
+   "where": "Med. I; Med. V; Objection XIV and Answer",
+   "evidence": [
+    6,
+    57,
+    102,
+    105
+   ]
+  },
+  {
+   "idea": "being",
+   "weight": 3,
+   "stance": "Substances exist of themselves; only God's essence includes existence.",
+   "note": "A stone and a mind are both substances, though one is extended and the other thinks. Sensing and imagining are modes that need a substance. Reality has degrees, from modes through finite substances to infinite substance. Only God's essence includes existence.",
+   "positions": [
+    "substance",
+    "essence-existence"
+   ],
+   "where": "Med. III; Med. V; Med. VI; Answers to Objections II and IX",
+   "evidence": [
+    33,
+    59,
+    68,
+    87,
+    95
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 2,
+   "stance": "Man is a finite union of mind and body.",
+   "note": "Descartes places himself between God and nothing, bearing God's image yet liable to error. Pain, hunger and thirst show that his mind is blended with his body, unlike a mariner in a ship. Human nature is finite and cannot know everything.",
+   "positions": [
+    "image",
+    "microcosm"
+   ],
+   "where": "Med. III; Med. IV; Med. VI",
+   "evidence": [
+    45,
+    47,
+    71,
+    74
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 2,
+   "stance": "Error and sin are privations, not God's work.",
+   "note": "The Fourth Meditation asks how a perfect God could make a being that errs. The privation lies in my misuse of free will, not in the faculty God gave. A universe with some fallible parts may be more perfect as a whole.",
+   "positions": [
+    "privation",
+    "will"
+   ],
+   "where": "Med. IV",
+   "evidence": [
+    53,
+    54
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Nature is God's order, but its teachings need examination.",
+   "note": "Nature in general means God or the order God made, so its teaching holds some truth. Blind natural inclination differs from the indubitable natural light. Final causes are useless in natural philosophy, because a finite mind cannot presume to discover God's designs.",
+   "positions": [
+    "order"
+   ],
+   "where": "Med. III; Med. IV; Med. VI",
+   "evidence": [
+    28,
+    48,
+    70
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "weight": 1,
+   "stance": "Reasoning joins the things signified, not mere words.",
+   "note": "Hobbes suggests that reasoning only links names by the word \"is\" and tells nothing of the nature of things. Descartes replies that it joins what words signify. Speakers of different languages can reason about the same things.",
+   "positions": [
+    "calculation"
+   ],
+   "where": "Objection IV and Answer",
+   "evidence": [
+    88,
+    90
+   ]
+  }
+ ]
+}

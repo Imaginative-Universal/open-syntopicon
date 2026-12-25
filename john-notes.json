@@ -1,0 +1,660 @@
+{
+ "parts": 3,
+ "read": [
+  1,
+  2,
+  3
+ ],
+ "notes": [
+  {
+   "idea": "god",
+   "where": "John 1, par. 3-5",
+   "quote": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+   "stance": "The narrator holds that the Word is with God, is God, and is the maker of all things.",
+   "position": "creator",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "John 1, par. 20",
+   "quote": "No man hath seen God at any time, the only begotten Son, which is in the bosom of the Father",
+   "stance": "The narrator holds that God is unseen and is made known only through the Son.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "John 1, par. 31",
+   "quote": "Behold the Lamb of God, which taketh away the sin of the world.",
+   "stance": "John the Baptist declares that the world's sin is removed by Jesus as God's sacrificial lamb.",
+   "position": "grace",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "John 3, par. 83-86",
+   "quote": "Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.",
+   "stance": "Jesus tells Nicodemus that entry into God's kingdom requires a second, spiritual birth that fleshly birth cannot supply.",
+   "position": "grace",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "John 3, par. 94-95",
+   "quote": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish",
+   "stance": "The text presents God's love for the world as the motive for giving the Son to save it.",
+   "position": "charity",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "John 3, par. 97-99",
+   "quote": "light is come into the world, and men loved darkness rather than light, because their deeds were evil.",
+   "stance": "The text holds that evildoers shun the light by their own preference, while those who do truth come to it.",
+   "position": "will",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "John 4, par. 127-128",
+   "quote": "whosoever drinketh of the water that I shall give him shall never thirst",
+   "stance": "Jesus tells the Samaritan woman that bodily satisfaction always lapses into want, while his gift ends thirst and yields everlasting life.",
+   "position": "for-god",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "John 4, par. 135-138",
+   "quote": "God is a Spirit: and they that worship him must worship him in spirit and in truth.",
+   "stance": "Jesus teaches that true worship is not tied to a holy place but is offered in spirit and truth.",
+   "position": "inner",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "John 4, par. 148",
+   "quote": "My meat is to do the will of him that sent me, and to finish his work.",
+   "stance": "Jesus says that doing the will of the one who sent him and completing that work is his very sustenance.",
+   "position": "divine",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "John 5, par. 182",
+   "quote": "Behold, thou art made whole: sin no more, lest a worse thing come unto thee.",
+   "stance": "Jesus warns the healed man that further sin may bring on him something worse than his former infirmity.",
+   "position": "divine",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "John 5, par. 196-197",
+   "quote": "they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of damnation.",
+   "stance": "Jesus teaches that all the dead will rise at his voice, to life or to damnation according to their deeds.",
+   "position": "resurrection",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "John 5, par. 192-194",
+   "quote": "hath everlasting life, and shall not come into condemnation; but is passed from death unto life.",
+   "stance": "Jesus claims that the believer has already crossed from death to life, because the Son has life in himself to give.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "John 5, par. 198",
+   "quote": "my judgment is just; because I seek not mine own will, but the will of the Father",
+   "stance": "Jesus holds that his judgment is just because he seeks the Father's will rather than his own.",
+   "position": "surrender",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "John 5, par. 212",
+   "quote": "How can ye believe, which receive honour one of another, and seek not the honour that cometh from God only?",
+   "stance": "Jesus says that seeking esteem from one another hinders belief, and that the honour worth seeking comes from God.",
+   "position": "true",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "John 5, par. 213-215",
+   "quote": "For had ye believed Moses, ye would have believed me; for he wrote of me.",
+   "stance": "Jesus claims that the scriptures and Moses wrote of him, so that disbelieving him is disbelieving them.",
+   "position": "fulfilled",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "John 6, par. 230",
+   "quote": "they would come and take him by force, to make him a king, he departed again into a mountain",
+   "stance": "Jesus withdraws alone rather than let the crowd force earthly kingship on him.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "John 6, par. 242",
+   "quote": "Labour not for the meat which perisheth, but for that meat which endureth unto everlasting life",
+   "stance": "Jesus tells the crowd to turn their striving from perishable food to the food of eternal life that he gives.",
+   "position": "for-god",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "John 6, par. 259",
+   "quote": "No man can come to me, except the Father which hath sent me draw him",
+   "stance": "Jesus holds that no one can come to him unless the Father draws or grants it.",
+   "position": "predestination",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "John 6, par. 268-271",
+   "quote": "He that eateth my flesh, and drinketh my blood, dwelleth in me, and I in him.",
+   "stance": "Jesus teaches that eating his flesh and drinking his blood gives eternal life and mutual indwelling.",
+   "position": "sacrament",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "John 7, par. 303",
+   "quote": "If any man will do his will, he shall know of the doctrine, whether it be of God",
+   "stance": "Jesus holds that willingness to do God's will is the way to know whether his teaching is from God.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "John 7, par. 308-309",
+   "quote": "are ye angry at me, because I have made a man every whit whole on the sabbath day?",
+   "stance": "Jesus argues that if circumcision may be performed on the sabbath to keep the law, making a whole man well is surely permitted.",
+   "position": "spirit-letter",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "John 7, par. 310",
+   "quote": "Judge not according to the appearance, but judge righteous judgment.",
+   "stance": "Jesus tells his critics to judge by what is right rather than by how things look.",
+   "position": "practical",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "John 7:37, par. 323",
+   "quote": "If any man thirst, let him come unto me, and drink.",
+   "stance": "Jesus presents human longing as a thirst that is satisfied by coming to him and believing, which the narrator links to receiving the Spirit.",
+   "position": "for-god",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "John 7:51, par. 337",
+   "quote": "Doth our law judge any man, before it hear him, and know what he doeth?",
+   "stance": "Nicodemus argues against his fellow Pharisees that their own law forbids condemning a man unheard.",
+   "position": "rule-of-law",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "John 8:7-11, par. 346",
+   "quote": "He that is without sin among you, let him first cast a stone at her.",
+   "stance": "Jesus denies sinners the standing to execute the adulteress, and then forgives her while telling her to sin no more.",
+   "position": "forgiveness",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "John 8:32, par. 371",
+   "quote": "And ye shall know the truth, and the truth shall make you free.",
+   "stance": "Jesus teaches that continuing in his word brings knowledge of a truth that comes from God and liberates.",
+   "position": "divine",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "John 8:34-36, par. 373",
+   "quote": "Whosoever committeth sin is the servant of sin.",
+   "stance": "Against hearers who claim never to have been in bondage, Jesus holds that sin is slavery and only the Son can make one truly free.",
+   "position": "from-sin",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "John 8:44, par. 383",
+   "quote": "He was a murderer from the beginning, and abode not in the truth, because there is no truth in him.",
+   "stance": "Jesus describes the devil as a murderer and father of lies whose desires his opponents carry out.",
+   "position": "fallen",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "John 8:58, par. 397",
+   "quote": "Verily, verily, I say unto you, Before Abraham was, I am.",
+   "stance": "Jesus claims a present existence that precedes and is not measured by historical time.",
+   "position": "timeless",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "John 9:2-3, par. 401",
+   "quote": "Neither hath this man sinned, nor his parents: but that the works of God should be made manifest in him.",
+   "stance": "Jesus rejects the view that the man's blindness punishes his or his parents' sin and says it serves to show God's works.",
+   "position": "meaning",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "John 9:25, par. 423",
+   "quote": "one thing I know, that, whereas I was blind, now I see.",
+   "stance": "The healed man sets what he has himself undergone against the authorities' doctrinal verdict that his healer is a sinner.",
+   "position": "lived",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "John 9:39-41, par. 439",
+   "quote": "If ye were blind, ye should have no sin: but now ye say, We see; therefore your sin remaineth.",
+   "stance": "Jesus teaches that guilt lies not in mere blindness but in claiming to see while refusing the light.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "John 10:11-18, par. 450",
+   "quote": "I am the good shepherd: the good shepherd giveth his life for the sheep.",
+   "stance": "Jesus presents his freely chosen death as the act of a shepherd who gives life to his flock, unlike the hireling who flees.",
+   "position": "sacrifice",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "John 10:30-38, par. 469",
+   "quote": "I and my Father are one.",
+   "stance": "Jesus asserts his unity with the Father, which his hearers take as blasphemy and he defends from scripture and from his works.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "John 11:23-26, par. 506",
+   "quote": "I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live",
+   "stance": "Jesus tells Martha that resurrection is not only a last-day event but is present in him, so that believers will never finally die.",
+   "position": "resurrection",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "John 11:49-52, par. 531",
+   "quote": "it is expedient for us, that one man should die for the people, and that the whole nation perish not.",
+   "stance": "Caiaphas counsels killing one man to save the nation from Rome, a political calculation the narrator reads as unwitting prophecy.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "John 12:5-8, par. 546",
+   "quote": "For the poor always ye have with you; but me ye have not always.",
+   "stance": "Jesus defends Mary's costly anointing over Judas's proposal to sell the ointment for the poor, a proposal the narrator calls dishonest.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "John 12:24-25, par. 562",
+   "quote": "Except a corn of wheat fall into the ground and die, it abideth alone: but if it die, it bringeth forth much fruit.",
+   "stance": "Jesus teaches that death yields life, and that clinging to life in this world loses it while giving it up keeps it eternally.",
+   "position": "sacrifice",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "John 12:37-40, par. 578",
+   "quote": "He hath blinded their eyes, and hardened their heart; that they should not see with their eyes",
+   "stance": "The narrator explains the people's unbelief as foretold by Isaiah and brought about by God's blinding and hardening.",
+   "position": "predestination",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "John 12:42-43, par. 581",
+   "quote": "For they loved the praise of men more than the praise of God.",
+   "stance": "The narrator faults rulers who believed but would not confess it, preferring human esteem to God's.",
+   "position": "true",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "John 12:47-48, par. 586",
+   "quote": "the word that I have spoken, the same shall judge him in the last day.",
+   "stance": "Jesus says he came to save rather than judge, yet his rejected word will judge the rejecter at the last day.",
+   "position": "last",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "John 13:12-17, par. 602",
+   "quote": "If I then, your Lord and Master, have washed your feet; ye also ought to wash one another's feet.",
+   "stance": "Jesus makes humble service, shown by the master washing his disciples' feet, the example his followers must practise.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "John 13, [622]",
+   "quote": "A new commandment I give unto you, That ye love one another; as I have loved you",
+   "stance": "Jesus makes mutual love, modelled on his own love for them, a commandment and the mark by which disciples are known.",
+   "position": "charity",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "John 14, [628]",
+   "quote": "In my Father's house are many mansions: if it were not so, I would have told you.",
+   "stance": "Jesus promises his followers a dwelling with him beyond death, to which he will come again to receive them.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "John 14, [632]",
+   "quote": "I am the way, the truth, and the life: no man cometh unto the Father, but by me.",
+   "stance": "Jesus identifies the way to God with his own person and makes himself the only access to the Father.",
+   "position": "christ",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "John 14, [635]",
+   "quote": "he that hath seen me hath seen the Father; and how sayest thou then, Shew us the Father?",
+   "stance": "Jesus answers Philip that the Father is made visible in the Son, who dwells in the Father as the Father dwells in him.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "John 14, [649]",
+   "quote": "my Father will love him, and we will come unto him, and make our abode with him.",
+   "stance": "Jesus teaches that God comes to dwell within whoever loves him and keeps his words, a presence the world does not receive.",
+   "position": "within",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "John 14, [652]",
+   "quote": "the Comforter, which is the Holy Ghost, whom the Father will send in my name, he shall teach you all things",
+   "stance": "Jesus says the disciples' further understanding and remembrance of his words will come from the Spirit sent by the Father.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "John 15, [662]",
+   "quote": "He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.",
+   "stance": "Jesus, as the vine, teaches that fruitful life depends wholly on abiding in him, and that those cut off wither and are burned.",
+   "position": "grace",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "John 15, [670]",
+   "quote": "Greater love hath no man than this, that a man lay down his life for his friends.",
+   "stance": "Jesus holds self-sacrifice for friends to be the greatest love, and calls obedient disciples friends rather than servants who know nothing of their lord's purpose.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "John 15, [673]",
+   "quote": "Ye have not chosen me, but I have chosen you, and ordained you, that ye should go",
+   "stance": "Jesus tells the disciples that their discipleship rests on his prior choice of them, not on theirs of him.",
+   "position": "predestination",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "John 15, [676]",
+   "quote": "because ye are not of the world, but I have chosen you out of the world, therefore the world hateth you.",
+   "stance": "Jesus presents the world as a realm hostile to God and to those he has chosen out of it.",
+   "position": "fallen",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "John 15, [679]",
+   "quote": "If I had not come and spoken unto them, they had not had sin: but now they have no cloak",
+   "stance": "Jesus holds that guilt lies in rejecting him after having heard and seen, which leaves no excuse.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "John 16, [705]",
+   "quote": "A woman when she is in travail hath sorrow, because her hour is come: but as soon as she is delivered",
+   "stance": "Jesus likens the disciples' coming grief to labour pains, a sorrow that will be turned into a joy no one can take away.",
+   "position": "redemptive",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "John 17, [720]",
+   "quote": "this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent.",
+   "stance": "Jesus, in prayer, defines eternal life as knowing the only true God and the one he has sent.",
+   "position": "revelation",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "John 17, [722]",
+   "quote": "glorify thou me with thine own self with the glory which I had with thee before the world was.",
+   "stance": "Jesus claims to have shared the Father's glory and love before the world existed.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "John 17, [734]",
+   "quote": "Sanctify them through thy truth: thy word is truth.",
+   "stance": "Jesus identifies truth with God's word and holds that it makes holy those who receive it.",
+   "position": "divine",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "John 17, [738]",
+   "quote": "That they all may be one; as thou, Father, art in me, and I in thee",
+   "stance": "Jesus prays that the many believers be one by sharing in the mutual indwelling of Father and Son.",
+   "position": "participation",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "John 18, [754]",
+   "quote": "Put up thy sword into the sheath: the cup which my Father hath given me, shall I not drink it?",
+   "stance": "Jesus rebukes Peter's violent defence and accepts his suffering as what the Father has given him to do.",
+   "position": "divine",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "John 18, [779]",
+   "quote": "My kingdom is not of this world: if my kingdom were of this world, then would my servants fight",
+   "stance": "Jesus tells Pilate that his kingship is of another order than earthly states and is not defended by arms.",
+   "position": "two-cities",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "John 18, [780]",
+   "quote": "for this cause came I into the world, that I should bear witness unto the truth.",
+   "stance": "Jesus declares witnessing to truth to be his mission, while Pilate asks what truth is and leaves without waiting for an answer.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "John 19, [794]",
+   "quote": "Thou couldest have no power at all against me, except it were given thee from above",
+   "stance": "Jesus tells Pilate that his authority to condemn or release is not his own but granted from above.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "John 20, [848]",
+   "quote": "Whose soever sins ye remit, they are remitted unto them; and whose soever sins ye retain, they are retained.",
+   "stance": "The risen Jesus, giving the Holy Ghost, confers on the disciples authority to forgive or retain sins.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "John 20, [854]",
+   "quote": "because thou hast seen me, thou hast believed: blessed are they that have not seen, and yet have believed.",
+   "stance": "Jesus ranks belief without sight above Thomas's belief, which waited for the evidence of eye and touch.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "John 20, [856]",
+   "quote": "these are written, that ye might believe that Jesus is the Christ, the Son of God; and that believing",
+   "stance": "The evangelist states that the book's signs are recorded to produce faith, through which readers may have life.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  }
+ ]
+}

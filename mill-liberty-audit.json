@@ -1,0 +1,286 @@
+{
+ "entries": [
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    80,
+    84,
+    96,
+    97
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    6,
+    24,
+    102,
+    114
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    48,
+    59,
+    60
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    143,
+    144,
+    145
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    141,
+    142
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    132,
+    136,
+    137,
+    148,
+    149,
+    153
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    78,
+    79,
+    93
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    16,
+    17,
+    20,
+    103,
+    128
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    26,
+    45,
+    56,
+    62,
+    71
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    96,
+    98,
+    99
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    36,
+    67,
+    69,
+    118,
+    126
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    79,
+    80,
+    82,
+    94
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "truth",
+   "weight": 3,
+   "stance": "Truth has no inherent power to defeat persecution.",
+   "note": "Mill calls the belief that truth always triumphs a pleasant falsehood. History shows truths put down for centuries. Their one advantage is that they may be rediscovered. He also refuses to separate usefulness from truth, since no false belief can be really useful.",
+   "positions": [],
+   "where": "ch. 2",
+   "evidence": [
+    32,
+    37,
+    38
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 3,
+   "stance": "Fallible minds may trust only beliefs left open to refutation.",
+   "note": "Mill says complete liberty to contradict an opinion is what justifies acting on it. A true belief held without grounds is only one more superstition. Outside mathematics and physical science, belief becomes knowledge by passing through controversy with opponents.",
+   "positions": [
+    "limits"
+   ],
+   "where": "ch. 2",
+   "evidence": [
+    28,
+    46,
+    47,
+    61
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "Society may enforce duties to others, not duties to oneself.",
+   "note": "Whoever receives society's protection owes non-injury and a fair share of common burdens. Mill includes testifying in court, common defence and saving a life. So-called duties to oneself mean prudence, self-respect or self-development, and are not socially obligatory.",
+   "positions": [],
+   "where": "ch. 1; ch. 4; ch. 5",
+   "evidence": [
+    19,
+    104,
+    109,
+    134
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Punish harm to others, never faults that concern oneself.",
+   "note": "Self-regarding faults may bring the natural disfavour of others, but no penalty inflicted for the sake of punishing. Whoever breaks the rules protecting others must be made to suffer. Drunkenness becomes punishable in someone whom drink excites to do harm.",
+   "positions": [
+    "deterrence"
+   ],
+   "where": "ch. 4; ch. 5",
+   "evidence": [
+    107,
+    110,
+    133
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 2,
+   "stance": "Human excellence needs self-assertion as well as self-denial.",
+   "note": "Mill finds received Christian morality passive, prizing innocence and obedience over energetic pursuit of good. Against the Calvinist ideal he sets Greek self-development. Strong impulses are the raw material of character. The prevailing ideal produces weak feelings and weak energies.",
+   "positions": [
+    "revalued"
+   ],
+   "where": "ch. 2; ch. 3",
+   "evidence": [
+    67,
+    83,
+    85,
+    95
+   ]
+  },
+  {
+   "idea": "citizen",
+   "weight": 2,
+   "stance": "Free peoples learn citizenship by managing common affairs themselves.",
+   "note": "Mill defends juries, local institutions and voluntary associations as the practical political education of a free people. They train citizens to act from public motives. A people able to run its own business cannot be enslaved by a bureaucracy.",
+   "positions": [
+    "ruling-ruled",
+    "civic-virtue"
+   ],
+   "where": "ch. 5",
+   "evidence": [
+    148,
+    150
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "Power over one's family is not part of one's liberty.",
+   "note": "Mill says a man should not be free to do as he likes when acting for another. The state must control power over wives and children. Having a child without the ordinary chances of a desirable existence is a crime against it.",
+   "positions": [
+    "patriarchy"
+   ],
+   "where": "ch. 5",
+   "evidence": [
+    142,
+    143,
+    146
+   ]
+  },
+  {
+   "idea": "slavery",
+   "weight": 1,
+   "stance": "No one can be free to sell himself into slavery.",
+   "note": "Mill holds that a contract selling oneself as a slave should be void. Voluntary acts are respected for the sake of liberty. This act gives up all later liberty, so it defeats the reason for respecting it.",
+   "positions": [
+    "abolition"
+   ],
+   "where": "ch. 5",
+   "evidence": [
+    138,
+    139
+   ]
+  }
+ ]
+}

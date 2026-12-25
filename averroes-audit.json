@@ -1,0 +1,255 @@
+{
+ "entries": [
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    14,
+    22
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    7,
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    18,
+    23,
+    74,
+    92
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    16,
+    26,
+    142
+   ]
+  },
+  {
+   "idea": "theology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    28,
+    84,
+    103,
+    144
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    9,
+    85
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    13
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "god",
+   "weight": 3,
+   "stance": "Providence and creation prove God to everyone.",
+   "note": "The Quran offers two proofs of God: the world's fitness for human life, and the creation of life and intelligence. The learned and the masses share these proofs. The single order of the universe shows that its Maker is one.",
+   "positions": [
+    "proofs",
+    "unity"
+   ],
+   "where": "Exposition of the Methods of Arguments: Arguments for the Existence of God; Of the Unity of God; Of the Actions of God, First Problem",
+   "evidence": [
+    35,
+    50,
+    55,
+    56,
+    59,
+    93
+   ]
+  },
+  {
+   "idea": "cause",
+   "weight": 3,
+   "stance": "To deny real causes is to deny philosophy and God.",
+   "note": "The Asharites deny that created things have necessary effects. Ibn Rushd answers that science is knowledge through causes. Without a causal order there is no art, no wisdom in the Maker, and no argument from visible agents to an unseen Creator.",
+   "positions": [
+    "final"
+   ],
+   "where": "Decisive Treatise, near the end; Exposition: Arguments for the Existence of God; Of the Actions of God, First and Third Problems",
+   "evidence": [
+    29,
+    42,
+    45,
+    62,
+    96,
+    118,
+    122
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 3,
+   "stance": "God's knowledge causes things; ours is caused by them.",
+   "note": "Al-Ghazali charged the philosophers with denying that God knows particulars. Ibn Rushd replies that they deny only that He knows them by created knowledge. Human knowledge follows its object and changes with it. Eternal knowledge produces its object and does not change.",
+   "positions": [
+    "causes",
+    "limits"
+   ],
+   "where": "Decisive Treatise, defence of the philosophers; Appendix on Eternal Knowledge; Exposition: On Divine Attributes; Third Problem",
+   "evidence": [
+    11,
+    31,
+    32,
+    33,
+    63,
+    117
+   ]
+  },
+  {
+   "idea": "immortality",
+   "weight": 2,
+   "stance": "The afterlife is certain; its manner is open to interpretation.",
+   "note": "Denying happiness or misery after death is unbelief. The learned may interpret how it is described. Ibn Rushd compares death to sleep, where the soul's instrument stops working. He suggests that souls return in bodies other than their present ones.",
+   "positions": [
+    "soul",
+    "resurrection"
+   ],
+   "where": "Decisive Treatise, on interpretation and unbelief; Exposition: Fifth Problem, Day of Judgment",
+   "evidence": [
+    17,
+    19,
+    135,
+    139,
+    140,
+    141
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "weight": 2,
+   "stance": "A prophet is proved by the law he brings.",
+   "note": "Theologians prove prophethood by miracles such as dividing the sea. Ibn Rushd says these only support the claim. A physician is proved by curing, not by walking on water. A prophet is likewise proved by giving revealed law.",
+   "positions": [
+    "prophet"
+   ],
+   "where": "Exposition: Of the Actions of God, Second Problem, on prophets",
+   "evidence": [
+    105,
+    107,
+    108,
+    109,
+    112,
+    113
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Some acts are just or unjust in themselves.",
+   "note": "The Asharites hold that justice is only what religion commands. Ibn Rushd calls this intolerable. God is just because His perfection requires it, not for any gain. He creates some evil because much good with a little evil is better than none.",
+   "positions": [
+    "natural",
+    "divine"
+   ],
+   "where": "Exposition: Of the Actions of God, Fourth Problem, on divine justice",
+   "evidence": [
+    123,
+    126,
+    127,
+    129,
+    130
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "Our deeds need both our intention and God's ordered causes.",
+   "note": "Total compulsion would make effort and the practical arts useless. Yet intentions arise from causes outside us. Ibn Rushd calls the ordered causes predestination and says deeds are completed by them and our will together. He rejects Asharite acquisition as merely verbal.",
+   "positions": [
+    "providence"
+   ],
+   "where": "Exposition: Of the Actions of God, Third Problem, on predestination",
+   "evidence": [
+    114,
+    115,
+    116,
+    117,
+    121
+   ]
+  },
+  {
+   "idea": "medicine",
+   "weight": 1,
+   "stance": "The Law is to souls what medicine is to bodies.",
+   "note": "The law-giver preserves and restores the health of souls as a physician does for bodies. In a parable, people replace the ingredients of a great compound medicine. So rival sects, by publishing their interpretations, destroy the Law's power to heal.",
+   "positions": [
+    "soul",
+    "art"
+   ],
+   "where": "Decisive Treatise, near the end; Exposition: Of Direction",
+   "evidence": [
+    27,
+    83,
+    112
+   ]
+  }
+ ]
+}

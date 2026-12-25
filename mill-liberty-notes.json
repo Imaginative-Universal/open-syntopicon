@@ -1,0 +1,1545 @@
+{
+ "parts": 8,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "notes": [
+  {
+   "idea": "liberty",
+   "where": "Chapter I, paragraph 44",
+   "quote": "Civil, or Social Liberty: the nature and limits of the power which can be legitimately exercised by society over the individual.",
+   "stance": "Mill sets aside free will and makes his subject the limits of society's legitimate power over the individual, which he calls the vital question of the future.",
+   "position": "non-interference",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter I, paragraph 45",
+   "quote": "The aim, therefore, of patriots, was to set limits to the power which the ruler should be suffered to exercise over the community",
+   "stance": "Mill holds that liberty first meant protection against rulers' tyranny, secured through recognised political rights and constitutional checks.",
+   "position": "under-law",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter I, paragraph 45",
+   "quote": "To prevent the weaker members of the community from being preyed upon by innumerable vultures, it was needful that there should be an animal of prey",
+   "stance": "Mill reports the older view that ruling power was necessary to restrain lesser predators but was itself dangerous to its subjects.",
+   "position": "necessity",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Chapter I, paragraph 47",
+   "quote": "The \"people\" who exercise the power are not always the same people with those over whom it is exercised",
+   "stance": "Mill rejects the idea that popular self-government removes the need for limits, since the majority may oppress part of the people.",
+   "position": "tyranny-majority",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter I, paragraph 47",
+   "quote": "The limitation, therefore, of the power of government over individuals, loses none of its importance when the holders of power are regularly accountable",
+   "stance": "Mill argues that even accountable, elected power must be limited and guarded against abuse.",
+   "position": "checked",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapter I, paragraph 48",
+   "quote": "it practises a social tyranny more formidable than many kinds of political oppression",
+   "stance": "Mill holds that society's own tyranny of opinion can be worse than political oppression because it leaves less escape and enslaves the soul.",
+   "position": "soft",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter I, paragraph 48",
+   "quote": "there needs protection also against the tyranny of the prevailing opinion and feeling",
+   "stance": "Mill argues that individuals need protection from prevailing opinion, which tries to force every character into its own model.",
+   "position": "public",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter I, paragraph 49",
+   "quote": "Some rules of conduct, therefore, must be imposed, by law in the first place, and by opinion on many things",
+   "stance": "Mill holds that enforced restraints are needed for life to be worth anything, though where to set them remains largely unsettled.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter I, paragraph 49",
+   "quote": "the magical influence of custom, which is not only, as the proverb says, a second nature, but is continually mistaken for the first",
+   "stance": "Mill argues that custom makes a society's rules seem self-evident and stops people from asking or giving reasons for them.",
+   "position": "critique",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Chapter I, paragraph 49",
+   "quote": "an opinion on a point of conduct, not supported by reasons, can only count as one person's preference",
+   "stance": "Mill holds that moral judgments unsupported by reasons are mere preferences, even when many people share them.",
+   "position": "practical",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Chapter I, paragraph 49",
+   "quote": "Wherever there is an ascendant class, a large portion of the morality of the country emanates from its class interests",
+   "stance": "Mill argues that prevailing moral sentiments largely arise from class interest, servility, sympathies and antipathies rather than reason about society's good.",
+   "position": "genealogy",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter I, para 50",
+   "quote": "The likings and dislikings of society, or of some powerful portion of it, are thus the main thing which has practically determined the rules",
+   "stance": "Mill holds that the prevailing tastes of society or its powerful part, not principle, have largely fixed the rules enforced by law and opinion.",
+   "position": "critique",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter I, para 50",
+   "quote": "religious freedom has hardly anywhere been practically realised, except where religious indifference, which dislikes to have its peace disturbed by theological quarrels",
+   "stance": "Mill argues that toleration arose from sects unable to win majorities and is realised mainly where indifference supports it, since intolerance is natural.",
+   "position": "tolerance",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter I, para 51",
+   "quote": "There is, in fact, no recognised principle by which the propriety or impropriety of government interference is customarily tested.",
+   "stance": "Mill holds that lacking a principle for the limits of government, people invoke or condemn its interference by preference, and are wrong about as often either way.",
+   "position": "limited",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter I, para 52",
+   "quote": "the sole end for which mankind are warranted, individually or collectively, in interfering with the liberty of action of any of their number, is self-protection.",
+   "stance": "Mill asserts that coercion by law or opinion is rightful only to prevent harm to others, never for a person's own good.",
+   "position": "non-interference",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter I, para 52",
+   "quote": "Over himself, over his own body and mind, the individual is sovereign.",
+   "stance": "Mill holds that in what concerns only himself the individual has absolute independence and authority.",
+   "position": "reliance",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Chapter I, para 53",
+   "quote": "Despotism is a legitimate mode of government in dealing with barbarians, provided the end be their improvement",
+   "stance": "Mill holds that liberty does not apply to backward peoples, over whom despotic rule is justified if it actually improves them.",
+   "position": "mission",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Chapter I, para 54",
+   "quote": "I regard utility as the ultimate appeal on all ethical questions; but it must be utility in the largest sense",
+   "stance": "Mill grounds his case not in abstract right but in utility, understood as the permanent interests of man as a progressive being.",
+   "position": "pleasure",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter I, para 54",
+   "quote": "A person may cause evil to others not only by his actions but by his inaction, and in either case he is justly accountable",
+   "stance": "Mill holds that society may compel positive duties such as testifying, common defence and saving a life, and that conscience must serve where enforcement cannot.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter I, para 55",
+   "quote": "This, then, is the appropriate region of human liberty. It comprises, first, the inward domain of consciousness",
+   "stance": "Mill marks out the sphere of liberty as freedom of conscience, thought and expression, of tastes and life plans, and of combination.",
+   "position": "non-interference",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Chapter I, para 56",
+   "quote": "The only freedom which deserves the name, is that of pursuing our own good in our own way",
+   "stance": "Mill holds that people gain more by letting each live as seems good to himself than by forcing others' notions of good on him.",
+   "position": "pursuit",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Chapter I, para 57",
+   "quote": "The ancient commonwealths thought themselves entitled to practise, and the ancient philosophers countenanced, the regulation of every part of private conduct",
+   "stance": "Mill holds that ancient regulation of private life may have suited small embattled republics but is not warranted in large modern states, and he condemns Comte's social despotism.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter I, para 58",
+   "quote": "it is hardly ever kept under restraint by anything but want of power",
+   "stance": "Mill holds that the urge to impose one's opinions on others is checked only by lack of power, so a barrier of moral conviction is needed as society's power grows.",
+   "position": "checked",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Chapter II, para 62",
+   "quote": "But I deny the right of the people to exercise such coercion, either by themselves or by their government. The power itself is illegitimate.",
+   "stance": "Mill denies that even a government wholly at one with the people may coerce opinion, though only one person dissent.",
+   "position": "tyranny-majority",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter II, para 62",
+   "quote": "the clearer perception and livelier impression of truth, produced by its collision with error.",
+   "stance": "Mill holds that silencing opinion robs humanity, which either loses a truth or the sharper grasp of truth that comes from confronting error.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter II, para 64",
+   "quote": "All silencing of discussion is an assumption of infallibility.",
+   "stance": "Mill argues that a suppressed opinion may be true, and suppressing it assumes one's own certainty is absolute.",
+   "position": "free",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter II, para 65",
+   "quote": "the same causes which make him a Churchman in London, would have made him a Buddhist or a Confucian in Pekin.",
+   "stance": "Mill holds that people trust the collective opinion of their own world though accident chose it and ages are as fallible as individuals.",
+   "position": "public",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter II, para 67",
+   "quote": "Complete liberty of contradicting and disproving our opinion, is the very condition which justifies us in assuming its truth for purposes of action",
+   "stance": "Mill holds that a fallible being has rational assurance of being right only where its opinion is open to refutation.",
+   "position": "limits",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Chapter II, para 68",
+   "quote": "He is capable of rectifying his mistakes, by discussion and experience. Not by experience alone.",
+   "stance": "Mill holds that human judgment is valuable because errors are corrigible, through experience interpreted by discussion.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Chapter II, para 68",
+   "quote": "No wise man ever acquired his wisdom in any mode but this",
+   "stance": "Mill holds that wisdom comes only from hearing every variety of opinion and objection and correcting one's own view by them.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Chapter II, para 69",
+   "quote": "The beliefs which we have most warrant for, have no safeguard to rest on, but a standing invitation to the whole world to prove them unfounded.",
+   "stance": "Mill holds that standing open challenge is the only way a fallible being attains such certainty as is possible.",
+   "position": "disputation",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter II, para 71",
+   "quote": "The truth of an opinion is part of its utility.",
+   "stance": "Mill rejects protecting beliefs for their usefulness apart from truth, since usefulness is itself disputable and no false belief can be really useful.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter II, para 72",
+   "quote": "It is the undertaking to decide that question _for others_, without allowing them to hear what can be said on the contrary side.",
+   "stance": "Mill holds that infallibility is assumed not in feeling sure but in deciding for others, most fatally when the opinion is called immoral or impious.",
+   "position": "free",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Chapter II, para. 73",
+   "quote": "the tribunal, there is every ground for believing, honestly found him guilty, and condemned the man who probably of all then born had deserved best of mankind",
+   "stance": "Mill holds that Socrates' judges honestly condemned one of humanity's greatest benefactors, showing how legal punishment of opinion can err utterly.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter II, para. 74",
+   "quote": "These were, to all appearance, not bad men--not worse than men commonly are, but rather the contrary",
+   "stance": "Mill argues that those who condemned Christ were sincere, respectable people acting on their age's sentiments, so good men may persecute truth.",
+   "position": "public",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter II, para. 75",
+   "quote": "the gentlest and most amiable of philosophers and rulers, under a solemn sense of duty, authorised the persecution of Christianity.",
+   "stance": "Mill argues that Marcus Aurelius' persecution shows that no one may claim the certainty needed to punish irreligious opinions.",
+   "position": "tolerance",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter II, para. 78",
+   "quote": "the dictum that truth always triumphs over persecution, is one of those pleasant falsehoods which men repeat after one another",
+   "stance": "Mill denies that truth has any inherent power to prevail against persecution; its only advantage is that it may be rediscovered.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter II, para. 78",
+   "quote": "History teems with instances of truth put down by persecution. If not suppressed for ever, it may be thrown back for centuries.",
+   "stance": "Mill reads history as showing that persecution has generally succeeded, so there is no assured march of truth.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter II, para. 79",
+   "quote": "such persons to be outlaws, excluded from the protection of the tribunals; who may not only be robbed or assaulted with impunity",
+   "stance": "Mill attacks the rule barring unbelievers from giving evidence as absurd, self-defeating, and a relic of persecution.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter II, para. 80",
+   "quote": "opinion, on this subject, is as efficacious as law; men might as well be imprisoned, as excluded from the means of earning their bread.",
+   "stance": "Mill holds that social stigma suppresses dissent as effectively as legal penalty, especially for those who depend on others for a living.",
+   "position": "public",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Chapter II, para. 80",
+   "quote": "the price paid for this sort of intellectual pacification, is the sacrifice of the entire moral courage of the human mind.",
+   "stance": "Mill holds that social intolerance destroys the moral courage of thinkers and produces conformers and time-servers.",
+   "position": "moral",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter II, para. 81",
+   "quote": "as a thinker it is his first duty to follow his intellect to whatever conclusions it may lead.",
+   "stance": "Mill holds that a thinker's first duty is to follow reason wherever it leads, whatever orthodoxy says.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter II, para. 81",
+   "quote": "There have been, and may again be, great individual thinkers, in a general atmosphere of mental slavery. But there never has been",
+   "stance": "Mill holds that freedom of thought is needed above all so that ordinary people and whole peoples can become intellectually active.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter II, para. 81",
+   "quote": "Every single improvement which has taken place either in the human mind or in institutions, may be traced distinctly to one or other of them.",
+   "stance": "Mill traces Europe's improvement to three periods when authority's yoke was broken, and says progress needs renewed mental freedom.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter II, para. 82",
+   "quote": "if it is not fully, frequently, and fearlessly discussed, it will be held as a dead dogma, not a living truth.",
+   "stance": "Mill holds that even a true opinion becomes dead dogma unless it is openly contested.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter II, para. 83",
+   "quote": "This is not knowing the truth. Truth, thus held, is but one superstition the more",
+   "stance": "Mill holds that a true belief held on authority without grounds, and proof against argument, is not knowledge.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Chapter II, para. 84",
+   "quote": "The peculiarity of the evidence of mathematical truths is, that all the argument is on one side.",
+   "stance": "Mill distinguishes mathematics, where no objections arise, from all disputable subjects, where conflicting reasons must be weighed.",
+   "position": "demonstration",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Chapter II, para. 84",
+   "quote": "He who knows only his own side of the case, knows little of that.",
+   "stance": "Mill holds that understanding requires hearing the strongest opposing case from real believers, or inventing it if none exist.",
+   "position": "disputation",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Chapter II, para. 84",
+   "quote": "The rational position for him would be suspension of judgment, and unless he contents himself with that, he is either led by authority",
+   "stance": "Mill holds that someone ignorant of the opposing reasons ought to suspend judgment.",
+   "position": "suspend",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter II, para. 84",
+   "quote": "If the cultivation of the understanding consists in one thing more than in another, it is surely in learning the grounds of one's own opinions.",
+   "stance": "Mill holds that cultivating the mind means learning the grounds of one's opinions through contact with opposing arguments.",
+   "position": "liberal",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter II, para. 86",
+   "quote": "If the teachers of mankind are to be cognisant of all that they ought to know, everything must be free to be written and published",
+   "stance": "Mill argues that even reliance on expert authority requires unrestrained freedom to write and publish, unlike the Catholic two-tier discipline.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Chapter II, para. 87",
+   "quote": "The words which convey it, cease to suggest ideas, or suggest only a small portion of those they were originally employed to communicate.",
+   "stance": "Mill holds that without discussion the words of a creed lose their meaning and survive as phrases retained by rote.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter II, para. 88",
+   "quote": "the creed remains as it were outside the mind, encrusting and petrifying it against all other influences addressed to the higher parts of our nature",
+   "stance": "Mill holds that creeds live while contested, but once inherited passively they become hollow and close the mind.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter II, para 89",
+   "quote": "To the first of these standards he gives his homage; to the other his real allegiance.",
+   "stance": "Mill holds that most Christians honour New Testament maxims as dead beliefs while their conduct actually follows the custom of nation, class or sect.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter II, para 89",
+   "quote": "The standard to which he does refer it, is the custom of his nation, his class, or his religious profession.",
+   "stance": "Mill observes that custom, not professed scripture, is the real standard by which believers guide conduct.",
+   "position": "critique",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter II, para 90",
+   "quote": "Both teachers and learners go to sleep at their post, as soon as there is no enemy in the field.",
+   "stance": "Mill argues that doctrines lose their living meaning when no opponents force their adherents to defend them.",
+   "position": "free",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter II, para 91",
+   "quote": "there are many truths of which the full meaning _cannot_ be realised, until personal experience has brought it home.",
+   "stance": "Mill holds that some truths are fully grasped only through experience, though hearing them argued would still deepen understanding.",
+   "position": "practical",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter II, para 93",
+   "quote": "the well-being of mankind may almost be measured by the number and gravity of the truths which have reached the point of being uncontested.",
+   "stance": "Mill holds that growing consensus on truths marks human improvement, though it carries the drawback of weakening living apprehension.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Chapter II, para 94",
+   "quote": "They were essentially a negative discussion of the great questions of philosophy and life, directed with consummate skill",
+   "stance": "Mill praises Socratic dialectic as a device for exposing ignorance so that belief may rest on clear meaning and evidence.",
+   "position": "elenchus",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter II, para 94",
+   "quote": "A person who derives all his instruction from teachers or books, even if he escape the besetting temptation of contenting himself with cram",
+   "stance": "Mill faults modern education for not compelling students to hear both sides, and calls for systematic training in negative criticism.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter II, para 94",
+   "quote": "no one's opinions deserve the name of knowledge, except so far as he has either had forced upon him by others, or gone through",
+   "stance": "Mill holds that outside mathematics and physical science, belief becomes knowledge only through the process of controversy with opponents.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter II, para 95",
+   "quote": "the conflicting doctrines, instead of being one true and the other false, share the truth between them",
+   "stance": "Mill argues that popular and heretical opinions usually each hold part of the truth, so dissent is needed to complete it.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter II, para 95",
+   "quote": "Even progress, which ought to superadd, for the most part only substitutes one partial and incomplete truth for another",
+   "stance": "Mill holds that progress mostly replaces one partial truth with another better suited to the time rather than accumulating truths.",
+   "position": "doubted",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter II, para 96",
+   "quote": "The superior worth of simplicity of life, the enervating and demoralising effect of the trammels and hypocrisies of artificial society",
+   "stance": "Mill holds that Rousseau, though more wrong than his age, supplied neglected truths against its complacent faith in civilisation.",
+   "position": "corrupts",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Chapter II, para 97",
+   "quote": "Truth, in the great practical concerns of life, is so much a question of the reconciling and combining of opposites",
+   "stance": "Mill holds that practical truth emerges from the struggle of opposed principles, each keeping the other within reason.",
+   "position": "complement",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter II, para 97",
+   "quote": "a party of order or stability, and a party of progress or reform, are both necessary elements of a healthy state of political life",
+   "stance": "Mill holds that healthy politics needs opposed parties of order and reform, each checking the other's deficiencies.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Chapter II, para 98",
+   "quote": "Its ideal is negative rather than positive; passive rather than active; Innocence rather than Nobleness",
+   "stance": "Mill judges received Christian morality one-sided, stressing abstinence and obedience over energetic pursuit of good.",
+   "position": "revalued",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter II, para 98",
+   "quote": "What little recognition the idea of obligation to the public obtains in modern morality, is derived from Greek and Roman sources",
+   "stance": "Mill holds that Christian ethics scarcely acknowledges public duty, which modern morality draws from pagan sources.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter II, para 99",
+   "quote": "other ethics than any which can be evolved from exclusively Christian sources, must exist side by side with Christian ethics",
+   "stance": "Mill argues that Christ's teaching is only part of moral truth and must be supplemented by secular standards for moral regeneration.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter II, para 100",
+   "quote": "Not the violent conflict between parts of the truth, but the quiet suppression of half of it, is the formidable evil",
+   "stance": "Mill holds that open collision of opinions benefits calm bystanders, while suppression of one side turns truth into prejudice.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter II, paras 102-104",
+   "quote": "if any opinion is compelled to silence, that opinion may, for aught we can certainly know, be true.",
+   "stance": "Mill sums up four grounds for free opinion: fallibility, partial truth, rational grasp of truth, and vitality of meaning.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Chapter II, para 105",
+   "quote": "law and authority have no business with restraining either, while opinion ought, in every instance, to determine its verdict",
+   "stance": "Mill holds that intemperate discussion should be judged by opinion, not law, according to candour and fairness on either side.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapter II, footnote, para 108",
+   "quote": "the act of a private citizen in striking down a criminal, who, by raising himself above the law",
+   "stance": "Mill notes tyrannicide is an open moral question, akin to civil war rather than assassination, and freely discussable.",
+   "position": "resist",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter II, footnote, para 108",
+   "quote": "there ought to exist the fullest liberty of professing and discussing, as a matter of ethical conviction, any doctrine",
+   "stance": "Mill holds that any doctrine may be discussed, with instigation punishable only if an overt act probably followed from it.",
+   "position": "non-interference",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter II, para 112",
+   "quote": "a man who has been deemed fit to fill a high office in the government of this country, under a liberal Ministry, maintains the doctrine",
+   "stance": "Mill condemns an official who would limit toleration to Christians, and takes it as proof that religious persecution has not passed away.",
+   "position": "tolerance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter III, para 115",
+   "quote": "men should be free to act upon their opinions--to carry these out in their lives, without hindrance, either physical or moral, from their fellow-men",
+   "stance": "Mill argues that people should be free to act on their opinions at their own risk, limited only where they harm or molest others.",
+   "position": "non-interference",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter III, para 115",
+   "quote": "even opinions lose their immunity, when the circumstances in which they are expressed are such as to constitute their expression a positive instigation",
+   "stance": "Mill holds that opinions may be freely circulated but can justly be punished when their expression directly incites a mischievous act.",
+   "position": "free",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Chapter III, para 115",
+   "quote": "there is wanting one of the principal ingredients of human happiness, and quite the chief ingredient of individual and social progress",
+   "stance": "Mill holds that where custom rather than one's own character rules conduct, a principal ingredient of happiness and progress is missing.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter III, para 116",
+   "quote": "the free development of individuality is one of the leading essentials of well-being",
+   "stance": "Mill, drawing on Humboldt, holds that developing one's own individuality has intrinsic worth and is essential to well-being.",
+   "position": "authentic",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter III, para 117",
+   "quote": "to conform to custom, merely as custom, does not educate or develop in him any of the qualities",
+   "stance": "Mill holds that custom is only presumptive evidence of others' experience, and that following it merely as custom leaves the human faculties undeveloped.",
+   "position": "critique",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter III, para 117",
+   "quote": "it is the privilege and proper condition of a human being, arrived at the maturity of his faculties, to use and interpret experience",
+   "stance": "Mill holds that recorded human experience should be taught, but that each mature person must interpret and apply it for himself.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Chapter III, para 118",
+   "quote": "Human nature is not a machine to be built after a model, and set to do exactly the work prescribed for it, but a tree",
+   "stance": "Mill holds that a human being is a living nature that grows through its own choices, and is itself the most important work to be perfected.",
+   "position": "self-making",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Chapter III, para 119",
+   "quote": "It is not because men's desires are strong that they act ill; it is because their consciences are weak.",
+   "stance": "Mill holds that strong desires and impulses are the raw material of character and goodness, dangerous only when unbalanced.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter III, para 120",
+   "quote": "Thus the mind itself is bowed to the yoke: even in what people do for pleasure, conformity is the first thing thought of",
+   "stance": "Mill holds that modern society lives under a censorship of conformity that starves people of any inclinations or nature of their own.",
+   "position": "critique",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Chapter III, para 122",
+   "quote": "\"Pagan self-assertion\" is one of the elements of human worth, as well as \"Christian self-denial.\"",
+   "stance": "Mill rejects the Calvinist ideal of pure obedience and holds that Greek self-development belongs to human excellence alongside self-government.",
+   "position": "revalued",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Chapter III, para 121",
+   "quote": "According to that, the one great offence of man is Self-will. All the good of which humanity is capable, is comprised in Obedience.",
+   "stance": "Mill sets out the Calvinist theory that self-will is the great offence and surrender to God's will the only good, a view he goes on to reject.",
+   "position": "surrender",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Chapter III, para 123",
+   "quote": "In proportion to the development of his individuality, each person becomes more valuable to himself, and is therefore capable of being more valuable to others.",
+   "stance": "Mill holds that cultivating individuality within others' rights makes human life nobler and richer, while restraint for others' sake develops the social nature.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapter III, para 123",
+   "quote": "whatever crushes individuality is despotism, by whatever name it may be called",
+   "stance": "Mill holds that anything which crushes individuality is despotism, whether it claims to enforce God's will or human commands.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter III, para 125",
+   "quote": "unless there were a succession of persons whose ever-recurring originality prevents the grounds of those beliefs and practices from becoming merely traditional",
+   "stance": "Mill holds that original individuals introduce improvements and keep existing good alive, without which civilisation could stagnate and die.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Chapter III, para 125",
+   "quote": "Genius can only breathe freely in an atmosphere of freedom.",
+   "stance": "Mill holds that genius, being more individual than others, is cramped by social moulds and needs freedom to grow.",
+   "position": "expression",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Chapter III, para 127",
+   "quote": "No government by a democracy or a numerous aristocracy, either in its political acts or in the opinions, qualities, and tone of mind",
+   "stance": "Mill holds that government by the many cannot rise above mediocrity unless it lets itself be guided by a more gifted and instructed One or Few.",
+   "position": "mob",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter III, para 127",
+   "quote": "Precisely because the tyranny of opinion is such as to make eccentricity a reproach, it is desirable",
+   "stance": "Mill holds that mass public opinion is tyrannical and that eccentric nonconformity is itself a service in breaking it.",
+   "position": "public",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Chapter III, para 128",
+   "quote": "unless there is a corresponding diversity in their modes of life, they neither obtain their fair share of happiness",
+   "stance": "Mill holds that because people differ, each needs his own mode of life to be happy and to grow mentally and morally.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter III, para 128",
+   "quote": "his own mode of laying out his existence is the best, not because it is the best in itself, but because it is his own mode",
+   "stance": "Mill holds that anyone of tolerable sense, not only the gifted, has a just claim to live in his own way.",
+   "position": "non-interference",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Chapter III, paragraph 130",
+   "quote": "Instead of great energies guided by vigorous reason, and strong feelings strongly controlled by a conscientious will, its result is weak feelings and weak energies",
+   "stance": "Mill holds that the prevailing one-sided moral ideal yields feeble characters who conform outwardly without strength of will or reason.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter III, paragraph 131",
+   "quote": "The despotism of custom is everywhere the standing hindrance to human advancement, being in unceasing antagonism to that disposition to aim at something better",
+   "stance": "Mill holds that custom's despotism blocks improvement and must be resisted by the spirit of liberty or progress.",
+   "position": "critique",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter III, paragraph 131",
+   "quote": "the contest between the two constitutes the chief interest of the history of mankind. The greater part of the world has, properly speaking, no history",
+   "stance": "Mill holds that history's chief interest is the struggle between progress and custom, so peoples wholly ruled by custom have no history.",
+   "position": "progress",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter III, paragraph 131",
+   "quote": "the only unfailing and permanent source of improvement is liberty, since by it there are as many possible independent centres of improvement as there are individuals",
+   "stance": "Mill holds that liberty is the only lasting source of improvement, and that a people stops progressing when it loses individuality.",
+   "position": "moral",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter III, paragraph 131",
+   "quote": "The modern _regime_ of public opinion is, in an unorganised form, what the Chinese educational and political systems are in an organised",
+   "stance": "Mill warns that systems which impress the same maxims on every mind, as in China, make people alike and halt improvement.",
+   "position": "corruption",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter III, paragraph 132",
+   "quote": "Europe is, in my judgment, wholly indebted to this plurality of paths for its progressive and many-sided development.",
+   "stance": "Mill attributes Europe's progress to diversity of character and culture, not to any inherent superiority.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Chapter III, paragraph 132",
+   "quote": "All the political changes of the age promote it, since they all tend to raise the low and to lower the high.",
+   "stance": "Mill argues that levelling, common education, communication and commerce are assimilating people and eroding the support for non-conformity.",
+   "position": "levelling",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Chapter III, paragraph 132",
+   "quote": "there ceases to be any social support for non-conformity--any substantive power in society, which, itself opposed to the ascendency of numbers",
+   "stance": "Mill holds that the ascendency of public opinion removes every social power that could protect dissent from the numerical majority.",
+   "position": "tyranny-majority",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter IV, paragraph 142",
+   "quote": "In all such cases there should be perfect freedom, legal and social, to do the action and stand the consequences.",
+   "stance": "Mill holds that society has jurisdiction only over conduct that affects others' interests; purely personal conduct must be wholly free.",
+   "position": "non-interference",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter IV, paragraph 142",
+   "quote": "every one who receives the protection of society owes a return for the benefit",
+   "stance": "Mill holds that without any social contract, members of society still owe non-injury and a fair share of common burdens, which may be enforced.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter IV, paragraph 143",
+   "quote": "even education works by conviction and persuasion as well as by compulsion, and it is by the former only",
+   "stance": "Mill holds that after the period of education, self-regarding virtues should be instilled only by persuasion.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter IV, paragraph 143",
+   "quote": "the most ordinary man or woman has means of knowledge immeasurably surpassing those that can be possessed by any one else.",
+   "stance": "Mill holds that each person knows and cares most about their own good and so is its final judge.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Chapter IV, paragraph 144",
+   "quote": "he suffers these penalties only in so far as they are the natural, and, as it were, the spontaneous consequences of the faults themselves",
+   "stance": "Mill holds that self-regarding faults may bring others' natural disfavour but never penalties deliberately inflicted as punishment.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Chapter IV, paragraph 145",
+   "quote": "these are moral vices, and constitute a bad and odious moral character: unlike the self-regarding faults previously mentioned, which are not properly immoralities",
+   "stance": "Mill holds that vices are properly moral when they injure or wrong others, while self-regarding faults are folly, not wickedness.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter IV, paragraph 145",
+   "quote": "What are called duties to ourselves are not socially obligatory, unless circumstances render them at the same time duties to others.",
+   "stance": "Mill denies that duties to oneself are socially enforceable; they amount to prudence, self-respect or self-development.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Chapter IV, paragraph 146",
+   "quote": "society, as the protector of all its members, must retaliate on him; must inflict pain on him for the express purpose of punishment",
+   "stance": "Mill holds that one who breaks rules protecting others must be deliberately and sufficiently punished by society.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter IV, paragraph 149",
+   "quote": "Whenever, in short, there is a definite damage, or a definite risk of damage, either to an individual or to the public",
+   "stance": "Mill holds that conduct leaves the province of liberty only when it breaches an assignable duty or definitely harms or endangers others.",
+   "position": "non-interference",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter IV, paragraph 150",
+   "quote": "The existing generation is master both of the training and the entire circumstances of the generation to come",
+   "stance": "Mill argues that society has childhood in which to form rational adults, so it needs no power to command their private conduct.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter IV, paragraph 150",
+   "quote": "No such person will ever feel that others have a right to control him in his concerns",
+   "stance": "Mill argues that coercing people into prudence or temperance provokes strong characters to rebel and discredits better means of influence.",
+   "position": "limited",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Chapter IV, paragraph 151",
+   "quote": "the opinion of a similar majority, imposed as a law on the minority, on questions of self-regarding conduct, is quite as likely to be wrong as right",
+   "stance": "Mill holds that majority opinion is unreliable and usually mere preference when imposed on a minority's personal conduct.",
+   "position": "tyranny-majority",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Chapter IV, paragraph 151",
+   "quote": "These teach that things are right because they are right; because we feel them to be so.",
+   "stance": "Mill criticises moralists who ground right in inner feeling, which licenses the public to impose its likes and dislikes on everyone.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "On Liberty, ch. 4, para. 152",
+   "quote": "to extend the bounds of what may be called moral police, until it encroaches on the most unquestionably legitimate liberty of the individual",
+   "stance": "Mill holds that the urge to police others' morals into their legitimate private liberty is among the most universal human propensities.",
+   "position": "non-interference",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "On Liberty, ch. 4, para. 153",
+   "quote": "The only tenable ground of condemnation would be, that with the personal tastes and self-regarding concerns of individuals the public has no business to interfere.",
+   "stance": "Mill argues that a majority's sincere religious revulsion, as at pork-eating, gives no right to prohibit; only the self-regarding principle can condemn such a ban.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "On Liberty, ch. 4, para. 154",
+   "quote": "we must beware of admitting a principle of which we should resent as a gross injustice the application to ourselves.",
+   "stance": "Mill argues that no one may suppress others' practices as impieties without adopting the persecutor's logic, which they would resent if turned on themselves.",
+   "position": "tolerance",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "On Liberty, ch. 4, para. 156",
+   "quote": "the feeling of the majority, to whom any appearance of a more showy or costly style of living than they can hope to rival is disagreeable",
+   "stance": "Mill warns that democratic majority feeling, joined to a claimed public veto on private spending, could work as a sumptuary law.",
+   "position": "tyranny-majority",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "On Liberty, ch. 4, para. 156",
+   "quote": "bad workmen ought to receive the same wages as good, and that no one ought to be allowed, through piecework or otherwise, to earn by superior skill",
+   "stance": "Mill criticizes workers' use of moral and sometimes physical policing to stop skilled workmen earning more for more useful service.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "On Liberty, ch. 4, para. 158",
+   "quote": "the State might just as well forbid him to drink wine, as purposely make it impossible for him to obtain it.",
+   "stance": "Mill holds that prohibiting the sale of drink is really prohibiting its use, an illegitimate invasion of the buyer's liberty.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "On Liberty, ch. 4, para. 158",
+   "quote": "So monstrous a principle is far more dangerous than any single interference with liberty; there is no violation of liberty which it would not justify",
+   "stance": "Mill rejects the Alliance's theory of \"social rights\", which would let anyone demand legislation against any failing in others' conduct.",
+   "position": "non-interference",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "On Liberty, ch. 4, para. 159",
+   "quote": "it may be allowable and right that the law should guarantee to each, the observance by others of the custom",
+   "stance": "Mill allows law to enforce a common day of rest from industry for workers' direct interest, but not to restrict amusements.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "On Liberty, ch. 4, para. 159",
+   "quote": "The notion that it is one man's duty that another should be religious, was the foundation of all the religious persecutions ever perpetrated",
+   "stance": "Mill holds that Sunday restrictions on religious grounds share the persecutor's state of mind and must be protested.",
+   "position": "tolerance",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "On Liberty, ch. 4, para. 160",
+   "quote": "being a mere riveting of the chains of one half of the community, and an emancipation of the other from reciprocity of obligation",
+   "stance": "Mill condemns polygamy as subjecting women, though he notes their consent is shaped by customs teaching them that marriage is the one thing needful.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "On Liberty, ch. 4, para. 160",
+   "quote": "I am not aware that any community has a right to force another to be civilised.",
+   "stance": "Mill denies that outsiders may forcibly suppress Mormon polygamy while those directly concerned seek no help and are free to leave.",
+   "position": "non-interference",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "On Liberty, ch. 4, footnote 14, para. 162",
+   "quote": "What was at first obedience to authority became a second nature, and the Parsees to this day abstain both from beef and pork.",
+   "stance": "Mill observes that abstinences first accepted under rulers can harden into tribal custom with the force of religion.",
+   "position": "second-nature",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "On Liberty, ch. 5, para. 166",
+   "quote": "the individual is not accountable to society for his actions, in so far as these concern the interests of no person but himself.",
+   "stance": "Mill states his two maxims: self-regarding conduct is beyond social penalty, while conduct harmful to others may be punished for society's protection.",
+   "position": "non-interference",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "On Liberty, ch. 5, para. 167",
+   "quote": "society admits no rights, either legal or moral, in the disappointed competitors, to immunity from this kind of suffering",
+   "stance": "Mill holds that harm from fair competition is no ground for interference; only fraud, treachery and force are.",
+   "position": "utility",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "On Liberty, ch. 5, para. 168",
+   "quote": "both the cheapness and the good quality of commodities are most effectually provided for by leaving the producers and sellers perfectly free",
+   "stance": "Mill endorses Free Trade on grounds distinct from individual liberty, while allowing that trade may legitimately be regulated against fraud and danger.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "On Liberty, ch. 5, para. 169",
+   "quote": "for liberty consists in doing what one desires, and he does not desire to fall into the river.",
+   "stance": "Mill holds one may forcibly stop someone from certain unknowing harm, but where there is only risk, a competent adult should merely be warned.",
+   "position": "non-interference",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "On Liberty, ch. 5, para. 169",
+   "quote": "The preventive function of government, however, is far more liable to be abused, to the prejudice of liberty, than the punitory function",
+   "stance": "Mill accepts government's duty to prevent crime and accident but insists precautions such as registers and labels burden legitimate liberty as little as possible.",
+   "position": "limited",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "On Liberty, ch. 5, para. 170",
+   "quote": "The making himself drunk, in a person whom drunkenness excites to do harm to others, is a crime against others.",
+   "stance": "Mill holds that otherwise self-regarding vice may be penalized when a person's record or legal duties make it a wrong to others.",
+   "position": "deterrence",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "On Liberty, ch. 5, para. 170",
+   "quote": "it is no tyranny to force him to fulfil that obligation, by compulsory labour, if no other means are available.",
+   "stance": "Mill holds that legal duties to others, such as supporting one's children, may be enforced even by compulsory labour.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "On Liberty, ch. 5, para. 172",
+   "quote": "Whatever it is permitted to do, it must be permitted to advise to do.",
+   "stance": "Mill holds that liberty of self-regarding action extends to counsel, though paid instigators such as gambling-house keepers pose a doubtful boundary case.",
+   "position": "non-interference",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter V, paragraph 173",
+   "quote": "Their choice of pleasures, and their mode of expending their income, after satisfying their legal and moral obligations",
+   "stance": "Mill holds that taxing stimulants merely to restrict them is unjustified, since choosing one's pleasures and spending is one's own concern, though revenue taxes may fall on them.",
+   "position": "non-interference",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter V, paragraph 174",
+   "quote": "no person who sets due value on freedom will give his adhesion to their being so governed",
+   "stance": "Mill rejects limiting drink shops to restrain the labouring classes, since that governs them as children before every effort to educate them for freedom has failed.",
+   "position": "non-interference",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter V, paragraph 175",
+   "quote": "The principle of freedom cannot require that he should be free not to be free.",
+   "stance": "Mill argues that a contract selling oneself into slavery should be void, because it destroys the very liberty that justifies respecting voluntary acts.",
+   "position": "abolition",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter V, paragraph 175",
+   "quote": "It is not freedom, to be allowed to alienate his freedom.",
+   "stance": "Mill sets a limit on liberty of contract: freedom cannot include the power to surrender freedom permanently.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter V, paragraph 175",
+   "quote": "encouraged another to rely upon his continuing to act in a certain way",
+   "stance": "Mill holds that encouraging another's reliance, or bringing third parties into being, creates moral obligations that bear on leaving a contract such as marriage, even where law should permit it.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Chapter V, paragraph 176",
+   "quote": "wives should have the same rights, and should receive the protection of law in the same manner, as all other persons",
+   "stance": "Mill condemns husbands' almost despotic power over wives and holds that equal rights and legal protection would remove the evil.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter V, paragraph 176",
+   "quote": "he ought not to be free to do as he likes in acting for another",
+   "stance": "Mill holds that family power over wives and children is no part of a man's own liberty and that the State must control its exercise.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter V, paragraph 176",
+   "quote": "the State should require and compel the education, up to a certain standard, of every human being who is born its citizen",
+   "stance": "Mill maintains that the State should compel every child's education, since bringing a child into being without providing for its mind is a moral crime.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter V, paragraph 177",
+   "quote": "A general State education is a mere contrivance for moulding people to be exactly like one another",
+   "stance": "Mill opposes State direction of education as a despotism over the mind, favouring diverse schooling that the State enforces and helps fund.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter V, paragraph 178",
+   "quote": "All attempts by the state to bias the conclusions of its citizens on disputed subjects, are evil",
+   "stance": "Mill holds that public examinations on disputed matters should test knowledge of who holds what and why, never the truth of opinions.",
+   "position": "free",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter V, paragraph 179",
+   "quote": "unless the being on whom it is to be bestowed will have at least the ordinary chances of a desirable existence, is a crime",
+   "stance": "Mill holds that procreation is a grave responsibility and that laws barring marriage without means of support do not violate liberty.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter V, paragraph 179",
+   "quote": "with the effect of reducing the reward of labour by their competition, is a serious offence against all who live",
+   "stance": "Mill argues that in an over-peopled country having many children harms all wage earners by lowering the reward of labour.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Chapter V, paragraph 183",
+   "quote": "the peculiar training of a citizen, the practical part of the political education of a free people",
+   "stance": "Mill holds that juries, local institutions and voluntary associations train citizens to manage joint concerns and act from public motives, without which free constitutions cannot last.",
+   "position": "ruling-ruled",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter V, paragraph 184",
+   "quote": "the great evil of adding unnecessarily to its power",
+   "stance": "Mill's strongest objection to government interference is that each added function enlarges its power and makes the active public its dependents.",
+   "position": "limited",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter V, paragraph 185",
+   "quote": "This is what every free people ought to be: and a people capable of this is certain to be free",
+   "stance": "Mill holds that a people able to manage its own business cannot be enslaved, while rule by bureaucracy binds governed and governors alike.",
+   "position": "self-rule",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Chapter V, paragraph 186",
+   "quote": "the absorption of all the principal ability of the country into the governing body is fatal",
+   "stance": "Mill argues that a bureaucracy that absorbs all talent stagnates, since only criticism from equal ability outside keeps it progressive.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter V, paragraph 187",
+   "quote": "the greatest dissemination of power consistent with efficiency; but the greatest possible centralisation of information, and diffusion of it from the centre",
+   "stance": "Mill proposes dispersing administrative power to localities while a central organ gathers and spreads information and watches that laws are obeyed.",
+   "position": "limited",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Chapter V, paragraph 187",
+   "quote": "The worth of a State, in the long run, is the worth of the individuals composing it",
+   "stance": "Mill concludes that a State that dwarfs its people to make them docile instruments, even for good ends, will accomplish nothing great.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  }
+ ]
+}

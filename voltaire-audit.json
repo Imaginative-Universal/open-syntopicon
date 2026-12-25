@@ -1,0 +1,257 @@
+{
+ "entries": [
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    58,
+    62,
+    84,
+    88,
+    92,
+    103
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    108,
+    109,
+    111,
+    112,
+    114
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    13,
+    97,
+    98,
+    104,
+    111
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    21,
+    47,
+    48
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    54,
+    55,
+    56
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "partly",
+   "problem": "The details of El Dorado hold, but the stance says no one can reach it, although Candide and Cacambo do; the book's point is that isolation protects it.",
+   "stance": "A good society stays happy by isolation from the world.",
+   "note": "El Dorado has no law courts or prisons, but it has a great palace of sciences. Mountains shelter it from European greed for gold. An old man says a ban on leaving preserved its innocence. Candide and Cacambo still choose to go.",
+   "evidence": [
+    43,
+    44,
+    45,
+    46,
+    50,
+    51
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    17,
+    54,
+    58,
+    64,
+    106
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    20,
+    63
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    19,
+    22,
+    56,
+    59,
+    98,
+    104
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "good",
+   "weight": 3,
+   "stance": "Evils are real and do not add up to good.",
+   "note": "Pangloss argues that private misfortunes make up the general good. Candide later repeats that evils are shadows in a beautiful picture. Martin answers that the shadows are horrible blots. When a thieving captain drowns, Martin points out that his innocent passengers drowned too.",
+   "positions": [
+    "problem"
+   ],
+   "where": "ch. 4; ch. 20; ch. 22",
+   "evidence": [
+    10,
+    12,
+    32,
+    64,
+    73
+   ]
+  },
+  {
+   "idea": "cause",
+   "weight": 3,
+   "stance": "Purpose can be claimed for anything, so it explains nothing.",
+   "note": "Pangloss teaches that everything is made for the best end. He proves that the Bay of Lisbon was made for the Anabaptist to drown in. In the last chapter he argues that every past calamity was needed to produce the present small good.",
+   "positions": [
+    "final"
+   ],
+   "where": "ch. 1; ch. 5; ch. 30",
+   "evidence": [
+    3,
+    13,
+    113
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 3,
+   "stance": "The world shows no sign of God's care for us.",
+   "note": "Martin professes Manicheism. From the evil he has seen, he concludes that God has abandoned the globe to some malignant being, El Dorado excepted. The Dervish compares God to a ruler who sends out a ship and ignores the mice aboard.",
+   "positions": [
+    "theodicy",
+    "remote"
+   ],
+   "where": "ch. 20; ch. 30",
+   "evidence": [
+    61,
+    106
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 2,
+   "stance": "Humans prey on one another, whether by nature or corruption.",
+   "note": "James the Anabaptist says men were not born wolves but have become wolves. Martin thinks their viciousness is as fixed as the hawk's appetite for pigeons. Candide, hearing of fanatical violence in France, says he has seen true men only in El Dorado.",
+   "positions": [
+    "bad-by-nature"
+   ],
+   "where": "ch. 4; ch. 21; ch. 22",
+   "evidence": [
+    11,
+    66,
+    76
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Riches buy favor and justice but not happiness.",
+   "note": "El Dorado's people treat gold and gems as pebbles and dirt. In France an arresting officer offered three diamonds calls Candide the most honest man in the world. Martin notes that millions left Candide and Cacambo no happier than Paquette and Friar Giroflée.",
+   "positions": [
+    "corrupting"
+   ],
+   "where": "ch. 17-19; ch. 22; ch. 24; ch. 30",
+   "evidence": [
+    43,
+    46,
+    53,
+    75,
+    83,
+    105
+   ]
+  },
+  {
+   "idea": "aristocracy",
+   "weight": 2,
+   "stance": "Pride of birth is absurd and outlasts every misfortune.",
+   "note": "A lady refuses to marry her child's father because he can prove only seventy-one quarterings. The young Baron, though indebted to Candide, twice forbids him to marry Cunégonde. Candide replies that Pangloss taught him all men are equal.",
+   "positions": [
+    "critique"
+   ],
+   "where": "ch. 1; ch. 15; ch. 29",
+   "evidence": [
+    1,
+    38,
+    39,
+    100
+   ]
+  },
+  {
+   "idea": "will",
+   "weight": 2,
+   "stance": "Talk of free will settles nothing and helps no one.",
+   "note": "Candide pleads that the will is free, yet the Bulgars make him choose between flogging and shooting. Pangloss calls liberty consistent with absolute necessity until the Inquisitor's agent cuts him off. Candide's later defense of free will to Martin also breaks off unfinished.",
+   "positions": [],
+   "where": "ch. 2; ch. 5; ch. 21",
+   "evidence": [
+    4,
+    16,
+    67
+   ]
+  },
+  {
+   "idea": "life-death",
+   "weight": 2,
+   "stance": "People cling to life even while they detest it.",
+   "note": "The old woman tells of massacre, rape and mutilation. She says she wanted to kill herself a hundred times but still loved life. She regards this attachment as an absurd and perhaps fatal human trait, since people hold on to what they detest.",
+   "positions": [],
+   "where": "ch. 11-12",
+   "evidence": [
+    27,
+    29,
+    30
+   ]
+  }
+ ]
+}

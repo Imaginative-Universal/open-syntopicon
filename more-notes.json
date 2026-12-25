@@ -1,0 +1,1434 @@
+{
+ "parts": 7,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "notes": [
+  {
+   "idea": "love",
+   "where": "Discourses of Raphael Hythloday, para 16",
+   "quote": "so particularly kind to his friends, and so full of candour and affection, that there is not, perhaps, above one or two",
+   "stance": "The narrator More praises Peter Giles as a near-perfect friend, grounding friendship in candour, affection, modesty, learning and guileless prudence.",
+   "position": "friendship",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Discourses of Raphael Hythloday, para 16",
+   "quote": "the way to heaven was the same from all places, and he that had no grave had the heavens still over him",
+   "stance": "Peter Giles reports that Hythloday holds himself bound to no native soil, preferring travel to returning home to be buried in his own country.",
+   "position": "cosmopolitan",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Discourses of Raphael Hythloday, para 16",
+   "quote": "this discovery, which was thought would prove so much to their advantage, may, by their imprudence, become an occasion of much mischief",
+   "stance": "The narrator warns that the compass, by making foreign sailors overconfident, may leave them less safe than before despite its promised advantage.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Discourses of Raphael Hythloday, para 17",
+   "quote": "Now I live as I will, to which I believe, few courtiers can pretend",
+   "stance": "Raphael holds that serving any king is a kind of slavery, whatever it is called, and prefers the freedom of living as he wills.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Discourses of Raphael Hythloday, para 17",
+   "quote": "if you would apply your time and thoughts to public affairs, even though you may happen to find it a little uneasy to yourself",
+   "stance": "More argues that a philosophical soul ought to serve the public as a royal counsellor even at the cost of private ease.",
+   "position": "duty",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Discourses of Raphael Hythloday, para 17",
+   "quote": "for the springs both of good and evil flow from the prince over a whole nation, as from a lasting fountain",
+   "stance": "More holds that a whole nation's good and evil flow from its prince, so that counselling him well is of the greatest use.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Discourses of Raphael Hythloday, para 17",
+   "quote": "they are generally more set on acquiring new kingdoms, right or wrong, than on governing well those they possess",
+   "stance": "Raphael charges that most princes prefer war and conquest to the arts of peace and good government, which makes counselling them futile.",
+   "position": "empire",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Discourses of Raphael Hythloday, para 17",
+   "quote": "such or such things pleased our ancestors, and it were well for us if we could but match them",
+   "stance": "Raphael attacks appeals to ancestral practice as a proud and absurd cover by which courtiers reject better proposals.",
+   "position": "critique",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Discourses of Raphael Hythloday, para 18",
+   "quote": "this way of punishing thieves was neither just in itself nor good for the public",
+   "stance": "Raphael argues that hanging thieves is both unjust and useless, since no penalty deters those who have no other way to live.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Discourses of Raphael Hythloday, para 18",
+   "quote": "they are put in prison as idle vagabonds, while they would willingly work but can find none that will hire them",
+   "stance": "Raphael holds that dispossession leaves willing workers without employment, driving them to beg or steal, and that work must be provided for them.",
+   "position": "unemployed",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Discourses of Raphael Hythloday, para 18",
+   "quote": "There is a great number of noblemen among you that are themselves as idle as drones, that subsist on other men's labour",
+   "stance": "Raphael condemns the nobility as idle drones who squeeze their tenants and breed thieves by keeping and then discarding idle retainers.",
+   "position": "critique",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Discourses of Raphael Hythloday, para 18",
+   "quote": "they sometimes seek occasions for making war, that they may train up their soldiers in the art of cutting throats",
+   "stance": "Raphael argues against standing armies, which invite war and ruin states, and holds that peace deserves more consideration than war.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Discourses of Raphael Hythloday, para 18",
+   "quote": "your sheep, which are naturally mild, and easily kept in order, may be said now to devour men and unpeople, not only villages",
+   "stance": "Raphael blames the greed of a few rich landowners, who enclose land for sheep, for depopulation, dearth, poverty and theft.",
+   "position": "corrupting",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Discourses of Raphael Hythloday, para 18",
+   "quote": "there is an excessive vanity in apparel, and great cost in diet, and that not only in noblemen's families",
+   "stance": "Raphael holds that luxury, taverns and gaming spread through all ranks, drain money and push people into robbery.",
+   "position": "excess",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Discourses of Raphael Hythloday, para 18",
+   "quote": "what else is to be concluded from this but that you first make thieves and then punish them?",
+   "stance": "Raphael argues that a state which lets people be ill brought up is itself the maker of the crimes it punishes.",
+   "position": "corruption",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Discourses of Raphael Hythloday, para 19",
+   "quote": "things are generally repeated more faithfully than they are answered, as if the chief trial to be made were of men's memories",
+   "stance": "Raphael mocks formal debate, as practised by a lawyer at Morton's table, for rehearsing an opponent's points rather than answering them.",
+   "position": "disputation",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Discourses of Raphael Hythloday, para 19",
+   "quote": "extreme justice is an extreme injury: for we ought not to approve of those terrible laws that make the smallest offences capital",
+   "stance": "Raphael holds that justice requires proportion between offence and penalty, since no sum of money equals a human life.",
+   "position": "mercy",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Discourses of Raphael Hythloday, para 19",
+   "quote": "what is this, but to give a preference to human laws before the divine?",
+   "stance": "Raphael argues that human consent cannot authorise killing that God has forbidden, so laws executing thieves wrongly override divine law.",
+   "position": "divine",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Discourses of Raphael Hythloday, para 19",
+   "quote": "if the punishment is the same, there is more security, and less danger of discovery",
+   "stance": "Raphael argues that punishing theft like murder gives robbers a reason to kill their victims, so excessive terror provokes cruelty.",
+   "position": "deterrence",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book I, 21",
+   "quote": "vice is not only destroyed and men preserved, but they are treated in such a manner as to make them see the necessity of being honest",
+   "stance": "Raphael holds that the Polylerit penalty of public labour is better than severe justice because it reforms offenders, preserves them and repairs the harm done.",
+   "position": "cure",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book I, 20",
+   "quote": "They go about loose and free, working for the public: if they are idle or backward to work they are whipped",
+   "stance": "Raphael commends penal servitude for thieves, marked, disarmed and made to labour, as a mild alternative to execution.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Book I, 21",
+   "quote": "the prince would reprieve him for a while, and make the experiment upon him, denying him the privilege of a sanctuary",
+   "stance": "The Cardinal holds that an untried penal method cannot be judged in advance but may safely be tested on condemned persons.",
+   "position": "experiment",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book I, 23",
+   "quote": "those that despised what I had proposed, no sooner perceived that the Cardinal did not dislike it but presently approved of it",
+   "stance": "Raphael observes that courtiers' judgments follow the favour of the powerful rather than the merit of a proposal.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book I, 24",
+   "quote": "you might, by the advice which it is in your power to give, do a great deal of good to mankind",
+   "stance": "More argues that a good man's chief aim is to benefit mankind, so a philosopher ought to counsel princes.",
+   "position": "station",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book I, 24",
+   "quote": "nations will be happy when either philosophers become kings or kings become philosophers",
+   "stance": "More invokes Plato's philosopher-king, and Raphael replies that kings corrupted from childhood will never fully accept philosophers' counsel unless they become philosophers themselves.",
+   "position": "philosopher-king",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Book I, 25",
+   "quote": "the conquered people were always either in rebellion or exposed to foreign invasions, while they were obliged to be incessantly at war",
+   "stance": "Raphael, through the Achorians' example, argues that conquest burdens and corrupts the conquering people and divides the king's care, so a king should keep to his own realm.",
+   "position": "hybris",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book I, 25",
+   "quote": "their blood was spilt for the glory of their king without procuring the least advantage to the people",
+   "stance": "Raphael condemns wars of dynastic conquest as bringing taxes, death, crime and contempt of law with no benefit to the people.",
+   "position": "folly",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Book I, 27",
+   "quote": "necessity and poverty blunts them, makes them patient, beats them down, and breaks that height of spirit",
+   "stance": "Raphael exposes the counsellors' technique of keeping subjects poor, bending judges and claiming all property for the king so that they will submit to unjust rule.",
+   "position": "techniques",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book I, 27",
+   "quote": "a prince ought to take more care of his people's happiness than of his own, as a shepherd is to take more care of his flock",
+   "stance": "Raphael holds that people choose a king for their own sake, so he must rule for their welfare rather than his enrichment.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book I, 27",
+   "quote": "Let him not rashly revive laws that are abrogated by disuse, especially if they have been long forgotten and never wanted.",
+   "stance": "Raphael holds that a king must not exploit obsolete laws or bend the law by prerogative to raise revenue.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Book I, 28",
+   "quote": "there is another philosophy that is more pliable, that knows its proper scene, accommodates itself to it",
+   "stance": "More argues that philosophy at court must adapt itself like an actor to the play in hand, making bad things as little bad as possible, instead of abstract speculation.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book I, 28",
+   "quote": "you must not, therefore, abandon the commonwealth, for the same reasons as you should not forsake the ship in a storm",
+   "stance": "More counsels indirect, dexterous management of affairs, since not all can be made right while men are not all good.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book I, 28",
+   "quote": "as for lying, whether a philosopher can do it or not I cannot tell: I am sure I cannot do it.",
+   "stance": "Raphael refuses the compromises of court speech, holding that accommodation would force him to approve what is false and share others' guilt.",
+   "position": "parrhesia",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book I, 28",
+   "quote": "have fitted His doctrine, as if it had been a leaden rule, to their lives",
+   "stance": "Raphael charges preachers with bending Christ's precepts to men's conduct, which only makes them secure in wickedness.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, 30",
+   "quote": "as long as there is any property, and while money is the standard of all other things, I cannot think that a nation can be governed either justly or happily",
+   "stance": "Raphael holds that private property and money make just and happy government impossible, since a few take all and the rest fall into want.",
+   "position": "common",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book I, 30",
+   "quote": "the setting all upon a level was the only way to make a nation happy; which cannot be obtained so long as there is property",
+   "stance": "Raphael, following Plato, holds that only equality through community of goods can make a nation happy.",
+   "position": "conditions",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book I, 30",
+   "quote": "they might allay and mitigate the disease, but it could never be quite healed",
+   "stance": "Raphael likens reforms short of abolishing property to diet for a desperately sick body politic, which eases symptoms without curing.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book I, 30",
+   "quote": "for as the hope of gain doth not excite him, so the confidence that he has in other men's industry may make him slothful",
+   "stance": "More objects that common ownership would remove the incentive to work, bringing want, sedition and loss of authority.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book I, 30",
+   "quote": "from this single opportunity they drew the advantage of learning from those unlooked-for guests, and acquired all the useful arts",
+   "stance": "Raphael holds that the Utopians are better governed because they eagerly learn and apply useful things, while Europeans are slow to adopt good institutions, though equal in understanding.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, The Island of Utopia, 31",
+   "quote": "brought the rude and uncivilised inhabitants into such a good government, and to that measure of politeness",
+   "stance": "Hythloday holds that a conquering founder's good government raised a rude people to excel all the rest of mankind.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book II, The Island of Utopia, 32",
+   "quote": "there is every year such a shifting of the husbandmen to prevent any man being forced against his will to follow that hard course",
+   "stance": "Hythloday reports that the hard work of farming is shared by rotation so that all learn it and none is held to it unwillingly.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, Of Their Towns, Particularly of Amaurot, 35",
+   "quote": "there being no property among them, every man may freely enter into any house whatsoever. At every ten years' end they shift their houses by lots.",
+   "stance": "Hythloday describes a society without private property, where houses are open to all and reassigned by lot.",
+   "position": "common",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Book II, Of Their Magistrates, 37",
+   "quote": "The Prince is for life, unless he is removed upon suspicion of some design to enslave the people.",
+   "stance": "Hythloday describes an elective order in which representatives choose a life prince by secret vote and may remove him if he aims at tyranny.",
+   "position": "mixed",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book II, Of Their Magistrates, 37",
+   "quote": "It is death for any to meet and consult concerning the State, unless it be either in their ordinary council",
+   "stance": "Hythloday reports without objection that political deliberation outside the public councils is a capital crime.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book II, Of Their Magistrates, 38",
+   "quote": "never to debate a thing on the same day in which it is first proposed",
+   "stance": "Hythloday praises delayed debate as a guard against rashness and against pride in one's first opinions overriding the public good.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book II, Of Their Trades, and Manner of Life, 40",
+   "quote": "Women, for the most part, deal in wool and flax, which suit best with their weakness, leaving the ruder trades to the men.",
+   "stance": "Hythloday reports that women learn trades as men do, but are given lighter ones because of their weakness.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book II, Of Their Trades, and Manner of Life, 41",
+   "quote": "yet they do not wear themselves out with perpetual toil from morning to night, as if they were beasts of burden",
+   "stance": "Hythloday holds that six hours of universal work suffices, and that endless toil, the common lot of workers elsewhere, is a heavy slavery.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, Of Their Trades, and Manner of Life, 41",
+   "quote": "we, who measure all things by money, give rise to many trades that are both vain and superfluous",
+   "stance": "Hythloday argues that a money economy breeds useless luxury trades, while idle nobles, clergy and beggars live off others' work.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book II, Of Their Trades, and Manner of Life, 41",
+   "quote": "the other resembles a battle between the virtues and the vices, in which the enmity in the vices among themselves, and their agreement against virtue",
+   "stance": "Hythloday describes a Utopian game that teaches how vices quarrel among themselves yet unite to assault virtue, which resists them.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II, Of Their Trades, and Manner of Life, 41",
+   "quote": "a great many, both men and women, of all ranks, go to hear lectures of one sort or other, according to their inclinations",
+   "stance": "Hythloday praises voluntary learning open to men and women of every rank as a use of leisure.",
+   "position": "self-cultivation",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book II, Of Their Trades, and Manner of Life, 42",
+   "quote": "to allow the people as much time as is necessary for the improvement of their minds, in which they think the happiness of life consists",
+   "stance": "The Utopians, as Hythloday reports, place happiness in improving the mind and order labour to free time for it.",
+   "position": "contemplation",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book II, Of Their Trades, and Manner of Life, 42",
+   "quote": "since they content themselves with fewer things, it falls out that there is a great abundance of all things among them",
+   "stance": "Hythloday holds that limiting wants to what is useful, joined with universal work, produces abundance.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book II, Of Their Traffic, 45",
+   "quote": "No family may have less than ten and more than sixteen persons in it",
+   "stance": "Hythloday describes households as the units of the city, patriarchal yet resized by the state, with children moved between them.",
+   "position": "household",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book II, Of Their Traffic, 45",
+   "quote": "they account it a very just cause of war for a nation to hinder others from possessing a part of that soil",
+   "stance": "The Utopians hold it just to make war on a people who refuse others the use of land they leave idle.",
+   "position": "just",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, Of Their Traffic, 45",
+   "quote": "every man has, by the law of nature, a right to such a waste portion of the earth as is necessary for his subsistence",
+   "stance": "Hythloday reports the Utopian view that natural law gives each person a right to unused land needed to live, justifying colonies.",
+   "position": "natural",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Book II, Of Their Traffic, 46",
+   "quote": "it is the fear of want that makes any of the whole race of animals either greedy or ravenous",
+   "stance": "Hythloday argues that greed springs from fear of want and, in humans, from pride, both of which Utopian plenty and laws remove.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, Of Their Traffic, 46",
+   "quote": "they think that pity and good-nature, which are among the best of those affections that are born with us, are much impaired by the butchering of animals",
+   "stance": "The Utopians bar citizens from slaughtering animals, leaving it to slaves, because butchery dulls natural pity.",
+   "position": "kinship",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book II, Of Their Traffic, 46",
+   "quote": "they take more care of their sick than of any others; these are lodged and provided for in public hospitals",
+   "stance": "Hythloday praises public care of the sick, with spacious hospitals and attentive physicians, as a first charge on the community.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Book II, Of Their Traffic, 48",
+   "quote": "indulge themselves in all such pleasures as are attended with no inconvenience",
+   "stance": "Hythloday reports that the Utopians freely enjoy any pleasure that brings no harm after it.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Of the Travelling of the Utopians, 50",
+   "quote": "if any man goes out of the city to which he belongs without leave, and is found rambling without a passport, he is severely treated",
+   "stance": "Raphael reports that Utopians may travel only by licence, and repeated unauthorised wandering is punished with slavery.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Of the Travelling of the Utopians, 50",
+   "quote": "Thus you see that there are no idle persons among them, nor pretences of excusing any from labour.",
+   "stance": "Raphael holds that universal labour, required even of travellers, leaves no one idle and yields abundance for all.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Of the Travelling of the Utopians, 50",
+   "quote": "all men live in full view, so that all are obliged both to perform their ordinary task and to employ themselves well",
+   "stance": "Raphael presents constant mutual visibility and the absence of taverns and brothels as what keeps Utopians industrious and uncorrupted.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Of the Travelling of the Utopians, 51",
+   "quote": "for, according to their plenty or scarcity, they supply or are supplied from one another, so that indeed the whole island is, as it were, one family.",
+   "stance": "Raphael describes goods shared freely among towns according to need, making the island like a single household.",
+   "position": "common",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Of the Travelling of the Utopians, 51",
+   "quote": "they employ it in hiring foreign troops, whom they more willingly expose to danger than their own people",
+   "stance": "Raphael reports that the Utopians use treasure to hire foreigners to fight and to bribe enemies into betrayal, sparing their own people.",
+   "position": "art",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Of the Travelling of the Utopians, 52",
+   "quote": "they value it no farther than it deserves--that is, in proportion to its use. So that it is plain they must prefer iron",
+   "stance": "Raphael argues that the Utopians rightly rank iron above gold and silver, whose high value comes from human folly about scarcity.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Of the Travelling of the Utopians, 53",
+   "quote": "while they make their chamber-pots and close- stools of gold and silver, and that not only in their public halls",
+   "stance": "Raphael shows the Utopians deliberately using gold for base things and badges of infamy so that habit strips it of esteem.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Of the Travelling of the Utopians, 54",
+   "quote": "I never saw a clearer instance of the opposite impressions that different customs make on people",
+   "stance": "Through the Anemolian ambassadors, whose finery the Utopians take for marks of slavery and childishness, Raphael shows that what confers honour depends on custom.",
+   "position": "relativity",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Of the Travelling of the Utopians, 54",
+   "quote": "yet, merely because he is rich, give him little less than divine honours, even though they know him to be so covetous",
+   "stance": "Raphael reports that the Utopians detest as folly the honouring of rich men merely for their wealth.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Of the Travelling of the Utopians, 55",
+   "quote": "their children and a great part of the nation, both men and women, are taught to spend those hours",
+   "stance": "Raphael reports that men and women alike are taught to give their free hours to reading throughout life.",
+   "position": "self-cultivation",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Of the Travelling of the Utopians, 55",
+   "quote": "none of them could comprehend what we meant when we talked to them of a man in the abstract as common to all men",
+   "stance": "Raphael ironically praises the Utopians for being unable to conceive the schoolmen's abstract universal man distinct from every individual.",
+   "position": "names",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Of the Travelling of the Utopians, 55",
+   "quote": "But for the cheat of divining by the stars, by their oppositions or conjunctions, it has not so much as entered into their thoughts.",
+   "stance": "Raphael commends the Utopians for computing the motions of the heavens accurately while knowing nothing of astrology, which he calls a cheat.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Of the Travelling of the Utopians, 56",
+   "quote": "they never dispute concerning happiness without fetching some arguments from the principles of religion as well as from natural reason",
+   "stance": "The Utopians, as Raphael reports, hold that reason without religious principles can reach only conjectural and defective conclusions about happiness.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Of the Travelling of the Utopians, 57",
+   "quote": "That the soul of man is immortal, and that God of His goodness has designed that it should be happy",
+   "stance": "The Utopians hold that the soul is immortal and rewarded or punished after death, without which no sensible person would forgo pleasure for virtue.",
+   "position": "soul",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Of the Travelling of the Utopians, 57",
+   "quote": "They define virtue thus--that it is a living according to Nature, and think that we are made by God for that end",
+   "stance": "The Utopians define virtue as living according to Nature, which means choosing and avoiding as reason directs.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Of the Travelling of the Utopians, 57",
+   "quote": "Nature cannot direct us to be good and kind to others, and yet at the same time to be unmerciful and cruel to ourselves.",
+   "stance": "The Utopians argue that if we ought to help others to a pleasant life, we are at least as much bound to seek it for ourselves.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Of the Travelling of the Utopians, 57",
+   "quote": "all those laws ought to be kept which either a good prince has published in due form, or to which a people",
+   "stance": "The Utopians hold that agreements and laws duly made by a good prince or freely consented to should be kept, since they distribute the means of pleasure.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Of the Travelling of the Utopians, 59",
+   "quote": "all our actions, and even all our virtues, terminate in pleasure, as in our chief end and greatest happiness",
+   "stance": "The Utopians hold that pleasure, limited to what nature and reason approve and what harms no one, is the chief end and happiness.",
+   "position": "pleasure",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Of the Travelling of the Utopians, 60",
+   "quote": "they are descended from ancestors who have been held for some successions rich, and who have had great possessions",
+   "stance": "Raphael reports the Utopian view that pride of nobility is a false pleasure, since nobility now means only inherited riches.",
+   "position": "critique",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Of the Travelling of the Utopians, 61",
+   "quote": "They look on the desire of the bloodshed, even of beasts, as a mark of a mind that is already corrupted with cruelty",
+   "stance": "The Utopians condemn hunting for sport as cruel and pitiable, leaving the killing of animals to slave butchers.",
+   "position": "kinship",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Of the Travelling of the Utopians, 62",
+   "quote": "as a man's sense, when corrupted either by a disease or some ill habit, does not change the nature of other things",
+   "stance": "The Utopians hold that depraved custom can make things seem pleasant but cannot change the nature of true pleasure.",
+   "position": "ranked",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Of the Travelling of the Utopians, 63",
+   "quote": "so that now they almost universally agree that health is the greatest of all bodily pleasures",
+   "stance": "The Utopians conclude that health is itself a positive pleasure, more than the absence of pain, and the foundation of other joys.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Of the Travelling of the Utopians, 64",
+   "quote": "of all pleasures, they esteem those to be most valuable that lie in the mind, the chief of which arise out of true virtue",
+   "stance": "The Utopians rank mental pleasures of virtue and good conscience highest and pain-mixed pleasures of eating and drinking lowest.",
+   "position": "ranked",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Of the Travelling of the Utopians, 65",
+   "quote": "it is madness to weaken the strength of his constitution and reject the other delights of life, unless by renouncing his own satisfaction",
+   "stance": "The Utopians reject ascetic self-denial as cruel and ungrateful unless it serves the public or others' happiness.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book II, ¶66",
+   "quote": "no man's reason can carry him to a truer idea of them unless some discovery from heaven should inspire him",
+   "stance": "Raphael reports that the Utopians hold their account of virtue and pleasure to be the best unaided reason can reach, short of revelation, while declining to defend it himself.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Book II, ¶66",
+   "quote": "as they search into the secrets of nature, so they not only find this study highly agreeable, but think that such inquiries are very acceptable",
+   "stance": "Raphael reports that the Utopians value inquiry into nature as both pleasant and pleasing to its Author.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Book II, ¶66",
+   "quote": "has exposed this great machine of the universe to the view of the only creatures capable of contemplating it",
+   "stance": "The Utopians hold that the universe is a great machine made by God to be observed and admired by rational creatures.",
+   "position": "ordered",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book II, ¶67",
+   "quote": "yet by making many essays they at last found out and corrected all their errors and conquered every difficulty",
+   "stance": "Raphael shows the Utopians advancing arts such as paper-making and printing from mere hints by repeated trial.",
+   "position": "knowledge",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶69",
+   "quote": "the slaves among them are only such as are condemned to that state of life for the commission of some crime",
+   "stance": "Raphael reports that Utopian slavery is chiefly a penalty for crime, not inherited, and seldom drawn from war.",
+   "position": "conventional",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶70",
+   "quote": "they should no longer nourish such a rooted distemper, but choose rather to die since they cannot live but in much misery",
+   "stance": "The Utopians count voluntary death for the incurably suffering, approved by priests and senate and never forced, as honourable and pious.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶70",
+   "quote": "for those who are taken with fixed and incurable diseases, they use all possible ways to cherish them",
+   "stance": "The Utopians hold that the incurably sick are owed continued care and comfort, whether or not they choose to die.",
+   "position": "ethics",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶72",
+   "quote": "they imagine that too great easiness in granting leave for new marriages would very much shake the kindness of married people",
+   "stance": "The Utopians make marriage monogamous and binding, allowing divorce only for grave fault or by mutual consent after strict Senate inquiry.",
+   "position": "marriage",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶73",
+   "quote": "as their labour is a greater benefit to the public than their death could be, so the sight of their misery is a more lasting terror",
+   "stance": "The Utopians prefer penal servitude to execution because it serves the commonwealth and deters better, with hope of release for the repentant.",
+   "position": "deterrence",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶73",
+   "quote": "they believe that a deliberate design to commit a crime is equal to the fact itself",
+   "stance": "The Utopians hold that a failed attempt at a crime carries the same guilt as the deed.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶74",
+   "quote": "no beauty recommends a wife so much to her husband as the probity of her life and her obedience",
+   "stance": "The Utopians hold that natural beauty should be preserved without paint, but that virtue and obedience attract more than looks.",
+   "position": "good",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶75",
+   "quote": "so they invite them to the love of virtue by public honours; therefore they erect statues to the memories of such worthy men",
+   "stance": "The Utopians use public honours and statues to commemorate merit and spur posterity to virtue.",
+   "position": "prize",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶76",
+   "quote": "they affect rather to be called fathers, and, by being really so, they well deserve the name",
+   "stance": "Raphael reports that Utopian magistrates rule as fathers without insolence, bar those who court office, and receive honour freely.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶78",
+   "quote": "all laws are promulgated for this end, that every man may know his duty",
+   "stance": "The Utopians hold that laws should be few and read in their plainest sense, so that all can understand them without lawyers.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶79",
+   "quote": "when public judicatories are swayed, either by avarice or partial affections, there must follow a dissolution of justice, the chief sinew of society",
+   "stance": "Raphael holds that justice binds society and needs judges untouched by greed or faction, such as magistrates borrowed from Utopia.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶81",
+   "quote": "there are set up two sorts of justice; the one is mean and creeps on the ground",
+   "stance": "Raphael attacks the double standard by which the poor are bound by justice while princes measure right by pleasure and interest.",
+   "position": "unmasked",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, Of Their Slaves, and of Their Marriages, ¶81",
+   "quote": "the partnership of human nature is instead of a league; and that kindness and good nature unite men more effectually",
+   "stance": "The Utopians reject treaties, holding that shared human nature already binds nations and that men are not born enemies.",
+   "position": "norm",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book II, Of Their Military Discipline, ¶83",
+   "quote": "there is nothing more inglorious than that glory that is gained by war",
+   "stance": "The Utopians detest war as brutish and wage it only to defend themselves or friends, redress wrongs, or free the oppressed.",
+   "position": "just",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, Of Their Military Discipline, ¶85",
+   "quote": "Bears, lions, boars, wolves, and dogs, and all other animals, employ their bodily force one against another",
+   "stance": "The Utopians hold that humans act according to their nature when they conquer by understanding rather than by the bodily force beasts use.",
+   "position": "difference",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book II, Of Their Military Discipline, ¶87",
+   "quote": "they look on it as a wise course, to make an end of what would be otherwise a long war",
+   "stance": "The Utopians defend bounties on enemy leaders, though others call it base, as wise and merciful because it spares mass slaughter.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book II, Of Their Military Discipline, ¶87",
+   "quote": "the greater part of them do not engage in the war of their own accord, but are driven into it by the passions of their prince",
+   "stance": "The Utopians pity ordinary enemy subjects as driven to war by their prince, and so target the guilty few.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, Of Their Military Discipline, ¶89",
+   "quote": "such a regard have they for money that they are easily wrought on by the difference of one penny a day",
+   "stance": "Raphael shows through the Zapolet mercenaries that avarice dissolves kinship and friendship for money that brings them only wretched luxury.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book II, on warfare, ¶90",
+   "quote": "they make use of this worst sort of men for the consumption of war; and therefore they hire them",
+   "stance": "Raphael reports that the Utopians hire vicious mercenaries to bear war's dangers and count their deaths a service to mankind.",
+   "position": "art",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book II, on warfare, ¶90",
+   "quote": "they do not undervalue life so as prodigally to throw it away, they are not so indecently fond of it",
+   "stance": "Raphael holds that Utopian courage, fed by skill and education, neither squanders life nor clings to it basely.",
+   "position": "mean",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book II, on warfare, ¶90",
+   "quote": "those whom nature has inspired with the greatest zeal for assisting one another may be the nearest",
+   "stance": "The Utopians place kin side by side in battle so that natural affection strengthens mutual defence.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book II, on warfare, ¶92",
+   "quote": "They never lay their enemies' country waste nor burn their corn",
+   "stance": "The Utopians restrain war by keeping truces, sparing crops and the unarmed, and refusing to plunder stormed towns.",
+   "position": "just",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Book II, on warfare, ¶93",
+   "quote": "they obtain them of the conquered, either in money, which they keep for the next occasion, or in lands",
+   "stance": "Raphael reports without censure that the Utopians draw lasting revenues from conquered lands, administered by their own officials living like princes.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book II, Of the Religions of the Utopians, ¶95",
+   "quote": "adore one eternal, invisible, infinite, and incomprehensible Deity; as a Being that is far above all our apprehensions",
+   "stance": "The wiser Utopians worship one incomprehensible Deity, maker and governor of all, whom all their sects agree is supreme.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book II, Of the Religions of the Utopians, ¶98",
+   "quote": "every man might be of what religion he pleased, and might endeavour to draw others to it by the force of argument",
+   "stance": "Utopus's law grants freedom of religion and peaceful persuasion, punishing only violent or abusive zeal that stirs sedition.",
+   "position": "tolerance",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Book II, Of the Religions of the Utopians, ¶99",
+   "quote": "the native force of truth would at last break forth and shine bright, if supported only by the strength of argument",
+   "stance": "Utopus held that if one religion is true it will prevail by gentle argument, while violence lets superstition choke it.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Book II, Of the Religions of the Utopians, ¶99",
+   "quote": "he made a solemn and severe law against such as should so far degenerate from the dignity of human nature",
+   "stance": "Utopus forbade sinking to the belief that souls die with bodies or that chance rules the world, against the dignity of human nature.",
+   "position": "soul",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, Of the Religions of the Utopians, ¶99",
+   "quote": "a man who is afraid of nothing but the law, and apprehends nothing after death, will not scruple to break through all the laws",
+   "stance": "The Utopians hold that human law cannot restrain anyone who expects no reward or punishment after death.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book II, Of the Religions of the Utopians, ¶99",
+   "quote": "they lay this down as a maxim, that a man cannot make himself believe anything he pleases",
+   "stance": "The Utopians hold belief is not at will, so unbelievers are excluded from office but neither punished nor forced to dissemble.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book II, Of the Religions of the Utopians, ¶99",
+   "quote": "when any die cheerfully, and full of hope, they do not mourn for them, but sing hymns",
+   "stance": "The Utopians hold that a good person should meet death cheerfully, and that reluctance to die is an ill sign of guilt.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book II, Of the Religions of the Utopians, ¶99",
+   "quote": "They think that the souls of beasts are immortal, though far inferior to the dignity of the human soul",
+   "stance": "Many Utopians believe beasts have immortal souls, though of lower dignity and capacity for happiness than human souls.",
+   "position": "continuity",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book II, Of the Religions of the Utopians, ¶102",
+   "quote": "by their stooping to such servile employments they are so far from being despised, that they are so much the more esteemed",
+   "stance": "Some Utopians take on the hardest, most loathsome work from religious motives and are honoured for it.",
+   "position": "calling",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book II, Of the Religions of the Utopians, ¶103",
+   "quote": "the Utopians look upon these as the wiser sect, but they esteem the others as the most holy",
+   "stance": "The Utopians think renouncing pleasure unreasonable on rational grounds yet revere it when done from religious motives.",
+   "position": "ascetic",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II, Of the Religions of the Utopians, ¶104",
+   "quote": "they do not take so much care of instructing them in letters, as in forming their minds and manners aright",
+   "stance": "Utopian priests educate chiefly by instilling early good and civically useful opinions that last a lifetime and preserve peace.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book II, Of the Religions of the Utopians, ¶105",
+   "quote": "their punishment is left to God, and to their own consciences",
+   "stance": "Priests who commit crimes are left unpunished by men, being dedicated to God and too few and carefully chosen to do great harm.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book II, Of the Religions of the Utopians, ¶107",
+   "quote": "pray, first for peace, and then for victory to their own side, and particularly that it may be gained without the effusion",
+   "stance": "Utopian priests pray for peace and restrain slaughter on both sides, often mediating reasonable terms.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book II, Of the Religions of the Utopians, ¶109",
+   "quote": "nor is there anything in the public worship that contradicts the particular ways of those different sects",
+   "stance": "Utopian public worship of the Divine Essence is framed so all sects can share it, leaving distinctive rites to private houses.",
+   "position": "civil",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book II, Of the Religions of the Utopians, ¶110",
+   "quote": "both wives and children fall on their knees before their husbands or parents and confess everything in which they have either erred",
+   "stance": "Before festival worship, household confession and reconciliation cleanse hearts and remove family discontents.",
+   "position": "order",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book II, Of the Religions of the Utopians, ¶112",
+   "quote": "all their music, both vocal and instrumental, is adapted to imitate and express the passions",
+   "stance": "Raphael praises Utopian music for imitating the passions so fittingly that it moves hearers' sentiments deeply.",
+   "position": "imitation",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Book II, Of the Religions of the Utopians, ¶112",
+   "quote": "if there is either a better government, or a religion more acceptable to God, they implore His goodness to let them know",
+   "stance": "The Utopians' common prayer holds their religion and government open to correction, allowing that God may be pleased with religious variety.",
+   "position": "tolerance",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book II, 113",
+   "quote": "which I do not only think the best in the world, but indeed the only commonwealth that truly deserves that name.",
+   "stance": "Raphael holds that Utopia is not only the best political community but the only one that truly deserves the name of commonwealth.",
+   "position": "ideal",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, 113",
+   "quote": "so that no man is poor, none in necessity, and though no man has anything, yet they are all rich",
+   "stance": "Raphael argues that holding everything in common makes all citizens rich, since full public stores free them from want and anxiety.",
+   "position": "common",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book II, 113",
+   "quote": "there, where no man has any property, all men zealously pursue the good of the public",
+   "stance": "Raphael claims that abolishing private property turns citizens toward the public good, whereas elsewhere the fear of hunger forces each to put private concerns first.",
+   "position": "civic-virtue",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book II, 113",
+   "quote": "what can make a man so rich as to lead a serene and cheerful life, free from anxieties",
+   "stance": "Raphael finds true richness in a serene life secure from want for oneself and one's descendants.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book II, 113",
+   "quote": "what justice is there in this: that a nobleman, a goldsmith, a banker, or any other man, that either does nothing at all",
+   "stance": "Raphael denies there is any justice or equity in nations where the idle live in luxury while necessary workers live worse than beasts.",
+   "position": "fairness",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Book II, 113",
+   "quote": "is employed in labours so necessary, that no commonwealth could hold out a year without them, can only earn so poor a livelihood",
+   "stance": "Raphael protests that indispensable labourers toil harder than beasts for a bare subsistence that leaves nothing for old age.",
+   "position": "alienated",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book II, 114",
+   "quote": "all their labours and the good they have done is forgotten, and all the recompense given them is that they are left to die",
+   "stance": "Raphael holds that a government is unjust and ungrateful if it abandons in sickness and age the workers on whose service it subsisted.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, 115",
+   "quote": "they are a conspiracy of the rich, who, on pretence of managing the public, only pursue their private ends",
+   "stance": "Raphael judges all other governments to be conspiracies of the rich who use public authority to keep their gains and exploit the poor.",
+   "position": "class",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, 115",
+   "quote": "if they can but prevail to get these contrivances established by the show of public authority",
+   "stance": "Raphael argues that the rich turn their schemes for oppressing the poor into laws, giving hardship the name and colour of justice.",
+   "position": "instrument",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, 115",
+   "quote": "Men's fears, solicitudes, cares, labours, and watchings would all perish in the same moment with the value of money",
+   "stance": "Raphael contends that if money lost its value, most crimes, anxieties and even poverty would disappear.",
+   "position": "corrupting",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, 116",
+   "quote": "so easy a thing would it be to supply all the necessities of life, if that blessed thing called money",
+   "stance": "Raphael argues that famine deaths come from the hoarding money encourages, not from real scarcity, so money obstructs the supply it was invented to secure.",
+   "position": "inequality",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Book II, 117",
+   "quote": "if pride, that plague of human nature, that source of so much misery, did not hinder it",
+   "stance": "Raphael names pride, which measures its happiness by others' misery, as the serpent that keeps the world from adopting Utopian laws despite self-interest and Christ's commands.",
+   "position": "pride",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book II, 117",
+   "quote": "they having rooted out of the minds of their people all the seeds, both of ambition and faction, there is no danger of any commotions",
+   "stance": "Raphael holds that Utopia will endure because it has uprooted the ambition and faction whose civil strife ruins otherwise secure states.",
+   "position": "stasis",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Book II, 118",
+   "quote": "by which all nobility, magnificence, splendour, and majesty, which, according to the common opinion, are the true ornaments of a nation",
+   "stance": "More as narrator objects that community of goods without money would abolish the nobility and splendour commonly thought to adorn a nation, a reservation resting on common opinion.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Book II, 118",
+   "quote": "there are many things in the commonwealth of Utopia that I rather wish, than hope, to see followed in our governments.",
+   "stance": "More, while not agreeing with all of Raphael's account, wishes for many Utopian reforms but does not expect them to be adopted.",
+   "position": "doubted",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "entries": [
+  {
+   "idea": "aristocracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    21,
+    27,
+    81,
+    84
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    35,
+    43
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "partly",
+   "problem": "\"Whatever comes\" overstates the duty to serve, since Confucius says a minister retires when he cannot serve rightly, and the saying about taking office regardless is Zilu's.",
+   "stance": "Fill your role rightly, and retire when you cannot.",
+   "note": "Good government is ruler, minister, father and son each filling his role. Zilu says the gentleman takes office even when right principles fail to advance. Confucius sets a limit: a great minister serves by what is right, and retires when he cannot.",
+   "evidence": [
+    41,
+    54,
+    61,
+    100,
+    101
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    9,
+    33,
+    53,
+    73,
+    84
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    10,
+    96,
+    111
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    44,
+    75
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    13,
+    63,
+    67,
+    86
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    65,
+    85,
+    120
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    62,
+    68
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    93
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    29,
+    44,
+    50,
+    51
+   ]
+  },
+  {
+   "idea": "ritual",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    15,
+    47,
+    94,
+    103
+   ]
+  },
+  {
+   "idea": "temperance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    52
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    56,
+    57,
+    64,
+    82
+   ]
+  },
+  {
+   "idea": "way",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    22,
+    44,
+    83
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    29
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "love",
+   "weight": 3,
+   "stance": "Humaneness is to love all people.",
+   "note": "Fan Chi asks about humaneness, and Confucius answers that it is to love all people. Friends should be upright, sincere and observant, since flatterers do harm. Zizhang adds that the gentleman honors the worthy and bears with everyone.",
+   "positions": [
+    "compassion",
+    "friendship"
+   ],
+   "where": "12.22; 16.4; 19.3",
+   "evidence": [
+    64,
+    88,
+    104
+   ]
+  },
+  {
+   "idea": "habit",
+   "weight": 2,
+   "stance": "People are alike by nature and grow apart by practice.",
+   "note": "Confucius says that people are nearly alike by nature and come to differ widely through practice. His own life shows slow formation. He sets his mind on learning at fifteen, and by seventy his desires no longer overstep what is right.",
+   "positions": [
+    "second-nature",
+    "practice"
+   ],
+   "where": "2.4; 17.2",
+   "evidence": [
+    9,
+    91
+   ]
+  },
+  {
+   "idea": "happiness",
+   "weight": 2,
+   "stance": "Joy survives poverty and needs no high office.",
+   "note": "Yan Hui keeps his joy in a poverty others could not endure, and Confucius admires him. When disciples state their wishes, most speak of political ambitions. Confucius sides with Zeng Xi, who wants to bathe, enjoy the breeze and go home singing.",
+   "positions": [
+    "virtue-suffices"
+   ],
+   "where": "6.11; 7.16; 11.26",
+   "evidence": [
+    25,
+    34,
+    55
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Wealth gained wrongly is worth nothing.",
+   "note": "Confucius finds joy in plain living and compares ill-gotten riches to a floating cloud. He ranks cheerful poverty and courteous wealth above merely avoiding flattery and pride. You Ruo opposes heavier taxes, because a ruler cannot have plenty while his people want.",
+   "positions": [
+    "external"
+   ],
+   "where": "1.15; 4.5; 7.16; 12.9",
+   "evidence": [
+    6,
+    19,
+    34,
+    60
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 2,
+   "stance": "A human being belongs among other human beings.",
+   "note": "Recluses urge withdrawal from a disordered world. Confucius answers that he cannot keep company with birds and beasts as if they were his kind. Elsewhere he says people are born for uprightness, and whoever lives without it survives by luck.",
+   "positions": [
+    "political",
+    "good-by-nature"
+   ],
+   "where": "6.19; 18.6",
+   "evidence": [
+    28,
+    99
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Serve or withdraw as the times require.",
+   "note": "Confucius advises showing oneself when the state is well governed and staying hidden when it is not. He praises Ning Wu for appearing foolish at the right time. Unlike the famous recluses, he fixes no course in advance.",
+   "positions": [
+    "timing"
+   ],
+   "where": "5.21; 8.13; 18.8",
+   "evidence": [
+    24,
+    41,
+    101
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "weight": 2,
+   "stance": "The sage king rules by virtue and answers to Heaven.",
+   "note": "Confucius says that only Heaven is great and only Yao matched it. Shun governed by sitting gravely and reverently on his throne. In the last book King Tang takes the people's offenses on himself and does not lay his own on them.",
+   "positions": [
+    "sage-king"
+   ],
+   "where": "8.19; 15.5; 20.1",
+   "evidence": [
+    42,
+    79,
+    116
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 2,
+   "stance": "Music should be good as well as beautiful.",
+   "note": "Confucius calls the Shao music perfectly beautiful and perfectly good, so he judges music by both measures. Music completes a formation that the Odes begin and ritual makes firm. Bells and drums alone are not what music means.",
+   "positions": [],
+   "where": "3.25; 8.8; 17.11",
+   "evidence": [
+    17,
+    39,
+    94
+   ]
+  }
+ ]
+}

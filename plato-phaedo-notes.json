@@ -1,0 +1,984 @@
+{
+ "parts": 7,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "notes": [
+  {
+   "idea": "courage",
+   "where": "Phaedo, [90]",
+   "quote": "he died so fearlessly, and his words and bearing were so noble and gracious, that to me he appeared blessed",
+   "stance": "Phaedo testifies that Socrates met death without fear and so nobly that he seemed blessed rather than pitiable.",
+   "position": "endurance",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Phaedo, [102]",
+   "quote": "they are never present to a man at the same instant, and yet he who pursues either is generally compelled to take the other",
+   "stance": "Socrates, rubbing his unchained leg, observes that pleasure and pain seem opposites yet are bound together, one following upon the other.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Phaedo, [104]",
+   "quote": "the study of philosophy, which has been the pursuit of my life, and is the noblest and best of music",
+   "stance": "Socrates says he had taken philosophy, his life's pursuit, to be the highest form of the music his dreams commanded.",
+   "position": "way-of-life",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Phaedo, [104]",
+   "quote": "a poet, if he is really to be a poet, should not only put together words, but should invent stories",
+   "stance": "Socrates holds that a true poet must invent stories and not merely arrange words, and so he versified Aesop's fables.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Phaedo, [117]-[121]",
+   "quote": "a man should wait, and not take his own life until God summons him, as he is now summoning me",
+   "stance": "Socrates argues that suicide is forbidden because humans are the gods' possession and must await the divine summons.",
+   "position": "divine",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Phaedo, [117]",
+   "quote": "Yet I too believe that the gods are our guardians, and that we are a possession of theirs.",
+   "stance": "Socrates affirms that gods watch over human beings and own them.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Phaedo, [122]",
+   "quote": "surely no wise man thinks that when set at liberty he can take better care of himself than the gods take of him",
+   "stance": "Cebes objects that a wise man should grieve to leave the gods' good rule, so willingness to die seems unreasonable.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Phaedo, [127]",
+   "quote": "I have good hope that there is yet something remaining for the dead, and as has been said of old",
+   "stance": "Socrates declines to grieve because he hopes something remains after death, better for the good than for the evil.",
+   "position": "postulate",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Phaedo, [134]-[136]",
+   "quote": "they do not perceive that he is always pursuing death and dying",
+   "stance": "Socrates claims that the true philosopher spends life pursuing death and so should not repine when it comes.",
+   "position": "dying",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Phaedo, [138]",
+   "quote": "Is it not the separation of soul and body? And to be dead is the completion of this",
+   "stance": "Socrates defines death as the separation of soul and body, each then existing by itself, and Simmias agrees.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Phaedo, [140]-[148]",
+   "quote": "Instead of caring about them, does he not rather despise anything more than nature needs?",
+   "stance": "Socrates holds that the true philosopher disdains food, sex and adornment beyond need and turns from the body to the soul.",
+   "position": "ascetic",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Phaedo, [152]-[154]",
+   "quote": "have sight and hearing any truth in them? Are they not, as the poets are always telling us, inaccurate witnesses?",
+   "stance": "Socrates argues that the senses are inaccurate witnesses that deceive the soul when it inquires in company with the body.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Phaedo, [156]-[158]",
+   "quote": "thought is best when the mind is gathered into herself and none of these things trouble her",
+   "stance": "Socrates holds that truth and true being are revealed to thought only when the soul withdraws from bodily sensation.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Phaedo, [162]-[168]",
+   "quote": "Well, but there is another thing, Simmias: Is there or is there not an absolute justice?",
+   "stance": "Socrates and Simmias affirm absolute justice, beauty, good and essences that no bodily sense has ever perceived.",
+   "position": "separate",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Phaedo, [170]",
+   "quote": "he attains to the purest knowledge of them who goes to each with the mind alone",
+   "stance": "Socrates holds that the purest knowledge of essences belongs to reason working alone, free of the senses.",
+   "position": "forms",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Phaedo, [172]",
+   "quote": "wars are occasioned by the love of money, and money has to be acquired for the sake and in the service of the body",
+   "stance": "Socrates, voicing true philosophers, traces wars and factions to the body and its lusts through the love of money.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Phaedo, [172]",
+   "quote": "it fills us full of loves, and lusts, and fears, and fancies of all kinds, and endless foolery",
+   "stance": "Socrates presents bodily lusts and passions as impediments that disturb inquiry and keep the soul from truth.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Phaedo, [172]",
+   "quote": "if while in company with the body, the soul cannot have pure knowledge, one of two things follows",
+   "stance": "Socrates concludes that pure knowledge is attainable after death or not at all, and in life only approached by shunning the body.",
+   "position": "limits",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Phaedo, [174]-[176]",
+   "quote": "what is purification but the separation of the soul from the body, as I was saying before",
+   "stance": "Socrates defines purification as the soul's habit of gathering itself apart from the body, which readies it for what follows death.",
+   "position": "purification",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Phaedo, [176]-[180]",
+   "quote": "the habit of the soul gathering and collecting herself into herself from all sides out of the body",
+   "stance": "Socrates holds that the soul can exist by itself apart from the body and that philosophers alone study to release it.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Phaedo, 184",
+   "quote": "the true philosophers, Simmias, are always occupied in the practice of dying, wherefore also to them least of all men is death terrible.",
+   "stance": "Socrates holds that the true philosopher, having practised separating soul from body all his life, should meet death with joy rather than fear.",
+   "position": "practice",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Phaedo, 198",
+   "quote": "all but the philosophers are courageous only from fear, and because they are afraid",
+   "stance": "Socrates argues that ordinary courage is self-contradictory, since it faces death only from fear of greater evils, whereas true courage belongs to the philosopher.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Phaedo, 200",
+   "quote": "there are pleasures which they are afraid of losing; and in their desire to keep them, they abstain from some pleasures",
+   "stance": "Socrates argues that vulgar temperance is really a form of intemperance, giving up some pleasures only to secure others.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Phaedo, 202",
+   "quote": "the virtue which is made up of these goods, when they are severed from wisdom and exchanged with one another, is a shadow of virtue only",
+   "stance": "Socrates holds that virtue is real only when joined to wisdom, which purifies the soul, and that trading pleasures and fears yields only its shadow.",
+   "position": "purification",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Phaedo, 209",
+   "quote": "Are not all things which have opposites generated out of their opposites?",
+   "stance": "Socrates argues that every opposite comes to be from its opposite by a corresponding process, and applies this to life and death.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Phaedo, 253",
+   "quote": "If generation were in a straight line only, and there were no compensation or circle in nature",
+   "stance": "Socrates argues that generation must be circular between opposites, or everything would end in one uniform state and becoming would cease.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Phaedo, 257",
+   "quote": "there truly is such a thing as living again, and that the living spring from the dead",
+   "stance": "Socrates concludes from the cycle of opposites that the dead return to life, their souls existing meanwhile, with the good faring better than the evil.",
+   "position": "rebirth",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Phaedo, 260",
+   "quote": "If you put a question to a person in a right way, he will give a true answer of himself",
+   "stance": "Cebes argues that skilful questioning draws out knowledge already in the learner, which shows that learning is recollection.",
+   "position": "recollection",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Phaedo, 309",
+   "quote": "before we began to see or hear or perceive in any way, we must have had a knowledge of absolute equality",
+   "stance": "Socrates argues that the senses prompt us to think of perfect equality but cannot supply it, so the standard must be known before all perception.",
+   "position": "insufficient",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Phaedo, 321",
+   "quote": "will not the process which we call learning be a recovering of the knowledge which is natural to us",
+   "stance": "Socrates holds that learning is the recovery, prompted by the senses, of knowledge acquired before birth and lost at birth.",
+   "position": "forms",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Phaedo, 343",
+   "quote": "if, as we are always repeating, there is an absolute beauty, and goodness, and an absolute essence of all things",
+   "stance": "Socrates, with Simmias assenting, makes the soul's existence before birth stand or fall with the existence of absolute essences to which we refer our sensations.",
+   "position": "separate",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Phaedo, 349",
+   "quote": "there is a child within us to whom death is a sort of hobgoblin; him too we must persuade not to be afraid",
+   "stance": "Cebes says that fear of death lives on like a child within even reasoning adults and must itself be persuaded, and Socrates prescribes daily charming.",
+   "position": "trained",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Phaedo, 362",
+   "quote": "are they each of them always what they are, having the same simple self-existent and unchanging forms",
+   "stance": "Socrates and Cebes hold that true essences are invisible, grasped by mind and never vary, while the many visible things are always changing.",
+   "position": "permanence",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Phaedo, 386",
+   "quote": "the soul too is then dragged by the body into the region of the changeable, and wanders and is confused",
+   "stance": "Socrates holds that inquiry through the senses confuses the soul, which finds stability only when it reflects by itself.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Phaedo, 398",
+   "quote": "the soul is in the very likeness of the divine, and immortal, and intellectual, and uniform, and indissoluble, and unchangeable",
+   "stance": "Socrates argues that the soul, akin to the unseen and unchanging and fitted to rule the body, is all but indissoluble.",
+   "position": "immortal",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Phaedo, 404",
+   "quote": "she has been a true disciple of philosophy; and therefore has in fact been always engaged in the practice of dying",
+   "stance": "Socrates defines philosophy as the soul's practice of gathering itself apart from the body, a rehearsal of death that leads it to the divine.",
+   "position": "dying",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Phaedo, 408",
+   "quote": "in love with and fascinated by the body and by the desires and pleasures of the body",
+   "stance": "Socrates warns that a soul enthralled by bodily desires comes to think only the corporeal real and departs impure, weighed down toward the visible world.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Phaedo, 416",
+   "quote": "compelled to wander about such places in payment of the penalty of their former evil way of life",
+   "stance": "Socrates suggests that evil souls pay for their lives by wandering until their craving for the body imprisons them in a new one.",
+   "position": "divine",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Phaedo, 418",
+   "quote": "men who have followed after gluttony, and wantonness, and drunkenness, and have had no thought of avoiding them, would pass into asses",
+   "stance": "Socrates suggests that souls pass into animals whose natures match the vices they practised as humans.",
+   "position": "beast-within",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Phaedo, 424",
+   "quote": "temperance and justice, and are acquired by habit and attention without philosophy and mind",
+   "stance": "Socrates grants that civic virtues formed by habit without philosophy earn their practitioners the happiest lot among the non-philosophers.",
+   "position": "virtue",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Phaedo [428]",
+   "quote": "No one who has not studied philosophy and who is not entirely pure at the time of his departure is allowed to enter",
+   "stance": "Socrates holds that only the purified lover of knowledge may join the company of the gods after death.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Phaedo [432]",
+   "quote": "philosophy, seeing how terrible was her confinement, of which she was to herself the cause, received and gently comforted her and sought to release her",
+   "stance": "Socrates presents philosophy as a comforter and deliverer that frees the soul from a bodily prison of its own making.",
+   "position": "therapy",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Phaedo [432]",
+   "quote": "pointing out that the eye and the ear and the other senses are full of deception, and persuading her to retire from them",
+   "stance": "Socrates holds that the senses deceive and that the soul should trust its own pure apprehension of invisible reality.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Phaedo [438]",
+   "quote": "each pleasure and pain is a sort of nail which nails and rivets the soul to the body",
+   "stance": "Socrates holds that intense pleasure and pain are the greatest evil because they bind the soul to the body and make it take bodily things as true.",
+   "position": "suspect",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Phaedo [440]",
+   "quote": "this, Cebes, is the reason why the true lovers of knowledge are temperate and brave; and not for the reason which the world gives.",
+   "stance": "Socrates holds that the philosopher's courage and temperance spring from care for the soul's purity, not from the calculations of ordinary people.",
+   "position": "purification",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Phaedo [442]",
+   "quote": "But she will calm passion, and follow reason, and dwell in the contemplation of her, beholding the true and divine",
+   "stance": "Socrates holds that the philosophic soul quiets passion, follows reason and is nourished by contemplating what is true and divine.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Phaedo [445]",
+   "quote": "because they are sacred to Apollo, they have the gift of prophecy, and anticipate the good things of another world",
+   "stance": "Socrates claims that, like Apollo's swans, he has a prophetic gift and can meet death joyfully.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Phaedo [446]",
+   "quote": "take the best and most irrefragable of human theories, and let this be the raft upon which he sails through life",
+   "stance": "Simmias holds that certainty may be unattainable here, so one must inquire to the utmost and rely on the best human account unless a divine word offers surer passage.",
+   "position": "limits",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Phaedo [448]",
+   "quote": "the soul is the harmony or due proportionate admixture of them",
+   "stance": "Simmias objects that the soul may be an attunement of bodily elements, divine yet perishing as soon as the body is unstrung.",
+   "position": "material",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Phaedo [450]",
+   "quote": "she will weary in the labours of successive births, and may at last succumb in one of her deaths and utterly perish",
+   "stance": "Cebes argues that a soul that outlasts many bodies is not thereby deathless, so confidence in death is foolish without proof of imperishability.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Phaedo [465]",
+   "quote": "Lest we become misologists, he replied, no worse thing can happen to a man than this.",
+   "stance": "Socrates warns that repeated disappointment with arguments, taken up without skill, breeds hatred of reasoning, the worst of misfortunes.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Phaedo [467]",
+   "quote": "few are the good and few the evil, and that the great majority are in the interval between them",
+   "stance": "Socrates holds that misanthropy comes from inexperience, since most people are neither very good nor very bad.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Phaedo [475]",
+   "quote": "should at last be too glad to transfer the blame from himself to arguments in general",
+   "stance": "Socrates holds that one should blame one's own lack of skill for failed arguments rather than despair of truth and knowledge.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Phaedo [477]",
+   "quote": "agree with me, if I seem to you to be speaking the truth; or if not, withstand me might and main",
+   "stance": "Socrates contrasts the partisan, who seeks only to win, with inquiry that invites resistance and cares for truth over Socrates himself.",
+   "position": "elenchus",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Phaedo [477]",
+   "quote": "if what I say is true, then I do well to be persuaded of the truth, but if there be nothing after death",
+   "stance": "Socrates holds that belief in an afterlife is worth having near death, since even if it is false no harm will be done.",
+   "position": "postulate",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Phaedo [491]",
+   "quote": "I know too well that these arguments from probabilities are impostors, and unless great caution is observed",
+   "stance": "Simmias prefers the demonstrated doctrine of recollection to the merely plausible harmony theory, which the many believe.",
+   "position": "vs-knowledge",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Phaedo [522]",
+   "quote": "the soul, if she is a harmony, will never have any vice; because a harmony, being absolutely a harmony",
+   "stance": "Socrates argues that the harmony theory cannot explain vice, since it would make all souls equally good, so the theory is false.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Phaedo [536]",
+   "quote": "leading the elements of which she is believed to be composed; almost always opposing and coercing them",
+   "stance": "Socrates argues that the soul rules and opposes the body's affections and so cannot be a harmony produced by them.",
+   "position": "immortal",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Phaedo [538]",
+   "quote": "not rather of a nature which should lead and master them--herself a far diviner thing than any harmony",
+   "stance": "Socrates, citing Odysseus rebuking his heart, holds that the soul should lead and master bodily desires and passions.",
+   "position": "self-mastery",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Phaedo [548]",
+   "quote": "to know the causes of things, and why a thing is and is created or destroyed appeared to me to be a lofty profession",
+   "stance": "Socrates recounts that his youthful passion for natural inquiry left him doubting even what he had thought he knew, and judging himself unfit for it.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Phaedo [552]",
+   "quote": "for then a different cause would produce the same effect",
+   "stance": "Socrates rejects physical explanations such as addition and division as true causes of why things are or become what they are, and seeks a new method.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Phaedo, 553",
+   "quote": "If mind is the disposer, mind will dispose all for the best, and put each particular in the best place",
+   "stance": "Socrates recalls hoping that Anaxagoras would explain all things by showing that Mind arranges them for the best.",
+   "position": "final",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Phaedo, 554",
+   "quote": "I wonder that they cannot distinguish the cause from the condition, which the many, feeling about in the dark, are always mistaking",
+   "stance": "Socrates holds that bones and muscles are only conditions of his sitting in prison, while the true cause is his choice of what is best.",
+   "position": "final",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Phaedo, 554",
+   "quote": "to say that I do as I do because of them, and that this is the way in which mind acts",
+   "stance": "Socrates denies that bodily mechanism explains rational action, since mind acts from the choice of the best.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Phaedo, 556",
+   "quote": "I first assumed some principle which I judged to be the strongest, and then I affirmed as true whatever seemed to agree with this",
+   "stance": "Socrates adopts as a second-best method reasoning from the strongest assumed account and testing what agrees or disagrees with it.",
+   "position": "ascent",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Phaedo, 556",
+   "quote": "my soul might be blinded altogether if I looked at things with my eyes or tried to apprehend them by the help of the senses",
+   "stance": "Socrates turns from sensory inspection to reasoned accounts to seek the truth of things, lest the senses blind the soul.",
+   "position": "deceive",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Phaedo, 562",
+   "quote": "nothing makes a thing beautiful but the presence and participation of beauty in whatever way or manner obtained",
+   "stance": "Socrates holds that things are beautiful only through sharing in beauty itself, not through colour or shape.",
+   "position": "form",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "form",
+   "where": "Phaedo, 560",
+   "quote": "if there be anything beautiful other than absolute beauty should there be such, that it can be beautiful only in as far as it partakes",
+   "stance": "Socrates posits absolute Forms and makes participation in them the cause of things' being what they are.",
+   "position": "separate",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Phaedo, 570",
+   "quote": "you would go on to assume a higher principle, and a higher, until you found a resting-place in the best of the higher",
+   "stance": "Socrates advises testing a hypothesis by the agreement of its consequences and defending it from higher hypotheses until reaching an adequate one.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Phaedo, 570",
+   "quote": "the only cause of two is the participation in duality--this is the way to make two",
+   "stance": "Socrates holds that number arises through participation in duality or unity, not through addition or division.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Phaedo, 575",
+   "quote": "that ideas exist, and that other things participate in them and derive their names from them",
+   "stance": "Phaedo reports the company's agreement that Ideas are real and that particular things take their names by sharing in them.",
+   "position": "real",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Phaedo, 587",
+   "quote": "then we were speaking of opposites in the concrete, and now of the essential opposite which",
+   "stance": "Socrates distinguishes concrete things, which pass from one opposite to another, from the opposites themselves, which never become their contraries.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Phaedo, 643",
+   "quote": "Then the soul, as has been acknowledged, will never receive the opposite of what she brings.",
+   "stance": "Socrates argues that the soul, which essentially brings life to the body, cannot admit death and so is immortal.",
+   "position": "immortal",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Phaedo, 673",
+   "quote": "Then, Cebes, beyond question, the soul is immortal and imperishable, and our souls will truly exist in another world!",
+   "stance": "Socrates concludes, with Cebes assenting, that the soul is deathless and also indestructible.",
+   "position": "soul",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Phaedo, 676",
+   "quote": "first principles, even if they appear certain, should be carefully considered",
+   "stance": "Socrates grants Simmias's lingering doubt and urges re-examining first assumptions, trusting human reason only with hesitating confidence.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Phaedo, 678",
+   "quote": "there is no release or salvation from evil except the attainment of the highest virtue and wisdom",
+   "stance": "Socrates argues that because the soul is immortal, its only escape from evil is to become as good and wise as possible.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Phaedo, 678",
+   "quote": "the soul when on her progress to the world below takes nothing with her but nurture and education",
+   "stance": "Socrates holds that the soul carries only its upbringing and education into death, where these greatly help or harm it.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Phaedo, 679",
+   "quote": "from that soul every one flees and turns away; no one will be her companion, no one her guide",
+   "stance": "Socrates tells that the impure and criminal soul wanders alone in misery after death, while the just soul goes with divine guides to its own home.",
+   "position": "divine",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Phaedo, 684",
+   "quote": "the earth is a round body in the centre of the heavens, and therefore has no need of air",
+   "stance": "Socrates is convinced that the round earth rests at the centre through the uniformity of the heavens and its own equipoise.",
+   "position": "ordered",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Phaedo, 686",
+   "quote": "we who live in these hollows are deceived into the notion that we are dwelling above on the surface",
+   "stance": "Socrates pictures humans as living in hollows and mistaking their dim surroundings for the true heaven and earth.",
+   "position": "limits",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Phaedo, 692",
+   "quote": "after waiting an appointed time, which is to some a longer and to some a shorter time, they are sent back to be born again",
+   "stance": "Socrates' myth holds that most souls, after a period by the Acherusian lake, are sent back to be born again as animals.",
+   "position": "rebirth",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Phaedo, 693",
+   "quote": "there they dwell and are purified of their evil deeds, and having suffered the penalty of the wrongs which they have done",
+   "stance": "Socrates says the dead who lived neither well nor ill are purified by paying for their wrongs and are also rewarded for their good deeds, each as deserved.",
+   "position": "divine",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Phaedo, 693",
+   "quote": "they are carried back again into Tartarus and from thence into the rivers unceasingly, until they obtain mercy from those whom they have wronged",
+   "stance": "In Socrates' myth, curable but grave offenders who repented are released from torment only when their victims forgive them.",
+   "position": "forgiveness",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Phaedo, 693",
+   "quote": "such as have duly purified themselves with philosophy live henceforth altogether without the body, in mansions fairer still",
+   "stance": "Socrates holds that the holy are freed from the earthly prison, and those purified by philosophy live wholly without the body.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Phaedo, 694",
+   "quote": "what ought not we to do that we may obtain virtue and wisdom in this life? Fair is the prize",
+   "stance": "Socrates concludes that the soul's destiny after death gives every reason to strive for virtue and wisdom now.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Phaedo, 695",
+   "quote": "A man of sense ought not to say, nor will I be very confident, that the description which I have given",
+   "stance": "Socrates will not claim his account of the afterlife is exactly true, only that something like it may reasonably be believed and is worth venturing.",
+   "position": "limits",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Phaedo, 695",
+   "quote": "inasmuch as the soul is shown to be immortal, he may venture to think, not improperly or unworthily, that something of the kind is true",
+   "stance": "Socrates holds the soul's immortality to be shown, and the hope about its fate to be a glorious venture that gives comfort.",
+   "position": "soul",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Phaedo, 695",
+   "quote": "has arrayed the soul, not in some foreign attire, but in her own proper jewels, temperance, and justice, and courage, and nobility, and truth",
+   "stance": "Socrates holds that one who sets aside bodily pleasures and adorns the soul with its own virtues can face death cheerfully.",
+   "position": "care",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Phaedo, 699",
+   "quote": "he fancies that I am the other Socrates whom he will soon see, a dead body",
+   "stance": "Socrates insists that he is the one who converses and reasons, not the corpse, which is only his body.",
+   "position": "true-self",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Phaedo, 699",
+   "quote": "for false words are not only evil in themselves, but they infect the soul with evil",
+   "stance": "Socrates holds that speaking wrongly, as in saying that Socrates is being buried, harms the soul.",
+   "position": "power",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Phaedo, 701",
+   "quote": "And so fare you well, and try to bear lightly what must needs be",
+   "stance": "The jailer, weeping, counsels Socrates to bear what is unavoidable lightly, and Socrates accepts the advice.",
+   "position": "accept",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Phaedo, 704",
+   "quote": "I should only be ridiculous in my own eyes for sparing and saving a life which is already forfeit",
+   "stance": "Socrates refuses to delay the poison, holding that clinging to a forfeit life gains nothing.",
+   "position": "practice",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Phaedo, 705",
+   "quote": "in the easiest and gentlest manner, without the least fear or change of colour or feature",
+   "stance": "Phaedo, as narrator, shows Socrates taking the poison with untroubled calm, the living example of his argument about death.",
+   "position": "endurance",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Phaedo, 705",
+   "quote": "I may and must ask the gods to prosper my journey from this to the other world",
+   "stance": "Socrates, denied a libation from the cup, holds that he still may and must pray to the gods for a good passage.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Phaedo, 705",
+   "quote": "I sent away the women mainly in order that they might not misbehave in this way, for I have been told that a man should die in peace",
+   "stance": "Socrates rebukes his friends' weeping, holding that death should be met in quiet and patience, and they are ashamed.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Phaedo, 705",
+   "quote": "Crito, I owe a cock to Asclepius; will you remember to pay the debt?",
+   "stance": "Socrates' last words ask that a sacrifice owed to the god of healing be paid, an act of piety at death.",
+   "position": "piety",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Phaedo, 706",
+   "quote": "of all the men of his time whom I have known, he was the wisest and justest and best",
+   "stance": "Phaedo judges Socrates, in the manner of his life and death, the wisest, most just and best man he knew.",
+   "position": "practical",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  }
+ ]
+}

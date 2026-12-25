@@ -1,0 +1,302 @@
+{
+ "entries": [
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    61,
+    67
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    7
+   ]
+  },
+  {
+   "idea": "judgment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    40,
+    49,
+    80
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    16,
+    55,
+    60
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    9,
+    34,
+    69,
+    71
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "partly",
+   "problem": "It presents salvation as a matter of works alone and omits the sayings that it is impossible for men and possible only through God.",
+   "stance": "The Father's will must be done, but only God saves.",
+   "note": "The narrow way leads to life, and the wise man does what he hears. Yet when Jesus speaks of the rich and salvation, he says it is impossible for men but possible for God. He also offers rest to the heavy laden.",
+   "evidence": [
+    19,
+    21,
+    33,
+    51,
+    58,
+    59
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    18,
+    69,
+    81
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    63,
+    89
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    55
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    45,
+    46,
+    71,
+    72
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    24,
+    25,
+    45,
+    65,
+    85
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    62,
+    86,
+    93,
+    94
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    16,
+    39,
+    58
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "immortality",
+   "weight": 3,
+   "stance": "The crucified Jesus is risen, and the dead will rise.",
+   "note": "Against the Sadducees, Jesus affirms a resurrection in which people no longer marry but are like angels. God is God of the living. At the tomb an angel announces that Jesus has risen, as he foretold, and shows the empty place.",
+   "positions": [
+    "resurrection"
+   ],
+   "where": "Matt. 22.30-32; 28",
+   "evidence": [
+    68,
+    95
+   ]
+  },
+  {
+   "idea": "will",
+   "weight": 3,
+   "stance": "Not as I will, but as you will.",
+   "note": "In Gethsemane Jesus asks that the cup pass, then yields to the Father. He warns his sleeping disciples that the spirit is willing but the flesh weak. Earlier he laments that Jerusalem refused the shelter he offered.",
+   "positions": [
+    "surrender",
+    "weakness",
+    "free"
+   ],
+   "where": "Matt. 23.37; 26 (Gethsemane)",
+   "evidence": [
+    73,
+    86,
+    87
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "Marriage is God's bond, but discipleship outranks kinship.",
+   "note": "Jesus says husband and wife are one flesh, joined by God, and allows divorce only for fornication. Yet he sets a man against his father. He calls whoever does the Father's will his brother, sister and mother.",
+   "positions": [
+    "marriage",
+    "abolished"
+   ],
+   "where": "Matt. 5; 10; 12; 19.6",
+   "evidence": [
+    10,
+    30,
+    37,
+    56
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 2,
+   "stance": "The humble are greatest, and fruits reveal the heart.",
+   "note": "Jesus makes the humility of a little child the mark of greatness in the kingdom. A good tree cannot bear evil fruit, so false prophets are known by their deeds. Scribes and Pharisees appear righteous but are full of hypocrisy within.",
+   "positions": [
+    "revalued",
+    "hypocrisy"
+   ],
+   "where": "Matt. 7; 18.3-4; 23.27-28",
+   "evidence": [
+    20,
+    51,
+    72
+   ]
+  },
+  {
+   "idea": "ritual",
+   "weight": 2,
+   "stance": "Mercy outranks sacrifice, and a shared cup seals forgiveness.",
+   "note": "Criticized for eating with sinners, Jesus answers that he wants mercy and not sacrifice. He condemns the trade in the temple, a house of prayer. At his last meal he gives bread and wine as his body and blood.",
+   "positions": [
+    "empty",
+    "sacrament"
+   ],
+   "where": "Matt. 9; 21.13; 26 (the last supper)",
+   "evidence": [
+    25,
+    64,
+    85
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 2,
+   "stance": "Do not resist evil. Those who take the sword perish.",
+   "note": "Jesus replaces equal retaliation with turning the other cheek. At his arrest he orders a sword put back in its place and refuses armed defence. He warns that those who take up the sword will die by it.",
+   "positions": [
+    "nonviolence"
+   ],
+   "where": "Matt. 5; 26 (the arrest)",
+   "evidence": [
+    11,
+    88
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "The Father's care governs all, yet the betrayer is guilty.",
+   "note": "God clothes the grass, and no sparrow falls without the Father, so disciples need not fear. Jesus goes to his death as it is written, but he pronounces woe on his betrayer. Many are called and few chosen.",
+   "positions": [
+    "providence",
+    "predestination"
+   ],
+   "where": "Matt. 6; 10; 22.14; 26",
+   "evidence": [
+    16,
+    29,
+    66,
+    84
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "The Father reveals to babes what the wise miss.",
+   "note": "Jesus says the Father hid these things from the wise and revealed them to babes. Parables open the kingdom's mysteries to some and leave others without understanding. The day and hour of the end are known to the Father alone.",
+   "positions": [
+    "revelation",
+    "limits"
+   ],
+   "where": "Matt. 11; 13; 24",
+   "evidence": [
+    32,
+    38,
+    76
+   ]
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "entries": [
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    11
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    29,
+    30
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "idea": "logic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    22
+   ]
+  },
+  {
+   "idea": "metaphysics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    14,
+    16,
+    17,
+    18,
+    26,
+    27
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    36,
+    38
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    18,
+    19,
+    21
+   ]
+  },
+  {
+   "idea": "sense",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "idea": "theology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    33
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "reasoning",
+   "weight": 3,
+   "stance": "Reason cannot ground itself or judge what lies above it.",
+   "note": "First principles are present to the mind and cannot be sought by proof. His trust in them returned through God's light, not argument. In discussing inspiration he adds that reason may reject as absurd things that are real in a higher sphere.",
+   "positions": [
+    "limits"
+   ],
+   "where": "Munqidh, The Subterfuges of the Sophists; The Reality of Inspiration",
+   "evidence": [
+    6,
+    9,
+    10,
+    47
+   ]
+  },
+  {
+   "idea": "liberation",
+   "weight": 3,
+   "stance": "Salvation requires devotion, mastery of passion, and giving up the world.",
+   "note": "He examines his teaching and finds it driven by desire for reputation, not by devotion to God. He concludes that salvation demands detachment from honors and riches. The closing prayer asks God to place him among those He chooses and guides.",
+   "positions": [
+    "works",
+    "grace"
+   ],
+   "where": "Munqidh, On the Ways of the Sufis; closing prayer",
+   "evidence": [
+    31,
+    37,
+    50
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "Judge a doctrine by its truth, not by who holds it.",
+   "note": "He cites Ali's advice to find the truth first and then recognize those who follow it. A true statement stays true when unbelievers teach it or when it is mixed with error. Contact with truth does not make falsehood true either.",
+   "positions": [],
+   "where": "Munqidh, On Philosophy (dangers of philosophy)",
+   "evidence": [
+    25,
+    26
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 2,
+   "stance": "God made the world, governs nature, and knows every particular.",
+   "note": "Against the Materialists he affirms a maker of the world. Anatomy shows the Creator's wisdom in the bodies of living things. Nature cannot act by itself. He calls irreligious the philosophers' claim that God knows universals but not particulars.",
+   "positions": [
+    "creator",
+    "proofs"
+   ],
+   "where": "Munqidh, On Philosophy (the philosophical sects; physics; metaphysics)",
+   "evidence": [
+    14,
+    15,
+    21,
+    24
+   ]
+  },
+  {
+   "idea": "immortality",
+   "weight": 2,
+   "stance": "Bodies will rise, and judgment is physical as well as spiritual.",
+   "note": "The Naturalists hold that the mind perishes with the body, so they deny reward and punishment and fall into sensuality. Other philosophers admit only spiritual punishment. He grants them that much but insists on bodily resurrection and physical punishment too.",
+   "positions": [
+    "resurrection"
+   ],
+   "where": "Munqidh, On Philosophy (the philosophical sects; metaphysics)",
+   "evidence": [
+    16,
+    23
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "weight": 2,
+   "stance": "True knowledge brings fear of God and guards against sin.",
+   "note": "Explaining the decay of faith, he separates worldly learning from true knowledge. Worldly learning can harden a sinner. True knowledge increases fear and reverence. The learned believer may still slip through weakness, but he repents and does not persist.",
+   "positions": [
+    "gift",
+    "fear-lord"
+   ],
+   "where": "Munqidh, Causes of the decay of faith",
+   "evidence": [
+    48,
+    49
+   ]
+  },
+  {
+   "idea": "induction",
+   "weight": 1,
+   "stance": "Certainty about a prophet comes from many converging signs.",
+   "note": "He does not rest belief in a prophet on one isolated miracle. Conviction grows from many verified instances and circumstances. It resembles belief based on many reports, where a person is certain but cannot name the one informant who convinced him.",
+   "positions": [],
+   "where": "Munqidh, The Reality of Inspiration",
+   "evidence": [
+    45
+   ]
+  }
+ ]
+}

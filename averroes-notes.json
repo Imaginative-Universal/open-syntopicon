@@ -1,0 +1,1455 @@
+{
+ "parts": 8,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "notes": [
+  {
+   "idea": "philosophy",
+   "where": "A Decisive Discourse, para 23",
+   "quote": "the business of philosophy is nothing other than to look into creation and to ponder over it in order to be guided to the Creator",
+   "stance": "Averroes holds that philosophy is the study of existing things as signs of their Maker, which the sacred Law commends or even commands.",
+   "position": "harmony",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "A Decisive Discourse, para 23",
+   "quote": "The more perfect becomes the knowledge of creation, the more perfect becomes the knowledge of the Creator.",
+   "stance": "Averroes holds that reason can come to know God through knowledge of created things, and more fully as that knowledge improves.",
+   "position": "natural",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "A Decisive Discourse, para 25",
+   "quote": "it is necessary to know these things before he begins to look into creation, for they are like instruments for observation",
+   "stance": "Averroes argues that a believer must first learn the kinds of reasoning as instruments for investigating creation, just as a jurist learns legal reasoning.",
+   "position": "organon",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "A Decisive Discourse, para 26",
+   "quote": "It is quite immaterial whether that man is our co-religionist or not",
+   "stance": "Averroes holds that sound instruments of inquiry should be taken from the pre-Islamic Ancients, since their usefulness does not depend on the faith of whoever holds them.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "A Decisive Discourse, para 27",
+   "quote": "help must be derived from predecessors, as is the case in other sciences",
+   "stance": "Averroes holds that no one can build a science alone, so knowledge is completed by successive inquirers who accept what predecessors found true and correct their errors.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "A Decisive Discourse, para 32",
+   "quote": "a drug which is medically useful by its nature should be discarded because it may prove harmful by accident",
+   "stance": "Averroes argues that fit students must not be barred from philosophy because unfit people have been misled by it, since that harm is only accidental.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "A Decisive Discourse, para 34",
+   "quote": "temperaments differ in believing: one will believe through philosophy; while another will believe through dogmatic discourse",
+   "stance": "Averroes holds that the divine Law is universal because it calls people to faith by demonstrative, dialectical and exhortatory methods suited to their differing natures.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "A Decisive Discourse, para 35",
+   "quote": "rational investigation is not contrary to Law, for truth cannot contradict truth, but verifies it and bears testimony to it",
+   "stance": "Averroes holds that demonstrative reason and revealed Law cannot conflict, because truth is consistent with truth.",
+   "position": "unity",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "A Decisive Discourse, para 35",
+   "quote": "Interpretation means to carry the meaning of a word from its original sense to a metaphorical one.",
+   "stance": "Averroes holds that where the apparent sense of the Law opposes a demonstrated truth, it must be read metaphorically within the usage of Arabic.",
+   "position": "allegory",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "A Decisive Discourse, para 39",
+   "quote": "it is not possible to establish unanimity of opinion at any time, unless we confine ourselves to a small period",
+   "stance": "Averroes argues that consensus cannot be established on theoretical questions, unlike practical ones, so departing from it in interpretation does not make one an unbeliever.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "A Decisive Discourse, para 40",
+   "quote": "our knowledge is the effect of the existence of a thing",
+   "stance": "Averroes defends the philosophers by saying that God's knowledge causes things rather than being caused by them, so it is neither particular nor universal as ours is.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "A Decisive Discourse, paras 44-45",
+   "quote": "But in reality it is neither truly originated nor eternal.",
+   "stance": "Averroes holds that the world as a whole is intermediate between originated and eternal, so the dispute between theologians and ancient philosophers is largely verbal and no ground for charging unbelief.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "A Decisive Discourse, para 44",
+   "quote": "before the universe there was no time, for according to them time is contemporaneous with motion and body",
+   "stance": "Averroes reports that the theologians do or should admit that time did not precede the universe, since it accompanies motion and body.",
+   "position": "number",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "A Decisive Discourse, para 48",
+   "quote": "it is compulsory rather than voluntary to believe a thing to be true, the proof of which has already been established",
+   "stance": "Averroes holds that assent to what has been proved is not freely chosen, so a qualified scholar who errs through a doubt is to be excused.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "A Decisive Discourse, para 51",
+   "quote": "everyone has mental capacity enough to understand them by the help of dogmatic and exhortatory argument which are common to all men",
+   "stance": "Averroes holds that God leads those unable to follow demonstration to the truth through parables and through dialectical and exhortatory argument.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "A Decisive Discourse, para 51",
+   "quote": "The exoteric part consists of those examples which have been coined to express certain meanings; while the esoteric is the meanings themselves",
+   "stance": "Averroes holds that Scripture's outer sense consists of images for inner meanings, which are manifest only to those learned in philosophy.",
+   "position": "allegory",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "A Decisive Discourse, para 52",
+   "quote": "if a man believes that there is no happiness or misery in the next world, and that the teaching is only an artifice",
+   "stance": "Averroes holds that denying happiness or misery after this life, and treating the teaching as a mere social device, is plain unbelief.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "A Decisive Discourse, para 54",
+   "quote": "there are persons who cannot believe a thing except through their imagination",
+   "stance": "Averroes observes that some people can assent only to what they can imagine, and so conceive God spatially, as though physical.",
+   "position": "image",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "The Decisive Treatise, 55",
+   "quote": "A denial of its reality is infidelity, for it is one of the fundamentals of the Law",
+   "stance": "Averroes holds that the reality of the Day of Judgment may not be denied, though the learned may interpret how it is described.",
+   "position": "resurrection",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "The Decisive Treatise, 56",
+   "quote": "it is necessary for the doctors of Islam to prevent men, except the learned, from reading his books",
+   "stance": "Averroes holds that controversial and philosophical books should be restricted to those fit to study them, preferably with a teacher.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "The Decisive Treatise, 56",
+   "quote": "in their case justice consists in the knowledge of the best things by the best people, fit to know it",
+   "stance": "Averroes holds that justice to the best people consists in their knowing the best things, and that ignorance wrongs great things.",
+   "position": "due",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "The Decisive Treatise, 58",
+   "quote": "the real purpose of the Law is to impart the knowledge of truth and of right action",
+   "stance": "Averroes holds that the Law aims to teach true knowledge of God, the universe and the next life, together with practical knowledge of right action.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "The Decisive Treatise, 59",
+   "quote": "There are three methods of verification open to people: philosophy, dogmatics and exhortation.",
+   "stance": "Averroes holds that because people differ in capacity, the Law must use demonstrative, dialectical and exhortative methods, chiefly those that reach the majority.",
+   "position": "art",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "The Decisive Treatise, 60",
+   "quote": "These are syllogisms of which the minor and the major premise are certain, besides being easily imagined and well known.",
+   "stance": "Averroes sorts the Law's arguments into four kinds by the certainty of premises and conclusions, which decides what may be interpreted.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "The Decisive Treatise, 62",
+   "quote": "Thus there are three groups into which men have been divided",
+   "stance": "Averroes divides people into the common hearers of exhortation, the dialectical interpreters and the philosophers, according to nature and training.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "The Decisive Treatise, 63",
+   "quote": "the interpretations of which it is impossible for them to understand, are parabolical, and that no one knows the interpretation thereof except God",
+   "stance": "Averroes holds that the common people should be told that difficult texts are parables whose meaning God alone knows.",
+   "position": "allegory",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "The Decisive Treatise, 66",
+   "quote": "the relation of the medicine to the body is the same as that of the Law to the soul",
+   "stance": "Averroes likens the religious law-giver, who preserves and restores piety as the health of souls, to a physician.",
+   "position": "soul",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "The Decisive Treatise, 67",
+   "quote": "They only succeeded in creating hatred and wars among men, destroying the Law, and disuniting the people completely.",
+   "stance": "Averroes charges that the Mutazilites and Asharites, by publishing interpretations, bred sects, hatred and war.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "The Decisive Treatise, 67",
+   "quote": "They deny many fundamentals, like the proof of accidence, the influence of one thing upon another, the necessity of cause and effects",
+   "stance": "Averroes condemns as sophistical the Asharite denial of necessary causal connection and of one thing's influence on another.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "The Decisive Treatise, 70",
+   "quote": "Philosophy is a companion and a foster-sister to the Law.",
+   "stance": "Averroes holds that philosophy and the Law are friends by nature, so injury done by false philosophers is the worst kind.",
+   "position": "harmony",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Appendix on Eternal Knowledge, 102",
+   "quote": "the existence of a thing is the cause and means of our knowledge of it, while the eternal knowledge is itself the cause",
+   "stance": "Averroes argues that God's knowledge causes things rather than being caused by them, so it does not change when they come to be.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Appendix on Eternal Knowledge, 102",
+   "quote": "They only say that He does not know particulars by any created knowledge",
+   "stance": "Averroes defends the Peripatetics: God does know particulars, but by an eternal knowledge unlike our created knowledge, which is their effect.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Appendix on Eternal Knowledge, 101",
+   "quote": "the knowledge is only the relation itself, it is necessary that it should change with a change in the thing known",
+   "stance": "Averroes rejects Ghazali's pillar analogy, arguing that if knowledge is a relation it must change when the known thing changes.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Exposition of the Methods of Arguments, 110",
+   "quote": "every one of which thinks that it is following the best Law, and that he who disagrees is either an innovator or an infidel",
+   "stance": "Averroes holds that misleading interpretations have split believers into mutually condemning sects, contrary to the Law-giver's purpose.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Exposition of the Methods of Arguments, 112",
+   "quote": "in it the people have been called to verify the existence of the Creator by arguments of reason",
+   "stance": "Against the literalists who rely on hearing alone, Averroes holds that the Quran calls all people to verify God's existence by reason.",
+   "position": "proofs",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "The Decisive Treatise, para. 113",
+   "quote": "it is a method devoid of philosophy, and does not lead to a belief in the existence of the Creator.",
+   "stance": "Ibn Rushd rejects the Asharite atomist proof of a Creator as neither philosophical nor taken from the Law, and as misleading to believers.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "The Decisive Treatise, para. 113",
+   "quote": "if we take Him as eternal, then it is necessary that his action in connection with the result must also be eternal.",
+   "stance": "Ibn Rushd argues that the theologians cannot explain how a created world follows from an eternal agent, since an eternal act or intention seems to require eternal results.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "element",
+   "where": "The Decisive Treatise, para. 114",
+   "quote": "the existence of an indivisible essence is not well established in itself, and about it there are many opposite and highly contradictory opinions",
+   "stance": "Ibn Rushd holds that the theologians' indivisible atom is doubtful and that only the few philosophers can settle the question.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "The Decisive Treatise, para. 115",
+   "quote": "For they have taken a divisible quantity as a continuous one, and then thought that that which is applicable to the divisible",
+   "stance": "Ibn Rushd argues that the Asharites confuse number with continuous magnitude, which would reduce all mathematics to the science of number.",
+   "position": "continuous-discrete",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "The Decisive Treatise, para. 117",
+   "quote": "The creation of the accidents of the heavenly bodies is extremely doubtful to the observer just as there is doubt in their essential creation.",
+   "stance": "Ibn Rushd holds that the createdness of the heavens cannot be inferred from observed earthly things, since their coming to be is never perceived.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "The Decisive Treatise, para. 119",
+   "quote": "The things which occur in cycles are necessarily unlimited, except that something may interfere to prevent them.",
+   "stance": "Ibn Rushd denies that an endless series of prior events always makes a present event impossible, since cyclical and essentially ordered successions can be without limit.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "The Decisive Treatise, para. 122",
+   "quote": "It falsifies philosophy, because philosophy is nothing else but the knowledge of the causes of things.",
+   "stance": "Ibn Rushd holds that denying necessary causes in the world destroys philosophy and leaves no knowledge or wisdom to attribute to the Creator.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "The Decisive Treatise, para. 122",
+   "quote": "If there be no necessary causes for a thing, which make its existence necessary in the form in which it exists",
+   "stance": "Against Abul Maali's claim that everything could have been otherwise, Ibn Rushd holds that things have their form through necessary causes that show the Maker's wisdom.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "The Decisive Treatise, para. 122",
+   "quote": "that which is possible in itself and its essence, will not possibly turn a necessity beyond its maker",
+   "stance": "Ibn Rushd rejects Avicenna's doctrine of things possible in themselves but necessary through their maker as extremely incorrect.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "The Decisive Treatise, para. 122",
+   "quote": "if there had not been some necessary causes for the existence of any manufactured thing, there would have been no art at all",
+   "stance": "Ibn Rushd holds that craft and its praise depend on the maker working through necessary causes suited to the purpose.",
+   "position": "techne",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "The Decisive Treatise, para. 123",
+   "quote": "If the intention of the action be eternal, then the thing desired by that action must also be eternal.",
+   "stance": "Ibn Rushd argues that the theologians have no sound proof for a created divine intention, and that the Law leaves open whether God's intention is eternal or created.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "The Decisive Treatise, para. 123",
+   "quote": "From the Law it is clear that there is no need to go so deeply into the problem as far as the masses are concerned.",
+   "stance": "Ibn Rushd holds that scripture speaks simply of God's will and creation because ordinary people cannot grasp creation from an eternal intention.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "The Decisive Treatise, para. 125",
+   "quote": "the knowledge of God, or of anything existent, is found in our own hearts, after its detachment from all physical desires",
+   "stance": "Ibn Rushd reports the Sufi claim to inward knowledge and answers that it cannot be for all people, since the Quran calls them to reflective inquiry.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "The Decisive Treatise, para. 125",
+   "quote": "the control of physical desires is a condition for healthy thinking, as physical health is one of its conditions.",
+   "stance": "Ibn Rushd grants that mastering bodily desires is a useful condition of thought but denies that it is sufficient for knowledge.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "The Decisive Treatise, para. 127",
+   "quote": "The one is a knowledge of God’s solicitude for man, and the creation of everything for his sake.",
+   "stance": "Ibn Rushd holds that the Quran proves God to all people by two arguments, from providential solicitude for man and from the creation of life and intelligence.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "The Decisive Treatise, para. 127",
+   "quote": "this suitability must have existed in the mind of the Maker before He intended to make the object in question, for it cannot be obtained by chance alone.",
+   "stance": "Ibn Rushd holds that the fitness of the world for human life cannot come from chance and shows a prior design.",
+   "position": "denied",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "The Decisive Treatise, para. 127",
+   "quote": "it is necessary for one who wants to know God as He ought to be known, to acquaint himself with the essence of things",
+   "stance": "Ibn Rushd holds that knowing God fully requires investigating the natures, causes and purposes of existing things.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "The Decisive Treatise, para. 127",
+   "quote": "Of the heavens we know by their movements, which never become slackened, that they work for our benefit by divine solicitude",
+   "stance": "Ibn Rushd holds that the heavens and earthly things are purposively ordered by God to serve human welfare.",
+   "position": "ordered",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "The Decisive Treatise, para. 128",
+   "quote": "either they are verses showing the “arguments of kindness,” or those mentioning the “arguments of creation,” or those which include both",
+   "stance": "Ibn Rushd reads the Quran's verses about nature as signs that all point to God by solicitude, creation or both.",
+   "position": "scripture",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Arguments for the existence of God, par. 129",
+   "quote": "This method is the right path by which God has invited men to a knowledge of His existence",
+   "stance": "Ibn Rushd holds that the Law's own way of proving God speaks to an intelligence implanted in human nature, and the obedient should adopt it.",
+   "position": "proofs",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Arguments for the existence of God, par. 130",
+   "quote": "The masses cannot understand the two above mentioned arguments but only what they can grasp by their senses",
+   "stance": "The learned and the masses follow the same proofs, but the masses grasp them by sense while the learned add demonstrative reasoning and deeper detail.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Arguments for the existence of God, par. 130",
+   "quote": "the learned look into the universe, just as a man knowing the art would do; try to understand the real purpose of it",
+   "stance": "The universe is like an artefact: the unlearned see only that it was made, while the learned, like one who knows the craft, understand its purpose and so know its Maker better.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Arguments for the existence of God, par. 130",
+   "quote": "would not acknowledge any Creator for them, but would attribute all to chance alone",
+   "stance": "Ibn Rushd likens atheists to people who see created things but deny any maker, wrongly ascribing everything to chance and self-generation.",
+   "position": "denied",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Of the Unity of God, par. 132",
+   "quote": "as the universe is one, its Maker must also be one, for a single work can only be done by one maker",
+   "stance": "God's unity is proved from the unity and uncorrupted order of the world, since two gods with the same or divided tasks could not produce one world.",
+   "position": "unity",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Of the Unity of God, par. 132",
+   "quote": "the argument contained in the verse is one which is known in logic as hypothetical syllogism",
+   "stance": "Ibn Rushd argues that the Quran's proof of unity is a hypothetical syllogism, unlike the weak disjunctive argument the Asharites read into it.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Of the Unity of God, par. 132",
+   "quote": "he whose belief is not based upon these arguments, though he confesses the article, he is a Muslim with the other Muslims, only on account of the similarity of names",
+   "stance": "Ibn Rushd holds that true Islamic belief rests on the Law's arguments, and bare confession without them makes a Muslim only in name.",
+   "position": "faith",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "On Divine Attributes, par. 135",
+   "quote": "its maker is not nature only, but it must have been made by one who has arranged all for the end in view",
+   "stance": "The mutual fitting of a thing's parts for a benefit shows that it was made by a knowing maker with an end in view, not by nature alone.",
+   "position": "final",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "On Divine Attributes, par. 136",
+   "quote": "it should not be said that he knows the creation of the created, and the corruption of the corrupted things, neither by created nor by eternal knowledge",
+   "stance": "God knows each thing as it comes to be, exists and perishes, and one should not add that this knowing is either eternal or created.",
+   "position": "limits",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "On Divine Attributes, par. 138",
+   "quote": "to say that He intended created things by eternal intention is innovation in religion",
+   "stance": "God must have volition to create, but the theologians' doctrine of an eternal intention is an innovation that cannot satisfy ordinary believers.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "On Divine Attributes, par. 139",
+   "quote": "speech is nothing more than act on the part of the speaker to show to the one addressed the knowledge which he has",
+   "stance": "Speech is an act disclosing the speaker's knowledge, which may occur with or without words, so God can speak by inspiration, angel or created words.",
+   "position": "signs",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "On Divine Attributes, par. 139",
+   "quote": "revelation is the disclosure of the intended secrets to the inspired person without the medium of words which He created",
+   "stance": "God addresses chosen servants by direct inspiration on the mind, by created words from behind a veil, or through an angel messenger.",
+   "position": "prophet",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "On Divine Attributes, par. 139",
+   "quote": "the Quran, which is the speech of God, is eternal, but the words expressing it are created by him",
+   "stance": "Ibn Rushd takes a middle course on the Quran: its meaning is uncreated while its words are created by God, so Asharites and Mutazilites are each partly right.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "On Divine Attributes, par. 142",
+   "quote": "tell them as much as the Law orders him to do--and that is only a confession of their existence without entering into details",
+   "stance": "Common people should only affirm that God has the attributes, without the theologians' disputes over whether they are identical with or added to the essence.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Of Divine Perfection, par. 145",
+   "quote": "there may be found in him the qualities of the created in so perfect and excellent a form as could not be imagined",
+   "stance": "God is unlike creatures both by lacking their defects and by possessing human perfections in an incomparably higher mode.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Of Divine Perfection, par. 145",
+   "quote": "the qualities of the created should either be not found in the Creator, or found in Him in some different way",
+   "stance": "The Creator must be unlike the created, either lacking their qualities or having them differently and more perfectly, as with man made in God's image.",
+   "position": "analogy",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Of Divine Perfection, par. 146",
+   "quote": "Had the Creator been subject to negligence, carelessness, error or forgetfulness the whole of the universe would have been destroyed.",
+   "stance": "The world's preservation without confusion or corruption shows that its Creator is free of defects.",
+   "position": "ordered",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Of Divine Perfection, par. 147",
+   "quote": "we should follow the path of the Law; and this should neither deny nor try to prove them",
+   "stance": "On whether God has a body, Ibn Rushd says the Law is silent and believers should be neither told it is so nor that it is not.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Of Divine Perfection, par. 147",
+   "quote": "common people think that all that is existent they can imagine and feel, all else being non-existent to them",
+   "stance": "Ordinary people equate existence with what can be imagined or felt, so a bodiless God would seem to them nearly nonexistent, which is why the Law does not deny a body.",
+   "position": "image",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "On the denial of anthropomorphism, 149",
+   "quote": "So it is necessary that there should be disclosed to the common people nothing which might lead them to a disbelief in the literal meanings",
+   "stance": "Ibn Rushd holds that ordinary believers must not be told anything, including interpretations denying God's bodily traits, that would shake their faith in Scripture's literal sense.",
+   "position": "law",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "On the denial of anthropomorphism, 149",
+   "quote": "it is difficult to establish reasons for the common people for the existence of a thing existing by itself, without a body.",
+   "stance": "The Law did not explain the soul to the masses because a self-subsisting bodiless thing is too hard for them to grasp, though learned argument can find it.",
+   "position": "immortal",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "On the denial of anthropomorphism, 150",
+   "quote": "It should be known that this illustration is especially fit for God, for it comprises the two things, that He can be felt",
+   "stance": "Light is the fittest image of God, since it presents him as perceptible and supremely existent while overpowering sight and intellect and not being a body.",
+   "position": "hidden",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Of Direction, 152",
+   "quote": "So the directions, which are the surfaces of the body itself, are not the spaces of the body in any respect.",
+   "stance": "Direction can be affirmed without space, since place is the surface of a surrounding body and nothing surrounds the outermost heaven.",
+   "position": "place",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Of Direction, 152",
+   "quote": "For the impossibility of a void has been made quite certain in the philosophical sciences.",
+   "stance": "There can be no void beyond the universe, since dimensions without bodies are either nothing or accidents lacking a subject.",
+   "position": "plenum",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Of Direction, 152",
+   "quote": "This place has no space, and is not governed by time, because everything governed by time and space can be corrupted.",
+   "stance": "What lies beyond the last heaven, the dwelling of God and angels, is outside time and place and therefore uncreated and incorruptible.",
+   "position": "timeless",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Of Direction, 153",
+   "quote": "Now it has become clear to you that belief in direction is necessary by religion and reason, and that it forms a part of the Law",
+   "stance": "Against the Mutazilites and later Asharites, Ibn Rushd affirms that God is rightly said to be in heaven, on grounds of both revelation and reason.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Of Direction, 154",
+   "quote": "With regard to these problems of the Law, the people may be divided into three classes.",
+   "stance": "Teaching must fit three classes: the untroubled masses, the doubters who cannot resolve their doubts, and the learned, with allegorical verses troubling only the middle group.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Of Direction, 154",
+   "quote": "The primary purpose of knowledge for the common people is action, so that which is most useful in action is most suitable for them.",
+   "stance": "For ordinary people knowledge serves action, whereas for the learned it serves both knowledge and action.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Of Direction, 154",
+   "quote": "So as time went on with that great medicine, the interpretations of it took hold of the people instead of the drugs",
+   "stance": "Through the parable of a compound medicine, Ibn Rushd argues that sects publishing rival interpretations have corrupted the Law and destroyed its power to heal.",
+   "position": "law",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Of Direction, 155",
+   "quote": "The Law should be taken literally; and the conformity of religion to philosophy should not be told to the common people.",
+   "stance": "Ibn Rushd faults al-Ghazzali for spreading philosophy and interpretation to the unfit, which disordered both religion and philosophy.",
+   "position": "harmony",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Of Direction, 155",
+   "quote": "These principles, when intently looked into will be found in perfect agreement with philosophy.",
+   "stance": "Apparent conflict between religion and philosophy arises from innovation, misinterpretation or poor training, since the true principles of religion agree with philosophy.",
+   "position": "harmonized",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "On Divine Vision, 156",
+   "quote": "but for the perception of the eye there is a condition, that the thing to be perceived be in a direction",
+   "stance": "The Asharites confuse sight with intellect, for the eye, unlike the mind, sees only what is coloured, lit, across a transparent medium and in a definite direction.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "On Divine Vision, 156",
+   "quote": "so there are arguments which are extremely certain, and those below them, then, there are specious arguments",
+   "stance": "Arguments come in grades from certain to merely seeming true, and the Asharite proofs of a bodiless God's visibility are sophistical.",
+   "position": "demonstration",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "On Divine Vision, 157",
+   "quote": "For it is absolutely evident that the sense of seeing is quite different from that of hearing.",
+   "stance": "Each sense has its own organ and proper object, so making existence alone the condition of visibility absurdly collapses all five senses into one.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "On Divine Vision, 159",
+   "quote": "since their intellect cannot go beyond their imagination that which they cannot imagine is non-existent for them.",
+   "stance": "Most people's thought is bounded by imagination, so the Law describes God in imaginable terms while denying that he is like anything imagined.",
+   "position": "image",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "On Divine Vision, 160",
+   "quote": "He who tries to instruct all the people in the matter of religion, in one and the same way, is like a man",
+   "stance": "Religious instruction must be adapted to each class's understanding, as the Prophet commanded, and the levels must not be mixed.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Of the Actions of God, First Problem, par. 164",
+   "quote": "The Law teaches that the universe was invented and created by God, and that it did not come into being by chance or by itself.",
+   "stance": "Ibn Rushd holds that revelation teaches a universe made by God, not arising by chance or of itself.",
+   "position": "ordered",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Of the Actions of God, First Problem, par. 164",
+   "quote": "in instructing the common people the Law does not favour statements composed of long and complete reasonings, based upon different problems",
+   "stance": "Ibn Rushd holds that the Law persuades ordinary people with few premises and familiar examples, not long demonstrations.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Of the Actions of God, First Problem, par. 165",
+   "quote": "it is not possible that this harmony in it for the different members of the universe--man, animals, and plants--be found by chance only.",
+   "stance": "Ibn Rushd argues that the fitness of the whole universe for living things proves an intending Maker.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Of the Actions of God, First Problem, par. 165",
+   "quote": "This kind of reasoning is also found in the Quran in many verses in which the creation of the universe is mentioned.",
+   "stance": "Ibn Rushd holds that the Quran itself teaches the rational argument from providence, so scripture and sound proof agree.",
+   "position": "reason",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Of the Actions of God, First Problem, par. 165",
+   "quote": "Were one of the heavenly bodies, not to speak of all, to stop for a moment all would be chaos on the face of the earth.",
+   "stance": "Ibn Rushd holds that the number, shape and motion of the heavens are fitted to sustain life on earth, showing divine design.",
+   "position": "heavens-declare",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Of the Actions of God, First Problem, par. 167",
+   "quote": "a man who denies the existence of an order of effects in accordance with causes in this universe, denies the existence of the Creator altogether.",
+   "stance": "Ibn Rushd holds against the Asharites that denying the causal order amounts to denying the Creator and destroys philosophy.",
+   "position": "final",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Of the Actions of God, First Problem, par. 168",
+   "quote": "But all this could not happen by chance alone, for that which happens in this way by chance is of the least value.",
+   "stance": "Ibn Rushd rejects the view that chance mixtures of elements could produce the limited, regular and finished order of nature.",
+   "position": "denied",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Of the Actions of God, First Problem, par. 169",
+   "quote": "the opinion of possibility in creation is closer to a complete denial of God, than leading us nearer to Him.",
+   "stance": "Ibn Rushd argues that treating everything in creation as equally possible otherwise undermines the proof of a wise Maker.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Of the Actions of God, First Problem, par. 169",
+   "quote": "there are other things which He has made by causes placed in the things themselves, that is, the soul, and other natural forces",
+   "stance": "Ibn Rushd holds that God creates and preserves things through real natural powers placed within them, which act by His command.",
+   "position": "inner-principle",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Of the Actions of God, First Problem, par. 169",
+   "quote": "These people have also ignored the blame they will have to bear in thus denying wisdom to the creator",
+   "stance": "Ibn Rushd charges that the Asharites, to secure God's intention, deny Him the wisdom shown in a necessary order.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Of the Actions of God, First Problem, par. 170",
+   "quote": "So the use of the words _creation_ (Huduth) and _eternal_ is an innovation in religion, and the cause of great doubt and corruption",
+   "stance": "Ibn Rushd holds that theologians' technical terms, foreign to scripture, breed doubt and corrupt popular belief.",
+   "position": "abuse",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Of the Actions of God, First Problem, par. 170",
+   "quote": "Then they are asked how can a created thing come from an eternal intention.",
+   "stance": "Ibn Rushd argues that the Asharite account of an eternal divine intention producing a temporal world falls into insoluble difficulties.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Of the Actions of God, First Problem, par. 170",
+   "quote": "All these doubts are found in Islam only through the Mutakallimun, by their explaining things in Law, which God had forbidden them to do.",
+   "stance": "Ibn Rushd holds that dialectical theologians reach neither the saving plain sense nor certain knowledge, and so only sow doubt.",
+   "position": "critique",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Of the Actions of God, First Problem, par. 170",
+   "quote": "They are certainly veiled on account of their habit and environment.",
+   "stance": "Ibn Rushd says that long habituation to a school of thought, with attachment to it, blinds its adherents to philosophy.",
+   "position": "deadening",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Of the Actions of God, Problem Second, par. 172",
+   "quote": "from where does it appear that performance of miracles is the special sign of the prophets? This can be proved neither by law nor by reason.",
+   "stance": "Ibn Rushd argues that the theologians' proof of prophethood from miracles rests on an unproved premise, though it may satisfy common people.",
+   "position": "prophet",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Of the Actions of God, Problem Second, par. 173",
+   "quote": "For the possibility to which they refer is in fact really ignorance, and is not found in the nature of things.",
+   "stance": "Ibn Rushd distinguishes real possibility in things, like rain, from a supposed possibility that is only our ignorance.",
+   "position": "contingent",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Of the Actions of God, Problem Second, par. 174",
+   "quote": "The miracles cannot prove the prophetic mission of a person, because there is no connection between them and reason",
+   "stance": "Ibn Rushd holds that miracles signify prophethood only if one already grants that prophets exist and that such works belong to them alone.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Problem of Prophets, 175",
+   "quote": "the existence of the class of men called prophets and apostles is well-known. They are the men who lay down laws",
+   "stance": "Averroes holds that prophets are a recognised class of people who give law by divine revelation rather than human education, and that this work defines them.",
+   "position": "prophet",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Problem of Prophets, 175",
+   "quote": "the miracles of knowledge and deeds are its conclusive proofs while others only make it strong, and can be used as witnesses.",
+   "stance": "Averroes argues that revelation is proved conclusively by the knowledge and precepts it brings, while wonders such as dividing the sea only support that proof.",
+   "position": "law",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Problem of Prophets, 175",
+   "quote": "All this, or a greater part of it, cannot be known but by divine revelation, or at least a knowledge through it would be better.",
+   "stance": "Averroes holds that knowledge of the soul, of happiness and of the measure of good acts depends largely on revelation.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Problem of Prophets, 175",
+   "quote": "For this very reason, the Law of ours has been called the last of the divine dispensations.",
+   "stance": "Averroes argues that the Quranic Law excels other revealed laws in knowledge and precepts and is meant for the whole human race.",
+   "position": "divine",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Problem of Prophets, 177",
+   "quote": "In this case, our verification for medicine would be only for one who has cured a sick man",
+   "stance": "Averroes argues by analogy that a physician is proved by curing, not by walking on water, just as a prophet is proved by revealed law.",
+   "position": "art",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Problem of Prophets, 178",
+   "quote": "you will find that the Law depends upon suitable and natural miracles, and not upon unnatural ones.",
+   "stance": "Averroes holds that unnatural wonders satisfy the masses, but the Law rests on the miracle fitted to prophecy.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Problem Third, 183",
+   "quote": "the deeds attributed to us are done by our intention, and by the fitness of the causes which are called the _Predestination_ of God",
+   "stance": "Averroes reconciles predestination and freedom: deeds are completed jointly by our intention and by the ordered external causes God furnishes.",
+   "position": "providence",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Problem Third, 183",
+   "quote": "intention is produced in us by our imagination, or for the verification of a thing, which in itself is not in our power",
+   "stance": "Averroes holds that our intentions arise from causes outside us, though we have a God-given power to do contrary deeds.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Problem Third, 182",
+   "quote": "we admit that he is compelled to do certain acts, for there is no mean between compulsion and freedom.",
+   "stance": "Averroes sets out the dilemma that total compulsion would make human effort and the practical arts useless, which is contrary to reason.",
+   "position": "freedom",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Problem Third, 183",
+   "quote": "God’s knowledge of these causes, and that which pertains to them, is the cause of their existence.",
+   "stance": "Averroes holds that God alone fully knows the whole order of causes, that his knowledge causes them, and that he therefore knows what is hidden and future.",
+   "position": "causes",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Problem Third, 186",
+   "quote": "one who denies the effect of the causes on the results of them, also denies philosophy and all the sciences.",
+   "stance": "Averroes insists that created causes have real effects, since science is knowledge through causes and denying them undermines the proof of a Creator.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Problem Third, 185",
+   "quote": "The essences and substances are not created by any but God. Their causes effect the accidents of those essences",
+   "stance": "Averroes holds that God alone creates substances, while created causes act only on their accidents.",
+   "position": "creator",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Problem Third, 184",
+   "quote": "even if we imagine the least possible confusion in them, with them in any other position, size and rapidity of movement",
+   "stance": "Averroes holds that the heavens' precise arrangement by God sustains all earthly life, so that any disturbance would destroy it.",
+   "position": "ordered",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Problem Third, 187",
+   "quote": "they make no difference for a man between the trembling and the movement of his hand by intention.",
+   "stance": "Averroes rejects the Asharite doctrine of acquisition as merely verbal, since it cannot tell a voluntary movement from a tremor.",
+   "position": "free",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Problem Third, 187",
+   "quote": "from the existence of the agent in it, we have brought an argument for the Creator in the invisible world.",
+   "stance": "Averroes argues that knowledge of God proceeds from visible agents to the unseen Creator, so denying visible agency destroys the argument.",
+   "position": "proofs",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Problem Fourth, 188",
+   "quote": "to say that there is nothing which may in itself be called good or bad is simply intolerable.",
+   "stance": "Averroes rejects the Asharite view that justice is only what religion commands, holding that justice is good and injustice bad in themselves.",
+   "position": "natural",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Problem Fourth, 188",
+   "quote": "So it is clear that as He does not like ingratitude even from them, He certainly cannot cause them to err.",
+   "stance": "Averroes holds that God is just and does not mislead people, so verses saying otherwise cannot be read literally.",
+   "position": "theodicy",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Problem fourth (divine justice), [189]",
+   "quote": "refers to the prearranged divine will, with which all things have been endowed. They have been created erring",
+   "stance": "Ibn Rushd reads God's misguiding as a prior divine will that gives some people natures disposed to stray, led there by inner and outer causes.",
+   "position": "predestination",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Problem fourth (divine justice), [189]",
+   "quote": "the existence of many good ones with a few evil ones, is better than the non-existence of much good for the sake of little evil",
+   "stance": "Ibn Rushd justifies God's creation of some evil natures on the ground that wisdom prefers much good with a little evil to no good at all.",
+   "position": "theodicy",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Problem fourth (divine justice), [189]",
+   "quote": "He created good for its own sake, and evil for the sake of good--on account of their connection with one another",
+   "stance": "Evil is created only as bound up with good and for its sake, as fire is worth having although it also destroys.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Problem fourth (divine justice), [189]",
+   "quote": "God is just, and that He is the Creator of all good and evil, instead of believing, as many nations have done",
+   "stance": "The common people must be taught that one God creates both good and evil, against belief in two creators.",
+   "position": "unity",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Problem fourth (divine justice), [189]",
+   "quote": "God is just, not that He may become more perfect by His justice, but because His perfection requires him to be just",
+   "stance": "Ibn Rushd holds that God is just, but not as humans are, since He gains nothing and depends on nothing by being so.",
+   "position": "divine",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Problem fourth (divine justice), [189]",
+   "quote": "we falsify the principle that there are things which are just and good in themselves and others which are evil and unjust",
+   "stance": "Against the Mutakallimun, Ibn Rushd affirms that some things are just or unjust in themselves, so God's acts cannot be called neither.",
+   "position": "natural",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Problem fourth (divine justice), [190]",
+   "quote": "it is not necessary for all the people to be told this interpretation in its entirety. Only those should be told it who have some doubts",
+   "stance": "Interpretation of difficult verses should be given only to those troubled by doubts, while other common people should believe the outward meaning.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Problem fifth (Day of Judgment), [191]",
+   "quote": "all the existent things have not been created in vain, but for some particular work assigned to them",
+   "stance": "Everything exists for a proper work, and man above all, which grounds the argument for a life to come.",
+   "position": "final",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Problem fifth (Day of Judgment), [191]",
+   "quote": "the real purpose of man’s creation be those deeds which are found in him, and in no other animal. These deeds pertain to his rational powers",
+   "stance": "Man's purpose lies in the activity peculiar to him, the perfection of his practical and theoretical reason.",
+   "position": "rational",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Problem fifth (Day of Judgment), [191]",
+   "quote": "The deed by which soul acquires perfection in those two faculties are goodness and virtue, and those that retard it are evil",
+   "stance": "Virtue is whatever perfects the soul's theoretical and practical powers, and religions exist largely to fix and urge such actions.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Problem fifth (Day of Judgment), [192]",
+   "quote": "The souls are freed from physical desires after death. If they be pure, their purity is doubled by this freedom",
+   "stance": "Revelation and learned argument agree that the soul survives death, its purity or depravity then intensified by separation from the body.",
+   "position": "soul",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Problem fifth (Day of Judgment), [192]",
+   "quote": "illustrations from things visible are best understood by the common people and that they are best led so",
+   "stance": "Religions picture the unseen afterlife through visible pleasures and pains because such images best teach and move ordinary people.",
+   "position": "allegory",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Problem fifth (Day of Judgment), [193]",
+   "quote": "analogy of the existence of the like from the being of the like, that is of its coming into being",
+   "stance": "The Quran proves the possibility of resurrection by analogies all can grasp, from first creation to return and from greater to lesser.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Problem fifth (Day of Judgment), [194]",
+   "quote": "the illustration in our religion is the most perfect of all for the understanding of the people, and at the same time most inciting",
+   "stance": "Religion aims primarily at the many, so Islam's bodily picture of the afterlife is superior because it moves them more than a spiritual one.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Problem fifth (Day of Judgment), [194]",
+   "quote": "the soul is immortal, and the second is that the return of the souls into other bodies does not look so impossible",
+   "stance": "Ibn Rushd suggests the view best suited to the learned is that immortal souls return in bodies other than the present ones.",
+   "position": "resurrection",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Problem fifth (Day of Judgment), [195]",
+   "quote": "man should follow that which he himself has thought out but anyhow it should not be the view which may deny the fundamental principle",
+   "stance": "One may follow one's own reasoning about the manner of the afterlife, but denying its existence, known by both religion and reason, is unbelief.",
+   "position": "harmonized",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Problem fifth (Day of Judgment), [195]",
+   "quote": "with a cessation of the work of the instrument, the soul also ceases to exist. Death is only a cessation of work",
+   "stance": "Ibn Rushd argues from the likeness of sleep and death that the soul's essence survives when its bodily instrument stops working.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Concluding discussion of interpretation, [197]",
+   "quote": "The second is that in which the thing mentioned is not the thing meant but is only an example of it.",
+   "stance": "Ibn Rushd classifies scriptural figures by how hard it is to see that they are figures and what they stand for, which decides who may interpret them.",
+   "position": "allegory",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Concluding discussion of interpretation, [198]",
+   "quote": "one thing has five existences which he calls by the name of _essential_ (_Zati_); sensual (_Hissi_); rational",
+   "stance": "Following al-Ghazali, Ibn Rushd holds that a doubter should be given whichever of five levels of a thing's existence will satisfy him.",
+   "position": "many-senses",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Concluding discussion of interpretation, [199]",
+   "quote": "there arose differences of opinion, at last forming into sects, which ended in accusing one another with unbelief",
+   "stance": "Indiscriminate interpretation, heedless of the audience, breeds sects and mutual charges of unbelief, out of ignorance of the Law's purpose.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  }
+ ]
+}

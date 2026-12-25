@@ -1,0 +1,213 @@
+{
+ "entries": [
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    66,
+    67
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    45,
+    65,
+    66
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    62
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    57,
+    58,
+    61,
+    71
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    60,
+    61,
+    65
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "unsettled",
+   "problem": "The notes confirm Torvald's concern for appearances but do not record the exchange about men, women and sacrificed honor on which the stance rests.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    55
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    23,
+    24,
+    68
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    57,
+    59,
+    70,
+    72
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    62,
+    63,
+    71
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "truth",
+   "weight": 3,
+   "stance": "No marriage reaches understanding while it rests on concealment.",
+   "note": "Nora hides the loan because Torvald's pride could not bear owing her anything. Mrs. Linde decides that the secret must come out, since husband and wife cannot understand each other amid falsehood. Nora later says they never spoke seriously.",
+   "positions": [],
+   "where": "Act 1; Act 3",
+   "evidence": [
+    12,
+    50,
+    58
+   ]
+  },
+  {
+   "idea": "sin",
+   "weight": 3,
+   "stance": "Parents' wrongs are said to infect their children.",
+   "note": "Helmer says a home full of lies poisons the children, and he usually blames the mother. Doctor Rank suffers a disease caused by his father's excesses. He asks what justice there is in paying for another man's sin.",
+   "positions": [
+    "pollution"
+   ],
+   "where": "Act 1; Act 2",
+   "evidence": [
+    25,
+    27,
+    29,
+    38,
+    39
+   ]
+  },
+  {
+   "idea": "labor",
+   "weight": 2,
+   "stance": "Work gives pleasure and agency, but needs someone to serve.",
+   "note": "Nora recalls that earning money by secret work was tiring but a pleasure, like being a man. Mrs. Linde calls work her greatest pleasure. With no one left to work for she feels empty, and she offers to join Krogstad's household.",
+   "positions": [
+    "dignity",
+    "calling"
+   ],
+   "where": "Act 1; Act 3",
+   "evidence": [
+    7,
+    14,
+    47,
+    48
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Money promises freedom, but debt and need bind people.",
+   "note": "Helmer says no home can be free or beautiful on borrowed money. Nora, secretly in debt, expects his new post to end her worries. Mrs. Linde married for money to support her family and later calls it selling herself.",
+   "positions": [
+    "external"
+   ],
+   "where": "Act 1; Act 3",
+   "evidence": [
+    1,
+    5,
+    6,
+    15,
+    20,
+    49
+   ]
+  },
+  {
+   "idea": "power",
+   "weight": 2,
+   "stance": "Whoever holds a secret can compel those it threatens.",
+   "note": "Nora delights in Torvald's power over the bank's employees. Krogstad, one of his subordinates, uses her debt and secret to force her to help him. He claims that even her death would not end his hold over her reputation.",
+   "positions": [
+    "positional"
+   ],
+   "where": "Act 1; Act 2",
+   "evidence": [
+    18,
+    20,
+    21,
+    43,
+    44
+   ]
+  },
+  {
+   "idea": "liberty",
+   "weight": 2,
+   "stance": "Freedom requires release from the bond, not freedom from care.",
+   "note": "In Act 1 Nora pictures freedom as having no money worries, playing with her children and keeping the house as Torvald likes. In Act 3 she ends the marriage and asks for perfect freedom on both sides, with neither partner bound.",
+   "positions": [
+    "emancipation"
+   ],
+   "where": "Act 1; Act 3",
+   "evidence": [
+    15,
+    63,
+    71
+   ]
+  }
+ ]
+}

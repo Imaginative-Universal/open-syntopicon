@@ -1,0 +1,282 @@
+{
+ "entries": [
+  {
+   "idea": "emptiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    31,
+    94,
+    98
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    3,
+    20,
+    24,
+    35
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "partly",
+   "problem": "The stance gives Edmund's mockery as the play's own claim, while Kent later says the stars govern us and Edgar counsels enduring death until its time.",
+   "stance": "Characters dispute whether stars, gods or men cause ruin.",
+   "note": "Gloucester reads eclipses as omens, and Edmund mocks blaming a star for one's own character. Blinded, Gloucester says the gods kill us for sport. Kent holds that the stars govern our conditions. Edgar answers despair by saying men must endure until ripeness.",
+   "evidence": [
+    11,
+    12,
+    57,
+    65,
+    83
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    73,
+    74,
+    75,
+    88,
+    97,
+    98
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    38,
+    49,
+    71
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    14,
+    17,
+    37
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "partly",
+   "problem": "Lear does not simply find the storm indifferent, since he calls on it to destroy nature's seeds and takes it as the gods' summons to hidden criminals; the curse in 1.4 is also aimed at Goneril alone.",
+   "stance": "Nature is claimed by both the bond and its breakers.",
+   "note": "Edmund takes Nature as his goddess against custom and the bar of bastardy. Lear asks the same goddess to make Goneril barren, then bids the storm crack nature's moulds. Albany says a nature that scorns its origin has no sure bounds.",
+   "evidence": [
+    9,
+    19,
+    35,
+    42,
+    43,
+    60
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    47,
+    55,
+    78,
+    95,
+    98
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    5,
+    6,
+    15,
+    27
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    22,
+    55,
+    76
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "duty",
+   "weight": 3,
+   "stance": "True service sometimes means defying the master.",
+   "note": "Kent risks his life to rebuke Lear's folly, then serves him in disguise after banishment. Gloucester helps the King against the Dukes' command. Cornwall's servant bids his master stop the blinding, calls this his best service, and dies resisting him.",
+   "positions": [
+    "conscience",
+    "station",
+    "filial"
+   ],
+   "where": "1.1; 3.3; 3.7; 5.3",
+   "evidence": [
+    3,
+    5,
+    45,
+    53,
+    80,
+    92,
+    100
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 3,
+   "stance": "Men call the gods just, cruel or kind; none is confirmed.",
+   "note": "Lear asks the heavens to take his part. Blinded Gloucester says the gods kill us for sport. Albany sees divine judges in Cornwall's death. Edgar stages a miracle to restore his father's faith. Lear's question over dead Cordelia gets no answer.",
+   "positions": [
+    "theodicy",
+    "many-gods"
+   ],
+   "where": "2.4; 4.1; 4.2; 4.6; 5.3",
+   "evidence": [
+    36,
+    57,
+    63,
+    69,
+    88,
+    98
+   ]
+  },
+  {
+   "idea": "self",
+   "weight": 3,
+   "stance": "Without his place, a man no longer knows himself.",
+   "note": "Regan says Lear has only slenderly known himself. Treated as neither king nor father, he asks who can tell him who he is, and the Fool answers that he is Lear's shadow. Hunted Edgar says that as Edgar he is nothing.",
+   "positions": [
+    "know",
+    "social"
+   ],
+   "where": "1.1; 1.4; 2.3",
+   "evidence": [
+    8,
+    18,
+    31
+   ]
+  },
+  {
+   "idea": "recognition",
+   "weight": 2,
+   "stance": "Lear knows his daughter once he drops the king.",
+   "note": "Lear wakes in Cordelia's care and asks not to be laughed at. Speaking as a man and admitting his folly, he says he thinks this lady is his child Cordelia. He had disowned her when she would not flatter him.",
+   "positions": [
+    "scene"
+   ],
+   "where": "4.7",
+   "evidence": [
+    3,
+    81,
+    82
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Vengeance is called for, but Cordelia answers with forgiveness.",
+   "note": "In the storm Lear bids the gods find out hidden criminals. Albany reads Cornwall's death as swift divine vengeance. Lear later expects Cordelia to repay his wrong and says she has cause to hate him. She answers that she has no cause.",
+   "positions": [
+    "divine",
+    "forgiveness"
+   ],
+   "where": "3.2; 4.2; 4.7; 5.3",
+   "evidence": [
+    43,
+    63,
+    82,
+    88
+   ]
+  },
+  {
+   "idea": "mind",
+   "weight": 2,
+   "stance": "Grief can break reason, and sanity must feel the grief.",
+   "note": "Lear prays not to go mad. In the storm he says the tempest in his mind drowns bodily feeling. The Physician prescribes rest and herbs to heal him. Gloucester envies his madness, because a sound mind must know its own sorrows.",
+   "positions": [
+    "embodied"
+   ],
+   "where": "1.5; 2.4; 3.4; 4.4; 4.6",
+   "evidence": [
+    23,
+    34,
+    46,
+    66,
+    79
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "The rich should give their excess to those without enough.",
+   "note": "Lear in the storm tells the great to feel what wretches feel and give them their surplus. Gloucester prays that distribution undo excess, so each man has enough. The Fool says fathers with money bags find their children kind.",
+   "positions": [
+    "inequality",
+    "status"
+   ],
+   "where": "2.4; 3.4; 4.1; 4.6",
+   "evidence": [
+    32,
+    47,
+    58,
+    75
+   ]
+  },
+  {
+   "idea": "chance",
+   "weight": 2,
+   "stance": "Fortune's wheel turns, but hope in it often fails.",
+   "note": "Kent in the stocks asks Fortune to turn her wheel. Edgar reasons that the lowest can only rise, then meets his blinded father. The dying Edmund says the wheel has come full circle and brought him back to where he began.",
+   "positions": [
+    "fortune"
+   ],
+   "where": "2.2; 4.1; 5.3",
+   "evidence": [
+    29,
+    54,
+    56,
+    89
+   ]
+  }
+ ]
+}

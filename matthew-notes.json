@@ -1,0 +1,981 @@
+{
+ "parts": 4,
+ "read": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "notes": [
+  {
+   "idea": "prophecy",
+   "where": "Matthew 1, [24]",
+   "quote": "Now all this was done, that it might be fulfilled which was spoken of the Lord by the prophet",
+   "stance": "The narrator presents the events of Jesus' birth as the fulfilment of what God had spoken through the prophets.",
+   "position": "fulfilled",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Matthew 1, [22]",
+   "quote": "behold, the angel of the LORD appeared unto him in a dream, saying, Joseph, thou son of David",
+   "stance": "The narrator shows an angel carrying God's instruction to Joseph in a dream.",
+   "position": "messengers",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Matthew 3, [59]",
+   "quote": "think not to say within yourselves, We have Abraham to our father: for I say unto you",
+   "stance": "John the Baptist denies that descent from Abraham secures standing with God, who demands fruits of repentance.",
+   "position": "covenant",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Matthew 3, [62]",
+   "quote": "he will throughly purge his floor, and gather his wheat into the garner; but he will burn up the chaff",
+   "stance": "John the Baptist proclaims a coming judgment in which the fruitless are destroyed by unquenchable fire.",
+   "position": "divine",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Matthew 4, [71]",
+   "quote": "Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God.",
+   "stance": "Jesus answers the tempter that human life is sustained by God's word and not by bodily food alone.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Matthew 5, [95]",
+   "quote": "Blessed are the poor in spirit: for theirs is the kingdom of heaven.",
+   "stance": "Jesus places blessedness with the humble, mourning, merciful, pure and persecuted, whose fulfilment comes from God and his kingdom.",
+   "position": "beatitude",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Matthew 5, [104]",
+   "quote": "Rejoice, and be exceeding glad: for great is your reward in heaven: for so persecuted they the prophets",
+   "stance": "Jesus teaches that persecution suffered for righteousness and for his sake is cause for joy, being rewarded in heaven.",
+   "position": "redemptive",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Matthew 5, [109]",
+   "quote": "Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.",
+   "stance": "Jesus affirms that the divinely given law stands to the last tittle and that he comes to fulfil it.",
+   "position": "divine",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Matthew 5, [120]",
+   "quote": "whosoever looketh on a woman to lust after her hath committed adultery with her already in his heart.",
+   "stance": "Jesus locates guilt in the inward intention and desire, so that anger and lust fall under judgment as outward acts do.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Matthew 5, [124]",
+   "quote": "whosoever shall put away his wife, saving for the cause of fornication, causeth her to commit adultery",
+   "stance": "Jesus restricts divorce, holding marriage binding except in the case of fornication.",
+   "position": "marriage",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Matthew 5, [131]",
+   "quote": "That ye resist not evil: but whosoever shall smite thee on thy right cheek, turn to him the other also.",
+   "stance": "Jesus replaces the rule of equal retaliation with non-resistance to the evildoer.",
+   "position": "nonviolence",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Matthew 5, [136]",
+   "quote": "Love your enemies, bless them that curse you, do good to them that hate you",
+   "stance": "Jesus extends love even to enemies, in imitation of the Father who sends sun and rain on good and evil alike.",
+   "position": "charity",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Matthew 6, [142]",
+   "quote": "do not sound a trumpet before thee, as the hypocrites do in the synagogues and in the streets",
+   "stance": "Jesus teaches that alms, prayer and fasting done for human glory forfeit God's reward, which is given to what is done in secret.",
+   "position": "true",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Matthew 6, [154]",
+   "quote": "For if ye forgive men their trespasses, your heavenly Father will also forgive you",
+   "stance": "Jesus makes God's forgiveness of a person depend on that person's forgiveness of others.",
+   "position": "forgiveness",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Matthew 6, [164]",
+   "quote": "for either he will hate the one, and love the other; or else he will hold to the one",
+   "stance": "Jesus holds that storing earthly treasure captures the heart and that one cannot serve both God and mammon.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Matthew 6, [170]",
+   "quote": "if God so clothe the grass of the field, which to day is, and to morrow is cast into the oven",
+   "stance": "Jesus tells his hearers to lay aside anxiety about food and clothing because the Father provides for those who seek his kingdom first.",
+   "position": "providence",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Matthew 7, [176]",
+   "quote": "For with what judgment ye judge, ye shall be judged: and with what measure ye mete",
+   "stance": "Jesus warns against judging others, since one will be judged by the same measure and must first correct one's own fault.",
+   "position": "suspend",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Matthew 7, [186]",
+   "quote": "all things whatsoever ye would that men should do to you, do ye even so to them",
+   "stance": "Jesus sums up the law and the prophets in doing to others what one would have them do to oneself.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "Matthew 7, [188]",
+   "quote": "strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it.",
+   "stance": "Jesus sets a narrow way leading to life, found by few, against a broad way leading to destruction.",
+   "position": "path",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Matthew 7, [192]",
+   "quote": "A good tree cannot bring forth evil fruit, neither can a corrupt tree bring forth good fruit.",
+   "stance": "Jesus teaches that deeds reveal inner character, so false prophets are known by their fruits.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Matthew 7, [198]",
+   "quote": "whosoever heareth these sayings of mine, and doeth them, I will liken him unto a wise man",
+   "stance": "Jesus holds that wisdom lies in doing his words and not merely hearing them.",
+   "position": "practical",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Matthew 8, [213]",
+   "quote": "Verily I say unto you, I have not found so great faith, no, not in Israel.",
+   "stance": "Jesus praises a centurion's faith and says outsiders will enter the kingdom while its expected heirs are cast out.",
+   "position": "covenant",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Matthew 8, [225]",
+   "quote": "Follow me; and let the dead bury their dead.",
+   "stance": "Jesus puts the call to follow him ahead of a disciple's duty to bury his father.",
+   "position": "conflict",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Matthew 9, [243]",
+   "quote": "that ye may know that the Son of man hath power on earth to forgive sins",
+   "stance": "Jesus claims authority to forgive sins and shows it by healing, against scribes who call this blasphemy.",
+   "position": "grace",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Matthew 9, [250]",
+   "quote": "I will have mercy, and not sacrifice: for I am not come to call the righteous, but sinners",
+   "stance": "Jesus defends eating with sinners by ranking mercy above sacrificial observance.",
+   "position": "empty",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Matthew 10, par. 291",
+   "quote": "I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.",
+   "stance": "Jesus tells the twelve that in a hostile world they must join shrewdness to innocence.",
+   "position": "cunning",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Matthew 10, par. 303",
+   "quote": "fear not them which kill the body, but are not able to kill the soul",
+   "stance": "Jesus teaches that the soul outlasts bodily killing and that only God can destroy both soul and body.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Matthew 10, par. 301-303",
+   "quote": "Fear them not therefore: for there is nothing covered, that shall not be revealed; and hid, that shall not be known.",
+   "stance": "Jesus bids his disciples preach openly despite persecution, fearing God rather than those who can only kill the body.",
+   "position": "faith",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Matthew 10, par. 304-306",
+   "quote": "Are not two sparrows sold for a farthing? and one of them shall not fall on the ground without your Father.",
+   "stance": "Jesus holds that the Father's providence reaches the smallest events, so his followers need not fear.",
+   "position": "providence",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Matthew 10, par. 309-312",
+   "quote": "I am come to set a man at variance against his father, and the daughter against her mother",
+   "stance": "Jesus says allegiance to him outranks kinship and will divide households.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Matthew 10, par. 314",
+   "quote": "He that findeth his life shall lose it: and he that loseth his life for my sake shall find it.",
+   "stance": "Jesus teaches that life is truly gained by giving it up for his sake, a saying repeated in chapter 16.",
+   "position": "sacrifice",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Matthew 11, par. 342-344",
+   "quote": "thou hast hid these things from the wise and prudent, and hast revealed them unto babes.",
+   "stance": "Jesus holds that knowledge of the Father comes by revelation through the Son, not by human cleverness.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Matthew 11, par. 345-347",
+   "quote": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+   "stance": "Jesus offers himself as the source of rest for burdened souls who take up his gentle yoke.",
+   "position": "grace",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Matthew 12, par. 350-359",
+   "quote": "if ye had known what this meaneth, I will have mercy, and not sacrifice, ye would not have condemned the guiltless.",
+   "stance": "Jesus argues against the Pharisees that need and mercy govern the meaning of the sabbath law, so doing good is lawful.",
+   "position": "spirit-letter",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Matthew 12, par. 378-379",
+   "quote": "All manner of sin and blasphemy shall be forgiven unto men: but the blasphemy against the Holy Ghost shall not be forgiven",
+   "stance": "Jesus declares every sin pardonable except speaking against the Holy Ghost.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Matthew 12, par. 381-384",
+   "quote": "for out of the abundance of the heart the mouth speaketh.",
+   "stance": "Jesus holds that speech discloses the heart's character, so people will be judged by even their idle words.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Matthew 12, par. 395-397",
+   "quote": "whosoever shall do the will of my Father which is in heaven, the same is my brother, and sister, and mother.",
+   "stance": "Jesus redefines kinship as belonging to those who do God's will.",
+   "position": "abolished",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Matthew 13, par. 408-413",
+   "quote": "Therefore speak I to them in parables: because they seeing see not; and hearing they hear not",
+   "stance": "Jesus explains that parables disclose the kingdom's mysteries to those given to understand and leave them hidden from the dull of heart.",
+   "position": "allegory",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Matthew 13, par. 419",
+   "quote": "the care of this world, and the deceitfulness of riches, choke the word, and he becometh unfruitful.",
+   "stance": "Jesus warns that riches and worldly care stifle the reception of God's word.",
+   "position": "corrupting",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Matthew 13, par. 425-430, 437-443",
+   "quote": "Let both grow together until the harvest: and in the time of harvest I will say to the reapers",
+   "stance": "Jesus teaches that good and evil, sown by different sowers, stay mixed in the world until God separates them at its end.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Matthew 13, par. 449-450 and 446-447",
+   "quote": "And shall cast them into the furnace of fire: there shall be wailing and gnashing of teeth.",
+   "stance": "Jesus says that at the end of the world angels will sever the wicked from the just and consign them to fire.",
+   "position": "divine",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Matthew 13, par. 454",
+   "quote": "A prophet is not without honour, save in his own country, and in his own house.",
+   "stance": "Jesus, rejected at home, observes that a prophet is least honoured by those who know him.",
+   "position": "ignored",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Matthew 14, par. 484-488",
+   "quote": "O thou of little faith, wherefore didst thou doubt?",
+   "stance": "In the story of Peter on the water, Jesus shows that faith sustains and doubt and fear make one sink.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Matthew 15, par. 493-497",
+   "quote": "Why do ye also transgress the commandment of God by your tradition?",
+   "stance": "Jesus charges that the elders' inherited tradition can nullify God's command, such as the duty to honour parents.",
+   "position": "critique",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Matthew 15, par. 502-511",
+   "quote": "Not that which goeth into the mouth defileth a man; but that which cometh out of the mouth",
+   "stance": "Jesus teaches that defilement comes from evil intentions of the heart, not from food or unwashed hands.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Matthew 15, par. 499-500",
+   "quote": "This people draweth nigh unto me with their mouth, and honoureth me with their lips; but their heart is far from me.",
+   "stance": "Jesus, citing Isaiah, condemns outward worship that teaches human rules while the heart is distant from God.",
+   "position": "inner",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Matthew 15, par. 523",
+   "quote": "I have compassion on the multitude, because they continue with me now three days, and have nothing to eat",
+   "stance": "Jesus's compassion for the crowd moves him to feed and heal their bodily needs.",
+   "position": "compassion",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Matthew 16, par. 556",
+   "quote": "what is a man profited, if he shall gain the whole world, and lose his own soul?",
+   "stance": "Jesus holds that one's soul is worth more than the whole world and nothing can be given in exchange for it.",
+   "position": "care",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Matthew 16, par. 557",
+   "quote": "the Son of man shall come in the glory of his Father with his angels; and then he shall reward every man",
+   "stance": "Jesus foretells that he will return to repay each person according to their works.",
+   "position": "last",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Matthew 17:20",
+   "quote": "If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence",
+   "stance": "Jesus holds that even the smallest real faith has power to do what is otherwise impossible.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Matthew 18:3-4",
+   "quote": "Whosoever therefore shall humble himself as this little child, the same is greatest in the kingdom of heaven.",
+   "stance": "Jesus reverses worldly rank by making childlike humility the mark of greatness and the condition of entering the kingdom.",
+   "position": "revalued",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Matthew 18:8",
+   "quote": "it is better for thee to enter into life halt or maimed, rather than having two hands",
+   "stance": "Jesus teaches that any loss is preferable to the everlasting fire that awaits those who give way to offence.",
+   "position": "divine",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Matthew 18:10",
+   "quote": "in heaven their angels do always behold the face of my Father which is in heaven.",
+   "stance": "Jesus holds that the little ones have angels who stand continually in God's presence, so they must not be despised.",
+   "position": "messengers",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Matthew 18:14",
+   "quote": "it is not the will of your Father which is in heaven, that one of these little ones should perish.",
+   "stance": "Through the lost sheep, Jesus presents God as a Father who seeks out the one gone astray.",
+   "position": "love",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Matthew 18:33",
+   "quote": "Shouldest not thou also have had compassion on thy fellowservant, even as I had pity on thee?",
+   "stance": "In Jesus' parable, those forgiven by God must forgive from the heart, or strict justice will be exacted from them.",
+   "position": "mercy",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Matthew 19:6",
+   "quote": "they are no more twain, but one flesh. What therefore God hath joined together, let not man put asunder.",
+   "stance": "Jesus holds that marriage is a union made by God from creation, which divorce, save for fornication, may not dissolve.",
+   "position": "marriage",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Matthew 19:12",
+   "quote": "there be eunuchs, which have made themselves eunuchs for the kingdom of heaven's sake.",
+   "stance": "Jesus commends renouncing marriage for the kingdom to those able to receive it, though not as a demand on all.",
+   "position": "ascetic",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Matthew 19:23-24",
+   "quote": "It is easier for a camel to go through the eye of a needle, than for a rich man",
+   "stance": "Jesus holds that great possessions are a grave obstacle to salvation, and tells the young man seeking perfection to give them to the poor.",
+   "position": "corrupting",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Matthew 19:26",
+   "quote": "With men this is impossible; but with God all things are possible.",
+   "stance": "Jesus teaches that salvation lies beyond human power and is possible only through God.",
+   "position": "grace",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Matthew 20:12-16",
+   "quote": "These last have wrought but one hour, and thou hast made them equal unto us",
+   "stance": "In Jesus' parable, God's generosity may reward the last equally with the first, wronging no one though it offends the sense of merit.",
+   "position": "before-god",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Matthew 20:25-27",
+   "quote": "it shall not be so among you: but whosoever will be great among you, let him be your minister",
+   "stance": "Jesus contrasts the dominion of Gentile princes with a community in which the great must serve.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Matthew 20:28",
+   "quote": "the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.",
+   "stance": "Jesus declares that his suffering and death are a service that ransoms many.",
+   "position": "redemptive",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Matthew 21:4-5",
+   "quote": "All this was done, that it might be fulfilled which was spoken by the prophet",
+   "stance": "The narrator presents the entry into Jerusalem on an ass as the fulfilment of prophecy about a meek king.",
+   "position": "fulfilled",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Matthew 21:13",
+   "quote": "My house shall be called the house of prayer; but ye have made it a den of thieves.",
+   "stance": "Jesus condemns the trade that has corrupted the temple's purpose as a place of prayer.",
+   "position": "empty",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Matthew 21:31-32",
+   "quote": "That the publicans and the harlots go into the kingdom of God before you.",
+   "stance": "Jesus tells the chief priests that open sinners who repent precede the outwardly obedient who do not.",
+   "position": "repentance",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Matthew 22:14",
+   "quote": "For many are called, but few are chosen.",
+   "stance": "Jesus concludes the wedding parable by holding that the invitation is wide but only a few are elected.",
+   "position": "predestination",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Matthew 22:21",
+   "quote": "Render therefore unto Caesar the things which are Caesar's; and unto God the things that are God's.",
+   "stance": "Jesus distinguishes what is owed to the civil ruler from what is owed to God, allowing the tribute without yielding God's claim.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Matthew 22:30-32",
+   "quote": "in the resurrection they neither marry, nor are given in marriage, but are as the angels of God",
+   "stance": "Against the Sadducees, Jesus affirms a resurrection to a transformed life, since God is God of the living.",
+   "position": "resurrection",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Matthew 22:37-40",
+   "quote": "On these two commandments hang all the law and the prophets.",
+   "stance": "Jesus makes wholehearted love of God and love of neighbour the sum of the whole law.",
+   "position": "charity",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Matthew 23:8-12",
+   "quote": "for one is your Master, even Christ; and all ye are brethren.",
+   "stance": "Jesus forbids titles of rank among his followers, who are brethren under one Master and one Father.",
+   "position": "before-god",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Matthew 23:23",
+   "quote": "have omitted the weightier matters of the law, judgment, mercy, and faith: these ought ye to have done",
+   "stance": "Jesus holds that judgment, mercy and faith outweigh minute observances, though the latter are not to be abandoned.",
+   "position": "spirit-letter",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Matthew 23:27-28",
+   "quote": "ye also outwardly appear righteous unto men, but within ye are full of hypocrisy and iniquity.",
+   "stance": "Jesus denounces the scribes and Pharisees for an outward show of righteousness that hides inward vice.",
+   "position": "hypocrisy",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Matthew 23:37",
+   "quote": "how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!",
+   "stance": "Jesus lays Jerusalem's desolation to its own refusal of the shelter he willed to give.",
+   "position": "free",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Matthew 24:6-14",
+   "quote": "all these things must come to pass, but the end is not yet.",
+   "stance": "Jesus foretells wars, famines and persecutions as a necessary course leading to an appointed end of the world.",
+   "position": "providential",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "eternity",
+   "where": "Matthew 24, paragraph 850",
+   "quote": "Heaven and earth shall pass away, but my words shall not pass away.",
+   "stance": "Jesus holds that the created heaven and earth are passing, while his words endure beyond them.",
+   "position": "everlasting",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Matthew 24, paragraph 851",
+   "quote": "But of that day and hour knoweth no man, no, not the angels of heaven, but my Father only.",
+   "stance": "Jesus teaches that the time of the end is hidden from humans and angels and known to the Father alone.",
+   "position": "limits",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Matthew 25, paragraph 876",
+   "quote": "they that were ready went in with him to the marriage: and the door was shut.",
+   "stance": "Jesus's parable of the virgins holds that wisdom lies in preparing beforehand for an hour one cannot know, since lateness cannot be repaired.",
+   "position": "timing",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Matthew 25, paragraph 881",
+   "quote": "to another two, and to another one; to every man according to his several ability",
+   "stance": "In Jesus's parable the master entrusts unequal sums to his servants in proportion to their differing abilities.",
+   "position": "proportional",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Matthew 25, paragraph 887",
+   "quote": "thou hast been faithful over a few things, I will make thee ruler over many things",
+   "stance": "Jesus's parable holds that servants owe active faithfulness with what is entrusted to them, rewarded with greater charge, while fearful idleness is condemned.",
+   "position": "station",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Matthew 25, paragraph 898",
+   "quote": "before him shall be gathered all nations: and he shall separate them one from another",
+   "stance": "Jesus foretells that the Son of man will judge all nations and divide them according to how they treated the needy.",
+   "position": "last",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Matthew 25, paragraph 906",
+   "quote": "Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.",
+   "stance": "Jesus teaches that feeding, clothing and visiting the lowliest is the same as serving him, so love of neighbour and love of God are joined.",
+   "position": "charity",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Matthew 25, paragraph 907",
+   "quote": "Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels",
+   "stance": "Jesus speaks of the devil as having angels of his own, for whom everlasting fire is prepared.",
+   "position": "fallen",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Matthew 25, paragraph 912",
+   "quote": "And these shall go away into everlasting punishment: but the righteous into life eternal.",
+   "stance": "Jesus teaches that the final verdict assigns everlasting punishment to the unmerciful and eternal life to the righteous.",
+   "position": "divine",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Matthew 26, paragraph 936",
+   "quote": "The Son of man goeth as it is written of him: but woe unto that man",
+   "stance": "Jesus holds that his betrayal follows what was written, yet the betrayer remains fully to blame.",
+   "position": "providence",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Matthew 26, paragraph 940",
+   "quote": "For this is my blood of the new testament, which is shed for many for the remission of sins.",
+   "stance": "Jesus institutes a shared meal of bread and wine as his body and blood, shed to remit sins.",
+   "position": "sacrament",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Matthew 26, paragraph 951",
+   "quote": "let this cup pass from me: nevertheless not as I will, but as thou wilt.",
+   "stance": "Jesus in Gethsemane asks to be spared but yields his own will to the Father's.",
+   "position": "surrender",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Matthew 26, paragraph 953",
+   "quote": "Watch and pray, that ye enter not into temptation: the spirit indeed is willing, but the flesh is weak.",
+   "stance": "Jesus tells his sleeping disciples that good intention can fail through bodily weakness and needs watchfulness and prayer.",
+   "position": "weakness",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Matthew 26, paragraph 964",
+   "quote": "Put up again thy sword into his place: for all they that take the sword shall perish with the sword.",
+   "stance": "Jesus rejects armed defence even of himself, warning that violence destroys those who take it up.",
+   "position": "nonviolence",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Matthew 26, paragraph 968",
+   "quote": "But all this was done, that the scriptures of the prophets might be fulfilled.",
+   "stance": "The narrative, echoing Jesus, presents his arrest and passion as the necessary fulfilment of the prophets' writings.",
+   "position": "fulfilled",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Matthew 27, paragraph 991",
+   "quote": "Saying, I have sinned in that I have betrayed the innocent blood. And they said, What is that to us?",
+   "stance": "Judas confesses his sin and returns the money, but finds no relief from the priests and goes on to hang himself.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Matthew 27, paragraph 1011",
+   "quote": "When Pilate saw that he could prevail nothing, but that rather a tumult was made, he took water",
+   "stance": "The narrative shows a governor giving up a man he holds just to a persuaded and clamouring crowd.",
+   "position": "mob",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Matthew 27, paragraph 1012",
+   "quote": "Then answered all the people, and said, His blood be on us, and on our children.",
+   "stance": "The crowd accepts blood-guilt for Jesus's death upon itself and its descendants.",
+   "position": "pollution",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Matthew 27, paragraph 1033",
+   "quote": "My God, my God, why hast thou forsaken me?",
+   "stance": "Jesus, dying innocent and mocked for trusting God, cries out that God has forsaken him.",
+   "position": "innocent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Matthew 27, paragraph 1041",
+   "quote": "saw the earthquake, and those things that were done, they feared greatly, saying, Truly this was the Son of God.",
+   "stance": "The centurion and guards read the portents at Jesus's death as proof that he was the Son of God.",
+   "position": "omens",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Matthew 28, paragraph 1059",
+   "quote": "He is not here: for he is risen, as he said. Come, see the place where the Lord lay.",
+   "stance": "The angel announces that the crucified Jesus has risen bodily from the dead, as he foretold.",
+   "position": "resurrection",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Matthew 28, paragraph 1071",
+   "quote": "All power is given unto me in heaven and in earth.",
+   "stance": "The risen Jesus claims that all authority in heaven and earth has been given to him.",
+   "position": "sovereign",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Matthew 28, paragraph 1072",
+   "quote": "Go ye therefore, and teach all nations, baptizing them in the name of the Father",
+   "stance": "The risen Jesus commands that his teaching and baptism be carried to all nations, not one people only.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  }
+ ]
+}

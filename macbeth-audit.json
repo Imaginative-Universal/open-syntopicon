@@ -1,0 +1,235 @@
+{
+ "entries": [
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    12,
+    31,
+    61
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    10,
+    27,
+    28
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "partly",
+   "problem": "It treats fate only as something Macbeth leaves room to choose around, and omits his open challenge to fate over the promise to Banquo's heirs.",
+   "stance": "Macbeth chooses murder, then fights the fate he trusted.",
+   "note": "Macbeth first says chance may crown him without his stir, then chooses murder. Once king, he will not accept the crown promised to Banquo's heirs. He calls fate into the list to fight him and sends murderers against Banquo.",
+   "evidence": [
+    4,
+    10,
+    25,
+    26
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    11,
+    12,
+    52
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "partly",
+   "problem": "It says Macbeth is never confused, but after the first prophecy he cannot decide whether the soliciting is ill or good.",
+   "stance": "Evil blurs the signs, yet Macbeth knowingly chooses it.",
+   "note": "The witches call fair foul. Macbeth at first cannot tell whether their soliciting is ill or good. Before the murder he sees the reasons against it: kinship, hospitality and Duncan's virtue. Later he holds that bad things strengthen themselves by ill.",
+   "evidence": [
+    1,
+    3,
+    10,
+    30
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    23,
+    48,
+    49
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    38,
+    60
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    28,
+    53,
+    54
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    58,
+    59
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    36,
+    41,
+    50,
+    55
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "life-death",
+   "weight": 3,
+   "stance": "To the murderer, life is empty and death is rest.",
+   "note": "After Duncan's murder Macbeth says nothing is serious in mortality, feigning grief but speaking truly. Later he envies Duncan, who sleeps well after life's fever. When his wife dies, he calls life a walking shadow and a poor player.",
+   "positions": [
+    "vanity"
+   ],
+   "where": "2.3; 3.2; 5.5",
+   "evidence": [
+    20,
+    29,
+    58
+   ]
+  },
+  {
+   "idea": "sin",
+   "weight": 2,
+   "stance": "Murder stains the doer and cuts him off from blessing.",
+   "note": "Macbeth needs blessing after killing Duncan, but Amen sticks in his throat. He asks whether all Neptune's ocean could wash his hand clean, and thinks the blood would redden the seas. Lady Macbeth later smells blood that no perfume can sweeten.",
+   "positions": [
+    "pollution"
+   ],
+   "where": "2.2; 5.1",
+   "evidence": [
+    14,
+    16,
+    54
+   ]
+  },
+  {
+   "idea": "memory",
+   "weight": 2,
+   "stance": "A fearful mind sees what is not there.",
+   "note": "Before the murder Macbeth sees a dagger and suspects it is a false creation of his heated brain. At the banquet he sees an apparition. Lady Macbeth calls it the painting of his fear, like the dagger before it.",
+   "positions": [
+    "deceiver"
+   ],
+   "where": "2.1; 3.4",
+   "evidence": [
+    13,
+    32
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Bloodshed returns upon the one who began it.",
+   "note": "Before killing Duncan, Macbeth reasons that bloody instructions return to plague their inventor, and that even-handed justice brings the poisoned cup to his own lips. After the banquet he says blood will have blood, and that stones and trees expose murderers.",
+   "positions": [
+    "retribution"
+   ],
+   "where": "1.7; 3.4",
+   "evidence": [
+    9,
+    33
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 2,
+   "stance": "To dare beyond human limits is to lose humanity.",
+   "note": "Macbeth first says he dares all that may become a man, and that whoever dares more is none. Later he goads the hired murderers differently. Men, like dogs, come in unequal ranks, he says, and they must prove their place by deeds.",
+   "positions": [],
+   "where": "1.7; 3.1",
+   "evidence": [
+    11,
+    26
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "Faces hide minds, and forbidden answers mislead those who demand them.",
+   "note": "Duncan says no art can read the mind in the face, having trusted a traitor. Malcolm warns that foul things wear the look of grace. Macbeth demands answers from the witches even at the cost of universal ruin, and their riddles mislead him.",
+   "positions": [
+    "limits",
+    "forbidden"
+   ],
+   "where": "1.4; 4.1; 4.3",
+   "evidence": [
+    5,
+    37,
+    38,
+    44
+   ]
+  },
+  {
+   "idea": "happiness",
+   "weight": 2,
+   "stance": "Crime wins the crown and forfeits a life worth having.",
+   "note": "Lady Macbeth finds that a desire gained by destruction brings only doubtful joy. Near the end Macbeth lists what should accompany old age: honour, love, obedience and friends. He knows he cannot expect them and will have curses and lip-service instead.",
+   "positions": [
+    "elusive"
+   ],
+   "where": "3.2; 5.3",
+   "evidence": [
+    27,
+    56
+   ]
+  }
+ ]
+}

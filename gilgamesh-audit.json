@@ -1,0 +1,173 @@
+{
+ "entries": [
+  {
+   "idea": "god",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    21
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    11,
+    14
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  }
+ ],
+ "missing": [
+  {
+   "idea": "courage",
+   "weight": 3,
+   "stance": "A hero admits his fear and goes forward anyway.",
+   "note": "Enkidu knows the forest and asks why Gilgamesh would face a monster whose breath is death. Gilgamesh rebukes his fear and offers to go first. After the elders' warning he admits that he fears Huwawa, yet he resolves to go.",
+   "positions": [
+    "battlefield",
+    "questioned"
+   ],
+   "where": "Old Babylonian Yale tablet, Cols. III-V",
+   "evidence": [
+    15,
+    16,
+    20
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Strength alone is not enough; take counsel, provisions and a guide.",
+   "note": "The elders of Uruk tell Gilgamesh that he is young, carried away by his heart and ignorant of what he proposes. They then advise him not to rely on strength, to provide food and to let Enkidu, who knows the way, go ahead.",
+   "positions": [
+    "phronesis"
+   ],
+   "where": "Old Babylonian Yale tablet, Cols. V-VI",
+   "evidence": [
+    19,
+    22
+   ]
+  },
+  {
+   "idea": "sign",
+   "weight": 2,
+   "stance": "Dreams foretell what is coming, if someone wise reads them.",
+   "note": "Gilgamesh dreams of a falling meteor and of a stranger he embraces and loves. He brings the dream to his all-knowing mother. She reads it as announcing the arrival of a man like himself, and Enkidu then comes to the city.",
+   "positions": [
+    "omens"
+   ],
+   "where": "Old Babylonian Pennsylvania tablet, Col. I",
+   "evidence": [
+    1,
+    2,
+    11
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "Even the strongest hero must seek a god's protection.",
+   "note": "Before leaving for the Cedar Forest, Gilgamesh kneels to Shamash and asks to be brought back safely. The elders tell him to pour out pure water to Shamash throughout the journey, so that the gods will take note of him.",
+   "positions": [
+    "piety"
+   ],
+   "where": "Old Babylonian Yale tablet, Cols. V-VI",
+   "evidence": [
+    21,
+    23
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 1,
+   "stance": "Desire pulls men out of the life they know.",
+   "note": "Enkidu lies with the courtesan for six days and seven nights and forgets where he was born. Gilgamesh longs for the dangerous forest. His mother, apparently addressing Shamash, asks why the god has stirred up her son's heart.",
+   "positions": [
+    "restless"
+   ],
+   "where": "Old Babylonian Pennsylvania tablet, Col. II; Yale tablet, Col. II",
+   "evidence": [
+    3,
+    13,
+    15
+   ]
+  }
+ ]
+}

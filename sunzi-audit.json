@@ -1,0 +1,232 @@
+{
+ "entries": [
+  {
+   "idea": "change",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    34,
+    35
+   ]
+  },
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    28,
+    68,
+    69,
+    84
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    47,
+    89
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    8,
+    13,
+    43,
+    58
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    62,
+    93,
+    94,
+    96,
+    101
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    35
+   ]
+  },
+  {
+   "idea": "prudence",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    7,
+    19,
+    20,
+    27,
+    37
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    12
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "opposition",
+   "weight": 3,
+   "stance": "Opposites produce each other, and the general uses both.",
+   "note": "Direct and indirect attack lead into each other like a circle. Feigned disorder requires real discipline, and feigned weakness requires strength. The wise leader weighs advantage and disadvantage together in every plan.",
+   "positions": [
+    "complement"
+   ],
+   "where": "ch. 5; ch. 8",
+   "evidence": [
+    24,
+    26,
+    45
+   ]
+  },
+  {
+   "idea": "sign",
+   "weight": 2,
+   "stance": "Small visible signs reveal what the enemy hides.",
+   "note": "Startled beasts betray hidden movement. High columns of dust mean chariots. Humble words with increased preparations mean the enemy will advance. Within one's own army, gongs, drums, banners and flags carry commands and focus the soldiers' attention.",
+   "positions": [
+    "natural-conventional"
+   ],
+   "where": "ch. 7; ch. 9",
+   "evidence": [
+    39,
+    50,
+    51
+   ]
+  },
+  {
+   "idea": "necessity",
+   "weight": 2,
+   "stance": "Desperate need makes soldiers obey and cooperate without orders.",
+   "note": "Soldiers with no refuge stand firm and stay faithful unasked. Even enemies help each other when a storm catches their shared boat. The same compulsion makes a trapped enemy dangerous, so a surrounded army should be left an outlet.",
+   "positions": [
+    "compulsion"
+   ],
+   "where": "ch. 7; ch. 11",
+   "evidence": [
+    42,
+    69,
+    73
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Long war drains the people and the state.",
+   "note": "An army nearby drives up prices and drains the people's substance. Equipment and exactions consume the state's revenue. Raising a hundred thousand men disrupts the labor of many families. Beside this, the silver paid for intelligence is a small cost.",
+   "positions": [],
+   "where": "ch. 2; ch. 13",
+   "evidence": [
+    8,
+    9,
+    91,
+    92
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 2,
+   "stance": "A commander needs five virtues and must avoid five faults.",
+   "note": "The commander stands for wisdom, sincerity, benevolence, courage and strictness. Five faults can ruin him: recklessness, cowardice, hot temper, touchy honor and too much worry for his men. Even managing spies requires benevolence and straightforwardness.",
+   "positions": [],
+   "where": "ch. 1; ch. 8; ch. 13",
+   "evidence": [
+    3,
+    47,
+    48,
+    99
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "The general serves his country, even against his ruler's orders.",
+   "note": "If victory is certain, the general must fight though the ruler forbids it. He advances without seeking fame and retreats without fearing disgrace. A leader who stays ignorant of the enemy to save silver is inhumane and fails his sovereign.",
+   "positions": [
+    "conflict",
+    "conscience",
+    "station"
+   ],
+   "where": "ch. 8; ch. 10; ch. 13",
+   "evidence": [
+    43,
+    58,
+    59,
+    92
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Punishment works only after soldiers are attached to their commander.",
+   "note": "Constancy in reward and punishment helps forecast the winner. Soldiers punished before they are attached will not submit. Soldiers attached but never punished are useless, like spoilt children. The general should begin with humanity and keep control by strict discipline.",
+   "positions": [
+    "two-handles"
+   ],
+   "where": "ch. 1; ch. 9; ch. 10",
+   "evidence": [
+    4,
+    53,
+    54,
+    61
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "A general must keep the truth even from his own men.",
+   "note": "The general keeps his soldiers ignorant of his plans and drives them like a flock of sheep. He shows them the task, not the design. Doomed spies are given false matter by their own side, which they carry to the enemy.",
+   "positions": [
+    "lie"
+   ],
+   "where": "ch. 11; ch. 13",
+   "evidence": [
+    76,
+    77,
+    83,
+    97
+   ]
+  }
+ ]
+}

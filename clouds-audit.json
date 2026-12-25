@@ -1,0 +1,274 @@
+{
+ "entries": [
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    42,
+    44,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    23,
+    25,
+    33,
+    39
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    28,
+    40,
+    41,
+    47
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    22,
+    48,
+    50
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    24,
+    37,
+    38,
+    49
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    42,
+    44
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    4,
+    5,
+    7,
+    9,
+    11,
+    52
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    12,
+    35,
+    51,
+    52
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    30,
+    33,
+    38
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    12,
+    52
+   ]
+  },
+  {
+   "idea": "temperance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    27,
+    31,
+    33
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    36
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "suffering",
+   "weight": 3,
+   "stance": "Lovers of wickedness learn through the misfortune they bring on themselves.",
+   "note": "Strepsiades blames the Clouds for his ruin. They answer that he caused it, and that they lead such men into misfortune until they learn to fear the gods. He admits this is just, since he tried to keep money he had borrowed.",
+   "positions": [
+    "learning"
+   ],
+   "where": "Strepsiades and the Chorus after the beating, near the end",
+   "evidence": [
+    48,
+    49
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "The father's defence of beating is turned against him.",
+   "note": "Socrates denies that lightning punishes perjurers, since known perjurers escape while temples and oaks are struck. Later Strepsiades defends beating a child as loving correction. Phidippides replies that old men are second children and deserve blows even more.",
+   "positions": [
+    "discipline",
+    "divine"
+   ],
+   "where": "Socrates' lesson on lightning; the quarrel over father-beating",
+   "evidence": [
+    13,
+    43
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Socrates would remake ordinary names to match the sexes.",
+   "note": "Strepsiades comes to learn how to escape his debts. Socrates first makes him study which names are masculine and which feminine. He finds common usage faulty and wants word endings to fit the sex of the thing named. The pupil is only confused.",
+   "positions": [
+    "rectify"
+   ],
+   "where": "Socrates' lesson on names, after the parabasis",
+   "evidence": [
+    15,
+    20
+   ]
+  },
+  {
+   "idea": "cause",
+   "weight": 2,
+   "stance": "Socrates says colliding clouds, not Zeus, make thunder.",
+   "note": "Strepsiades asks who sends rain and thunder if Zeus does not exist. Socrates answers that full clouds are driven by necessity, fall against each other and burst. An aethereal Vortex moves them. Strepsiades then takes Vortex for a new ruler who expelled Zeus.",
+   "positions": [
+    "mechanism"
+   ],
+   "where": "Socrates' first lesson to Strepsiades; Strepsiades' report to his son",
+   "evidence": [
+    11,
+    12,
+    22
+   ]
+  },
+  {
+   "idea": "democracy",
+   "weight": 1,
+   "stance": "Athens chooses badly, and the gods repair its mistakes.",
+   "note": "In the parabasis the Chorus scolds the Athenians for electing Cleon despite every warning. It repeats the saying that ill counsel lives in the city but the gods turn its errors to good. It urges them to convict Cleon of bribery and theft.",
+   "positions": [
+    "mob"
+   ],
+   "where": "Parabasis",
+   "evidence": [
+    18
+   ]
+  },
+  {
+   "idea": "mind",
+   "weight": 1,
+   "stance": "Socrates treats thought as moisture the earth can drain.",
+   "note": "Socrates explains why he hangs in a basket. His thought must mix with the air that is like it. On the ground the earth would draw off its moisture by force. He adds that water-cresses suffer the same thing.",
+   "positions": [
+    "embodied"
+   ],
+   "where": "Socrates' entrance in the basket",
+   "evidence": [
+    7
+   ]
+  },
+  {
+   "idea": "animal",
+   "weight": 1,
+   "stance": "Animal behaviour is a poor warrant for human conduct.",
+   "note": "Phidippides defends beating his father by pointing to cocks, which fight their fathers and, he says, hardly differ from humans. Strepsiades asks why he does not then eat dung and sleep on a perch, if he imitates cocks in everything.",
+   "positions": [
+    "continuity"
+   ],
+   "where": "The father-beating debate",
+   "evidence": [
+    45
+   ]
+  }
+ ]
+}

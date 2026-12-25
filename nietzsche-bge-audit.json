@@ -1,0 +1,354 @@
+{
+ "entries": [
+  {
+   "idea": "aristocracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    176,
+    177,
+    179,
+    207
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    50,
+    68,
+    101,
+    103,
+    104,
+    121
+   ]
+  },
+  {
+   "idea": "eternity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    58
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    147,
+    148,
+    150,
+    151
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    78,
+    96,
+    122,
+    126,
+    182,
+    183
+   ]
+  },
+  {
+   "idea": "judgment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    25,
+    26
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    10
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    118,
+    119
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    136,
+    137,
+    138
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    44,
+    180,
+    181
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    53,
+    64,
+    67
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    29,
+    30,
+    109
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    19,
+    20,
+    24
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    3,
+    7,
+    42
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    31,
+    40
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    140,
+    143
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    22,
+    23,
+    28
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "opposition",
+   "weight": 3,
+   "stance": "Belief in opposite values is the metaphysicians' basic prejudice.",
+   "note": "Nietzsche doubts that opposite values exist at all. Esteemed things may be tied to the evil ones, or even identical with them. He suggests that good impulses derive from bad ones. The saint's sudden conversion seems miraculous only to believers in moral opposites.",
+   "positions": [],
+   "where": "BGE §2; §23; §47",
+   "evidence": [
+    4,
+    32,
+    60
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 3,
+   "stance": "Man is an unfinished animal who can still be shaped.",
+   "note": "Nietzsche wants to translate man back into nature and rejects claims of a higher origin. Man is the animal not yet adapted, and successful specimens are rare. Creature and creator are united in him. He may be raised higher or dwarfed into a herd animal.",
+   "positions": [
+    "animal",
+    "self-making"
+   ],
+   "where": "BGE §62; §203; §225; §230",
+   "evidence": [
+    69,
+    103,
+    138,
+    146
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 3,
+   "stance": "Moral systems are a sign language of the emotions.",
+   "note": "A moral system shows its author's need to justify, calm or avenge himself. Stoic and Spinozist doctrines are timid recipes against dangerous passions. The will to overcome one emotion is only the will of others. Higher culture itself draws on spiritualised cruelty.",
+   "positions": [
+    "moral-sentiment",
+    "mechanics"
+   ],
+   "where": "BGE §117; §187; §198; §229",
+   "evidence": [
+    72,
+    80,
+    92,
+    143
+   ]
+  },
+  {
+   "idea": "liberty",
+   "weight": 3,
+   "stance": "Freedom grows from long constraint and belongs to the strong.",
+   "note": "Against laisser-aller, Nietzsche says boldness, dance and mastery developed only under the tyranny of arbitrary laws. Artists feel freest when they act by necessity. Independence is for the very few. Its test is clinging to no person, country, science or virtue.",
+   "positions": [
+    "necessity"
+   ],
+   "where": "BGE §29; §41; §188; §213",
+   "evidence": [
+    37,
+    48,
+    81,
+    83,
+    123
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "Knowledge rests on a stronger will to ignorance.",
+   "note": "Nietzsche denies immediate certainty, since even \"I think\" contains unproved assumptions. The spirit simplifies, falsifies and fits new things into old arrangements in order to grow. The seeker of knowledge works against this tendency with a cruel thoroughness.",
+   "positions": [
+    "construct",
+    "skeptic"
+   ],
+   "where": "BGE §16; §24; §230",
+   "evidence": [
+    18,
+    33,
+    145
+   ]
+  },
+  {
+   "idea": "democracy",
+   "weight": 3,
+   "stance": "Democracy inherits Christian herd morality and unintentionally breeds tyrants.",
+   "note": "Nietzsche groups democracy with socialism and anarchism as hostile to rank and privilege. In Europe it produces adaptable, levelled people fit for slavery. The same process also yields exceptionally strong individuals. It is therefore an involuntary arrangement for rearing tyrants.",
+   "positions": [],
+   "where": "BGE §202-203; §242",
+   "evidence": [
+    101,
+    156,
+    157
+   ]
+  },
+  {
+   "idea": "history",
+   "weight": 2,
+   "stance": "The historical sense opens every past but is ignoble.",
+   "note": "The mixed modern European tries on past moralities and religions like costumes. His historical sense has a taste for everything and lacks measure. Nietzsche also says chance has ruled history so far. He wants new philosophers to make humanity's future depend on will.",
+   "positions": [
+    "critique"
+   ],
+   "where": "BGE §203; §223-224",
+   "evidence": [
+    102,
+    133,
+    134,
+    135
+   ]
+  },
+  {
+   "idea": "slavery",
+   "weight": 2,
+   "stance": "Slavery conditions higher culture, and slaves once inverted its values.",
+   "note": "Nietzsche calls slavery, in some form, a condition of every elevation of culture. Long obedience also disciplined the European spirit. He says the Jewish prophets began the slave revolt in morals by making the rich wicked and the poor holy. Christianity turned it against Rome.",
+   "positions": [],
+   "where": "BGE §46; §188; §195; §239; §257",
+   "evidence": [
+    54,
+    82,
+    90,
+    152,
+    177
+   ]
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "entries": [
+  {
+   "idea": "being",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    37,
+    54
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    25,
+    51
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    28
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    48
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "partly",
+   "problem": "The stance says brahman is described only by negation, but the texts also describe it affirmatively as 'He is', as the light of all things and as the ruler within.",
+   "stance": "Brahman is the one reality, beyond sense and speech.",
+   "note": "The Isa says the Supreme moves and moves not, is far and near. The Katha calls it the light by which everything shines and says it is realized as 'He is'. In the Kena, the gods' powers depend wholly on Brahman.",
+   "evidence": [
+    5,
+    44,
+    45,
+    54,
+    62,
+    63
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    44
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    36,
+    48
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "partly",
+   "problem": "The entry cites Isha 9-11 for ranking one knowledge above all else, but that passage says vidya and avidya must be held together to pass death and reach immortality.",
+   "stance": "Brahman is known directly, not grasped as an object.",
+   "note": "The Kena says that whoever thinks he knows Brahman does not know it. The Katha says the Self is not won by study or argument. The Isa requires vidya and avidya together: one crosses death, the other attains immortality.",
+   "evidence": [
+    9,
+    28,
+    32,
+    56,
+    60
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    56
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    48,
+    51
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    45,
+    50,
+    57
+   ]
+  },
+  {
+   "idea": "one-many",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    41,
+    42,
+    67
+   ]
+  },
+  {
+   "idea": "ritual",
+   "verdict": "partly",
+   "problem": "The stance dismisses all outward sacrifice, but in the Katha Yama teaches a fire sacrifice that, performed with knowledge and duty, carries one over birth and death.",
+   "stance": "Rites without knowledge fail. Rites with knowledge can help.",
+   "note": "Nachiketas sees that giving worn-out cows leads to joyless realms. Yama then teaches him a fire sacrifice that, done with knowledge, carries one over birth and death. Yet Yama also says perishable things cannot win the eternal.",
+   "evidence": [
+    15,
+    19,
+    29
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    12,
+    49,
+    68
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    31,
+    35
+   ]
+  },
+  {
+   "idea": "temperance",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    36,
+    66
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "good",
+   "weight": 3,
+   "stance": "The good is one thing, the pleasant another.",
+   "note": "Yama tells Nachiketas that the good and the pleasant have different ends and that both bind a person. The wise examine the two and choose the good. Fools choose the pleasant. Nachiketas has already refused pleasures and long life as fleeting.",
+   "positions": [
+    "end"
+   ],
+   "where": "Katha 1.2.1-2; 1.1.26",
+   "evidence": [
+    23,
+    25
+   ]
+  },
+  {
+   "idea": "sense",
+   "weight": 2,
+   "stance": "The senses face outward and miss the Self within.",
+   "note": "Yama says the Self-existent made the senses outgoing, so people see external things and not the inner Self. The wise turn their eyes away from externals. In the chariot image the senses are horses that a controlled mind must manage.",
+   "positions": [
+    "guard"
+   ],
+   "where": "Katha 1.3.3-9; 2.1.1",
+   "evidence": [
+    35,
+    36,
+    39
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 2,
+   "stance": "No one reaches the Self without turning from evil conduct.",
+   "note": "Yama says that knowledge alone cannot win the Self for one who has not left evil conduct, controlled the senses and stilled the mind. The Kena likewise rests its sacred teaching on discipline, mastery of the senses, right action and truth.",
+   "positions": [
+    "purification"
+   ],
+   "where": "Katha 1.2.24; Kena 4.8",
+   "evidence": [
+    33,
+    66
+   ]
+  },
+  {
+   "idea": "way",
+   "weight": 2,
+   "stance": "The path to the Self is sharp as a razor.",
+   "note": "Yama calls his hearers to awake and learn from great teachers, because the path is hard to travel. The Katha later teaches yoga. The commentator explains it as withdrawing the senses and concentrating until union, which is lost without watchfulness.",
+   "positions": [
+    "path"
+   ],
+   "where": "Katha 1.3.14; 2.3.11",
+   "evidence": [
+    38,
+    53
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Wealth cannot satisfy anyone and does not survive death.",
+   "note": "Nachiketas refuses Death's offers and asks whether anyone will keep wealth after seeing Death. Yama says that one deluded by wealth denies any other world and falls under his sway repeatedly. The Isa opens by telling the hearer to covet no one's wealth.",
+   "positions": [
+    "external",
+    "corrupting"
+   ],
+   "where": "Isa 1; Katha 1.1.27; 1.2.6",
+   "evidence": [
+    2,
+    24,
+    27
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "Live a full life doing righteous deeds.",
+   "note": "The Isa first tells the hearer to renounce the unreal and enjoy the Real. It then says one should wish for long life while performing righteous deeds. Lived this way, the fruits of action do not defile the doer. There is no other way.",
+   "positions": [],
+   "where": "Isa 1-2",
+   "evidence": [
+    2,
+    3
+   ]
+  },
+  {
+   "idea": "world",
+   "weight": 1,
+   "stance": "The world is a tree rooted above in Brahman.",
+   "note": "Yama pictures the world as an ancient Aswattha tree with its root above and its branches below. The root is pure Brahman. All worlds rest in it and nothing goes beyond it. Fire, sun and gods act from fear of it.",
+   "positions": [],
+   "where": "Katha 2.3.1-3",
+   "evidence": [
+    46,
+    47
+   ]
+  }
+ ]
+}

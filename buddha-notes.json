@@ -1,0 +1,489 @@
+{
+ "parts": 2,
+ "read": [
+  1,
+  2
+ ],
+ "notes": [
+  {
+   "idea": "mind",
+   "where": "Dhammapada, Chapter I, para 12",
+   "quote": "All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts.",
+   "stance": "The Buddha's verse holds that thought makes what we are, and that suffering or happiness follows from the quality of one's thought.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Dhammapada, Chapter I, para 16",
+   "quote": "For hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule.",
+   "stance": "Hatred can be ended only by love, never by returning it.",
+   "position": "compassion",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Dhammapada, Chapter I, para 30",
+   "quote": "The thoughtless man, even if he can recite a large portion (of the law), but is not a doer of it, has no share",
+   "stance": "Reciting the teaching is worthless without practising it; one who knows little but has shed passion and hatred truly shares in the holy life.",
+   "position": "practical",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "Dhammapada, Chapter II, para 33",
+   "quote": "Earnestness is the path of immortality (Nirvana), thoughtlessness the path of death. Those who are in earnest do not die",
+   "stance": "Vigilant attention is the path to Nirvana and deathlessness, while heedlessness is a living death.",
+   "position": "path",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Dhammapada, Chapter III, para 48",
+   "quote": "It is good to tame the mind, which is difficult to hold in and flighty, rushing wherever it listeth; a tamed mind brings happiness.",
+   "stance": "The mind is restless and hard to guard, and happiness comes from disciplining it.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Dhammapada, Chapter V, para 76",
+   "quote": "He himself does not belong to himself; how much less sons and wealth?",
+   "stance": "Claiming sons and wealth as one's own is a tormenting folly, since even the self is not one's own.",
+   "position": "no-self",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Dhammapada, Chapter V, para 83",
+   "quote": "As long as the evil deed done does not bear fruit, the fool thinks it is like honey; but when it ripens",
+   "stance": "Deeds inevitably ripen into consequences for the doer, even if the fruit is delayed.",
+   "position": "karma",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Dhammapada, Chapter VI, para 95",
+   "quote": "Well-makers lead the water (wherever they like); fletchers bend the arrow; carpenters bend a log of wood; wise people fashion themselves.",
+   "stance": "The wise shape their own character as a craftsman shapes material.",
+   "position": "self-cultivation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Dhammapada, Chapter VI, para 103",
+   "quote": "without clinging to anything, rejoice in freedom from attachment, whose appetites have been conquered, and who are full of light, are free (even) in this world.",
+   "stance": "Freedom can be had in this life by conquering appetite and ceasing to cling.",
+   "position": "nirvana",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Dhammapada, Chapter VIII, para 121",
+   "quote": "if he but for one moment pay homage to a man whose soul is grounded (in true knowledge), better is that homage than sacrifice",
+   "stance": "A moment's reverence for a truly wise person is worth more than a century of sacrifices.",
+   "position": "empty",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Dhammapada, Chapter VIII, para 125",
+   "quote": "But he who lives a hundred years, vicious and unrestrained, a life of one day is better if a man is virtuous and reflecting.",
+   "stance": "The worth of a life lies in virtue, wisdom and insight, not in its length.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Dhammapada, Chapter IX, para 137",
+   "quote": "Even by the falling of water-drops a water-pot is filled; the fool becomes full of evil, even if he gather it little by little.",
+   "stance": "Small repeated acts of evil or good accumulate until they fill a person's character.",
+   "position": "practice",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Dhammapada, Chapter IX, para 142",
+   "quote": "Some people are born again; evil-doers go to hell; righteous people go to heaven; those who are free from all worldly desires attain Nirvana.",
+   "stance": "After death one faces rebirth, hell or heaven according to deeds, while the desireless are released into Nirvana.",
+   "position": "rebirth",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Dhammapada, Chapter X, para 145",
+   "quote": "All men tremble at punishment, all men fear death; remember that you are like unto them, and do not kill, nor cause slaughter.",
+   "stance": "Recognising that others fear death as we do, one must neither kill nor cause killing.",
+   "position": "nonviolence",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Dhammapada, Chapter X, para 157",
+   "quote": "Not nakedness, not platted hair, not dirt, not fasting, or lying on the earth, not rubbing with dust, not sitting motionless, can purify",
+   "stance": "Outward austerities cannot purify anyone who has not overcome desire; inner restraint makes the true ascetic.",
+   "position": "inner",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Dhammapada, Chapter XI, para 170",
+   "quote": "All thy rafters are broken, thy ridge-pole is sundered; the mind, approaching the Eternal (visankhara, nirvana), has attained to the extinction of all desires.",
+   "stance": "The speaker declares that extinguishing desire ends the painful round of repeated births.",
+   "position": "root-suffering",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Dhammapada, Chapter XII, para 182",
+   "quote": "By oneself the evil is done, by oneself one suffers; by oneself evil is left undone, by oneself one is purified.",
+   "stance": "Each person alone is responsible for their purity or impurity, and no one can purify another.",
+   "position": "reliance",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Dhammapada, Chapter XIII, para 188",
+   "quote": "Look upon the world as a bubble, look upon it as a mirage: the king of death does not see him",
+   "stance": "Seeing the world as insubstantial as a bubble or mirage frees one from death's power.",
+   "position": "illusion",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Dhammapada, Chapter XIV, para 202",
+   "quote": "Not to commit any sin, to do good, and to purify one's mind, that is the teaching of (all) the Awakened.",
+   "stance": "The whole teaching of the Buddhas is to avoid evil, do good and purify the mind.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Dhammapada, Chapter XIV, paras 209-211",
+   "quote": "Viz. pain, the origin of pain, the destruction of pain, and the eightfold holy way that leads to the quieting of pain",
+   "stance": "The only safe refuge is in the Buddha, his Law and Church and the four truths about pain and its ending.",
+   "position": "truth",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Dhammapada, Chapter XV, para 220",
+   "quote": "Victory breeds hatred, for the conquered is unhappy. He who has given up both victory and defeat, he, the contented, is happy.",
+   "stance": "Victory only breeds hatred, and happiness lies in giving up both winning and losing.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Dhammapada, Chapter XV, para 223",
+   "quote": "Health is the greatest of gifts, contentedness the best riches; trust is the best of relationships, Nirvana the highest happiness.",
+   "stance": "The highest happiness is the peace of Nirvana, beyond greed, hatred and possession.",
+   "position": "release",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Dhammapada, Chapter XVI, para 233",
+   "quote": "From affection comes grief, from affection comes fear; he who is free from affection knows neither grief nor fear.",
+   "stance": "Attachment, whether pleasure, affection, love or greed, breeds grief and fear, so freedom from it removes them.",
+   "position": "disturbance",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Dhammapada, Chapter XVII, para 244",
+   "quote": "Let a man overcome anger by love, let him overcome evil by good; let him overcome the greedy by liberality, the liar by truth!",
+   "stance": "Each vice is to be overcome by its opposite virtue rather than answered in kind.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Dhammapada, Chapter XVII, para 254",
+   "quote": "The wise who control their body, who control their tongue, the wise who control their mind, are indeed well controlled.",
+   "stance": "True self-mastery governs deed, speech and thought together.",
+   "position": "self-mastery",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Dhammapada, Chapter XVIII, Impurity, [264]",
+   "quote": "there is a taint worse than all taints,--ignorance is the greatest taint. O mendicants! throw off that taint",
+   "stance": "The Buddha teaches that ignorance is the worst of all defilements and must be cast off for one to become pure.",
+   "position": "direct",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Dhammapada, Chapter XVIII, Impurity, [272]",
+   "quote": "There is no fire like passion, there is no shark like hatred, there is no snare like folly",
+   "stance": "The Buddha ranks passion, hatred, folly and greed as the most destructive forces that can seize a person.",
+   "position": "disturbance",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Dhammapada, Chapter XVIII, Impurity, [273]",
+   "quote": "The fault of others is easily perceived, but that of oneself is difficult to perceive",
+   "stance": "The Buddha warns that people readily judge others while hiding their own faults, and that fault-finding feeds one's own passions.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Dhammapada, Chapter XIX, The Just, [278]",
+   "quote": "he who distinguishes both right and wrong, who is learned and leads others, not by violence, but by law and equity",
+   "stance": "The Buddha holds that the just person decides and leads by law and equity, never by violence.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "Dhammapada, Chapter XX, The Way, [294]",
+   "quote": "This is the way, there is no other that leads to the purifying of intelligence.",
+   "stance": "The Buddha declares the eightfold path the only way to purify the mind and end pain.",
+   "position": "path",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Dhammapada, Chapter XX, The Way, [296]",
+   "quote": "You yourself must make an effort. The Tathagatas (Buddhas) are only preachers.",
+   "stance": "The Buddha teaches that release must be won by one's own effort, since Buddhas only point out the way.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Dhammapada, Chapter XX, The Way, [297]",
+   "quote": "`All created things perish,' he who knows and sees this becomes passive in pain; this is the way to purity.",
+   "stance": "The Buddha teaches that insight into the perishing of all created things calms one in pain and leads to purity.",
+   "position": "impermanence",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Dhammapada, Chapter XX, The Way, [298]",
+   "quote": "`All created things are grief and pain,' he who knows and sees this becomes passive in pain",
+   "stance": "The Buddha teaches that all created things are painful and that seeing this leads to purity.",
+   "position": "truth",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Dhammapada, Chapter XX, The Way, [299]",
+   "quote": "`All forms are unreal,' he who knows and sees this becomes passive in pain",
+   "stance": "The Buddha teaches that all forms are unreal, and that knowing this is the way to purity.",
+   "position": "no-self",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Dhammapada, Chapter XX, The Way, [308]",
+   "quote": "Sons are no help, nor a father, nor relations; there is no help from kinsfolk",
+   "stance": "The Buddha says no kin or possession can save anyone from death, so the wise should hasten toward Nirvana.",
+   "position": "mortality",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Dhammapada, Chapter XXII, The Downward Course, [328]",
+   "quote": "He who says what is not, goes to hell; he also who, having done a thing, says I have not done it.",
+   "stance": "The Buddha teaches that evil deeds such as lying, adultery and false asceticism lead to suffering in hell after death.",
+   "position": "divine",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Dhammapada, Chapter XXII, The Downward Course, [338]",
+   "quote": "They who are ashamed of what they ought not to be ashamed of, and are not ashamed",
+   "stance": "The Buddha holds that misplaced shame, fear and prohibition come from false doctrine and lead down the evil path.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Dhammapada, Chapter XXIII, The Elephant, [345]",
+   "quote": "Mules are good, if tamed, and noble Sindhu horses, and elephants with large tusks; but he who tames himself is better still.",
+   "stance": "The Buddha praises self-taming above all other taming, since only the tamed self reaches Nirvana.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Dhammapada, Chapter XXIV, Thirst, [362]",
+   "quote": "unless the feeders of thirst are destroyed, the pain (of life) will return again and again.",
+   "stance": "The Buddha teaches that craving is the root of recurring pain and rebirth and must be dug out entirely.",
+   "position": "root-suffering",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Dhammapada, Chapter XXIV, Thirst, [369]",
+   "quote": "far stronger is the care for precious stones and rings, for sons and a wife.",
+   "stance": "The Buddha calls attachment to wife, sons and riches a stronger fetter than iron, which the wise cut by leaving the world.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Dhammapada, Chapter XXV, The Bhikshu, [386]",
+   "quote": "in thought restraint is good, good is restraint in all things. A Bhikshu, restrained in all things, is freed from all pain.",
+   "stance": "The Buddha teaches that restraint of the senses, body, speech and thought frees the mendicant from pain.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Dhammapada, Chapter XXV, The Bhikshu, [397]",
+   "quote": "Without knowledge there is no meditation, without meditation there is no knowledge",
+   "stance": "The Buddha holds that knowledge and meditation depend on each other and together bring one near Nirvana.",
+   "position": "direct",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Dhammapada, Chapter XXV, The Bhikshu, [405]",
+   "quote": "For self is the lord of self, self is the refuge of self; therefore curb thyself",
+   "stance": "The Buddha teaches that each person is their own master and refuge and so must examine and curb themselves.",
+   "position": "reliance",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Dhammapada, Chapter XXVI, The Brahmana, [409]",
+   "quote": "When you have understood the destruction of all that was made, you will understand that which was not made.",
+   "stance": "The Buddha points beyond perishable made things to an unmade reality known once their destruction is understood.",
+   "position": "permanence",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Dhammapada, Chapter XXVI, The Brahmana, [425]",
+   "quote": "endures reproach, bonds, and stripes, who has endurance for his force, and strength for his army.",
+   "stance": "The Buddha calls the true Brahmana one whose only force is endurance, who neither retaliates nor kills nor causes slaughter.",
+   "position": "nonviolence",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Dhammapada, Chapter XXVI, The Brahmana, [419]",
+   "quote": "A man does not become a Brahmana by his platted hair, by his family, or by birth",
+   "stance": "The Buddha redefines the noble Brahmana by truth, righteousness and detachment rather than by birth, wealth or outward marks.",
+   "position": "revalued",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Dhammapada, Chapter XXVI, The Brahmana, [420]",
+   "quote": "What is the use of platted hair, O fool! what of the raiment of goat-skins?",
+   "stance": "The Buddha condemns outward ascetic observance that leaves the inner self ravenous and unclean.",
+   "position": "empty",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Dhammapada, Chapter XXVI, The Brahmana, [438]",
+   "quote": "Him I call indeed a Brahmana who in this world is above good and evil, above the bondage of both",
+   "stance": "The Buddha holds that the perfected one has passed beyond the bondage of both good and evil.",
+   "position": "beyond",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  }
+ ]
+}

@@ -1,0 +1,643 @@
+{
+ "parts": 6,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "notes": [
+  {
+   "idea": "man",
+   "where": "Oedipus the King, Priest's supplication, 25",
+   "quote": "not as deeming thee A new divinity, but the first of men; First in the common accidents of life",
+   "stance": "The Priest holds that Oedipus is no god but the foremost of mortals, both in life's ordinary chances and in dealings with the gods.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Oedipus the King, Priest's supplication, 25",
+   "quote": "Nor battlements nor galleys aught avail, If men to man and guards to guard them tail.",
+   "stance": "The Priest argues that a city is its people, so walls and ships are worthless and a king should want a peopled realm rather than a desert.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Oedipus the King, Oedipus to the suppliants, 26",
+   "quote": "Your sorrow touches each man severally, Him and none other, but I grieve at once Both for the general",
+   "stance": "Oedipus presents the ruler as one who bears the whole city's suffering along with his own and must act to save it.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Oedipus the King, Creon's report of the oracle, 35-37",
+   "quote": "King Phoebus bids us straitly extirpate A fell pollution that infests the land, And no more harbor an inveterate sore.",
+   "stance": "Creon reports Apollo's word that unavenged bloodshed pollutes the whole land and must be purged by banishment or death.",
+   "position": "pollution",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Oedipus the King, choral ode, Ant. 1, 57",
+   "quote": "Your threefold aid I crave From death and ruin our city to save.",
+   "stance": "The Chorus calls on Athene, Artemis and Apollo as distinct divine powers who can intervene to rescue the city from plague.",
+   "position": "many-gods",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Oedipus the King, Oedipus' proclamation, 62",
+   "quote": "Give him no part in prayer or sacrifice Or lustral rites, but hound him from your homes. For this is our defilement",
+   "stance": "Oedipus decrees that the murderer be cursed and cut off from speech, shelter and rites, because his presence defiles the community.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Oedipus the King, Oedipus and the Chorus, 64",
+   "quote": "Well argued; but no living man can hope To force the gods to speak against their will.",
+   "stance": "Oedipus holds that the gods reveal only what they choose and cannot be compelled by mortals.",
+   "position": "hidden",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Oedipus the King, Teiresias scene, 77",
+   "quote": "Alas, alas, what misery to be wise When wisdom profits nothing!",
+   "stance": "Teiresias holds that knowing a terrible truth that cannot help anyone is a misery, and so he wishes to withhold it.",
+   "position": "forbidden",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Oedipus the King, Teiresias scene, 95-107",
+   "quote": "Yea, I am free, strong in the strength of truth.",
+   "stance": "Teiresias claims that speaking the truth protects and empowers him even against an enraged king.",
+   "position": "parrhesia",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Oedipus the King, Oedipus against Teiresias, 113",
+   "quote": "The simple Oedipus; _I_ stopped her mouth By mother wit, untaught of auguries.",
+   "stance": "Oedipus sets his own untaught human intelligence, which solved the Sphinx's riddle, above the seer's divinatory art.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Oedipus the King, Teiresias' reply, 115",
+   "quote": "thou hast eyes, Yet see'st not in what misery thou art fallen, Nor where thou dwellest nor with whom for mate.",
+   "stance": "Teiresias declares that the sharp-sighted Oedipus is blind to who he is, not knowing his own lineage or condition.",
+   "position": "know",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Oedipus the King, choral ode, Str. and Ant. 1, 130-131",
+   "quote": "And vainly seeks to fly The doom that ever nigh Flits o'er his head",
+   "stance": "The Chorus holds that the unknown murderer cannot escape the doom that Apollo and the Fates send after him.",
+   "position": "decree",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Oedipus the King, choral ode, Ant. 2, 132",
+   "quote": "They are gods; and in wits a man may surpass his fellow men; But that a mortal seer knows more",
+   "stance": "The Chorus grants the gods full knowledge but doubts, without proof, that a mortal seer knows more than other people.",
+   "position": "limits",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Oedipus the King, Creon's defence, 172",
+   "quote": "How could a title then have charms for me Above the sweets of boundless influence?",
+   "stance": "Creon argues that secure influence without the fears and constraints of kingship is better than the crown itself.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Oedipus the King, Creon's defence, 172",
+   "quote": "'Tis not right to adjudge Bad men at random good, or good men bad.",
+   "stance": "Creon insists that no one should be condemned on bare suspicion, without inquiry and a chance to answer.",
+   "position": "due",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Oedipus the King, Creon's defence, 172",
+   "quote": "Thou wilt learn in time The truth, for time alone reveals the just; A villain is detected in a day.",
+   "stance": "Creon holds that only long time proves a person just, whereas villainy shows itself quickly.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Oedipus the King, Oedipus and Creon, 184-185",
+   "quote": "OEDIPUS Yet kings must rule. CREON Not if they rule ill.",
+   "stance": "Against Oedipus' claim that a king must be obeyed as ruler, Creon answers that bad rule forfeits that claim.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Oedipus the King, Creon's parting words, 204",
+   "quote": "As in thine anger thou wast truculent. Such tempers justly plague themselves the most.",
+   "stance": "Creon judges that a violent, sullen temper like Oedipus' is chiefly its own punishment.",
+   "position": "disturbance",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Oedipus the King, Jocasta and Oedipus, 222",
+   "quote": "Listen and I'll convince thee that no man Hath scot or lot in the prophetic art.",
+   "stance": "Jocasta argues from the apparently failed oracle to Laius that no mortal has prophetic skill and that the god reveals his will himself.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Oedipus the King, Jocasta and Oedipus, 231-237",
+   "quote": "O Zeus, what hast thou willed to do with me!",
+   "stance": "Oedipus begins to fear that a divine will has led him unwittingly into his own curse and that the seer saw truly.",
+   "position": "decree",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Oedipus the King, [249]",
+   "quote": "Yea with these hands all gory I pollute The bed of him I slew. Say, am I vile?",
+   "stance": "Oedipus holds that killing Laius would leave him ritually unclean, defiling the dead man's bed and fit only for banishment, even though he did not know whom he struck.",
+   "position": "pollution",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Oedipus the King, [256]",
+   "quote": "So much for divination. Henceforth I Will look for signs neither to right nor left.",
+   "stance": "Jocasta rejects divination, arguing that the oracle about Laius failed because the child destined to kill him died first.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Oedipus the King, [259]",
+   "quote": "To follow still those laws ordained on high Whose birthplace is the bright ethereal sky No mortal birth they own",
+   "stance": "The Chorus affirms unaging laws of divine rather than human origin, which govern reverent word and deed.",
+   "position": "natural",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Oedipus the King, [260]",
+   "quote": "Of insolence is bred The tyrant; insolence full blown, With empty riches surfeited, Scales the precipitous height and grasps the throne.",
+   "stance": "The Chorus holds that arrogance breeds the tyrant, who climbs to power only to topple into ruin.",
+   "position": "hybris",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Oedipus the King, [262]",
+   "quote": "For Laius is forgot; His weird, men heed it not; Apollo is forsook and faith grows cold.",
+   "stance": "The Chorus fears that unless the oracles are shown true and impiety punished, worship of the gods will lose its ground.",
+   "position": "piety",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Oedipus the King, [291]",
+   "quote": "Why should a mortal man, the sport of chance, With no assured foreknowledge, be afraid? Best live a careless life",
+   "stance": "Jocasta argues that since chance rules mortals and nothing can be foreknown, it is best to live without anxiety from day to day.",
+   "position": "fortune",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Oedipus the King, [291]",
+   "quote": "How oft it chances that in dreams a man Has wed his mother! He who least regards",
+   "stance": "Jocasta dismisses dreams of incest as common, empty fancies that are best ignored.",
+   "position": "dream",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Oedipus the King, [357]-[361]",
+   "quote": "Ah mayst thou ne'er discover who thou art!",
+   "stance": "Jocasta, having grasped the truth, holds that Oedipus would be better off never learning it, while he insists on pursuing it.",
+   "position": "forbidden",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Oedipus the King, [361]",
+   "quote": "Let the storm burst, my fixed resolve still holds, To learn my lineage, be it ne'er so low.",
+   "stance": "Oedipus insists on knowing his origin whatever it costs, confident that no discovery can make him other than he is.",
+   "position": "know",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Oedipus the King, [406]",
+   "quote": "And I of hearing, but I still must hear.",
+   "stance": "Oedipus holds that the truth must be heard even when both speaker and hearer dread it.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Oedipus the King, [419]",
+   "quote": "For he who most doth know Of bliss, hath but the show; A moment, and the visions pale and fade.",
+   "stance": "The Chorus takes Oedipus's fall as proof that mortal happiness is only a passing appearance and that no one can be called blest.",
+   "position": "elusive",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Oedipus the King, [422]",
+   "quote": "All-seeing Time hath caught Guilt, and to justice brought The son and sire commingled in one bed.",
+   "stance": "The Chorus holds that time sees everything and eventually exposes hidden guilt, even guilt unknowingly incurred.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Oedipus the King, [437]",
+   "quote": "Apollo, friend, Apollo, he it was That brought these ills to pass; But the right hand that dealt the blow Was mine",
+   "stance": "Oedipus attributes his calamities to Apollo while claiming the act of blinding himself as his own.",
+   "position": "decree",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Oedipus the King, [445]",
+   "quote": "Sights from which I, now wretchedst of all, Once ranked the foremost Theban in all Thebes, By my own sentence am cut off",
+   "stance": "Oedipus holds that his blinding is rightly done, a self-imposed sentence carrying out his own proclamation against the unclean killer.",
+   "position": "inner",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Oedipus the King, [445]",
+   "quote": "had I sight, I know not with what eyes I could have met my father in the shades, Or my poor mother",
+   "stance": "Oedipus expects to meet his parents among the dead, where shame for what he did to them would still follow him.",
+   "position": "shade",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Oedipus the King, [445]",
+   "quote": "O fatal wedlock, thou didst give me birth, And, having borne me, sowed again my seed, Mingling the blood of fathers, brothers, children",
+   "stance": "Oedipus laments that incest has collapsed the distinctions of kinship, the gravest of horrors beneath the sun.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Oedipus the King, [448]",
+   "quote": "For it is seemly that a kinsman's woes Be heard by kin and seen by kin alone.",
+   "stance": "Creon holds that decency requires a family's shameful affliction to be hidden from public gaze and from the light itself.",
+   "position": "shame",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Oedipus the King, [452]-[456]",
+   "quote": "Yea, so he spake, but in our present plight 'Twere better to consult the god anew.",
+   "stance": "Creon, now guardian of the state, declines to act on Oedipus's plea or an earlier oracle until the god has been consulted again.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Oedipus the King, [459]",
+   "quote": "Where'er ye go to feast or festival, No merrymaking will it prove for you, But oft abashed in tears ye will return.",
+   "stance": "Oedipus foresees that his daughters, though innocent, will inherit his infamy and be shut out of marriage and festivity.",
+   "position": "inheritance",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Oedipus the King, [472]",
+   "quote": "Crave not mastery in all, For the mastery that raised thee was thy bane and wrought thy fall.",
+   "stance": "Creon warns Oedipus that the drive to master everything, which once raised him, also brought about his ruin.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Oedipus the King, [473]",
+   "quote": "Therefore wait to see life's ending ere thou count one mortal blest; Wait till free from pain and sorrow",
+   "stance": "The Chorus concludes that no one should be judged happy until life has ended without suffering, since even the greatest can be overwhelmed.",
+   "position": "fortune",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Antigone, opening dialogue (Antigone and Ismene), par. 1065",
+   "quote": "Must leave him tombless and unwept, a feast For kites to scent afar and swoop upon.",
+   "stance": "Antigone presents Creon's denial of burial and lament to Polyneices as an outrage against the dead and against his sisters, while Eteocles receives the customary rites.",
+   "position": "burial",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Antigone, opening dialogue (Antigone and Ismene), par. 1074",
+   "quote": "weak women, think of that, Not framed by nature to contend with men.",
+   "stance": "Ismene argues that women are by nature unfit to contend with men and must obey the stronger ruler.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Antigone, opening dialogue (Antigone and Ismene), par. 1075",
+   "quote": "Scorn, if thou wilt, the eternal laws of Heaven.",
+   "stance": "Antigone holds that burying her brother is owed under eternal divine law and to the dead, whatever the city forbids, even at the cost of her life.",
+   "position": "divine",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Antigone, Creon's address to the elders, par. 1094",
+   "quote": "And I contemn the man who sets his friend Before his country.",
+   "stance": "Creon declares that a ruler must speak and act for the safety of the state, the ship that carries everyone, above private friendship or kinship.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Antigone, Creon and the Chorus, par. 1113",
+   "quote": "Of evils current upon earth The worst is money. Money 'tis that sacks Cities",
+   "stance": "Creon holds that money is the worst of evils, ruining cities and homes and corrupting innocent natures.",
+   "position": "corrupting",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Antigone, Creon and the Chorus, par. 1113",
+   "quote": "Is it not arrant folly to pretend That gods would have a thought for this dead man?",
+   "stance": "Creon rejects the Chorus's suggestion of divine action, arguing the gods would never honour a man who came to burn their temples.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Antigone, first choral ode (Str. 1–Ant. 2), par. 1125",
+   "quote": "Many wonders there be, but naught more wondrous than man",
+   "stance": "The Chorus marvels at man as the most wondrous being, who has mastered sea, earth and beasts and taught himself speech and civic life, yet cannot cure death.",
+   "position": "self-making",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Antigone, first choral ode (Ant. 2), par. 1128",
+   "quote": "Passing the wildest flight thought are the cunning and skill, That guide man now to the light, but now to counsels of ill.",
+   "stance": "The Chorus holds that human ingenuity can lead to good or evil, and only reverence for law and the gods keeps the city standing.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Antigone, Antigone before Creon, par. 1145",
+   "quote": "Nor did I deem that thou, a mortal man, Could'st by a breath annul and override The immutable unwritten laws of Heaven.",
+   "stance": "Antigone maintains that unwritten, undying divine laws stand above a ruler's decree and cannot be overridden by it.",
+   "position": "natural",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Antigone, Antigone before Creon, par. 1145",
+   "quote": "For death is gain to him whose life, like mine, Is full of misery.",
+   "stance": "Antigone holds that for one whose life is full of misery, early death is a gain and not a sorrow.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Antigone, Antigone and Creon, par. 1150",
+   "quote": "A king's prerogatives, and not the least That all his acts and all his words are law.",
+   "stance": "Antigone charges that the townsmen approve her but are gagged by terror, under a king whose every word is law.",
+   "position": "fear",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Antigone, Antigone and Creon, par. 1166",
+   "quote": "My nature is for mutual love, not hate.",
+   "stance": "Antigone answers Creon's lasting enmity toward the dead foe by affirming that her nature is to share in love of kin, not hatred.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Antigone, Creon's sentence on the sisters, par. 1202",
+   "quote": "Henceforward let them learn To live as women use, not roam at large.",
+   "stance": "Creon treats the sisters' defiance as a breach of women's place and orders them confined; he will let no woman master him.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Antigone, choral ode on the house of Labdacus (Str. 1–Ant. 1), par. 1203",
+   "quote": "If once the curse of Heaven attaint a race, The infection lingers on and speeds apace, Age after age",
+   "stance": "The Chorus holds that a divine curse on a family passes down through generations, as on the house of Labdacus.",
+   "position": "decree",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Antigone, choral ode (Str. 2), par. 1207",
+   "quote": "Thy might, O Zeus, what mortal power can quell?",
+   "stance": "The Chorus praises Zeus as an ageless, omnipotent king whose decree governs past, present and future.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Antigone, Creon and Haemon, par. 1213",
+   "quote": "For whoso rules his household worthily, Will prove in civic matters no less wise.",
+   "stance": "Creon holds that ordering one's household, with sons deferring to fathers, is of a piece with ruling the city, and kinship cannot excuse rebellion.",
+   "position": "patriarchy",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Antigone, Creon and Haemon, par. 1213",
+   "quote": "Whome'er the State Appoints must be obeyed in everything, But small and great, just and unjust alike.",
+   "stance": "Creon argues that the appointed ruler must be obeyed even when unjust, since anarchy destroys states, homes and armies.",
+   "position": "necessity",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Antigone, Haemon to Creon, par. 1215",
+   "quote": "The wisest man will let himself be swayed By others' wisdom and relax in time.",
+   "stance": "Haemon argues that no one alone possesses right judgment and that wisdom includes yielding to good advice.",
+   "position": "practical",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Antigone, Haemon to Creon, par. 1215",
+   "quote": "The commons stand in terror of thy frown, And dare not utter aught that might offend",
+   "stance": "Haemon warns that fear silences the people, who privately judge Antigone's deed noble, and that the ruler should heed them.",
+   "position": "public",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Antigone, Creon and Haemon stichomythia, par. 1226",
+   "quote": "A State for one man is no State at all.",
+   "stance": "Haemon denies Creon's claim that the city belongs to its ruler, holding that a state owned by one man is no state.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Antigone, Creon and Haemon stichomythia, par. 1227",
+   "quote": "The State is his who rules it, so 'tis held.",
+   "stance": "Creon asserts that the city belongs to its ruler and that the people shall not dictate his policy.",
+   "position": "absolute",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Antigone, choral ode to Love (Str.–Ant.), par. 1256",
+   "quote": "Mad are thy subjects all, and even the wisest heart Straight to folly will fall",
+   "stance": "The Chorus sings of Love as an irresistible power that drives even the wise to folly and has stirred strife between father and son.",
+   "position": "madness",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  }
+ ]
+}

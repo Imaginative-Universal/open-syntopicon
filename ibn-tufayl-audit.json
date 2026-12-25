@@ -1,0 +1,304 @@
+{
+ "entries": [
+  {
+   "idea": "animal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    43,
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    18,
+    25,
+    26,
+    28,
+    36,
+    103
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    57,
+    58,
+    59,
+    60
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "partly",
+   "problem": "The entry makes the pain of losing the vision always endless, but Hayy concludes that it may be temporary or everlasting.",
+   "stance": "Happiness is unbroken vision of the Necessary Being.",
+   "note": "Hayy reasons that a soul which knew the Necessary Being and turned away suffers after death by longing for it, for a time or forever. Happiness lies in uninterrupted vision. He limits food and shuts out sensation because bodily needs break it.",
+   "evidence": [
+    68,
+    69,
+    70,
+    79,
+    80,
+    84
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    65,
+    66,
+    67,
+    69,
+    95
+   ]
+  },
+  {
+   "idea": "infinity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    53,
+    54
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    6,
+    28,
+    46,
+    50,
+    65,
+    90
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    29,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    109,
+    112,
+    113,
+    114,
+    116
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    100,
+    101,
+    103,
+    104,
+    106,
+    107,
+    108,
+    112
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    84,
+    86,
+    88,
+    89
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "soul",
+   "weight": 3,
+   "stance": "A spirit from God rules the body as its instrument.",
+   "note": "In the generation account, God commands a spirit into prepared clay. Hayy later finds that one animal spirit in the heart sees through the eye and acts through every organ. He compares the body to his cudgel, a tool of what governs it.",
+   "positions": [
+    "immortal",
+    "form-of-body"
+   ],
+   "where": "Hayy's generation from clay; the doe's dissection; study of the animal spirit",
+   "evidence": [
+    19,
+    20,
+    23,
+    30,
+    32,
+    37,
+    47
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 3,
+   "stance": "Bodies are one and many; immaterial essences are neither.",
+   "note": "Hayy finds creatures one in what they share and many in their differences. He ascends from species to the unity of all bodies. After his vision, the narrator says that one and many apply only to matter, not to immaterial essences.",
+   "positions": [
+    "monism",
+    "emanation",
+    "nondual"
+   ],
+   "where": "Hayy's survey of species and bodies; the vision and the narrator's correction",
+   "evidence": [
+    40,
+    42,
+    43,
+    44,
+    89,
+    92
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 3,
+   "stance": "The highest vision cannot be stated, only hinted at.",
+   "note": "The Introduction says no tongue can express the mystical state. The narrator offers only parables, such as sunlight passing between mirrors, and warns against pressing them. Hayy learns speech late, when Absal points to things and repeats their names.",
+   "positions": [
+    "limits",
+    "signs"
+   ],
+   "where": "Introduction; the account of Hayy's vision; Absal teaches Hayy to speak",
+   "evidence": [
+    1,
+    7,
+    87,
+    91,
+    94,
+    97,
+    103
+   ]
+  },
+  {
+   "idea": "cause",
+   "weight": 3,
+   "stance": "Everything produced needs a producer, and God truly acts.",
+   "note": "Watching water become vapour, Hayy infers that each new form needs a producer. Forms only dispose bodies to act, and the Maker is the real agent. Even an eternal world would depend on God, as a held body follows the moving hand.",
+   "positions": [
+    "first-cause"
+   ],
+   "where": "Hayy's study of changing forms; his reasoning on the world's origin",
+   "evidence": [
+    49,
+    50,
+    51,
+    52,
+    60
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 3,
+   "stance": "Man is akin to beasts, heavens and God.",
+   "note": "The child Hayy grieves that he is naked and weak beside the animals. Later he finds three likenesses in himself, to beasts, to heavenly bodies and to the Necessary Being. Each imposes its own actions, and knowing God sets him apart.",
+   "positions": [
+    "microcosm",
+    "image"
+   ],
+   "where": "Hayy's childhood among the deer; his reflection on three kinds of action",
+   "evidence": [
+    21,
+    25,
+    76,
+    78
+   ]
+  },
+  {
+   "idea": "form",
+   "weight": 2,
+   "stance": "Forms give bodies their actions and are known by intellect.",
+   "note": "Hayy finds that each body has a form beyond bare corporeity, the source of its proper actions. Intellect grasps it, not sense. Plants and animals have added forms, and more forms bring more activities. Moulded clay shows him matter apart from form.",
+   "positions": [
+    "immanent"
+   ],
+   "where": "Hayy's analysis of bodies; his ranking of beings by their forms",
+   "evidence": [
+    45,
+    46,
+    47,
+    48,
+    73
+   ]
+  },
+  {
+   "idea": "experience",
+   "weight": 2,
+   "stance": "Truth must be seen for oneself, not taken on trust.",
+   "note": "The Introduction compares speculation to a blind man's knowledge by description. Sight later adds clarity and delight. Ibn Ṭufayl tells his friend to travel the path himself. Hayy tests his own suppositions by observing his senses and dissecting animals.",
+   "positions": [
+    "lived",
+    "experiment"
+   ],
+   "where": "Introduction; Hayy's early inquiries and dissections",
+   "evidence": [
+    6,
+    14,
+    28,
+    36
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "Give the body only what keeps it alive.",
+   "note": "Hayy judges that bodily satisfaction helps the vision only by accident and otherwise hinders it. He sets fixed rules that limit it to survival. He then shuts his eyes and stops his ears, since contemplation grows purer as bodily faculties weaken.",
+   "positions": [
+    "ascetic"
+   ],
+   "where": "Hayy's rules for bodily needs; his contemplative exercises",
+   "evidence": [
+    80,
+    84
+   ]
+  }
+ ]
+}

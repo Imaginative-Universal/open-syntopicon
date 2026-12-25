@@ -1,0 +1,281 @@
+{
+ "entries": [
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    70,
+    75
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "partly",
+   "problem": "The stance equates civilization with duty, where the text calls it the conduct that points out the path of duty, and the notes do not show the resister leaving results alone.",
+   "stance": "True civilization is conduct that shows the path of duty.",
+   "note": "The Editor equates performing duty with observing morality, which means mastery over mind and passions. Real rights result from duties performed. In the conclusion he says each must do what he knows to be right without waiting for others, and never from retaliation.",
+   "evidence": [
+    47,
+    60,
+    93,
+    94,
+    99
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "idea": "empire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    24,
+    41,
+    62
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    63,
+    64
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    38,
+    40,
+    67,
+    68
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    53,
+    84,
+    95
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    20,
+    22,
+    47,
+    52
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    34
+   ]
+  },
+  {
+   "idea": "revolution",
+   "verdict": "partly",
+   "problem": "The last sentence treats Mazzini and Garibaldi alike as bringers of new masters, which the notes do not show; what the Editor rejects is armed struggle and assassination on the Italian model.",
+   "stance": "Refuse unjust laws and accept the penalty, without violence.",
+   "note": "Passive resistance secures rights by personal suffering, the reverse of resistance by arms. The Reader proposes assassination and guerrilla war on the Italian model. The Editor answers that killing is cowardly, and that those who rise by murder will not make the nation happy.",
+   "evidence": [
+    56,
+    57,
+    58,
+    65,
+    67
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    33
+   ]
+  },
+  {
+   "idea": "technology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    29,
+    80,
+    81,
+    82
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    59,
+    61,
+    63,
+    71
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "love",
+   "weight": 3,
+   "stance": "Love is the force that sustains the world.",
+   "note": "The Editor identifies the force of love with the force of soul or truth. Its working is seen at every step, and without it the universe would disappear. The Foreword calls the law of love the law of life.",
+   "positions": [
+    "cosmic"
+   ],
+   "where": "Foreword; ch. 17; ch. 20",
+   "evidence": [
+    1,
+    4,
+    63,
+    96
+   ]
+  },
+  {
+   "idea": "government",
+   "weight": 3,
+   "stance": "Self-rule means the welfare of the whole people.",
+   "note": "The Reader admires the English Parliament. The Editor calls it a costly toy, its members hypocritical and selfish, moved by party and fear. Home rule is not Indians taking the reins from the English. It is the welfare and self-rule of the millions.",
+   "positions": [
+    "common-good"
+   ],
+   "where": "ch. 5; ch. 15",
+   "evidence": [
+    13,
+    56
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 3,
+   "stance": "Nations rise by suffering, not by killing others.",
+   "note": "After Partition, people saw that petitions needed a readiness to suffer behind them. Passive resistance secures rights by personal suffering and inflicts none on others. The conclusion says that even in physical warfare the true test is suffering, not killing.",
+   "positions": [
+    "redemptive"
+   ],
+   "where": "ch. 2; ch. 17; ch. 20",
+   "evidence": [
+    10,
+    65,
+    92
+   ]
+  },
+  {
+   "idea": "medicine",
+   "weight": 2,
+   "stance": "Doctors cure the body and weaken self-mastery.",
+   "note": "A doctor's drugs remove the penalty of indulgence, so the patient indulges again. Left alone, nature would have done its work and taught self-mastery. The Editor also condemns vivisection. He asks patriotic doctors to give up medicine and mend souls.",
+   "positions": [
+    "nature-heals",
+    "soul"
+   ],
+   "where": "ch. 12; ch. 20",
+   "evidence": [
+    42,
+    43,
+    44,
+    45,
+    88,
+    89
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "Indulged passions grow, so indulgence must have limits.",
+   "note": "The Editor calls the mind a restless bird that wants more the more it gets. The ancestors therefore set limits to indulgence. The passive resister must observe perfect chastity, even within marriage, so that the mind gains firmness.",
+   "positions": [
+    "self-mastery",
+    "ascetic"
+   ],
+   "where": "ch. 12; ch. 13; ch. 17",
+   "evidence": [
+    42,
+    48,
+    73,
+    95
+   ]
+  },
+  {
+   "idea": "democracy",
+   "weight": 2,
+   "stance": "A majority's act does not bind a minority.",
+   "note": "The Editor says English voters take their cue from dishonest newspapers and follow powerful orators or men who give parties. Parliament mirrors them. He calls it superstition to think a majority binds a minority, since reforms begin with minorities.",
+   "positions": [
+    "mob",
+    "tyranny-majority"
+   ],
+   "where": "ch. 5; ch. 17",
+   "evidence": [
+    14,
+    15,
+    69
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "A nation schooled in its rulers' language is enslaved.",
+   "note": "The Editor says the foundation of education laid by Macaulay has enslaved India. Indians should revive their own languages and share Hindi as a common tongue. In the conclusion, refusing the English language stands beside refusing machine-made goods.",
+   "positions": [
+    "power"
+   ],
+   "where": "ch. 18; ch. 20",
+   "evidence": [
+    78,
+    98
+   ]
+  }
+ ]
+}

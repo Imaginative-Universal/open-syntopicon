@@ -1,0 +1,1203 @@
+{
+ "parts": 6,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "notes": [
+  {
+   "idea": "god",
+   "where": "Preface, par. 16",
+   "quote": "particularly to those who are tainted with Scepticism, or want a demonstration of the existence and immateriality of God",
+   "stance": "Berkeley offers his principles as useful against scepticism and as giving a demonstration of God's existence and immateriality and of the soul's natural immortality.",
+   "position": "proofs",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Preface, par. 16",
+   "quote": "He must surely be either very weak, or very little acquainted with the sciences, who shall reject a truth that is capable of demonstration",
+   "stance": "Berkeley holds that a demonstrable truth should not be rejected merely because it is new and contrary to common prejudices.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Introduction, sect. 1, par. 18",
+   "quote": "no sooner do we depart from sense and instinct to follow the light of a superior principle, to reason, meditate, and reflect",
+   "stance": "Berkeley observes that philosophy, the study of wisdom and truth, often leaves its students in paradox and scepticism while unlearned common sense stays untroubled.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Introduction, sect. 2, par. 19",
+   "quote": "it being of the nature of infinite not to be comprehended by that which is finite.",
+   "stance": "Berkeley reports, as an excuse for philosophical contradictions that he goes on to question, that a finite mind cannot comprehend the infinite.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Introduction, sect. 3, par. 20",
+   "quote": "we have first raised a dust and then complain we cannot see.",
+   "stance": "Berkeley holds that the obstacles to knowledge come mostly from our misuse of our faculties, not from their natural weakness, since Providence would not give a desire for unreachable knowledge.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Introduction, sect. 4, par. 21",
+   "quote": "do not spring from any darkness and intricacy in the objects, or natural defect in the understanding, so much as from false Principles",
+   "stance": "Berkeley proposes that scepticism and contradiction in philosophy arise from false principles, so the first principles of human knowledge must be examined.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Introduction, sect. 6, par. 23",
+   "quote": "that seems to have had a chief part in rendering speculation intricate and perplexed, and to have occasioned innumerable errors",
+   "stance": "Berkeley holds that abuse of language, bound up with the belief in abstract ideas, is a chief source of error in all parts of knowledge.",
+   "position": "abuse",
+   "weight": 3,
+   "part": 1,
+   "found": false
+  },
+  {
+   "idea": "idea",
+   "where": "Introduction, sect. 10, par. 29",
+   "quote": "I cannot by any effort of thought conceive the abstract idea above described.",
+   "stance": "Berkeley denies that we can form abstract ideas: we can only imagine particular things perceived, and compound or divide them, never separating what cannot exist apart.",
+   "position": "from-sense",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Introduction, sect. 11, par. 30",
+   "quote": "if this be made the distinguishing property of that sort of animals, I fear a great many of those that pass for men",
+   "stance": "Berkeley rejects Locke's claim that abstraction marks humans off from brutes, since by that test many who pass for men would count as brutes.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Introduction, sect. 12, par. 33",
+   "quote": "an idea which, considered in itself, is particular, becomes general by being made to represent or stand for all other particular ideas",
+   "stance": "Berkeley holds that there are general ideas but no abstract ones: a particular idea or name becomes general by standing for other particulars of the same sort.",
+   "position": "names",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Introduction, sect. 12, par. 33",
+   "quote": "as that particular line becomes general by being made a sign, so the name LINE, which taken absolutely is PARTICULAR",
+   "stance": "Berkeley holds that a particular drawn line or word gains generality by serving as a sign that indifferently denotes many particulars.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Introduction, sect. 14, par. 36",
+   "quote": "a couple of children cannot prate together of their sugar-plums and rattles",
+   "stance": "Berkeley argues that communication cannot require abstract ideas, since children talk easily without first performing any laborious abstraction.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Introduction, sect. 16, par. 38",
+   "quote": "neither the right angle, nor the equality, nor determinate length of the sides are at all concerned in the demonstration.",
+   "stance": "Berkeley holds that a proof on one particular triangle holds for all because it makes no use of the figure's peculiar features, so no abstract triangle is needed.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Introduction, sect. 17, par. 39",
+   "quote": "all the manifold inextricable labyrinths of error and dispute which their doctrine of abstract natures and notions seems to have led them into",
+   "stance": "Berkeley charges that the doctrine of abstract ideas led the Schoolmen into endless dispute and has left the sciences full of darkness, breeding contempt for study.",
+   "position": "critique",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Introduction, sect. 18, par. 41",
+   "quote": "It is one thing for to keep a name constantly to the same definition, and another to make it stand everywhere for the same idea",
+   "stance": "Berkeley holds that a definition fixes how a name is used but does not tie it to one determinate or abstract idea.",
+   "position": "nominal",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Introduction, sect. 20, par. 44",
+   "quote": "the communicating of ideas marked by words is not the chief and only end of language, as is commonly supposed.",
+   "stance": "Berkeley holds that words also rouse passions, prompt action and dispose the mind, often without calling up any idea at all.",
+   "position": "use",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Introduction, sect. 20, par. 44",
+   "quote": "all I conceive he means by it is to dispose me to embrace his opinion with the deference and submission which custom has annexed",
+   "stance": "Berkeley observes that a Schoolman's \"Aristotle has said it\" works by habitual deference to authority, producing assent before any idea is considered.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Introduction, section 21, par. 46",
+   "quote": "most parts of knowledge have been strangely perplexed and darkened by the abuse of words, and general ways of speech",
+   "stance": "Berkeley grants that words pass on the stock of human knowledge but holds that their abuse has darkened most of it.",
+   "position": "abuse",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Introduction, section 22, par. 49",
+   "quote": "so long as I confine my thoughts to my own ideas divested of words, I do not see how I can easily be mistaken.",
+   "stance": "Berkeley holds that our own ideas, stripped of words, are known clearly and adequately, so that error about them is hardly possible.",
+   "position": "certainty",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Introduction, section 23, par. 50",
+   "quote": "the only immediate use of words was to signify ideas, and that the immediate signification of every general name was a DETERMINATE ABSTRACT IDEA.",
+   "stance": "Berkeley rejects the view that every general name signifies an abstract idea, and adds in the next section that names do not always stand for ideas.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Part I, section 1, par. 54",
+   "quote": "they are either IDEAS actually imprinted on the senses; or else such as are perceived by attending to the passions and operations of the mind",
+   "stance": "The objects of human knowledge are ideas from sense, from reflection, or formed from these by memory and imagination.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part I, section 2, par. 55",
+   "quote": "This perceiving, active being is what I call MIND, SPIRIT, SOUL, or MYSELF.",
+   "stance": "Mind is an active perceiver entirely distinct from any of its ideas, which exist only in being perceived by it.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Part I, section 3, par. 56",
+   "quote": "Their ESSE is PERCIPI, nor is it possible they should have any existence out of the minds or thinking things which perceive them.",
+   "stance": "For unthinking things, to exist is to be perceived, and an absolute existence apart from perception is unintelligible.",
+   "position": "appearance",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Part I, section 5, par. 59",
+   "quote": "is it possible to separate, even in thought, any of these from perception? For my part, I might as easily divide a thing from itself.",
+   "stance": "Sensible things are ideas inseparable from perception, and supposing they exist unperceived rests on the false doctrine of abstraction.",
+   "position": "only",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part I, section 6, par. 61",
+   "quote": "they must either have no existence at all, OR ELSE SUBSIST IN THE MIND OF SOME ETERNAL SPIRIT",
+   "stance": "Bodies not perceived by any created spirit can exist only if they are in the mind of an eternal spirit.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Part I, section 9, par. 66",
+   "quote": "it is plain that the very notion of what is called MATTER or CORPOREAL SUBSTANCE, involves a contradiction in it.",
+   "stance": "Matter as an unthinking substance bearing extension, figure and motion is self-contradictory, since these are only ideas.",
+   "position": "denied",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Part I, section 10, par. 68",
+   "quote": "extension, figure, and motion, abstracted from all other qualities, are inconceivable. Where therefore the other sensible qualities are, there must these be also",
+   "stance": "Primary qualities cannot be separated from secondary ones, so both exist only in the mind.",
+   "position": "sensible",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Part I, section 12, par. 70",
+   "quote": "Number is so visibly relative, and dependent on men's understanding, that it is strange to think how any one should give it an absolute existence",
+   "stance": "Number is a creature of the mind, varying with the unit by which the mind chooses to consider a thing.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Part I, section 18, par. 77",
+   "quote": "by them we have the knowledge ONLY OF OUR SENSATIONS, ideas, or those things that are immediately perceived by sense",
+   "stance": "The senses give only our sensations and cannot inform us of bodies outside the mind, nor can reason necessarily infer them.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part I, section 19, par. 78",
+   "quote": "they own themselves unable to comprehend in what manner BODY CAN ACT UPON SPIRIT, or how it is possible it should imprint any idea",
+   "stance": "Supposing material bodies does nothing to explain how ideas are produced, since even materialists cannot say how body acts on spirit.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part I, section 19, par. 78",
+   "quote": "it is to suppose, without any reason at all, that God has created innumerable beings THAT ARE ENTIRELY USELESS",
+   "stance": "The supposition of external bodies is precarious because it explains nothing and posits useless creations.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part I, section 20, par. 79",
+   "quote": "if there were external bodies, it is impossible we should ever come to know it; and if there were not, we might have the very same reasons",
+   "stance": "External bodies could never be known, since our reasons for believing in them would be the same whether or not they existed.",
+   "position": "limits",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Part I, section 23, par. 82",
+   "quote": "it only shows you have the power of imagining or forming ideas in your mind",
+   "stance": "Imagining unperceived trees or books does not show they can exist unperceived, since the imaginer is thinking of them all the while.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part I, section 25, par. 84",
+   "quote": "it is impossible for an idea to do anything, or, strictly speaking, to be the cause of anything",
+   "stance": "Ideas are wholly passive, so extension, figure and motion, and powers of corpuscles, cannot cause our sensations.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part I, section 26, par. 85",
+   "quote": "it remains therefore that the CAUSE OF IDEAS is an incorporeal active substance or Spirit.",
+   "stance": "The changing succession of ideas needs a cause, which can only be an active incorporeal spirit.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Part I, section 27, par. 86",
+   "quote": "A spirit is one simple, undivided, active being--as it perceives ideas it is called the UNDERSTANDING",
+   "stance": "Spirit is a simple active substance, understanding and will at once, known by its effects and by a notion rather than any idea.",
+   "position": "thinking-thing",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part I, section 28, par. 87",
+   "quote": "It is no more than willing, and straightway this or that idea arises in my fancy",
+   "stance": "Experience shows the mind active in making and unmaking its own ideas at will, and agency apart from volition is empty words.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part I, section 29, par. 88",
+   "quote": "the ideas imprinted on them are not creatures of my will. There is THEREFORE SOME OTHER WILL OR SPIRIT",
+   "stance": "Because ideas of sense do not depend on our will, some other will or spirit must produce them.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Sect. 30, par. 89",
+   "quote": "THE SET RULES OR ESTABLISHED METHODS WHEREIN THE MIND WE DEPEND ON EXCITES IN US THE IDEAS OF SENSE, ARE CALLED THE LAWS OF NATURE",
+   "stance": "Berkeley defines laws of nature as the regular ways in which God's mind excites sensory ideas in us, learned only by experience.",
+   "position": "divine",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Sect. 31, par. 90",
+   "quote": "NOT BY DISCOVERING ANY NECESSARY CONNEXION BETWEEN OUR IDEAS, but only by the observation of the settled laws of nature",
+   "stance": "Berkeley holds that our knowledge of which means produce which ends comes from observing regularities, not from perceiving any necessary connexion.",
+   "position": "insufficient",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Sect. 32, par. 91",
+   "quote": "we forthwith attribute power and agency to the ideas themselves, and make one the cause of another, than which nothing can be more absurd",
+   "stance": "Berkeley holds that constant succession leads us wrongly to treat ideas as causes, when the true agent is the governing Spirit.",
+   "position": "first-cause",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Sect. 33, par. 92",
+   "quote": "The ideas imprinted on the Senses by the Author of nature are called REAL THINGS",
+   "stance": "Berkeley distinguishes real things from chimeras by their strength, order, coherence and source in God, though both exist only in a mind.",
+   "position": "appearance",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Sect. 35, par. 95",
+   "quote": "The only thing whose existence we deny IS THAT WHICH PHILOSOPHERS CALL MATTER or corporeal substance.",
+   "stance": "Berkeley denies the philosophers' matter while affirming that everything apprehended by sense or reflexion really exists.",
+   "position": "denied",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Sect. 38, par. 98",
+   "quote": "any expression which varies from the familiar use of language will seem harsh and ridiculous. But this doth not concern the truth",
+   "stance": "Berkeley holds that the oddness of saying we eat ideas is a matter of customary usage and does not touch the truth of the claim.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Sect. 40, par. 100",
+   "quote": "We are not for having any man turn SCEPTIC and disbelieve his senses; on the contrary, we give them all the stress",
+   "stance": "Berkeley holds that the senses are wholly trustworthy about what is perceived but can testify to nothing unperceived, which defeats scepticism.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Sect. 43, par. 104",
+   "quote": "DISTANCE or outness is NEITHER IMMEDIATELY of itself PERCEIVED by sight, nor yet apprehended or judged of by lines and angles",
+   "stance": "Berkeley holds that sight does not perceive distance but only suggests it through connexions learned by experience.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Sect. 44, par. 105",
+   "quote": "visible ideas are the Language whereby the governing Spirit on whom we depend informs us what tangible ideas he is about to imprint",
+   "stance": "Berkeley holds that visible ideas are a divine language of signs foretelling tactile ideas.",
+   "position": "nature-book",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Sect. 46, par. 107",
+   "quote": "it cannot subsist without the divine conservation, which by them is expounded to be a continual creation.",
+   "stance": "Berkeley answers the charge of perpetual re-creation by noting that the Schoolmen themselves hold the world is continually created by divine conservation.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Sect. 47, par. 108",
+   "quote": "EACH BODY THEREFORE, CONSIDERED IN ITSELF, IS INFINITELY EXTENDED, AND CONSEQUENTLY VOID OF ALL SHAPE OR FIGURE.",
+   "stance": "Berkeley argues that the accepted infinite divisibility of matter would make every unperceived body infinite and shapeless, so perceived bodies cannot exist outside the mind.",
+   "position": "paradox",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Sect. 48, par. 109",
+   "quote": "THERE MAY BE SOME OTHER SPIRIT THAT PERCEIVES THEM THOUGH WE DO NOT.",
+   "stance": "Berkeley holds that sensible things exist only as perceived, yet need not vanish when we stop looking, since another spirit may perceive them.",
+   "position": "only",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Sect. 49, par. 110",
+   "quote": "Those qualities are in the mind ONLY AS THEY ARE PERCEIVED BY IT--that is, not by way of MODE or ATTRIBUTE",
+   "stance": "Berkeley holds that qualities are in the mind as perceived ideas, not as attributes of it, and that a thing is nothing distinct from its qualities.",
+   "position": "sensible",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "physics",
+   "where": "Sect. 50, par. 111",
+   "quote": "there is not any one PHENOMENON explained on that supposition which may not as well be explained without it",
+   "stance": "Berkeley holds that natural philosophy needs no matter, since explaining phenomena only means showing why we are affected with certain ideas.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Sect. 51, par. 112",
+   "quote": "in such things we ought to THINK WITH THE LEARNED, AND SPEAK WITH THE VULGAR.",
+   "stance": "Berkeley holds that ordinary causal phrases may be kept in common life though they are false if taken strictly.",
+   "position": "use",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Sect. 55, par. 116",
+   "quote": "this is weak argument of its truth to whoever considers what a vast number of prejudices and false opinions are everywhere embraced",
+   "stance": "Berkeley holds that universal assent is weak evidence of truth, since the unreflecting majority clings to many prejudices.",
+   "position": "vs-knowledge",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Sect. 57, par. 118",
+   "quote": "their order and concatenation, though it be an argument of the greatest wisdom, power, and goodness in their creator, is yet so constant",
+   "stance": "Berkeley holds that nature's order shows God's immediate agency, but its very familiarity keeps people from noticing it, while miracles catch their attention.",
+   "position": "proofs",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Sect. 58, par. 119",
+   "quote": "the question whether the earth moves or no amounts in reality to no more than this",
+   "stance": "Berkeley holds that the earth's motion means what we would perceive from a suitable position, so Copernican astronomy survives immaterialism.",
+   "position": "saving",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Sect. 59, par. 120",
+   "quote": "sure and well--grounded predictions concerning the ideas we shall be affected with pursuant to a great train of actions",
+   "stance": "Berkeley holds that knowledge of nature consists in reliably predicting what ideas we would have under various circumstances.",
+   "position": "senses",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Sect. 62, par. 123",
+   "quote": "which explication consists only in showing the conformity any particular phenomenon has to the general laws of nature",
+   "stance": "Berkeley holds that scientific explanation is not finding productive causes but showing that phenomena conform to uniform general laws.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Sect. 62, par. 123",
+   "quote": "yet it is necessary to the producing of things in a constant regular way according to the laws of nature.",
+   "stance": "Berkeley holds that organs and mechanisms are not needed for God to produce effects but serve the regular, lawful order he wisely maintains.",
+   "position": "order",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Sect. 63, par. 124",
+   "quote": "God seems to choose the convincing our reason of His attributes by the works of nature, which discover so much harmony and contrivance",
+   "stance": "Berkeley holds that God shows His wisdom and goodness chiefly through the regular contrivance of nature, with miracles kept rare.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Sect. 65, par. 126",
+   "quote": "the connexion of ideas does not imply the relation of cause and effect, but only of a mark or sign",
+   "stance": "Berkeley denies that one idea causes another; the fire seen is only a sign forewarning of pain, not its cause.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Sect. 65, par. 126",
+   "quote": "the reason why ideas are formed into machines, that is, artificial and regular combinations, is the same with that for combining letters into words",
+   "stance": "Berkeley holds that the regular mechanisms of nature are combinations of signs, made like words to inform us what to expect.",
+   "position": "nature-book",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Sect. 66, par. 127",
+   "quote": "endeavouring to understand those signs instituted by the Author of Nature, that ought to be the employment of the natural philosopher",
+   "stance": "Berkeley holds that natural science should read God's signs rather than explain things by corporeal causes.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Sect. 68, par. 129",
+   "quote": "it supports nothing at all, and how nearly this comes to the description of a nonentity I desire may be considered",
+   "stance": "Berkeley argues that matter defined only by negatives, as an inert unknown support, is virtually nothing.",
+   "position": "denied",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Sect. 72, par. 133",
+   "quote": "the being of a spirit infinitely wise, good, and powerful is abundantly sufficient to explain all the appearances of nature",
+   "stance": "Berkeley holds that the constant order of sensations shows a wise and good Spirit who excites them, making matter needless.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Sect. 73, par. 134",
+   "quote": "none even of these can possibly exist otherwise than in a Spirit or Mind which perceives them",
+   "stance": "Berkeley holds that primary qualities, no less than secondary ones, exist only in a perceiving mind, so no material support is needed.",
+   "position": "sensible",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Sect. 79, par. 140",
+   "quote": "when words are used without a meaning, you may put them together as you please without danger of running into a contradiction",
+   "stance": "Berkeley answers that freedom from contradiction is no support for a claim about matter whose words mean nothing.",
+   "position": "abuse",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Sect. 81, par. 142",
+   "quote": "a notion of Entity or Existence, abstracted from spirit and idea, from perceived and being perceived, is, I suspect, a downright repugnancy",
+   "stance": "Berkeley rejects any abstract idea of existence apart from perceiving and being perceived.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Sect. 82, par. 143",
+   "quote": "I do not think that either what philosophers call Matter, or the existence of objects without the mind, is anywhere mentioned in Scripture",
+   "stance": "Berkeley holds that Scripture affirms bodies only in the ordinary sense, which his principles preserve, and never asserts philosophers' matter.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Sect. 86, par. 148",
+   "quote": "so long as men thought that real things subsisted without the mind... it follows they could not be certain they had any real knowledge",
+   "stance": "Berkeley holds that the supposed twofold existence of sense objects is the root of scepticism, since conformity to unperceived things cannot be checked.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Sect. 88, par. 150",
+   "quote": "it being a manifest contradiction that any sensible object should be immediately perceived by sight or touch, and at the same time have no existence",
+   "stance": "Berkeley holds that what the senses immediately perceive cannot be doubted to exist, since its existence consists in being perceived.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Sect. 89, par. 151",
+   "quote": "Thing or Being is the most general name of all; it comprehends under it two kinds entirely distinct and heterogeneous",
+   "stance": "Berkeley divides being into active indivisible spirits and inert dependent ideas, which share only the name.",
+   "position": "many-senses",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Sect. 89, par. 151",
+   "quote": "ideas, spirits, and relations are all in their respective kinds the object of human knowledge and subject of discourse",
+   "stance": "Berkeley holds that we know spirits and relations through notions, not ideas, with our own existence known by reflexion and others' by reason.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Sect. 90, par. 152",
+   "quote": "the very being of a sensation or idea consists in being perceived, and an idea can be like nothing but an idea",
+   "stance": "Berkeley holds that sensed ideas are real but exist only in minds and copy no mindless originals.",
+   "position": "only",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Sect. 92, par. 154",
+   "quote": "upon the same foundation have been raised all the impious schemes of Atheism and Irreligion",
+   "stance": "Berkeley holds that material substance is the cornerstone of atheism, whose systems fall once it is removed.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Sect. 93, par. 155",
+   "quote": "attributing the whole series of events either to blind chance or fatal necessity arising from the impulse of one body or another",
+   "stance": "Berkeley holds that fatalism and denial of Providence depend on unthinking matter, and collapse without it.",
+   "position": "providence",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Sect. 95, par. 157",
+   "quote": "a body is denominated the same, with regard not to the form or that which is perceived by sense, but the material substance",
+   "stance": "Berkeley holds that objections to the Resurrection vanish if a body's identity rests on perceived qualities rather than material substance.",
+   "position": "identity",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Sect. 98, par. 160",
+   "quote": "Time therefore being nothing, abstracted from the sucession of ideas in our minds",
+   "stance": "Berkeley rejects abstract uniform time and measures a finite spirit's duration by the succession of its ideas and actions.",
+   "position": "mind",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Sect. 98, par. 160",
+   "quote": "it is a plain consequence that the soul always thinks",
+   "stance": "Berkeley concludes that a spirit's existence cannot be separated from its thinking, so the soul always thinks.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Of Ideas and Abstraction, sect. 99, par. 161",
+   "quote": "all sensible qualities are alike sensations and alike real; that where the extension is, there is the colour, too",
+   "stance": "Berkeley holds that extension is no more separable from the mind than colour, since all sensible qualities are equally sensations.",
+   "position": "sensible",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "sect. 100, par. 162",
+   "quote": "So likewise a man may be just and virtuous without having precise ideas of justice and virtue.",
+   "stance": "Berkeley holds that virtue needs no abstract ideas, and that supposing moral words stand for them has made morality difficult and of little use.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Of Natural Philosophy, sect. 101, par. 163",
+   "quote": "all this complaint is groundless, and that we are influenced by false principles to that degree as to mistrust our senses",
+   "stance": "Berkeley rejects the sceptics' claim that the real essence of things is hidden, holding that we perfectly comprehend what we perceive.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "sect. 102, par. 164",
+   "quote": "there is no other agent or efficient cause than spirit, it being evident that motion, as well as all other ideas, is perfectly inert.",
+   "stance": "Berkeley denies that inner essences or mechanical particles cause anything, since only spirit is an efficient cause.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "sect. 103, par. 165",
+   "quote": "I do not perceive that anything is signified besides the effect itself; for as to the manner of the action",
+   "stance": "Berkeley argues that 'attraction' names an observed effect and explains neither its manner nor its cause.",
+   "position": "gravitation",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "sect. 105, par. 167",
+   "quote": "only in a greater largeness of comprehension, whereby analogies, harmonies, and agreements are discovered in the works of nature",
+   "stance": "The natural philosopher knows no efficient causes better than others do, but explains effects by reducing them to general rules that permit prediction.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "sect. 106, par. 168",
+   "quote": "There is nothing necessary or essential in the case, but it depends entirely on the will of the Governing Spirit",
+   "stance": "Berkeley denies that gravitation is essential or necessarily universal in bodies, since natural regularities depend on God's will.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "sect. 107, par. 169",
+   "quote": "it should seem to become philosophers to employ their thoughts (contrary to what some hold) about the final causes of things",
+   "stance": "Berkeley defends inquiry into the purposes for which a wise Creator contrived natural things as a proper form of explanation.",
+   "position": "final",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "induction",
+   "where": "sect. 107, par. 169",
+   "quote": "all deductions of that kind depend on a supposition that the Author of nature always operates uniformly",
+   "stance": "Deductions from general laws of nature are not demonstrations, because they suppose a uniformity in God's action that we cannot evidently know.",
+   "position": "problem",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "sect. 109, par. 171",
+   "quote": "in perusing the volume of nature, it seems beneath the dignity of the mind to affect an exactness in reducing each particular phenomenon",
+   "stance": "Berkeley treats nature as a book to be read for its sense, to enlarge our notion of the Creator and to serve life.",
+   "position": "nature-book",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "sect. 112, par. 174",
+   "quote": "it does not appear to me that there can be any motion other than relative",
+   "stance": "Against Newton's absolute motion, Berkeley holds that all motion is relative, so a solitary body could not move.",
+   "position": "relativity",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "sect. 116, par. 178",
+   "quote": "we cannot even frame an idea of pure Space exclusive of all body. This I must confess seems impossible",
+   "stance": "Berkeley denies absolute space, holding that 'empty space' means only the possibility of bodily motion without resistance.",
+   "position": "relational",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "sect. 117, par. 179",
+   "quote": "thinking either that Real Space is God, or else that there is something beside God which is eternal, uncreated, infinite",
+   "stance": "Berkeley holds that rejecting real space frees us from the pernicious choice between deifying space and setting something eternal beside God.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Of Mathematics, sect. 118, par. 180",
+   "quote": "we suspect the mathematicians are as well as other men concerned in the errors arising from the doctrine of abstract general ideas",
+   "stance": "Berkeley grants the rigour of mathematical deduction but holds that unexamined errors about abstraction and matter infect the science.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "sect. 122, par. 184",
+   "quote": "In Arithmetic, therefore, we regard not the things, but the signs, which nevertheless are not regarded for their own sake",
+   "stance": "Arithmetic is a science of signs for reckoning particular things, not of abstract numbers, and studying it apart from use is trifling.",
+   "position": "convention",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "sect. 124, par. 186",
+   "quote": "to say a finite quantity or extension consists of parts infinite in number is so manifest a contradiction",
+   "stance": "Berkeley denies that finite extension is infinitely divisible, since as an idea it contains only the parts that can be perceived.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "sect. 124, par. 186",
+   "quote": "Ancient and rooted prejudices do often pass into principles; and those propositions which once obtain the force and credit of a principle",
+   "stance": "Berkeley warns that prejudices accepted as principles escape examination, so that the mind can be brought to swallow any absurdity.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "sect. 126, par. 188",
+   "quote": "it is universal only in its signification, whereby it represents innumerable lines greater than itself",
+   "stance": "A particular drawn line is universal only by standing for other lines, without any abstract idea being formed.",
+   "position": "names",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "sect. 129, par. 191",
+   "quote": "as though it were not impossible even for an infinite mind to reconcile contradictions",
+   "stance": "Berkeley insists that the absurdities following from a principle refute it, even where infinity is concerned.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Principles, sect. 131, par. 193",
+   "quote": "there is in effect no such thing as parts infinitely small, or an infinite number of parts contained in any finite quantity",
+   "stance": "Berkeley rejects infinitesimals and the infinite divisibility of finite quantities, concluding that the disputing geometers are all mistaken.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Principles, sect. 131, par. 193",
+   "quote": "whatever is useful in geometry, and promotes the benefit of human life, does still remain firm and unshaken on our principles",
+   "stance": "Berkeley holds that practical geometry survives the loss of infinitesimals, while subtle speculative parts may be pared off without harm to truth or mankind.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Principles, sect. 133, par. 195",
+   "quote": "Matter, or the absolute existence of corporeal objects, has been shown to be that wherein the most avowed and pernicious enemies",
+   "stance": "Berkeley holds that Matter existing outside minds explains nothing, arms sceptics and atheists, and has been demonstrated to be impossible.",
+   "position": "denied",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Principles, sect. 139, par. 201",
+   "quote": "a soul or spirit is an active being, whose existence consists, not in being perceived, but in perceiving ideas and thinking",
+   "stance": "Berkeley holds that the soul is an active substance that perceives, wills and reasons, wholly unlike the passive ideas it supports.",
+   "position": "thinking-thing",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Principles, sect. 139, par. 201",
+   "quote": "all the unthinking objects of the mind agree in that they are entirely passive, and their existence consists only in being perceived",
+   "stance": "Berkeley holds that ideas are wholly passive and exist only in being perceived, so no idea can resemble or represent a spirit.",
+   "position": "only",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Principles, sect. 139, par. 201",
+   "quote": "What I am myself, that which I denote by the term I, is the same with what is meant by soul or spiritual substance.",
+   "stance": "Berkeley identifies the I with a spiritual substance that is known without being an idea.",
+   "position": "cogito",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Principles, sect. 141, par. 203",
+   "quote": "We have shown that the soul is indivisible, incorporeal, unextended, and it is consequently incorruptible.",
+   "stance": "Berkeley argues that the soul, being simple and incorporeal, cannot be dissolved by the course of nature, though God could still annihilate it.",
+   "position": "soul",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Principles, sect. 142, par. 204",
+   "quote": "We may not, I think, strictly be said to have an idea of an active being, or of an action, although",
+   "stance": "Berkeley holds that minds, their acts and relations are known through notions, a kind of understanding distinct from having ideas.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Principles, sect. 144, par. 206",
+   "quote": "the being used to speak of those things in terms borrowed from sensible ideas",
+   "stance": "Berkeley holds that describing the mind in words taken from sensible things breeds controversy and error about its nature and operations.",
+   "position": "abuse",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Principles, sect. 144, par. 206",
+   "quote": "this infuses a belief that the mind of man is as a ball in motion, impelled and determined by the objects of sense",
+   "stance": "Berkeley rejects the picture of the will as a motion determined by sense objects, a confusion of language with dangerous moral consequences.",
+   "position": "free",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Principles, sect. 145, par. 207",
+   "quote": "the knowledge I have of other spirits is not immediate, as is the knowledge of my ideas; but depending on the intervention of ideas",
+   "stance": "Berkeley holds that other minds are known only indirectly, by inference from the ideas they excite in us as signs.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Principles, sect. 146, par. 208",
+   "quote": "There is therefore some other Spirit that causes them; since it is repugnant that they should subsist by themselves.",
+   "stance": "Berkeley argues that ideas independent of human wills must be caused by another Spirit, whose wisdom, goodness and perfection nature's order displays.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Principles, sect. 147, par. 209",
+   "quote": "the existence of God is far more evidently perceived than the existence of men",
+   "stance": "Berkeley holds that God is known more evidently than other people, since his effects are far more numerous and human communication depends on his will.",
+   "position": "proofs",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Principles, sect. 148, par. 210",
+   "quote": "everything we see, hear, feel, or anywise perceive by sense, being a sign or effect of the power of God",
+   "stance": "Berkeley holds that all sensible things are signs of God, as certain collections of ideas are signs of a human mind.",
+   "position": "nature-book",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Principles, sect. 150, par. 212",
+   "quote": "Nature, in this acceptation, is a vain chimera, introduced by those heathens who had not just notions of the omnipresence",
+   "stance": "Berkeley denies any productive Nature distinct from God; nature is only the lawful series of sensations God imprints on minds.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Principles, sect. 150, par. 212",
+   "quote": "the Holy Scriptures, which constantly ascribe those effects to the immediate hand of God that heathen philosophers are wont to impute to Nature",
+   "stance": "Berkeley holds that natural effects are produced immediately by God, not by any blind unthinking deputy.",
+   "position": "first-cause",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Principles, sect. 151, par. 213",
+   "quote": "the operating according to general and stated laws is so necessary for our guidance in the affairs of life",
+   "stance": "Berkeley holds that the world's uniform general laws show God's wisdom and goodness and make human foresight possible, outweighing particular inconveniences.",
+   "position": "ordered",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Principles, sect. 152, par. 214",
+   "quote": "augment the beauty of the rest of the creation, as shades in a picture serve to set off the brighter and more enlightened parts",
+   "stance": "Berkeley holds that nature's blemishes add variety and heighten the beauty of creation as shading does in a painting.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Principles, sect. 153, par. 215",
+   "quote": "appear to be evil, have the nature of good, when considered as linked with the whole system of beings",
+   "stance": "Berkeley defends God against the objection from pain: what seems evil in isolation is good within the whole system.",
+   "position": "theodicy",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Principles, sect. 155, par. 217",
+   "quote": "fill our hearts with an awful circumspection and holy fear, which is the strongest incentive to Virtue, and the best guard against Vice",
+   "stance": "Berkeley holds that a vivid sense of God's presence and our dependence on him most strongly moves us to virtue.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Principles, sect. 156, par. 218",
+   "quote": "what deserves the first place in our studies is the consideration of GOD and our DUTY",
+   "stance": "Berkeley holds that inquiry should serve piety and duty, clearing away barren speculation so that readers embrace the Gospel.",
+   "position": "handmaid",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  }
+ ]
+}

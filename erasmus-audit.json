@@ -1,0 +1,273 @@
+{
+ "entries": [
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    32,
+    33
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    45,
+    53,
+    56,
+    91
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    19,
+    21,
+    22,
+    51
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    79,
+    80,
+    82,
+    83,
+    87
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "partly",
+   "problem": "The notes confirm Socrates as useless in public life but not the unfinished sentence, which the book tells of Plato.",
+   "stance": "Philosophers are useless in public life and harmful as rulers.",
+   "note": "Folly mocks Socrates as unfit for public business and says his own wisdom brought him the poisoned cup. States have fared worst under rulers who dabbled in philosophy. Natural philosophers explain the heavens confidently, yet their disagreements show they know nothing.",
+   "evidence": [
+    24,
+    25,
+    66
+   ]
+  },
+  {
+   "idea": "prudence",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    30,
+    31,
+    89
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    49,
+    74,
+    75
+   ]
+  },
+  {
+   "idea": "theology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    67,
+    68,
+    69,
+    72
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    42,
+    43
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    85,
+    93
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    95,
+    96,
+    98,
+    101,
+    109,
+    111
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "man",
+   "weight": 3,
+   "stance": "To be human is to be a fool.",
+   "note": "Folly answers the philosophers that error and ignorance belong to human nature, so they are no misery. Hardly anyone is wise at all hours. Seen from above, people resemble quarrelling flies and gnats. Scripture's image of the flock includes even the best.",
+   "positions": [
+    "wretched-great"
+   ],
+   "where": "The Praise of Folly, par. 45, 49, 56, 77, 120",
+   "evidence": [
+    36,
+    39,
+    46,
+    60,
+    97
+   ]
+  },
+  {
+   "idea": "being",
+   "weight": 3,
+   "stance": "Every human thing is the opposite of what it seems.",
+   "note": "Folly compares human affairs to the Sileni of Alcibiades, figures with two unlike faces. What looks rich or noble outside may be the reverse within. Life is a comedy of disguises, and nobody could live if the illusion were removed.",
+   "positions": [
+    "appearance"
+   ],
+   "where": "The Praise of Folly, par. 39-40",
+   "evidence": [
+    29,
+    30
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "Human affairs are too obscure for certain knowledge.",
+   "note": "Folly sides with the Academics that nothing can be clearly known, and adds that knowledge would spoil pleasure. Natural philosophers prove their ignorance by disagreeing. Near the end she reads the forbidden Tree of Knowledge as a warning that knowledge destroys happiness.",
+   "positions": [
+    "skeptic",
+    "limits",
+    "forbidden"
+   ],
+   "where": "The Praise of Folly, par. 71, 83, 121",
+   "evidence": [
+    54,
+    66,
+    99
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "weight": 2,
+   "stance": "Life without pleasure does not deserve the name of life.",
+   "note": "Folly equates pleasure with folly and says every part of life is sad and insipid without it. The Stoics only pretend to scorn it. She later cites Solomon, that foolishness is joy to the fool, to show that pleasure needs folly.",
+   "positions": [
+    "highest"
+   ],
+   "where": "The Praise of Folly, par. 17, 112",
+   "evidence": [
+    9,
+    91
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Glory is empty, yet it drives great deeds.",
+   "note": "Folly says vainglory produced the acts of heroes and preserves cities. She also mocks its forms. Nobles without worth boast of pedigrees and ancestral statues. Scholars ruin sleep and health to win praise from a very few readers.",
+   "positions": [
+    "spring",
+    "vanity"
+   ],
+   "where": "The Praise of Folly, par. 36, 66, 79",
+   "evidence": [
+    27,
+    50,
+    62
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "weight": 2,
+   "stance": "Public speech often serves flattery and display, not truth.",
+   "note": "Great men hire orators to praise them with lies. Preachers open with incoherent preambles and touch Scripture only in passing. Friars seem boldest when they flatter merchants and women for gain. Folly says her own self-praise is more modest.",
+   "positions": [
+    "flattery"
+   ],
+   "where": "The Praise of Folly, par. 11, 96-97",
+   "evidence": [
+    3,
+    76,
+    78
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Creatures thrive by following nature and suffer under human art.",
+   "note": "Folly points to bees, birds and horses, which do well until human ways intrude. The people of the golden age lived by nature's guidance without any learning. Only man tries to exceed his natural bounds, and so he is the most wretched creature.",
+   "positions": [
+    "norm"
+   ],
+   "where": "The Praise of Folly, par. 46, 48-49",
+   "evidence": [
+    37,
+    38,
+    39
+   ]
+  },
+  {
+   "idea": "poetry",
+   "weight": 2,
+   "stance": "Comic satire that names no one teaches without injuring.",
+   "note": "In the letter to Thomas More, Erasmus defends his mock praise by ancient precedent. A reader may gain more from well-handled foolery than from solemn argument. Satire that attacks common vices and names nobody instructs and does not bite.",
+   "positions": [
+    "comic",
+    "teaches"
+   ],
+   "where": "Letter to Thomas More, par. 6",
+   "evidence": [
+    1,
+    2
+   ]
+  }
+ ]
+}

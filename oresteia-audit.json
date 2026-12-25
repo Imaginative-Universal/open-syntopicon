@@ -1,0 +1,290 @@
+{
+ "entries": [
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    42,
+    46,
+    50,
+    51,
+    79,
+    99
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    7,
+    8,
+    9,
+    45,
+    47,
+    71
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    42,
+    43,
+    99,
+    102,
+    114
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    42,
+    48,
+    68,
+    88,
+    90,
+    91,
+    113
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    91,
+    93,
+    100,
+    101
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "partly",
+   "problem": "The account of Cassandra is sound, but the stance makes her case the rule, though Calchas is heeded and Orestes trusts and obeys Apollo's oracle.",
+   "stance": "True prophecy is fulfilled, whether mortals heed it or not.",
+   "note": "Calchas reads the eagles as a sign of Troy's fall and a coming wrath. Cassandra foresees the murders, but Apollo has made her disbelieved. Orestes trusts the Delphic oracle and kills his mother. Apollo says his oracles speak only what Zeus commands.",
+   "evidence": [
+    3,
+    4,
+    35,
+    37,
+    58,
+    70,
+    80,
+    97
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    49,
+    62,
+    85,
+    88,
+    92,
+    93,
+    100,
+    113
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    105,
+    106,
+    110
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    55,
+    65,
+    78,
+    85,
+    86
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    94
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "duty",
+   "weight": 3,
+   "stance": "Sacred duties can conflict, so that every choice brings guilt.",
+   "note": "Agamemnon must fail the fleet or kill his daughter. Orestes faces his father's curse if he spares his mother and hers if he kills her. Pylades tells him that Apollo's command outweighs the hatred of all men.",
+   "positions": [
+    "conflict",
+    "filial",
+    "divine"
+   ],
+   "where": "Ag. 205-217; Cho. 269-305, 899-930",
+   "evidence": [
+    7,
+    57,
+    70,
+    73
+   ]
+  },
+  {
+   "idea": "opposition",
+   "weight": 3,
+   "stance": "Old and new divine rights clash and must be reconciled.",
+   "note": "The Furies claim an ancient, fated office of hunting kin-slayers. They accuse Apollo and the younger gods of trampling it. Apollo defends the marriage bond against their claim of blood. Athena ends the quarrel by granting them lasting honor in Athens.",
+   "positions": [
+    "tragic"
+   ],
+   "where": "Eum. 149-172, 211-224, 778-900",
+   "evidence": [
+    83,
+    84,
+    89,
+    96,
+    104,
+    106
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 3,
+   "stance": "Victory abroad costs innocent lives and brings grief home.",
+   "note": "The chorus condemns killing Iphigenia for a war over one woman. Ares sends back ash in place of men, and the citizens mutter against their rulers. Athena later accepts war against foreigners but forbids it among kindred citizens.",
+   "positions": [
+    "tragedy"
+   ],
+   "where": "Ag. 218-227, 320-350, 433-460; Eum. 858-866, 913-915",
+   "evidence": [
+    9,
+    10,
+    13,
+    14,
+    103,
+    107
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 2,
+   "stance": "Zeus is beyond knowing, yet he brings all things about.",
+   "note": "The elders call on Zeus without knowing his proper name. They hold that he punishes those who trample holy things and that even Agamemnon's murder comes from him. Apollo says his own oracles speak only what Zeus commands.",
+   "positions": [
+    "hidden",
+    "many-gods"
+   ],
+   "where": "Ag. 160-183, 367-384, 1485-1488; Eum. 614-621",
+   "evidence": [
+    5,
+    11,
+    45,
+    97
+   ]
+  },
+  {
+   "idea": "revolution",
+   "weight": 2,
+   "stance": "A city must never let vengeance become civil war.",
+   "note": "Athena asks the Furies not to set strife among kindred citizens. Once reconciled, they pray that Athens may never hear the din of sedition, where death answers death. They ask that citizens share their friendships and their hatreds.",
+   "positions": [
+    "stasis"
+   ],
+   "where": "Eum. 858-866, 976-987",
+   "evidence": [
+    103,
+    111,
+    112
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "Excess invites ruin, and the middle way is best.",
+   "note": "Agamemnon fears to tread the purple cloths because such honors belong to gods, but he yields. The chorus warns that endless striving for prosperity ends in wreck. The Furies praise a middle way between life without control and submission to a tyrant.",
+   "positions": [
+    "middle-way",
+    "excess"
+   ],
+   "where": "Ag. 914-957, 1001-1016; Eum. 526-537",
+   "evidence": [
+    28,
+    30,
+    31,
+    95
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Wealth cannot shield the unjust, and wrongdoing, not wealth, breeds woe.",
+   "note": "The chorus sings that riches are no tower for one who spurns the shrine of Right. It rejects the old saying that great prosperity itself breeds misery. Only the impious deed does so, and it breeds more deeds like itself.",
+   "positions": [
+    "external"
+   ],
+   "where": "Ag. 374-384, 750-781",
+   "evidence": [
+    12,
+    22,
+    23
+   ]
+  },
+  {
+   "idea": "ritual",
+   "weight": 2,
+   "stance": "Rites fail in guilty hands but can seal a just peace.",
+   "note": "Electra doubts she can honestly pour offerings sent by her father's killer, and the rite becomes a prayer for an avenger. Clytemnestra denied Agamemnon his mourning. At the end a torchlit procession installs the Furies in their Athenian shrine.",
+   "positions": [
+    "order",
+    "burial"
+   ],
+   "where": "Cho. 84-163, 429-450; Eum. 1021-1047",
+   "evidence": [
+    56,
+    63,
+    65,
+    114
+   ]
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "entries": [
+  {
+   "idea": "chance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    23,
+    48,
+    119,
+    120
+   ]
+  },
+  {
+   "idea": "eternity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    139,
+    140,
+    141,
+    143
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    78,
+    112
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    80,
+    85,
+    89,
+    90,
+    93,
+    96
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    50,
+    63,
+    64,
+    68,
+    70
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    49,
+    114
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    130,
+    131,
+    134,
+    136,
+    137
+   ]
+  },
+  {
+   "idea": "necessity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    129,
+    144,
+    145
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    4,
+    5,
+    16,
+    19
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "partly",
+   "problem": "The count of thirty-nine poems following the expulsion is off, since it includes the prisoner's own opening lament, which comes before Philosophy drives the Muses out.",
+   "stance": "The Muses of lament are sent away. Song may heal.",
+   "note": "The book opens with the prisoner's own lament in verse. Philosophy drives the poetic Muses from his bedside because they feed passion and strengthen the mind's disease. She then sings herself, and her songs on fortune, love and the good alternate with the prose argument.",
+   "evidence": [
+    1,
+    2,
+    20,
+    22,
+    49,
+    115
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "partly",
+   "problem": "The closing line about having been happy is the prisoner's own complaint, but the entry places it after Philosophy's reply as if it were her teaching.",
+   "stance": "All fortune is good, whether it rewards or corrects.",
+   "note": "The prisoner asks why the innocent are crushed while the guilty prosper. He says the worst misery is to have been happy. Philosophy answers that wretchedness depends on how a lot is borne, and that hardship tests the good and corrects the bad.",
+   "evidence": [
+    9,
+    26,
+    28,
+    101,
+    110,
+    116
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    121,
+    123,
+    126,
+    129,
+    142,
+    143,
+    145
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "Virtue is its own reward, and vice its own penalty.",
+   "note": "Philosophy argues that righteousness is a reward no one can take from the good. It makes them happy and godlike. Wickedness is itself the punishment of the wicked. Virtue is the soul's health, and she closes the book by urging its practice.",
+   "positions": [
+    "only-good"
+   ],
+   "where": "Cons. 4.2-3; 4.6; 5.6",
+   "evidence": [
+    86,
+    92,
+    108,
+    147
+   ]
+  },
+  {
+   "idea": "self",
+   "weight": 3,
+   "stance": "Misery comes from forgetting what one is.",
+   "note": "The prisoner can say that he is a rational mortal, but Philosophy finds that he no longer knows his own nature. This is the cause of his sickness. Humans excel other things only when they know themselves, and otherwise sink below the beasts.",
+   "positions": [
+    "know"
+   ],
+   "where": "Cons. 1.2; 1.6; 2.5",
+   "evidence": [
+    3,
+    19,
+    34
+   ]
+  },
+  {
+   "idea": "power",
+   "weight": 3,
+   "stance": "Only the ability to do good is real power.",
+   "note": "Kings cannot secure their own safety or escape fear, and rulers can suffer what they inflict. Power over others reaches only body and fortune. Philosophy argues with Plato that the wise alone do what they would, since ability to do evil is not power.",
+   "positions": [
+    "for-good"
+   ],
+   "where": "Cons. 2.6; 3.5; 4.2",
+   "evidence": [
+    38,
+    39,
+    57,
+    90
+   ]
+  },
+  {
+   "idea": "liberty",
+   "weight": 2,
+   "stance": "The soul is freest when it stays near God.",
+   "note": "Philosophy says a mind ruled by reason cannot be bound by a tyrant, while hope and fear forge chains. To obey the divine ruler is perfect freedom. Souls are most free in contemplating the divine mind and become slaves when they surrender to vice.",
+   "positions": [
+    "inner"
+   ],
+   "where": "Cons. 1.m4; 1.5; 2.6; 4.6; 5.2",
+   "evidence": [
+    6,
+    15,
+    38,
+    104,
+    122
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Just punishment helps the wrongdoer, and impunity harms him.",
+   "note": "Philosophy argues that just punishment adds something good to the wicked, so those who escape it are more wretched. Wrongdoers should be brought to judgment as the sick are brought to a physician. Laws and penalties are just because the will is free.",
+   "positions": [
+    "cure",
+    "retribution"
+   ],
+   "where": "Cons. 4.4; 5.6",
+   "evidence": [
+    96,
+    99,
+    146
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Fame is petty, and office gives no one worth.",
+   "note": "Philosophy notes that the earth is a point beside the heavens and that fame fills only a small part of it. Customs differ, so renown does not carry everywhere. Any honor in rank comes from the holder's virtue. Noble birth is borrowed reputation.",
+   "positions": [
+    "vanity",
+    "true"
+   ],
+   "where": "Cons. 2.6-7; 3.4; 3.6",
+   "evidence": [
+    37,
+    43,
+    44,
+    45,
+    56,
+    59
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Riches are only lent, and they multiply wants.",
+   "note": "Speaking as Fortune, Philosophy says riches were never the prisoner's own. She argues that they create new needs, endanger their owners and require protection. Nature is content with little. A song tells of a simple former age before greed for gain.",
+   "positions": [
+    "external",
+    "corrupting"
+   ],
+   "where": "Cons. 2.2; 2.5; 2.m5; 3.3",
+   "evidence": [
+    23,
+    33,
+    35,
+    36,
+    54
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "All things follow divine law and return to their source.",
+   "note": "The prisoner sings that stars and seasons keep their appointed places while human affairs seem lawless. Philosophy sings that every creature returns to its own bent. She argues that plants, animals and even lifeless things strive to preserve themselves under providence.",
+   "positions": [
+    "order"
+   ],
+   "where": "Cons. 1.m5; 3.m2; 3.11",
+   "evidence": [
+    12,
+    13,
+    53,
+    74
+   ]
+  }
+ ]
+}

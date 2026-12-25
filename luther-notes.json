@@ -1,0 +1,630 @@
+{
+ "parts": 3,
+ "read": [
+  1,
+  2,
+  3
+ ],
+ "notes": [
+  {
+   "idea": "rhetoric",
+   "where": "Letter to Pope Leo X, par. 7",
+   "quote": "What would be the use of salt if it were not pungent, or of the edge of the sword if it did not slay?",
+   "stance": "Luther defends sharp invective against impious doctrine by the example of Christ, Paul and the prophets, blaming flattery for making ears too delicate for truth.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Letter to Pope Leo X, par. 8",
+   "quote": "In all other things I will yield to any one, but I neither can nor will forsake and deny the word.",
+   "stance": "Luther holds that his quarrel concerns only the word of truth, which he will not give up whoever demands it, though he yields in all else.",
+   "position": "parrhesia",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Letter to Pope Leo X, par. 9",
+   "quote": "the Church of Rome, formerly the most holy of all Churches, has become the most lawless den of thieves",
+   "stance": "Luther denounces the Roman Court as utterly corrupt, cheating Christ's people under the pretext of the Church and ruining their goods, bodies and souls.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Letter to Pope Leo X, par. 21",
+   "quote": "I cannot bear with laws for the interpretation of the word of God, since the word of God",
+   "stance": "Luther refuses any rules imposed on interpreting Scripture, because the word that teaches liberty ought not itself to be bound.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Letter to Pope Leo X, par. 22-23",
+   "quote": "They are in error who raise you above councils and the universal Church",
+   "stance": "Luther rejects claims that the pope is lord of the world, above councils and sole interpreter of Scripture, holding him to be a servant of servants.",
+   "position": "limited",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Concerning Christian Liberty, par. 28",
+   "quote": "it is not possible for any man to write well about it, or to understand well what is rightly written, who has not at some time tasted",
+   "stance": "Luther holds that faith can be understood or written of only by one who has tasted it in the trial of tribulation.",
+   "position": "lived",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Concerning Christian Liberty, par. 30-31",
+   "quote": "A Christian man is the most free lord of all, and subject to none; a Christian man is the most dutiful servant of all",
+   "stance": "Luther lays down as his theme that the Christian is at once wholly free and, through love, servant of all.",
+   "position": "from-sin",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Concerning Christian Liberty, par. 32",
+   "quote": "Man is composed of a twofold nature, a spiritual and a bodily.",
+   "stance": "Luther holds that man is twofold, an inward spiritual man and an outward fleshly one, which are opposed within the same person.",
+   "position": "fallen",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Concerning Christian Liberty, par. 34",
+   "quote": "Neither of these states of things has to do with the liberty or the slavery of the soul.",
+   "stance": "Luther argues that no bodily health, bondage or hardship can give or take away the soul's freedom.",
+   "position": "inner",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Concerning Christian Liberty, par. 35",
+   "quote": "the things I have spoken of can be done by any impious person, and only hypocrites are produced by devotion to these things",
+   "stance": "Luther holds that vestments, holy places, fasting and sacred offices do nothing to justify or free the soul.",
+   "position": "empty",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Concerning Christian Liberty, par. 39",
+   "quote": "Hence it is clear that as the soul needs the word alone for life and justification, so it is justified by faith alone",
+   "stance": "Luther argues that the soul needs only the word of God, which is received by faith alone, so faith and not works justifies.",
+   "position": "faith-alone",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Concerning Christian Liberty, par. 40",
+   "quote": "all your sins being remitted, and you being justified by the merits of another, namely of Christ alone",
+   "stance": "Luther holds that salvation comes through belief in Christ, whose merits and not one's own works justify the sinner.",
+   "position": "grace",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Concerning Christian Liberty, par. 41",
+   "quote": "it is solely by impiety and incredulity of heart that he becomes guilty and a slave of sin, deserving condemnation",
+   "stance": "Luther locates guilt and bondage to sin in the heart's unbelief, not in any outward act.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Concerning Christian Liberty, par. 44-46",
+   "quote": "They were ordained, however, for the purpose of showing man to himself, that through them he may learn his own impotence",
+   "stance": "Luther holds that God's precepts show what ought to be done without giving power to do it, so that man despairs of his own strength.",
+   "position": "divine",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Concerning Christian Liberty, par. 45",
+   "quote": "no man can help coveting, whatever efforts to the contrary he may make",
+   "stance": "Luther holds that human effort cannot fulfil any of God's precepts, so help must be sought from another.",
+   "position": "bound",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Concerning Christian Liberty, par. 45",
+   "quote": "\"Thou shalt not covet,\" is a precept by which we are all convicted of sin",
+   "stance": "Luther holds that coveting is inescapable by human effort and convicts everyone of sin.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Concerning Christian Liberty, par. 47",
+   "quote": "so that all is of God alone, both the precepts and their fulfilment. He alone commands; He alone also fulfils.",
+   "stance": "Luther holds that God alone both commands and, through his promises, gives what he commands.",
+   "position": "love",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Concerning Christian Liberty, par. 48-49",
+   "quote": "such as is the word, such is the soul made by it, just as iron exposed to fire glows like fire",
+   "stance": "Luther holds that faith unites the soul to God's word so that the soul takes on all the word's virtues.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Concerning Christian Liberty, par. 49",
+   "quote": "if he has no need of the law, he is certainly free from the law",
+   "stance": "Luther holds that the believer needs neither works nor law for justification, though this is no licence to lead a bad life.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Concerning Christian Liberty, par. 50",
+   "quote": "there is no honour like that reputation of truth and righteousness with which we honour Him in whom we believe",
+   "stance": "Luther holds that faith pays God the highest honour by counting him truthful and righteous, while unbelief is the greatest insult.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "The Freedom of a Christian, par. 51",
+   "quote": "The highest worship of God is to ascribe to Him truth, righteousness, and whatever qualities we must ascribe to one in whom we believe.",
+   "stance": "Luther holds that the highest worship is faith that credits God with truth, and that this obedience fulfils every commandment without works.",
+   "position": "faith-alone",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "The Freedom of a Christian, par. 52",
+   "quote": "what greater rebellion, impiety, or insult to God can there be, than not to believe His promises?",
+   "stance": "Luther holds that unbelief is the gravest sin, making God a liar and setting up the self as an idol, so that no works done in it profit.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "The Freedom of a Christian, par. 53",
+   "quote": "For faith does truth and righteousness in rendering to God what is His; and therefore in return God gives glory to our righteousness.",
+   "stance": "Luther holds that righteousness consists in rendering God his due by faith, which God then imputes to the believer as righteousness.",
+   "position": "divine",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "The Freedom of a Christian, pars. 54-58",
+   "quote": "Let faith step in, and then sin, death, and hell will belong to Christ, and grace, life, and salvation to the soul.",
+   "stance": "Luther teaches that faith weds the soul to Christ, who takes on its sin and death and gives it his righteousness and salvation.",
+   "position": "grace",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "The Freedom of a Christian, par. 54",
+   "quote": "if a true marriage--nay, by far the most perfect of all marriages--is accomplished between them (for human marriages are but feeble types of this one great marriage)",
+   "stance": "Luther presents the union of Christ and the believing soul as the most perfect marriage, sharing all goods and evils, of which human marriage is a faint type.",
+   "position": "devotion",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "The Freedom of a Christian, par. 67",
+   "quote": "This is a lofty and eminent dignity, a true and almighty dominion, a spiritual empire, in which there is nothing so good, nothing so bad",
+   "stance": "Luther holds that Christian freedom is a spiritual lordship, not worldly power, by which faith turns every evil, even death, to salvation.",
+   "position": "inner",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "The Freedom of a Christian, pars. 66-67",
+   "quote": "the more of a Christian any man is, to so many the more evils, sufferings, and deaths is he subject",
+   "stance": "Luther holds that the faithful suffer more rather than less, yet their spiritual power makes even the cross serve their salvation.",
+   "position": "redemptive",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "The Freedom of a Christian, pars. 68-71",
+   "quote": "For Holy Scripture makes no distinction between them, except that those who are now boastfully called popes, bishops, and lords, it calls ministers, servants, and stewards",
+   "stance": "Luther holds that all believers are equally priests and kings, clergy differing only as servants appointed to the public ministry of the word.",
+   "position": "before-god",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "The Freedom of a Christian, par. 72",
+   "quote": "such a pompous display of power and such a terrible tyranny that no earthly government can be compared to it",
+   "stance": "Luther charges that the clerical order has become a tyranny that enslaves Christians to human works and laws and has destroyed knowledge of liberty.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "The Freedom of a Christian, pars. 73-74",
+   "quote": "Now preaching ought to have the object of promoting faith in Him, so that He may not only be Christ, but a Christ for you and for me",
+   "stance": "Luther holds that preaching must not merely narrate history or stir sympathy but awaken personal faith by teaching what Christ gives the hearer.",
+   "position": "true",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "The Freedom of a Christian, pars. 77-79",
+   "quote": "As long as we live in the flesh, we are but beginning and making advances in that which shall be completed in a future life.",
+   "stance": "Luther holds that the Christian in this life is divided between a justified inner man and a flesh that resists it, so works remain necessary.",
+   "position": "fallen",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "The Freedom of a Christian, pars. 78-81",
+   "quote": "He will fast, watch, and labour, just as much as he sees to suffice for keeping down the wantonness and concupiscence of the body.",
+   "stance": "Luther holds that bodily discipline should be measured by what subdues lust, not piled up to earn justification or to the harm of nature.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "The Freedom of a Christian, pars. 82-83",
+   "quote": "that he might not be unemployed, God gave him the business of keeping and cultivating paradise. These would have indeed been works of perfect freedom",
+   "stance": "Luther holds that work, like Adam's in paradise, is to be done freely to please God and avoid idleness, not to win righteousness.",
+   "position": "calling",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "The Freedom of a Christian, pars. 85-87",
+   "quote": "\"Good works do not make a good man, but a good man does good works\"",
+   "stance": "Luther holds that the person must first be made good by faith before any work can be good; acts do not form the character.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "The Freedom of a Christian, pars. 89-90",
+   "quote": "For nothing makes the person good but faith, nor bad but unbelief.",
+   "stance": "Luther holds that faith or unbelief makes a person good or evil, while works only show outwardly which one is.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "The Freedom of a Christian, par. 88",
+   "quote": "for by faith he is free from all law, and in perfect freedom does gratuitously all that he does",
+   "stance": "Luther holds that the justified Christian is free from all law for salvation and therefore acts gratuitously, only to please God.",
+   "position": "from-sin",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "The Freedom of a Christian, par. 94",
+   "quote": "when custom steps in besides, and strengthens this pravity of nature, as has happened by means of impious teachers, then the evil is incurable",
+   "stance": "Luther holds that custom reinforces the natural delusion that works justify, making it incurable apart from faith.",
+   "position": "critique",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "The Freedom of a Christian, pars. 95-96",
+   "quote": "For repentance comes from the law of God, but faith or grace from the promises of God",
+   "stance": "Luther holds that God's law must be preached to terrify and bring knowledge of sin, followed by the promise that raises the sinner through faith.",
+   "position": "divine",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "The Freedom of a Christian, pars. 97-98",
+   "quote": "For man does not live for himself alone in this mortal body, in order to work on its account, but also for all men on earth",
+   "stance": "Luther holds that the Christian, though needing no works for salvation, lives to serve his neighbour's needs.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "The Freedom of a Christian, par. 98",
+   "quote": "he may be enabled to labour, and to acquire and preserve property, for the aid of those who are in want",
+   "stance": "Luther holds that property is rightly acquired and kept so that the stronger may aid those in need.",
+   "position": "external",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "The Freedom of a Christian, par. 99",
+   "quote": "when a man applies himself with joy and love to the works of that freest servitude in which he serves others voluntarily and for nought",
+   "stance": "Luther holds that the truly Christian life is faith working by love, a free servitude to others without seeking reward.",
+   "position": "charity",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "The Freedom of a Christian, par. 101",
+   "quote": "all our works should be directed to the advantage of others, since every Christian has such abundance through his faith",
+   "stance": "Luther holds that the rule of Christian life is to direct all works to the neighbour's benefit, freely, from the abundance faith gives.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "The Freedom of a Christian, par. 103",
+   "quote": "Though he is thus free from all works, yet he ought to empty himself of this liberty, take on him the form of a servant",
+   "stance": "Luther holds that the Christian, freed from works by faith, should freely give up that liberty to serve the neighbour as Christ did.",
+   "position": "from-sin",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "The Freedom of a Christian, par. 105",
+   "quote": "from faith flow forth love and joy in the Lord, and from love a cheerful, willing, free spirit",
+   "stance": "Luther holds that faith produces a love that serves the neighbour without regard to gratitude, friendship, gain or loss, as God gives to all.",
+   "position": "charity",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "The Freedom of a Christian, par. 106",
+   "quote": "by love we are made free, joyful, all-powerful, active workers, victors over all our tribulations, servants to our neighbour, and nevertheless lords of all things",
+   "stance": "Luther describes the Christian who recognises God's gifts as at once servant of the neighbour and lord of all things.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "The Freedom of a Christian, par. 108",
+   "quote": "being first justified by faith, we ought to do all our works freely and cheerfully for the sake of others",
+   "stance": "Luther holds that justification comes by faith before any works, which follow freely for others' sake, as the Virgin's purification shows.",
+   "position": "faith-alone",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "The Freedom of a Christian, par. 109",
+   "quote": "walked in a middle path, sparing the weak for the time, and always resisting the hardened",
+   "stance": "Luther commends Paul's discernment in yielding to the weak in faith while resisting hardened self-justifiers, and urges Christians to do likewise.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "The Freedom of a Christian, par. 112",
+   "quote": "not that they may be justified by these things--for they are already justified by faith--but that in liberty of spirit they may thus be the servants of others",
+   "stance": "Luther holds that Christians should obey political powers out of free love and in liberty of spirit, not to earn justification.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "The Freedom of a Christian, par. 114",
+   "quote": "although tyrants may do me violence or wrong in requiring obedience to these things, yet it will not hurt me to do them",
+   "stance": "Luther holds that human commands of church and magistrate are not necessary for salvation, yet may be freely obeyed so long as they are not against God.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "The Freedom of a Christian, par. 115",
+   "quote": "whatsoever work is not directed to the sole end either of keeping under the body, or of doing service to our neighbour",
+   "stance": "Luther holds that a work is good and Christian only if it disciplines the body or serves the neighbour without going against God's will.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "The Freedom of a Christian, par. 116",
+   "quote": "What you give, give freely and without price, that others may prosper and have increase from you and your goodness.",
+   "stance": "Luther holds that gifts and church foundations should be made freely for others' good, never to gain temporal or eternal advantage.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "The Freedom of a Christian, par. 118",
+   "quote": "a Christian man does not live in himself, but in Christ and in his neighbour, or else is no Christian",
+   "stance": "Luther holds that the Christian lives outside himself, in Christ by faith and in the neighbour by love.",
+   "position": "social",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "The Freedom of a Christian, par. 119",
+   "quote": "a true and spiritual liberty, making our hearts free from all sins, laws, and commandments",
+   "stance": "Luther holds that Christian liberty is a spiritual freedom of the heart from sin and law that far surpasses every external liberty.",
+   "position": "from-sin",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "The Freedom of a Christian, par. 120",
+   "quote": "when they hear of this liberty of faith, straightway turn it into an occasion of licence",
+   "stance": "Luther rebukes those who turn the liberty of faith into licence, showing it only by scorning ceremonies and human laws.",
+   "position": "licence",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "The Freedom of a Christian, par. 121",
+   "quote": "just as a man is not righteous merely because he serves and is devoted to works and ceremonial rites",
+   "stance": "Luther, following Paul, takes a middle path: neither observing nor despising ceremonies makes anyone righteous, and charity forbids each side to judge the other.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "The Freedom of a Christian, par. 122",
+   "quote": "in this world we are compelled by the needs of this bodily life; but we are not hereby justified",
+   "stance": "Luther holds that works and ceremonies are required by bodily life and self-discipline but are not the ground of justification.",
+   "position": "compulsion",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "The Freedom of a Christian, par. 124",
+   "quote": "we must keep fasts and do other things which they consider necessary. This is required of us by charity",
+   "stance": "Luther holds that charity requires keeping customary observances among the weak in faith, while openly breaking them before obstinate ceremonialists.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "The Freedom of a Christian, par. 125",
+   "quote": "Fight vigorously against the wolves, but on behalf of the sheep, not against the sheep.",
+   "stance": "Luther calls the pontiffs tyrants whose laws should be openly defied before them, while observing those laws among the timid who are still captive.",
+   "position": "resist",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "The Freedom of a Christian, par. 127",
+   "quote": "inexperienced and fervid young men require to be kept in and restrained by the barriers of ceremonies, even were they of iron",
+   "stance": "Luther holds that the young need the restraint of ceremonies to keep from vice and prepare for instruction, but must not believe these justify them.",
+   "position": "habituation",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "The Freedom of a Christian, par. 128",
+   "quote": "ceremonies are to be no otherwise looked upon than as builders and workmen look upon those preparations for building or working",
+   "stance": "Luther holds that ceremonies are like scaffolding, necessary and valued as means but worthless if treated as the structure itself.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "The Freedom of a Christian, par. 130",
+   "quote": "human nature and natural reason, as they call it, are naturally superstitious, and quick to believe that justification can be attained",
+   "stance": "Luther holds that human nature is prone to trust in works and cannot by its own power free itself from this bondage.",
+   "position": "fallen",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "The Freedom of a Christian, par. 131",
+   "quote": "unless He himself teach us inwardly this wisdom hidden in a mystery, nature cannot but condemn it",
+   "stance": "Luther holds that the wisdom of faith's liberty is grasped only through God's inward teaching, and seems folly to unaided nature.",
+   "position": "revelation",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  }
+ ]
+}

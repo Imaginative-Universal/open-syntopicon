@@ -1,0 +1,1042 @@
+{
+ "parts": 5,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "notes": [
+  {
+   "idea": "philosophy",
+   "where": "Preface, 8",
+   "quote": "Material philosophy, however, which has to do with determinate objects and the laws to which they are subject, is again twofold",
+   "stance": "Kant divides philosophy into formal logic and material philosophy, the latter split into physics, the science of laws of nature, and ethics, of laws of freedom.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Preface, 9",
+   "quote": "Logic cannot have any empirical part; that is, a part in which the universal and necessary laws of thought should rest on grounds taken from experience",
+   "stance": "Kant holds that logic is a purely a priori, demonstrable canon for all thought, owing nothing to experience.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Preface, 12",
+   "quote": "All trades, arts, and handiworks have gained by division of labour, namely, when, instead of one man doing everything",
+   "stance": "Kant praises the division of labour as the source of skill and perfection and extends it to separating pure from empirical philosophy.",
+   "position": "division",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Preface, 15",
+   "quote": "A metaphysic of morals is therefore indispensably necessary, not merely for speculative reasons, in order to investigate the sources of the practical principles",
+   "stance": "Kant argues that a pure metaphysic of morals is needed both to find the a priori sources of practical principles and to guard morals from corruption.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Preface, 13",
+   "quote": "Everyone must admit that if a law is to have moral force, i.e., to be the basis of an obligation, it must carry with it absolute necessity",
+   "stance": "Kant holds that a moral law binds all rational beings necessarily, so its ground lies a priori in pure reason and not in human nature or circumstance.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Preface, 14",
+   "quote": "No doubt these laws require a judgement sharpened by experience, in order on the one hand to distinguish in what cases they are applicable",
+   "stance": "Kant holds that experience cannot ground moral laws, though judgement trained by it is needed to apply them and make them effective.",
+   "position": "insufficient",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "First Section, 28",
+   "quote": "Nothing can possibly be conceived in the world, or even out of it, which can be called good, without qualification, except a good will.",
+   "stance": "Kant holds that only a good will is unconditionally good, while talents, temperament and fortune can all become bad without it.",
+   "position": "will",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "First Section, 29",
+   "quote": "the coolness of a villain not only makes him far more dangerous, but also directly makes him more abominable in our eyes",
+   "stance": "Kant denies that moderation and self-control, so praised by the ancients, are good without qualification, since without a good will they serve villainy.",
+   "position": "good-will",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "First Section, 30",
+   "quote": "A good will is good not because of what it performs or effects, not by its aptness for the attainment of some proposed end",
+   "stance": "Kant holds that the good will is good in itself through its volition and shines like a jewel even if it achieves nothing.",
+   "position": "good-will",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "First Section, 32",
+   "quote": "no organ for any purpose will be found but what is also the fittest and best adapted for that purpose",
+   "stance": "Kant assumes that nature fits each organ to its purpose, and argues that reason therefore was not given chiefly to secure happiness, which instinct would do better.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "First Section, 33",
+   "quote": "the more a cultivated reason applies itself with deliberate purpose to the enjoyment of life and happiness, so much the more does the man fail",
+   "stance": "Kant observes that reason aimed at enjoyment misses satisfaction and breeds hatred of reason, showing that our existence has a nobler end than happiness.",
+   "position": "not-end",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "First Section, 34",
+   "quote": "its true destination must be to produce a will, not merely good as a means to something else, but good in itself",
+   "stance": "Kant holds that reason's highest practical vocation is not to satisfy wants but to establish a will good in itself.",
+   "position": "practical",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "First Section, 38",
+   "quote": "then first has his action its genuine moral worth.",
+   "stance": "Kant holds that beneficence, like preserving one's life, has moral worth only when done from duty rather than from sympathy or inclination.",
+   "position": "law-within",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "First Section, 38",
+   "quote": "there are many minds so sympathetically constituted that, without any other motive of vanity or self-interest, they find a pleasure in spreading joy",
+   "stance": "Kant holds that sympathetic feeling, however amiable, gives an action no true moral worth and deserves praise but not esteem.",
+   "position": "not-ground",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "First Section, 39",
+   "quote": "a man cannot form any definite and certain conception of the sum of satisfaction of all of them which is called happiness",
+   "stance": "Kant holds that happiness is an indeterminate idea that a single definite inclination can easily overpower, though promoting it is indirectly a duty.",
+   "position": "elusive",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "First Section, 40",
+   "quote": "For love, as an affection, cannot be commanded, but beneficence for duty's sake may",
+   "stance": "Kant reads the command to love neighbour and enemy as practical love seated in the will, not a felt affection.",
+   "position": "charity",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "First Section, 42",
+   "quote": "Duty is the necessity of acting from respect for the law.",
+   "stance": "Kant defines duty as acting from respect for law alone, excluding the influence of inclination and every object of the will.",
+   "position": "law-within",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "First Section, 45",
+   "quote": "although respect is a feeling, it is not a feeling received through influence, but is self-wrought by a rational concept",
+   "stance": "Kant holds that respect is a unique feeling produced by reason itself, the effect of the moral law on the subject and not its cause.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "First Section, 45",
+   "quote": "The object of respect is the law only, and that the law which we impose on ourselves and yet recognise as necessary in itself.",
+   "stance": "Kant holds that the moral law is one we impose on ourselves while recognizing it as necessary and being subject to it.",
+   "position": "self-legislation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "First Section, 46",
+   "quote": "I am never to act otherwise than so that I could also will that my maxim should become a universal law.",
+   "stance": "Kant states the supreme principle of the good will as bare conformity to universal law, already present in common moral judgement.",
+   "position": "practical",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "First Section, 46",
+   "quote": "while I can will the lie, I can by no means will that lying should be a universal law",
+   "stance": "Kant argues that a lying promise violates duty because universalized lying would destroy promising itself, whatever prudence advises.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "First Section, 46",
+   "quote": "Now it is a wholly different thing to be truthful from duty and to be so from apprehension of injurious consequences.",
+   "stance": "Kant separates prudence, which calculates uncertain consequences, from duty, which tells what is right directly.",
+   "position": "lower",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "First Section, 47",
+   "quote": "the necessity of acting from pure respect for the practical law is what constitutes duty, to which every other motive must give place",
+   "stance": "Kant holds that duty is the necessity of acting from pure respect for the moral law, overriding every other motive.",
+   "position": "law-within",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "First Section, 48",
+   "quote": "we do not need science and philosophy to know what we should do to be honest and good, yea, even wise and virtuous",
+   "stance": "Kant holds that common reason already knows the moral principle, and philosophy need only direct Socratic attention to it.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "First Section, 48",
+   "quote": "how great an advantage the practical judgement has over the theoretical in the common understanding of men",
+   "stance": "Kant holds that common judgement is far surer in practical matters than in theoretical ones, even rivaling the philosopher.",
+   "position": "practical",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "First Section, 49",
+   "quote": "Hence there arises a natural dialectic, i.e., a disposition, to argue against these strict laws of duty and to question their validity",
+   "stance": "Kant holds that inclination breeds a natural sophistical dialectic against duty, which drives common reason to seek critical philosophy.",
+   "position": "illusion",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "First Section, 49",
+   "quote": "he feels in himself a powerful counterpoise in his wants and inclinations, the entire satisfaction of which he sums up under the name of happiness",
+   "stance": "Kant holds that wants and inclinations pull against reason's commands and tempt us to corrupt duty.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Second Section, 56",
+   "quote": "it is absolutely impossible to make out by experience with complete certainty a single case in which the maxim of an action",
+   "stance": "Kant holds that experience can never certify that any action was done purely from duty.",
+   "position": "insufficient",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "unconscious",
+   "where": "Second Section, 56",
+   "quote": "we can never, even by the strictest examination, get completely behind the secret springs of action",
+   "stance": "Kant holds that hidden self-love may be the real cause of acts we credit to duty, beyond any self-examination.",
+   "position": "self-deception",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Section, 58",
+   "quote": "its law must be valid, not merely for men but for all rational creatures generally",
+   "stance": "Kant holds that the moral law binds all rational beings with absolute necessity and so must originate a priori in reason.",
+   "position": "reason",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Second Section, 59",
+   "quote": "Simply from the idea of moral perfection, which reason frames a priori and connects inseparably with the notion of a free will.",
+   "stance": "Kant holds that even the conception of God as supreme good, and recognition of the Holy One, rest on reason's prior moral ideal.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Second Section, 66 (footnote)",
+   "quote": "Even moderately young children feel this impression, ana one should never represent duties to them in any other light.",
+   "stance": "Kant holds that moral instruction succeeds only when duty is presented pure of advantage, which even children feel.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Second Section, 65",
+   "quote": "Such a metaphysic of morals, completely isolated, not mixed with any anthropology, theology, physics, or hyperphysics",
+   "stance": "Kant holds that a pure metaphysic of morals is indispensable both to knowing duties and to fulfilling them.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Second Section, 67",
+   "quote": "since moral laws ought to hold good for every rational creature, we must derive them from the general concept of a rational being",
+   "stance": "Kant holds that morality must not be grounded in human nature, though applying it to man requires anthropology.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Second Section, 69",
+   "quote": "Since the deduction of actions from principles requires reason, the will is nothing but practical reason.",
+   "stance": "Kant identifies will with practical reason, the capacity of rational beings to act on their conception of laws.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Second Section, 69",
+   "quote": "the actions which objectively are recognised as necessary are subjectively contingent, and the determination of such a will according to objective laws is obligation",
+   "stance": "Kant holds that for an imperfect will what reason makes objectively necessary remains subjectively contingent, and so appears as obligation.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Second Section, 73",
+   "quote": "no imperatives hold for the Divine will, or in general for a holy will; ought is here out of place",
+   "stance": "Kant holds that ought applies only to imperfect wills, since a holy will necessarily accords with the law.",
+   "position": "law-within",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Second Section, 78",
+   "quote": "Here there is no question whether the end is rational and good, but only what one must do in order to attain it.",
+   "stance": "Kant holds that the practical part of the sciences gives only rules of skill, indifferent to the worth of ends, whether healing or poisoning.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Second Section, 79",
+   "quote": "the precept of prudence, is still always hypothetical; the action is not commanded absolutely, but only as means to another purpose",
+   "stance": "Kant holds that prudence is skill in choosing means to one's own happiness and ranks below the unconditional command of morality.",
+   "position": "lower",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Second Section, 81",
+   "quote": "what is essentially good in it consists in the mental disposition, let the consequence be what it may",
+   "stance": "Kant holds that moral good lies in the disposition and principle of the will, not in results.",
+   "position": "will",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Section, 82",
+   "quote": "commands are laws which must be obeyed, that is, must be followed, even in opposition to inclination",
+   "stance": "Kant distinguishes rules of skill and counsels of prudence from moral laws, which alone command unconditionally.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Second Section, 85",
+   "quote": "the notion of happiness is so indefinite that although every man wishes to attain it, yet he never can say definitely and consistently",
+   "stance": "Kant holds that happiness, though sought by all, is too indefinite and empirical to yield any determinate command.",
+   "position": "elusive",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Second Section, 84",
+   "quote": "Whoever wills the end, wills also (so far as reason decides his conduct) the means in his power which are indispensably necessary",
+   "stance": "Kant holds that willing the means is analytically contained in rationally willing the end.",
+   "position": "practical",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Section, ¶87",
+   "quote": "the categorical imperative alone has the purport of a practical law; all the rest may indeed be called principles of the will",
+   "stance": "Kant holds that only an unconditional command has the necessity required of a law, since precepts serving optional purposes are contingent.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Second Section, ¶86",
+   "quote": "we cannot show with certainty in any example that the will was determined merely by the law, without any other spring of action",
+   "stance": "Kant holds that experience can never establish that any action was moved by the moral law alone, since hidden motives may be at work.",
+   "position": "limits",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Second Section, ¶93",
+   "quote": "Act only on that maxim whereby thou canst at the same time will that it should become a universal law.",
+   "stance": "Kant states that there is only one categorical imperative, the test of universal law, from which all imperatives of duty can be derived.",
+   "position": "law-within",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Second Section, ¶95",
+   "quote": "Act as if the maxim of thy action were to become by thy will a universal law of nature.",
+   "stance": "Kant takes nature, as existence determined by general laws, to supply the form under which the imperative of duty can be expressed and applied.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Second Section, ¶98",
+   "quote": "a system of nature of which it should be a law to destroy life by means of the very feeling",
+   "stance": "Kant argues that suicide from self-love is contrary to duty because its maxim would contradict itself as a law of nature.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Second Section, ¶99",
+   "quote": "the promise itself would become impossible, as well as the end that one might have in view in it",
+   "stance": "Kant argues that a lying promise is wrong because universalising it would destroy the possibility of promising itself.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Second Section, ¶102",
+   "quote": "Some actions are of such a character that their maxim cannot without contradiction be even conceived as a universal law of nature",
+   "stance": "Kant distinguishes strict duties, whose violation cannot even be conceived as law, from meritorious duties, whose violation cannot consistently be willed.",
+   "position": "law-within",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Second Section, ¶103",
+   "quote": "we will that the opposite should remain a universal law, only we assume the liberty of making an exception in our own favour",
+   "stance": "Kant holds that in transgressing we do not will our maxim as law but make an exception for inclination, thereby still acknowledging the imperative.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Second Section, ¶105",
+   "quote": "we must not allow ourselves to think of deducing the reality of this principle from the particular attributes of human nature",
+   "stance": "Kant insists the moral principle must hold for all rational beings and so cannot be derived from peculiarities of human nature.",
+   "position": "practical",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Second Section, ¶107",
+   "quote": "every empirical element is not only quite incapable of being an aid to the principle of morality, but is even highly prejudicial",
+   "stance": "Kant rejects feelings, inclinations and other empirical motives as grounds of morality because they corrupt its purity.",
+   "position": "not-ground",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Second Section, ¶108",
+   "quote": "To behold virtue in her proper form is nothing else but to contemplate morality stripped of all admixture of sensible things",
+   "stance": "Kant holds that virtue shows its true and most attractive form only when stripped of reward and self-love.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Second Section, ¶109",
+   "quote": "we must, however reluctantly, take a step into metaphysic, although into a domain of it which is distinct from speculative philosophy",
+   "stance": "Kant holds that the laws of what ought to happen require a metaphysic of morals, separate from empirical psychology and speculative philosophy.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Second Section, ¶112",
+   "quote": "it must be the universal wish of every rational being to be wholly free from them",
+   "stance": "Kant holds that inclinations, as sources of want, lack absolute worth and that every rational being must wish to be free of them.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Second Section, ¶112",
+   "quote": "man and generally any rational being exists as an end in himself, not merely as a means to be arbitrarily used",
+   "stance": "Kant holds that human beings, as rational, are persons with absolute worth, unlike things, which have only relative value.",
+   "position": "rational",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Second Section, ¶113",
+   "quote": "So act as to treat humanity, whether in thine own person or in that of any other, in every case as an end",
+   "stance": "Kant formulates the practical imperative as requiring that humanity always be treated as an end and never merely as a means.",
+   "position": "law-within",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Second Section, ¶117",
+   "quote": "he who transgresses the rights of men intends to use the person of others merely as a means",
+   "stance": "Kant holds that attacks on others' freedom and property violate humanity by using persons merely as means.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Second Section, ¶120",
+   "quote": "The natural end which all men have is their own happiness.",
+   "stance": "Kant holds that since all naturally seek happiness, treating humanity as an end requires positively furthering others' ends.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Second Section, ¶122",
+   "quote": "the will is not subject simply to the law, but so subject that it must be regarded as itself giving the law",
+   "stance": "Kant holds that the rational will is bound only by law of which it can regard itself as author.",
+   "position": "autonomy",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Section, ¶127",
+   "quote": "the laws to which he is subject are only those of his own giving, though at the same time they are universal",
+   "stance": "Kant argues that earlier moral theories failed by missing self-legislation, grounding duty in interest and so in heteronomy.",
+   "position": "self-legislation",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Second Section, ¶129-130",
+   "quote": "a systematic union of rational being by common objective laws, i.e., a kingdom which may be called a kingdom of ends",
+   "stance": "Kant conceives an ideal commonwealth of rational beings joined by common laws, each treating all as ends in themselves.",
+   "position": "ideal",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Second Section, ¶131",
+   "quote": "A rational being belongs as a member to the kingdom of ends when, although giving universal laws in it",
+   "stance": "Kant holds that each rational being is a member of the moral kingdom as both lawgiver and subject.",
+   "position": "ruling-ruled",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Second Section, ¶135",
+   "quote": "whatever, on the other hand, is above all value, and therefore admits of no equivalent, has a dignity",
+   "stance": "Kant distinguishes price, which allows an equivalent, from dignity, which is beyond all value and irreplaceable.",
+   "position": "dignity",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Second Section, ¶136",
+   "quote": "that which constitutes the condition under which alone anything can be an end in itself, this has not merely a relative worth",
+   "stance": "Kant distinguishes the relative price of things that serve wants or taste from dignity, the intrinsic worth of what makes something an end in itself.",
+   "position": "dignity",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Second Section, ¶137",
+   "quote": "their worth consists not in the effects which spring from them, not in the use and advantage which they secure",
+   "stance": "The worth of fidelity and principled benevolence lies in the will's maxims, not in their effects or in any feeling, and is beyond all price.",
+   "position": "good-will",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Section, ¶138",
+   "quote": "free as regards all laws of physical nature, and obeying those only which he himself gives",
+   "stance": "A rational being has dignity because it shares in giving the universal law to which it submits.",
+   "position": "self-legislation",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Second Section, ¶144",
+   "quote": "That will is absolutely good which cannot be evil- in other words, whose maxim, if made a universal law, could never contradict itself.",
+   "stance": "The unconditionally good will is one whose maxims can be willed as universal law without self-contradiction.",
+   "position": "will",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Second Section, ¶145",
+   "quote": "the rational being himself, be never employed merely as means, but as the supreme condition restricting the use of all means",
+   "stance": "Rational nature is set apart as an independently existing end that must never be treated merely as a means.",
+   "position": "rational",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Second Section, ¶146",
+   "quote": "In this way a world of rational beings (mundus intelligibilis) is possible as a kingdom of ends",
+   "stance": "Persons legislating universal laws form an ideal community, a kingdom of ends, conceived by analogy with the order of nature.",
+   "position": "ideal",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Second Section, ¶146",
+   "quote": "nor expect that the kingdom of nature and its orderly arrangements shall be in harmony with him",
+   "stance": "The moral law commands categorically even though neither others nor nature can be counted on to reward obedience with happiness.",
+   "position": "not-end",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Second Section, ¶146",
+   "quote": "that by which he must be judged, whoever the judge may be, and even by the Supreme Being",
+   "stance": "Even a sovereign God could add no worth to morality and must judge rational beings only by their disinterested conduct under self-given law.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Second Section, ¶146",
+   "quote": "The dependence of a will not absolutely good on the principle of autonomy (moral necessitation) is obligation.",
+   "stance": "Obligation and duty apply only to imperfectly good wills, while a holy will accords with the law necessarily.",
+   "position": "law-within",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Second Section, ¶149",
+   "quote": "Autonomy of the will is that property of it by which it is a law to itself",
+   "stance": "Autonomy, the will's being a law to itself independently of its objects, is the sole principle of morals.",
+   "position": "autonomy",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Second Section, ¶152",
+   "quote": "if it goes out of itself and seeks this law in the character of any of its objects, there always results heteronomy",
+   "stance": "A will that takes its law from its objects is heteronomous and can yield only hypothetical imperatives, the source of all spurious moral principles.",
+   "position": "good-will",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Second Section, ¶157",
+   "quote": "they put the motives to virtue and to vice in the same class and only teach us to make a better calculation",
+   "stance": "Private happiness is the worst foundation for morals because it reduces virtue to calculation and erases its difference from vice.",
+   "position": "not-end",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Second Section, ¶157",
+   "quote": "feelings, which naturally differ infinitely in degree, cannot furnish a uniform standard of good and evil",
+   "stance": "A supposed moral sense cannot ground moral law, though it at least honours virtue for her own sake.",
+   "position": "not-ground",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Second Section, ¶159",
+   "quote": "we have no intuition of the divine perfection and can only deduce it from our own conceptions",
+   "stance": "Deriving morality from a perfect divine will is circular, or else rests on might and vengeance, which is opposed to morality.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Third Section, ¶171",
+   "quote": "it must be a causality acting according to immutable laws, but of a peculiar kind; otherwise a free will would be an absurdity",
+   "stance": "Freedom is a lawful causality distinct from physical necessity, so a free will and a will under moral laws are one and the same.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Third Section, ¶175",
+   "quote": "every being that cannot act except under the idea of freedom is just for that reason in a practical point of view really free",
+   "stance": "Every rational being with a will must be regarded as free for practical purposes, without needing a theoretical proof of freedom.",
+   "position": "free",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Third Section, ¶179",
+   "quote": "for these that necessity is expressed only as an \"ought,\" and the subjective necessity is different from the objective",
+   "stance": "The moral law appears as an 'ought' only to beings like us, whose sensibility can hinder what reason alone would do.",
+   "position": "law-within",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Third Section, ¶182",
+   "quote": "It must be freely admitted that there is a sort of circle here from which it seems impossible to escape.",
+   "stance": "Kant admits an apparent circle in inferring moral law from freedom and freedom from moral law, since the two are reciprocal concepts.",
+   "position": "limits",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Third Section, ¶184",
+   "quote": "we can by them only attain to the knowledge of appearances, never to that of things in themselves",
+   "stance": "We know things only as they affect us, though we must assume unknowable things in themselves behind the appearances.",
+   "position": "limits",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Third Section, ¶184",
+   "quote": "he must reckon himself as belonging to the world of sense; but in respect of whatever there may be of pure activity",
+   "stance": "A human being knows himself only as appearance through inner sense, yet must count himself, as active, a member of the intellectual world.",
+   "position": "divided",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Third Section, 185",
+   "quote": "reason shows so pure a spontaneity in the case of what I call ideas [ideal conceptions] that it thereby far transcends everything",
+   "stance": "Kant holds that reason is a pure spontaneity, higher even than understanding, which through its ideas goes beyond sense and marks the understanding's limits.",
+   "position": "active",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Third Section, 186",
+   "quote": "he has two points of view from which he can regard himself, and recognise laws of the exercise of his faculties",
+   "stance": "Kant holds that a human being belongs both to the world of sense, under natural law, and to the intelligible world, under laws of reason.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Third Section, 187",
+   "quote": "Now the idea of freedom is inseparably connected with the conception of autonomy, and this again with the universal principle of morality",
+   "stance": "Kant holds that freedom as independence from sensible causes is inseparable from autonomy and so from the moral law.",
+   "position": "autonomy",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Third Section, How is a Categorical Imperative Possible?, 190",
+   "quote": "(The former would rest on morality as the supreme principle, the latter on happiness.)",
+   "stance": "Kant sets happiness on the side of heteronomy and natural inclination, opposed to morality as the principle of the pure will's autonomy.",
+   "position": "not-end",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Third Section, How is a Categorical Imperative Possible?, 190",
+   "quote": "I must regard the laws of the world of understanding as imperatives for me and the actions which conform to them as duties.",
+   "stance": "Kant holds that the law of our own intelligible will appears to us as duty because we are also sensible beings who need not conform to it.",
+   "position": "law-within",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Third Section, How is a Categorical Imperative Possible?, 191",
+   "quote": "this categorical \"ought\" implies a synthetic a priori proposition, inasmuch as besides my will as affected by sensible desires",
+   "stance": "Kant holds that the categorical ought is a synthetic a priori proposition, joining the sensibly affected will to the idea of a pure will.",
+   "position": "synthetic",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Third Section, How is a Categorical Imperative Possible?, 192",
+   "quote": "he is conscious of a good will, which by his own confession constitutes the law for the bad will that he possesses",
+   "stance": "Kant argues that even the worst villain wishes to be good and acknowledges the good will's authority while transgressing it.",
+   "position": "will",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Third Section, Of the Extreme Limits of all Practical Philosophy, 194",
+   "quote": "Therefore freedom is only an idea of reason, and its objective reality in itself is doubtful; while nature is a concept of the understanding",
+   "stance": "Kant holds that freedom is an idea of reason that experience cannot verify, unlike nature, whose concept proves its reality in experience.",
+   "position": "regulative",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Third Section, Of the Extreme Limits of all Practical Philosophy, 197",
+   "quote": "we think of man in a different sense and relation when we call him free and when we regard him as subject to the laws of nature",
+   "stance": "Kant holds that the apparent contradiction between freedom and natural necessity dissolves because man is considered in two different relations.",
+   "position": "freedom",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Third Section, Of the Extreme Limits of all Practical Philosophy, 200",
+   "quote": "it is only in that world, as an intelligence, that he is his proper self (being as man only the appearance of himself)",
+   "stance": "Kant holds that one's proper self is the rational will as intelligence, not the inclinations belonging to oneself as appearance.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Third Section, Of the Extreme Limits of all Practical Philosophy, 201",
+   "quote": "The conception of a world of the understanding is then only a point of view which reason finds itself compelled to take",
+   "stance": "Kant holds that the intelligible world is not a known realm but a standpoint reason must take to conceive itself as practical.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Third Section, Of the Extreme Limits of all Practical Philosophy, 203",
+   "quote": "For we can explain nothing but that which we can reduce to laws, the object of which can be given in some possible experience.",
+   "stance": "Kant holds that freedom can never be explained or comprehended, only defended against those who declare it impossible.",
+   "position": "limits",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Third Section, Of the Extreme Limits of all Practical Philosophy, 204",
+   "quote": "it must rather be viewed as the subjective effect that the law exercises on the will, the objective principle of which is furnished by reason",
+   "stance": "Kant holds that moral feeling is the effect of the moral law on us and not the standard of moral judgement.",
+   "position": "not-ground",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Third Section, Of the Extreme Limits of all Practical Philosophy, 206",
+   "quote": "it is not because it interests us that it has validity for us (for that would be heteronomy",
+   "stance": "Kant holds that the moral law binds because it springs from our own will as intelligences, not because it attracts our interest.",
+   "position": "self-legislation",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Third Section, Of the Extreme Limits of all Practical Philosophy, 207",
+   "quote": "a rational being who is conscious of causality through reason, that is to say, of a will (distinct from desires), must of necessity",
+   "stance": "Kant holds that a rational being must act under the idea of a free will, though how pure reason can be practical is inexplicable.",
+   "position": "free",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "metaphysics",
+   "where": "Third Section, Of the Extreme Limits of all Practical Philosophy, 209",
+   "quote": "it may not impotently flap its wings without being able to move in the (for it) empty space of transcendent concepts",
+   "stance": "Kant holds that moral inquiry has a limit beyond which reason loses itself in chimeras among transcendent concepts.",
+   "position": "critique",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Third Section, Of the Extreme Limits of all Practical Philosophy, 209",
+   "quote": "the noble ideal of a universal kingdom of ends in themselves (rational beings), to which we can belong as members",
+   "stance": "Kant presents an ideal kingdom of rational beings as ends, whose membership we earn by acting on maxims of freedom as if laws of nature.",
+   "position": "ideal",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Third Section, Concluding Remark, 211",
+   "quote": "it unceasingly seeks the unconditionally necessary and finds itself forced to assume it, although without any means of making it comprehensible",
+   "stance": "Kant holds that reason must seek and assume the unconditionally necessary yet cannot comprehend it, including the moral imperative's necessity.",
+   "position": "limits",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  }
+ ]
+}

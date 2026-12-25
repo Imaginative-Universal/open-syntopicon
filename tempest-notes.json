@@ -1,0 +1,610 @@
+{
+ "parts": 3,
+ "read": [
+  1,
+  2,
+  3
+ ],
+ "notes": [
+  {
+   "idea": "power",
+   "where": "Act 1, Scene 1, par. 26",
+   "quote": "What cares these roarers for the name of king? To cabin! silence! Trouble us not.",
+   "stance": "The Boatswain holds that royal rank has no authority over the elements, and that in a storm practical skill must command.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Act 1, Scene 1, par. 30",
+   "quote": "Stand fast, good Fate, to his hanging! make the rope of his destiny our cable",
+   "stance": "Gonzalo jokes that the Boatswain's destiny to be hanged guarantees that the ship will not drown them.",
+   "position": "decree",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Act 1, Scene 2, par. 59",
+   "quote": "O! I have suffered With those that I saw suffer: a brave vessel",
+   "stance": "Miranda feels the pain of the shipwrecked strangers as her own and would have used godlike power to save them.",
+   "position": "moral-sentiment",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Act 1, Scene 2, par. 80-84",
+   "quote": "The government I cast upon my brother, And to my state grew stranger, being transported And rapt in secret studies.",
+   "stance": "Prospero admits that by leaving rule to a deputy for private study he lost the state and woke his brother's ambition.",
+   "position": "art",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Act 1, Scene 2, par. 84",
+   "quote": "I thus neglecting worldly ends, all dedicated To closeness and the bettering of my mind",
+   "stance": "Prospero presents his devotion to liberal study and self-improvement as precious in itself yet the cause of his neglect of worldly duty.",
+   "position": "liberal",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Act 1, Scene 2, par. 84",
+   "quote": "like one Who having, into truth, by telling of it, Made such a sinner of his memory, To credit his own lie",
+   "stance": "Prospero says that Antonio, by repeatedly acting and telling the part of duke, came to believe his own lie.",
+   "position": "second-nature",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Act 1, Scene 2, par. 89",
+   "quote": "I should sin To think but nobly of my grandmother: Good wombs have borne bad sons.",
+   "stance": "Miranda holds that a brother's treachery does not impugn his mother, since good parents can bear bad children.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Act 1, Scene 2, par. 98-104",
+   "quote": "By accident most strange, bountiful Fortune, Now my dear lady, hath mine enemies Brought to this shore",
+   "stance": "Prospero credits their survival to Providence and his opportunity to Fortune, which he must seize under a favourable star or lose for good.",
+   "position": "providence",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Act 1, Scene 2, par. 104",
+   "quote": "whose influence If now I court not but omit, my fortunes Will ever after droop.",
+   "stance": "Prospero holds that the favourable moment must be grasped at once or fortune will decline for ever.",
+   "position": "timing",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Act 1, Scene 2, par. 122-145",
+   "quote": "Let me remember thee what thou hast promis'd, Which is not yet perform'd me.",
+   "stance": "Ariel claims the liberty promised for good service, and Prospero defers it, holding him bound by gratitude for his rescue and by threat.",
+   "position": "emancipation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Act 1, Scene 2, par. 162",
+   "quote": "For I am all the subjects that you have, Which first was mine own king",
+   "stance": "Caliban holds that Prospero won his trust with kindness, then dispossessed him of his island and made a once free ruler his confined subject.",
+   "position": "conventional",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Act 1, Scene 2, par. 162",
+   "quote": "This island's mine, by Sycorax my mother, Which thou tak'st from me.",
+   "stance": "Caliban charges that Prospero seized an island that was his by inheritance, after using Caliban's knowledge of it.",
+   "position": "critique",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Act 1, Scene 2, par. 165",
+   "quote": "but thy vile race, Though thou didst learn, had that in't which good natures Could not abide to be with",
+   "stance": "The speech holds that Caliban's inborn nature resisted all teaching and care, and so justified his confinement.",
+   "position": "human-nature",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Act 1, Scene 2, par. 166",
+   "quote": "You taught me language, and my profit on't Is, I know how to curse",
+   "stance": "Caliban answers that the gift of his master's language has profited him only as a means of cursing his master.",
+   "position": "power",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Act 1, Scene 2, par. 194",
+   "quote": "There's nothing ill can dwell in such a temple: If the ill spirit have so fair a house",
+   "stance": "Miranda holds that a beautiful body cannot house evil, since goodness would strive to dwell there.",
+   "position": "good",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Act 1, Scene 2, par. 206",
+   "quote": "Might I but through my prison once a day Behold this maid: all corners else o' th' earth Let liberty make use of",
+   "stance": "Ferdinand holds that loss and captivity weigh lightly, and prison is space enough, if he may see Miranda.",
+   "position": "courtly",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Act 2, Scene 1, par. 216",
+   "quote": "then wisely, good sir, weigh Our sorrow with our comfort.",
+   "stance": "Gonzalo counsels that sorrow is common while their preservation is rare, so the wise weigh comfort against grief.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Act 2, Scene 1, par. 305-311",
+   "quote": "for no kind of traffic Would I admit; no name of magistrate; Letters should not be known",
+   "stance": "Gonzalo imagines an ideal commonwealth without trade, magistrates, property, labour or sovereignty, excelling the golden age.",
+   "position": "small",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Act 2, Scene 1, par. 308",
+   "quote": "but nature should bring forth, Of it own kind, all foison, all abundance, To feed my innocent people.",
+   "stance": "Gonzalo supposes that unworked nature could supply an innocent people, removing the need for toil, weapons and crime.",
+   "position": "state",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Act 2, Scene 1, par. 306-307",
+   "quote": "The latter end of his commonwealth forgets the beginning.",
+   "stance": "Sebastian and Antonio mock Gonzalo's utopia as self-contradictory, since he would abolish sovereignty while being its king.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Act 2, Scene 1, 336",
+   "quote": "The occasion speaks thee; and My strong imagination sees a crown Dropping upon thy head.",
+   "stance": "Antonio urges Sebastian that the moment itself calls him to seize the crown, and that letting it sleep is to waste his fortune.",
+   "position": "timing",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Act 2, Scene 1, 354",
+   "quote": "by that destiny, to perform an act Whereof what's past is prologue, what to come In yours and my discharge.",
+   "stance": "Antonio reads their shipwreck as destiny setting the stage, while the act to come remains theirs to perform.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Act 2, Scene 1, 362",
+   "quote": "I feel not This deity in my bosom: twenty consciences That stand 'twixt me and Milan, candied be they",
+   "stance": "Antonio denies that conscience has any hold on him, treating it as less troublesome than a sore heel when power is at stake.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Act 2, Scene 2, 391",
+   "quote": "When they will not give a doit to relieve a lame beggar, they will lay out ten to see a dead Indian.",
+   "stance": "Trinculo sees the strange islander as a profitable exhibit, remarking that Englishmen pay to gape at a foreign body while refusing charity to their own poor.",
+   "position": "dehumanize",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Act 2, Scene 2, 428",
+   "quote": "I'll show thee every fertile inch o' the island; And I will kiss thy foot. I prithee, be my god.",
+   "stance": "Caliban, taking a drunken butler's liquor for heavenly, makes him a god, which Trinculo mocks as the credulity of a shallow creature.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Act 2, Scene 2, 441",
+   "quote": "Has a new master--Get a new man. Freedom, high-day! high-day, freedom! freedom, high-day, freedom!",
+   "stance": "Caliban drunkenly hails as freedom what is only an exchange of one master for another.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Act 3, Scene 1, 447",
+   "quote": "some kinds of baseness Are nobly undergone, and most poor matters Point to rich ends.",
+   "stance": "Ferdinand holds that base toil can be borne nobly and even made a pleasure when done for the sake of one loved.",
+   "position": "dignity",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Act 3, Scene 1, 453",
+   "quote": "It would become me As well as it does you: and I should do it With much more ease",
+   "stance": "Miranda rejects Ferdinand's view that log-carrying would dishonour her, holding that the work suits her as well as him.",
+   "position": "sexes",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Act 3, Scene 1, 460",
+   "quote": "The very instant that I saw you, did My heart fly to your service; there resides, To make me slave to it",
+   "stance": "Ferdinand and Miranda present love as a willingly embraced servitude that ennobles toil and leads at once to a mutual pledge of marriage.",
+   "position": "courtly",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Act 3, Scene 2, 501",
+   "quote": "I say, by sorcery he got this isle; From me he got it",
+   "stance": "Caliban charges that Prospero is a tyrant who dispossessed him of his island by cunning.",
+   "position": "critique",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Act 3, Scene 2, 518",
+   "quote": "Remember First to possess his books; for without them He's but a sot, as I am",
+   "stance": "Caliban holds that Prospero's whole mastery rests on his books, without which he is no greater than his slave.",
+   "position": "power",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Act 3, Scene 2, 540",
+   "quote": "the isle is full of noises, Sounds, and sweet airs, that give delight, and hurt not.",
+   "stance": "Caliban, despised as a monster, testifies that the island's music delights him and gives him dreams of riches he weeps to return to.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Act 3, Scene 3, 562",
+   "quote": "though, they are of monstrous shape, yet, note, Their manners are more gentle-kind than of Our human generation",
+   "stance": "Gonzalo judges that the strange islanders, monstrous in shape, have gentler manners than almost any Europeans, and Prospero agrees some present are worse than devils.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Act 3, Scene 3, 574",
+   "quote": "I and my fellows Are ministers of fate: the elements Of whom your swords are temper'd may as well",
+   "stance": "Ariel, as a harpy, declares that higher powers, delaying but not forgetting, have used sea and shore to requite the wrong done Prospero, and swords cannot resist them.",
+   "position": "providence",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Act 3, Scene 3, 574",
+   "quote": "is nothing but heart-sorrow, And a clear life ensuing.",
+   "stance": "Ariel tells the three men of sin that only heartfelt sorrow and an amended life can guard them from lingering perdition.",
+   "position": "repentance",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Act 3, Scene 3, 584",
+   "quote": "their great guilt, Like poison given to work a great time after, Now 'gins to bite the spirits.",
+   "stance": "Gonzalo sees the three men's desperation as long-delayed guilt now working on them like a poison, as Alonso's own despair shows.",
+   "position": "inner",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Act 3, Scene 3, 576",
+   "quote": "My high charms work, And these mine enemies are all knit up In their distractions; they now are in my power",
+   "stance": "Prospero exults that his art, executed by spirits, has brought his enemies wholly under his power.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Act 4, Scene 1, 592",
+   "quote": "If thou dost break her virgin knot before All sanctimonious ceremonies may With full and holy rite be minister'd",
+   "stance": "Prospero holds that a marriage is blessed and fruitful only if chastity is kept until the holy rite, and otherwise will breed hate and discord.",
+   "position": "marriage",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Act 4, Scene 1, 604",
+   "quote": "the strongest oaths are straw To th' fire i' the blood: be more abstemious",
+   "stance": "Prospero warns that vows are weak against bodily passion and demands restraint, to which Ferdinand answers that chaste love cools his ardour.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Act 4, Scene 1, [619]",
+   "quote": "Honour, riches, marriage-blessing, Long continuance, and increasing, Hourly joys be still upon you!",
+   "stance": "In Prospero's masque Juno and Ceres bless the chaste marriage of Ferdinand and Miranda with honour, offspring and plenty.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Act 4, Scene 1, [622]",
+   "quote": "Spirits, which by mine art I have from their confines call'd to enact My present fancies.",
+   "stance": "Prospero presents his art as the power to summon spirits who stage what he imagines.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Act 4, Scene 1, [633]",
+   "quote": "The cloud-capp'd towers, the gorgeous palaces, The solemn temples, the great globe itself, Yea, all which it inherit, shall dissolve",
+   "stance": "Prospero holds that the whole world, like his insubstantial pageant, will dissolve and leave nothing behind.",
+   "position": "illusion",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Act 4, Scene 1, [633]",
+   "quote": "We are such stuff As dreams are made on, and our little life Is rounded with a sleep.",
+   "stance": "Prospero likens human life to a brief dream bounded on either side by sleep.",
+   "position": "vanity",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Act 4, Scene 1, [646]",
+   "quote": "A devil, a born devil, on whose nature Nurture can never stick; on whom my pains, Humanely taken, all, all lost",
+   "stance": "Prospero concludes that Caliban's inborn nature defeats all nurture, so that his humane teaching was wasted.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Act 4, Scene 1, [681]",
+   "quote": "Go, charge my goblins that they grind their joints With dry convulsions; shorten up their sinews With aged cramps",
+   "stance": "Prospero answers the conspirators' plot by having spirits hunt them and torment their bodies.",
+   "position": "retribution",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Act 5, Scene 1, [694]",
+   "quote": "Hast thou, which art but air, a touch, a feeling Of their afflictions, and shall not myself, One of their kind",
+   "stance": "Prompted by Ariel's pity, Prospero holds that sharing human kind and passion should move him to tenderness toward the afflicted.",
+   "position": "trained",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Act 5, Scene 1, [694]",
+   "quote": "Yet with my nobler reason 'gainst my fury Do I take part: the rarer action is In virtue than in vengeance",
+   "stance": "Prospero sides with reason against fury and judges forgiveness of the penitent nobler than revenge.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Act 5, Scene 1, [697]",
+   "quote": "But this rough magic I here abjure",
+   "stance": "Prospero, after recounting his art's command over sea, sky and graves, renounces it and vows to break his staff and drown his book.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Act 5, Scene 1, [700]",
+   "quote": "so their rising senses Begin to chase the ignorant fumes that mantle Their clearer reason.",
+   "stance": "Prospero describes recovery from enchantment as returning senses clearing away the fumes that cloud reason.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Act 5, Scene 1, [715]",
+   "quote": "I do forgive Thy rankest fault; all of them; and require My dukedom of thee",
+   "stance": "Prospero forgives his usurping brother's crimes while still requiring restitution of what was taken.",
+   "position": "mercy",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Act 5, Scene 1, [733]",
+   "quote": "How many goodly creatures are there here! How beauteous mankind is! O brave new world",
+   "stance": "Miranda, seeing many people for the first time, marvels at humanity's beauty, which Prospero tempers by remarking that it is new to her.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Act 5, Scene 1, [736]",
+   "quote": "Sir, she is mortal; But by immortal Providence she's mine.",
+   "stance": "Ferdinand attributes his finding and winning Miranda to divine Providence.",
+   "position": "providence",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Act 5, Scene 1, [739-741]",
+   "quote": "For it is you that have chalk'd forth the way Which brought us hither.",
+   "stance": "Gonzalo holds that the gods guided the whole voyage so that losses ended in marriage, restoration and self-recovery.",
+   "position": "providence",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Act 5, Scene 1, [741]",
+   "quote": "Prospero his dukedom In a poor isle; and all of us ourselves, When no man was his own.",
+   "stance": "Gonzalo sees the ordeal as having restored each person to himself after all had lost self-possession.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Act 5, Scene 1, [753]",
+   "quote": "there is in this business more than nature Was ever conduct of: some oracle Must rectify our knowledge.",
+   "stance": "Alonso holds that events beyond nature's workings cannot be understood without some oracle to correct human knowledge.",
+   "position": "revelation",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Act 5, Scene 1, [761]",
+   "quote": "this thing of darkness I Acknowledge mine.",
+   "stance": "Prospero accepts Caliban as his own, taking responsibility for the dark creature he has denounced.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Act 5, Scene 1, [774]",
+   "quote": "I'll be wise hereafter, And seek for grace. What a thrice-double ass Was I, to take this drunkard for a god",
+   "stance": "Caliban recognizes his folly in worshipping a drunkard and resolves to be wiser and seek pardon.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Act 5, Scene 1, [779]",
+   "quote": "And thence retire me to my Milan, where Every third thought shall be my grave.",
+   "stance": "Prospero means to spend his restored life in retirement with his mortality much in mind.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Act 5, Scene 1, [781]",
+   "quote": "then to the elements Be free, and fare thou well!",
+   "stance": "Prospero ends his mastery over Ariel by releasing the spirit to the elements as promised.",
+   "position": "emancipation",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Epilogue, [785]",
+   "quote": "And my ending is despair, Unless I be reliev'd by prayer, Which pierces so that it assaults Mercy itself",
+   "stance": "Prospero, stripped of his charms, asks the audience's prayer and indulgence to free him, as they themselves would wish to be pardoned.",
+   "position": "grace",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  }
+ ]
+}

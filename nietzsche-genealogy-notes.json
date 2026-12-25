@@ -1,0 +1,1756 @@
+{
+ "parts": 9,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "notes": [
+  {
+   "idea": "self",
+   "where": "Preface, 1, ¶22",
+   "quote": "We are unknown, we knowers, ourselves to ourselves: this has its own good reason. We have never searched for ourselves",
+   "stance": "Nietzsche holds that seekers of knowledge remain strangers to themselves, because their hearts are set on gathering knowledge rather than on their own lived experience.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Preface, 2, ¶26",
+   "quote": "Rather with the necessity with which a tree bears its fruit, so do our thoughts, our values, our Yes's and No's",
+   "stance": "Nietzsche holds that a philosopher's thoughts and values must grow connected from one will and one health, never in isolation.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Preface, 3, ¶28",
+   "quote": "Under what conditions did Man invent for himself those judgments of values, \"Good\" and \"Evil\"? _And what intrinsic value do they possess in themselves?_",
+   "stance": "Nietzsche rejects a supernatural origin of evil and asks under what historical conditions humans invented good and evil, and whether these values further or harm life.",
+   "position": "genealogy",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Preface, 5, ¶32",
+   "quote": "I realised that the morality of pity which spread wider and wider, and whose grip infected even philosophers with its disease",
+   "stance": "Against Schopenhauer, Nietzsche distrusts pity, self-denial and self-sacrifice as a turning of the will against life and a sinister symptom of European civilisation.",
+   "position": "revalued",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Preface, 5, ¶32",
+   "quote": "it was the route along which that civilisation slid on its way to--a new Buddhism?--a European Buddhism?--_Nihilism_?",
+   "stance": "Nietzsche warns that the morality of pity leads European civilisation toward a longing for nothingness, a European Buddhism or nihilism.",
+   "position": "nihilism",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Preface, 6, ¶34",
+   "quote": "we need a _critique_ of moral values, _the value of these values_ is for the first time to be called into question",
+   "stance": "Nietzsche demands that the worth of moral values themselves be questioned through knowledge of the conditions in which they grew and changed.",
+   "position": "genealogy",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Preface, 6, ¶34",
+   "quote": "So that morality would really be saddled with the guilt, if the _maximum potentiality of the power and splendour_ of the human species were never to be attained?",
+   "stance": "Nietzsche suggests that the prized \"good man\" may be a symptom of regression, so that morality itself could prevent humanity's highest flourishing.",
+   "position": "doubted",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Preface, 7, ¶36",
+   "quote": "grey, by which I mean authentic facts capable of definite proof and having actually existed",
+   "stance": "Nietzsche holds that a genealogy of morals must decipher the documented record of morality as actually lived, not spin English hypotheses into the blue.",
+   "position": "inquiry",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "First Essay, 1, ¶44",
+   "quote": "have specifically trained themselves to sacrifice what is desirable to what is true, any truth in fact, even the simple, bitter, ugly, repulsive",
+   "stance": "Nietzsche wishes that investigators of morality be brave enough to prefer truth to what is desirable, however ugly or immoral the truth.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "First Essay, 2, ¶47",
+   "quote": "the judgment \"good\" did not originate among those to whom goodness was shown. Much rather has it been the good themselves",
+   "stance": "Nietzsche argues that \"good\" was coined not by beneficiaries of useful acts but by the noble and powerful, naming themselves in contrast to the low.",
+   "position": "genealogy",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "First Essay, 2, ¶47",
+   "quote": "It was out of this pathos of distance that they first arrogated the right to create values for their own profit",
+   "stance": "Nietzsche holds that a higher ruling caste's sense of distance from a lower one is what created values and the antithesis of good and bad.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "First Essay, 2, ¶48",
+   "quote": "it is permissible to look upon language itself as the expression of the power of the masters",
+   "stance": "Nietzsche suggests that naming is a right of masters, who take possession of things by sealing them with words.",
+   "position": "power",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "First Essay, 4, ¶52",
+   "quote": "everywhere \"aristocrat,\" \"noble\" (in the social sense), is the root idea, out of which have necessarily developed \"good\"",
+   "stance": "Nietzsche argues from etymology that words for good grew from social nobility, and words for bad from plebeian lowness.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "First Essay, 4, ¶52",
+   "quote": "the retarding influence exercised in the modern world by democratic prejudice in the sphere of all questions of origin",
+   "stance": "Nietzsche charges that democratic prejudice and modern plebeianism obstruct inquiry into origins, even in ethics, history and natural science.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "First Essay, 5, ¶54",
+   "quote": "Who can guarantee that modern democracy, still more modern anarchy",
+   "stance": "Nietzsche ties noble and base to fair conquerors and dark subject peoples, and speculates that democracy and socialism mark a reversion to the conquered race.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "First Essay, 5, ¶54",
+   "quote": "Bonus accordingly as the man of discord, of variance, \"entzweiung\" (_duo_), as the warrior",
+   "stance": "Nietzsche conjectures that the noble conception of the good man was at root that of the warrior, as in ancient Rome.",
+   "position": "warrior",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "First Essay, 6, ¶57",
+   "quote": "it has proved itself in its effects a hundred times more dangerous than the disease, from which it should have been the deliverer",
+   "stance": "Nietzsche holds that priestly aristocracies are morbid, and that their cures of fasting, continence and war on the senses have sickened humanity further.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "First Essay, 6, ¶57",
+   "quote": "it is on the soil of this _essentially dangerous_ form of human society, the sacerdotal form, that man really becomes for the first time an _interesting animal_",
+   "stance": "Nietzsche holds that under priestly society the human soul first gained depth and became evil, which raised man above other animals.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "First Essay, section 7, para 59",
+   "quote": "The knightly-aristocratic \"values\" are based on a careful cult of the physical, on a flowering, rich, and even effervescing healthiness",
+   "stance": "Nietzsche holds that knightly aristocratic values rest on overflowing bodily health, war, adventure and free, joyous action.",
+   "position": "warrior",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "First Essay, section 7, para 59",
+   "quote": "the wretched are alone the good; the poor, the weak, the lowly, are alone the good",
+   "stance": "Nietzsche argues that the Jews, as a priestly nation, inverted the aristocratic equation of good with noble and happy, as an act of revenge.",
+   "position": "genealogy",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "First Essay, section 8, para 61",
+   "quote": "This love grew out of that hate, as its crown, as its triumphant crown, circling wider and wider",
+   "stance": "Nietzsche claims that Christian love is not the negation of Jewish hatred and revenge but grew out of it and pursues the same goal.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "First Essay, section 9, para 63",
+   "quote": "It is the Church which repels us, not its poison--apart from the Church we like the poison.",
+   "stance": "A democratic freethinker answering Nietzsche says the Church now hinders the triumph of slave morality, which moderns welcome without the Church.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "First Essay, section 10, para 65",
+   "quote": "The revolt of the slaves in morals begins in the very principle of _resentment_ becoming creative and giving birth to values",
+   "stance": "Nietzsche holds that slave morality is born of reactive resentment that says no to what is outside, while noble morality springs from self-affirmation.",
+   "position": "genealogy",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "First Essay, section 10, para 66",
+   "quote": "they were too wise to dissociate happiness from action--activity becomes in their minds necessarily counted as happiness",
+   "stance": "Nietzsche contrasts the noble happiness found in exuberant action with the passive, narcotic peace that the weak call happiness.",
+   "position": "activity",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "First Essay, section 10, para 66",
+   "quote": "A race of such _resentful_ men will of necessity eventually prove more _prudent_ than any aristocratic race",
+   "stance": "Nietzsche holds that prudence is a condition of existence for the resentful but only a secondary luxury for nobles, who rely on sure instinct.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "First Essay, section 10, para 66",
+   "quote": "a superfluity of moulding plastic force, that heals completely and produces forgetfulness",
+   "stance": "Nietzsche treats the capacity to forget injuries and misfortunes as a sign of strong, full natures, unlike the resentful who never forget.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "First Essay, section 10, para 66",
+   "quote": "What respect for his enemies is found, forsooth, in an aristocratic man--and such a reverence is already a bridge to love!",
+   "stance": "Nietzsche holds that real love of enemies is possible, if at all, only in noble natures who honour their enemies.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "First Essay, section 11, para 68",
+   "quote": "kept so rigorously in bounds through convention, respect, custom, and gratitude, though much more through mutual vigilance and jealousy",
+   "stance": "Nietzsche holds that custom restrains nobles only among their peers, and outside that circle they revert to beasts of prey.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "First Essay, section 11, para 68",
+   "quote": "It is impossible not to recognise at the core of all these aristocratic races the beast of prey",
+   "stance": "Nietzsche holds that a beast of prey lies at the core of noble peoples and periodically has to break loose.",
+   "position": "beast-within",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "First Essay, section 11, para 68",
+   "quote": "these descendants of all European and non-European slavery, especially of the pre-Aryan population--these people, I say, represent the _decline_ of humanity!",
+   "stance": "Nietzsche rejects the view that taming man is civilisation's achievement, calling the triumph of resentful instincts a decline of humanity and an argument against civilisation.",
+   "position": "corrupts",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "First Essay, section 12, para 70",
+   "quote": "in losing the fear of man, we have also lost the hope in man, yea, the will to be man",
+   "stance": "Nietzsche holds that the levelling of European man into a tame mediocrity is the greatest peril, making man wearisome to himself.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "First Essay, section 12, para 70",
+   "quote": "What is present-day Nihilism if it is not _that_?--We are tired of _man_.",
+   "stance": "Nietzsche identifies present-day nihilism with weariness at the sight of a diminished humanity.",
+   "position": "nihilism",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "First Essay, section 13, para 72",
+   "quote": "there is no \"being\" behind doing, working, becoming; \"the doer\" is a mere appanage to the action. The action is everything.",
+   "stance": "Nietzsche denies any substratum behind activity, holding that a quantum of force is nothing but its acting.",
+   "position": "becoming",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "First Essay, section 13, para 72",
+   "quote": "Our whole science is still, in spite of all its coldness, of all its freedom from passion, a dupe of the tricks of language",
+   "stance": "Nietzsche argues that grammar misleads popular morality and science into positing subjects behind actions and causes.",
+   "position": "abuse",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "First Essay, section 13, para 72",
+   "quote": "that superstitious changeling \"the subject\" (the atom, to give another instance, is such a changeling",
+   "stance": "Nietzsche holds that the subject is a superstitious fiction produced by language.",
+   "position": "bundle",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "First Essay, section 13, para 72",
+   "quote": "This kind of man finds the belief in a neutral, free-choosing \"subject\" _necessary_ from an instinct of self-preservation",
+   "stance": "Nietzsche holds that belief in a free-choosing subject is a self-deception letting the weak blame the strong and count their weakness as merit.",
+   "position": "denied",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "First Essay, section 14, para 78",
+   "quote": "the impotence which requites not, is turned to 'goodness,' craven baseness to meekness, submission to those whom one hates, to obedience",
+   "stance": "Nietzsche's imagined observer of the ideal-workshop reports that Christian virtues are weakness renamed as merit.",
+   "position": "revalued",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "First Essay, section 14, para 84",
+   "quote": "what they demand they call not revenge but 'the triumph of _righteousness_'; what they hate is not their enemy",
+   "stance": "Nietzsche's observer unmasks the righteousness of the resentful, including their hope in God's judgment, as disguised revenge.",
+   "position": "unmasked",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "First Essay, section 15, para 89",
+   "quote": "at any rate the following inscription would have a much better right to stand over the gate of the Christian Paradise",
+   "stance": "Nietzsche argues, citing Aquinas and Tertullian, that Christian hopes of heaven and the damned's torments express eternal hatred and revenge.",
+   "position": "divine",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "First Essay, 16, par. 91",
+   "quote": "The two _opposing values_, \"good and bad,\" \"good and evil,\" have fought a dreadful, thousand-year fight in the world",
+   "stance": "Nietzsche holds that two rival valuations, noble and resentful, have struggled through history and that higher natures are now their battleground.",
+   "position": "genealogy",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "First Essay, 16, par. 92",
+   "quote": "the last political aristocracy that existed in Europe, that of the _French_ seventeenth and eighteenth centuries, broke into pieces beneath the instincts of a resentful populace",
+   "stance": "Nietzsche presents the French Revolution as resentment's victory over aristocratic values, answered by Napoleon as the aristocratic ideal incarnate.",
+   "position": "critique",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "First Essay, 17, par. 94",
+   "quote": "that dangerous motto which is inscribed on the body of my last book: _Beyond Good and Evil_--at any rate that is not the same",
+   "stance": "Nietzsche says that going beyond good and evil does not mean going beyond good and bad.",
+   "position": "beyond",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "First Essay, 17, Note, par. 97",
+   "quote": "the future task of the philosopher; this task being understood to mean, that he must solve the problem of _value_",
+   "stance": "Nietzsche holds that the sciences, including physiology and medicine, must prepare the philosopher's task of ranking values.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Second Essay, 1, par. 100",
+   "quote": "Forgetfulness is no mere _vis inertiæ_, as the superficial believe, rather is it a power of obstruction, active",
+   "stance": "Nietzsche argues that forgetting is an active power of health, against which man has bred a memory of the will so that he can promise.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Second Essay, 2, par. 102",
+   "quote": "man, with the help of the morality of customs and of social strait-waistcoats, was _made_ genuinely calculable.",
+   "stance": "Nietzsche holds that the long prehistoric morality of custom, however harsh and stupid, made humans regular enough to keep promises.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Second Essay, 2, par. 102",
+   "quote": "the man of the personal, long, and independent will, _competent to promise_, and we find in him a proud consciousness",
+   "stance": "Nietzsche presents free will as the late achievement of the sovereign individual who can stand surety for his own future, not a universal endowment.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Second Essay, 2, par. 102",
+   "quote": "the autonomous \"super-moral\" individual (for \"autonomous\" and \"moral\" are mutually-exclusive terms)",
+   "stance": "Nietzsche holds that the autonomous individual has outgrown customary morality and is bound by his own word and responsibility.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Second Essay, 3, par. 104",
+   "quote": "Something is burnt in so as to remain in his memory: only that which never stops _hurting_ remains in his memory.",
+   "stance": "Nietzsche argues that lasting memory of social rules was produced through pain, cruel punishments and ascetic practice.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Second Essay, 3, par. 104",
+   "quote": "the most cruel rituals of all the religious cults (for all religions are really at bottom systems of cruelty)",
+   "stance": "Nietzsche asserts that religions are at bottom systems of cruelty, rooted in the use of pain to fix memory.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Second Essay, 3, par. 104",
+   "quote": "how dear is the price that they have exacted! How much blood and cruelty is the foundation of all \"good things\"!",
+   "stance": "Nietzsche holds that reason and self-mastery were acquired at the cost of blood and cruelty.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Second Essay, 4, par. 107",
+   "quote": "punishment was _never_ based on the responsibility of the evil-doer for his action",
+   "stance": "Nietzsche argues that early punishment was anger at an injury, limited by the idea that pain could pay an equivalent, not a response to free guilt.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Second Essay, 4, par. 107",
+   "quote": "this idea of an equivalency between injury and pain? I have already revealed its origin, in the contractual relationship between _creditor_ and _ower_",
+   "stance": "Nietzsche traces the equivalence of injury and penalty to the contract of creditor and debtor and to early trade.",
+   "position": "contract",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Second Essay, 5, par. 109",
+   "quote": "The compensation consequently consists in a claim on cruelty and a right to draw thereon.",
+   "stance": "Nietzsche holds that punishment repaid a creditor by granting him the pleasure of inflicting suffering and of sharing the masters' rights.",
+   "position": "retribution",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Second Essay, 6, par. 111",
+   "quote": "the cradle of the whole moral world of the ideas of \"guilt,\" \"conscience,\" \"duty,\" the \"sacredness of duty,\"",
+   "stance": "Nietzsche holds that duty and guilt were born in creditor law soaked in blood, and that even Kant's imperative smells of cruelty.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Second Essay, 6, par. 111",
+   "quote": "The sight of suffering does one good, the infliction of suffering does one more good",
+   "stance": "Nietzsche maintains that cruelty was a chief joy of ancient humanity and persists in refined form through higher civilisation.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Second Essay, 7, par. 113",
+   "quote": "the diseased refinement and moralisation, thanks to which the \"animal man\" has at last learnt to be ashamed of all his instincts",
+   "stance": "Nietzsche argues that moralised shame at the instincts, not suffering itself, breeds pessimism and disgust with life.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Second Essay, 7, par. 114",
+   "quote": "What really raises one's indignation against suffering is not suffering intrinsically, but the senselessness of suffering",
+   "stance": "Nietzsche holds that what people cannot bear is meaningless suffering, which Christianity and ancient belief each gave a meaning.",
+   "position": "meaning",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Second Essay, 7, par. 114",
+   "quote": "Pain has _not_ the same effect with negroes.",
+   "stance": "Nietzsche asserts a racial difference in sensitivity to pain, treating Black people as representatives of prehistoric man.",
+   "position": "dehumanize",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Second Essay, 7, par. 114",
+   "quote": "The gods conceived as friends of spectacles of cruelty--oh how far does this primeval conception extend even nowadays",
+   "stance": "Nietzsche argues that gods were invented as spectators who give suffering a meaning, for the Greeks as later for Christians.",
+   "position": "projection",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Second Essay, 7, par. 114",
+   "quote": "the invention of \"free will,\" of the absolute spontaneity of man in good and evil",
+   "stance": "Nietzsche suggests that philosophers invented free will to keep the gods' interest in the human moral spectacle inexhaustible.",
+   "position": "denied",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Second Essay, section 7, par. 115",
+   "quote": "A world thought out on completely deterministic lines would be easily guessed by the gods, and would consequently soon bore them",
+   "stance": "Nietzsche suggests that philosophers gave their gods a free-will world so that these divine spectators would have a novel, unpredictable drama to watch.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Second Essay, section 8, par. 117",
+   "quote": "man denoted himself as the being who measures values, who values and measures, as the \"assessing\" animal _par excellence_.",
+   "stance": "Nietzsche holds that man's sense of himself and his superiority arose from pricing, measuring and exchanging between creditor and debtor, the oldest form of thinking.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Second Essay, section 8, par. 117",
+   "quote": "Justice in this initial phase is the goodwill among people of about equal power to come to terms with each other",
+   "stance": "Nietzsche traces justice to settlement among rough equals in power, who also compel the weaker to settle among themselves.",
+   "position": "contract",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Second Essay, section 9, par. 119",
+   "quote": "the community stands to its members in that important and radical relationship of creditor to his \"owers.\"",
+   "stance": "Nietzsche holds that the community is its members' creditor, giving protection for pledges and casting the lawbreaker out as a defaulting debtor.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Second Essay, section 9, par. 119",
+   "quote": "Punishment is in this stage of civilisation simply the copy, the mimic, of the normal treatment of the hated, disdained, and conquered enemy",
+   "stance": "Nietzsche holds that early punishment treats the offender, a debtor who attacks his creditor, as a conquered enemy stripped of rights and mercy.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Second Essay, section 10, par. 121",
+   "quote": "The self-destruction of Justice! we know the pretty name it calls itself--_Grace!_ it remains, as is obvious, the privilege of the strongest",
+   "stance": "Nietzsche argues that as a community grows powerful its penal law softens, until justice overcomes itself in mercy, a luxury of the strong.",
+   "position": "mercy",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Second Essay, section 11, par. 123",
+   "quote": "the _last_ sphere conquered by the spirit of justice is the sphere of the feeling of reaction!",
+   "stance": "Against Dühring, Nietzsche denies that justice springs from resentment and holds that the active, aggressive man stands far nearer to it than the reactive man.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Essay, section 11, par. 123",
+   "quote": "judged historically law in the world represents the very war _against_ the reactive feelings",
+   "stance": "Nietzsche holds that law is imposed by a stronger power to curb vindictiveness and to train people to judge deeds impersonally.",
+   "position": "command",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Second Essay, section 11, par. 123",
+   "quote": "To talk of intrinsic right and intrinsic wrong is absolutely non-sensical; intrinsically, an injury, an oppression, an exploitation, an annihilation can be nothing wrong",
+   "stance": "Nietzsche denies intrinsic right and wrong: they exist only once law is founded, since life itself works by injuring and exploiting.",
+   "position": "beyond",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Second Essay, section 11, par. 123",
+   "quote": "treating every will as equal with every other will, would be a principle _hostile to life_, a destroyer and dissolver of man",
+   "stance": "Nietzsche rejects a universal legal order that treats all wills as equal and ends struggle, calling it hostile to life and a step towards nothingness.",
+   "position": "levelling",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Second Essay, section 12, par. 125",
+   "quote": "The origin of the existence of a thing and its final utility, its practical application and incorporation in a system of ends, are _toto cœlo_ opposed",
+   "stance": "Nietzsche's historical method holds that a thing's origin and its later purpose are distinct, since stronger powers repeatedly seize and reinterpret it.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Second Essay, section 12, par. 125",
+   "quote": "all ends and all utilities are only _signs_ that a Will to Power has mastered a less powerful force",
+   "stance": "Nietzsche rejects explaining a thing's origin by its final cause: purposes are meanings stamped on it later by a mastering will to power.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "evolution",
+   "where": "Second Essay, section 12, par. 125",
+   "quote": "life itself has been defined (by Herbert Spencer) as an increasingly effective internal adaptation to external circumstances. This definition, however, fails to realise the real essence of life",
+   "stance": "Nietzsche rejects adaptation as the key to life, holding that active, form-giving will to power comes first and adaptation only follows.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Second Essay, section 12, par. 125",
+   "quote": "humanity as a mass sacrificed to the prosperity of the one _stronger_ species of Man--that _would be_ a progress.",
+   "stance": "Nietzsche holds that evolution is no straight advance to a goal, and that progress means greater power bought by sacrificing many lesser powers.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Second Essay, section 13, par. 127",
+   "quote": "all ideas, in which a whole process is promiscuously comprehended, elude definition; it is only that which has no history, which can be defined.",
+   "stance": "Nietzsche holds that concepts such as punishment, which condense a long history of meanings, cannot be defined.",
+   "position": "limits",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Second Essay, section 13, par. 127",
+   "quote": "the procedure itself is something older and earlier than its utilisation in punishment",
+   "stance": "Nietzsche separates punishment's enduring procedure from its fluid meanings, listing many diverse and even opposed ends it has served.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Second Essay, section 14, par. 129",
+   "quote": "Speaking generally, punishment hardens and numbs, it produces concentration, it sharpens the consciousness of alienation, it strengthens the power of resistance.",
+   "stance": "Nietzsche denies that punishment awakens guilt or remorse, arguing that it actually retarded the growth of the consciousness of guilt.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Second Essay, section 15, par. 131",
+   "quote": "so it is that punishment _tames_ man, but does not make him \"better\"",
+   "stance": "Nietzsche holds that punishment increases fear, cunning, memory and prudence, taming people without morally improving them.",
+   "position": "deterrence",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Second Essay, section 15, par. 131",
+   "quote": "\"A sadness accompanied by the recollection of a past event which has turned out contrary to all expectation\"",
+   "stance": "Nietzsche cites Spinoza's account of remorse as disappointed expectation, which matches how offenders long felt: something went wrong, not that they ought not to have done it.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Second Essay, section 16, par. 134",
+   "quote": "All instincts which do not find a vent without, _turn inwards_--this is what I mean by the growing \"internalisation\" of man",
+   "stance": "Nietzsche holds that the soul and the inner world grew as instincts blocked by social order turned inward.",
+   "position": "psyche",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Second Essay, section 16, par. 134",
+   "quote": "the turning all these instincts against their own possessors: this is the origin of the \"bad conscience.\"",
+   "stance": "Nietzsche's hypothesis is that bad conscience is an illness born when the instincts of cruelty and freedom, penned in by society, attacked their owner.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Second Essay, section 16, par. 134",
+   "quote": "the suffering of man from the disease called man, as the result of a violent breaking from his animal past",
+   "stance": "Nietzsche holds that man suffers from a violent break with his animal instincts, yet this inward conflict makes him a promise and a bridge rather than an end.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Second Essay, section 17, par. 137",
+   "quote": "That fantastic theory that makes it begin with a contract is, I think, disposed of.",
+   "stance": "Nietzsche holds that the state began not in contract but as the violent tyranny of a conquering warrior race that moulded a formless population.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Second Essay, section 17, par. 137",
+   "quote": "this instinct of freedom forced back, trodden back, imprisoned within itself, and finally only able to find vent and relief in itself",
+   "stance": "Nietzsche holds that bad conscience is the instinct of freedom driven underground by conquerors and turned upon itself.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Second Essay, section 18, par. 138",
+   "quote": "it is, I repeat, that identical _instinct of freedom_ (to use my own language, the will to power)",
+   "stance": "Nietzsche holds that bad conscience is the will to power turned inward, shaping and tyrannising man's own animal self instead of other people.",
+   "position": "power",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Second Essay, section 18, par. 138",
+   "quote": "What would beauty be, forsooth, if its contradiction had not first been presented to consciousness",
+   "stance": "Nietzsche suggests that self-cruelty and the awareness of one's own ugliness may first have given birth to beauty and ideals.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Second Essay, section 18, par. 138",
+   "quote": "it is only the bad conscience, only the will for self-abuse, that provides the necessary conditions for the existence of altruism",
+   "stance": "Nietzsche traces the moral value of selflessness to bad conscience and to delight in cruelty against oneself.",
+   "position": "genealogy",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Second Essay, section 19, par. 140",
+   "quote": "the ancestor becomes at last necessarily transfigured into a _god_. Perhaps this is the very origin of the gods",
+   "stance": "Nietzsche proposes that gods arose from fear of ancestors, to whom a tribe felt a debt that grew with its own power.",
+   "position": "projection",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Second Essay, section 19, par. 140",
+   "quote": "that the race _persists_ at all--and that this has to be _paid back_ to them by sacrifices and services",
+   "stance": "Nietzsche explains primitive sacrifice and festival as repayment of a legal debt owed by the living to their ancestors.",
+   "position": "sacrifice",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Second Essay, section 20, par. 142",
+   "quote": "Progress towards universal empires invariably means progress towards universal deities; despotism, with its subjugation of the independent nobility",
+   "stance": "Nietzsche holds that universal empire and despotism prepare the way for universal gods and monotheism.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Second Essay, section 20, par. 142",
+   "quote": "the complete and eventual triumph of atheism freeing mankind from all this feeling of obligation to their origin",
+   "stance": "Nietzsche entertains the prospect that atheism's triumph could free humanity from guilt-debt and bring a second innocence, a hope he then complicates.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Second Essay, section 21, par. 144",
+   "quote": "there becomes conceived the idea of the impossibility of paying the penalty, the thought of its inexpiability",
+   "stance": "Nietzsche argues that moralised debt turns unpayable, producing the idea of eternal punishment.",
+   "position": "divine",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Second Essay, section 21, par. 144",
+   "quote": "God personally immolating himself for the debt of man, God paying himself personally out of a pound of his own flesh",
+   "stance": "Nietzsche presents Christian redemption as a paradoxical stroke of genius giving only temporary relief to a humanity tortured by unpayable debt.",
+   "position": "grace",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Second Essay, section 22, par. 146",
+   "quote": "Owing something to _God_: this thought becomes his instrument of torture.",
+   "stance": "Nietzsche holds that guilt before God is self-cruelty that reinterprets man's animal instincts as rebellion, a ghastly disease.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Second Essay, section 22, par. 146",
+   "quote": "that inverted cruelty of the animal man, who, turned subjective and scared into introspection",
+   "stance": "Nietzsche holds that the animal man, caged by the state, turned its blocked urge to hurt against itself.",
+   "position": "beast-within",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Second Essay, section 23, par. 148",
+   "quote": "there exist nobler methods of utilising the invention of gods than in this self-crucifixion and self-degradation of man",
+   "stance": "Nietzsche contrasts the Greek gods, who mirrored noble men and warded off bad conscience, with the Christian God who deepens it.",
+   "position": "projection",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Second Essay, section 23, par. 150",
+   "quote": "\"folly,\" \"imprudence,\" \"a little brain disturbance,\" and nothing more, are what the Greeks",
+   "stance": "Nietzsche reports that noble Greeks ascribed evil deeds to folly or divine infatuation, not sin, letting the gods bear the guilt.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Second Essay, section 24, par. 152",
+   "quote": "to affiliate to the \"bad conscience\" all those _unnatural_ proclivities, all those transcendental aspirations",
+   "stance": "Nietzsche proposes reversing inherited valuation so that bad conscience attaches to anti-natural ideals rather than natural instincts.",
+   "position": "revalued",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Second Essay, section 24, par. 153",
+   "quote": "he can at once bring about by these means the _redemption_ of this reality; its redemption from the curse",
+   "stance": "Nietzsche foretells a future creative spirit who will redeem reality from the old ideal and from nihilism.",
+   "position": "earthly",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Third Essay, section 1, par. 165",
+   "quote": "_horror vacui: he needs a goal_--and he will sooner will nothingness than not will at all.",
+   "stance": "Nietzsche holds that the power of the ascetic ideal shows the human will needs a goal, even if that goal is nothingness.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Third Essay, section 2, par. 167",
+   "quote": "there is no necessary antithesis between chastity and sensuality: every good marriage, every authentic heart-felt love transcends this antithesis",
+   "stance": "Nietzsche holds that chastity and sensuality need not be opposed, and that sound natures find their tension a further charm of life.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Third Essay, section 4, par. 171",
+   "quote": "it is certainly best to separate an artist from his work so completely that he cannot be taken as seriously",
+   "stance": "Nietzsche holds that the artist is only the soil of the work and is forever separated from the reality he represents.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Third Essay, section 5, par. 173",
+   "quote": "At all times they have played the valet of some morality, philosophy, or religion",
+   "stance": "Nietzsche claims artists never stand alone and always lean on an outside authority, so their ascetic ideals mean little.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Third Essay, section 6, par. 175",
+   "quote": "Kant, just like other philosophers, instead of envisaging the æsthetic problem from the standpoint of the experiences of the artist",
+   "stance": "Nietzsche rejects Kant's disinterested, spectator-based account of beauty and favours Stendhal's view that beauty promises happiness and excites the will.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Third Essay, section 6, par. 175",
+   "quote": "We get now, at any rate, a first hint; he wishes to escape _from a torture_.",
+   "stance": "Nietzsche suggests that a philosopher such as Schopenhauer honours ascetic ideals out of a personal need to escape the torment of will.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Third Essay, section 7, par. 177",
+   "quote": "he does not thereby deny \"existence,\" he rather affirms thereby _his_ existence and _only_ his existence",
+   "stance": "Nietzsche holds that the philosopher favours the ascetic ideal as the optimum condition for bold intellectual work, affirming his own existence rather than denying life.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Third Essay, section 7, par. 177",
+   "quote": "Every animal, including la bête philosophe, strives instinctively after an _optimum_ of favourable conditions, under which he can let his whole strength have play",
+   "stance": "Nietzsche holds that every animal, philosophers included, strives for conditions that maximize its feeling of power and action, not its happiness.",
+   "position": "will",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Third Essay, section 8, par. 179",
+   "quote": "but as the most essential and natural conditions of their _best_ existence, their _finest_ fruitfulness.",
+   "stance": "Nietzsche argues that poverty, humility and chastity in creative spirits are not virtues but the conditions their dominant instinct demands for fruitfulness.",
+   "position": "revalued",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Third Essay, section 8, par. 179",
+   "quote": "sensuality is not removed by the approach of the æsthetic state, as Schopenhauer believed, but merely becomes transfigured",
+   "stance": "Against Schopenhauer, Nietzsche suggests that the aesthetic state does not abolish sensuality but transfigures it.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Third Essay, section 9, par. 181",
+   "quote": "\"Hybris\" is our whole attitude to nature nowadays, our violation of nature with the help of machinery",
+   "stance": "Nietzsche observes that the modern power we pride ourselves on, over nature, God and ourselves, would by older standards be hubris and godlessness.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Third Essay, section 9, par. 183",
+   "quote": "those immense periods of the 'Morality of Custom,' which lie at the beginning of the 'world's history,' constituting as they do the real decisive historical principle",
+   "stance": "Nietzsche, quoting his Dawn of Day, holds that the long ages of the morality of custom, when change counted as immoral, fixed humanity's character.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Third Essay, section 9, par. 183",
+   "quote": "Law was long a _vetitum_, a blasphemy, an innovation; it was introduced with force, like a force, to which men only submitted with a sense of personal shame.",
+   "stance": "Nietzsche holds that law, now honoured, was first imposed by force and felt as shameful by noble races giving up the vendetta.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Third Essay, section 9, par. 182",
+   "quote": "All good things were once bad things; from every original sin has grown an original virtue.",
+   "stance": "Nietzsche holds that what is now valued as good was once condemned, so values have reversed over history.",
+   "position": "genealogy",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Third Essay, section 10, par. 185",
+   "quote": "philosophy would have been _absolutely impossible_ in the world without an ascetic cloak and dress, without an ascetic self-misunderstanding.",
+   "stance": "Nietzsche argues that philosophy could first survive only by disguising itself in the priestly ascetic ideal and believing in the disguise.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Third Essay, section 11, par. 188",
+   "quote": "For an ascetic life is a self-contradiction: here rules resentment without parallel",
+   "stance": "Nietzsche describes the ascetic life as life turned resentfully against its own deepest conditions, using power to dam the sources of power.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Third Essay, section 12, par. 190",
+   "quote": "There is only a seeing from a perspective, only a \"knowing\" from a perspective",
+   "stance": "Nietzsche rejects a pure will-less subject of knowledge and holds that objectivity grows with the number of perspectives and emotions brought to bear.",
+   "position": "construct",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Third Essay, section 12, par. 190",
+   "quote": "the switching off of the emotions all and sundry, granted that we could do so, what! would not that be called intellectual castration?",
+   "stance": "Nietzsche holds that removing will and emotion from knowing would cripple the intellect rather than purify it.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Third Essay, section 12, par. 190",
+   "quote": "_there is_ a domain of truth and of life, but reason is specially _excluded_ therefrom",
+   "stance": "Nietzsche presents the denial of reason's access to truth, traces of which remain in Kant, as ascetic cruelty turned against reason itself.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Third Essay, section 13, par. 192",
+   "quote": "_the ascetic ideal springs from the prophylactic and self-preservative instincts which mark a decadent life_",
+   "stance": "Nietzsche argues that the seeming denial of life is really a device by which a declining life preserves itself.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Third Essay, section 13, par. 192",
+   "quote": "For man is more diseased, more uncertain, more changeable, more unstable than any other animal, there is no doubt of it",
+   "stance": "Nietzsche holds that man is the sick animal precisely because he is the most daring, restless and self-experimenting one.",
+   "position": "self-making",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Third Essay, section 14, par. 194",
+   "quote": "the maximum of monstrousness would immediately come into the world--the \"last will\" of man, his will for nothingness, Nihilism.",
+   "stance": "Nietzsche warns that great nausea at man joined with great pity for man would breed a will to nothingness.",
+   "position": "nihilism",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Third Essay, section 14, par. 194",
+   "quote": "They have taken a lease of virtue absolutely for themselves, have these weaklings and wretched invalids",
+   "stance": "Nietzsche charges that the sick counterfeit virtue and righteousness to mask hatred and revenge against the healthy.",
+   "position": "hypocrisy",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Third Essay, section 14, par. 194",
+   "quote": "The _sick_ are the great danger of man, _not_ the evil, _not_ the \"beasts of prey.\"",
+   "stance": "Nietzsche holds that the resentful sick, not the fierce, threaten humanity, so the healthy must be kept apart from them.",
+   "position": "class",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Third Essay, section 7, par. 177",
+   "quote": "A married philosopher belongs to _comedy_, that is my rule",
+   "stance": "Nietzsche holds that marriage is a fatal hindrance to the philosopher's optimum, so great philosophers shun it.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Third Essay, section 14, [195]",
+   "quote": "The sick man's will to represent _some_ form or other of superiority, his instinct for crooked paths, which lead to a tyranny over the healthy",
+   "stance": "Nietzsche holds that will to power works even in the weakest, who seek tyranny over the healthy by devious means such as moral indignation.",
+   "position": "will",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Third Essay, section 14, [195]",
+   "quote": "there could not possibly be a greater and more fatal misunderstanding than that of the happy, the fit, the strong in body and soul, beginning in this way to doubt their right to happiness.",
+   "stance": "Nietzsche insists the fortunate must not be shamed by others' misery into doubting their right to happiness.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Third Essay, section 14, [195]",
+   "quote": "the higher must not degrade itself to be the tool of the lower, the pathos of distance must to all eternity keep their missions also separate.",
+   "stance": "Nietzsche asserts a rank order between the healthy and the sick, whose tasks must be kept apart and whose claims are unequal.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Third Essay, section 15, [197]",
+   "quote": "He brings with him, doubtless, salve and balsam; but before he can play the physician he must first wound",
+   "stance": "The ascetic priest is a sick healer of the sick herd who soothes pain while poisoning the wound he himself makes.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Third Essay, section 15, [197]",
+   "quote": "the real physiological cause of resentment, revenge, and their family is to be found--that is, in a demand for the _deadening of pain through emotion_",
+   "stance": "Nietzsche argues that resentment is not a defensive reflex but a craving to numb pain by a more violent emotion directed at a culprit.",
+   "position": "bodily",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Third Essay, section 15, [197]",
+   "quote": "Every sufferer, in fact, searches instinctively for a cause of his suffering; to put it more exactly, a doer",
+   "stance": "Sufferers instinctively seek a responsible agent to blame so that they can discharge their emotions on it and dull their pain.",
+   "position": "meaning",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Third Essay, section 15, [197]",
+   "quote": "thou thyself art that some one, it is all the fault of thyself alone",
+   "stance": "Nietzsche argues that the priest turns resentment back on the sufferer by teaching him, falsely, that he is to blame for his own suffering.",
+   "position": "invention",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Third Essay, section 16, [200]",
+   "quote": "\"sinfulness\" in man is not an actual fact, but rather merely the interpretation of a fact, of a physiological discomfort",
+   "stance": "Nietzsche takes sinfulness to be only a moral-religious interpretation of bodily discomfort, so that feeling guilty proves no guilt.",
+   "position": "invention",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Third Essay, section 16, [200]",
+   "quote": "the cause is, speaking crudely, to be found _not_ in his \"soul\" but more probably in his stomach",
+   "stance": "Nietzsche treats pain of the soul as an unscientific name for physiological indigestion of experience, while saying one can hold this and still oppose materialism.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Third Essay, section 17, [202]",
+   "quote": "all religions are mainly concerned with fighting a certain fatigue and heaviness that has infected everything.",
+   "stance": "Nietzsche defines religion as moral-psychological treatment of a widespread physiological depression whose bodily causes go unrecognised, with Christianity a treasury of consolations.",
+   "position": "opium",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberation",
+   "where": "Third Essay, section 17, [204]",
+   "quote": "The hypnotic sensation of nothingness, the peace of deepest sleep, anæsthesia in short––that is what passes with the sufferers and the absolutely depressed for, forsooth, their supreme good",
+   "stance": "Nietzsche reads Indian and Christian redemption and mystical union as self-hypnosis giving the depressed an anaesthetic peace they take for the highest good.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Third Essay, section 17, [204]",
+   "quote": "according to the same logic of the feelings, nothingness is in all pessimistic religions called God",
+   "stance": "Nietzsche holds that pessimistic religions prize nothingness as something positive and name it God.",
+   "position": "nihilism",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Third Essay, section 17, [204]",
+   "quote": "Neither in the Indian nor in the Christian doctrine is this \"Redemption\" regarded as attainable by means of virtue and moral improvement",
+   "stance": "Nietzsche credits the great religions with the realism of placing redemption beyond good, evil and moral merit.",
+   "position": "beyond",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Third Essay, section 18, [206]",
+   "quote": "The alleviation consists in the attention of the sufferer being absolutely diverted from suffering, in the incessant monopoly of the consciousness by action",
+   "stance": "Nietzsche holds that the so-called blessing of work is mechanical activity that relieves suffering by crowding it out of consciousness, a method the priest exploits.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Third Essay, section 18, [207]",
+   "quote": "The ascetic priest prescribes, though in the most cautious doses, what is practically a stimulation of the strongest and most life-assertive impulse--the Will for Power.",
+   "stance": "Nietzsche argues that neighbour-love and doing good give the depressed a small joy of superiority that gently feeds their will to power.",
+   "position": "illusion",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Third Essay, section 18, [207]",
+   "quote": "the strong strive as much for _isolation_ as the weak for _union_",
+   "stance": "Nietzsche holds that herd organisation springs from weakness and priestly cleverness, while the strong combine only for aggressive joint action.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "oligarchy",
+   "where": "Third Essay, section 18, [207]",
+   "quote": "There is always lurking beneath every oligarchy--such is the universal lesson of history--the desire for tyranny.",
+   "stance": "Nietzsche claims every oligarchy is strained by each member's effort to master his desire to be tyrant.",
+   "position": "decay",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Third Essay, section 19, [209]",
+   "quote": "what constitutes the chief characteristic of modern souls and of modern books is not the lying, but the _innocence_ which is part and parcel of their intellectual dishonesty.",
+   "stance": "Nietzsche charges modern good people with an innocent, moralised self-deception that is worse than the deliberate lie and leaves them unable to tell true from false in themselves.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Third Essay, section 20, [211]",
+   "quote": "there is reason enough, is there not, for us psychologists nowadays never getting from a certain mistrust of out _own selves_?",
+   "stance": "Nietzsche says psychologists must distrust their own first impulses, since the craze for morality probably infects them too.",
+   "position": "divided",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Third Essay, section 20, [211]",
+   "quote": "the ascetic priest has had no scruples in taking into his service the whole pack of hounds that rage in the human kennel",
+   "stance": "The priest unleashes violent emotions under religious justification to break depression, a remedy that ultimately makes the sick sicker.",
+   "position": "disturbance",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Third Essay, section 20, paragraph 212",
+   "quote": "in \"sin\" we find the most perilous and fatal masterpiece of religious interpretation.",
+   "stance": "Nietzsche holds that sin is a priestly reinterpretation of the animal bad conscience, which is cruelty turned inward, and the most fateful event in the diseased soul's history.",
+   "position": "invention",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Third Essay, section 20, paragraph 212",
+   "quote": "he must search for it in _himself_, in his guiltiness, in a piece of the past, he must understand his very suffering",
+   "stance": "Nietzsche argues that the ascetic priest gave sufferers a meaning for their pain by making them read it as punishment for their own guilt.",
+   "position": "meaning",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Third Essay, section 21, paragraph 214",
+   "quote": "such a system, even granted that it makes the ill \"better,\" under any circumstances also makes them more _ill_",
+   "stance": "Nietzsche holds that the priest's cure by penance and ecstasy does not heal but deepens sickness, shattering nerves in individuals and masses.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Third Essay, section 22, paragraph 216",
+   "quote": "The Old Testament--yes, that is something quite different, all honour to the Old Testament! I find therein great men, an heroic landscape",
+   "stance": "Nietzsche exalts the Old Testament for its greatness and scorns the New as the product of petty sects, importunate and ill-bred before God.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Third Essay, section 25, paragraph 223",
+   "quote": "art, I repeat, in which lying is sanctified and the _will for deception_ has good conscience on its side, is much more fundamentally opposed",
+   "stance": "Nietzsche holds that art, which sanctifies lying, opposes the ascetic ideal far more fundamentally than science does, and that art serving that ideal is utterly corrupted.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Third Essay, section 25, paragraph 223",
+   "quote": "Plato _versus_ Homer, that is the complete, the true antagonism––on the one side, the whole–hearted \"transcendental,\" the great defamer of life",
+   "stance": "Nietzsche names the true antagonism as that between Plato, the transcendental defamer of life, and Homer, its involuntary praiser.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Third Essay, section 23, paragraph 218",
+   "quote": "The ascetic ideal expresses one will: where is the opposition will, in which an opposition ideal expresses itself?",
+   "stance": "Nietzsche argues that the ascetic ideal's power lies in being a complete system of will, goal and interpretation that so far lacks a rival.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Third Essay, section 23, paragraph 219",
+   "quote": "it is not the opposition to that ascetic ideal, but rather the _incarnation of its latest and noblest form_.",
+   "stance": "Nietzsche denies that modern science opposes the ascetic ideal, holding that where it is passionate it is that ideal's latest and noblest form.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Third Essay, section 23, paragraph 219",
+   "quote": "science is a _hiding-place_ for every kind of cowardice, disbelief, remorse, _despectio sui_, bad conscience",
+   "stance": "Nietzsche holds that scholarly industry is mostly a self-anaesthetic, hiding from scholars their suffering at having no ideal.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Third Essay, section 24, paragraph 221",
+   "quote": "for some time past there have been no free spirits; _for they still believe in truth_.",
+   "stance": "Nietzsche argues that atheist idealists of knowledge still hold the ascetic ideal, because their unconditional will to truth is a metaphysical faith in truth's intrinsic value.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Third Essay, section 24, paragraph 221",
+   "quote": "The Will for Truth needed a critique--let us define by these words our own task---the value of truth is tentatively _to be called in question_",
+   "stance": "Nietzsche holds that once belief in the ascetic God is rejected, the value of truth becomes a new problem that must be questioned.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Third Essay, section 24, paragraph 221",
+   "quote": "a philosophy, a faith, must always exist first to enable science to gain thereby a direction, a meaning, a limit and method",
+   "stance": "Nietzsche denies that science is without presuppositions; a prior philosophy or faith must give it direction and a right to exist, so philosophy cannot be founded on science.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Third Essay, section 25, paragraph 223",
+   "quote": "in every department science needs an ideal value, a power which creates values, and in whose _service_ it _can believe_ in itself",
+   "stance": "Nietzsche holds that science creates no values and so cannot by itself be the antagonist of the ascetic ideal.",
+   "position": "limits",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Third Essay, section 25, paragraph 223",
+   "quote": "The preponderance of the mandarins never signifies any good, any more than does the advent of democracy, or arbitration instead of war",
+   "stance": "Nietzsche counts the rise of scholars, democracy, arbitration, equal rights for women and pity as symptoms of declining life rather than advance.",
+   "position": "doubted",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Third Essay, section 25, paragraph 223",
+   "quote": "Since Copernicus man seems to have fallen on to a steep plane--he rolls faster and faster away from the centre",
+   "stance": "Nietzsche holds that Copernican astronomy belittled man and, far from defeating the ascetic ideal, left him no less in need of transcendence.",
+   "position": "heliocentric",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Third Essay, section 25, paragraph 223",
+   "quote": "he has become animal, literal, unqualified, and unmitigated animal, he who in his earlier belief was almost God",
+   "stance": "Nietzsche observes that modern science has talked man out of his dignity, turning a near-divine being into mere animal with contempt for himself.",
+   "position": "animal",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Third Essay, section 25, paragraph 223",
+   "quote": "from the time of Kant every type of transcendentalist is playing a winning game––they are emancipated from the theologians",
+   "stance": "Nietzsche argues that Kant's victory over theological dogmatism did not damage the ascetic ideal but freed transcendentalists to pursue it with scientific respectability.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Third Essay, section 26, paragraph 225",
+   "quote": "it will have no more \"proving\"; it disdains to play the judge, and thereby shows its good taste––it asserts as little as it denies",
+   "stance": "Nietzsche judges modern descriptive historiography, which refuses to judge or find purpose, to be ascetic and still more nihilistic.",
+   "position": "critique",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Third Essay, section 27, [227]",
+   "quote": "it is the awe-inspiring catastrophe of a two-thousand-year training in truth, which finally forbids itself _the lie of the belief in God_.",
+   "stance": "Nietzsche holds that honest atheism is not the opponent of the ascetic ideal but its last outcome, as trained truthfulness finally rejects belief in God.",
+   "position": "death",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Third Essay, section 27, [227]",
+   "quote": "But this will, this _remnant_ of an ideal, is, if you will believe me, that ideal itself in its severest and cleverest formulation",
+   "stance": "Nietzsche argues that the unconditional will to truth, which serious minds still keep, is the very kernel of the ascetic ideal.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Third Essay, section 27, [228]",
+   "quote": "in thus wise did Christianity _go to ruin as a dogma_, through its own morality; in thus wise must Christianity go again to ruin to-day as a morality",
+   "stance": "Nietzsche holds that Christianity destroys itself: its own truthfulness first undid its dogma and must now undo its morality.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Third Essay, section 27, [228]",
+   "quote": "interpreting history in honour of a divine reason, as a constant proof of a moral order of the world and a moral teleology",
+   "stance": "Quoting his Joyful Wisdom, Nietzsche says the intellectual conscience now rejects as dishonest any reading of nature, history or personal experience as providential.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Third Essay, section 27, [228]",
+   "quote": "All great things go to ruin by reason of themselves, by reason of an act of self-dissolution: so wills the law of life",
+   "stance": "Nietzsche states that by a law of life every great thing ends by overcoming and dissolving itself.",
+   "position": "development",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Third Essay, section 27, [228]",
+   "quote": "By reason of this attainment of self-consciousness on the part of the will for truth, morality from henceforward--there is no doubt about it--goes _to pieces_",
+   "stance": "Nietzsche predicts that once the will to truth becomes a problem to itself, morality will break apart over the next two centuries of Europe.",
+   "position": "genealogy",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Third Essay, section 28, [230]",
+   "quote": "_Not_ suffering, but the senselessness of suffering was the curse which till then lay spread over humanity--_and the ascetic ideal gave it a meaning!_",
+   "stance": "Nietzsche argues that humans will accept and even seek suffering if it has a purpose, and that the ascetic ideal was so far the only thing to supply one.",
+   "position": "meaning",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Third Essay, section 28, [230]",
+   "quote": "he _suffered_ from the problem of his own meaning. He suffered also in other ways, he was in the main a _diseased_ animal",
+   "stance": "Nietzsche portrays man as a sick animal who, apart from the ascetic ideal, could not justify or affirm his own existence.",
+   "position": "animal",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Third Essay, section 28, [230]",
+   "quote": "brought in its train new suffering, deeper, more penetrating, more venomous, gnawing more brutally into life: it brought all suffering under the perspective of _guilt_",
+   "stance": "Nietzsche holds that the ascetic explanation of suffering as guilt deepened and poisoned suffering even while giving it meaning.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "emptiness",
+   "where": "Third Essay, section 28, [230]",
+   "quote": "the tremendous gap seemed filled; the door to all suicidal Nihilism was closed.",
+   "stance": "Nietzsche holds that the ascetic ideal, by filling the void of meaning, saved humanity from suicidal nihilism.",
+   "position": "nihilism",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Third Essay, section 28, [230]",
+   "quote": "a will opposed to life, a repudiation of the most fundamental conditions of life, but it is and remains _a will_!",
+   "stance": "Nietzsche concludes that the ascetic ideal saved the will, since man would rather will nothingness than not will at all.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Third Essay, section 28, [230]",
+   "quote": "this hate of the human, and even more of the animal, and more still of the material, this horror of the senses, of reason itself",
+   "stance": "Nietzsche exposes the ascetic ideal as hatred of the animal, the senses, happiness and change, a turning of the will against life.",
+   "position": "critique",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  }
+ ]
+}

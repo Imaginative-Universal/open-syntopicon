@@ -1,0 +1,282 @@
+{
+ "entries": [
+  {
+   "idea": "angel",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    38
+   ]
+  },
+  {
+   "idea": "beauty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    52,
+    54,
+    56,
+    57
+   ]
+  },
+  {
+   "idea": "courage",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    34
+   ]
+  },
+  {
+   "idea": "form",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    54,
+    55
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    44,
+    45,
+    48,
+    50
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    12,
+    17,
+    22,
+    29,
+    38,
+    41,
+    43
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    22,
+    25
+   ]
+  },
+  {
+   "idea": "medicine",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    36,
+    37
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    39,
+    62,
+    63
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    42,
+    50,
+    71
+   ]
+  },
+  {
+   "idea": "same-other",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    46,
+    47
+   ]
+  },
+  {
+   "idea": "temperance",
+   "verdict": "partly",
+   "problem": "The closing sentence reports only insult and seems to attach it to the drinking, while Alcibiades in fact marvels at Socrates' self-restraint.",
+   "stance": "True self-command is proof against beauty and wine.",
+   "note": "Alcibiades tells how he offered his beauty for Socrates' wisdom and was refused. Socrates called the trade gold for brass. Alcibiades still wondered at his temperance. Socrates could enjoy a feast and, when compelled, outdrink anyone.",
+   "evidence": [
+    62,
+    64,
+    65
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "happiness",
+   "weight": 2,
+   "stance": "All desire happiness, and contemplating Beauty is the best life.",
+   "note": "Aristophanes says our race would be happy if each person regained his original love. Diotima says the happy are so by possessing good things, and no further reason is needed. She places the best human life in contemplating absolute beauty.",
+   "positions": [
+    "contemplation"
+   ],
+   "where": "193c-d; 204e-205a; 211d-212a",
+   "evidence": [
+    24,
+    40,
+    56
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 2,
+   "stance": "Wisdom cannot be poured in; love must be guided upward.",
+   "note": "Socrates jokes to Agathon that wisdom does not flow by touch from the fuller to the emptier. Diotima describes a soul pregnant with virtue teaching a noble companion. An instructor must lead the young lover by ordered stages from one body toward wisdom.",
+   "positions": [
+    "turning"
+   ],
+   "where": "175d-e; 209b-c; 210a-e",
+   "evidence": [
+    4,
+    49,
+    53
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Shame and love of fame drive great deeds.",
+   "note": "Phaedrus says neither cities nor persons do good work without a sense of honor and dishonor, which love implants best. Diotima traces heroic sacrifice to hope of undying fame. Alcibiades recalls Socrates urging that the prize for valor go to him instead.",
+   "positions": [
+    "shame",
+    "glory"
+   ],
+   "where": "178c-179b; 208c-e; 220d-e",
+   "evidence": [
+    9,
+    10,
+    48,
+    69
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "weight": 2,
+   "stance": "Praise should tell the truth, not merely sound fine.",
+   "note": "After Agathon's Gorgias-like speech, Socrates objects that the speakers only appeared to praise Love. He says praise must select from what is true. Alcibiades later reports that Socrates' plain words move souls more than Pericles does and expose their self-neglect.",
+   "positions": [
+    "flattery",
+    "true"
+   ],
+   "where": "198b-199b; 215c-216a; 221d-222a",
+   "evidence": [
+    32,
+    33,
+    60,
+    70
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 2,
+   "stance": "People love only what they take to be good.",
+   "note": "Diotima denies that lovers seek their own or their other half as such. They seek it only if it is good. Pausanias earlier claims that actions, love included, are neither good nor evil in themselves but become so by how they are done.",
+   "positions": [
+    "end"
+   ],
+   "where": "180e-181a; 205d-206a",
+   "evidence": [
+    13,
+    41
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 2,
+   "stance": "True virtue is born from the sight of Beauty itself.",
+   "note": "Pausanias holds that yielding to a lover is noble only for the sake of virtue. Agathon credits Love with justice, temperance, courage and wisdom. Diotima says that whoever beholds true beauty brings forth true virtue and becomes a friend of God.",
+   "positions": [
+    "cardinal"
+   ],
+   "where": "184c-185b; 196b-197b; 212a",
+   "evidence": [
+    16,
+    30,
+    57
+   ]
+  },
+  {
+   "idea": "custom",
+   "weight": 1,
+   "stance": "Customs about love reveal the character of peoples and rulers.",
+   "note": "Pausanias compares how different cities treat love between males. In Ionia and other places under barbarian rule it is held dishonorable. He explains that such rulers want subjects poor in spirit and fear the strong bonds that love, philosophy and gymnastics breed.",
+   "positions": [],
+   "where": "182a-d",
+   "evidence": [
+    14,
+    15
+   ]
+  }
+ ]
+}

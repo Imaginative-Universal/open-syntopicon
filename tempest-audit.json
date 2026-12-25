@@ -1,0 +1,253 @@
+{
+ "entries": [
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    31,
+    37,
+    41,
+    48
+   ]
+  },
+  {
+   "idea": "empire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    12,
+    24,
+    30
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "partly",
+   "problem": "Prospero does not require only penitence, since he forgives Antonio but also demands his dukedom back.",
+   "stance": "Forgive the wrong, but restore what was taken.",
+   "note": "Moved by Ariel's pity, Prospero sides with reason against fury and judges virtue rarer than vengeance. He forgives his enemies but requires his dukedom back from Antonio. In the epilogue he asks the audience for a like pardon.",
+   "evidence": [
+    46,
+    47,
+    50,
+    60
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    14
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "partly",
+   "problem": "Not everyone begs release, since Ferdinand willingly embraces captivity and service for Miranda's sake.",
+   "stance": "Some beg for freedom; others mistake it or give it up.",
+   "note": "Ariel claims his promised liberty, is put off, and is freed at the end. Caliban hails freedom when he has only changed masters. Ferdinand accepts prison and service for Miranda. Prospero in the epilogue asks the audience to free him.",
+   "evidence": [
+    10,
+    16,
+    26,
+    29,
+    59,
+    60
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    27,
+    29,
+    38,
+    39
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "partly",
+   "problem": "The claim that every rule rests on usurpation is too broad, since Prospero's own title to Milan was rightful and his mastery on the island is also shown to rest on his books and spirits.",
+   "stance": "Rule is easily usurped, and mastery depends on its means.",
+   "note": "Antonio took Milan while Prospero studied, and he urges Sebastian to seize a crown. Caliban calls Prospero a usurper and says his mastery lies in his books. In the storm the Boatswain says the waves care nothing for a king.",
+   "evidence": [
+    1,
+    4,
+    12,
+    21,
+    30,
+    31,
+    37
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "partly",
+   "problem": "Prospero's phrase for Caliban is a born devil, not a born slave.",
+   "stance": "The master blames the slave's nature; the slave blames conquest.",
+   "note": "Prospero calls Caliban a born devil whom nurture cannot change. Caliban answers that he was his own king until Prospero took the island. Ariel serves under promise and threat. Caliban's revolt only exchanges one master for another.",
+   "evidence": [
+    10,
+    11,
+    13,
+    26,
+    44
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    41,
+    42,
+    43
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "fate",
+   "weight": 3,
+   "stance": "Providence turns shipwreck and loss into restoration.",
+   "note": "Prospero credits his survival to Providence and his opportunity to Fortune. Ariel, as a harpy, says the powers delay punishment but do not forget. Gonzalo concludes that the gods guided the voyage. Antonio, by contrast, invokes destiny to urge a murder.",
+   "positions": [
+    "providence"
+   ],
+   "where": "1.2; 2.1; 3.3; 5.1",
+   "evidence": [
+    8,
+    22,
+    34,
+    52,
+    53
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 3,
+   "stance": "Whether nature is innocent or vile remains in dispute.",
+   "note": "Gonzalo imagines nature feeding an innocent people without toil or crime. Prospero says Caliban's inborn nature defeats all teaching. Yet Gonzalo finds the strange islanders gentler than most Europeans, and Prospero agrees that some men present are worse than devils.",
+   "positions": [
+    "human-nature",
+    "state"
+   ],
+   "where": "1.2; 2.1; 3.3; 4.1",
+   "evidence": [
+    13,
+    19,
+    33,
+    44
+   ]
+  },
+  {
+   "idea": "sin",
+   "weight": 2,
+   "stance": "Only heartfelt sorrow and a changed life avert ruin.",
+   "note": "Ariel appears as a harpy to three men of sin and names their wrong against Prospero. Only sorrow and a clear life can save them. Gonzalo sees their guilt working like a delayed poison. Antonio had earlier denied feeling any conscience.",
+   "positions": [
+    "repentance"
+   ],
+   "where": "2.1; 3.3",
+   "evidence": [
+    23,
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "idea": "government",
+   "weight": 2,
+   "stance": "A ruler who neglects governing invites his own overthrow.",
+   "note": "Prospero handed the government of Milan to his brother and gave himself to secret studies. He admits that this made him a stranger to his state and woke Antonio's ambition. Antonio played the duke until he believed he was one.",
+   "positions": [
+    "art"
+   ],
+   "where": "1.2",
+   "evidence": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 2,
+   "stance": "Learning betters the mind but does not secure its ends.",
+   "note": "Prospero prized the bettering of his mind above worldly business, and it cost him his dukedom. He then taught Caliban and judged the pains all lost, because nurture would not stick. Caliban says he learned only how to curse.",
+   "positions": [
+    "liberal"
+   ],
+   "where": "1.2; 4.1",
+   "evidence": [
+    4,
+    5,
+    13,
+    14,
+    44
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 2,
+   "stance": "Feeling another's pain should move us to mercy.",
+   "note": "Miranda suffers with those she sees suffer in the wreck. Ariel, though only air, is touched by the prisoners' afflictions. Prospero reasons that he, being of their kind, should be moved more, and he sets his reason against his fury.",
+   "positions": [
+    "moral-sentiment",
+    "trained"
+   ],
+   "where": "1.2; 5.1",
+   "evidence": [
+    3,
+    46,
+    47
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "The favorable moment must be seized or lost.",
+   "note": "Prospero says his fortunes will droop forever if he neglects the star that now favors him. Antonio uses similar reasoning on Sebastian, saying the occasion calls him to a crown. The same counsel serves restoration in one case and treachery in the other.",
+   "positions": [
+    "timing"
+   ],
+   "where": "1.2; 2.1",
+   "evidence": [
+    8,
+    9,
+    21
+   ]
+  }
+ ]
+}

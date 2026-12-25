@@ -1,0 +1,377 @@
+{
+ "entries": [
+  {
+   "idea": "aristocracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    11,
+    12,
+    19,
+    28,
+    29
+   ]
+  },
+  {
+   "idea": "definition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    75,
+    76
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    44,
+    46,
+    47,
+    48,
+    54
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    129
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    88,
+    90,
+    92,
+    96
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    10,
+    13,
+    20,
+    23,
+    40
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    71,
+    72
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    63,
+    67,
+    68
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    44,
+    81,
+    82,
+    120,
+    170
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    83,
+    84,
+    85
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    51,
+    53,
+    71,
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    33,
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    54,
+    81,
+    92,
+    94,
+    145
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    55,
+    57,
+    59,
+    146,
+    169
+   ]
+  },
+  {
+   "idea": "temperance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    100,
+    103,
+    106,
+    119,
+    131,
+    151,
+    173
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    116,
+    152,
+    154,
+    155,
+    164
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    37,
+    38,
+    80
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    71,
+    72,
+    73,
+    100,
+    173
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "The worth of pity and selflessness must be questioned.",
+   "note": "Against Schopenhauer, Nietzsche treats pity and self-denial as the will turning against life. He traces the value of selflessness to cruelty against oneself. The second essay proposes attaching bad conscience to unnatural ideals instead of natural instincts.",
+   "positions": [
+    "revalued",
+    "hypocrisy"
+   ],
+   "where": "GM Preface §5-6; I §14; II §18; II §24; III §14",
+   "evidence": [
+    4,
+    6,
+    37,
+    87,
+    98,
+    122
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 3,
+   "stance": "Religion treats depression without knowing its bodily cause.",
+   "note": "The third essay reads religions as campaigns against a widespread physiological fatigue. The priest soothes the sick but makes them sicker. Christianity's own training in truthfulness destroyed its dogma, and must now destroy its morality.",
+   "positions": [
+    "opium"
+   ],
+   "where": "GM I §6; III §15-21; III §27",
+   "evidence": [
+    17,
+    128,
+    134,
+    147,
+    163,
+    165
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "weight": 3,
+   "stance": "Philosophy first survived by wearing the ascetic priest's disguise.",
+   "note": "Philosophers favor ascetic ideals because poverty, humility and chastity suit their work. They affirm their own existence by this, not deny life. Early philosophy needed the priestly cloak and believed in it. Its future task is to rank values.",
+   "positions": [],
+   "where": "GM I §17 Note; III §7-10",
+   "evidence": [
+    43,
+    106,
+    108,
+    114
+   ]
+  },
+  {
+   "idea": "science",
+   "weight": 2,
+   "stance": "Science is the ascetic ideal's latest form, not its opponent.",
+   "note": "Science creates no values and needs a prior philosophy or faith to give it direction. For many scholars, industry hides their lack of an ideal. Since Copernicus it has made man smaller in his own eyes without defeating the ascetic ideal.",
+   "positions": [
+    "limits"
+   ],
+   "where": "GM III §23-25",
+   "evidence": [
+    152,
+    153,
+    156,
+    157,
+    159,
+    160
+   ]
+  },
+  {
+   "idea": "emptiness",
+   "weight": 2,
+   "stance": "Weariness of man threatens Europe with nihilism.",
+   "note": "The preface fears that the morality of pity leads to a European Buddhism. Nihilism today is being tired of man. Nausea joined with pity would breed a will to nothingness. The ascetic ideal had closed the door to suicidal nihilism.",
+   "positions": [
+    "nihilism"
+   ],
+   "where": "GM Preface §5; I §12; III §14; III §17; III §28",
+   "evidence": [
+    5,
+    32,
+    121,
+    136,
+    172
+   ]
+  },
+  {
+   "idea": "memory",
+   "weight": 2,
+   "stance": "Forgetting is an active power, and health depends on it.",
+   "note": "The second essay denies that forgetting is mere inertia. It is an active power of obstruction. Memory of the will had to be bred against it so that man could promise. Strong natures forget injuries, while the resentful never do.",
+   "positions": [],
+   "where": "GM I §10; II §1-3",
+   "evidence": [
+    26,
+    44,
+    48
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Words record the power of masters and mislead thought.",
+   "note": "Naming is presented as a right of masters, who seal things with words and so possess them. Words for good grew from words for noble rank. Grammar also deceives science and popular morality into placing a subject behind every action.",
+   "positions": [
+    "power",
+    "abuse"
+   ],
+   "where": "GM I §2; I §4-5; I §13",
+   "evidence": [
+    12,
+    13,
+    34,
+    35
+   ]
+  },
+  {
+   "idea": "beauty",
+   "weight": 2,
+   "stance": "Beauty excites the will and is not disinterested.",
+   "note": "Nietzsche faults Kant for defining beauty from the spectator's side. He prefers Stendhal, for whom beauty promises happiness. Against Schopenhauer, he suggests that sensuality is transfigured in the aesthetic state, not removed. Schopenhauer wanted escape from a torture.",
+   "positions": [],
+   "where": "GM III §6; III §8",
+   "evidence": [
+    104,
+    105,
+    109
+   ]
+  }
+ ]
+}

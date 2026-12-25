@@ -1,0 +1,335 @@
+{
+ "entries": [
+  {
+   "idea": "animal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    36,
+    103,
+    104,
+    105,
+    107
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    61,
+    63,
+    70,
+    71,
+    79
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    28,
+    30,
+    170
+   ]
+  },
+  {
+   "idea": "habit",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    41,
+    42,
+    44,
+    46
+   ]
+  },
+  {
+   "idea": "idea",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    14,
+    15,
+    19,
+    59
+   ]
+  },
+  {
+   "idea": "induction",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    163,
+    164,
+    166,
+    167
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    168
+   ]
+  },
+  {
+   "idea": "metaphysics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    8,
+    173
+   ]
+  },
+  {
+   "idea": "necessity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    78,
+    80,
+    87,
+    90
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    56,
+    109,
+    110
+   ]
+  },
+  {
+   "idea": "quality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    158,
+    159
+   ]
+  },
+  {
+   "idea": "relation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    112,
+    113,
+    114,
+    125
+   ]
+  },
+  {
+   "idea": "theology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    135,
+    136,
+    141,
+    146
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "philosophy",
+   "weight": 3,
+   "stance": "Philosophy is common life's reflection, made methodical and corrected.",
+   "note": "Hume contrasts an easy philosophy that moves people to virtue with an abstract one that seeks the principles of human nature. Nature counsels the philosopher to remain a man. Moderate doubt prepares the mind, and inquiry should stay within common life.",
+   "positions": [
+    "critique",
+    "way-of-life"
+   ],
+   "where": "§I; §V.1; §VIII.2; §XII",
+   "evidence": [
+    1,
+    3,
+    37,
+    102,
+    151,
+    165
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "weight": 3,
+   "stance": "Inference about facts rests on instinct, not on argument.",
+   "note": "Infants, beasts and philosophers all draw conclusions from experience without argument. Hume thinks reason too slow and fallible for so necessary a task. Long chains of argument also become suspect beyond common experience, as when occasionalism leads into \"fairy land\".",
+   "positions": [
+    "limits"
+   ],
+   "where": "§IV.2; §V.2; §VII.1; §IX",
+   "evidence": [
+    33,
+    36,
+    53,
+    68,
+    104,
+    107
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 2,
+   "stance": "We know God only through the experienced course of nature.",
+   "note": "The idea of God comes from enlarging without limit the goodness and wisdom in our own minds. Hume rejects the occasionalist view that God is the only true cause. He says reason cannot reconcile God's causing all actions with freedom from guilt.",
+   "positions": [
+    "hidden",
+    "theodicy"
+   ],
+   "where": "§II; §VII.1; §VIII.2; §X.2; §XI",
+   "evidence": [
+    16,
+    66,
+    67,
+    101,
+    127,
+    145
+   ]
+  },
+  {
+   "idea": "liberty",
+   "weight": 3,
+   "stance": "Morality needs liberty of action and necessity of motive.",
+   "note": "Liberty is the power to act or not as the will determines. Acts forced by external violence earn neither praise nor blame. Acts unconnected with lasting character could not justly be punished. Liberty opposed to necessity would be mere chance, which does not exist.",
+   "positions": [],
+   "where": "§VIII",
+   "evidence": [
+    90,
+    91,
+    94,
+    95,
+    96
+   ]
+  },
+  {
+   "idea": "sense",
+   "weight": 2,
+   "stance": "The senses give us perceptions, never external objects themselves.",
+   "note": "Instinct takes perceptions for the objects themselves. Slight reflection shows that only images are present to the mind. No argument or experience can then prove that external objects cause them, and appealing to God's truthfulness does not help.",
+   "positions": [
+    "deceive"
+   ],
+   "where": "§XII.1",
+   "evidence": [
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Nature makes us believe and act despite skeptical doubt.",
+   "note": "Belief in matters of fact is a natural instinct that reasoning can neither produce nor prevent. Custom keeps our thoughts in step with the course of events, though nature's powers stay unknown. Daily life therefore dispels doubts that argument cannot answer.",
+   "positions": [
+    "order"
+   ],
+   "where": "§V; §XII.2",
+   "evidence": [
+    39,
+    46,
+    52,
+    163
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 2,
+   "stance": "Human nature stays the same in all nations and ages.",
+   "note": "The same motives produce the same actions across times and places. Records of wars and factions serve the moral philosopher as experiments that reveal constant principles. Custom and education still vary manners. Man is by nature reasonable, sociable and active together.",
+   "positions": [],
+   "where": "§I; §VIII.1",
+   "evidence": [
+    2,
+    80,
+    81,
+    82,
+    84
+   ]
+  },
+  {
+   "idea": "mind",
+   "weight": 2,
+   "stance": "The mind's operations can be mapped, but not its powers.",
+   "note": "Hume proposes a mental geography that sorts the mind's operations. He finds three principles joining ideas: resemblance, contiguity, and cause or effect. Even dreams show such connexion. How the mind produces an idea or moves the body remains unknown.",
+   "positions": [],
+   "where": "§I; §III; §VII.1",
+   "evidence": [
+    10,
+    11,
+    21,
+    22,
+    64,
+    65
+   ]
+  }
+ ]
+}

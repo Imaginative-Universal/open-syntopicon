@@ -1,0 +1,236 @@
+{
+ "entries": [
+  {
+   "idea": "being",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    4,
+    5,
+    21
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39
+   ]
+  },
+  {
+   "idea": "definition",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "induction",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    24
+   ]
+  },
+  {
+   "idea": "logic",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "opposition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    29,
+    30,
+    31,
+    34,
+    36
+   ]
+  },
+  {
+   "idea": "principle",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "quality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    28
+   ]
+  },
+  {
+   "idea": "quantity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "relation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    17,
+    18,
+    19,
+    21
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "universal",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    7,
+    42
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "change",
+   "weight": 3,
+   "stance": "A substance stays one while taking on contrary qualities.",
+   "note": "The most distinctive mark of substance is that it admits contraries while remaining numerically one. Chapter 14 lists six kinds of movement: generation, destruction, increase, diminution, alteration and change of place. Alteration cannot be reduced to any of the others.",
+   "positions": [],
+   "where": "Cat. 5; Cat. 10; Cat. 14",
+   "evidence": [
+    8,
+    9,
+    31,
+    43,
+    44
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "A statement is true or false because of the facts.",
+   "note": "A statement does not change in itself when it passes from true to false. The facts change. Chapter 12 gives the case of a man's existence: the proposition's truth depends on his being, and the true proposition does not cause it.",
+   "positions": [
+    "correspondence"
+   ],
+   "where": "Cat. 5; Cat. 10; Cat. 12",
+   "evidence": [
+    10,
+    33,
+    40
+   ]
+  },
+  {
+   "idea": "habit",
+   "weight": 2,
+   "stance": "A habit is a lasting condition, hard to displace.",
+   "note": "Habit and disposition are both kinds of quality, but a disposition changes easily. Knowledge and virtues such as justice are habits. Chapter 10 adds that a bad man who begins to improve moves more easily toward virtue with each advance.",
+   "positions": [
+    "virtue"
+   ],
+   "where": "Cat. 8; Cat. 10",
+   "evidence": [
+    23,
+    24,
+    25,
+    32
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Things sharing a name may not share a definition.",
+   "note": "The Categories opens with equivocal naming, where the name is common but the definition differs for each thing. Univocal naming is distinguished from it. Later chapters sort what simple expressions signify, coin names for missing correlatives, and separate the senses of having.",
+   "positions": [],
+   "where": "Cat. 1; Cat. 4; Cat. 7; Cat. 15",
+   "evidence": [
+    1,
+    2,
+    17,
+    45
+   ]
+  },
+  {
+   "idea": "judgment",
+   "weight": 1,
+   "stance": "Only combined terms affirm or deny anything.",
+   "note": "Chapter 4 says that simple terms assert nothing by themselves. Positive and negative statements arise when terms are combined, and every assertion is either true or false. Chapter 10 repeats that without combination of words truth and falsity have no place.",
+   "positions": [
+    "proposition"
+   ],
+   "where": "Cat. 4; Cat. 10",
+   "evidence": [
+    3,
+    33,
+    34
+   ]
+  }
+ ]
+}

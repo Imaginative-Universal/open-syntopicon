@@ -1,0 +1,315 @@
+{
+ "entries": [
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    37,
+    55,
+    61,
+    83,
+    104,
+    105,
+    116
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    86,
+    91,
+    106,
+    117
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    6,
+    9
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    16,
+    17,
+    22,
+    23,
+    28,
+    76,
+    107
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    8,
+    11
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    19,
+    20
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "partly",
+   "problem": "The genealogy in chapter 5 does not close every patriarch's entry with death, since Enoch is taken by God instead.",
+   "stance": "You are dust, and to dust you shall return.",
+   "note": "God forms man from dust and gives him breath. After the disobedience he must toil until he returns to the ground. God bars the way to the tree of life. Old Jacob tells Pharaoh that his years have been few and evil.",
+   "evidence": [
+    5,
+    10,
+    11,
+    108
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    4,
+    5,
+    10,
+    14
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    22,
+    23,
+    24,
+    25,
+    26,
+    47,
+    48
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    8,
+    10,
+    12,
+    13
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "prophecy",
+   "weight": 3,
+   "stance": "God discloses what is to come, and events confirm it.",
+   "note": "God tells Rebekah that her elder son will serve the younger. Joseph says interpretations belong to God and reads Pharaoh's dreams as coming plenty and famine. Egypt's magicians could not read them. The dying Jacob foretells the destinies of the tribes.",
+   "positions": [
+    "oracle",
+    "prophet",
+    "fulfilled"
+   ],
+   "where": "25:23; 40:8; 41:25-32; 49; 50:24",
+   "evidence": [
+    55,
+    94,
+    95,
+    96,
+    113,
+    118
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 3,
+   "stance": "People must answer to God and for their kin.",
+   "note": "Cain asks whether he is his brother's keeper, and God holds him to account. Abraham sets out to offer Isaac at God's command. Onan evades his duty to his dead brother and dies. Judah pledges himself as surety for Benjamin.",
+   "positions": [
+    "divine",
+    "station",
+    "filial"
+   ],
+   "where": "4:9-10; 18:19; 22:1-12; 38:8-10; 43:9",
+   "evidence": [
+    13,
+    29,
+    45,
+    88,
+    101
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "God judges wrongdoing, yet a wronged brother may forgive.",
+   "note": "God decrees that whoever sheds human blood shall have his own shed. Fire destroys Sodom and Gomorrah. Joseph's brothers read their distress as payment for their crime. Joseph refuses to repay them, asking whether he is in the place of God.",
+   "positions": [
+    "retribution",
+    "divine",
+    "forgiveness"
+   ],
+   "where": "9:6; 19:24-25; 42:21-22; 50:19-21",
+   "evidence": [
+    14,
+    30,
+    99,
+    116
+   ]
+  },
+  {
+   "idea": "slavery",
+   "weight": 2,
+   "stance": "Bondage comes by curse, sale, household power and hunger.",
+   "note": "Noah condemns Canaan to servitude. Hagar, harshly treated, is told to return and submit to Sarai. Judah proposes selling Joseph, and the brothers agree. In the famine, starving Egyptians offer themselves and their land to Pharaoh for bread.",
+   "positions": [
+    "conventional"
+   ],
+   "where": "9:25-27; 16:6-9; 37:26-28; 47:19-25",
+   "evidence": [
+    18,
+    36,
+    86,
+    109
+   ]
+  },
+  {
+   "idea": "recognition",
+   "weight": 2,
+   "stance": "Being known and received again can mend a broken kinship.",
+   "note": "Jacob says that seeing Esau's face, after Esau receives him, is like seeing the face of God. Joseph knows his brothers but hides himself and tests them. He then names himself as the brother they sold, before they are reconciled.",
+   "positions": [
+    "scene",
+    "guest"
+   ],
+   "where": "18:1-8; 33:4-10; 42:7-8; 45:1-4",
+   "evidence": [
+    41,
+    78,
+    100,
+    105
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 2,
+   "stance": "The human heart inclines to evil, but God intends good.",
+   "note": "God sees that the thoughts of the human heart are only evil, and sends the flood. Afterwards the same judgment becomes a reason to spare the earth. Joseph tells his brothers that their evil intent was real, though God meant good.",
+   "positions": [
+    "radical"
+   ],
+   "where": "6:5; 8:21; 50:20",
+   "evidence": [
+    15,
+    117
+   ]
+  },
+  {
+   "idea": "sign",
+   "weight": 2,
+   "stance": "Marks, dreams and conduct disclose God's purposes.",
+   "note": "Circumcision is the bodily token of the covenant with Abraham. His servant asks for a sign to know Isaac's bride, and Rebekah fulfils it. Joseph dreams that sun, moon and eleven stars bow to him, and his family understands at once.",
+   "positions": [
+    "omens",
+    "dream"
+   ],
+   "where": "17:11; 24:12-20; 37:9-10",
+   "evidence": [
+    25,
+    52,
+    84
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 1,
+   "stance": "Foresight prepares for what God has already fixed.",
+   "note": "Joseph advises Pharaoh to appoint a discreet and wise man and store a fifth of the plentiful harvests. The land survives the famine. His management also brings the people's money, cattle and land to the crown, under a lasting levy.",
+   "positions": [
+    "statecraft"
+   ],
+   "where": "41:33-40; 47:13-26",
+   "evidence": [
+    96,
+    97,
+    98,
+    110
+   ]
+  }
+ ]
+}

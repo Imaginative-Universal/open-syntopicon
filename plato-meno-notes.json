@@ -1,0 +1,511 @@
+{
+ "parts": 4,
+ "read": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "notes": [
+  {
+   "idea": "virtue",
+   "where": "Meno, [56]",
+   "quote": "can you tell me, Socrates, whether virtue is acquired by teaching or by practice",
+   "stance": "Meno opens the dialogue by asking whether virtue comes by teaching, practice, nature or some other way.",
+   "position": "teachable",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Meno, [57]",
+   "quote": "when I do not know the 'quid' of anything how can I know the 'quale'?",
+   "stance": "Socrates holds that one must know what a thing is before knowing what qualities it has, such as whether virtue can be taught.",
+   "position": "socratic",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meno, [57]",
+   "quote": "I confess with shame that I know literally nothing about virtue",
+   "stance": "Socrates professes complete ignorance of what virtue is and, at [59], says he has never met anyone he judged to know it.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Meno, [66]",
+   "quote": "her duty is to order her house, and keep what is indoors, and obey her husband.",
+   "stance": "Meno holds that woman has her own virtue, consisting in household management and obedience to her husband.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Meno, [66]",
+   "quote": "virtue is relative to the actions and ages of each of us in all that we do.",
+   "stance": "Meno holds that there are countless virtues, differing with age, sex, condition and activity.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Meno, [71]",
+   "quote": "however many and different they may be, they have all a common nature which makes them virtues",
+   "stance": "Socrates argues that the many virtues share one common nature that makes them virtues, which a definition must fix upon.",
+   "position": "in-things",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Meno, [85]",
+   "quote": "both men and women, if they are to be good men and women, must have the same virtues of temperance and justice?",
+   "stance": "Socrates argues, and Meno agrees, that women and men are good by the same virtues.",
+   "position": "equal-capacity",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Meno, [91]",
+   "quote": "all men are good in the same way, and by participation in the same virtues?",
+   "stance": "Socrates concludes that everyone, of any age or sex, is good by sharing in the same virtues, temperance and justice.",
+   "position": "unity",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "Meno, [109]",
+   "quote": "in searching after one virtue we have found many",
+   "stance": "Socrates observes that the inquiry keeps yielding a plurality of virtues while the one virtue running through them all still escapes it.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Meno, [141]",
+   "quote": "I should make use of premises which the person interrogated would be willing to admit.",
+   "stance": "Socrates distinguishes friendly dialectic, which answers truly from premises the partner accepts, from eristic contest that simply challenges refutation.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Meno, [145]",
+   "quote": "I define figure to be that in which the solid ends; or, more concisely, the limit of solid.",
+   "stance": "Socrates offers, as a pattern for defining virtue, a definition of figure built from terms his partner already understands.",
+   "position": "socratic",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Meno, [163]",
+   "quote": "colour is an effluence of form, commensurate with sight, and palpable to sense.",
+   "stance": "Socrates gives an Empedoclean, Gorgias-style account of colour as effluences fitting the passages of sense, which he later ranks below his definition of figure.",
+   "position": "qualities",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Meno, [190]",
+   "quote": "if they are mistaken and suppose the evils to be goods they really desire goods?",
+   "stance": "Socrates argues that those who desire bad things from ignorance are really desiring what is good.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Meno, [200]",
+   "quote": "there is no one, Meno, who desires evil; for what is misery but the desire and possession of evil?",
+   "stance": "Socrates argues, and Meno concedes, that nobody knowingly desires evil, since nobody wishes to be miserable.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Meno, [220]",
+   "quote": "the acquisition of such goods is no more virtue than the non-acquisition and want of them",
+   "stance": "Socrates argues that getting gold and silver is not itself virtue; only the justice accompanying their getting or forgoing makes it so.",
+   "position": "external",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Meno, 230",
+   "quote": "for otherwise, I can only say, that every action done with a part of virtue is virtue",
+   "stance": "Socrates holds that virtue cannot be defined through its parts, since knowing a part presupposes knowing what the whole is.",
+   "position": "socratic",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Meno, 237",
+   "quote": "you seem to me both in your appearance and in your power over others to be very like the flat torpedo fish",
+   "stance": "Meno complains that Socrates' questioning numbs him, leaving him unable to say what virtue is despite many past speeches.",
+   "position": "elenchus",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meno, 242",
+   "quote": "I perplex others, not because I am clear, but because I am utterly perplexed myself.",
+   "stance": "Socrates says he perplexes others only because he shares their ignorance, and offers to search jointly.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meno, 243-244",
+   "quote": "a man cannot enquire either about that which he knows, or about that which he does not know",
+   "stance": "Meno challenges how one can inquire into the unknown, and Socrates restates it as a dilemma that he calls tiresome and unsound.",
+   "position": "skeptic",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Meno, 252",
+   "quote": "the soul of man is immortal, and at one time has an end, which is termed dying, and at another time is born again",
+   "stance": "Socrates reports from priests and poets that the soul is deathless and reborn many times, so one should live in holiness.",
+   "position": "rebirth",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Meno, 252",
+   "quote": "for all enquiry and all learning is but recollection.",
+   "stance": "Socrates holds that learning is the soul's recovery of what it already knows, a view that makes us active inquirers rather than idle.",
+   "position": "recollection",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meno, 336-346",
+   "quote": "now he has a difficulty, and neither knows nor fancies that he knows.",
+   "stance": "Socrates argues that being brought to perplexity benefits the slave boy, since awareness of ignorance stirs the desire to learn.",
+   "position": "ignorance",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Meno, 362-383",
+   "quote": "you, Meno's slave, are prepared to affirm that the double space is the square of the diagonal?",
+   "stance": "Socrates shows through geometry that an untaught boy can reach a necessary truth by answering questions alone.",
+   "position": "education",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Meno, 390-392",
+   "quote": "Then he who does not know may still have true notions of that which he does not know?",
+   "stance": "Socrates holds that the ignorant may have true notions, which repeated questioning can turn into knowledge.",
+   "position": "true-opinion",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Meno, 394-397",
+   "quote": "And this spontaneous recovery of knowledge in him is recollection?",
+   "stance": "Socrates, with Meno's assent, identifies the self-recovery of knowledge under questioning with recollection.",
+   "position": "recollection",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Meno, 408-410",
+   "quote": "And if the truth of all things always existed in the soul, then the soul is immortal.",
+   "stance": "Socrates argues that because untaught truths were always in the soul, the soul is immortal.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Meno, 412",
+   "quote": "we shall be better and braver and less helpless if we think that we ought to enquire",
+   "stance": "Socrates, unsure of parts of his account, insists that believing inquiry worthwhile makes people braver and better.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Meno, 416",
+   "quote": "And we too, as we know not the nature and qualities of virtue, must ask, whether virtue is or is not taught, under a hypothesis",
+   "stance": "Socrates proposes, after the geometers' manner, to investigate whether virtue is taught by first supposing what it is.",
+   "position": "suppose",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Meno, 434-448",
+   "quote": "Are they not profitable when they are rightly used, and hurtful when they are not rightly used?",
+   "stance": "Socrates argues that neither external goods nor qualities of soul benefit of themselves, but only when wisdom guides their use.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Meno, 446-456",
+   "quote": "all that the soul attempts or endures, when under the guidance of wisdom, ends in happiness",
+   "stance": "Socrates holds that wisdom is what makes everything else beneficial and leads to happiness.",
+   "position": "practical",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Meno, 448-456",
+   "quote": "thus we arrive at the conclusion that virtue is either wholly or partly wisdom",
+   "stance": "Socrates infers that since virtue is profitable, it must be wholly or partly wisdom.",
+   "position": "knowledge",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Meno, 468-472",
+   "quote": "may not the art of which neither teachers nor disciples exist be assumed to be incapable of being taught?",
+   "stance": "Socrates doubts that virtue is knowledge because he has never been able to find teachers or students of it.",
+   "position": "teachable",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Meno, 485-487",
+   "quote": "they are a manifest pest and corrupting influence to those who have to do with them.",
+   "stance": "Anytus condemns the Sophists as corrupters of the young whom cities ought to expel, though he admits no acquaintance with them.",
+   "position": "corruption",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Meno, 497-499",
+   "quote": "Any Athenian gentleman, taken at random, if he will mind him, will do far more good to him than the Sophists.",
+   "stance": "Anytus holds that virtue is handed down informally from one generation of gentlemen to the next.",
+   "position": "tradition",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Meno, 500-518",
+   "quote": "But virtue, as I suspect, could not be taught.",
+   "stance": "Socrates argues from the undistinguished sons of Themistocles, Aristides, Pericles and Thucydides that virtue cannot be taught.",
+   "position": "teachable",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Meno, paragraphs 542-554",
+   "quote": "Can you say that they are teachers in any true sense whose ideas are in such confusion?",
+   "stance": "Socrates argues, with Meno assenting, that since neither Sophists nor gentlemen are real teachers of virtue, there are no teachers or pupils of it, so it cannot be taught.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Meno, paragraphs 596-606",
+   "quote": "Then we acknowledged that it was not taught, and was not wisdom?",
+   "stance": "Socrates concludes that because no teachers of virtue exist, virtue is not taught and therefore is not knowledge or wisdom.",
+   "position": "teachable",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Meno, paragraphs 564-572",
+   "quote": "Then true opinion is as good a guide to correct action as knowledge",
+   "stance": "Socrates holds, through the example of the road to Larisa, that true opinion guides action as well as knowledge does.",
+   "position": "true-opinion",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Meno, paragraph 582",
+   "quote": "they run away out of the human soul, and do not remain long, and therefore they are not of much value",
+   "stance": "Socrates likens true opinions to the runaway statues of Daedalus: fruitful while they stay, but unstable until fastened by reasoning about the cause.",
+   "position": "vs-knowledge",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meno, paragraph 582",
+   "quote": "this is why knowledge is more honourable and excellent than true opinion, because fastened by a chain.",
+   "stance": "Socrates holds that true opinion becomes abiding knowledge when it is bound by an account of the cause, and that this is why knowledge ranks higher.",
+   "position": "causes",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Meno, paragraph 582",
+   "quote": "this fastening of them, friend Meno, is recollection, as you and I have agreed to call it.",
+   "stance": "Socrates identifies the binding of true opinions into knowledge with recollection.",
+   "position": "recollection",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meno, paragraph 584",
+   "quote": "that knowledge differs from true opinion is no matter of conjecture with me.",
+   "stance": "Socrates says he speaks mostly from conjecture and professes to know little, but is sure that knowledge differs from true opinion.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Meno, paragraphs 592-595",
+   "quote": "neither knowledge nor right opinion is given to man by nature or acquired by him",
+   "stance": "Socrates argues, with Meno agreeing, that neither knowledge nor right opinion comes by nature, so the good are not good by nature.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Meno, paragraph 612",
+   "quote": "for things which happen by chance are not under the guidance of man",
+   "stance": "Socrates excludes chance from human guidance, leaving true opinion and knowledge as the only right guides.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Meno, paragraphs 616-620",
+   "quote": "statesmen must have guided states by right opinion, which is in politics what divination is in religion",
+   "stance": "Socrates holds that statesmen such as Themistocles governed not by wisdom but by right opinion, and so could not make others like themselves.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Meno, paragraphs 620-624",
+   "quote": "for diviners and also prophets say many things truly, but they know not what they say.",
+   "stance": "Socrates holds that diviners and prophets utter truths without understanding, being divinely inspired rather than knowing.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Meno, paragraph 624",
+   "quote": "calling divine those whom we were just now speaking of as diviners and prophets, including the whole tribe of poets.",
+   "stance": "Socrates classes poets with prophets and statesmen as inspired and possessed, saying grand things without knowing what they say.",
+   "position": "inspired",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Meno, paragraphs 628-630",
+   "quote": "virtue is neither natural nor acquired, but an instinct given by God to the virtuous.",
+   "stance": "Socrates tentatively concludes that virtue comes to the virtuous as a divine gift unaccompanied by reason.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Meno, paragraph 628",
+   "quote": "he and his virtue in like manner will be a reality among shadows.",
+   "stance": "Socrates suggests that a statesman who could teach statesmanship would alone have real understanding and virtue among mere shadows.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Meno, paragraph 630",
+   "quote": "we shall never know the certain truth until, before asking how virtue is given, we enquire into the actual nature of virtue.",
+   "stance": "Socrates insists that what virtue is must be settled before how it is acquired can be known with certainty.",
+   "position": "socratic",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  }
+ ]
+}

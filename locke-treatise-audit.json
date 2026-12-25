@@ -1,0 +1,340 @@
+{
+ "entries": [
+  {
+   "idea": "constitution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    103,
+    104,
+    105,
+    107,
+    114,
+    116
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    67,
+    68,
+    175
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    32
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    33,
+    36,
+    44,
+    50,
+    52,
+    120
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    79,
+    86,
+    90,
+    94,
+    96,
+    97,
+    101,
+    121,
+    171
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    26,
+    28
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    64,
+    93,
+    96,
+    102,
+    134
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    16,
+    34,
+    35,
+    39
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    5,
+    7,
+    12
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    58,
+    88
+   ]
+  },
+  {
+   "idea": "revolution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    106,
+    118,
+    152,
+    155,
+    170,
+    173
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    18,
+    54,
+    122,
+    127
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    44,
+    56,
+    57,
+    145
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    136,
+    138,
+    139,
+    166
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    21,
+    23,
+    29,
+    30
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "war",
+   "weight": 3,
+   "stance": "Force without right makes a state of war.",
+   "note": "Force used without right begins a state of war, with or without a common judge. The victim may kill an aggressor when no appeal can come in time. A ruler who uses lawless force makes war on his own people.",
+   "positions": [
+    "just",
+    "social"
+   ],
+   "where": "ch. 3, §§19-21; §155; §207; §232",
+   "evidence": [
+    12,
+    13,
+    14,
+    15,
+    110,
+    143,
+    161
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "weight": 3,
+   "stance": "Absolute monarchy is inconsistent with civil society.",
+   "note": "An absolute prince shares no common judge with his subjects, so they remain in a state of nature. Early peoples chose single rulers by consent, not divine right. A king who acts without lawful authority may be resisted like any other man.",
+   "positions": [
+    "limited"
+   ],
+   "where": "§13; §§74-76; §§90-94; §§105-112; §§200-206; §§237-239",
+   "evidence": [
+    10,
+    47,
+    60,
+    61,
+    73,
+    78,
+    137,
+    142,
+    166
+   ]
+  },
+  {
+   "idea": "power",
+   "weight": 2,
+   "stance": "No one can transfer more power than he has.",
+   "note": "Legislative power is only the pooled power of members, who never had arbitrary power to give. Even absolute military command is limited by its purpose and gives no right to a soldier's goods. Prerogative is legitimate only for doing good.",
+   "positions": [
+    "legitimate",
+    "for-good"
+   ],
+   "where": "§92; §§135-139; §§159-166; §222",
+   "evidence": [
+    62,
+    94,
+    99,
+    116,
+    152
+   ]
+  },
+  {
+   "idea": "citizen",
+   "weight": 2,
+   "stance": "No one is born the subject of any government.",
+   "note": "A child is born under a father's care, not under a government, and chooses a society at the age of discretion. Using a country's land or roads gives tacit consent to obey its laws. Only express compact makes a member.",
+   "positions": [
+    "rights"
+   ],
+   "where": "§73; §§116-122",
+   "evidence": [
+    46,
+    81,
+    82,
+    83,
+    84
+   ]
+  },
+  {
+   "idea": "empire",
+   "weight": 2,
+   "stance": "Conquest gives no title to govern a people.",
+   "note": "Conquest no more founds a government than demolishing a house builds a new one. A just conqueror gains power only over the lives of those who fought. Greek Christians, descended from the land's ancient possessors, may justly cast off Turkish rule.",
+   "positions": [
+    "decolonize",
+    "critique"
+   ],
+   "where": "ch. 16, §§175-196",
+   "evidence": [
+    124,
+    125,
+    126,
+    127,
+    132
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "Everyone must preserve himself and, where possible, others.",
+   "note": "People are God's property, so each must preserve himself and, when his own life is not at stake, the rest of mankind. No one may give another a right to destroy him. Grown children owe parents lasting honour, but not obedience.",
+   "positions": [
+    "divine",
+    "filial"
+   ],
+   "where": "§6; §66; §168",
+   "evidence": [
+    6,
+    42,
+    119
+   ]
+  },
+  {
+   "idea": "history",
+   "weight": 1,
+   "stance": "What has been does not prove what ought to be.",
+   "note": "Fathers of families gradually became monarchs, but this gives fathers no natural right to rule. Records of a state of nature are scarce because government precedes writing. Rome and Venice serve as examples of governments begun by free agreement.",
+   "positions": [],
+   "where": "§76; §§101-103; §115",
+   "evidence": [
+    48,
+    69,
+    70,
+    71,
+    80
+   ]
+  }
+ ]
+}

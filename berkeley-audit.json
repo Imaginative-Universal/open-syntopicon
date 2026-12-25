@@ -1,0 +1,286 @@
+{
+ "entries": [
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    35,
+    41,
+    61,
+    83
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    38,
+    42,
+    55,
+    65,
+    110,
+    111
+   ]
+  },
+  {
+   "idea": "idea",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    23,
+    24,
+    50,
+    74
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    45,
+    70,
+    71,
+    82
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "idea": "matter",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    32,
+    43,
+    52,
+    64,
+    67,
+    74
+   ]
+  },
+  {
+   "idea": "quality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    66,
+    80
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    47,
+    61,
+    62,
+    63,
+    89
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    36,
+    102,
+    103,
+    105,
+    106
+   ]
+  },
+  {
+   "idea": "space",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    90,
+    91
+   ]
+  },
+  {
+   "idea": "universal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    10,
+    13,
+    20,
+    97
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "being",
+   "weight": 3,
+   "stance": "To exist is either to perceive or to be perceived.",
+   "note": "Being names two wholly different kinds, active spirits and inert ideas, which share only the name. Existence abstracted from perceiving and being perceived is a contradiction. Real things differ from chimeras by strength, order and coherence, though both exist in a mind.",
+   "positions": [
+    "appearance",
+    "many-senses"
+   ],
+   "where": "PHK §§3, 33, 81, 89, 139",
+   "evidence": [
+    23,
+    42,
+    68,
+    72,
+    102
+   ]
+  },
+  {
+   "idea": "science",
+   "weight": 3,
+   "stance": "Science finds general rules, not the producing causes of things.",
+   "note": "To explain a phenomenon is to show that it conforms to general laws of nature. The natural philosopher knows efficient causes no better than others do. He sees wider analogies and can predict. Attraction, for example, names only an observed effect.",
+   "positions": [],
+   "where": "PHK §§58-66, 101-109",
+   "evidence": [
+    57,
+    58,
+    63,
+    84,
+    85
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "weight": 2,
+   "stance": "Arithmetic concerns signs, not abstract numbers.",
+   "note": "Arithmetic uses signs to reckon particular things, and studying it apart from use is trifling. Mathematicians deduce rigorously but share the common errors about abstraction and matter. Useful geometry stands firm when infinitesimals are given up.",
+   "positions": [
+    "convention"
+   ],
+   "where": "PHK Introduction §16; §§118-132",
+   "evidence": [
+    13,
+    93,
+    94,
+    100
+   ]
+  },
+  {
+   "idea": "infinity",
+   "weight": 2,
+   "stance": "No finite extension contains infinitely many parts.",
+   "note": "A finite extension is an idea, so it has only the parts that can be perceived. Infinite divisibility is therefore a contradiction, and infinitesimals are rejected. If matter were infinitely divisible, every unperceived body would be infinite and without shape.",
+   "positions": [
+    "paradox"
+   ],
+   "where": "PHK §47; §§123-132",
+   "evidence": [
+    49,
+    95,
+    98,
+    99
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "Belief in matter is the main support of atheism.",
+   "note": "Atheist and irreligious systems are built on material substance and fall when it is removed. Scripture speaks of bodies only in the ordinary sense and never asserts the philosophers' matter. Objections to the Resurrection also vanish once a body's identity rests on perceived qualities.",
+   "positions": [],
+   "where": "PHK §§82, 92-96, 133",
+   "evidence": [
+    69,
+    75,
+    76,
+    77,
+    101
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "weight": 2,
+   "stance": "False principles, not weak faculties, lead philosophers into doubt.",
+   "note": "Those who leave common sense for speculation often end in paradox and skepticism. The Introduction blames false principles, since we have \"first raised a dust\". The book therefore examines first principles, and it closes by giving God and duty first place in study.",
+   "positions": [
+    "critique",
+    "handmaid"
+   ],
+   "where": "PHK Introduction §§1-4, 17; §156",
+   "evidence": [
+    3,
+    5,
+    6,
+    14,
+    119
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Nature is no agent distinct from God.",
+   "note": "A productive Nature apart from God is called a \"vain chimera\" introduced by heathens. Nature is only the lawful series of sensations God imprints on minds. He does not need organs and mechanisms, but they serve the regular order that guides human life.",
+   "positions": [
+    "order"
+   ],
+   "where": "PHK §§60-66, 150-151",
+   "evidence": [
+    59,
+    113,
+    114,
+    115
+   ]
+  },
+  {
+   "idea": "time",
+   "weight": 1,
+   "stance": "Time is nothing apart from the succession of ideas.",
+   "note": "Abstract, uniform time cannot be conceived. The duration of a finite spirit is measured by the ideas and actions that succeed one another in its mind. It follows that the soul always thinks, since its existence cannot be separated from its thinking.",
+   "positions": [
+    "mind"
+   ],
+   "where": "PHK §§97-98",
+   "evidence": [
+    78,
+    79
+   ]
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "entries": [
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    35,
+    36,
+    39,
+    45,
+    60
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    41,
+    43
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    85,
+    86,
+    87
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    29,
+    30
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "partly",
+   "problem": "The claim that every moral school appeals to consequences without admitting it is too broad, since the notes show the charge of tacit appeal made against Kant and utilitarians appeal to consequences openly.",
+   "stance": "The happiness of all concerned is the standard of right.",
+   "note": "Mill opens with the unsettled dispute over the summum bonum. He argues that Kant's universal law tacitly relies on consequences. Motive does not affect the morality of an action, and a right action does not prove a virtuous character.",
+   "evidence": [
+    1,
+    4,
+    22,
+    25,
+    26,
+    65
+   ]
+  },
+  {
+   "idea": "habit",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    52,
+    53
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    7,
+    22
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    66,
+    67,
+    68,
+    70,
+    78,
+    79
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    8,
+    9,
+    11
+   ]
+  },
+  {
+   "idea": "principle",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    46,
+    47
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    56,
+    72,
+    75,
+    76
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    49,
+    50
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "Nothing is desired except as pleasant or part of happiness.",
+   "note": "Mill claims that desiring a thing and finding it pleasant are one psychological fact. Money, power and fame are first wanted as means. By association they come to be desired for themselves, and so become parts of happiness.",
+   "positions": [],
+   "where": "ch. 4",
+   "evidence": [
+    49,
+    50,
+    51
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 2,
+   "stance": "Education should join each person's happiness to the general good.",
+   "note": "Mill wants education and opinion to associate each person's happiness with the good of the whole. A cultivated mind also finds lasting interest in life. He warns that early impressions can train conscience toward almost anything, however absurd or mischievous.",
+   "positions": [
+    "habituation",
+    "liberal",
+    "corruption"
+   ],
+   "where": "ch. 2; ch. 3",
+   "evidence": [
+    15,
+    24,
+    40
+   ]
+  },
+  {
+   "idea": "progress",
+   "weight": 2,
+   "stance": "Morals and institutions can improve without fixed limit.",
+   "note": "Received moral rules are not divine and admit of indefinite improvement. Advancing civilization strengthens each person's sense of unity with others. Social improvement turns supposed necessities into recognized injustices, as with hierarchies of colour, race and sex.",
+   "positions": [
+    "moral"
+   ],
+   "where": "ch. 2; ch. 3; ch. 5",
+   "evidence": [
+    31,
+    43,
+    87
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "Law shaped the idea of justice but does not settle it.",
+   "note": "Mill argues from etymology that justice first meant conformity to law. Since laws can be unjust, the notion came to attach to laws that ought to exist. A right is a valid claim to society's protection, by law or by opinion.",
+   "positions": [],
+   "where": "ch. 5",
+   "evidence": [
+    55,
+    59,
+    67
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 2,
+   "stance": "Most suffering can be conquered; needless sacrifice is wasted.",
+   "note": "Mill holds that poverty, disease and the other great sources of suffering can largely be overcome by human care and effort. Joining that struggle is a noble enjoyment. Renouncing one's own happiness has worth only when it serves the happiness of others.",
+   "positions": [],
+   "where": "ch. 2",
+   "evidence": [
+    16,
+    17,
+    18,
+    21
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 1,
+   "stance": "Utility is compatible with religion and could acquire its power.",
+   "note": "Mill answers the charge of godlessness. If God desires the happiness of his creatures, utility is profoundly religious. Drawing on Comte, he adds that service to humanity could gain a religion's force without belief in Providence, though it might crush individuality.",
+   "positions": [
+    "civil"
+   ],
+   "where": "ch. 2; ch. 3",
+   "evidence": [
+    27,
+    44
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 1,
+   "stance": "Truthfulness is a rule of the highest expediency.",
+   "note": "Mill answers the charge that utility excuses convenient lies. Any deviation from truth, even unintentional, weakens the trustworthiness of human assertion. The rule still admits limited exceptions, where they prevent great and unmerited evil.",
+   "positions": [],
+   "where": "ch. 2",
+   "evidence": [
+    28
+   ]
+  }
+ ]
+}

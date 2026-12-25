@@ -1,0 +1,213 @@
+{
+ "entries": [
+  {
+   "idea": "chance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    29,
+    33
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    19,
+    20,
+    33
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    41
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    10,
+    11,
+    13,
+    28,
+    30
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    13,
+    19,
+    22,
+    25
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    28,
+    29,
+    36
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    6,
+    21,
+    32
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "partly",
+   "problem": "Creon is not condemned unheard, since he makes a full defence to Oedipus before the king rejects it.",
+   "stance": "Insolence breeds the tyrant and hurls him from the height.",
+   "note": "Oedipus won power by solving the riddle. Under threat he suspects Creon of conspiracy, hears his defence and still condemns him without proof. Creon answers that kings must not rule ill. The chorus sings that insolence climbs to the throne and falls.",
+   "evidence": [
+    10,
+    14,
+    15,
+    17,
+    24
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    33
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "family",
+   "weight": 3,
+   "stance": "Incest confounds kinship, and the children inherit the shame.",
+   "note": "Oedipus laments a marriage that gave him birth and then bore his own children, mingling fathers, brothers and sons. He foresees that his innocent daughters will be shut out of festivals and marriage because of what he did.",
+   "positions": [
+    "inheritance"
+   ],
+   "where": "Oedipus's laments after the blinding; his farewell to his daughters",
+   "evidence": [
+    36,
+    39
+   ]
+  },
+  {
+   "idea": "government",
+   "weight": 2,
+   "stance": "A king must bear his city's suffering and rule well.",
+   "note": "Oedipus tells the suppliants that he grieves for the whole city as well as himself. The priest reminds him that walls and ships are worthless without people. Later Oedipus says kings must rule, and Creon answers that they must not rule ill.",
+   "positions": [
+    "common-good"
+   ],
+   "where": "Opening supplication; quarrel of Oedipus and Creon",
+   "evidence": [
+    2,
+    3,
+    17
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "The judge must carry out his own sentence on himself.",
+   "note": "Oedipus decrees that the murderer of Laius be cursed, driven from every home and barred from prayer and sacrifice. The decree falls on him. He blinds himself and says that his own sentence has cut him off from Thebes.",
+   "positions": [
+    "inner",
+    "retribution"
+   ],
+   "where": "Proclamation against the murderer; Oedipus's speech after the blinding",
+   "evidence": [
+    6,
+    33,
+    34
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "The highest laws are born in heaven, not from mortals.",
+   "note": "After Jocasta scorns divination, the chorus prays to keep reverence in word and deed. It affirms laws ordained on high that have no mortal origin and do not age. It sets them against the insolence that breeds the tyrant.",
+   "positions": [
+    "natural",
+    "divine"
+   ],
+   "where": "Choral ode after Jocasta and Oedipus discuss the oracles",
+   "evidence": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "No one should be condemned on suspicion without proof.",
+   "note": "Accused of plotting for the throne, Creon argues that he already has influence without a king's fears. He says it is not right to judge good men bad at random. Time alone reveals the just man, he adds.",
+   "positions": [
+    "due"
+   ],
+   "where": "Creon's defence before Oedipus",
+   "evidence": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "Truth must be spoken and heard, whatever it costs.",
+   "note": "Teiresias first wishes to withhold what he knows. Provoked, he speaks against an enraged king and claims to be free in the strength of truth. Later Oedipus dreads the final disclosure but says that he must still hear it.",
+   "positions": [
+    "parrhesia"
+   ],
+   "where": "Teiresias scene; the final questioning before the discovery",
+   "evidence": [
+    8,
+    9,
+    30
+   ]
+  }
+ ]
+}

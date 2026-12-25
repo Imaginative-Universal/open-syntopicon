@@ -1,0 +1,284 @@
+{
+ "entries": [
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    29,
+    31,
+    88,
+    89,
+    122
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    44,
+    55,
+    56,
+    163,
+    164
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    26,
+    27,
+    103
+   ]
+  },
+  {
+   "idea": "idea",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    22,
+    23,
+    28,
+    91,
+    104
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    90,
+    93,
+    95,
+    97,
+    102
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    130,
+    131,
+    134,
+    136,
+    137,
+    138
+   ]
+  },
+  {
+   "idea": "metaphysics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    20,
+    52,
+    53,
+    62,
+    64
+   ]
+  },
+  {
+   "idea": "one-many",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    69,
+    71,
+    72,
+    79,
+    86
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    4,
+    16,
+    17,
+    24,
+    43
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    150,
+    151,
+    154
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    106,
+    113,
+    117,
+    121,
+    125
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    63,
+    64
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "religion",
+   "weight": 3,
+   "stance": "One can keep both the facts and religion.",
+   "note": "The modern amateur of philosophy wants science and also a religion. James offers a melioristic theism between crude naturalism and absolutism. Religious minds divide over whether salvation must be guaranteed or may be only possible. Inner personal experience is the main evidence for God.",
+   "positions": [
+    "experience"
+   ],
+   "where": "Lecture I; Lecture III; Lecture VIII",
+   "evidence": [
+    5,
+    16,
+    59,
+    148,
+    157,
+    167
+   ]
+  },
+  {
+   "idea": "world",
+   "weight": 3,
+   "stance": "The world is unfinished and its safety is not guaranteed.",
+   "note": "Rationalism holds reality complete from all eternity. James holds it open, additive and still in the making. In Lecture VIII he imagines its author offering a world whose perfection is conditional, safe only if each agent does its best.",
+   "positions": [],
+   "where": "Lecture I; Lecture IV; Lecture V; Lecture VII; Lecture VIII",
+   "evidence": [
+    12,
+    74,
+    87,
+    138,
+    154,
+    155
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 2,
+   "stance": "Real suffering refutes philosophies that explain evil away.",
+   "note": "James quotes Morrison Swift on an unemployed clerk driven to suicide. Those who suffer know reality, while idealists call evil an enrichment of the Absolute. Lecture VIII adds that some losses are genuine and no total reconciliation redeems them.",
+   "positions": [
+    "innocent"
+   ],
+   "where": "Lecture I; Lecture IV; Lecture VIII",
+   "evidence": [
+    13,
+    14,
+    15,
+    75,
+    159
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 2,
+   "stance": "Truth is one species of good.",
+   "note": "The true is whatever proves good in the way of belief, for definite reasons. The right is likewise the expedient in conduct, in the long run. Evil is to be thrown out of the universe, not kept as an overcome element within a whole.",
+   "positions": [
+    "pleasure"
+   ],
+   "where": "Lecture II; Lecture VI; Lecture VIII",
+   "evidence": [
+    41,
+    121,
+    161
+   ]
+  },
+  {
+   "idea": "matter",
+   "weight": 2,
+   "stance": "Matter means our sensations; materialism means the loss of hope.",
+   "note": "James reads Berkeley as defining matter by the sensations it gives us, not denying it. Matter's supposed crassness is no argument against it. Materialism matters practically because it denies that the moral order is eternal and cuts off ultimate hopes.",
+   "positions": [],
+   "where": "Lecture III",
+   "evidence": [
+    47,
+    51,
+    55,
+    57
+   ]
+  },
+  {
+   "idea": "universal",
+   "weight": 2,
+   "stance": "Abstractions are useful instruments, not prior realities behind facts.",
+   "note": "Rationalists treat names such as truth, health and wealth as entities that explain the facts they name. James says they only name concrete processes. Yet kinds are immensely useful, since without them we could not reason from past to future experience.",
+   "positions": [
+    "names"
+   ],
+   "where": "Lecture III; Lecture IV; Lecture V; Lecture VI; Lecture VII",
+   "evidence": [
+    45,
+    73,
+    94,
+    119,
+    144
+   ]
+  },
+  {
+   "idea": "cause",
+   "weight": 2,
+   "stance": "Causes and designs mean only what they do in experience.",
+   "note": "James traces causal influence to the ancient question of who or what is to blame. Design as an abstract principle explains nothing, since any outcome could be called designed. Darwin showed that chance and time can produce fit results.",
+   "positions": [],
+   "where": "Lecture III; Lecture V",
+   "evidence": [
+    61,
+    62,
+    95
+   ]
+  }
+ ]
+}

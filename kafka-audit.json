@@ -1,0 +1,221 @@
+{
+ "entries": [
+  {
+   "idea": "alienation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    5,
+    9,
+    13,
+    17,
+    49,
+    58
+   ]
+  },
+  {
+   "idea": "animal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    19,
+    28,
+    31,
+    46,
+    47
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    7,
+    8,
+    20,
+    54
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "partly",
+   "problem": "The stance ties the family's love to Gregor's earning, but warmth had already faded while he provided, and his mother still pleads for him after the change.",
+   "stance": "Kinship weakens into habit, then breaks under a lasting burden.",
+   "note": "Gregor's earnings become routine and bring little warmth. After the change his father wounds him with apples, while his mother begs for his life. The family first accepts a duty of patience. Later Grete says they must get rid of him.",
+   "evidence": [
+    15,
+    18,
+    23,
+    27,
+    36,
+    37,
+    38,
+    49,
+    59
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    3,
+    4,
+    6,
+    12
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    54,
+    55,
+    56,
+    58,
+    61,
+    62
+   ]
+  },
+  {
+   "idea": "recognition",
+   "verdict": "partly",
+   "problem": "The stance is too absolute, since his mother still calls him her son without understanding his speech, and what he agrees to is that he must go, not that he is no longer Gregor.",
+   "stance": "Without intelligible speech, his claim to be known slowly fails.",
+   "note": "Gregor understands his family, but they assume he cannot. His mother still calls him her unfortunate son. Grete finally argues that the real Gregor would have left by choice. When he turns back to his room, they watch silently and lock him in.",
+   "evidence": [
+    9,
+    10,
+    21,
+    27,
+    50,
+    51,
+    53,
+    54
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "partly",
+   "problem": "The lack of any stated cause is right, but Gregor does not bear injury wholly without protest, since he appeals to his father as he is driven back.",
+   "stance": "Affliction comes without explanation and isolates everyone it touches.",
+   "note": "The narrator gives no cause for the transformation. Gregor's appeals to his father are not understood, and apples later wound him. He spends four hours arranging a sheet to spare his sister. The family despairs at a misfortune it thinks unique.",
+   "evidence": [
+    1,
+    16,
+    26,
+    36,
+    38,
+    42
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "change",
+   "weight": 3,
+   "stance": "One unexplained transformation alters everyone in the household.",
+   "note": "Gregor wakes as vermin, and the narrator states it as plain fact. His feeble father becomes upright and forceful in uniform. The family that lived on his wages takes jobs. At the close Grete stretches her young body.",
+   "positions": [
+    "metamorphosis"
+   ],
+   "where": "Part I (opening); Part II (the father in uniform); Part III (close)",
+   "evidence": [
+    1,
+    35,
+    60,
+    61
+   ]
+  },
+  {
+   "idea": "self",
+   "weight": 3,
+   "stance": "Whether the person survives the changed body is disputed.",
+   "note": "Gregor's mother wants his room kept unchanged for his return. He feels the loss of his desk and tools as an attack on himself. Grete finally says the family must drop the idea that the creature is Gregor.",
+   "positions": [
+    "social"
+   ],
+   "where": "Part I (the photograph); Part II (the furniture); Part III (Grete's argument)",
+   "evidence": [
+    11,
+    29,
+    32,
+    51,
+    52
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Lost speech is mistaken for lost understanding.",
+   "note": "Gregor's words seem clear to him, but the chief clerk hears an animal. His appeals to his father fail. The family assumes he cannot follow their talk. His father later says an arrangement might be possible if only Gregor understood them.",
+   "positions": [],
+   "where": "Part I (the chief clerk's visit); Part II; Part III (the family's decision)",
+   "evidence": [
+    9,
+    16,
+    21,
+    50
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 2,
+   "stance": "Love can outlast rejection, even to the point of disappearing.",
+   "note": "Gregor's mother calls him her unfortunate son and begs her husband to spare him. Grete wants him gone. On his last night Gregor remembers the family with love and believes, more firmly than his sister, that he must go.",
+   "positions": [],
+   "where": "Part II (the mother's pleas); Part III (Gregor's death)",
+   "evidence": [
+    27,
+    37,
+    49,
+    54
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 2,
+   "stance": "Music answers a hunger that food cannot satisfy.",
+   "note": "Grete plays the violin for the lodgers, who find it disappointing. Gregor, who no longer wants ordinary food, is captivated. He feels he is being shown the way to an unknown nourishment, and he wants to keep his sister near him.",
+   "positions": [],
+   "where": "Part III (the violin)",
+   "evidence": [
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "idea": "memory",
+   "weight": 1,
+   "stance": "Familiar things keep a human past from being forgotten.",
+   "note": "Grete and her mother begin clearing Gregor's room so he can crawl freely. His mother's voice makes him see how nearly he has forgotten his human past. He decides the furniture should stay, even if it hinders his crawling.",
+   "positions": [
+    "storehouse"
+   ],
+   "where": "Part II (the removal of the furniture)",
+   "evidence": [
+    29,
+    30,
+    31,
+    32
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "entries": [
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    5,
+    7
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    12
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    15,
+    16
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    6
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    5,
+    6
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    16
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "punishment",
+   "weight": 3,
+   "stance": "The war may be God's just penalty for slavery.",
+   "note": "Lincoln supposes that God gives the war to both North and South as the woe due for slavery. Blood drawn by the lash may be repaid by blood drawn with the sword. Even then, the judgment must be called righteous.",
+   "positions": [
+    "divine",
+    "retribution"
+   ],
+   "where": "Second Inaugural, par. 18",
+   "evidence": [
+    12,
+    13
+   ]
+  },
+  {
+   "idea": "history",
+   "weight": 2,
+   "stance": "Providence may govern the war beyond either side's intentions.",
+   "note": "Lincoln offers a reading of the war as a supposition. American slavery is an offense that had to come in God's providence, and God now wills to remove it through war. Neither side's purposes explain the course of events.",
+   "positions": [
+    "providential"
+   ],
+   "where": "Second Inaugural, par. 18",
+   "evidence": [
+    12,
+    14
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 2,
+   "stance": "Finish the war with charity for all, malice toward none.",
+   "note": "The Second Inaugural closes by asking for charity toward all, with no exception for the enemy. Charity is joined to firmness in the right, as God lets us see it. It guides both the finishing of the war and the healing afterward.",
+   "positions": [
+    "charity"
+   ],
+   "where": "Second Inaugural, par. 19",
+   "evidence": [
+    15,
+    16
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "The living must finish what the dead began.",
+   "note": "At Gettysburg Lincoln turns from dedicating a field to dedicating the living to unfinished work. The Second Inaugural gives further tasks: finish the war, care for those who bore the battle, and secure a just and lasting peace.",
+   "positions": [],
+   "where": "Gettysburg Address, par. 8; Second Inaugural, par. 19",
+   "evidence": [
+    5,
+    15,
+    16
+   ]
+  }
+ ]
+}

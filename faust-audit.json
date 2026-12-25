@@ -1,0 +1,287 @@
+{
+ "entries": [
+  {
+   "idea": "angel",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    14,
+    31,
+    106
+   ]
+  },
+  {
+   "idea": "beauty",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    12,
+    13,
+    40,
+    42
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    89,
+    90
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    31,
+    32
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    16,
+    51
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    64,
+    65,
+    88,
+    97,
+    109,
+    112
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    82
+   ]
+  },
+  {
+   "idea": "principle",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    29
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  },
+  {
+   "idea": "technology",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": []
+  }
+ ],
+ "missing": [
+  {
+   "idea": "man",
+   "weight": 3,
+   "stance": "Man claims God's likeness but cannot escape his limits.",
+   "note": "Mephistopheles tells the Lord that reason only makes man more beastly than the beasts. Faust calls himself the image of the Godhead, and the Earth-Spirit denies that he is even its equal. Later he concludes that nothing perfect comes to man.",
+   "positions": [
+    "wretched-great"
+   ],
+   "where": "Prologue in Heaven; Part I, Night; Study; Forest and Cavern",
+   "evidence": [
+    9,
+    18,
+    44,
+    84
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 3,
+   "stance": "Faust trusts feeling; Margaret asks for belief and sacraments.",
+   "note": "Easter memories call Faust back from suicide, though he lacks faith in the message. When Margaret questions him, he says feeling is everything and names are only sound and smoke. She answers that respect is not enough and finds no Christianity in him.",
+   "positions": [
+    "experience",
+    "inner"
+   ],
+   "where": "Part I, Night; Martha's Garden",
+   "evidence": [
+    22,
+    90,
+    91
+   ]
+  },
+  {
+   "idea": "experience",
+   "weight": 3,
+   "stance": "Life must be lived through, not learned from theory.",
+   "note": "Disgusted with knowledge, Faust wants to test within himself all the joy and pain given to mankind. He would widen his own self into the selves of all. Mephistopheles tells the student that theories are gray and life's tree is green.",
+   "positions": [
+    "lived"
+   ],
+   "where": "Part I, second Study scene",
+   "evidence": [
+    42,
+    43,
+    51
+   ]
+  },
+  {
+   "idea": "language",
+   "weight": 2,
+   "stance": "Words often stand in where understanding is missing.",
+   "note": "Mephistopheles advises the student that a word readily steps in where comprehension fails. In the Witches' Kitchen he says people hear words and assume there is thought behind them. Faust objects that writing kills the living word, and he finds no name for his love.",
+   "positions": [
+    "abuse",
+    "limits",
+    "writing"
+   ],
+   "where": "Part I, second Study scene; Witches' Kitchen; Street",
+   "evidence": [
+    41,
+    50,
+    62,
+    77
+   ]
+  },
+  {
+   "idea": "sin",
+   "weight": 2,
+   "stance": "Guilt cannot be hidden, and the tempter disowns the blame.",
+   "note": "Margaret once scorned fallen girls and now shares their sin, though what led her there seemed good. In the cathedral the Evil Spirit torments her over her mother and brother. Mephistopheles asks Faust who it was that plunged her into ruin.",
+   "positions": [],
+   "where": "Part I, At the Well; Cathedral; Dreary Day",
+   "evidence": [
+    93,
+    97,
+    105
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 2,
+   "stance": "One person's misery is already more than can be borne.",
+   "note": "Mephistopheles remarks that Margaret is not the first. Faust answers that the misery of this single one pierces him, while the devil grins at the fate of thousands. Margaret herself had begged the sorrowing Mother of God to look upon her pain.",
+   "positions": [
+    "compassion"
+   ],
+   "where": "Part I, Margaret's prayer to the Mater Dolorosa; Dreary Day",
+   "evidence": [
+    95,
+    104
+   ]
+  },
+  {
+   "idea": "emptiness",
+   "weight": 2,
+   "stance": "The denying spirit holds that nothing should have been created.",
+   "note": "Mephistopheles names himself the spirit that denies. All things called from the void deserve destruction, he says, so it were better that nothing had begun. Yet he complains that new life keeps rising from water, earth and air despite his work.",
+   "positions": [
+    "nihilism"
+   ],
+   "where": "Part I, first Study scene",
+   "evidence": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "idea": "poetry",
+   "weight": 2,
+   "stance": "The poet makes harmony; the stage wants a crowd.",
+   "note": "In the Prelude the Poet writes for posterity and says the bard brings the discord of existence into harmony. The Manager wants abundance that sells. The Merry-Andrew recommends much error with a little truth, so each spectator finds what lies within himself.",
+   "positions": [
+    "prophetic",
+    "teaches"
+   ],
+   "where": "Prelude at the Theatre",
+   "evidence": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "entries": [
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    21,
+    22,
+    71
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    44,
+    45,
+    46,
+    48,
+    54,
+    60
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    34,
+    35,
+    52
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    90,
+    92,
+    94,
+    95,
+    97,
+    100
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    33,
+    39,
+    79
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    103,
+    104,
+    105
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    75,
+    83,
+    109
+   ]
+  },
+  {
+   "idea": "medicine",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    40,
+    71,
+    96,
+    100
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    42,
+    49,
+    50,
+    51,
+    70,
+    100
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    64,
+    66,
+    68,
+    69
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    28,
+    29,
+    107
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    37,
+    40,
+    41,
+    84,
+    106
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    20,
+    22,
+    73
+   ]
+  },
+  {
+   "idea": "temperance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    57,
+    58,
+    62,
+    78,
+    81
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "The virtue of each thing comes from its proper order.",
+   "note": "Callicles calls luxury and licence virtue when a man has the means for them. Socrates answers that virtue comes through order and art, not chance. The temperate man is therefore also just, courageous and holy, and so completely good.",
+   "positions": [
+    "unity",
+    "revalued",
+    "knowledge"
+   ],
+   "where": "460a-c; 491e-492e; 506c-507c",
+   "evidence": [
+    19,
+    59,
+    78,
+    80
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 3,
+   "stance": "The good is the end of all our actions.",
+   "note": "Socrates argues with Polus that indifferent things are done for the sake of the good. Callicles later concedes that the good is the end of every action. Pleasure must then be sought for the good, not the good for pleasure.",
+   "positions": [
+    "end",
+    "unharmed"
+   ],
+   "where": "467e-468c; 499e-500a; 522e",
+   "evidence": [
+    28,
+    66,
+    69,
+    102
+   ]
+  },
+  {
+   "idea": "will",
+   "weight": 3,
+   "stance": "We will the end, not the means; none wills evil.",
+   "note": "Socrates gets Polus to agree that a man who acts for some end wills the end, not the act. Later he recalls to Callicles that all wrongdoing is involuntary. Avoiding it therefore takes power and art, not just the wish.",
+   "positions": [],
+   "where": "467c-468e; 509d-510a",
+   "evidence": [
+    27,
+    28,
+    85
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 3,
+   "stance": "A disordered soul's desires must be restrained, not fed.",
+   "note": "Callicles says the true life lets desires grow to the utmost and uses courage and intelligence to satisfy them. Socrates compares a bad soul to a sick body whose appetites need control. The good citizen reshapes the people's desires instead of gratifying them.",
+   "positions": [
+    "appetite",
+    "restless"
+   ],
+   "where": "491e-494a; 505a-b; 517b-c",
+   "evidence": [
+    58,
+    62,
+    76,
+    95
+   ]
+  },
+  {
+   "idea": "soul",
+   "weight": 3,
+   "stance": "Depravity of the soul is the greatest of evils.",
+   "note": "Socrates ranks vice in the soul above poverty and disease, which harm only estate and body. The soul should govern the body and has its own art of care, politics. After death it is laid bare, still marked by its deeds.",
+   "positions": [
+    "care",
+    "immortal"
+   ],
+   "where": "464b-465d; 477a-e; 524b-525a",
+   "evidence": [
+    21,
+    25,
+    38,
+    105
+   ]
+  },
+  {
+   "idea": "life-death",
+   "weight": 2,
+   "stance": "Living well matters more than living long.",
+   "note": "Socrates says being saved from the sea or the law courts does not profit a bad man. A true man leaves his length of life to God. Socrates also reports a saying that we are now dead and the body is our tomb.",
+   "positions": [
+    "soul-life"
+   ],
+   "where": "492e-493a; 511b-513a; 522e; 524b",
+   "evidence": [
+    61,
+    87,
+    88,
+    101,
+    104
+   ]
+  },
+  {
+   "idea": "democracy",
+   "weight": 2,
+   "stance": "Winning the people's favor means becoming like them.",
+   "note": "Socrates tells Callicles that power in Athens requires true likeness to the Demus, at risk to the soul. Speakers must echo the people's own spirit. He also reports the charge that Pericles' payments made the Athenians idle, cowardly and talkative.",
+   "positions": [
+    "mob"
+   ],
+   "where": "512e-513c; 515e",
+   "evidence": [
+    89,
+    93
+   ]
+  }
+ ]
+}

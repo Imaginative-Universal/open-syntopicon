@@ -1,0 +1,443 @@
+{
+ "parts": 6,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "notes": [
+  {
+   "idea": "gender",
+   "where": "Antigone, 1074",
+   "quote": "weak women, think of that, Not framed by nature to contend with men.",
+   "stance": "Ismene argues that women are by nature too weak to defy men and so must obey the ruler.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Antigone, 1075",
+   "quote": "A sinless sinner, banned awhile on earth, But by the dead commended; and with them I shall abide for ever.",
+   "stance": "Antigone holds that duty to her dead brother and the laws of Heaven outweighs the earthly ban, since her time with the dead is longer.",
+   "position": "divine",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Antigone, 1094",
+   "quote": "well knowing that the State Is the good ship that holds our fortunes all: Farewell to friendship, if she suffers wreck.",
+   "stance": "Creon holds that the city's safety underlies every private good, so loyalty to the state must come before friendship.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Antigone, 1094",
+   "quote": "Yet 'tis no easy matter to discern The temper of a man, his mind and will, Till he be proved by exercise of power",
+   "stance": "Creon says a ruler's character is known only once he has been tested in holding power.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Antigone, 1113",
+   "quote": "Of evils current upon earth The worst is money. Money 'tis that sacks Cities, and drives men forth from hearth and home",
+   "stance": "Creon declares money the worst of evils, ruining cities and corrupting innocent natures into dishonesty.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Antigone, 1125-1127",
+   "quote": "Many wonders there be, but naught more wondrous than man",
+   "stance": "The Chorus praises man as the greatest wonder, who has taught himself to master sea, earth, beasts, speech and civic life, but cannot escape death.",
+   "position": "self-making",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Antigone, 1128",
+   "quote": "Passing the wildest flight thought are the cunning and skill, That guide man now to the light, but now to counsels of ill.",
+   "stance": "The Chorus holds that human skill leads to good or ill, and the city stands only when it is joined to reverence for law and the gods.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Antigone, 1145",
+   "quote": "Nor did I deem that thou, a mortal man, Could'st by a breath annul and override The immutable unwritten laws of Heaven.",
+   "stance": "Antigone holds that eternal unwritten divine laws stand above a ruler's edict, which cannot override them.",
+   "position": "natural",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Antigone, 1145",
+   "quote": "For death is gain to him whose life, like mine, Is full of misery.",
+   "stance": "Antigone holds that death is a gain to one whose life is full of misery.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Antigone, 1150-1152",
+   "quote": "Manifold A king's prerogatives, and not the least That all his acts and all his words are law.",
+   "stance": "Antigone charges that the townsmen agree with her but are gagged by terror before a king whose every word is law.",
+   "position": "fear",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Antigone, 1154-1162",
+   "quote": "To reverence kith and kin can bring no shame.",
+   "stance": "Antigone maintains that kinship binds her to bury her brother even as an enemy of the city, against Creon's division of patriot and outlaw.",
+   "position": "blood-city",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Antigone, 1166",
+   "quote": "My nature is for mutual love, not hate.",
+   "stance": "Antigone says her nature is to share in love rather than enmity, answering Creon's claim that a foe stays a foe in death.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Antigone, 1203-1206",
+   "quote": "If once the curse of Heaven attaint a race, The infection lingers on and speeds apace, Age after age",
+   "stance": "The Chorus holds that a divine curse on a house, here the Labdacids, passes down and afflicts each generation.",
+   "position": "decree",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Antigone, 1209",
+   "quote": "If evil good appear To any, Fate is near",
+   "stance": "The Chorus repeats a sage saying that when evil seems good to someone, ruin is close.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Antigone, 1213",
+   "quote": "For whoso rules his household worthily, Will prove in civic matters no less wise.",
+   "stance": "Creon holds that a father's command over obedient sons and household is the model and test of civic rule.",
+   "position": "household",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Antigone, 1213",
+   "quote": "Whome'er the State Appoints must be obeyed in everything, But small and great, just and unjust alike.",
+   "stance": "Creon holds that the appointed ruler must be obeyed in all things, just or unjust, because anarchy destroys states, homes and armies.",
+   "position": "necessity",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Antigone, 1215",
+   "quote": "The wisest man will let himself be swayed By others' wisdom and relax in time.",
+   "stance": "Haemon argues that wisdom lies in not insisting on one's own view and in yielding to good advice.",
+   "position": "practical",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Antigone, 1225-1228",
+   "quote": "A State for one man is no State at all.",
+   "stance": "Haemon denies Creon's claim that the city belongs to its ruler, holding that a state owned by one man is none.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Antigone, 1213, 1202",
+   "quote": "Better, if needs be, men should cast us out Than hear it said, a woman proved his match.",
+   "stance": "Creon insists that authority must never yield to a woman and that women must be confined rather than roam at large.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Antigone, 1254",
+   "quote": "Or learn too late a lesson learnt at last: 'Tis labor lost, to reverence the dead.",
+   "stance": "Creon scorns Antigone's reverence for the dead and the god of death as wasted labour.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Antigone, 1255-1256",
+   "quote": "Mad are thy subjects all, and even the wisest heart Straight to folly will fall, at a touch of thy poisoned dart.",
+   "stance": "The Chorus sings that Love is an invincible power that drives even the wise to folly and has stirred strife between father and son.",
+   "position": "madness",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Antigone, 1254",
+   "quote": "With food no more than to avoid the taint That homicide might bring on all the State",
+   "stance": "Creon orders Antigone entombed alive with a little food so that the city escapes the blood-guilt of killing her.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Antigone's lament, 1258",
+   "quote": "For Death who puts to sleep both young and old Hales my young life, And beckons me to Acheron's dark fold",
+   "stance": "Antigone mourns death as the taking of a life not yet fulfilled, without marriage or wedding song.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Chorus and Antigone, 1261",
+   "quote": "Like renown with gods to gain Recompenses all thy pain.",
+   "stance": "The Chorus consoles Antigone that sharing the fate of the divinely born brings renown that repays her suffering, which she takes as mockery.",
+   "position": "glory",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Antigone's lament, 1264",
+   "quote": "The taint of blood, the hereditary stain, That clings to all of Labdacus' famed race.",
+   "stance": "Antigone sees her doom as bound up with the inherited pollution of Labdacus' house and her parents' incest.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Antigone's lament, 1264",
+   "quote": "Woe worth the monstrous marriage-bed where lay A mother with the son her womb had borne",
+   "stance": "Antigone holds that her parents' incestuous union and her brother's marriage have handed down the curse that kills her.",
+   "position": "inheritance",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chorus, 1265",
+   "quote": "Religion has her chains, 'tis true, Let rite be paid when rites are due. Yet is it ill to disobey",
+   "stance": "The Chorus grants the claim of sacred rites but judges that defying ruling authority has doomed Antigone.",
+   "position": "conflict",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Antigone's last speech, 1268",
+   "quote": "No second brother can be born for me. Thus by the law of conscience I was led To honor thee",
+   "stance": "Antigone argues that a brother, unlike a husband or child, is irreplaceable once the parents are dead, and so she defied the State for him alone.",
+   "position": "blood-city",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Antigone's last speech, 1268",
+   "quote": "Well, if such justice is approved of heaven, I shall be taught by suffering my sin",
+   "stance": "Antigone, doubting the gods' support, says that if they approve her punishment suffering will teach her she erred, but if not her judges deserve no worse than she suffers.",
+   "position": "learning",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Antigone's exit, 1273",
+   "quote": "Martyred by men of sin, undone. Such meed my piety hath won.",
+   "stance": "Antigone maintains to the end that she is punished for piety by impious rulers.",
+   "position": "divine",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Choral ode, 1274",
+   "quote": "Strange are the ways of Fate, her power Nor wealth, nor arms withstand, nor tower",
+   "stance": "The Chorus holds that no wealth, force or noble birth can escape Fate.",
+   "position": "decree",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Teiresias scene, 1286",
+   "quote": "The frustrate signs of oracles grown dumb. O King, thy willful temper ails the State",
+   "stance": "Teiresias reads from birds and failed sacrifice that the gods reject the city's prayers because Creon left Polyneices unburied.",
+   "position": "prophet",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Teiresias scene, 1286",
+   "quote": "the man who having erred Hugs not his errors, but repents and seeks The cure, is not a wastrel nor unwise.",
+   "stance": "Teiresias counsels that all men err, but the wise amend their errors rather than cling to them obstinately.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Teiresias scene, 1287",
+   "quote": "Not e'en in awe of prodigy so dire Would I permit his burial, for I know No human soilure can assail the gods",
+   "stance": "Creon refuses burial even against divine portents, asserting that human pollution cannot touch the gods.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Teiresias' prophecy, 1304",
+   "quote": "wronged the nether gods by leaving here A corpse unlaved, unwept, unsepulchered. Herein thou hast no part",
+   "stance": "Teiresias declares that Creon has usurped a power not his by denying the dead their rites and entombing the living, and will pay life for life.",
+   "position": "burial",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Teiresias' prophecy, 1304",
+   "quote": "For this the avenging spirits of Heaven and Hell Who dog the steps of sin are on thy trail",
+   "stance": "Teiresias holds that divine avengers will make Creon suffer what he has inflicted.",
+   "position": "divine",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Creon yields, 1314",
+   "quote": "Almost I am persuaded it is best To keep through life the law ordained of old.",
+   "stance": "Creon, shaken by the prophecy, concedes that the ancient law is better kept than overridden by his own decree.",
+   "position": "natural",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Messenger's speech, 1323",
+   "quote": "if These give no pleasure, all the rest I count The shadow of a shade",
+   "stance": "The Messenger holds that wealth and royal power are worthless without joy, and that fortune can overturn any life, so none should be praised as settled.",
+   "position": "fortune",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Messenger's speech, 1334",
+   "quote": "A witness that of ills whate'er befall Mortals' unwisdom is the worst of all.",
+   "stance": "The Messenger draws from the deaths of Haemon and Antigone that human folly is the greatest of evils.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Creon's lament, 1340",
+   "quote": "Woe for sin of minds perverse, Deadly fraught with mortal curse. Behold us slain and slayers, all akin.",
+   "stance": "Creon confesses that his own perverse counsel, and no one else, brought about his son's death.",
+   "position": "repentance",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Creon's lament, 1342",
+   "quote": "By sorrow schooled. Heavy the hand of God, Thorny and rough the paths my feet have trod",
+   "stance": "Creon says that sorrow sent by God has taught him too late and humbled his pride.",
+   "position": "learning",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Exodos, 1359",
+   "quote": "O pray not, prayers are idle; from the doom Of fate for mortals refuge is there none.",
+   "stance": "The Chorus tells Creon that prayer cannot deliver mortals from their fated doom.",
+   "position": "decree",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Closing chorus, 1361",
+   "quote": "Of happiness the chiefest part Is a wise heart: And to defraud the gods in aught With peril's fraught.",
+   "stance": "The Chorus concludes that wisdom, including reverence toward the gods, is the chief part of happiness, and that the proud learn it through punishment.",
+   "position": "suffering",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  }
+ ]
+}

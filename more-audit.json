@@ -1,0 +1,298 @@
+{
+ "entries": [
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    53,
+    91,
+    94,
+    110,
+    125
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    41,
+    46,
+    47,
+    48,
+    50,
+    51,
+    61
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    7,
+    25,
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    73,
+    74,
+    77,
+    78,
+    79,
+    81,
+    82
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    10,
+    13,
+    17,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    112,
+    113,
+    114,
+    116,
+    122,
+    124
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    139
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    57,
+    66,
+    79,
+    88,
+    92
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    43,
+    128,
+    141,
+    142
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    54,
+    64,
+    101,
+    102,
+    103,
+    106
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    35,
+    38,
+    65,
+    66,
+    129,
+    135,
+    137,
+    141
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "justice",
+   "weight": 3,
+   "stance": "No justice exists where idlers prosper and necessary workers starve.",
+   "note": "Hythloday compares nobles and bankers, who do nothing useful, with labourers no state could lack for a year. The first live in luxury, the second worse than beasts. He also attacks a double standard that binds the poor and excuses princes.",
+   "positions": [
+    "fairness",
+    "unmasked",
+    "mercy"
+   ],
+   "where": "Utopia I (at Cardinal Morton's table); II (slaves and marriage; conclusion)",
+   "evidence": [
+    17,
+    98,
+    99,
+    132,
+    133,
+    134
+   ]
+  },
+  {
+   "idea": "government",
+   "weight": 3,
+   "stance": "Rulers exist for the people's welfare, not their own.",
+   "note": "Hythloday says a king should tend his people as a shepherd tends his flock. European councils plan conquest and revenue instead. He calls other governments a conspiracy of the rich. Utopian magistrates act as fathers, and those who court office are barred.",
+   "positions": [
+    "common-good",
+    "class"
+   ],
+   "where": "Utopia I (the dialogue of counsel); II (magistrates; conclusion)",
+   "evidence": [
+    7,
+    28,
+    29,
+    43,
+    96,
+    135
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "Laws should be few, plain and known to all.",
+   "note": "Utopians keep few laws, read them in the plainest sense and need no lawyers. Elsewhere, Hythloday says, the rich turn their schemes against the poor into law. At Morton's table he argues that hanging thieves sets human law above God's.",
+   "positions": [
+    "divine",
+    "instrument"
+   ],
+   "where": "Utopia I (at Cardinal Morton's table); II (slaves and marriage; conclusion)",
+   "evidence": [
+    18,
+    97,
+    136
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 2,
+   "stance": "Bad upbringing makes criminals; good upbringing preserves the commonwealth.",
+   "note": "Hythloday says England lets people be badly raised, then punishes the thieves it has made. Utopian priests form children's manners and opinions before their letters. Men and women of every rank attend lectures and read in their free hours throughout life.",
+   "positions": [
+    "corruption",
+    "habituation",
+    "self-cultivation"
+   ],
+   "where": "Utopia I (at Cardinal Morton's table); II (occupations; travel; religions)",
+   "evidence": [
+    15,
+    50,
+    69,
+    121
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "Greed comes from fear of want and from pride.",
+   "note": "Hythloday explains that animals grow greedy only through fear of want, while humans are also moved by pride. Utopia's full stores remove the fear, and its laws leave pride no room. Because people content themselves with fewer things, there is abundance.",
+   "positions": [],
+   "where": "Utopia II (occupations; social relations)",
+   "evidence": [
+    52,
+    56
+   ]
+  },
+  {
+   "idea": "immortality",
+   "weight": 2,
+   "stance": "Without an afterlife, no one would keep virtue or law.",
+   "note": "Utopians hold that the soul is immortal and is rewarded or punished after death. Without this, they say, no sensible person would forgo pleasure for virtue. Utopus forbade denying it, since someone who fears only the law will break it.",
+   "positions": [
+    "soul"
+   ],
+   "where": "Utopia II (moral philosophy; religions)",
+   "evidence": [
+    73,
+    114,
+    115,
+    117
+   ]
+  },
+  {
+   "idea": "custom",
+   "weight": 2,
+   "stance": "Custom decides what people honor, and it can be changed.",
+   "note": "The Anemolian ambassadors arrive in finery that Utopians take for marks of slavery and childishness. Utopians have trained themselves to scorn gold by putting it to base uses. In Book I Hythloday attacks courtiers who reject better proposals by citing their ancestors.",
+   "positions": [
+    "relativity",
+    "critique"
+   ],
+   "where": "Utopia I (the dialogue of counsel); II (gold and silver; the Anemolian ambassadors)",
+   "evidence": [
+    8,
+    66,
+    67
+   ]
+  },
+  {
+   "idea": "liberty",
+   "weight": 2,
+   "stance": "Hythloday lives as he wills; Utopians live under close watch.",
+   "note": "Hythloday refuses royal service because he counts it slavery and prefers to live as he wills. Yet he reports without objection that Utopians need leave to travel, live in full view, and face death for discussing the state outside public councils.",
+   "positions": [],
+   "where": "Utopia I (the dialogue of counsel); II (magistrates; travel)",
+   "evidence": [
+    4,
+    44,
+    60,
+    62
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1123 @@
+{
+ "parts": 6,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "notes": [
+  {
+   "idea": "philosophy",
+   "where": "Meditation I, 55",
+   "quote": "once in my life I should clearly cast aside all my former opinions, and begin a new from some _First principles_.",
+   "stance": "Descartes holds that anything firm and lasting in the sciences requires overthrowing all former opinions once in life and rebuilding from first principles.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Meditation I, 57",
+   "quote": "I must withdraw my assent no less from those opinions which seem _not so very certain_ and _undoubted_",
+   "stance": "The meditator resolves to suspend assent from whatever admits any doubt, just as he would from what is plainly false.",
+   "position": "suspend",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Meditation I, 59",
+   "quote": "these I have often found to deceive me, and ’tis prudence never certainly to trust those that",
+   "stance": "The senses, the source of what was previously held most true, have deceived and so should not be trusted with certainty.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meditation I, 62",
+   "quote": "I am so far convinced of the difficulty of distinguishing sleep from waking that I am amazed",
+   "stance": "The meditator finds that he cannot readily tell dreaming from waking, which casts doubt even on the most immediate sensory beliefs.",
+   "position": "skeptic",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Meditation I, 63",
+   "quote": "do not give them natures altogether new, but only add the divers Parts of different Animals together",
+   "stance": "Dream images, like painters' inventions, are recombinations that must be composed from some simpler real elements.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Meditation I, 63",
+   "quote": "_Arithmetick_, _Geometry_, and the like (which treat only of the most _simple_, and _General_ things not regarding whether they really are or not)",
+   "stance": "Arithmetic and geometry, unlike physics or astronomy, keep something certain even in dreams because they treat the simplest things regardless of existence.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Meditation I, 64",
+   "quote": "how know I but he caused that there should be no Earth, no Heaven, no Body, no Figure",
+   "stance": "The meditator raises the doubt that an omnipotent creator could make him deceived about the world and even about simple arithmetic.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meditation I, 66",
+   "quote": "by how much the less _power_ they will Assigne to the _Author_ of my _Being_, so much the more Probable it will be",
+   "stance": "Denying God does not remove doubt, since a weaker cause of one's being, whether fate or chance, makes constant error more likely.",
+   "position": "skeptic",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Meditation I, 68",
+   "quote": "dayly my old opinions returne upon me, and much against my Will almost possesse my Beleife",
+   "stance": "Familiar opinions reclaim belief by long use even after reason has shown them doubtful, so doubt must be deliberately sustained.",
+   "position": "deadening",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Meditation I, 70",
+   "quote": "yet this is in my power, not to _assent to Falsities_",
+   "stance": "Even against an all-powerful deceiver, the meditator holds that withholding assent from falsehood remains in his power.",
+   "position": "assent",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meditation II, 76",
+   "quote": "Great things may be expected, if I can discover but the _least thing_ that is _true_ and _indisputable_.",
+   "stance": "Like Archimedes' fixed point, one indubitable truth would be enough to build great things upon.",
+   "position": "certainty",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Meditation II, 80",
+   "quote": "whenever this sentence I am, I exist, is spoken or thought of by Me, ’tis necessarily True",
+   "stance": "The meditator concludes that even a powerful deceiver cannot make him not exist while he thinks he is, so his existence is certain.",
+   "position": "cogito",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Meditation II, 83",
+   "quote": "Shall I answer, a _Rational Animal_? By no means; because afterwards it may be asked, what an _Animal_ is?",
+   "stance": "The meditator refuses to define himself as rational animal because its terms would only raise further and harder questions.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Meditation II, 87",
+   "quote": "that which is _capable_ of _various_ _Motions_ and _Modifications_, not from it _self_, but from any _other thing moving_ it",
+   "stance": "The meditator's prior notion of body is something shaped, space-filling and moved only by another, unable of itself to move, perceive or think.",
+   "position": "extension",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Meditation II, 89",
+   "quote": "In short therefore I _am_ only a _thinking thing_ that is to say, a _mind_, or a _soul_",
+   "stance": "The meditator finds that thought alone cannot be separated from him, so that as far as he yet knows he is a thinking thing.",
+   "position": "thinking-thing",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Meditation II, 91",
+   "quote": "the knowledge, of _Me_ (precisely taken) depends not on those things, whose existence I am yet ignorant of",
+   "stance": "Knowledge of oneself as thinking does not depend on body or anything imaginable, though whether these differ in reality is left open here.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Meditation II, 92",
+   "quote": "to _imagine_ is nothing else but to think upon the _shape_ or _image_ of a _corporeal_ thing",
+   "stance": "Imagination deals only in bodily images and so cannot reveal the nature of the mind, which must be withdrawn from them.",
+   "position": "image",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Meditation II, ¶94",
+   "quote": "That is a thing, _doubting_, _understanding_, _affirming_, _denying_, _willing_, _nilling_, _imagining_ also, and _sensitive_.",
+   "stance": "Descartes holds that the I is one thinking thing to which doubting, understanding, willing, imagining and sensing all inseparably belong.",
+   "position": "cogito",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Meditation II, ¶94",
+   "quote": "but I _know_ that I _see_, _hear_, and am _heated_, that cannot be _false_; and this it is that in me is _properly_ called _Sense_",
+   "stance": "Descartes argues that even if dreaming, the seeming to see or feel is certain, and sense so taken is a kind of thought.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Meditation II, ¶99",
+   "quote": "let me see what will remain, _viz._ this only, a _thing extended_, _flexible_, and _mutable_.",
+   "stance": "Stripped of every sensible quality, the wax remains only as something extended and changeable, grasped by the mind and not by imagination.",
+   "position": "extension",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Meditation II, ¶101",
+   "quote": "so that what I thought I only _saw_ with my eyes, I comprehend by my _Judicative Faculty_, which is _my Soul_.",
+   "stance": "Descartes holds that what we say we see, such as men in the street, is really judged by the mind.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Meditation II, ¶102",
+   "quote": "What was there that seem’d not incident to every other Animal? But now when I distinguish the Wax from its outward adherents",
+   "stance": "Descartes suggests that bare sensory perception is shared with animals, whereas grasping the thing stripped of its outward qualities belongs to the mind.",
+   "position": "difference",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Meditation II, ¶105",
+   "quote": "it plainly appears to me, that nothing can possibly be _perceived_ by _me easier_, or more _evidently_, than my _Mind_.",
+   "stance": "Since even bodies are known only by understanding, the mind is known more easily and evidently than any body.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Meditation III, ¶111",
+   "quote": "Wherefore I may lay this Down as a _Principle_. _Whatever I Clearly and Distinctly perceive is certainly True._",
+   "stance": "Descartes adopts clear and distinct perception as the general rule of truth, drawn from the certainty that he is a thinking thing.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meditation III, ¶114",
+   "quote": "I ought to Enquire, Whether there _Be a God_, And if there be One, Whether he can be a _Deceiver_",
+   "stance": "Descartes holds that he cannot be fully certain of anything else until he knows that God exists and does not deceive.",
+   "position": "certainty",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Meditation III, ¶117",
+   "quote": "the Chief and most usual _Error_ that I discover in them is, That I _Judge_ Those _Ideas_ that are _within_ me to be _Conformable_",
+   "stance": "Ideas, volitions and affections taken alone cannot be false; error lies in judgment, chiefly in judging ideas to resemble external things.",
+   "position": "proposition",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Meditation III, ¶118",
+   "quote": "Of these _Ideas_ some are _Innate_, some _Adventitious_, and some Others seem to Me as Created by my self",
+   "stance": "Descartes provisionally divides ideas into innate, adventitious and self-made, while leaving their true origin undecided.",
+   "position": "innate",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meditation III, ¶120",
+   "quote": "whatever is discover’d to me by the _Light_ of _nature_ (as that it necessarily Follows _that I am_, because _I think_) cannot possibly be _doubted_",
+   "stance": "Descartes distinguishes the indubitable natural light from blind natural inclination, which has often led him wrong and is not to be trusted.",
+   "position": "certainty",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "astronomy",
+   "where": "Meditation III, ¶122",
+   "quote": "_another_ as taken from the arguments of Astronomers (that is to say, _consequentially collected_, or some other ways made by me",
+   "stance": "Descartes holds that the astronomers' reasoned idea of a sun larger than the earth is truer than the small sun the senses present.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Meditation III, ¶125",
+   "quote": "there must be _as much_ at least in the _Total efficient Cause_, as there is in the _Effect_ of _that Cause_",
+   "stance": "By the natural light a cause must contain at least as much reality as its effect, so nothing comes from nothing, even for ideas.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Meditation III, ¶128",
+   "quote": "the _Ideas_, which are in me, are (as it were) _Pictures_, which may easily _come short_ of the _perfection_ of those things",
+   "stance": "Ideas are like pictures whose represented reality requires a cause that formally contains at least as much, ending in an original rather than an endless regress.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Meditation III, ¶133",
+   "quote": "as to the other, such as are, _Light_, _Colours_, _Sounds_, _Smels_, _Tasts_, _Heat_, and _Cold_",
+   "stance": "Only extension, shape, position, motion and the like are clearly perceived in bodies, while colours, sounds and heat are so obscure that they may represent nothing real.",
+   "position": "primary-secondary",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Meditation III, ¶135",
+   "quote": "when I conceive a _stone_ to be a _substance_ (that is, _a thing apt of it self to exist_) and also that I _my self_ am a _substance_",
+   "stance": "Mind and stone are both substances, things able to exist of themselves, though one thinks without extension and the other is extended without thought.",
+   "position": "substance",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Meditation III, ¶138",
+   "quote": "yet I could not have the _Idea_ of an _Infinite substance_ (seeing I my self am _finite_) unless it proceeded from a _substance_ which is _really Infinite_.",
+   "stance": "Descartes concludes that God exists because a finite mind could not itself cause its idea of an infinite substance.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Meditation III, ¶138",
+   "quote": "the _perception_ of an _Infinite_ (as _God_) is _antecedent_ to the _notion_ I have of a _finite_ (as _my self_).",
+   "stance": "The infinite is a positive idea, prior to the finite and not its mere negation, since knowing one's lack presupposes a more perfect being.",
+   "position": "divine",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Meditation III, ¶140",
+   "quote": "for it is of the _very nature_ of an _Infinite_ not to be _apprehendable_ by _me_ who am _finite_.",
+   "stance": "The idea of God is the clearest and truest of ideas even though a finite mind cannot comprehend God.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Meditation III, ¶142",
+   "quote": "tho my knowledge may be _more_ and _more encreased_, yet I know that it can never be _actually Infinite_",
+   "stance": "Answering a doubt, Descartes holds that endless potential increase never amounts to the actual infinity of God, to which nothing can be added.",
+   "position": "divine",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Meditation III, ¶144",
+   "quote": "If _I_ were from my self, I should neither _doubt_, nor _desire_, nor _want_ any thing",
+   "stance": "Descartes argues that he cannot be the cause of his own being, for then he would have given himself every perfection and be God.",
+   "position": "first-cause",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Meditation III, ¶145",
+   "quote": "the _Duration_ or _Continuance_ of my life may be _divided_ into _Innumerable Parts_, each of which does not at all _depend_ on the _Other Parts_",
+   "stance": "Duration consists of independent parts, so existing a moment ago does not ensure existing now without a cause that conserves.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Meditation III, ¶145",
+   "quote": "the _Act_ of _Conservation_ differs only _Ratione_ (as the Philosophers term it) from the _Act of Creation_.",
+   "stance": "Conserving a being at each moment requires the same power as creating it anew.",
+   "position": "creator",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Meditation III, [147]",
+   "quote": "Till at length We arrive at the _Last Cause_ of All, Which will Be _God_.",
+   "stance": "Descartes argues that the cause of a thinking being with the idea of God must lead back, without infinite regress, to God, who also conserves him now.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Meditation III, [147]",
+   "quote": "’tis _manifest_ that whatever is in the _effect, so much_ at least ought to be in the _cause_",
+   "stance": "Descartes holds that a cause must contain at least as much as its effect, so whatever caused him must be a thinking thing with the idea of God's perfections.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Meditation III, [148]",
+   "quote": "_Unity_, _Simplicity_, or the _inseparability_ of All Gods Attributes is one of the _chief Perfections_ which I conceive in Him",
+   "stance": "Descartes holds that God's perfections are inseparably one, so the idea of them cannot have come from many partial causes.",
+   "position": "unity",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Meditation III, [150]",
+   "quote": "Wherefore I have only to conclude that it is _Innate_, even as the _Idea_ of me _my self_ is _Natural_ to my self.",
+   "stance": "Descartes concludes that the idea of God comes neither from the senses nor from his own invention but is innate.",
+   "position": "innate",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Meditation III, [151]",
+   "quote": "I am made as it were according to his _likeness_ and _Image_, and that the same _likeness_, in which the _Idea_ of God is contain’d",
+   "stance": "Descartes holds that he bears God's image, perceiving in knowing himself both his own dependence and imperfection and the perfect being on whom he depends.",
+   "position": "image",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Meditation III, [152]",
+   "quote": "the greatest _happiness_ of the _next Life_ consists alone in the _Contemplation_ of the _Divine Majesty_",
+   "stance": "Descartes affirms that contemplating God is the whole happiness of the next life by faith, and by experience the greatest pleasure of this one.",
+   "position": "beatitude",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Meditation IV, [158]",
+   "quote": "I am so constituted between God and Nothing or between a perfect _Being_ and _No-being_",
+   "stance": "Descartes places himself midway between God and nothing, free of error so far as God made him and liable to it so far as he shares in non-being.",
+   "position": "microcosm",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Meditation IV, [161]",
+   "quote": "I esteem all those Causes which are Drawn from the End (viz. _Final Causes_) as of no use in _Natural Philosophy_",
+   "stance": "Descartes excludes final causes from natural philosophy because a finite mind cannot presume to discover God's designs.",
+   "position": "set-aside",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Meditation IV, [163]",
+   "quote": "I find them to _depend_ on _two concurring Causes_, on my _faculty_ of _Knowing_, and on my _faculty_ of _Choosing_",
+   "stance": "Descartes holds that error arises only in judgment, where understanding and will concur, since the understanding alone merely perceives ideas.",
+   "position": "will",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Meditation IV, [165]",
+   "quote": "there is therefore only my _Will_ or _Freedome_ of _Choice_, which I find to be _so Great_, that I cannot frame to my self an _Idea_",
+   "stance": "Descartes holds that free will, unlike his other faculties, is unbounded and, formally considered, no less than God's, and so chiefly marks God's image in him.",
+   "position": "free",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Meditation IV, [167]",
+   "quote": "that _indifference_ which I find in my self, when no Reason inclines me _more_ to _one side_, then to _the other_, is the _meanest_ sort of _Liberty_",
+   "stance": "Descartes holds that indifference is the lowest freedom, and that clear knowledge and grace increase liberty rather than removing it.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Meditation IV, [175]",
+   "quote": "All _clear_ and _distinct_ Perception is _something_, and therefore cannot _proceed_ from _Nothing_, but must necessarily have _God_ for its _Author_",
+   "stance": "Descartes holds that whatever is clearly and distinctly perceived must be true, because its author is a God who cannot deceive.",
+   "position": "divine",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Meditation IV, [170]",
+   "quote": "And ’tis in this _abuse_ of _Free-Will_ that That _Privation_ consists, which Constitutes _Error_",
+   "stance": "Descartes locates error and sin in a privation in his own misuse of free will, not in the faculty God gave or in God's concurrence.",
+   "position": "privation",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Meditation IV, [174]",
+   "quote": "there _may be a greater perfection_ in the _whole Universe_ of Things, for that some of its parts are Obnoxious to _Errors_",
+   "stance": "Descartes defends God against blame for human error, since a universe with unlike parts, some fallible, may be more perfect than a uniform one.",
+   "position": "theodicy",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Meditation IV, [174]",
+   "quote": "by a _continued_ and _often repeated_ Meditation bring this to pass, that as often as _I_ have use of this Rule",
+   "stance": "Descartes holds that repeated meditation can give him a habit of not erring by withholding judgment where truth is not evident.",
+   "position": "practice",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Meditation V, [181]",
+   "quote": "the _Extension_ of that _Quantity_ or thing _continued_ into _Length_, _Breadth_, and _Thickness_, I can _count_ in it divers Parts",
+   "stance": "Descartes finds that what he distinctly conceives in material things is continuous extension with its parts, figure, position and motion.",
+   "position": "extension",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Meditation V, [182]",
+   "quote": "yet the _Nature_ thereof is _determinate_, and its _Essence_ or Form is _Immutable_ and _Eternal_, which is neither _made_ by me",
+   "stance": "Descartes holds that a triangle has an immutable, eternal nature independent of his mind, whether or not any triangle exists, and not derived from the senses.",
+   "position": "forms",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Meditation V, [186]",
+   "quote": "the _Existence_ of _God_ can no more be _seperated_ from his _Essence_, then the _Equality_ of the _Three Angles_ to _two right ones_",
+   "stance": "Descartes argues that existence is a perfection inseparable from the essence of an infinitely perfect being, so God necessarily exists.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Meditation V, [190]",
+   "quote": "I can think of no other thing but _God_ to Whose _Essence Existence_ belongs.",
+   "stance": "Descartes distinguishes essence from existence in all things except God, whose essence alone includes existing.",
+   "position": "essence-existence",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "Meditation V, [188]",
+   "quote": "the _necessity_ of the thing it self (_viz._ of _Gods Existence_) _Determines_ me to _think_ thus",
+   "stance": "Descartes answers an objection by holding that his thought imposes no necessity on things; rather God's necessary existence compels his thought.",
+   "position": "necessary-being",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meditation V, [192]",
+   "quote": "the _Truth_ of other Things so _depends_ on it, that without it nothing can ever be _perfectly known_.",
+   "stance": "Descartes holds that all certain and lasting knowledge, even of geometry once demonstrated, depends on knowing that a non-deceiving God exists.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Meditation V, ¶194",
+   "quote": "for certainly tho I were _asleep_, if any thing appear’d _evident_ to my Understanding, ’twould be _True_.",
+   "stance": "Descartes holds that whatever is evident to the understanding is true, so even the dream doubt cannot unsettle it.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meditation V, ¶195",
+   "quote": "the _Certainty_ and _Truth_ of all _Science_ Depends on the _Knowledge_ of the _True God_, so that before I had _Known Him_",
+   "stance": "Descartes concludes that all certain science depends on first knowing the true God.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Meditation VI, ¶199",
+   "quote": "there is required a _peculiar sort_ of _Operation_ in the _Mind_ to _imagine_ a Thing, which I require not to _Understand_",
+   "stance": "Descartes distinguishes imagination, which pictures a figure as present, from pure intellection, which grasps even a thousand-sided figure without any image.",
+   "position": "image",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Meditation VI, ¶200",
+   "quote": "the _Mind_, when it _Understands_, does as it were turn _it self_, to _it self_, or _Reflect_ on it self",
+   "stance": "Descartes holds that understanding is the mind turned on its own ideas, while imagination, inessential to the self, turns toward body.",
+   "position": "separable",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Meditation VI, ¶213",
+   "quote": "I discover’d many experiments, wherein my _senses_ so grosly deceived me, that I would never trust them again",
+   "stance": "Descartes recalls that illusions, phantom limbs and dreams led him to distrust both outward and inward senses.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Meditation VI, ¶215",
+   "quote": "I rightly conclude, that my _Essence_ consists in this alone, that I am a _thinking Thing_.",
+   "stance": "Descartes concludes that his essence is thought alone, so he is really distinct from his body and can exist without it.",
+   "position": "thinking-thing",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Meditation VI, ¶216",
+   "quote": "they are as _different_ from _me_, as the _modus_ or _manner_ of a Thing is _different_ from the _Thing it self_.",
+   "stance": "Descartes holds that faculties such as imagination and sense are modes that cannot be conceived without the substance in which they exist.",
+   "position": "substance",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "matter",
+   "where": "Meditation VI, ¶218",
+   "quote": "there is no Reason Why God should not be counted a _Deceiver_, if these _Ideas_ came from any Where, but from _Corporeal Things_.",
+   "stance": "Descartes argues from God's truthfulness that bodies exist, certainly possessing at least the properties that pure mathematics studies.",
+   "position": "extension",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Meditation VI, ¶220",
+   "quote": "By _Nature_ in General I understand either _God_ himself, or the _Coordination_ of Creatures Made by God.",
+   "stance": "Descartes identifies nature with God or the order God made, so that what nature teaches contains some truth.",
+   "position": "order",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Meditation VI, ¶221",
+   "quote": "I am not in my _Body_, as a _Mariner_ is in his _Ship_, but that I am most _nighly conjoyn’d_ thereto",
+   "stance": "Descartes holds that mind and body are so blended as to make one thing, as pain, hunger and thirst show.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Meditation VI, ¶223",
+   "quote": "That in a _White_ or _Green_ Body there is the same _Whiteness_ or _Greenness_ which I _perceive_",
+   "stance": "Descartes rejects as a rash judgement the belief that heat, colour and taste in bodies resemble our sensations of them.",
+   "position": "primary-secondary",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Meditation VI, ¶225",
+   "quote": "(which properly are given me by Nature to make known to the mind what is _advantagious_ or _hurtful_ to the _Compositum_",
+   "stance": "Descartes holds that the senses are given to signal benefit and harm to the mind-body compound, not to reveal the essence of bodies.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Meditation VI, ¶227",
+   "quote": "_Mans-Nature_ is not _All-knowing_; which is no Wonder seeing Man is a _Finite Being_",
+   "stance": "Descartes attributes some errors of appetite to the finitude of human nature, which cannot know everything.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Meditation VI, ¶228",
+   "quote": "if I consider the body of a Man as a meer _Machine_ or _Movement_, made up and compounded of _Bones_, _Nerves_, _Muscles_",
+   "stance": "Descartes considers the living human body as a machine that, like a clock, would perform its involuntary motions without any mind.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Meditation VI, ¶228",
+   "quote": "depending_ on my _Thought_, while it _Compares_ a _sick_ man, and a _disorderly_ Clock with the _Idea_ of an _healthy_ man",
+   "stance": "Descartes argues that calling a sick body's nature disordered is, for the body alone, only an outside comparison with an idea of health.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Meditation VI, ¶230",
+   "quote": "my _Body_ is of its _Nature divisible_, but my _Mind indivisible_",
+   "stance": "Descartes argues that the indivisibility of mind, against the divisibility of body, suffices to show that they are really distinct.",
+   "position": "separable",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Meditation VI, ¶231",
+   "quote": "my _mind_ is not _immediately affected_ by all parts of my _body_, but only by the _Brain_",
+   "stance": "Descartes holds that the body affects the mind only through the brain, perhaps one small part of it, by motions carried along the nerves.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Meditation VI, ¶235",
+   "quote": "nothing can be found therein, which does not abundantly testifie the _Power_ and _Goodness_ of _God_.",
+   "stance": "Descartes argues that the arrangement linking brain motions to sensations best preserves health and so testifies to God's goodness despite occasional deception.",
+   "position": "theodicy",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Meditation VI, ¶237",
+   "quote": "my _Dreams_ are never _conjoyned_ by my _memory_ with the other _actions_ of _my life_",
+   "stance": "Descartes dismisses the dream doubt, since waking perceptions cohere through memory with the rest of life and agree with other truths.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Meditation VI, ¶237",
+   "quote": "the _urgency_ of _Action_ in the common _occurrences_ of _Affairs_ will not alwayes allow time for such an _accurate examination_",
+   "stance": "Descartes grants that the pressure of action leaves no time for careful examination, so human life remains liable to error about particulars.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Objections of Hobbes, Object. I, paragraph 252",
+   "quote": "there is no _sign_ by Which we may Distinguish our _Dreams_ from _True Sense_ and _Waking_",
+   "stance": "Hobbes grants that dreams cannot be told from waking, so sense alone cannot prove that outward objects exist.",
+   "position": "deceive",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Answer to Object. I, paragraph 254",
+   "quote": "partly that thereby I may shew how firm those Truths are, which hereafter I lay down",
+   "stance": "Descartes says he raised doubts as a method, to prepare readers for intellectual things and to show that later truths withstand them.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Object. II, paragraph 258",
+   "quote": "a _Thinking Thing_ is the _Subject_ of a _Mind_, _Reason_, or _Understanding_, and therefor it may be a _Corporeal Thing_",
+   "stance": "Hobbes objects that the thinker is distinct from its faculties and acts and may well be a body, which Descartes has not disproved.",
+   "position": "embodied",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Object. II, paragraph 262",
+   "quote": "’tis altogether impossible for him to _think_ that he _now thinks_, or to _know_, that _he knows_",
+   "stance": "Hobbes holds that a present thought cannot take itself as object, on pain of an infinite regress of knowing that one knows.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Answer to Object. II, paragraph 272",
+   "quote": "_cogitative Acts_ have no affinity with _corporeal Acts_, and _thought_, which is the common _Ratio_ of _those_ is wholly different from _Extension_",
+   "stance": "Descartes answers that thinking acts and bodily acts fall under wholly different notions, so their substances are conceived distinctly and must not be confused.",
+   "position": "separable",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Answer to Object. II, paragraph 272",
+   "quote": "we know not a _substance immediately by it self_, but by this alone, that ’tis the _subject_ of several _Acts_",
+   "stance": "Descartes holds that every act needs a substance, which is known only through the acts or accidents residing in it.",
+   "position": "substance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Object. IV, paragraph 281",
+   "quote": "_Ratiocination_ be nothing Else but a _Copulation_ or _Concatenation_ of _Names_ or _Appellations_ by this Word _Is_",
+   "stance": "Hobbes suggests that reasoning only joins names by agreed meanings and tells us nothing about the nature of things.",
+   "position": "calculation",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Object. IV, paragraph 281",
+   "quote": "and so the _Mind_ shall be nothing but _Motions_ in some Parts of an _Organical Body_",
+   "stance": "Hobbes proposes that if reasoning rests on words, imagination and bodily motion, the mind is only motion in an organic body.",
+   "position": "material",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Answer to Object. IV, paragraph 284",
+   "quote": "There is in _Ratiocination_ a _Conjunction_ not of _Words_, but of _Things signified_ by _Words_",
+   "stance": "Descartes replies that reasoning concerns what words signify, since speakers of different languages can argue about the same things.",
+   "position": "signs",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Object. V, paragraph 291",
+   "quote": "we have no _Idea_ of _God_; but like one _born blind_, who being brought to the _Fire_",
+   "stance": "Hobbes holds that we have no image of the inconceivable God and only infer an eternal cause, as a blind man infers fire from warmth.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Answer to Object. V, paragraph 295",
+   "quote": "I take the Name _Idea_ for whatever is immediately _perceived_ by the _Mind_",
+   "stance": "Descartes rejects limiting ideas to corporeal images and calls an idea anything the mind immediately perceives, including its willing and fearing.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Object. VI, paragraph 300",
+   "quote": "the _Idea_ of a Lion Rushing on me, and the _Effect_ (which that _Idea_ produces in the _Heart_)",
+   "stance": "Hobbes analyses fear as the image of the feared thing plus its effect in the heart that drives flight, with no further thought added.",
+   "position": "bodily",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Object. VI, paragraph 301",
+   "quote": "we have not a _thought_ different from what a Dog has when he sees his Master running",
+   "stance": "Hobbes holds that beasts, lacking words, cannot affirm or deny, yet may have the same thought a man has when he affirms.",
+   "position": "continuity",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Answer to Object. IX, paragraph 319",
+   "quote": "if there be an _Infinite Independent Substance_ this is _More_ a _Thing_, then a _Finite, Dependent Substance_",
+   "stance": "Descartes affirms degrees of reality, running from modes through finite substances up to infinite substance, against Hobbes's doubt that reality admits of more or less.",
+   "position": "substance",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "infinity",
+   "where": "Object. X, paragraph 323",
+   "quote": "to say that _God_ is _Infinite_, is the same as if we say That He is in the Number of Those Things whose _Bounds_ we do not Conceive",
+   "stance": "Hobbes holds that calling God infinite gives no positive idea, only our failure to conceive bounds and a sense of our own limits.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Answer to Object. X, paragraph 330",
+   "quote": "demonstrating His existence we demonstrate also that the whole world, or all things different from _God_, were _Created_ by God",
+   "stance": "Descartes holds that the idea of God's immense power lets the proof of his existence also prove that he created everything else.",
+   "position": "proofs",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Answer to Object. X, paragraph 331",
+   "quote": "we do not mean that they are always present with us (for so no _Idea_ would be _Innate_)",
+   "stance": "Descartes explains that an innate idea is not always present in thought but is one we have in ourselves a faculty of producing.",
+   "position": "innate",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Answer to Object. XII, paragraph 345",
+   "quote": "there is no Man who, respecting himself only, does not find by Experience, That ’tis one and the same Thing to be _Willing_, and to be _Free_",
+   "stance": "Descartes holds that freedom of will is evident in each person's experience, whatever difficulty there is in squaring it with God's predisposal.",
+   "position": "free",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Object. XIII, paragraph 350",
+   "quote": "it does not from thence Follow that the _Internal Assent_ depends on the _Will_",
+   "stance": "Hobbes argues that outward affirming is voluntary but inward belief is compelled by proof or credible report, so error is not shown to be an abuse of will.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Answer to Object. XIII, paragraph 352",
+   "quote": "by _light in the understanding_ is meant _clearness_ of _knowledge_, which every one has not, that _thinks_ he has",
+   "stance": "Descartes maintains that clear perception differs from obstinate opinion, even though people may wrongly think they have it.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Object. XIV, paragraph 358",
+   "quote": "the _Name_ would still continue, and this Proposition, _A Triangle is a Figure having three Angles equal to two right Ones_",
+   "stance": "Hobbes holds that the eternal truth about triangles lies in the persistence of names, not in an eternal nature that would survive all triangles.",
+   "position": "names",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Objections, against the Fifth Meditation, para 359",
+   "quote": "This Proposition likewise, _A Man is an Animal_, will be _true_ to _Eternity_, because the Word _Animal_ will eternally signifie",
+   "stance": "The objector (Hobbes) holds that eternal truths are only the lasting agreement in meaning of names, not the persistence of any nature once mankind perishes.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Objections, against the Fifth Meditation, para 360",
+   "quote": "_Essence_ without _Existence_ is meerly a _Fiction_ of our own",
+   "stance": "The objector (Hobbes) argues that essence distinct from existence is nothing more than the joining of names by the word 'is', a fiction of ours.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Objections, against the Fifth Meditation, Answer, para 362",
+   "quote": "The Difference between _Essence_ and _Existence_ is known to all Men.",
+   "stance": "Descartes replies that the distinction between essence and existence is evident to everyone and that eternal names cannot replace eternal truth.",
+   "position": "essence-existence",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Objection XV, Against the Sixth Meditation, para 365",
+   "quote": "I see no reason, why God should not be counted a Deceiver, if these Ideas came from any where, but from Corporeal Beings",
+   "stance": "In the passage quoted from the Meditations, Descartes grounds the existence of bodies on our strong inclination to believe in them and on God's not being a deceiver.",
+   "position": "certainty",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Objection XV, para 366",
+   "quote": "the _fault_ of _Deceit_ does not consist in the _falsity_ of _Words_; but in the _Injury_ done to the Person deceived.",
+   "stance": "The objector (Hobbes) argues that deceiving for someone's good, as physicians and fathers do, is no crime, so God might blamelessly deceive us.",
+   "position": "lie",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Objection XV, Answer, para 369",
+   "quote": "we cannot be deceived, when that our _Error_ argues that in _God_ there is such a _Will_ to _Cheat_ us",
+   "stance": "Descartes holds that we may often err, but never in a way that would imply in God a will to cheat, which contradicts his nature.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "The Last Objection, para 373",
+   "quote": "either an Atheist cannot from the _Memory_ of his past life conclude that he is _awake_",
+   "stance": "The objector (Hobbes) presses a dilemma: either an atheist cannot know he is awake, or such knowledge does not depend on knowing the true God.",
+   "position": "skeptic",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "The Last Objection, Answer, para 375",
+   "quote": "A Man that _dreams_ cannot _really_ connect his _dreams_ with the _Ideas_ of past things",
+   "stance": "Descartes maintains that waking is distinguished from dreaming by the real connection of experiences in memory, and that the dreamer's error is discovered on waking.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "The Last Objection, Answer, para 376",
+   "quote": "he cannot know, that this _Sign_ is sufficient to make him _certain_, that he is not _deceived_, unless he know",
+   "stance": "Descartes holds that an atheist may gather from memory that he is awake but cannot be certain of it without knowing that a non-deceiving God created him.",
+   "position": "certainty",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  }
+ ]
+}

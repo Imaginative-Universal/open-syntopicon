@@ -1,0 +1,440 @@
+{
+ "parts": 3,
+ "read": [
+  1,
+  2,
+  3
+ ],
+ "notes": [
+  {
+   "idea": "history",
+   "where": "I. Bourgeois and Proletarians, par. 11",
+   "quote": "The history of all hitherto existing societies is the history of class struggles.",
+   "stance": "Marx and Engels hold that conflict between classes is the substance of all recorded history.",
+   "position": "material",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "I. Bourgeois and Proletarians, par. 12",
+   "quote": "oppressor and oppressed, stood in constant opposition to one another, carried on an uninterrupted, now hidden, now open fight",
+   "stance": "Every society so far has been driven by opposed classes whose fight ends in revolutionary reconstitution or common ruin.",
+   "position": "class",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "I. Bourgeois and Proletarians, par. 21",
+   "quote": "The executive of the modern State is but a committee for managing the common affairs of the whole bourgeoisie.",
+   "stance": "The modern representative government is an instrument of bourgeois class rule.",
+   "position": "class",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "I. Bourgeois and Proletarians, par. 23",
+   "quote": "left remaining no other nexus between man and man than naked self-interest, than callous \"cash payment.\"",
+   "stance": "Bourgeois rule has dissolved feudal ties and reduced human relations and personal worth to money and exchange value.",
+   "position": "corrupting",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "I. Bourgeois and Proletarians, par. 25",
+   "quote": "The bourgeoisie has torn away from the family its sentimental veil, and has reduced the family relation to a mere money relation.",
+   "stance": "Under the bourgeoisie the family is stripped of sentiment and shown as a money relation.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "I. Bourgeois and Proletarians, par. 27",
+   "quote": "All that is solid melts into air, all that is holy is profaned, and man is at last compelled to face with sober senses",
+   "stance": "The bourgeois epoch is one of ceaseless upheaval in production and society, which strips away old illusions.",
+   "position": "development",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "I. Bourgeois and Proletarians, par. 30",
+   "quote": "The cheap prices of its commodities are the heavy artillery with which it batters down all Chinese walls",
+   "stance": "The bourgeoisie subjects other nations by trade, forcing them to adopt its mode of production and what it calls civilisation.",
+   "position": "market",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "I. Bourgeois and Proletarians, par. 32",
+   "quote": "Subjection of Nature's forces to man, machinery, application of chemistry to industry and agriculture, steam-navigation, railways, electric telegraphs",
+   "stance": "Under bourgeois rule, mastery of nature through machines and science has created productive forces beyond anything earlier ages imagined.",
+   "position": "mastery",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "I. Bourgeois and Proletarians, par. 33",
+   "quote": "the feudal relations of property became no longer compatible with the already developed productive forces; they became so many fetters.",
+   "stance": "Revolution comes when developing productive forces outgrow property relations and burst them apart.",
+   "position": "class",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "I. Bourgeois and Proletarians, par. 35",
+   "quote": "The conditions of bourgeois society are too narrow to comprise the wealth created by them.",
+   "stance": "Recurring crises of over-production show that bourgeois property can no longer contain the wealth it produces.",
+   "position": "capital",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "I. Bourgeois and Proletarians, par. 39",
+   "quote": "He becomes an appendage of the machine, and it is only the most simple, most monotonous, and most easily acquired knack",
+   "stance": "Machinery and division of labour strip the worker's toil of individuality and charm while lowering wages and increasing its burden.",
+   "position": "alienated",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "I. Bourgeois and Proletarians, par. 40",
+   "quote": "they are daily and hourly enslaved by the machine, by the over-looker, and, above all, by the individual bourgeois manufacturer",
+   "stance": "Factory workers are enslaved to the bourgeois class, the state, the machine and the employer.",
+   "position": "wage",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "I. Bourgeois and Proletarians, par. 54",
+   "quote": "Law, morality, religion, are to him so many bourgeois prejudices, behind which lurk in ambush just as many bourgeois interests.",
+   "stance": "To the proletarian, law, morality and religion are prejudices that mask bourgeois interests.",
+   "position": "critique",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "I. Bourgeois and Proletarians, par. 56",
+   "quote": "The proletarian movement is the self-conscious, independent movement of the immense majority, in the interests of the immense majority.",
+   "stance": "Unlike earlier minority movements, the proletarian movement acts by and for the great majority.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "I. Bourgeois and Proletarians, par. 60",
+   "quote": "What the bourgeoisie, therefore, produces, above all, is its own grave-diggers. Its fall and the victory of the proletariat are equally inevitable.",
+   "stance": "Marx and Engels hold that the development of industry makes the bourgeoisie's fall and proletarian victory inevitable.",
+   "position": "natural",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "II. Proletarians and Communists, par. 69",
+   "quote": "They merely express, in general terms, actual relations springing from an existing class struggle, from a historical movement going on",
+   "stance": "Communist theory is not an invented ideal but an expression of the actual historical movement.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "II. Proletarians and Communists, par. 72-73",
+   "quote": "the theory of the Communists may be summed up in the single sentence: Abolition of private property.",
+   "stance": "Communists aim to abolish bourgeois private property, the fullest form of exploitation of the many by the few.",
+   "position": "common",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "II. Proletarians and Communists, par. 77",
+   "quote": "does wage-labour create any property for the labourer? Not a bit. It creates capital",
+   "stance": "Wage-labour yields the worker no property but creates the capital that exploits him.",
+   "position": "alienated",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "II. Proletarians and Communists, par. 78-79",
+   "quote": "Capital is, therefore, not a personal, it is a social power.",
+   "stance": "Capital is a collective product and social power, so making it common property only removes its class character.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "II. Proletarians and Communists, par. 85-86",
+   "quote": "The abolition of bourgeois individuality, bourgeois independence, and bourgeois freedom is undoubtedly aimed at.",
+   "stance": "The freedom the bourgeois defends is only free trade, and Communists openly aim to abolish it.",
+   "position": "emancipation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "II. Proletarians and Communists, 92",
+   "quote": "all that it does is to deprive him of the power to subjugate the labour of others by means of such appropriation.",
+   "stance": "Marx and Engels hold that communism ends not the enjoyment of social products but the use of ownership to command others' labour.",
+   "position": "alienated",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "II. Proletarians and Communists, 97",
+   "quote": "your jurisprudence is but the will of your class made into a law for all",
+   "stance": "Marx and Engels tell the bourgeois that their law is their class will, determined by the economic conditions of that class.",
+   "position": "instrument",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "II. Proletarians and Communists, 98",
+   "quote": "transform into eternal laws of nature and of reason, the social forms springing from your present mode of production and form of property",
+   "stance": "The authors reject as selfish illusion every ruling class's claim that its historically passing social forms are laws of nature.",
+   "position": "convention",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "II. Proletarians and Communists, 100",
+   "quote": "On what foundation is the present family, the bourgeois family, based? On capital, on private gain.",
+   "stance": "The bourgeois family rests on capital, is complemented by proletarian family loss and prostitution, and will vanish with capital.",
+   "position": "abolished",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "II. Proletarians and Communists, 104",
+   "quote": "they do but seek to alter the character of that intervention, and to rescue education from the influence of the ruling class.",
+   "stance": "All education is already socially determined, and communists aim only to free it from ruling-class control.",
+   "position": "emancipation",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "II. Proletarians and Communists, 108",
+   "quote": "the real point is to do away with the status of women as mere instruments of production.",
+   "stance": "Against the charge of community of women, the authors say communism aims to end women's status as instruments, which bourgeois marriage and prostitution embody.",
+   "position": "property",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "II. Proletarians and Communists, 113",
+   "quote": "The working men have no country. We cannot take from them what they have not got.",
+   "stance": "Workers have no country, though the proletariat must first gain political supremacy and constitute itself the nation.",
+   "position": "nation",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "II. Proletarians and Communists, 116",
+   "quote": "In proportion as the antagonism between classes within the nation vanishes, the hostility of one nation to another will come to an end.",
+   "stance": "Hostility between nations springs from class exploitation and will end as that ends.",
+   "position": "social",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "II. Proletarians and Communists, 118",
+   "quote": "man's consciousness, changes with every change in the conditions of his material existence, in his social relations and in his social life",
+   "stance": "Human consciousness, ideas and views change with material and social conditions.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "II. Proletarians and Communists, 119",
+   "quote": "The ruling ideas of each age have ever been the ideas of its ruling class.",
+   "stance": "Prevailing ideas express the dominance of the ruling class and change as material production changes.",
+   "position": "ideology",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "II. Proletarians and Communists, 125",
+   "quote": "the social consciousness of past ages, despite all the multiplicity and variety it displays, moves within certain common forms, or general ideas",
+   "stance": "Answering the charge that communism abolishes eternal truths, the authors explain seemingly permanent ideas as products of persisting class exploitation.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "II. Proletarians and Communists, 143",
+   "quote": "Political power, properly so called, is merely the organised power of one class for oppressing another.",
+   "stance": "Political power is class oppression and will lose its political character once classes disappear.",
+   "position": "class",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "II. Proletarians and Communists, 143",
+   "quote": "by means of a revolution, it makes itself the ruling class, and, as such, sweeps away by force the old conditions of production",
+   "stance": "The proletariat must by revolution become ruling class, and in abolishing old production abolish classes and its own supremacy.",
+   "position": "class",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "II. Proletarians and Communists, 144",
+   "quote": "an association, in which the free development of each is the condition for the free development of all.",
+   "stance": "The classless society will be an association where each person's free development conditions everyone's.",
+   "position": "emancipation",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "III. Socialist and Communist Literature, 1. Reactionary Socialism, A. Feudal Socialism, 151",
+   "quote": "saw on their hindquarters the old feudal coats of arms, and deserted with loud and irreverent laughter.",
+   "stance": "The aristocrats' socialist pose is mocked as a defeated class's self-interested revenge that cannot grasp modern history.",
+   "position": "critique",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "III. Socialist and Communist Literature, 1. Reactionary Socialism, A. Feudal Socialism, 158",
+   "quote": "Christian Socialism is but the holy, water with which the priest consecrates the heart-burnings of the aristocrat.",
+   "stance": "The authors dismiss Christian socialism as religious cover for aristocratic resentment, an easy tinge given to Christian asceticism.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "III. Socialist and Communist Literature, 1. Reactionary Socialism, B. Petty-Bourgeois Socialism, 163",
+   "quote": "It proved, incontrovertibly, the disastrous effects of machinery and division of labour; the concentration of capital and land in a few hands",
+   "stance": "The authors credit Sismondi's school with proving machinery's disastrous effects, while rejecting its wish to restore old relations (164).",
+   "position": "machine",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "III. Socialist and Communist Literature, 1. Reactionary Socialism, C. German, or \"True,\" Socialism, 174",
+   "quote": "Man in general, who belongs to no class, has no reality, who exists only in the misty realm of philosophical fantasy.",
+   "stance": "The authors reject the abstract Human Nature of the True Socialists as unreal, since actual people belong to classes.",
+   "position": "historical",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "III. Socialist and Communist Literature, 2. Conservative, or Bourgeois, Socialism, 189",
+   "quote": "administrative reforms, based on the continued existence of these relations; reforms, therefore, that in no respect affect the relations between capital and labour",
+   "stance": "Reforms that leave bourgeois relations of production intact are no real improvement for workers, which only revolution can bring.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "III. Socialist and Communist Literature, 3. Critical-Utopian Socialism and Communism, 199",
+   "quote": "Historical action is to yield to their personal inventive action, historically created conditions of emancipation to fantastic ones",
+   "stance": "The authors fault utopians for substituting invented plans for the historically developing conditions and class action that alone emancipate.",
+   "position": "material",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "IV. Position of the Communists, 219",
+   "quote": "their ends can be attained only by the forcible overthrow of all existing social conditions.",
+   "stance": "The communists openly declare that only forcible overthrow can achieve their aims.",
+   "position": "class",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "II. Proletarians and Communists, 129",
+   "quote": "to wrest, by degrees, all capital from the bourgeoisie, to centralise all instruments of production in the hands of the State",
+   "stance": "The victorious proletariat should gradually take all capital into state hands, by measures including ending inheritance and taxing progressively.",
+   "position": "common",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Section IV, closing line, 220",
+   "quote": "WORKING MEN OF ALL COUNTRIES, UNITE!",
+   "stance": "Marx and Engels close by calling on workers to unite across national lines, casting revolution as the common act of a class.",
+   "position": "class",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  }
+ ]
+}

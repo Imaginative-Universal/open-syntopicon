@@ -1,0 +1,1126 @@
+{
+ "parts": 9,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "notes": [
+  {
+   "idea": "art",
+   "where": "Gorgias, 169",
+   "quote": "experience makes the days of men to proceed according to art, and inexperience according to chance",
+   "stance": "Polus holds that the arts originate in experience, which lets human life proceed by skill rather than by chance.",
+   "position": "techne",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Gorgias, 174",
+   "quote": "he has attended more to the art which is called rhetoric than to dialectic.",
+   "stance": "Socrates sets dialectic, which answers the question asked, against the rhetorical habit Polus shows of praising instead of answering.",
+   "position": "elenchus",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Gorgias, 178",
+   "quote": "nobody asked what was the quality, but what was the nature, of the art",
+   "stance": "Socrates insists that one must say what a thing is before praising what sort of thing it is.",
+   "position": "socratic",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Gorgias, 186",
+   "quote": "will you continue to ask and answer questions, Gorgias, as we are at present doing, and reserve for another occasion the longer mode of speech",
+   "stance": "Socrates requires that the inquiry proceed by short questions and answers rather than by long speeches.",
+   "position": "elenchus",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Gorgias, 222",
+   "quote": "there are other arts which work wholly through the medium of language, and require either no action or very little",
+   "stance": "Socrates divides the arts into those that work mainly by doing and those, like arithmetic and geometry, that work through words.",
+   "position": "techne",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Gorgias, 234",
+   "quote": "What is that which, as you say, is the greatest good of man, and of which you are the creator?",
+   "stance": "Socrates sets the claims of health, bodily beauty and wealth against each other and demands that Gorgias show his art yields a greater good.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Gorgias, 235",
+   "quote": "that which gives to men freedom in their own persons, and to individuals the power of ruling over others",
+   "stance": "Gorgias holds that the greatest human good is personal freedom joined with the power to rule others in one's city.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Gorgias, 237",
+   "quote": "the word which persuades the judges in the courts, or the senators in the council, or the citizens in the assembly",
+   "stance": "Gorgias holds that rhetoric, the power to persuade courts, councils and assemblies, is the greatest good its possessor can have.",
+   "position": "political",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Gorgias, 237",
+   "quote": "if you have the power of uttering this word, you will have the physician your slave, and the trainer your slave",
+   "stance": "Gorgias claims that the power to persuade the multitude puts the experts and the rich at the speaker's service.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Gorgias, par. 238",
+   "quote": "rhetoric is the artificer of persuasion, having this and no other business, and that this is her crown and end.",
+   "stance": "Socrates formulates, and Gorgias accepts, that the whole business and end of rhetoric is to produce persuasion.",
+   "position": "art",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Gorgias, par. 264",
+   "quote": "I ask not in order to confute you, but as I was saying that the argument may proceed consecutively",
+   "stance": "Socrates holds that questions should draw out each speaker's own view step by step, without guessing at one another's meaning.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Gorgias, par. 274-280",
+   "quote": "is there a false knowledge as well as a true?",
+   "stance": "Socrates, with Gorgias agreeing, holds that knowledge differs from belief because belief can be false and knowledge cannot.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Gorgias, par. 284-286",
+   "quote": "rhetoric, as would appear, is the artificer of a persuasion which creates belief about the just and unjust, but gives no instruction",
+   "stance": "Socrates concludes, and Gorgias grants, that rhetoric before crowds produces belief about justice without teaching knowledge of it.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Gorgias, par. 289-293",
+   "quote": "if you only knew how rhetoric comprehends and holds under her sway all the inferior arts.",
+   "stance": "Gorgias claims that rhetoric commands all other arts, since the orator carries public decisions and can outdo any expert before a multitude.",
+   "position": "political",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Gorgias, par. 293",
+   "quote": "neither is the art in fault, or bad in itself; I should rather say that those who make a bad use",
+   "stance": "Gorgias argues that an art such as boxing or rhetoric is blameless in itself, and that its abuser, not its teacher, deserves punishment.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Gorgias, par. 294",
+   "quote": "I am one of those who are very willing to be refuted if I say anything which is not true",
+   "stance": "Socrates holds that honest discussion seeks truth rather than victory, and that being refuted is a greater gain than refuting.",
+   "position": "elenchus",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Gorgias, par. 294",
+   "quote": "there is no evil which a man can endure so great as an erroneous opinion about the matters",
+   "stance": "Socrates holds that false opinion about these matters is the greatest evil a person can suffer, so being freed from it is a benefit.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Gorgias, par. 302-318",
+   "quote": "the rhetorician need not know the truth about things; he has only to discover some way of persuading the ignorant",
+   "stance": "Socrates draws out, and Gorgias welcomes, that the orator without knowledge can seem to the ignorant to know more than experts do.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Gorgias, par. 328-338",
+   "quote": "he who has learned what is just is just?",
+   "stance": "Socrates argues, with Gorgias assenting, that whoever has learned justice is just and will never willingly do injustice.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Gorgias, par. 386",
+   "quote": "the whole of which rhetoric is a part is not an art at all, but the habit of a bold and ready wit",
+   "stance": "Socrates holds that rhetoric is no art but a branch of flattery, a knack for managing people, akin to cookery, attiring and sophistry.",
+   "position": "flattery",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Gorgias, par. 402",
+   "quote": "there is the art of politics attending on the soul; and another art attending on the body",
+   "stance": "Socrates holds that politics is an art caring for the soul's good, divided into legislation and justice as bodily care is into gymnastic and medicine.",
+   "position": "art",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Gorgias, par. 402",
+   "quote": "An art I do not call it, but only an experience, because it is unable to explain or to give a reason",
+   "stance": "Socrates holds that a true art can give a rational account of what it applies and aims at the best, unlike mere empirical routine.",
+   "position": "techne",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Gorgias, par. 402",
+   "quote": "having no regard for men's highest interests, is ever making pleasure the bait of the unwary",
+   "stance": "Socrates holds that flattery uses pleasure as bait, gratifying people with no thought for what is best for them.",
+   "position": "suspect",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Gorgias, par. 403",
+   "quote": "making men affect a spurious beauty to the neglect of the true beauty which is given by gymnastic.",
+   "stance": "Socrates holds that adornment produces a deceptive beauty that displaces the true beauty of a body in good condition.",
+   "position": "dangerous",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Gorgias, par. 410",
+   "quote": "if the body presided over itself, and were not under the guidance of the soul",
+   "stance": "Socrates holds that the soul must govern and discriminate for the body, or bodily delight would become the judge and all would be confused.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Gorgias, par. 418-444",
+   "quote": "rhetoricians and tyrants have the least possible power in states, as I was just now saying; for they do literally nothing",
+   "stance": "Socrates, against Polus, holds that orators and tyrants who act without understanding have little power, since power must be a good to its holder.",
+   "position": "for-good",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Gorgias, par. 450-454",
+   "quote": "If a man does something for the sake of something else, he wills not that which he does",
+   "stance": "Socrates argues, with Polus assenting, that we will not the act done as a means but the end for whose sake we do it.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Gorgias, par. 456-472",
+   "quote": "we will, as you say, that which is our good, but that which is neither good nor evil, or simply evil, we do not will.",
+   "stance": "Socrates holds that everything indifferent is done for the sake of the good, and that no one wills what is evil for himself.",
+   "position": "end",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Gorgias, par. 512",
+   "quote": "great power is a benefit to a man if his actions turn out to his advantage, and that this is the meaning of great power",
+   "stance": "Socrates holds that doing as one thinks best is real power only when it benefits the doer; otherwise it is an evil and no power.",
+   "position": "for-good",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Gorgias, par. 518",
+   "quote": "I say that they are good when they are just, and evil when they are unjust.",
+   "stance": "Socrates makes justice the measure of whether killing, exile and confiscation are good or evil.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Gorgias, par. 500",
+   "quote": "I should not like either, but if I must choose between them, I would rather suffer than do.",
+   "stance": "Socrates holds that doing injustice is a greater evil than suffering it, and argues with Polus that no one, rightly understanding, would prefer to do it.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Gorgias, par. 532",
+   "quote": "the men and women who are gentle and good are also happy, as I maintain, and the unjust and evil are miserable.",
+   "stance": "Socrates holds that happiness depends wholly on education and justice, so that not even the great king can be presumed happy.",
+   "position": "virtue-suffices",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Gorgias, par. 559",
+   "quote": "will he be happier than if he escape and become a tyrant, and continue all through life doing what he likes",
+   "stance": "Polus holds that the successful tyrant, envied and doing as he likes, is plainly happier than the failed one who is tortured, which Socrates denies, calling the successful tyrant the more miserable.",
+   "position": "soul",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Gorgias, par. 538",
+   "quote": "this kind of proof is of no value where truth is the aim; a man may often be sworn down by a multitude of false witnesses",
+   "stance": "Socrates rejects the law-court rhetoric of piling up reputable witnesses as worthless for reaching truth.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Gorgias, par. 564",
+   "quote": "I shall produce one witness only of the truth of my words, and he is the person with whom I am arguing",
+   "stance": "Socrates holds that proof consists in winning the assent of one's interlocutor by question and answer, not in counting the votes of the many.",
+   "position": "elenchus",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Gorgias, par. 578",
+   "quote": "bodies, for example, are beautiful in proportion as they are useful, or as the sight of them gives pleasure to the spectators",
+   "stance": "Socrates proposes, and Polus approves, that bodies, sounds, laws and knowledge are beautiful by their usefulness, the pleasure they give, or both.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Gorgias, par. 662",
+   "quote": "I mean, that if he be justly punished his soul is improved.",
+   "stance": "Socrates argues that just punishment is honourable and therefore good for the one punished, delivering his soul from evil.",
+   "position": "cure",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Gorgias, par. 692",
+   "quote": "Then injustice and intemperance, and in general the depravity of the soul, are the greatest of evils?",
+   "stance": "Socrates argues that the soul's vices are worse than poverty or disease, which afflict only estate and body.",
+   "position": "care",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Gorgias, par. 722",
+   "quote": "happiness surely does not consist in being delivered from evils, but in never having had them.",
+   "stance": "Socrates ranks the never-vicious as happiest, the corrected second, and the unpunished wrongdoer as worst off.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Gorgias, par. 742",
+   "quote": "not knowing how far more miserable a companion a diseased soul is than a diseased body",
+   "stance": "Socrates likens justice to medicine for the soul, so that evading punishment is like a child's fear of the physician's knife.",
+   "position": "soul",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Gorgias, par. 760",
+   "quote": "he ought to accuse--himself above all, and in the next degree his family or any of his friends who may be doing wrong",
+   "stance": "Socrates holds that the only real use of rhetoric is to expose one's own and one's friends' wrongs so they may be cured, not to excuse them.",
+   "position": "true",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Gorgias, par. 768",
+   "quote": "if you want to silence me, silence philosophy, who is my love, for she is always telling me what I am now telling you",
+   "stance": "Socrates presents philosophy as a constant beloved, always true, whose word must be refuted rather than dismissed.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Gorgias, par. 768",
+   "quote": "or that the whole world should be at odds with me, and oppose me, rather than that I myself should be at odds with myself",
+   "stance": "Socrates holds that inner consistency matters more than agreement with all the world.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Gorgias, par. 769",
+   "quote": "Convention and nature are generally at variance with one another",
+   "stance": "Callicles holds that popular notions of right are merely conventional and that Socrates trapped Polus by sliding between convention and nature.",
+   "position": "nomos-physis",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Gorgias, par. 769",
+   "quote": "justice consists in the superior ruling over and having more than the inferior.",
+   "stance": "Callicles holds that by nature it is just for the stronger to have more than the weaker, as animals, cities and races show.",
+   "position": "stronger",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Gorgias, par. 769",
+   "quote": "the makers of laws are the majority who are weak; and they make laws and distribute praises and censures with a view to themselves",
+   "stance": "Callicles holds that laws are devices of the weak majority to frighten and restrain the stronger.",
+   "position": "instrument",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Gorgias, par. 769",
+   "quote": "for knowing their own inferiority, I suspect that they are too glad of equality.",
+   "stance": "Callicles holds that equality is a value promoted by inferiors and drilled into the best from youth to tame them.",
+   "position": "levelling",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Gorgias, paragraph 772",
+   "quote": "without buying them, and without their being given to him, he carried off the oxen of Geryon, according to the law of natural right",
+   "stance": "Callicles cites Pindar to claim that by a law of nature the possessions of the weaker properly belong to the stronger.",
+   "position": "natural",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Gorgias, paragraph 772",
+   "quote": "philosophy, Socrates, if pursued in moderation and at the proper age, is an elegant accomplishment, but too much philosophy is the ruin of human life",
+   "stance": "Callicles holds that philosophy suits a young man's education but unfits a grown man for public life and affairs.",
+   "position": "mocked",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Gorgias, paragraph 774",
+   "quote": "Philosophy, as a part of education, is an excellent thing, and there is no disgrace to a man while he is young",
+   "stance": "Callicles values philosophy as youthful liberal training that should give way to practical life in maturity.",
+   "position": "liberal",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Gorgias, paragraph 776",
+   "quote": "suppose that some one were to take you, or any one of your sort, off to prison, declaring that you had done wrong",
+   "stance": "Callicles warns that the persistent philosopher is left defenceless in court, unable to save himself or others from death or despoilment.",
+   "position": "mocked",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Gorgias, paragraph 787",
+   "quote": "when you and I are agreed, the result will be the attainment of perfect truth",
+   "stance": "Socrates holds that agreement from a knowing, well-disposed and frank interlocutor is a sufficient test of what the soul believes.",
+   "position": "elenchus",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Gorgias, paragraph 787",
+   "quote": "there is no nobler enquiry, Callicles, than that which you censure me for making,--What ought the character of a man to be",
+   "stance": "Socrates affirms that asking what a man should be and pursue is the noblest of inquiries.",
+   "position": "examined",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Gorgias, paragraph 801",
+   "quote": "Then not only custom but nature also affirms that to do is more disgraceful than to suffer injustice, and that justice is equality",
+   "stance": "Socrates argues from Callicles' equation of stronger with better that nature, like convention, would endorse the many's view of justice as equality.",
+   "position": "natural",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "aristocracy",
+   "where": "Gorgias, paragraph 812",
+   "quote": "that is what I conceive to be natural justice--that the better and wiser should rule and have more than the inferior",
+   "stance": "Callicles, revising his claim from strength to wisdom, holds that by nature the wiser should rule and receive a larger share.",
+   "position": "rule-of-best",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Gorgias, paragraph 815",
+   "quote": "if he be the weakest of all, he being the best of all will have the smallest share of all",
+   "stance": "Socrates argues that superior knowledge gives authority to distribute goods, not a claim to a larger personal share.",
+   "position": "due",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Gorgias, paragraph 837",
+   "quote": "that a man should be temperate and master of himself, and ruler of his own pleasures and passions",
+   "stance": "Socrates holds that ruling others raises the prior question of ruling oneself through temperance.",
+   "position": "self-mastery",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Gorgias, paragraph 840",
+   "quote": "he who would truly live ought to allow his desires to wax to the uttermost, and not to chastise them",
+   "stance": "Callicles holds that the good life lets desires grow to their greatest and uses courage and intelligence to satisfy them.",
+   "position": "restless",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Gorgias, paragraph 840",
+   "quote": "luxury and intemperance and licence, if they be provided with means, are virtue and happiness",
+   "stance": "Callicles declares unrestrained indulgence to be virtue and happiness, and praise of temperance a cover for the cowardice of the many.",
+   "position": "revalued",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Gorgias, paragraph 840",
+   "quote": "all the rest is a mere bauble, agreements contrary to nature, foolish talk of men, nothing worth",
+   "stance": "Callicles dismisses conventional justice and temperance as agreements against nature, devised by the weak to enslave nobler natures.",
+   "position": "nomos-physis",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Gorgias, paragraph 847",
+   "quote": "I have heard a philosopher say that at this moment we are actually dead, and that the body (soma) is our tomb",
+   "stance": "Socrates reports, against Callicles, the view that embodied life may really be death and the body a tomb.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Gorgias, paragraph 847",
+   "quote": "instead of the intemperate and insatiate life, choose that which is orderly and sufficient and has a due provision for daily needs",
+   "stance": "Socrates, using the myth of the leaky vessel, urges that the orderly life is happier than the insatiable one.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Gorgias, paragraph 850",
+   "quote": "this is the life of a stone: he has neither joy nor sorrow after he is once filled",
+   "stance": "Callicles rejects Socrates' image of the full casks, holding that the pleasant life consists in continual abundant inflow, not satisfied rest.",
+   "position": "pleasure",
+   "weight": 2,
+   "part": 7,
+   "found": false
+  },
+  {
+   "idea": "pleasure",
+   "where": "Gorgias, paragraph 865",
+   "quote": "who says without any qualification that all who feel pleasure in whatever manner are happy",
+   "stance": "Socrates presses that identifying pleasure with good forces one to call even shameful gratifications happiness, since it distinguishes no bad pleasures.",
+   "position": "ranked",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Gorgias, paragraph 907",
+   "quote": "If then there be anything which a man has and has not at the same time, clearly that cannot be good and evil",
+   "stance": "Socrates lays down that good and evil exclude each other, so whatever can be had together with its opposite is neither.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Gorgias, paragraph 952",
+   "quote": "the good is not the same as the pleasant, or the evil the same as the painful",
+   "stance": "Socrates argues that pleasure and pain coexist and cease together, unlike good and evil, so pleasure cannot be the good.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Gorgias, paragraph 952",
+   "quote": "Are not the good good because they have good present with them, as the beautiful are those who have beauty present with them?",
+   "stance": "Socrates proposes, and Callicles grants, that people are good by the presence of good in them.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Gorgias, paragraphs 980-1012",
+   "quote": "Then the good and the bad are pleased and pained in a nearly equal degree?",
+   "stance": "Socrates reduces Callicles' hedonism to absurdity, since cowards and fools feel as much or more pleasure than the brave and wise.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Gorgias, par. 1030",
+   "quote": "the good is the end of all our actions, and that all our actions are to be done for the sake of the good",
+   "stance": "Socrates holds, and Callicles concedes, that the good is the end of every action, so pleasure is sought for its sake and not the reverse.",
+   "position": "end",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Gorgias, par. 1036",
+   "quote": "we are arguing about the way of human life; and to a man who has any sense at all, what question can be more serious",
+   "stance": "Socrates frames the dispute as a choice between the public life of rhetoric and the life of philosophy, the most serious question there is.",
+   "position": "examined",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Gorgias, par. 1040",
+   "quote": "medicine is an art, and attends to the nature and constitution of the patient, and has principles of action and reason in each case",
+   "stance": "Socrates distinguishes a true art, which knows its object's nature and gives reasons, from a mere routine like cookery that only produces pleasure.",
+   "position": "techne",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Gorgias, par. 1054-1066",
+   "quote": "Tragedy has her face turned towards pleasure and the gratification of the audience.",
+   "stance": "Socrates and Callicles agree that tragedy and other poetry, stripped of music and metre, are a crowd-directed rhetoric that flatters for pleasure.",
+   "position": "banished",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Gorgias, par. 1070",
+   "quote": "the other, which is noble and aims at the training and improvement of the souls of the citizens",
+   "stance": "Socrates holds that besides flattering rhetoric there could be a noble one that improves citizens' souls, though no known orator has practised it.",
+   "position": "true",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Gorgias, par. 1076",
+   "quote": "The artist disposes all things in order, and compels the one part to harmonize and accord with the other part",
+   "stance": "Socrates holds that every craftsman works to a standard, giving definite form and order to make a systematic whole.",
+   "position": "techne",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Gorgias, par. 1092",
+   "quote": "'lawful' and 'law' are the names which are given to the regular order and action of the soul",
+   "stance": "Socrates identifies law with the right order of the soul, which makes people orderly and yields temperance and justice.",
+   "position": "reason",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Gorgias, par. 1102",
+   "quote": "While she is in a bad state and is senseless and intemperate and unjust and unholy, her desires ought to be controlled",
+   "stance": "Socrates argues against Callicles that a disordered soul's appetites must be restrained, as a sick body's are, for its improvement.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Gorgias, par. 1118",
+   "quote": "the discovery of the truth is a common good. And now I will proceed to argue according to my own notion.",
+   "stance": "Socrates presents inquiry as a shared search in which he claims no knowledge and invites others to refute him.",
+   "position": "elenchus",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Gorgias, par. 1122",
+   "quote": "the virtue of each thing, whether body or soul, instrument or creature, when given to them in the best way comes to them not by chance",
+   "stance": "Socrates holds that the virtue of anything comes from its proper order imparted by art, so the orderly, temperate soul is the good one.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Gorgias, par. 1125",
+   "quote": "he who does well must of necessity be happy and blessed, and the evil man who does evil, miserable",
+   "stance": "Socrates affirms that the temperate, just and good person is necessarily happy and the wrongdoer miserable.",
+   "position": "virtue-suffices",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Gorgias, par. 1125",
+   "quote": "the temperate man, being, as we have described, also just and courageous and holy, cannot be other than a perfectly good man",
+   "stance": "Socrates argues that temperance carries with it justice, courage and holiness, making a wholly good person.",
+   "position": "unity",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Gorgias, par. 1125",
+   "quote": "communion and friendship and orderliness and temperance and justice bind together heaven and earth and gods and men",
+   "stance": "Socrates, citing philosophers, holds that the universe is an ordered cosmos bound by the same justice and temperance that should order human lives.",
+   "position": "ordered",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Gorgias, par. 1125",
+   "quote": "geometrical equality is mighty, both among gods and men; you think that you ought to cultivate inequality or excess",
+   "stance": "Socrates opposes proportional, geometrical equality to Callicles' pursuit of getting more than others.",
+   "position": "proportional",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Gorgias, par. 1126",
+   "quote": "to do injustice is the greater evil",
+   "stance": "Socrates maintains that wronging another is worse and more shameful for the doer than being wronged is for the sufferer.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Gorgias, par. 1125",
+   "quote": "if either he or any of his friends, whether private individual or city, are in need of punishment, then justice must be done",
+   "stance": "Socrates holds that whoever needs punishment, person or city, must undergo it in order to be happy.",
+   "position": "cure",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Gorgias, par. 1130",
+   "quote": "no one does wrong voluntarily, but that all do wrong against their will?",
+   "stance": "Socrates recalls the conclusion that wrongdoing is involuntary, so avoiding it requires power and art and not merely the wish; Callicles grudgingly grants it.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Gorgias, par. 1144-1150",
+   "quote": "by the imitation of his master and by the power which he thus acquires will not his soul become bad and corrupted",
+   "stance": "Socrates argues that winning safety by making oneself like a tyrant corrupts the soul, which is the greatest evil.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Gorgias, par. 1158",
+   "quote": "neither is life worth having nor of any profit to the bad man, whether he be delivered from the sea, or the law-courts",
+   "stance": "Socrates holds that mere survival is no benefit to someone with an incurably bad soul, so arts that save life deserve no great pride.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Gorgias, par. 1159",
+   "quote": "no man can escape fate, and therefore he is not fond of life; he leaves all that with God",
+   "stance": "Socrates suggests a true man leaves the length of life to God and cares instead about how best to spend it.",
+   "position": "accept",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Gorgias, par. 1159",
+   "quote": "he who would deserve to be the true natural friend of the Athenian Demus, aye",
+   "stance": "Socrates argues that power in Athens requires becoming like the people and speaking their own spirit back to them, at risk to one's soul.",
+   "position": "mob",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Gorgias, par. 1167",
+   "quote": "Must we not try and make them as good as possible?",
+   "stance": "Socrates holds that the aim of public life is to make citizens good, since other goods are useless to those with bad minds.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Gorgias, para 1173",
+   "quote": "to set up as state-physicians and advise others like ourselves to do the same, without having first practised in private",
+   "stance": "Socrates holds that no one should undertake public practice of an art without first having learned and proved it in private.",
+   "position": "techne",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Gorgias, para 1177",
+   "quote": "whether, when you come to the administration of them, you have any other aim but the improvement of the citizens?",
+   "stance": "Socrates holds that the sole duty of a public man is to make the citizens better.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Gorgias, para 1185",
+   "quote": "he was the first who gave the people pay, and made them idle and cowardly, and encouraged them in the love of talk",
+   "stance": "Socrates reports the charge that Pericles corrupted the Athenian people with pay, leaving them idle, cowardly and greedy.",
+   "position": "mob",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Gorgias, para 1195",
+   "quote": "if he was a good political shepherd, ought not the animals who were his subjects",
+   "stance": "Socrates argues that a statesman is a shepherd of men, and that Pericles failed because he left them wilder and more unjust.",
+   "position": "art",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Gorgias, para 1211",
+   "quote": "transforming those desires and not allowing them to have their way, and using the powers which they had",
+   "stance": "Socrates holds that the good citizen's prime task is to reshape the people's desires rather than gratify them, which the famous statesmen failed to do.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Gorgias, para 1211",
+   "quote": "an art of gymnastic and medicine which is the true minister of the body, and ought to be the mistress of all the rest",
+   "stance": "Socrates holds that gymnastic and medicine, knowing what is really good for the body, should rule all the servile arts that merely supply its wants.",
+   "position": "art",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Gorgias, para 1211",
+   "quote": "they have filled the city full of harbours and docks and walls and revenues and all that, and have left no room for justice",
+   "stance": "Socrates holds that a city glutted with material power but lacking justice and temperance is diseased, not great.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Gorgias, para 1211",
+   "quote": "professing to be teachers of virtue, they will often accuse their disciples of wronging them, and defrauding them of their pay",
+   "stance": "Socrates argues that sophists who complain of their pupils' injustice refute their own claim to teach virtue.",
+   "position": "teachable",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Gorgias, para 1217",
+   "quote": "the sophist and the rhetorician, as I was saying to Polus, are the same, or nearly the same",
+   "stance": "Socrates holds that rhetoric and sophistry are nearly the same, sophistry being the superior as legislation is to legal practice.",
+   "position": "flattery",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Gorgias, para 1237",
+   "quote": "I think that I am the only or almost the only Athenian living who practises the true art of politics",
+   "stance": "Socrates claims that his seeking the best rather than the pleasant makes him the true statesman, and leaves him defenceless in court like a physician tried by children.",
+   "position": "mocked",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Gorgias, para 1243",
+   "quote": "no man who is not an utter fool and coward is afraid of death itself, but he is afraid of doing wrong",
+   "stance": "Socrates holds that the brave and sensible fear wrongdoing, not death.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Gorgias, para 1243",
+   "quote": "to go to the world below having one's soul full of injustice is the last and worst of all evils",
+   "stance": "Socrates holds that an unjust soul, not death, is the greatest evil.",
+   "position": "unharmed",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Gorgias, para 1245",
+   "quote": "he who has lived all his life in justice and holiness shall go, when he is dead, to the Islands of the Blessed",
+   "stance": "Socrates tells, as a true account, that the dead are judged naked in soul and sent to blessedness or to Tartarus.",
+   "position": "resurrection",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Gorgias, para 1246",
+   "quote": "Death, if I am right, is in the first place the separation from one another of two things, soul and body",
+   "stance": "Socrates holds that death is only the separation of soul and body, each keeping the condition it had in life.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Gorgias, para 1246",
+   "quote": "when a man is stripped of the body, all the natural or acquired affections of the soul are laid open to view",
+   "stance": "Socrates holds that the soul outlives the body and bears visibly the scars of its deeds.",
+   "position": "immortal",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Gorgias, para 1247",
+   "quote": "he who is rightly punished ought either to become better and profit by it, or he ought to be made an example",
+   "stance": "Socrates holds that right punishment cures the curable through suffering and makes the incurable a warning to others.",
+   "position": "cure",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Gorgias, para 1247",
+   "quote": "the very bad men come from the class of those who have power",
+   "stance": "Socrates holds that the worst crimes come from the powerful, and that living justly while free to do wrong is rare and praiseworthy.",
+   "position": "corrupts",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Gorgias, para 1252",
+   "quote": "you will never come to any harm in the practice of virtue, if you are a really good and true man",
+   "stance": "Socrates holds that the virtuous cannot be harmed and will be happy in life and after death.",
+   "position": "virtue-suffices",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Gorgias, para 1251",
+   "quote": "to do injustice is more to be avoided than to suffer injustice, and that the reality and not the appearance of virtue",
+   "stance": "Socrates concludes that doing injustice is worse than suffering it and that one should be just in reality, public and private.",
+   "position": "harmony",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Gorgias, para 1250",
+   "quote": "I desire only to know the truth, and to live as well as I can, and, when I die, to die",
+   "stance": "Socrates renounces worldly honours for a life seeking truth and goodness, and exhorts others to the same contest.",
+   "position": "way-of-life",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Gorgias, para 1252",
+   "quote": "Let us, then, take the argument as our guide, which has revealed to us that the best way of life",
+   "stance": "Socrates urges following the argument as guide, while admitting that their changing opinions show how much they still lack.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  }
+ ]
+}

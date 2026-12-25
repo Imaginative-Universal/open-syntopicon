@@ -1,0 +1,154 @@
+{
+ "entries": [
+  {
+   "idea": "equality",
+   "verdict": "partly",
+   "problem": "The claim that equality is used here to deny authority by birth is an inference the text does not state; it links equality to rights given by the Creator.",
+   "stance": "All men are created equal and share unalienable rights.",
+   "note": "Equality stands first among the truths held to be self-evident. It is equality by creation, and it is joined at once to unalienable rights given by the Creator. The passage then turns to government, which is instituted to secure those rights.",
+   "evidence": [
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    15
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    9
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    8
+   ]
+  },
+  {
+   "idea": "principle",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    4
+   ]
+  },
+  {
+   "idea": "revolution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    20
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    18
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "opinion",
+   "weight": 1,
+   "stance": "A people that separates owes mankind its reasons.",
+   "note": "The opening says that a decent respect to the opinions of mankind requires a public statement of causes. The signers do not simply announce the separation. They declare what impels them to it and address their reasons to other peoples.",
+   "positions": [],
+   "where": "para. 1",
+   "evidence": [
+    2
+   ]
+  },
+  {
+   "idea": "constitution",
+   "weight": 1,
+   "stance": "No outside jurisdiction may override the colonies' own constitution.",
+   "note": "The King is charged with joining others to subject the colonists to a jurisdiction foreign to their constitution and unacknowledged by their laws. The grievance treats the colonies' own constitution as a limit on what outside authority, including Parliament, may impose.",
+   "positions": [],
+   "where": "grievances",
+   "evidence": [
+    16
+   ]
+  },
+  {
+   "idea": "race",
+   "weight": 1,
+   "stance": "Native Americans are merciless savages who spare no one.",
+   "note": "The grievances call Native Americans \"merciless Indian Savages\". Their rule of warfare is said to be the destruction of all ages, sexes and conditions. The passage places them outside the civilized people for whom the Declaration speaks.",
+   "positions": [
+    "dehumanize"
+   ],
+   "where": "grievances",
+   "evidence": [
+    17
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 1,
+   "stance": "Other nations are enemies in war and friends in peace.",
+   "note": "The signers will hold their British kindred as they hold the rest of mankind, enemies in war and friends in peace. Kinship gives no special standing. The conclusion claims for the new states full power to levy war and conclude peace.",
+   "positions": [],
+   "where": "address to the British people; conclusion",
+   "evidence": [
+    19,
+    20
+   ]
+  }
+ ]
+}

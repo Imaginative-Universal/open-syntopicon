@@ -1,0 +1,1766 @@
+{
+ "parts": 9,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "notes": [
+  {
+   "idea": "government",
+   "where": "Preface, par. 14",
+   "quote": "our present King William; to make good his title, in the consent of the people, which being the only one of all lawful governments",
+   "stance": "Locke holds that the consent of the people is the only title of lawful government, and that it justifies King William's rule.",
+   "position": "consent",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, Chapter I, Sect. 1, par. 26",
+   "quote": "must of necessity find out another rise of government, another original of political power",
+   "stance": "Locke rejects deriving rule from Adam's paternal dominion and argues that a different origin of political power must be found, or government is mere force.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, Chapter I, Sect. 3, par. 28",
+   "quote": "a RIGHT of making laws with penalties of death, and consequently all less penalties, for the regulating and preserving of property",
+   "stance": "Locke defines political power as the right to make and enforce laws to preserve property and defend the commonwealth, only for the public good.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book II, Chapter II, Sect. 4, par. 31",
+   "quote": "a state of perfect freedom to order their actions, and dispose of their possessions and persons, as they think fit",
+   "stance": "Locke holds that people are naturally free to act and dispose of themselves within the law of nature, without depending on another's will.",
+   "position": "natural-right",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Book II, Chapter II, Sect. 4, par. 32",
+   "quote": "creatures of the same species and rank, promiscuously born to all the same advantages of nature, and the use of the same faculties, should also be equal",
+   "stance": "Locke holds that beings of one species with the same faculties are naturally equal, with none subject to another unless God clearly appoints it.",
+   "position": "natural",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book II, Chapter II, Sect. 6, par. 36",
+   "quote": "Every one, as he is bound to preserve himself, and not to quit his station wilfully",
+   "stance": "Locke holds that everyone must preserve himself and, when that is not at stake, preserve the rest of mankind, since all are God's property.",
+   "position": "divine",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, Chapter II, Sect. 6, par. 36",
+   "quote": "The state of nature has a law of nature to govern it, which obliges every one: and reason, which is that law",
+   "stance": "Locke holds that a natural law, identical with reason, binds everyone before any government and forbids harming another's life, liberty or possessions.",
+   "position": "natural",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book II, Chapter II, Sect. 8, par. 38",
+   "quote": "so far as calm reason and conscience dictate, what is proportionate to his transgression, which is so much as may serve for reparation and restraint",
+   "stance": "Locke holds that punishment is justified only for reparation and restraint, must be proportionate, and may be inflicted by anyone in the state of nature.",
+   "position": "deterrence",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, Chapter II, Sect. 12, par. 42",
+   "quote": "the municipal laws of countries, which are only so far right, as they are founded on the law of nature",
+   "stance": "Locke holds that natural law is as plain as positive law or plainer, and that civil laws are right only insofar as they rest on it.",
+   "position": "natural",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book II, Chapter II, Sect. 13, par. 43",
+   "quote": "much better it is in the state of nature, wherein men are not bound to submit to the unjust will of another",
+   "stance": "Locke argues that absolute monarchy, where one man judges his own case over a multitude, is worse than the state of nature.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book II, Chapter II, Sect. 15, par. 48",
+   "quote": "all men are naturally in that state, and remain so, till by their own consents they make themselves members of some politic society",
+   "stance": "Locke holds that people leave the state of nature and form a political society only by their own consent.",
+   "position": "contract",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book II, Chapter III, Sect. 19, par. 54",
+   "quote": "Men living together according to reason, without a common superior on earth, with authority to judge between them, is properly the state of nature.",
+   "stance": "Locke distinguishes the state of nature, one of reason without a common judge, from the state of war, which some have confused with it.",
+   "position": "state",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book II, Chapter III, Sect. 19, par. 54",
+   "quote": "force without right, upon a man's person, makes a state of war, both where there is, and is not, a common judge",
+   "stance": "Locke holds that war arises from force used without right, which entitles the victim to kill the aggressor when no appeal is possible in time.",
+   "position": "just",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Book II, Chapter III, Sect. 20, par. 55",
+   "quote": "war is made upon the sufferers, who having no appeal on earth to right them, they are left to the only remedy",
+   "stance": "Locke holds that when law is perverted to protect violence, its officers make war on the sufferers, who may then appeal to heaven.",
+   "position": "right",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Book II, Chapter III, Sect. 21, par. 56",
+   "quote": "To avoid this state of war (wherein there is no appeal but to heaven",
+   "stance": "Locke holds that a great reason for entering society is to have an authority that can decide disputes and so exclude war.",
+   "position": "contract",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Book II, Chapter IV, Sect. 22, par. 59",
+   "quote": "freedom of men under government is, to have a standing rule to live by, common to every one of that society",
+   "stance": "Locke, against Filmer, holds that civil liberty is not doing as one pleases but living under a common, consented law free of another's arbitrary will.",
+   "position": "under-law",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book II, Chapter IV, Sect. 23, par. 60",
+   "quote": "a man, not having the power of his own life, cannot, by compact, or his own consent, enslave himself to any one",
+   "stance": "Locke holds that no one can consent to slavery, since no one can give another a power over his life that he lacks himself.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Book II, Chapter IV, Sect. 24, par. 61",
+   "quote": "slavery, which is nothing else, but the state of war continued, between a lawful conqueror and a captive",
+   "stance": "Locke holds that slavery proper is a continued state of war over a captive who has forfeited his life, and it ends once a compact is made.",
+   "position": "war",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book II, Chapter V, Sect. 25, par. 65",
+   "quote": "how men might come to have a property in several parts of that which God gave to mankind in common",
+   "stance": "Locke holds that God gave the earth to mankind in common and undertakes to show how private property can arise without everyone's express compact.",
+   "position": "property",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter V, Sect. 27, par. 67",
+   "quote": "yet every man has a property in his own person: this no body has any right to but himself.",
+   "stance": "Locke holds that each person owns himself and his labour, so mixing labour with what is common makes it private property without others' consent.",
+   "position": "property",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter V, Sect. 27, par. 67",
+   "quote": "Whatsoever then he removes out of the state that nature hath provided, and left it in, he hath mixed his labour with",
+   "stance": "Labour is the origin of property: it annexes something of the labourer to common things and excludes others' right, where enough and as good is left.",
+   "position": "property",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter V, Sect. 30, par. 70",
+   "quote": "this original law of nature, for the beginning of property, in what was before common, still takes place",
+   "stance": "A law of reason and nature grounds property and still operates alongside the positive laws of civilized societies.",
+   "position": "natural",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Chapter V, Sect. 31, par. 71",
+   "quote": "As much as any one can make use of to any advantage of life before it spoils, so much he may by his labour fix a property in",
+   "stance": "The law of nature limits appropriation to what one can use before it spoils, since God made nothing to be wasted.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter V, Sect. 32, par. 72",
+   "quote": "God, when he gave the world in common to all mankind, commanded man also to labour, and the penury of his condition required it",
+   "stance": "God, reason and human need command people to work and improve the earth, and such labour gives title to land.",
+   "position": "curse",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter V, Sect. 34-35, par. 74-75",
+   "quote": "He gave it to the use of the industrious and rational, (and labour was to be his title to it;)",
+   "stance": "Nature was given to be subdued and cultivated by the industrious, not left common and waste or seized by the quarrelsome.",
+   "position": "mastered",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter V, Sect. 37, par. 77",
+   "quote": "he who appropriates land to himself by his labour, does not lessen, but increase the common stock of mankind",
+   "stance": "Enclosing and cultivating land benefits mankind because it yields many times more provision than land left in common.",
+   "position": "nations",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter V, Sect. 42, par. 84",
+   "quote": "the increase of lands, and the right employing of them, is the great art of government",
+   "stance": "Wise government values numbers over territory and uses established laws of liberty to protect and encourage industry against oppression.",
+   "position": "common-good",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter V, Sect. 40-43, par. 81-86",
+   "quote": "It is labour then which puts the greatest part of value upon land, without which it would scarcely be worth any thing",
+   "stance": "Human labour, including the whole chain of many workers, creates nearly all the value of useful things; nature supplies almost worthless materials.",
+   "position": "value",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter V, Sect. 46-48, par. 89-91",
+   "quote": "And thus came in the use of money, some lasting thing that men might keep without spoiling",
+   "stance": "Money, a durable thing valued by consent, lets people lawfully accumulate beyond their use and gives them reason to enlarge their possessions.",
+   "position": "capital",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Chapter V, Sect. 50, par. 93",
+   "quote": "it is plain, that men have agreed to a disproportionate and unequal possession of the earth",
+   "stance": "Unequal possession arose from tacit consent to the use of money, outside society and without compact.",
+   "position": "origin",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter VI, Sect. 52-53, par. 97-98",
+   "quote": "whatever obligation nature and the right of generation lays on children, it must certainly bind them equal to both",
+   "stance": "Power over children is parental, shared equally by mother and father, which undercuts arguments from fatherhood to absolute monarchy.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Chapter VI, Sect. 54, par. 99",
+   "quote": "that equal right, that every man hath, to his natural freedom, without being subjected to the will or authority of any other man",
+   "stance": "Natural equality concerns jurisdiction, so it is compatible with differences of age, virtue, merit and birth.",
+   "position": "natural",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter VI, Sect. 55-56, par. 100-101",
+   "quote": "Their parents have a sort of rule and jurisdiction over them, when they come into the world",
+   "stance": "Parental rule is temporary, arising from the duty to preserve and educate helpless children who belong to their Maker, and it ends as reason grows.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter VI, Sect. 57, par. 102",
+   "quote": "the end of law is not to abolish or restrain, but to preserve and enlarge freedom",
+   "stance": "Law directs free rational agents to their interest and binds only those who can know it through reason.",
+   "position": "natural",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter VI, Sect. 57, par. 102",
+   "quote": "freedom is not, as we are told, a liberty for every man to do what he lists",
+   "stance": "Freedom is not doing as one likes but disposing of one's person and property within law, free from another's arbitrary will.",
+   "position": "under-law",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter VI, sect. 58 [103]",
+   "quote": "The power, then, that parents have over their children, arises from that duty which is incumbent on them, to take care of their off-spring",
+   "stance": "Locke holds that parental power springs from the duty to care for children during their immaturity, not from any sovereign right.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter VI, sect. 59 [104]",
+   "quote": "I answer, a state of maturity wherein he might be supposed capable to know that law",
+   "stance": "Locke holds that one becomes free, under natural or civil law, on reaching the maturity to know that law and keep within its bounds.",
+   "position": "under-law",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Chapter VI, sect. 61 [108]",
+   "quote": "Thus we are born free, as we are born rational; not that we have actually the exercise of either",
+   "stance": "Locke holds that humans are by birth free and rational, though both capacities are exercised only with age.",
+   "position": "rational",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter VI, sect. 63 [110]",
+   "quote": "The freedom then of man, and liberty of acting according to his own will, is grounded on his having reason",
+   "stance": "Locke grounds freedom in reason that instructs a person in the law, and denies that unrestrained liberty before reason is any privilege.",
+   "position": "under-law",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter VI, sect. 64 [111]",
+   "quote": "such vigour and rectitude to their minds, as may best fit his children to be most useful to themselves and others",
+   "stance": "Locke holds that a father's discipline reaches only as far as forming healthy, upright children fit to be useful to themselves and others.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Chapter VI, sect. 65 [112]",
+   "quote": "do they not naturally every where owe the same obedience to their mother, during their minority, as to their father were he alive?",
+   "stance": "Locke holds that the mother shares parental power, which belongs to guardianship and not peculiarly to fathers.",
+   "position": "equal-capacity",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter VI, sect. 66 [113]",
+   "quote": "so he has laid on the children a perpetual obligation of honouring their parents",
+   "stance": "Locke holds that God binds grown children for life to honour and assist their parents, though this gives parents no power to command.",
+   "position": "filial",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Chapter VI, sect. 67 [114]",
+   "quote": "God hath woven into the principles of human nature such a tenderness for their off-spring, that there is little fear",
+   "stance": "Locke holds that God-given natural affection tempers parental power, so that parents seldom err on the side of severity.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter VI, sect. 71 [118]",
+   "quote": "these two powers, political and paternal, are so perfectly distinct and separate; are built upon so different foundations",
+   "stance": "Locke holds that political and paternal power differ wholly in foundation and end, so royal authority cannot be derived from fatherhood.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter VI, sect. 72 [119]",
+   "quote": "this is the power men generally have to bestow their estates on those who please them best",
+   "stance": "Locke observes that a father's power over inheritance gives him a hold on his children's obedience that is no special right of fatherhood.",
+   "position": "property",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Chapter VI, sect. 73 [120]",
+   "quote": "every man's children being by nature as free as himself, or any of his ancestors ever were, may, whilst they are in that freedom, choose what society",
+   "stance": "Locke holds that no father can bind his children to a government; they join voluntarily, as by accepting an inheritance of land with its conditions.",
+   "position": "rights",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Chapter VI, sect. 74 [121]",
+   "quote": "that this was not by any paternal right, but only by the consent of his children, is evident",
+   "stance": "Locke holds that early fathers became princes only through the express or tacit consent of their grown children.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter VI, sect. 76 [124]",
+   "quote": "Thus the natural fathers of families, by an insensible change, became the politic monarchs of them too",
+   "stance": "Locke conjectures that monarchy grew gradually out of family rule, but denies that this factual origin proves a natural right of fathers to rule.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Chapter VII, sect. 77 [127]",
+   "quote": "put him under strong obligations of necessity, convenience, and inclination to drive him into society",
+   "stance": "Locke holds that God drives humans into society, but that family relations, alone or together, fall short of political society.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter VII, sect. 78 [128]",
+   "quote": "Conjugal society is made by a voluntary compact between man and woman",
+   "stance": "Locke holds that marriage is a voluntary compact aimed at procreation and carrying mutual support and care for offspring.",
+   "position": "marriage",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter VII, sect. 80 [130]",
+   "quote": "who having given to man foresight, and an ability to lay up for the future",
+   "stance": "Locke compares human mating with that of beasts and birds, holding that long childhood and human foresight make the human bond more lasting.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter VII, sect. 81 [131]",
+   "quote": "may not be made determinable, either by consent, or at a certain time, or upon certain conditions",
+   "stance": "Locke suggests that nothing in nature or the ends of marriage requires it to last for life once children are provided for.",
+   "position": "marriage",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Chapter VII, sect. 82 [132]",
+   "quote": "it naturally falls to the man's share, as the abler and the stronger",
+   "stance": "Locke holds that the final say in common concerns falls to the husband, but that the wife keeps her own rights and may in many cases separate.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter VII, sect. 85 [135]",
+   "quote": "slaves, who being captives taken in a just war, are by the right of nature subjected to the absolute dominion",
+   "stance": "Locke holds that captives in a just war have forfeited life and liberty, are subject to absolute power, and are no part of civil society.",
+   "position": "war",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter VII, sect. 85 [135]",
+   "quote": "a freeman makes himself a servant to another, by selling him, for a certain time, the service he undertakes to do",
+   "stance": "Locke holds that a free servant sells service for wages by contract, giving the master only temporary and limited power.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Chapter VII, sect. 86 [136]",
+   "quote": "yet is very far from it, both in its constitution, power and end",
+   "stance": "Locke holds that a household, however like a small commonwealth in appearance, differs from one in constitution, power and end.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Chapter VII, Sect. 87 [137]",
+   "quote": "there, and there only is political society, where every one of the members hath quitted this natural power, resigned it up",
+   "stance": "Locke holds that political society exists only where members resign their private power to judge and punish to the community as common umpire.",
+   "position": "contract",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Chapter VII, Sect. 87 [137]",
+   "quote": "to judge of, and punish the breaches of that law in others, as he is persuaded the offence deserves, even with death itself",
+   "stance": "Locke holds that by nature each person has power to punish breaches of natural law, even capitally, a power later given up to the community.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter VII, Sect. 88 [138]",
+   "quote": "herein we have the original of the legislative and executive power of civil society, which is to judge by standing laws",
+   "stance": "Locke derives legislative and executive power from each member's surrender of the natural power to punish, exercised to preserve the members' property.",
+   "position": "consent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Chapter VII, Sect. 90 [140]",
+   "quote": "absolute monarchy, which by some men is counted the only government in the world, is indeed inconsistent with civil society",
+   "stance": "Locke argues that absolute monarchy is no civil government, since prince and subjects share no common judge and so remain in a state of nature.",
+   "position": "absolute",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter VII, Sect. 91 [142]",
+   "quote": "where-ever any two men are, who have no standing rule, and common judge to appeal to on earth",
+   "stance": "Locke defines the state of nature as the lack of a common judge on earth, which holds even between an absolute ruler and his subjects.",
+   "position": "state",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter VII, Sect. 92 [144]",
+   "quote": "he that thinks absolute power purifies men's blood, and corrects the baseness of human nature, need read but the history",
+   "stance": "Locke denies that absolute power improves its holder; an insolent man would be no better on a throne.",
+   "position": "corrupts",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapter VII, Sect. 93 [145]",
+   "quote": "that they take care to avoid what mischiefs may be done them by pole-cats, or foxes; but are content, nay, think it safety, to be devoured by lions",
+   "stance": "Locke ridicules the idea that people would leave the state of nature only to place one man above all law with unchecked power to harm them.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter VII, Sect. 94 [146]",
+   "quote": "No man in civil society can be exempted from the laws of it",
+   "stance": "Locke insists that every member, ruler included, is subject to the law, or else remains in a state of nature.",
+   "position": "rule-of-law",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Chapter VII, Sect. 94 [146]",
+   "quote": "could never be safe nor at rest, nor think themselves in civil society, till the legislature was placed in collective bodies of men",
+   "stance": "Locke holds that experience of bad successors led people to place lawmaking in collective assemblies whose members are themselves bound by the laws.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter VIII, Sect. 95 [151]",
+   "quote": "MEN being, as has been said, by nature, all free, equal, and independent, no one can be put out of this estate",
+   "stance": "Locke holds that people are naturally free and equal and can be subjected to political power only by their own consent.",
+   "position": "natural-right",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Chapter VIII, Sect. 96 [152]",
+   "quote": "it is necessary the body should move that way whither the greater force carries it, which is the consent of the majority",
+   "stance": "Locke argues that a community formed by unanimous consent can act only by majority will, which binds every member.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter VIII, Sect. 97 [153]",
+   "quote": "puts himself under an obligation, to every one of that society, to submit to the determination of the majority",
+   "stance": "Locke holds that consenting to the original compact obliges each member to obey majority decisions even without agreeing to each one.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter VIII, Sect. 101 [158]",
+   "quote": "Government is every where antecedent to records, and letters seldom come in amongst a people till a long continuation of civil society",
+   "stance": "Locke answers that the scarcity of records of a state of nature proves nothing, since government comes before written history.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter VIII, Sect. 102 [161]",
+   "quote": "their politic societies all began from a voluntary union, and the mutual agreement of men freely acting in the choice of their governors",
+   "stance": "Locke cites Rome, Venice and American peoples as evidence that governments began by the voluntary agreement of free and equal people.",
+   "position": "consent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter VIII, Sect. 103 [162]",
+   "quote": "at best an argument from what has been, to what should of right be, has no great force",
+   "stance": "Locke remarks that historical precedent is a weak argument for what ought by right to be.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter VIII, Sect. 105 [164]",
+   "quote": "the custom of obeying him, in their childhood, made it easier to submit to him, rather than to any other",
+   "stance": "Locke grants that early government often began with the father, but by his grown children's consent and trust, not by paternal right.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Chapter VIII, Sect. 107 [166]",
+   "quote": "monarchy being simple, and most obvious to men, whom neither experience had instructed in forms of government",
+   "stance": "Locke explains early monarchy as a natural choice of simple peoples who had not yet learned to fear or restrain absolute power.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter VIII, Sect. 107 [166]",
+   "quote": "The equality of a simple poor way of living, confining their desires within the narrow bounds of each man's small property",
+   "stance": "Locke holds that early poverty and equality gave little room for covetousness or disputes, so few laws were needed.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Chapter VIII, Sect. 108 [167]",
+   "quote": "though they command absolutely in war, yet at home and in time of peace they exercise very little dominion",
+   "stance": "Locke argues from American and Israelite examples that early kings were chiefly war captains with slight authority in peace.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter VIII, Sect. 110 [169]",
+   "quote": "certain it is no body was intrusted with it but for the public good and safety",
+   "stance": "Locke holds that whoever first received sole rule was entrusted with it only for the public good and safety.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Second Treatise, Sect. 111, par. 170",
+   "quote": "men found it necessary to examine more carefully the original and rights of government; and to find out ways to restrain the exorbitances",
+   "stance": "Locke holds that once ambition and flattery gave rulers interests apart from their people, men had to examine government's rights and restrain abuses of entrusted power.",
+   "position": "limited",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Second Treatise, Sect. 112, par. 172",
+   "quote": "though they never dreamed of monarchy being lure Divino, which we never heard of among mankind, till it was revealed to us",
+   "stance": "Locke holds that early peoples gave rule to one man by consent, trusting his prudence, and never imagined monarchy to be of divine right.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Second Treatise, Sect. 112, par. 172",
+   "quote": "we have reason to conclude, that all peaceful beginnings of government have been laid in the consent of the people.",
+   "stance": "Locke concludes from history that every peaceful founding of government rested on the people's consent.",
+   "position": "consent",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Second Treatise, Sect. 115, par. 177",
+   "quote": "there are no examples so frequent in history, both sacred and profane, as those of men withdrawing themselves, and their obedience",
+   "stance": "Locke appeals to the historical record of secessions and new commonwealths as evidence against natural paternal sovereignty.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Second Treatise, Sect. 116, par. 178",
+   "quote": "cannot, by any compact whatsoever, bind his children or posterity: for his son, when a man, being altogether as free as the father",
+   "stance": "Locke holds that ancestors' promises cannot surrender their descendants' natural liberty, though conditions may be attached to inherited land.",
+   "position": "natural-right",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Second Treatise, Sect. 118, par. 180",
+   "quote": "a child is born a subject of no country or government. He is under his father's tuition and authority, till he comes to age of discretion",
+   "stance": "Locke holds that no one is born a subject; on reaching discretion each is free to choose which body politic to join.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Second Treatise, Sect. 119, par. 181",
+   "quote": "every man, that hath any possessions, or enjoyment, of any part of the dominions of any government, doth thereby give his tacit consent",
+   "stance": "Locke holds that merely holding property, lodging or travelling within a government's territory is tacit consent obliging obedience to its laws.",
+   "position": "consent",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Second Treatise, Sect. 122, par. 184",
+   "quote": "Nothing can make any man so, but his actually entering into it by positive engagement, and express promise and compact.",
+   "stance": "Locke holds that living under a country's laws and protection does not make one a member; only express compact does.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Second Treatise, Sect. 123, par. 187",
+   "quote": "though in the state of nature he hath such a right, yet the enjoyment of it is very uncertain, and constantly exposed",
+   "stance": "Locke holds that the state of nature is free and equal but insecure and full of fears, so men willingly leave it.",
+   "position": "state",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Second Treatise, Sect. 124, par. 188",
+   "quote": "The great and chief end, therefore, of men's uniting into commonwealths, and putting themselves under government, is the preservation of their property.",
+   "stance": "Locke holds that commonwealths are formed by agreement chiefly to preserve property, meaning lives, liberties and estates.",
+   "position": "contract",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Treatise, Sect. 124, par. 189",
+   "quote": "though the law of nature be plain and intelligible to all rational creatures; yet men being biassed by their interest",
+   "stance": "Locke holds that the plain law of nature is not enough, since bias and ignorance require a settled, known law received by common consent.",
+   "position": "natural",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Second Treatise, Sect. 130, par. 197",
+   "quote": "The power of punishing he wholly gives up, and engages his natural force",
+   "stance": "Locke holds that on entering society each gives up entirely the natural power to punish and instead assists the society's executive power.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Second Treatise, Sect. 128, par. 194",
+   "quote": "were it not for the corruption and vitiousness of degenerate men, there would be no need of any other",
+   "stance": "Locke holds that all mankind forms one natural community, and only human corruption makes separate political societies necessary.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Second Treatise, Sect. 131, par. 198",
+   "quote": "the power of the society, or legislative constituted by them, can never be supposed to extend farther, than the common good",
+   "stance": "Locke holds that government power extends only to the common good and must work through standing laws and impartial judges.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Second Treatise, Sect. 132, par. 201",
+   "quote": "the form of government depending upon the placing the supreme power, which is the legislative",
+   "stance": "Locke holds that a commonwealth's form (democracy, oligarchy, monarchy or mixed) is fixed by where the majority places the legislative power.",
+   "position": "regime",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Treatise, Sect. 134, par. 205",
+   "quote": "that which is absolutely necessary to its being a law,* the consent of the society",
+   "stance": "Locke holds that no edict has the force of law unless sanctioned by the legislative the public chose, because law requires consent.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Treatise, Sect. 135, par. 209",
+   "quote": "Thus the law of nature stands as an eternal rule to all men, legislators as well as others.",
+   "stance": "Locke holds that human laws, legislators included, must conform to the law of nature, which is God's will, to be valid.",
+   "position": "natural",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Second Treatise, Sect. 135, par. 209",
+   "quote": "for no body can transfer to another more power than he has in himself; and no body has an absolute arbitrary power",
+   "stance": "Locke holds that legislative power cannot be arbitrary, being only the pooled power of members who never had arbitrary power themselves.",
+   "position": "legitimate",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Second Treatise, Sect. 137, par. 214",
+   "quote": "This were to put themselves into a worse condition than the state of nature, wherein they had a liberty to defend their right",
+   "stance": "Locke argues that no one could consent to absolute arbitrary power, since it leaves subjects worse off than in the state of nature.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Treatise, Sect. 137, par. 214",
+   "quote": "the ruling power ought to govern by declared and received laws, and not by extemporary dictates and undetermined resolutions",
+   "stance": "Locke holds that whatever the form of the commonwealth, rulers must govern by promulgated laws that secure subjects and bound rulers.",
+   "position": "rule-of-law",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Second Treatise, Sect. 138, par. 215",
+   "quote": "The supreme power cannot take from any man any part of his property without his own consent",
+   "stance": "Locke holds that even the supreme legislature may not take property without consent, since preserving property is the end of government.",
+   "position": "property",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter XI, Sect. 139 [216]",
+   "quote": "yet can never have a power to take to themselves the whole, or any part of the subjects property, without their own consent",
+   "stance": "Locke holds that no government, however it regulates property among subjects, may take any of a subject's property without consent.",
+   "position": "property",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter XI, Sect. 139 [216]",
+   "quote": "even absolute power, where it is necessary, is not arbitrary by being absolute, but is still limited by that reason",
+   "stance": "Locke argues that even absolute power, as in military command, is bounded by the end that requires it and gives no right over a soldier's goods.",
+   "position": "legitimate",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter XI, Sect. 140 [217]",
+   "quote": "But still it must be with his own consent, i.e. the consent of the majority, giving it either by themselves, or their representatives",
+   "stance": "Taxes to support government are fair but require the consent of the majority or its representatives, or the end of government is subverted.",
+   "position": "consent",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Chapter XI, Sect. 141 [218]",
+   "quote": "The legislative cannot transfer the power of making laws to any other hands: for it being but a delegated power from the people",
+   "stance": "The legislative holds a delegated power that it cannot pass on, since only the people appoint who makes law.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter XI, Sect. 142 [220]",
+   "quote": "to have one rule for rich and poor, for the favourite at court, and the country man at plough",
+   "stance": "The legislative must govern by promulgated, settled laws applied alike to all, designed only for the people's good.",
+   "position": "rule-of-law",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Chapter XII, Sect. 143 [226]",
+   "quote": "it may be too great a temptation to human frailty, apt to grasp at power, for the same persons",
+   "stance": "Well-ordered commonwealths separate lawmaking from execution so that legislators are subject to their own laws and cannot serve private advantage.",
+   "position": "separation",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Chapter XII, Sect. 145 [228]",
+   "quote": "the whole community is one body in the state of nature, in respect of all other states or persons out of its community",
+   "stance": "Toward outsiders a commonwealth remains in the state of nature, which grounds its federative power.",
+   "position": "state",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Chapter XII, Sect. 147 [230]",
+   "quote": "must necessarily be left to the prudence and wisdom of those, whose hands it is in, to be managed for the public good",
+   "stance": "Foreign affairs cannot be governed by standing laws and must be left to the prudence of those entrusted with them.",
+   "position": "statecraft",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Chapter XIII, Sect. 149 [234]",
+   "quote": "there remains still in the people a supreme power to remove or alter the legislative, when they find the legislative act contrary to the trust",
+   "stance": "The people keep a supreme power to remove even the legislature when it betrays its trust and attacks their liberty and property.",
+   "position": "right",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter XIII, Sect. 150 [235]",
+   "quote": "for what can give laws to another, must needs be superior to him",
+   "stance": "While government lasts the lawmaking power is supreme and all other powers are subordinate to it.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Chapter XIII, Sect. 151 [236]",
+   "quote": "when he quits this representation, this public will, and acts by his own private will, he degrades himself",
+   "stance": "A single executive is owed obedience only as the public person acting by law, and loses that claim when he acts by private will.",
+   "position": "limited",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter XIII, Sect. 149 [234]",
+   "quote": "they will always have a right to preserve, what they have not a power to part with",
+   "stance": "No people can hand itself over to arbitrary dominion, so it always retains the right to defend itself against enslavement.",
+   "position": "natural-right",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Chapter XIII, Sect. 155 [240]",
+   "quote": "using force upon the people without authority, and contrary to the trust put in him that does so, is a state of war",
+   "stance": "An executive who forcibly hinders the legislature makes war on the people, who may oppose force with force.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Chapter XIII, Sect. 157 [242]",
+   "quote": "Things of this world are in so constant a flux, that nothing remains long in the same state.",
+   "stance": "Locke observes that shifting people, wealth and power make once-reasonable institutions such as representation grow disproportionate.",
+   "position": "flux",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter XIII, Sect. 157 [242]",
+   "quote": "To what gross absurdities the following of custom, when reason has left it, may lead, we may be satisfied",
+   "stance": "Custom kept after its reason has gone produces absurdities such as deserted towns still sending representatives.",
+   "position": "critique",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter XIII, Sect. 158 [243]",
+   "quote": "Salus populi suprema lex, is certainly so just and fundamental a rule, that he, who sincerely follows it, cannot dangerously err.",
+   "stance": "The people's welfare is the supreme rule, so an executive may justly reapportion representation by reason for the public good.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter XIV, Sect. 159 [246]",
+   "quote": "a strict and rigid observation of the laws may do harm; (as not to pull down an innocent man's house",
+   "stance": "Because law cannot foresee every case, rigid observance can harm, so the executive may act beyond it or pardon to preserve society.",
+   "position": "spirit-letter",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter XIV, Sect. 163 [250]",
+   "quote": "for the end of government being the good of the community, whatsoever alterations are made in it, tending to that end, cannot be an encroachment",
+   "stance": "Limiting prerogative by law takes nothing rightfully the prince's, who has no interest separate from the community's good.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter XIV, Sect. 164 [251]",
+   "quote": "as a good prince, who is mindful of the trust put into his hands, and careful of the good of his people, cannot have too much prerogative",
+   "stance": "Discretionary power is legitimate only as power to do good, and a prince who abuses it invites its limitation.",
+   "position": "for-good",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter XIV, Sect. 166 [253]",
+   "quote": "the reigns of good princes have been always most dangerous to the liberties of their people",
+   "stance": "Good rulers' discretionary acts become precedents that worse successors turn against the people.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Chapter XIV, Sect. 168 [255]",
+   "quote": "The people have no other remedy in this, as in all other cases where they have no judge on earth, but to appeal to heaven",
+   "stance": "With no earthly judge between rulers and people, the people may themselves judge when to appeal to heaven against power used without right.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Chapter XIV, Sect. 168 [255]",
+   "quote": "God and nature never allowing a man so to abandon himself, as to neglect his own preservation",
+   "stance": "The duty of self-preservation under God forbids anyone to give another a right to destroy him.",
+   "position": "divine",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter XV, Sect. 170, par. 259",
+   "quote": "Paternal or parental power is nothing but that which parents have over their children, to govern them for the children's good",
+   "stance": "Locke holds that parental power is temporary, shared care for children until they reach reason, with no right of life and death or over their property.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter XV, Sect. 171, par. 260",
+   "quote": "given up into the hands of the society, and therein to the governors, whom the society hath set over itself, with this express or tacit trust",
+   "stance": "Political power is each person's natural power entrusted by consent to governors, to be used for the members' good and the preservation of their property.",
+   "position": "consent",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter XV, Sect. 172, par. 261",
+   "quote": "captives, taken in a just and lawful war, and such only, are subject to a despotical power",
+   "stance": "Locke holds that despotic power over another arises only from forfeiture by unjust aggression, never from nature or compact, and is the state of war continued.",
+   "position": "war",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Chapter XV, Sect. 172, par. 261",
+   "quote": "revolting from his own kind to that of beasts, by making force, which is their's, to be his rule of right",
+   "stance": "One who abandons reason for unjust force falls to the level of beasts and may be destroyed like a noxious brute.",
+   "position": "difference",
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter XVI, Sect. 175, par. 267",
+   "quote": "conquest is as far from setting up any government, as demolishing an house is from building a new one in the place",
+   "stance": "Locke denies that conquest can found government, since only the people's consent can erect a commonwealth.",
+   "position": "consent",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Chapter XVI, Sect. 176, par. 268",
+   "quote": "great robbers punish little ones, to keep them in their obedience; but the great ones are rewarded with laurels and triumphs",
+   "stance": "Unjust conquest is the same crime as robbery, though great offenders escape and are honoured because earthly justice is too weak for them.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Chapter XVI, Sect. 176, par. 268",
+   "quote": "they may appeal, as Jephtha did, to heaven, and repeat their appeal till they have recovered the native right of their ancestors",
+   "stance": "A conquered people with no earthly judge, and their descendants, may appeal to heaven by arms to recover a legislative of their own approval.",
+   "position": "right",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Chapter XVI, Sect. 182, par. 275",
+   "quote": "The right then of conquest extends only to the lives of those who joined in the war, not to their estates",
+   "stance": "Even a just conqueror has power only over the lives of combatants, and may take goods only as reparation, sparing innocent wives and children.",
+   "position": "just",
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter XVI, Sect. 183, par. 276",
+   "quote": "he that hath, and to spare, must remit something of his full satisfaction, and give way to the pressing and preferable title",
+   "stance": "The claim of those in danger of perishing to subsistence overrides a victor's claim to full reparation.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter XVI, Sect. 184, par. 277",
+   "quote": "for as to money, and such riches and treasure taken away, these are none of nature's goods, they have but a fantastical imaginary value",
+   "stance": "Money has only an imaginary value by nature's standard, so its loss cannot justify seizing land in perpetuity.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Chapter XVI, Sect. 186, par. 279",
+   "quote": "they bind not at all; because whatsoever another gets from me by force, I still retain the right of",
+   "stance": "Locke holds that promises extorted by unlawful force are not consent and create no obligation.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter XVI, Sect. 190, par. 283",
+   "quote": "Every man is born with a double right: first, a right of freedom to his person",
+   "stance": "Every person is born with a natural right to freedom of person and to inherit the father's goods, which a father's guilt or a conquest cannot remove.",
+   "position": "natural-right",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Chapter XVI, Sect. 192, par. 285",
+   "quote": "Who doubts but the Grecian Christians, descendants of the ancient possessors of that country, may justly cast off the Turkish yoke",
+   "stance": "Descendants of a conquered people who never freely consented may at any time throw off the imposed rule.",
+   "position": "decolonize",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter XVI, Sect. 194, par. 287",
+   "quote": "Their persons are free by a native right, and their properties, be they more or less, are their own",
+   "stance": "Property is such only if it cannot be taken without the owner's consent, even by a conqueror who granted it.",
+   "position": "property",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter XVI, Sect. 195, par. 288",
+   "quote": "they owe subjection to the laws of God and nature. No body, no power, can exempt them from the obligations of that eternal law.",
+   "stance": "Princes, whatever their standing under civil law, are bound by the eternal law of God and nature, especially to keep promises, which bind even the Almighty.",
+   "position": "natural",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter XVII, Sect. 198, par. 293",
+   "quote": "Whoever gets into the exercise of any part of the power, by other ways than what the laws of the community have prescribed, hath no right to be obeyed",
+   "stance": "A usurper has no claim to obedience until the people, being free, consent to confirm him.",
+   "position": "consent",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapter XVIII, Sect. 199, par. 296",
+   "quote": "tyranny is the exercise of power beyond right, which no body can have a right to",
+   "stance": "Tyranny is power exercised beyond right, for the ruler's private advantage and by his will instead of law.",
+   "position": null,
+   "weight": 3,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Chapter XVIII, Sect. 200, par. 300",
+   "quote": "a king governing in a settled kingdom, leaves to be a king, and degenerates into a tyrant, as soon as he leaves off to rule",
+   "stance": "Locke cites King James I that a rightful king is bound by oath to the laws and becomes a tyrant when he ceases to rule by them.",
+   "position": "limited",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapter XVIII, Sect. 201, para 304",
+   "quote": "wherever the power, that is put in any hands for the government of the people, and the preservation of their properties, is applied to other ends",
+   "stance": "Locke holds that tyranny is power turned from the people's preservation to other ends, whether one ruler or many wield it.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter XVIII, Sect. 202, para 305",
+   "quote": "Where-ever law ends, tyranny begins, if the law be transgressed to another's harm",
+   "stance": "Locke holds that an official who exceeds the law, however high, loses his authority and may be resisted like any invader of rights.",
+   "position": "rule-of-law",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Chapter XVIII, Sect. 204, para 307",
+   "quote": "force is to be opposed to nothing, but to unjust and unlawful force",
+   "stance": "Locke answers the charge of anarchy by limiting rightful resistance to unjust and unlawful force.",
+   "position": "right",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Chapter XVIII, Sect. 205, para 308",
+   "quote": "it being safer for the body, that some few private men should be sometimes in danger to suffer, than that the head of the republic should be easily",
+   "stance": "Locke allows that a law making the prince's person sacred is wise, though his officers may still be resisted and he loses protection if he makes war on his people.",
+   "position": "limited",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter XVIII, Sect. 206, para 309",
+   "quote": "for it is not the commission, but the authority, that gives the right of acting; and against the laws there can be no authority",
+   "stance": "Locke holds that a royal commission cannot authorize anyone to act against the law, since the king's authority comes only from law.",
+   "position": "rule-of-law",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Chapter XVIII, Sect. 207, para 310",
+   "quote": "it is such force alone, that puts him that uses it into a state of war, and makes it lawful to resist him",
+   "stance": "Locke holds that only force which leaves no appeal to law creates a state of war and licenses defensive violence.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter XVIII, Sect. 210, para 313",
+   "quote": "the trust of prerogative (which is an arbitrary power in some things left in the prince's hand to do good, not harm to the people)",
+   "stance": "Locke holds that prerogative is a trust for the people's good, and a long train of contrary acts rightly convinces them of a tyrannical design.",
+   "position": "common-good",
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Chapter XIX, Sect. 211, para 316",
+   "quote": "That which makes the community, and brings men out of the loose state of nature, into one politic society, is the agreement",
+   "stance": "Locke holds that political society is made by agreement and is distinct from its government, which can dissolve while society remains.",
+   "position": "contract",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Chapter XIX, Sect. 212, para 318",
+   "quote": "This is the soul that gives form, life, and unity, to the commonwealth",
+   "stance": "Locke holds that the legislative, constituted by the people's consent, is the soul of the commonwealth, so that altering it dissolves government.",
+   "position": null,
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Chapter XIX, Sect. 215, para 324",
+   "quote": "for it is not names that constitute governments, but the use and exercise of those powers that were intended to accompany them",
+   "stance": "Locke holds that a constitution consists in the actual exercise of powers, so a prince who obstructs the legislature ends the government.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "empire",
+   "where": "Chapter XIX, Sect. 217, para 326",
+   "quote": "to be preserved one intire, free, independent society, to be governed by its own laws; this is lost, whenever they are given up",
+   "stance": "Locke holds that delivering a people into subjection to a foreign power dissolves their government, since they joined to remain independent.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter XIX, Sect. 219, para 328",
+   "quote": "Where the laws cannot be executed, it is all one as if there were no laws",
+   "stance": "Locke holds that when the executive abandons its charge and laws go unexecuted, government has ceased and anarchy follows.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter XIX, Sect. 220, para 329",
+   "quote": "men can never be secure from tyranny, if there be no means to escape it till they are perfectly under it",
+   "stance": "Locke holds that the people have a right not only to escape tyranny but to prevent it before they are enslaved.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter XIX, Sect. 222, para 332",
+   "quote": "The reason why men enter into society, is the preservation of their property",
+   "stance": "Locke holds that securing property is why society and legislatures exist, so lawmakers who invade it forfeit their power.",
+   "position": "property",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter XIX, Sect. 222, para 332",
+   "quote": "by this breach of trust they forfeit the power the people had put into their hands for quite contrary ends",
+   "stance": "Locke holds that political power is held in trust and returns to the people when legislature or executive betrays it.",
+   "position": "legitimate",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Chapter XIX, Sect. 222, para 332",
+   "quote": "the people having reserved to themselves the choice of their representatives, as the fence to their properties",
+   "stance": "Locke holds that representatives must be freely chosen and deliberate freely, and that corrupting elections or pledging votes subverts government.",
+   "position": "representation",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter XIX, Sect. 223, para 333",
+   "quote": "People are not so easily got out of their old forms, as some are apt to suggest.",
+   "stance": "Locke argues that popular attachment to accustomed constitutions makes the people slow to change them, so a right of resistance breeds no instability.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Chapter XIX, Sect. 225, para 336",
+   "quote": "if a long train of abuses, prevarications and artifices, all tending the same way, make the design visible to the people",
+   "stance": "Locke holds that people bear ordinary misgovernment patiently and rise only when a sustained design of abuse becomes visible.",
+   "position": "right",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Chapter XIX, Sect. 226, para 337",
+   "quote": "those who set up force again in opposition to the laws, do rebellare, that is, bring back again the state of war",
+   "stance": "Locke holds that the true rebels are those who break the constitution by force, most often rulers, and that the right of resistance deters them.",
+   "position": "right",
+   "weight": 3,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Chapter XIX, Sect. 228, para 339",
+   "quote": "what a kind of peace there will be in the world, which consists only in violence and rapine",
+   "stance": "Locke rejects a peace bought by passive submission, which only benefits robbers and oppressors, as Polyphemus's den shows.",
+   "position": null,
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Chapter XIX, Sect. 229, para 340",
+   "quote": "The end of government is the good of mankind",
+   "stance": "Locke holds that government's end is mankind's good, which is better served by rulers being opposable than by unlimited tyranny.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Chapter XIX, Sect. 230, para 341",
+   "quote": "whether oppression, or disobedience, gave the first rise to the disorder, I leave it to impartial history to determine",
+   "stance": "Locke appeals to impartial history to decide whether disorder more often starts from popular wantonness or rulers' insolence.",
+   "position": null,
+   "weight": 1,
+   "part": 8,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Sect. 231, par. 342",
+   "quote": "as if those who had the greatest privileges and advantages by the law, had thereby a power to break those laws",
+   "stance": "Locke holds that magistrates who use force against the people's property may be resisted, and that their privileged place under law makes their offence greater.",
+   "position": "rule-of-law",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Sect. 232, par. 343",
+   "quote": "Whosoever uses force without right, as every one does in society, who does it without law, puts himself into a state of war",
+   "stance": "Locke argues that lawless force, even by a ruler, creates a state of war that cancels former ties and gives everyone the right to resist.",
+   "position": null,
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Sect. 233, par. 345",
+   "quote": "the people have a right to resist and defend themselves from injury: but it must be with this caution",
+   "stance": "Barclay, quoted by Locke, allows the whole people to resist intolerable tyranny in self-defence, but not to take revenge on the king.",
+   "position": "right",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Sect. 233, par. 345",
+   "quote": "Self-defence is a part of the law of nature; nor can it be denied the community, even against the king himself",
+   "stance": "Barclay, the advocate of royal power quoted by Locke, concedes that natural law gives the community self-defence against its king but no right of revenge.",
+   "position": "natural",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Sect. 235, par. 352",
+   "quote": "being the state of war that levels the parties, cancels all former relation of reverence, respect, and superiority",
+   "stance": "Locke answers Barclay that unjust force dissolves the ruler's superiority, so the one who resists may even punish the aggressor.",
+   "position": null,
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Sect. 237, par. 357",
+   "quote": "he immediately gives up all care and thought of the commonwealth; and consequently forfeits the power of governing his subjects",
+   "stance": "Barclay, quoted by Locke, holds that a king who sets out to ruin his kingdom thereby ceases to be king and forfeits his power.",
+   "position": "limited",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Sect. 239, par. 359",
+   "quote": "wheresoever the authority ceases, the king ceases too, and becomes like other men who have no authority",
+   "stance": "Locke generalizes that a king acting without authority is no king in that matter and may be resisted like any other man.",
+   "position": "limited",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Sect. 239, par. 359",
+   "quote": "not intending the end of government itself, which is the public good and preservation of property",
+   "stance": "Locke grounds a ruler's forfeiture in breach of trust, since government exists for the public good and the preservation of property.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Sect. 239, par. 359",
+   "quote": "The peoples right is equally invaded, and their liberty lost, whether they are made slaves to any of their own, or a foreign nation",
+   "stance": "Locke holds that subjection by a domestic ruler wrongs a people as much as foreign domination, and that absolutist flatterers would have all men born to slavery.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Sect. 239, par. 359",
+   "quote": "their civil policy is so new, so dangerous, and so destructive to both rulers and people",
+   "stance": "Locke condemns the churchmen who resolve all government into absolute tyranny as servile flatterers dangerous to rulers and people alike.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Sect. 240, par. 360",
+   "quote": "The people shall be judge; for who shall be judge whether his trustee or deputy acts well",
+   "stance": "Locke answers that the people, as those who gave the trust, must judge whether prince or legislature has betrayed it.",
+   "position": "practical",
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Sect. 240, par. 360",
+   "quote": "but he who deputes him, and must, by having deputed him, have still a power to discard him",
+   "stance": "Locke holds that rulers are trustees whom the people who deputed them may dismiss when they fail in their trust.",
+   "position": "consent",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Sect. 241, par. 361",
+   "quote": "for where there is no judicature on earth, to decide controversies amongst men, God in heaven is judge",
+   "stance": "Locke holds that where no earthly judge exists God is judge of the right, though each person must judge whether to appeal to him by force.",
+   "position": null,
+   "weight": 1,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Sect. 242, par. 362",
+   "quote": "force between either persons, who have no known superior on earth, or which permits no appeal to a judge on earth",
+   "stance": "Locke holds that if a ruler refuses the people's arbitration, the only remaining appeal is to heaven, that is, to force, at the injured party's judgment.",
+   "position": "right",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Sect. 243, par. 363",
+   "quote": "The power that every individual gave the society, when he entered into it, can never revert to the individuals again",
+   "stance": "Locke holds that power given up by the original agreement stays with the community as long as the society lasts.",
+   "position": "contract",
+   "weight": 2,
+   "part": 9,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Sect. 243, par. 363",
+   "quote": "upon the forfeiture, or at the determination of the time set, it reverts to the society, and the people have a right to act as supreme",
+   "stance": "Locke concludes that when legislative power is forfeited or expires, the people are supreme and may keep it, make a new form, or place it in new hands.",
+   "position": "popular-sovereignty",
+   "weight": 3,
+   "part": 9,
+   "found": true
+  }
+ ]
+}

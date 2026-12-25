@@ -1,0 +1,219 @@
+{
+ "entries": [
+  {
+   "idea": "definition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    5,
+    6,
+    9,
+    11,
+    12,
+    16
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    17,
+    18,
+    22
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    22,
+    23,
+    24,
+    27
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    14
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    31
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    26
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    23
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    20,
+    21,
+    25
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    38,
+    45,
+    46
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    31,
+    32,
+    35,
+    36,
+    37,
+    48,
+    50
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "wisdom",
+   "weight": 3,
+   "stance": "Other goods benefit us only when wisdom guides their use.",
+   "note": "Socrates argues that external goods and qualities of soul help when rightly used and harm when wrongly used. Wisdom makes the difference and leads the soul to happiness. Since virtue is profitable, he infers that it is wholly or partly wisdom.",
+   "positions": [
+    "practical"
+   ],
+   "where": "87d-89a",
+   "evidence": [
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "idea": "government",
+   "weight": 2,
+   "stance": "Statesmen have guided cities by right opinion, not by wisdom.",
+   "note": "Socrates says Themistocles and other statesmen governed by right opinion. That is why they could not make others like themselves. He compares them to diviners. A statesman able to teach statesmanship would be a reality among shadows.",
+   "positions": [],
+   "where": "99b-100a",
+   "evidence": [
+    35,
+    45,
+    49
+   ]
+  },
+  {
+   "idea": "gender",
+   "weight": 2,
+   "stance": "Women and men are good by the same virtues.",
+   "note": "Meno gives woman a separate virtue: ordering the house and obeying her husband. Socrates replies that both sexes need temperance and justice to be good. Meno agrees, and Socrates concludes that all people are good in the same way.",
+   "positions": [
+    "equal-capacity",
+    "hierarchy"
+   ],
+   "where": "71e-73c",
+   "evidence": [
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "weight": 1,
+   "stance": "Prophets speak many truths without knowing what they say.",
+   "note": "Socrates says diviners and prophets utter truths by divine inspiration, without understanding them. He places poets and statesmen in the same class. The comparison explains how people can speak and act rightly without knowledge.",
+   "positions": [],
+   "where": "99b-d",
+   "evidence": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 1,
+   "stance": "Getting gold and silver is not in itself virtue.",
+   "note": "Meno has tied virtue to the power of getting good things. Socrates answers that gaining gold and silver is no more virtue than going without them. What counts is whether justice accompanies the gaining or the forgoing.",
+   "positions": [
+    "external"
+   ],
+   "where": "78c-79a",
+   "evidence": [
+    15,
+    29
+   ]
+  }
+ ]
+}

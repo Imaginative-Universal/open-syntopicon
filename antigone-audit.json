@@ -1,0 +1,223 @@
+{
+ "entries": [
+  {
+   "idea": "citizen",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    10,
+    18
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "partly",
+   "problem": "Antigone never yields, and only Creon gives way after the prophet speaks, before the deaths of his son and wife are known.",
+   "stance": "Duty to kin and duty to the city collide.",
+   "note": "Antigone owes her dead brother burial and holds to this until she is led away. Creon puts the city's safety before friendship. The chorus grants the claim of rites but faults her disobedience. Creon yields after Teiresias' warning, too late to prevent the deaths.",
+   "evidence": [
+    2,
+    3,
+    27,
+    30,
+    37,
+    40
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    11,
+    12,
+    28
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    19
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    37
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    7
+   ]
+  },
+  {
+   "idea": "ritual",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    35
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    16,
+    18,
+    37,
+    40
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    33,
+    39,
+    41,
+    43
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "fate",
+   "weight": 3,
+   "stance": "A cursed house suffers in every generation, and none escape.",
+   "note": "The chorus sings that heaven's curse on the house of Labdacus passes from age to age. Antigone traces her doom to her parents' incest. A later ode says neither wealth nor arms withstand Fate. At the end Creon is told that prayer is useless.",
+   "positions": [
+    "decree"
+   ],
+   "where": "582-625; 857-871; 944-987; 1337-1338",
+   "evidence": [
+    13,
+    25,
+    26,
+    31,
+    42
+   ]
+  },
+  {
+   "idea": "state",
+   "weight": 3,
+   "stance": "The city keeps everyone safe, but belongs to no one man.",
+   "note": "Creon calls the state the ship that carries all private fortunes, so friendship must give way to its safety. He later claims that the city belongs to its ruler. Haemon answers that a state for one man is no state at all.",
+   "positions": [],
+   "where": "182-190; 733-739",
+   "evidence": [
+    3,
+    18
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 2,
+   "stance": "Love binds kin, but it also drives the wise mad.",
+   "note": "Antigone tells Creon that her nature is for mutual love, not hate, even toward a brother he calls an enemy. After Haemon quarrels with his father, the chorus sings that Love is invincible, turns wise hearts to folly and stirs strife between kin.",
+   "positions": [
+    "madness"
+   ],
+   "where": "522-525; 781-805",
+   "evidence": [
+    12,
+    21
+   ]
+  },
+  {
+   "idea": "life-death",
+   "weight": 2,
+   "stance": "Death may be gain, yet an unfulfilled life is mourned.",
+   "note": "Before Creon, Antigone says death is gain to someone whose life is full of misery. She expects to be with the dead far longer than with the living. Led to the tomb, she laments dying young, without marriage or wedding song.",
+   "positions": [],
+   "where": "72-76; 460-470; 806-882",
+   "evidence": [
+    2,
+    9,
+    23
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "The gods repay the ruler who wrongs the dead.",
+   "note": "Creon entombs Antigone alive with a little food, so that the city will avoid blood-guilt. Teiresias warns that avenging spirits will make him suffer what he inflicted, life for life. Haemon dies, and Creon blames his own perverse counsel.",
+   "positions": [
+    "divine",
+    "retribution"
+   ],
+   "where": "773-780; 1064-1086; 1261-1276",
+   "evidence": [
+    22,
+    35,
+    36,
+    40
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "weight": 2,
+   "stance": "The seer reads divine anger that the ruler first refuses.",
+   "note": "Teiresias reports from birds and failed sacrifices that the gods reject the city's prayers because Polyneices lies unburied. Creon refuses burial even in the face of such portents. The seer then foretells payment of life for life, and Creon, shaken, gives way.",
+   "positions": [
+    "prophet",
+    "ignored"
+   ],
+   "where": "998-1114",
+   "evidence": [
+    32,
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  {
+   "idea": "happiness",
+   "weight": 2,
+   "stance": "Fortune can overturn any life, and power without joy is worthless.",
+   "note": "The Messenger says no life should be praised as settled, since fortune can overturn it. Wealth and royal power without joy are only a shadow. The closing chorus makes wisdom, with reverence for the gods, the chief part of happiness.",
+   "positions": [
+    "fortune"
+   ],
+   "where": "1155-1171; 1347-1353",
+   "evidence": [
+    38,
+    43
+   ]
+  }
+ ]
+}

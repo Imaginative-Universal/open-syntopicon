@@ -1,0 +1,630 @@
+{
+ "parts": 3,
+ "read": [
+  1,
+  2,
+  3
+ ],
+ "notes": [
+  {
+   "idea": "art",
+   "where": "I, ¶11",
+   "quote": "are all in their general conception modes of imitation. They differ, however, from one: another in three respects",
+   "stance": "Aristotle holds that poetry and music are kinds of imitation, told apart by their medium, objects and manner.",
+   "position": "imitation",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "I, ¶14",
+   "quote": "as if it were not the imitation that makes the poet, but the verse that entitles them all indiscriminately to the name",
+   "stance": "Aristotle argues that imitation, not metre, makes a poet, so Empedocles is a physicist although he wrote in verse.",
+   "position": "imitation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "II, ¶18",
+   "quote": "it follows that we must represent men either as better than in real life, or as worse, or as they are",
+   "stance": "Aristotle holds that imitators portray people in action as morally better than, worse than or like people in real life, which divides the kinds of art.",
+   "position": "imitation",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "IV, ¶25",
+   "quote": "one difference between him and other animals being that he is the most imitative of living creatures",
+   "stance": "Aristotle holds that humans are marked off from other animals as the most imitative creatures, learning first through imitation.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "IV, ¶25",
+   "quote": "Objects which in themselves we view with pain, we delight to contemplate when reproduced with minute fidelity",
+   "stance": "Aristotle holds that imitation gives pleasure even when its object is painful, because recognising a likeness is a way of learning.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "IV, ¶25",
+   "quote": "to learn gives the liveliest pleasure, not only to philosophers but to men in general",
+   "stance": "Aristotle holds that all people, not only philosophers, take the keenest pleasure in learning, though their capacity for it differs.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "IV, ¶26-¶27",
+   "quote": "The graver spirits imitated noble actions, and the actions of good men. The more trivial sort imitated the actions of meaner persons",
+   "stance": "Aristotle traces poetry to natural instincts for imitation and rhythm, and its split into serious and comic kinds to the characters of the poets.",
+   "position": "imitation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "IV, ¶29",
+   "quote": "Having passed through many changes, it found its natural form, and there it stopped.",
+   "stance": "Aristotle presents Tragedy as an art that developed by degrees from improvisation until it reached its own nature.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "V, ¶32",
+   "quote": "the Ludicrous being merely a subdivision of the ugly. It consists in some defect or ugliness which is not painful or destructive.",
+   "stance": "Aristotle defines the comic as a species of the ugly, a defect that causes no pain or harm.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "VI, ¶38",
+   "quote": "in the form of action, not of narrative; through pity and fear effecting the proper purgation of these emotions",
+   "stance": "Aristotle defines Tragedy as the imitation of a serious, complete action that through pity and fear purges those emotions.",
+   "position": "tragedy",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "VI, ¶38",
+   "quote": "through pity and fear effecting the proper purgation of these emotions",
+   "stance": "Aristotle holds that tragic art works a purgation of pity and fear by arousing them.",
+   "position": "catharsis",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "VI, ¶41",
+   "quote": "life consists in action, and its end is a mode of action, not a quality",
+   "stance": "Aristotle holds that character gives people their qualities, but it is by their actions that they are happy or unhappy.",
+   "position": "activity",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "VI, ¶41-¶42",
+   "quote": "The Plot, then, is the first principle, and, as it were, the soul of a tragedy: Character holds the second place.",
+   "stance": "Aristotle ranks plot above character because Tragedy imitates action and agents chiefly for the sake of the action.",
+   "position": "tragedy",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "VI, ¶43",
+   "quote": "Character is that which reveals moral purpose, showing what kind of things a man chooses or avoids.",
+   "stance": "Aristotle holds that character shows itself in a person's deliberate choosing and avoiding.",
+   "position": "choice",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "VII, ¶50",
+   "quote": "must not only have an orderly arrangement of parts, but must also be of a certain magnitude; for beauty depends on magnitude and order",
+   "stance": "Aristotle holds that beauty in organisms and plots alike requires ordered parts and a size that can be taken in as a whole.",
+   "position": "form",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "VIII, ¶52",
+   "quote": "if any one of them is displaced or removed, the whole will be disjointed and disturbed",
+   "stance": "Aristotle holds that a plot's unity comes from one action whose parts are each necessary to the whole, not from having one hero.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "IX, ¶54",
+   "quote": "By the universal, I mean how a person of a certain type will on occasion speak or act",
+   "stance": "Aristotle distinguishes the universal, what a type of person would probably or necessarily do, from the particular, what one individual did.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "IX, ¶54",
+   "quote": "poetry tends to express the universal, history the particular",
+   "stance": "Aristotle holds that history relates particular things that happened and is therefore less philosophical than poetry.",
+   "position": "particular",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "IX, ¶54",
+   "quote": "Poetry, therefore, is a more philosophical and a higher thing than history",
+   "stance": "Aristotle holds that poetry outranks history because it shows what may happen by probability or necessity.",
+   "position": "truer",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "IX, ¶56",
+   "quote": "even coincidences are most striking when they have an air of design",
+   "stance": "Aristotle holds that surprising events move us most when they seem linked by cause or design rather than mere chance, as with the statue of Mitys.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "recognition",
+   "where": "XI, ¶61",
+   "quote": "Recognition, as the name indicates, is a change from ignorance to knowledge, producing love or hate between the persons",
+   "stance": "Aristotle defines recognition as a turn from ignorance to knowledge, best when it coincides with a reversal, as in Oedipus.",
+   "position": "scene",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "XIII, ¶68",
+   "quote": "pity is aroused by unmerited misfortune, fear by the misfortune of a man like ourselves",
+   "stance": "Aristotle holds that pity and fear rest on specific perceptions: that suffering is undeserved and that the sufferer resembles us.",
+   "position": "judgment",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "XIII, ¶68-¶69",
+   "quote": "whose misfortune is brought about not by vice or depravity, but by some error or frailty",
+   "stance": "Aristotle holds that the best tragedy shows a person not eminently virtuous falling from good fortune through a great error, not wickedness.",
+   "position": "tragedy",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "XIV, ¶72",
+   "quote": "we must not demand of Tragedy any and every kind of pleasure, but only that which is proper to it",
+   "stance": "Aristotle holds that each art form has its proper pleasure, Tragedy's being that of pity and fear through imitation.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "XIV, ¶74",
+   "quote": "when the tragic incident occurs between those who are near or dear to one another",
+   "stance": "Aristotle holds that the most tragic deeds are violence done or intended between close kin or friends.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "XIV, 75",
+   "quote": "The last case is the best, as when in the Cresphontes Merope is about to slay her son, but, recognising who he is, spares his life.",
+   "stance": "Aristotle ranks tragic deeds and holds best the one averted by timely recognition, and worst the one knowingly threatened and then abandoned.",
+   "position": "tragedy",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "XIV, 75",
+   "quote": "It was not art, but happy chance, that led the poets in search of subjects to impress the tragic quality upon their plots.",
+   "stance": "Aristotle holds that poets found tragic effects by luck in the histories of a few families, not by art.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "XV, 78",
+   "quote": "Even a woman may be good, and also a slave; though the woman may be said to be an inferior being",
+   "stance": "Aristotle allows a woman goodness of character relative to her class while calling her inferior, and judges manly valour inappropriate in her.",
+   "position": "hierarchy",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "XV, 78",
+   "quote": "the woman may be said to be an inferior being, and the slave quite worthless.",
+   "stance": "Aristotle grants that a slave may be portrayed as good in relation to his class, yet calls the slave quite worthless.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "necessity",
+   "where": "XV, 79",
+   "quote": "the poet should always aim either at the necessary or the probable. Thus a person of a given character should speak or act in a given way",
+   "stance": "Aristotle requires that character, speech and events in a plot follow one another by necessity or probability.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "XV, 79",
+   "quote": "antecedent or subsequent events, which lie beyond the range of human knowledge, and which require to be reported or foretold; for to the gods we ascribe",
+   "stance": "Aristotle confines divine intervention to matters outside the drama, where the gods' all-seeing knowledge is needed, and bars it from resolving the plot.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "XV, 80",
+   "quote": "while reproducing the distinctive form of the original, make a likeness which is true to life and yet more beautiful.",
+   "stance": "Aristotle holds that the tragic poet, like a good portraitist, should imitate truly while ennobling the subject.",
+   "position": "imitation",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "XVII, 91",
+   "quote": "Hence poetry implies either a happy gift of nature or a strain of madness.",
+   "stance": "Aristotle holds that the poet must feel his characters' emotions, through either natural versatility or an ecstatic madness.",
+   "position": "inspired",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "XVIII, 98",
+   "quote": "not make an Epic structure into a Tragedy--by an Epic structure I mean one with a multiplicity of plots",
+   "stance": "Aristotle holds that a tragedy must select a portion of a story and not cram in an epic multiplicity of plots.",
+   "position": "tragedy",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "XIX, 101",
+   "quote": "Under Thought is included every effect which has to be produced by speech, the subdivisions being,--proof and refutation; the excitation of the feelings",
+   "stance": "Aristotle assigns the thought of dramatic speeches to rhetoric: proving, refuting, rousing feeling and magnifying or diminishing.",
+   "position": "art",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "XX, 105",
+   "quote": "For even brutes utter indivisible sounds, none of which I call a letter.",
+   "stance": "Aristotle distinguishes the letters of human speech, which can combine into groups of sounds, from the indivisible cries of animals.",
+   "position": "difference",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "XX, 108",
+   "quote": "A Noun is a composite significant sound, not marking time, of which no part is in itself significant",
+   "stance": "Aristotle analyses language into parts from non-significant letters and syllables up to significant nouns, verbs and sentences.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "XX, 111",
+   "quote": "A sentence or phrase may form a unity in two ways,--either as signifying one thing, or as consisting of several parts linked together.",
+   "stance": "Aristotle distinguishes the unity of a thing signified, as in a definition, from unity by linking parts, as in the Iliad.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "XXI, 116",
+   "quote": "Metaphor is the application of an alien name by transference either from genus to species, or from species to genus",
+   "stance": "Aristotle defines metaphor as transferring a name among genus and species or by proportional analogy, which can even name the nameless.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "XXII, 123",
+   "quote": "The perfection of style is to be clear without being mean.",
+   "stance": "Aristotle holds that good diction mixes current words for clarity with strange and metaphorical ones for distinction, avoiding riddle and jargon.",
+   "position": "poetic",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "XXII, 127",
+   "quote": "This alone cannot be imparted by another; it is the mark of genius, for to make good metaphors implies an eye for resemblances.",
+   "stance": "Aristotle holds that command of metaphor, the greatest stylistic skill, cannot be taught because it rests on a native eye for likeness.",
+   "position": "expression",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "XXIII, 131",
+   "quote": "It will thus resemble a living organism in all its unity, and produce the pleasure proper to it.",
+   "stance": "Aristotle holds that an epic, like a tragedy, needs a single complete action with organic unity to give its proper pleasure.",
+   "position": "form",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "XXIII, 131",
+   "quote": "historical compositions, which of necessity present not a single action, but a single period, and all that happened within that period",
+   "stance": "Aristotle holds that history records whatever happened in a period, events that need not tend to any one result, unlike poetic plot.",
+   "position": "particular",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "XXIV, 136",
+   "quote": "Nature herself, as we have said, teaches the choice of the proper measure.",
+   "stance": "Aristotle holds that the fitting metre for each kind of poem, heroic verse for epic, is taught by nature and proved by experience.",
+   "position": "norm",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "XXIV, 137",
+   "quote": "The poet should speak as little as possible in his own person, for it is not this that makes him an imitator.",
+   "stance": "Aristotle praises Homer for letting characters act and speak, since the poet imitates less when he speaks as himself.",
+   "position": "imitation",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "XXIV, 138",
+   "quote": "Now the wonderful is pleasing: as may be inferred from the fact that every one tells a story with some addition of his own",
+   "stance": "Aristotle holds that the wonderful gives pleasure, so poets may admit the irrational where it passes unnoticed, especially in epic.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "XXIV, 138",
+   "quote": "men imagine that, if the second is, the first likewise is or becomes. But this is a false inference.",
+   "stance": "Aristotle holds that Homer's skilful lying exploits the fallacy of inferring an antecedent from the truth of its consequent.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Poetics XXIV, para 139",
+   "quote": "the poet should prefer probable impossibilities to improbable possibilities. The tragic plot must not be composed of irrational parts.",
+   "stance": "Aristotle holds that a plot must be convincing rather than merely possible, keeping the irrational out of the dramatic action wherever it can.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Poetics XXIV, para 139",
+   "quote": "As it is, the absurdity is veiled by the poetic charm with which the poet invests it.",
+   "stance": "Aristotle holds that a skilled poet can make irrational incidents acceptable where an inferior one would make them intolerable.",
+   "position": "techne",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Poetics XXV, para 143",
+   "quote": "must of necessity imitate one of three objects,--things as they were or are, things as they are said or thought to be",
+   "stance": "Aristotle holds that the poet, like any artist, imitates things as they are, as they are said to be, or as they ought to be.",
+   "position": "imitation",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Poetics XXV, para 143",
+   "quote": "the standard of correctness is not the same in poetry and politics, any more than in poetry and any other art.",
+   "stance": "Aristotle holds that poetry has its own standard of correctness, so that technical errors from other fields are accidental to it while failed imitation is essential.",
+   "position": "autonomy",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Poetics XXV, para 144",
+   "quote": "If he describes the impossible, he is guilty of an error; but the error may be justified, if the end of the art be thereby attained",
+   "stance": "Aristotle holds that an impossibility is excusable when it serves the art's end by making the effect more striking, though not otherwise.",
+   "position": "techne",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Poetics XXV, para 146",
+   "quote": "It may well be that these stories are not higher than fact nor yet true to fact: they are, very possibly, what Xenophanes says of them.",
+   "stance": "Aristotle allows that the poets' tales of the gods may be neither ideal nor true, and defends them only as what people say.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Poetics XXV, para 147",
+   "quote": "We must also consider by whom it is said or done, to whom, when, by what means, or for what end",
+   "stance": "Aristotle holds that whether a speech or deed is poetically right must be judged from its agent, occasion, means and purpose, not in isolation.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Poetics XXV, para 154",
+   "quote": "when a word seems to involve some inconsistency of meaning, we should consider how many senses it may bear in the particular passage.",
+   "stance": "Aristotle holds that many apparent faults dissolve once attention is paid to the several senses and usages of words.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Poetics XXV, para 154",
+   "quote": "assuming that the poet has said whatever they happen to think, find fault if a thing is inconsistent with their own fancy.",
+   "stance": "Aristotle, following Glaucon, faults critics who read their own unfounded assumptions into a poet and then condemn him for contradicting them.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Poetics XXV, para 155",
+   "quote": "but the impossible is the higher thing; for the ideal type must surpass the reality.",
+   "stance": "Aristotle defends impossible figures such as Zeuxis painted on the ground that art may present an ideal surpassing reality.",
+   "position": "completes",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Poetics XXV, para 156",
+   "quote": "whether the same thing is meant, in the same relation, and in the same sense.",
+   "stance": "Aristotle holds that apparent contradictions in a poem should be tested as in dialectical refutation, by sameness of thing, relation and sense.",
+   "position": "logical",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Poetics XXV, para 157",
+   "quote": "depravity of character, are justly censured when there is no inner necessity for introducing them.",
+   "stance": "Aristotle holds that irrationality and wicked characters are faults in poetry only when the work has no inner need of them.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Poetics XXVI, para 161",
+   "quote": "this censure attaches not to the poetic but to the histrionic art; for gesticulation may be equally overdone in epic recitation",
+   "stance": "Aristotle answers the charge that tragedy is vulgar by separating the poetic art from the performer's, since tragedy works even when merely read.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Poetics XXVI, para 162",
+   "quote": "the art attains its end within narrower limits; for the concentrated effect is more pleasurable than one which is spread over a long time",
+   "stance": "Aristotle holds that tragedy surpasses epic through its greater concentration and unity, besides its music, spectacle and vividness.",
+   "position": "tragedy",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Poetics XXVI, para 163",
+   "quote": "each art ought to produce, not any chance pleasure, but the pleasure proper to it",
+   "stance": "Aristotle holds that each art should yield its own proper pleasure, and tragedy ranks higher because it achieves this end more perfectly.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  }
+ ]
+}

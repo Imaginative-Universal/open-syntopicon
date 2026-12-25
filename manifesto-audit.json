@@ -1,0 +1,258 @@
+{
+ "entries": [
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25
+   ]
+  },
+  {
+   "idea": "empire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    24
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    18
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    34
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "idea": "opposition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    32,
+    33
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    8,
+    15
+   ]
+  },
+  {
+   "idea": "revolution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    33,
+    41,
+    43
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    32
+   ]
+  },
+  {
+   "idea": "technology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    11
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    19,
+    21
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "necessity",
+   "weight": 3,
+   "stance": "The bourgeoisie's fall and the proletariat's victory are inevitable.",
+   "note": "Productive forces outgrew feudal property relations and burst them. Crises of over-production show bourgeois property failing in the same way. The development of industry produces the class that will overthrow the bourgeoisie, and the authors call both outcomes equally inevitable.",
+   "positions": [
+    "natural"
+   ],
+   "where": "ch. I",
+   "evidence": [
+    9,
+    10,
+    15
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "Bourgeois law is the will of one class.",
+   "note": "Answering bourgeois objections, the authors say that jurisprudence is class will made into a law for all. The economic conditions of the class determine that will. To the proletarian, law is a prejudice with bourgeois interests behind it.",
+   "positions": [
+    "instrument"
+   ],
+   "where": "ch. I; ch. II",
+   "evidence": [
+    13,
+    22
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Ruling classes mistake passing social forms for laws of nature.",
+   "note": "The bourgeois treats his own form of property as an eternal law of nature and reason. The authors call this a selfish misconception shared by every earlier ruling class. Such forms spring from a mode of production and pass with it.",
+   "positions": [
+    "convention"
+   ],
+   "where": "ch. II",
+   "evidence": [
+    23
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 2,
+   "stance": "Man in general, belonging to no class, does not exist.",
+   "note": "The German True Socialists claim to speak for Human Nature rather than for the proletariat. The authors reply that such a man exists only in philosophical fantasy. Actual people belong to classes, and their consciousness changes with their material conditions.",
+   "positions": [
+    "historical"
+   ],
+   "where": "ch. II; ch. III",
+   "evidence": [
+    29,
+    38
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 2,
+   "stance": "Hostility between nations will end when class antagonism ends.",
+   "note": "Charged with wishing to abolish countries, the authors answer that working men have none. They trace hostility between nations to class exploitation. As antagonism between classes within the nation vanishes, the hostility of one nation to another will end.",
+   "positions": [
+    "social"
+   ],
+   "where": "ch. II",
+   "evidence": [
+    27,
+    28
+   ]
+  },
+  {
+   "idea": "aristocracy",
+   "weight": 1,
+   "stance": "Aristocratic socialism is the revenge of a defeated class.",
+   "note": "Feudal Socialists attack the bourgeoisie in the name of the workers. The people see the old feudal coats of arms on their hindquarters and desert them, laughing. The authors add that Christian Socialism merely consecrates the aristocrat's resentment.",
+   "positions": [
+    "critique"
+   ],
+   "where": "ch. III",
+   "evidence": [
+    35,
+    36
+   ]
+  }
+ ]
+}

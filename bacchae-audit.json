@@ -1,0 +1,222 @@
+{
+ "entries": [
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    14,
+    29
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    25,
+    35
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "partly",
+   "problem": "The notes give the protest that a god should not rage like a proud man to Agave, not Cadmus, and the entry omits Dionysus's reply that Zeus willed it long ago.",
+   "stance": "A god denied proves himself by destroying the denier.",
+   "note": "Dionysus takes mortal shape to make Thebes acknowledge him. Pentheus resists and is torn apart by his mother. Cadmus calls the vengeance just but hard. To the protest that gods should not rage like proud men, Dionysus answers that Zeus willed it.",
+   "evidence": [
+    1,
+    33,
+    36,
+    39,
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    4,
+    5,
+    6,
+    15,
+    21
+   ]
+  },
+  {
+   "idea": "ritual",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    25,
+    26,
+    33
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    10,
+    19,
+    20,
+    23,
+    24
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    25,
+    26
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    13,
+    14,
+    34
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "punishment",
+   "weight": 3,
+   "stance": "Mocking a god brings ruin that late confession cannot avert.",
+   "note": "Dionysus announces in the prologue that his power will fall on Pentheus and his people. He sends madness, public mockery and death. At the close he calls the ruin of Cadmus's house its wage. Cadmus grants the justice but finds it harsh.",
+   "positions": [
+    "divine",
+    "retribution"
+   ],
+   "where": "Prologue; Dionysus to the Chorus before the robing; closing scene",
+   "evidence": [
+    2,
+    26,
+    36,
+    41,
+    46
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "Divine madness can break even the bond of mother and child.",
+   "note": "Pentheus tells Agave that he is her child and begs for mercy. Possessed, she tears him apart. Cadmus later restores her mind by asking about her marriage and son. The god who ruins the house is their own kin.",
+   "positions": [
+    "severed"
+   ],
+   "where": "Second Messenger's speech; Cadmus and Agave scene; closing scene",
+   "evidence": [
+    33,
+    36,
+    38,
+    39
+   ]
+  },
+  {
+   "idea": "happiness",
+   "weight": 2,
+   "stance": "Happiness is found in living day by day, near the god.",
+   "note": "The Chorus calls blessed the pure initiate whose soul is near to God. A later ode says happiness does not lie in outdoing others or gaining one's hopes. It belongs to whoever finds living itself happy as the days pass.",
+   "positions": [
+    "beatitude",
+    "release"
+   ],
+   "where": "Parodos; choral ode after Pentheus goes in to be robed",
+   "evidence": [
+    3,
+    30
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "The impious cannot see the god who stands before them.",
+   "note": "Pentheus questions the stranger and asks where the god is. Dionysus answers that he is present, and that impurity hides him. He adds that Pentheus does not know his own aim, deed or identity. Pentheus replies only with his name.",
+   "positions": [
+    "revelation",
+    "limits"
+   ],
+   "where": "Pentheus examines Dionysus",
+   "evidence": [
+    17,
+    18
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "Truth may bring agony where falsehood and delusion bring comfort.",
+   "note": "Cadmus first urges Pentheus to call Dionysus a god even if he is nothing, for the family's honor. Later he wonders whether mad Agave is better left deluded. He leads her back to know that she has killed her son.",
+   "positions": [
+    "lie"
+   ],
+   "where": "Cadmus to Pentheus in the Teiresias scene; Cadmus and Agave scene",
+   "evidence": [
+    12,
+    37,
+    38
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 2,
+   "stance": "Even deserved suffering calls for pity, not rejoicing.",
+   "note": "The Messenger rebukes the Chorus for rejoicing at Pentheus's death. Cadmus finds the god's vengeance just but hard. He laments that his own toils will never end, since even the peace of death is denied him. Agave goes into exile.",
+   "positions": [
+    "compassion"
+   ],
+   "where": "Second Messenger's exchange with the Leader; closing scene",
+   "evidence": [
+    32,
+    36,
+    44,
+    45
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "weight": 2,
+   "stance": "Wine and joy are divine gifts, dangerous only to refuse.",
+   "note": "Teiresias says wine rests the spirit from grief and brings sleep. The Chorus says the god gives it to high and low, and is angry only with those who spurn joy. The Herdsman says that without it love itself would die.",
+   "positions": [],
+   "where": "Teiresias' speech; first choral ode; end of the first Messenger's speech",
+   "evidence": [
+    9,
+    15,
+    22
+   ]
+  }
+ ]
+}

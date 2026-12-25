@@ -1,0 +1,293 @@
+{
+ "entries": [
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    5,
+    34,
+    46
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    40,
+    56
+   ]
+  },
+  {
+   "idea": "judgment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    11,
+    12,
+    41
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    31,
+    32
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    27
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    33,
+    35,
+    38,
+    55,
+    65
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    42,
+    43,
+    50
+   ]
+  },
+  {
+   "idea": "one-many",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    46,
+    49,
+    58
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    8,
+    65
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    30,
+    64,
+    65
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    45,
+    48,
+    57,
+    61
+   ]
+  },
+  {
+   "idea": "way",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    33,
+    45,
+    49
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    5,
+    52,
+    60
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "immortality",
+   "weight": 3,
+   "stance": "The dead will rise, and believers will never finally die.",
+   "note": "Jesus says all the dead will rise at his voice, to life or to damnation. He tells Martha that he himself is the resurrection. He promises the disciples a place in his Father's house and says he will return for them.",
+   "positions": [
+    "resurrection"
+   ],
+   "where": "John 5.28-29; 11.23-26; 14.1-3",
+   "evidence": [
+    11,
+    35,
+    44
+   ]
+  },
+  {
+   "idea": "liberation",
+   "weight": 3,
+   "stance": "No one enters God's kingdom without birth from the Spirit.",
+   "note": "Jesus tells Nicodemus that birth from flesh is not enough and that a person must be born of water and Spirit. Later he calls himself the vine. Without him the disciples can do nothing, and branches cut off are burned.",
+   "positions": [
+    "grace"
+   ],
+   "where": "John 3.3-8; 3.16-17; 15.1-8",
+   "evidence": [
+    4,
+    5,
+    49
+   ]
+  },
+  {
+   "idea": "sin",
+   "weight": 3,
+   "stance": "Sin remains in those who see the light and refuse.",
+   "note": "John the Baptist calls Jesus the Lamb of God who takes away the world's sin. Jesus tells the Pharisees that their claim to see leaves them guilty. Those who heard him and rejected him have no excuse. The risen Jesus lets disciples forgive sins.",
+   "positions": [
+    "grace"
+   ],
+   "where": "John 1.29; 9.39-41; 15.22-24; 20.23",
+   "evidence": [
+    3,
+    32,
+    53,
+    63
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "No one comes to Jesus unless the Father draws him.",
+   "note": "Jesus says that coming to him depends on the Father. He tells the disciples that he chose them and they did not choose him. The narrator explains the people's unbelief through Isaiah: God blinded their eyes and hardened their hearts.",
+   "positions": [
+    "predestination"
+   ],
+   "where": "John 6.44, 65; 12.37-40; 15.16",
+   "evidence": [
+    18,
+    39,
+    51
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "Only what Jesus gives ends human thirst.",
+   "note": "At the well Jesus tells the Samaritan woman that his water ends thirst for good. He tells the crowd to work for food that lasts to eternal life. He later invites anyone who thirsts to come and drink, which the narrator links to the Spirit.",
+   "positions": [
+    "for-god",
+    "lack"
+   ],
+   "where": "John 4.13-14; 6.27; 7.37-39",
+   "evidence": [
+    7,
+    17,
+    23
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 2,
+   "stance": "The master serves, so his followers must serve one another.",
+   "note": "Jesus, whom the disciples call Lord and Master, washes their feet. He then tells them to do the same for one another. Humble service becomes the pattern of conduct, taught by an example that they are to practise.",
+   "positions": [],
+   "where": "John 13.1-17",
+   "evidence": [
+    42
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "The law must be judged rightly, not by appearances.",
+   "note": "Jesus defends healing on the sabbath by noting that circumcision is allowed that day. Nicodemus reminds the Pharisees that their law hears a man before judging him. When accusers bring an adulteress, Jesus lets only the sinless cast the first stone.",
+   "positions": [
+    "spirit-letter",
+    "rule-of-law"
+   ],
+   "where": "John 7.19-24; 7.50-51; 8.1-11",
+   "evidence": [
+    21,
+    22,
+    24,
+    25
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "weight": 2,
+   "stance": "Moses and the scriptures wrote about Jesus.",
+   "note": "Jesus tells his opponents that believing Moses would mean believing him. The narrator reads the people's unbelief as foretold by Isaiah. Caiaphas advises that one man die for the nation, and the narrator treats his political advice as prophecy he did not intend.",
+   "positions": [
+    "fulfilled"
+   ],
+   "where": "John 5.39-47; 11.49-52; 12.37-41",
+   "evidence": [
+    15,
+    36,
+    39
+   ]
+  }
+ ]
+}

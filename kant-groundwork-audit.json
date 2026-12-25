@@ -1,0 +1,388 @@
+{
+ "entries": [
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    80,
+    93,
+    94
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    17,
+    23
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    53,
+    78,
+    98
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    28,
+    30
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    9,
+    40
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    11,
+    42,
+    77
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    24,
+    84,
+    97,
+    103
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    44,
+    46,
+    48,
+    49,
+    50
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    75,
+    80,
+    81,
+    88,
+    97
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    57,
+    58,
+    70
+   ]
+  },
+  {
+   "idea": "metaphysics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    4,
+    33,
+    55,
+    101
+   ]
+  },
+  {
+   "idea": "necessity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    87,
+    90,
+    94
+   ]
+  },
+  {
+   "idea": "principle",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    20,
+    34,
+    52,
+    53
+   ]
+  },
+  {
+   "idea": "prudence",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    39,
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    35,
+    37,
+    43,
+    44
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    85,
+    87,
+    95
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    63,
+    64,
+    71,
+    102
+   ]
+  },
+  {
+   "idea": "universal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    21,
+    46,
+    49,
+    51
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    8
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    35,
+    37,
+    80,
+    81
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "god",
+   "weight": 2,
+   "stance": "Morality does not rest on God's will or example.",
+   "note": "Even the Holy One is recognized as good by reason's prior idea of moral perfection. Deriving morality from a perfect divine will is circular, or rests on might and vengeance. The Supreme Being too must judge rational beings by their disinterested conduct.",
+   "positions": [],
+   "where": "4:408-409; 4:439; 4:443",
+   "evidence": [
+    31,
+    73,
+    79
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "Inclinations pull against duty and have no absolute worth.",
+   "note": "A person feels wants and inclinations as a powerful counterweight to the commands of duty. Their whole satisfaction is what he calls happiness. As sources of want they lack absolute worth. Every rational being must wish to be wholly free of them.",
+   "positions": [
+    "appetite"
+   ],
+   "where": "4:405; 4:428",
+   "evidence": [
+    27,
+    56
+   ]
+  },
+  {
+   "idea": "judgment",
+   "weight": 2,
+   "stance": "The categorical ought is a synthetic a priori proposition.",
+   "note": "Willing the means is contained analytically in rationally willing the end. The moral ought is different. It joins a will affected by sensible desires to the idea of a pure will. Ordinary people still judge practical matters more surely than theoretical ones.",
+   "positions": [
+    "synthetic",
+    "practical"
+   ],
+   "where": "4:404; 4:417; 4:454",
+   "evidence": [
+    25,
+    43,
+    91
+   ]
+  },
+  {
+   "idea": "world",
+   "weight": 2,
+   "stance": "The intelligible world is a standpoint, not a known realm.",
+   "note": "A human being can regard himself from two points of view, as belonging to the world of sense and to the world of understanding. Reason must take the second standpoint to think itself practical. It gains no knowledge of objects there.",
+   "positions": [],
+   "where": "4:451-453; 4:458",
+   "evidence": [
+    84,
+    87,
+    96
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "weight": 2,
+   "stance": "Inclination breeds specious arguments against the strict laws of duty.",
+   "note": "At the end of the First Section, common reason knows its duty but feels the pull of wants. A natural dialectic arises, a disposition to question the validity of strict laws. This drives common reason to seek help in a critical philosophy.",
+   "positions": [
+    "illusion"
+   ],
+   "where": "4:405",
+   "evidence": [
+    24,
+    26,
+    27
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "weight": 2,
+   "stance": "We can never fully know our own motives.",
+   "note": "The Second Section opens by doubting that any act was certainly done from pure duty. Even the strictest self-examination cannot get behind the secret springs of action. Hidden self-love may be the real cause of what we credit to duty.",
+   "positions": [
+    "self-deception"
+   ],
+   "where": "4:407; 4:419",
+   "evidence": [
+    28,
+    29,
+    45
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Nature's lawful order supplies a model for testing maxims.",
+   "note": "Kant assumes that nature fits every organ to its purpose, so reason must serve something other than happiness. Later he restates the imperative: act as if your maxim were to become a universal law of nature. Suicide from self-love fails this test.",
+   "positions": [
+    "order"
+   ],
+   "where": "4:395; 4:421-422",
+   "evidence": [
+    10,
+    47,
+    48
+   ]
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "parts": 3,
+ "read": [
+  1,
+  2,
+  3
+ ],
+ "notes": [
+  {
+   "idea": "language",
+   "where": "Categories, Section 1, Part 1, [8]",
+   "quote": "Things are said to be named 'equivocally' when, though they have a common name, the definition corresponding with the name differs for each.",
+   "stance": "Aristotle holds that a shared name does not guarantee a shared meaning, so equivocal and univocal naming must be distinguished.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Categories, Section 1, Part 4, [23]",
+   "quote": "Expressions which are in no way composite signify substance, quantity, quality, relation, place, time, position, state, action, or affection.",
+   "stance": "Aristotle divides what simple expressions signify into ten irreducible kinds, so that what there is falls into several categories.",
+   "position": "many-senses",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "judgment",
+   "where": "Categories, Section 1, Part 4, [24]",
+   "quote": "it is by the combination of such terms that positive or negative statements arise. For every assertion must, as is admitted, be either true or false",
+   "stance": "Aristotle holds that affirmation and negation arise only by combining terms, and only such combinations are true or false.",
+   "position": "proposition",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Categories, Section 1, Part 5, [26]",
+   "quote": "Substance, in the truest and primary and most definite sense of the word, is that which is neither predicable of a subject nor present in a subject",
+   "stance": "Aristotle holds that the individual thing is substance in the primary sense, while species and genera are substances only secondarily.",
+   "position": "substance",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Categories, Section 1, Part 5, [29]",
+   "quote": "Thus everything except primary substances is either predicated of primary substances, or is present in them, and if these last did not exist",
+   "stance": "Aristotle holds that universals and attributes depend for their existence on individual substances.",
+   "position": "in-things",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Categories, Section 1, Part 5, [33]",
+   "quote": "For it is by stating the species or the genus that we appropriately define any individual man",
+   "stance": "Aristotle holds that only species and genus properly define an individual, the species more exactly, while accidental attributes are irrelevant to definition.",
+   "position": "genus",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Categories, Section 1, Part 5, [39]",
+   "quote": "a secondary substance is not an individual, but a class with a certain qualification; for it is not one and single as a primary substance is",
+   "stance": "Aristotle denies that species and genera are individuals, though the form of speech gives that impression.",
+   "position": "in-things",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Categories, Section 1, Part 5, [43]",
+   "quote": "The most distinctive mark of substance appears to be that, while remaining numerically one and the same, it is capable of admitting contrary qualities.",
+   "stance": "Aristotle holds that in change a substance persists as numerically the same while itself passing from one contrary quality to another.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Categories, Section 1, Part 5, [46]",
+   "quote": "while remaining numerically one and the same, it is capable of admitting contrary qualities, the modification taking place through a change in the substance itself",
+   "stance": "Aristotle holds that a substance keeps its numerical identity through alteration of its qualities.",
+   "position": "identity",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Categories, Section 1, Part 5, [44]",
+   "quote": "The truth or falsity of a statement depends on facts, and not on any power on the part of the statement itself",
+   "stance": "Aristotle holds that a statement or opinion becomes true or false because the facts change, not through any change in itself.",
+   "position": "correspondence",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Categories, Section 1, Part 6, [49]",
+   "quote": "Quantity is either discrete or continuous. Moreover, some quantities are such that each part of the whole has a relative position",
+   "stance": "Aristotle divides quantity into discrete (number, speech) and continuous (line, surface, solid, time, place), by whether parts share a boundary.",
+   "position": "continuous-discrete",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Categories, Section 1, Part 6, [55]",
+   "quote": "none of the parts of time has an abiding existence, and that which does not abide can hardly have position",
+   "stance": "Aristotle holds that time's parts do not abide and so have only an order of before and after, not position.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Categories, Section 1, Part 6, [58]",
+   "quote": "nothing admits contrary qualities at one and the same moment",
+   "stance": "Aristotle holds that no subject can have contraries at once, and so argues that great and small are relatives rather than contraries.",
+   "position": "logical",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "quantity",
+   "where": "Categories, Section 1, Part 6, [62]",
+   "quote": "The most distinctive mark of quantity is that equality and inequality are predicated of it.",
+   "stance": "Aristotle holds that being equal or unequal is the property peculiar to quantity, as distinct from the likeness proper to quality.",
+   "position": "category",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "space",
+   "where": "Categories, Section 1, Part 6, [60]",
+   "quote": "nothing is farther from the extremities of the universe than the region at the centre",
+   "stance": "Aristotle allows that up and down in the cosmos, extremity and centre, give the most plausible case of contrariety in quantity and the model for contraries generally.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Categories, Section 2, Part 7, [66]",
+   "quote": "Those things are called relative, which, being either said to be of something else or related to something else, are explained by reference",
+   "stance": "Aristotle defines relatives as things whose nature is explained by reference to something else.",
+   "position": "category",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Categories, Section 2, Part 7, [75]",
+   "quote": "When the terminology is thus correct, it is evident that all correlatives are interdependent.",
+   "stance": "Aristotle holds that every properly designated relative has a reciprocal correlative, coining a name for it where none exists.",
+   "position": "category",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Categories, Part 7, par. 76",
+   "quote": "Yet it does not appear to be true in all cases that correlatives come into existence simultaneously.",
+   "stance": "Aristotle holds that correlatives usually arise and vanish together, but that some, such as knowledge and its object, do not.",
+   "position": "category",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Categories, Part 7, par. 77",
+   "quote": "if knowledge of a certain object does not exist, the object may nevertheless quite well exist.",
+   "stance": "Aristotle holds that the knowable is prior to and independent of knowledge, while knowledge depends on there being something to know.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Categories, Part 7, par. 80",
+   "quote": "But the perceptible surely exists before perception; for fire and water and such elements, out of which the animal is itself composed",
+   "stance": "Aristotle argues that perceptible things exist before and independently of any act of perceiving them.",
+   "position": "qualities",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Categories, Part 7, par. 81",
+   "quote": "With regard to primary substances, it is quite true that there is no such possibility, for neither wholes nor parts of primary substances are relative.",
+   "stance": "Aristotle holds that individual substances are not defined by relation to anything outside them, though some secondary substances raise a difficulty.",
+   "position": "substance",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Categories, Part 7, par. 83",
+   "quote": "if a man definitely apprehends a relative thing, he will also definitely apprehend that to which it is relative.",
+   "stance": "Aristotle holds that true relatives, whose existence requires a relation, cannot be definitely known without also knowing their correlative.",
+   "position": "category",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Categories, Part 8, par. 86",
+   "quote": "By 'quality' I mean that in virtue of which people are said to be such and such.",
+   "stance": "Aristotle defines quality as that by which things are qualified and divides it into habits and dispositions, capacities, affective qualities and shape.",
+   "position": "category",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Categories, Part 8, par. 87",
+   "quote": "Habit differs from disposition in being more lasting and more firmly established. The various kinds of knowledge and of virtue are habits",
+   "stance": "Aristotle distinguishes a habit, such as knowledge or virtue, as a stable condition hard to displace, from an easily changed disposition.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Categories, Part 8, par. 87",
+   "quote": "The virtues, also, such as justice, self-restraint, and so on, are not easily dislodged or dismissed, so as to give place to vice.",
+   "stance": "Aristotle classes the virtues as firmly established habits that do not readily give way to vice.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Categories, Part 8, par. 94",
+   "quote": "When a man is ashamed, he blushes; when he is afraid, he becomes pale, and so on.",
+   "stance": "Aristotle holds that passions bring bodily changes, and that a constitutional tendency to them may show in a person's natural complexion.",
+   "position": "bodily",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Categories, Part 8, par. 97",
+   "quote": "Suppose that a man is irritable when vexed: he is not even spoken of as a bad-tempered man",
+   "stance": "Aristotle separates a passing affection from a settled temper, so that a momentary anger does not qualify a person's character.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "quality",
+   "where": "Categories, Part 8, par. 109",
+   "quote": "likeness and unlikeness can be predicated with reference to quality only, gives to that category its distinctive feature.",
+   "stance": "Aristotle holds that the peculiar mark of quality is that things are called like or unlike only in respect of it.",
+   "position": "category",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Categories, Part 10, par. 118",
+   "quote": "Things are said to be opposed in four senses: (i) as correlatives to one another, (ii) as contraries to one another",
+   "stance": "Aristotle distinguishes four kinds of opposition: correlatives, contraries, privation and possession, and affirmation and negation.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Categories, Part 10, par. 121",
+   "quote": "those in the case of which no such necessity obtains, always have an intermediate.",
+   "stance": "Aristotle holds that contraries do not depend on each other, and that they admit an intermediate only when a subject need not have either one.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Categories, Part 10, par. 130",
+   "quote": "There may be a change from possession to privation, but not from privation to possession.",
+   "stance": "Aristotle holds that contraries can change into each other in a persisting subject, but a natural privation cannot be reversed.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Categories, Part 10, par. 130",
+   "quote": "a man becomes more and more easily moved to virtue, however small the improvement was at first.",
+   "stance": "Aristotle holds that a bad man who begins to improve can by gradual progress be established in the contrary state of virtue.",
+   "position": "virtue",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Categories, Part 10, par. 132",
+   "quote": "where there is no sort of combination of words, truth and falsity have no place",
+   "stance": "Aristotle holds that truth and falsity belong only to combinations of words, not to simple terms.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Categories, Part 10, par. 135",
+   "quote": "in the case of affirmation and negation, whether the subject exists or not, one is always false and the other true.",
+   "stance": "Aristotle holds that only affirmation and negation must divide truth and falsity between them, even when the subject does not exist.",
+   "position": "logical",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Categories, Part 11, par. 137",
+   "quote": "defect, which is an evil, has excess for its contrary, this also being an evil, and the mean, which is a good",
+   "stance": "Aristotle holds that the contrary of a good is always an evil, but an evil may be opposed both by another evil and by the good mean.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Categories, Part 11, ¶139",
+   "quote": "It is plain that contrary attributes must needs be present in subjects which belong to the same species or genus.",
+   "stance": "Aristotle holds that contraries require a common kind of subject, as health and disease require an animal body and justice and injustice a human soul.",
+   "position": "contraries",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Categories, Part 11, ¶140",
+   "quote": "while good and evil do not belong to genera, but are themselves actual genera, with terms under them.",
+   "stance": "Aristotle holds that good and evil are not species of any higher genus but are themselves genera that contain other terms.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "relation",
+   "where": "Categories, Part 12, ¶143",
+   "quote": "when the sequence of two things cannot be reversed, then that one on which the other depends is called 'prior'",
+   "stance": "Aristotle distinguishes senses of priority, including non-reciprocal dependence, by which one is prior to two, alongside priority in time, order and worth.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Categories, Part 12, ¶147",
+   "quote": "that which is in any way the cause may reasonably be said to be by nature 'prior' to the effect.",
+   "stance": "Aristotle holds that even where two things imply each other, the one that is the cause of the other is prior by nature.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Categories, Part 12, ¶147",
+   "quote": "the truth or falsity of the proposition depends on the fact of the man's being or not being.",
+   "stance": "Aristotle holds that a proposition's truth depends on how things are, and that the true proposition in no way causes the fact it states.",
+   "position": "correspondence",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Categories, Part 13, ¶151",
+   "quote": "those species which are distinguished one from another and opposed one to another within the same genus are said to be 'simultaneous' in nature.",
+   "stance": "Aristotle holds that co-ordinate species set apart by a single division of a genus, such as winged, terrestrial and water animals, are none prior to another.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Categories, Part 13, ¶152",
+   "quote": "But genera are prior to species, for the sequence of their being cannot be reversed.",
+   "stance": "Aristotle holds that the genus is prior in being to its species, since a species implies its genus but the genus does not imply any particular species.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Categories, Part 14, ¶155-156",
+   "quote": "There are six sorts of movement: generation, destruction, increase, diminution, alteration, and change of place.",
+   "stance": "Aristotle classifies change into six distinct kinds and argues that alteration cannot be reduced to any of the others.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opposition",
+   "where": "Categories, Part 14, ¶157-158",
+   "quote": "Speaking generally, rest is the contrary of motion. But the different forms of motion have their own contraries in other forms",
+   "stance": "Aristotle holds that motion is contrary to rest and that particular kinds of motion have their own contraries, such as generation and destruction or opposite directions.",
+   "position": "contraries",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Categories, Part 15, ¶160",
+   "quote": "The term 'to have' is used in various senses.",
+   "stance": "Aristotle sorts the many senses of 'having', from possessing a virtue or a size to wearing, containing, owning and being married.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  }
+ ]
+}

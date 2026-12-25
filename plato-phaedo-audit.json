@@ -1,0 +1,310 @@
+{
+ "entries": [
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    68
+   ]
+  },
+  {
+   "idea": "form",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    29,
+    31,
+    33,
+    67,
+    68,
+    71
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    65,
+    66,
+    69
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    27,
+    30,
+    35,
+    73,
+    74,
+    75
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    37,
+    38,
+    39,
+    41,
+    42,
+    44,
+    84
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    10,
+    21,
+    47,
+    92,
+    93
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "idea": "opposition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    26,
+    72,
+    73
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    17,
+    19,
+    36,
+    42,
+    51
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    44
+   ]
+  },
+  {
+   "idea": "sense",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    13,
+    14,
+    29,
+    34,
+    43
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    35,
+    49,
+    58,
+    59
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    22,
+    23,
+    24,
+    45
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    79,
+    80
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "knowledge",
+   "weight": 3,
+   "stance": "Pure knowledge comes to the mind alone, perhaps after death.",
+   "note": "Socrates says the purest knowledge of essences belongs to the mind working without the body. It comes after death or not at all. Simmias would sail through life on the best human theory. Socrates will not insist that his myth is exact.",
+   "positions": [
+    "forms",
+    "limits"
+   ],
+   "where": "65e-67b; 75e-76a; 85c-d; 114d",
+   "evidence": [
+    15,
+    18,
+    30,
+    48,
+    86
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "weight": 3,
+   "stance": "Blame your own lack of skill, not argument itself.",
+   "note": "After the objections of Simmias and Cebes, Socrates warns against becoming haters of argument. People trust arguments without skill, are disappointed, and then blame all reasoning. He invites his friends to resist him. At the end he still urges them to re-examine first principles.",
+   "positions": [],
+   "where": "89c-91c; 107a-b",
+   "evidence": [
+    51,
+    53,
+    54,
+    75
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Souls pay after death for the wrongs they did.",
+   "note": "In the closing myth, those who lived neither well nor ill are purified by paying for their wrongs. Grave but curable offenders return to Tartarus until their victims grant mercy. The impure soul wanders alone, without companion or guide.",
+   "positions": [
+    "divine",
+    "forgiveness"
+   ],
+   "where": "81d-e; 108a-c; 113d-114b",
+   "evidence": [
+    38,
+    78,
+    82,
+    83
+   ]
+  },
+  {
+   "idea": "courage",
+   "weight": 2,
+   "stance": "Only the philosopher faces death without being driven by fear.",
+   "note": "Socrates says ordinary people face death only because they fear something worse, so they are brave through fear. The philosopher's courage comes from care for the soul's purity. Phaedo reports that Socrates took the poison without fear or change of colour.",
+   "positions": [
+    "knowledge",
+    "endurance"
+   ],
+   "where": "58e; 68b-69c; 83e; 117b-c",
+   "evidence": [
+    1,
+    22,
+    45,
+    93
+   ]
+  },
+  {
+   "idea": "self",
+   "weight": 2,
+   "stance": "The real Socrates is the one reasoning, not the corpse.",
+   "note": "Socrates remarks that Crito takes him for the dead body he will soon see. He insists that he is the one now conversing and arguing. To say that Socrates is being buried is false speech, and false speech harms the soul.",
+   "positions": [],
+   "where": "115c-116a",
+   "evidence": [
+    89,
+    90
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 2,
+   "stance": "Fear and grief at death should be calmed by reason.",
+   "note": "Cebes says a child within us fears death like a hobgoblin, and Socrates prescribes daily charming. The philosophic soul calms passion and follows reason. When his friends weep at the poison, Socrates rebukes them, and they are ashamed.",
+   "positions": [
+    "disturbance",
+    "trained"
+   ],
+   "where": "77e-78a; 84a-b; 117c-e",
+   "evidence": [
+    32,
+    46,
+    95
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "Bodily desires hinder truth and bind the soul to body.",
+   "note": "Socrates says the body fills us with loves, lusts and fears that disturb inquiry. Wars come from love of money, which is sought for the body's sake. A soul fascinated by bodily desires thinks only bodily things real and departs impure.",
+   "positions": [
+    "appetite"
+   ],
+   "where": "66b-d; 81b-e",
+   "evidence": [
+    16,
+    17,
+    37,
+    38
+   ]
+  }
+ ]
+}

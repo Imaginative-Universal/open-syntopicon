@@ -1,0 +1,1212 @@
+{
+ "parts": 5,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "notes": [
+  {
+   "idea": "education",
+   "where": "Book I, Chapter I, para 10",
+   "quote": "Is it not pleasant to learn with a constant perseverance and application?",
+   "stance": "The Master holds that persevering study is itself a delight and belongs with the life of complete virtue.",
+   "position": "self-cultivation",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book I, Chapter II, para 12",
+   "quote": "Filial piety and fraternal submission!-- are they not the root of all benevolent actions?",
+   "stance": "The philosopher Yu holds that filial and fraternal duty is the root of benevolence and keeps people from stirring up disorder.",
+   "position": "filial",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book I, Chapter V, para 13",
+   "quote": "there must be reverent attention to business, and sincerity; economy in expenditure, and love for men",
+   "stance": "The Master says ruling a state requires diligence, good faith, thrift, love of people and seasonable use of their labour.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book I, Chapter IX, para 14",
+   "quote": "Let there be a careful attention to perform the funeral rites to parents",
+   "stance": "The philosopher Tsang holds that careful funeral and ancestral rites restore the virtue of the people.",
+   "position": "order",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book I, Chapter XII, para 16",
+   "quote": "manifests it, without regulating it by the rules of propriety, this likewise is not to be done",
+   "stance": "The philosopher Yu holds that natural ease is prized in ritual but must itself be regulated by propriety.",
+   "position": "order",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book I, Chapter XV, para 17",
+   "quote": "who, though poor, is yet cheerful, and to him, who, though rich, loves the rules of propriety",
+   "stance": "The Master ranks cheerfulness in poverty and love of propriety in riches above merely avoiding flattery and pride.",
+   "position": "external",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, Chapter I, para 20",
+   "quote": "He who exercises government by means of his virtue may be compared to the north polar star",
+   "stance": "The Master holds that a ruler governing by virtue draws all to him while himself keeping still.",
+   "position": "by-virtue",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book II, Chapter III, para 20",
+   "quote": "they will try to avoid the punishment, but have no sense of shame",
+   "stance": "The Master holds that laws and punishments only produce evasion, while virtue and propriety produce shame and goodness.",
+   "position": "rites",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II, Chapter IV, paras 20-21",
+   "quote": "At fifteen, I had my mind bent on learning. 2. 'At thirty, I stood firm.",
+   "stance": "The Master describes a lifelong growth in which at seventy his desires no longer transgress what is right.",
+   "position": "self-cultivation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book II, Chapter VII, para 22",
+   "quote": "without reverence, what is there to distinguish the one support given from the other?",
+   "stance": "The Master holds that filial duty is not mere material support but requires reverence.",
+   "position": "filial",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book II, Chapter XVII, para 25",
+   "quote": "When you know a thing, to hold that you know it; and when you do not know",
+   "stance": "The Master teaches Yu that knowledge includes honestly admitting what one does not know.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book II, Chapter XV, para 24",
+   "quote": "Learning without thought is labour lost; thought without learning is perilous.",
+   "stance": "The Master holds that learning and reflection each need the other.",
+   "position": "self-cultivation",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book II, Chapter XIX, para 26",
+   "quote": "Advance the upright and set aside the crooked, then the people will submit.",
+   "stance": "Confucius tells Duke Ai that popular submission depends on promoting the upright over the crooked.",
+   "position": "by-virtue",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book III, Chapter III, para 31",
+   "quote": "If a man be without the virtues proper to humanity, what has he to do with the rites",
+   "stance": "The Master holds that rites and music are empty without humane virtue.",
+   "position": "empty",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book III, Chapter XII, para 35",
+   "quote": "I consider my not being present at the sacrifice, as if I did not sacrifice.",
+   "stance": "The Master holds that sacrifice is real only when one is wholly present, as though the spirits were there.",
+   "position": "practice",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book III, Chapter XVII, para 37",
+   "quote": "Ts'ze, you love the sheep; I love the ceremony.",
+   "stance": "Against Tsze-kung's wish to drop an offering, the Master holds the ceremony worth more than its cost.",
+   "position": "order",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book III, Chapter XXV, para 40",
+   "quote": "The Master said of the Shao that it was perfectly beautiful and also perfectly good.",
+   "stance": "The Master judges music by goodness as well as beauty, and the two can come apart.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IV, Chapter II, para 42",
+   "quote": "The virtuous rest in virtue; the wise desire virtue.",
+   "stance": "The Master holds that only the virtuous can endure either hardship or enjoyment steadily.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book IV, Chapter V, para 43",
+   "quote": "The superior man does not, even for the space of a single meal, act contrary to virtue.",
+   "stance": "The Master holds that the superior man cleaves to virtue at every moment and takes wealth only by right means.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "Book IV, Chapter VIII, para 45",
+   "quote": "If a man in the morning hear the right way, he may die in the evening without regret.",
+   "stance": "The Master holds that learning the right way is worth more than continued life.",
+   "position": "human",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Book IV, Chapter XVI, para 47",
+   "quote": "The mind of the superior man is conversant with righteousness; the mind of the mean man",
+   "stance": "The Master distinguishes noble from petty character by concern for righteousness rather than gain.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "Book IV, Chapter XV, paras 46-47",
+   "quote": "to be true to the principles of our nature and the benevolent exercise of them to others",
+   "stance": "Tsang explains the Master's single unifying teaching as integrity to one's nature and benevolence toward others.",
+   "position": "human",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book V, Chapter XI, para 56",
+   "quote": "What I do not wish men to do to me, I also wish not to do to men.",
+   "stance": "Tsze-kung professes reciprocity as his rule, and the Master says he has not yet attained it.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book V, Chapter XX, para 58",
+   "quote": "Others may equal his wisdom, but they cannot equal his stupidity.",
+   "stance": "The Master praises Ning Wu for knowing when to appear wise and when to appear foolish as the state's order changed.",
+   "position": "timing",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book VI, Chapter IX, para 66",
+   "quote": "others could not have endured the distress, he did not allow his joy to be affected by it",
+   "stance": "The Master admires Hui, whose virtue kept his joy intact amid poverty.",
+   "position": "virtue-suffices",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Book VI, Chapter VIII, para 66",
+   "quote": "It is killing him. It is the appointment of Heaven, alas!",
+   "stance": "The Master laments a good man's fatal illness as Heaven's appointment.",
+   "position": "decree",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VI, ch. 16, para 68",
+   "quote": "When the accomplishments and solid qualities are equally blended, we then have the man of virtue.",
+   "stance": "Confucius holds that the virtuous person balances native substance with cultivated refinement, avoiding both rusticity and clerkish polish.",
+   "position": "ritual",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book VI, ch. 17, para 68",
+   "quote": "Man is born for uprightness. If a man lose his uprightness, and yet live, his escape from death",
+   "stance": "Confucius holds that human beings are born for uprightness, and that living without it is mere luck.",
+   "position": "good-by-nature",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book VI, ch. 20, para 69",
+   "quote": "To give one's self earnestly to the duties due to men, and, while respecting spiritual beings, to keep aloof from them",
+   "stance": "Confucius defines wisdom as devotion to human duties while respecting spirits at a distance.",
+   "position": "practical",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VI, ch. 27, para 71",
+   "quote": "Perfect is the virtue which is according to the Constant Mean! Rare for a long time has been its practise",
+   "stance": "Confucius praises virtue that keeps to the Constant Mean as perfect, though long rare among the people.",
+   "position": "mean",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book VI, ch. 28, para 72",
+   "quote": "the man of perfect virtue, wishing to be established himself, seeks also to establish others",
+   "stance": "Confucius teaches that perfect virtue extends one's own wishes to others, judging them by what is near in oneself.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book VII, ch. 1, para 74",
+   "quote": "A transmitter and not a maker, believing in and loving the ancients, I venture to compare myself",
+   "stance": "Confucius presents himself as handing down the wisdom of the ancients rather than inventing.",
+   "position": "tradition",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VII, ch. 7-8, para 76",
+   "quote": "I do not open up the truth to one who is not eager to get knowledge",
+   "stance": "Confucius refuses no one instruction but requires the learner's eagerness and power to infer the rest from a part.",
+   "position": "self-cultivation",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book VII, ch. 15, para 78",
+   "quote": "Riches and honours acquired by unrighteousness, are to me as a floating cloud.",
+   "stance": "Confucius finds joy in plain living and counts wealth and honour gained unrighteously as nothing.",
+   "position": "external",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book VII, ch. 19, para 79",
+   "quote": "I am not one who was born in the possession of knowledge; I am one who is fond of antiquity",
+   "stance": "Confucius disclaims inborn knowledge and says he seeks it earnestly in antiquity.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book VII, ch. 21, para 80",
+   "quote": "I will select their good qualities and follow them, their bad qualities and avoid them.",
+   "stance": "Confucius holds that any companions can teach, by examples to follow and faults to avoid.",
+   "position": "self-cultivation",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book VIII, ch. 2, para 88",
+   "quote": "Respectfulness, without the rules of propriety, becomes laborious bustle; carefulness, without the rules of propriety, becomes timidity",
+   "stance": "Confucius holds that good qualities turn into faults unless ordered by the rules of propriety.",
+   "position": "order",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book VIII, ch. 7, paras 90-91",
+   "quote": "Perfect virtue is the burden which he considers it is his to sustain;-- is it not heavy?",
+   "stance": "Tsang says the officer bears the heavy burden of perfect virtue, which ends only with death.",
+   "position": "station",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Book VIII, ch. 8, para 91",
+   "quote": "It is by the Odes that the mind is aroused. 2. 'It is by the Rules of Propriety",
+   "stance": "Confucius holds that poetry awakens, propriety establishes, and music completes a person's formation.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book VIII, ch. 9, para 91",
+   "quote": "The people may be made to follow a path of action, but they may not be made to understand it.",
+   "stance": "Confucius holds that the people can be led to act rightly but not brought to understand why.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "citizen",
+   "where": "Book VIII, ch. 13, para 92",
+   "quote": "When right principles of government prevail in the kingdom, he will show himself; when they are prostrated, he will keep concealed.",
+   "stance": "Confucius advises serving in a well-governed state and withdrawing from a disordered one, where wealth and honour are shameful.",
+   "position": "dissent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Book VIII, ch. 19, para 94",
+   "quote": "It is only Heaven that is grand, and only Yao corresponded to it. How vast was his virtue!",
+   "stance": "Confucius exalts the ancient sovereign Yao as matching Heaven in the vastness of his virtue.",
+   "position": "sage-king",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Book IX, ch. 3, para 98",
+   "quote": "That is arrogant. I continue to bow below the hall, though I oppose the common practice.",
+   "stance": "Confucius follows changed custom when it is merely economical but rejects it when it shows arrogance.",
+   "position": "ritual",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Book IX, ch. 5, paras 98-99",
+   "quote": "While Heaven does not let the cause of truth perish, what can the people of K'wang do to me?",
+   "stance": "Confucius, in danger, trusts that Heaven protects him as bearer of King Wan's cause.",
+   "position": "decree",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Book IX, ch. 16, para 103",
+   "quote": "It passes on just like this, not ceasing day or night!",
+   "stance": "Confucius, watching a stream, remarks that things pass on without ceasing.",
+   "position": "flux",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Book IX, ch. 25, para 105",
+   "quote": "The commander of the forces of a large state may be carried off, but the will of even a common man",
+   "stance": "Confucius holds that even a common person's will cannot be taken from him by force.",
+   "position": "assent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book X, ch. 4, para 110",
+   "quote": "When he entered the palace gate, he seemed to bend his body, as if it were not sufficient to admit him.",
+   "stance": "The compilers present Confucius's minute bodily conduct at court, table and home as the embodiment of propriety.",
+   "position": "practice",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Book X, ch. 12, para 114",
+   "quote": "'Has any man been hurt?' He did not ask about the horses.",
+   "stance": "When the stable burns, Confucius asks only about people, showing that human beings come before horses.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Book XI, ch. 8, para 119",
+   "quote": "When Yen Yuan died, the Master said, 'Alas! Heaven is destroying me!",
+   "stance": "Confucius grieves his best disciple's early death as a blow from Heaven against himself.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Book VII, ch. 34, para 84",
+   "quote": "Tsze-lu asked leave to pray for him. He said, 'May such a thing be done?'",
+   "stance": "Confucius, gravely ill, implies that his long conduct has already been his prayer to the spirits.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book XI, Chap. XI, [121]",
+   "quote": "While you do not know life, how can you know about death?",
+   "stance": "Confucius turns Chi Lu's questions about spirits and death back to serving the living and understanding life.",
+   "position": "unknown",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book XI, Chap. XV, [122]",
+   "quote": "To go beyond is as wrong as to fall short.",
+   "stance": "Confucius holds that exceeding the due mean is as much a fault as failing to reach it.",
+   "position": "mean",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book XI, Chap. XXI, [125]",
+   "quote": "Ch'iu is retiring and slow; therefore, I urged him forward. Yu has more than his own share of energy; therefore I kept him back.",
+   "stance": "Confucius gives opposite answers to the same question, fitting instruction to each student's temperament to correct its excess or lack.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book XI, Chap. XXIII, [125]",
+   "quote": "one who serves his prince according to what is right, and when he finds he cannot do so, retires.",
+   "stance": "Confucius holds that a great minister's service is bounded by rightness, and he withdraws rather than serve wrongly.",
+   "position": "conscience",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Book XI, Chap. XXV, [128]",
+   "quote": "I would wash in the I, enjoy the breeze among the rain altars, and return home singing.",
+   "stance": "Confucius approves Tsang Hsi's wish for simple seasonal joy with companions over his other disciples' political ambitions.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book XII, Chap. I, [131]",
+   "quote": "To subdue one's self and return to propriety, is perfect virtue.",
+   "stance": "Confucius defines perfect virtue as self-mastery and conformity to ritual propriety in all looking, hearing, speech and movement, arising from oneself.",
+   "position": "ritual",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book XII, Chap. II, [132]",
+   "quote": "not to do to others as you would not wish done to yourself; to have no murmuring against you in the country",
+   "stance": "Confucius teaches that perfect virtue treats everyone with reverence and does not impose on others what one would not wish for oneself.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book XII, Chap. IV, [133]",
+   "quote": "When internal examination discovers nothing wrong, what is there to be anxious about, what is there to fear?",
+   "stance": "Confucius holds that the superior man is free of anxiety and fear because self-examination finds no fault.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XII, Chap. VII, [135]",
+   "quote": "Part with the food. From of old, death has been the lot of all men; but if the people have no faith in their rulers",
+   "stance": "Confucius ranks the people's trust in their ruler above both arms and food as the thing a state cannot stand without.",
+   "position": "common-good",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Book XII, Chap. IX, [136]",
+   "quote": "If the people have plenty, their prince will not be left to want alone. If the people are in want, their prince cannot enjoy plenty alone.",
+   "stance": "Yu Zo argues against heavier taxation, since the ruler's prosperity depends on the people's.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book XII, Chap. XI, [137]",
+   "quote": "There is government, when the prince is prince, and the minister is minister; when the father is father, and the son is son.",
+   "stance": "Confucius holds that good government consists in each fulfilling his role, in household as in state.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Book XII, Chap. XIII, [138]",
+   "quote": "What is necessary, however, is to cause the people to have no litigations.",
+   "stance": "Confucius holds that the aim is not skill in judging suits but bringing about a people who have none.",
+   "position": "rites",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XII, Chap. XIX, [139]",
+   "quote": "why should you use killing at all? Let your evinced desires be for what is good, and the people will be good.",
+   "stance": "Confucius rejects execution as a tool of government, holding that the ruler's virtue bends the people as wind bends grass.",
+   "position": "by-virtue",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book XII, Chap. XXII, [141]",
+   "quote": "Fan Ch'ih asked about benevolence. The Master said, 'It is to love all men.'",
+   "stance": "Confucius defines benevolence as love of all people.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book XIII, Chap. III, [146]",
+   "quote": "If names be not correct, language is not in accordance with the truth of things.",
+   "stance": "Confucius holds that rectifying names comes first in government, since wrong names ruin affairs, rites, punishments and the people's conduct.",
+   "position": "rectify",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book XIII, Chap. IX, [150]",
+   "quote": "'And when they have been enriched, what more shall be done?' The Master said, 'Teach them.'",
+   "stance": "Confucius holds that a populous state should first be enriched and then educated.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XIII, Chap. VI, [149]",
+   "quote": "When a prince's personal conduct is correct, his government is effective without the issuing of orders.",
+   "stance": "Confucius holds that the ruler's own rectitude governs more effectively than commands.",
+   "position": "by-virtue",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book XIII, Chap. XVIII, [152]",
+   "quote": "The father conceals the misconduct of the son, and the son conceals the misconduct of the father. Uprightness is to be found in this.",
+   "stance": "Confucius, against the Duke of Sheh, holds that uprightness lies in family loyalty rather than testifying against one's father.",
+   "position": "filial",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Book XIII, Chap. XXIV, [155]",
+   "quote": "It is better than either of these cases that the good in the neighborhood love him, and the bad hate him.",
+   "stance": "Confucius holds that general popularity or hatred proves nothing; what matters is who approves and who disapproves.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book XIII, Chap. XXX, [157]",
+   "quote": "To lead an uninstructed people to war, is to throw them away.",
+   "stance": "Confucius holds that sending a people to war without instruction is to waste their lives.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book XIV, Chap. XIII, [164]",
+   "quote": "The man, who in the view of gain, thinks of righteousness; who in the view of danger is prepared to give up his life",
+   "stance": "Confucius holds that a complete man today is marked by righteousness before gain, courage in danger and fidelity to old promises.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book XIV, Chap. XVIII, [166]",
+   "quote": "But for Kwan Chung, we should now be wearing our hair unbound, and the lappets of our coats buttoning on the left side.",
+   "stance": "Confucius defends Kwan Chung against Tsze-kung, weighing his great public benefit above the small fidelity of dying with his master.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book XIV, Chap. XXV, [168]",
+   "quote": "In ancient times, men learned with a view to their own improvement. Now-a-days, men learn with a view to the approbation of others.",
+   "stance": "Confucius holds that true learning aims at self-improvement rather than others' approval.",
+   "position": "self-cultivation",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Book XIV, Chap. XXXVI, para 171",
+   "quote": "Recompense injury with justice, and recompense kindness with kindness.",
+   "stance": "Confucius rejects repaying injury with kindness, holding that injury is owed justice and only kindness is owed kindness.",
+   "position": "due",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Book XIV, Chap. XXXVIII, para 172",
+   "quote": "If my principles are to advance, it is so ordered. If they are to fall to the ground, it is so ordered.",
+   "stance": "Confucius holds that Heaven's ordering, not a slanderer's scheming, decides whether his teaching will prevail.",
+   "position": "decree",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book XIV, Chap. XLV, para 175",
+   "quote": "He cultivates himself so as to give rest to all the people:-- even Yao and Shun were still solicitous about this.",
+   "stance": "Confucius defines the superior man by self-cultivation in reverent carefulness that widens until it brings ease to all the people.",
+   "position": "self-cultivation",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Book XV, Chap. I, para 178",
+   "quote": "I have heard all about sacrificial vessels, but I have not learned military matters.",
+   "stance": "Confucius declines to advise Duke Ling on tactics, setting ritual above military affairs, and leaves the state.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Book XV, Chap. II, para 179",
+   "quote": "'No,' was the answer; 'I seek a unity all-pervading.'",
+   "stance": "Confucius denies that his learning is a store of many remembered things and says he seeks one thread running through them.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XV, Chap. IV, para 179",
+   "quote": "He did nothing but gravely and reverently occupy his royal seat.",
+   "stance": "Confucius praises Shun as governing efficiently without exertion, simply by his grave and reverent bearing on the throne.",
+   "position": "non-action",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Book XV, Chap. VIII, para 181",
+   "quote": "They will even sacrifice their lives to preserve their virtue complete.",
+   "stance": "Confucius holds that the determined scholar and the virtuous man will give up life rather than injure their virtue.",
+   "position": "sacrifice",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Book XV, Chap. XX, para 184",
+   "quote": "What the superior man seeks, is in himself. What the mean man seeks, is in others.",
+   "stance": "Confucius holds that the superior man looks to himself for what he seeks, while the mean man depends on others.",
+   "position": "reliance",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book XV, Chap. XXIII, para 185",
+   "quote": "Is not RECIPROCITY such a word? What you do not want done to yourself, do not do to others.",
+   "stance": "Confucius names reciprocity as the single rule that can guide conduct for a whole life.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "way",
+   "where": "Book XV, Chap. XXVIII, para 186",
+   "quote": "A man can enlarge the principles which he follows; those principles do not enlarge the man.",
+   "stance": "Confucius holds that it is people who extend the way they follow, not the way that makes people great by itself.",
+   "position": "human",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book XV, Chap. XXXVIII, para 189",
+   "quote": "In teaching there should be no distinction of classes.",
+   "stance": "Confucius holds that teaching should be open without distinction of class.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book XV, Chap. XL, para 189",
+   "quote": "In language it is simply required that it convey the meaning.",
+   "stance": "Confucius holds that the only requirement of language is to get its meaning across.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XVI, Chap. I, paras 192-193",
+   "quote": "if remoter people are not submissive, all the influences of civil culture and virtue are to be cultivated to attract them",
+   "stance": "Confucius rebukes his disciples for abetting an attack, holding that rulers should secure order and contentment and draw outsiders by virtue rather than arms.",
+   "position": "by-virtue",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XVI, Chap. II, para 194",
+   "quote": "When good government prevails in the empire, ceremonies, music, and punitive military expeditions proceed from the son of Heaven.",
+   "stance": "Confucius holds that good order keeps authority over rites and war with the sovereign, and that usurpation by lower ranks soon loses power.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book XVI, Chap. IV, para 195",
+   "quote": "Friendship with the upright; friendship with the sincere; and friendship with the man of much observation:-- these are advantageous.",
+   "stance": "Confucius distinguishes friendships that improve a person, with the upright, sincere and observant, from those with flatterers that injure.",
+   "position": "friendship",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Book XVI, Chap. VII, paras 196-197",
+   "quote": "In youth, when the physical powers are not yet settled, he guards against lust.",
+   "stance": "Confucius holds that the superior man restrains the temptation proper to each age: lust, quarrelsomeness and then covetousness.",
+   "position": "self-mastery",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Book XVI, Chap. XII, para 199",
+   "quote": "Po-i and Shu-ch'i died of hunger at the foot of the Shau-yang mountain, and the people, down to the present time, praise them.",
+   "stance": "Confucius contrasts a rich duke left unpraised with starved worthies still honoured, implying lasting praise follows virtue and not wealth.",
+   "position": "true",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Book XVII, Chap. II, para 205",
+   "quote": "By nature, men are nearly alike; by practice, they get to be wide apart.",
+   "stance": "Confucius holds that people start out nearly the same by nature and are differentiated by practice.",
+   "position": "second-nature",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book XVII, Chap. VIII, para 209",
+   "quote": "There is the love of being benevolent without the love of learning;-- the beclouding here leads to a foolish simplicity.",
+   "stance": "Confucius holds that each good quality turns into a vice when it is not guided by love of learning.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Book XVII, Chap. IX, para 210",
+   "quote": "The Odes serve to stimulate the mind. 3. 'They may be used for purposes of self-contemplation.",
+   "stance": "Confucius commends the Odes as forming mind, sociability, feeling, duty to father and prince, and knowledge of living things.",
+   "position": "teaches",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book XVII, Chap. XI, para 211",
+   "quote": "Are gems and silk all that is meant by propriety?",
+   "stance": "Confucius holds that ritual and music are more than their outward instruments of gifts, bells and drums.",
+   "position": "empty",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Book XVII, Chap. XIX, para 213",
+   "quote": "The four seasons pursue their courses, and all things are continually being produced, but does Heaven say anything?",
+   "stance": "Confucius, wishing not to speak, points to Heaven, which brings about the seasons and all things without words.",
+   "position": "spontaneous",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book XVII, Chap. XXI, paras 214-215",
+   "quote": "It is not till a child is three years old that it is allowed to leave the arms of its parents.",
+   "stance": "Confucius defends three years' mourning against Tsai Wo as answering to the parents' three years of care, and calls ease before then a want of virtue.",
+   "position": "filial",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Book XVII, Chap. XXIII, para 216",
+   "quote": "A man in a superior situation, having valour without righteousness, will be guilty of insubordination",
+   "stance": "Confucius ranks righteousness above valour, which without it leads the high to insubordination and the low to robbery.",
+   "position": "questioned",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Book XVII, Chap. XXV, para 217",
+   "quote": "Of all people, girls and servants are the most difficult to behave to.",
+   "stance": "Confucius groups girls with servants as hard to deal with, losing humility if treated familiarly and resenting reserve.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Book XVIII, Chap. VI, para. 222",
+   "quote": "It is impossible to associate with birds and beasts, as if they were the same with us.",
+   "stance": "Confucius answers the recluses that a human being belongs among other human beings and cannot make his company with birds and beasts.",
+   "position": "political",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Book XVIII, Chap. VII, para. 224",
+   "quote": "Wishing to maintain his personal purity, he allows that great relation to come to confusion. A superior man takes office",
+   "stance": "Tsze-lu holds that withdrawing to keep oneself pure wrongly abandons the duty between sovereign and minister, which binds even when right principles fail to advance.",
+   "position": "station",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Book XVIII, Chap. VIII, para. 225",
+   "quote": "I have no course for which I am predetermined, and no course against which I am predetermined.",
+   "stance": "Confucius sets himself apart from the famous recluses by fixing no course in advance, whether of withdrawal or of service.",
+   "position": "timing",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XVIII, Chap. X, para. 226",
+   "quote": "He does not cause the great ministers to repine at his not employing them. Without some great cause",
+   "stance": "The duke of Chau teaches that a virtuous ruler keeps faith with kin, ministers and old families and does not demand every talent from one man.",
+   "position": "by-virtue",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book XIX, Chap. I, para. 229",
+   "quote": "The scholar, trained for public duty, seeing threatening danger, is prepared to sacrifice his life.",
+   "stance": "Tsze-chang holds that the worthy scholar will give his life in danger, weigh gain by righteousness, and bring true feeling to sacrifice and mourning.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Book XIX, Chap. III, para. 230",
+   "quote": "The superior man honours the talented and virtuous, and bears with all. He praises the good, and pities the incompetent.",
+   "stance": "Tsze-chang rejects Tsze-hsia's rule of keeping only useful company and holds that the superior man honours the good while bearing with everyone.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book XIX, Chap. VI, para. 231",
+   "quote": "There are learning extensively, and having a firm and sincere aim; inquiring with earnestness, and reflecting with self-application",
+   "stance": "Tsze-hsia holds that virtue lies in the course of broad study, firm purpose, earnest inquiry and reflection applied to oneself.",
+   "position": "self-cultivation",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XIX, Chap. X, para. 232",
+   "quote": "The superior man, having obtained their confidence, may then impose labours on his people.",
+   "stance": "Tsze-hsia holds that trust must come before a ruler lays burdens on the people or a minister remonstrates with his prince.",
+   "position": "consent",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book XIX, Chap. XI, para. 232",
+   "quote": "When a person does not transgress the boundary line in the great virtues, he may pass and repass it",
+   "stance": "Tsze-hsia allows some latitude in small virtues so long as the bounds of the great ones are kept.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book XIX, Chap. XII, para. 233",
+   "quote": "But as in the case of plants, which are assorted according to their classes, so he deals with his disciples.",
+   "stance": "Against Tsze-yu's charge that he teaches only minor observances, Tsze-hsia holds that a good teacher suits instruction to each class of disciple.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Book XIX, Chap. XIII, para. 234",
+   "quote": "The officer, having discharged all his duties, should devote his leisure to learning.",
+   "stance": "Tsze-hsia holds that study and public office complete each other, each leading on to the other.",
+   "position": "self-cultivation",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Book XIX, Chap. XIV, para. 234",
+   "quote": "Mourning, having been carried to the utmost degree of grief, should stop with that.",
+   "stance": "Tsze-hsia holds that mourning should express grief fully and go no further.",
+   "position": "trained",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Book XIX, Chap. XVIII, para. 235",
+   "quote": "as seen in his not changing the ministers of his father, nor his father's mode of government",
+   "stance": "Tsang reports Confucius's view that the hardest part of Mang Chwang's filial piety was keeping his dead father's ministers and way of governing.",
+   "position": "filial",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book XIX, Chap. XIX, para. 235",
+   "quote": "When you have found out the truth of any accusation, be grieved for and pity them",
+   "stance": "Tsang tells a new judge that crime among the people follows from the rulers' failures, so he should pity the guilty rather than rejoice in detecting them.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Book XIX, Chap. XXI, para. 236",
+   "quote": "The faults of the superior man are like the eclipses of the sun and moon.",
+   "stance": "Tsze-kung holds that the superior man does not hide his faults, and that all look up to him when he changes.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Book XIX, Chap. XXIV, para. 238",
+   "quote": "Chung-ni is the sun or moon, which it is not possible to step over.",
+   "stance": "Tsze-kung defends Confucius as a sage beyond all comparison, whom revilers cannot harm and only expose their own limits by attacking.",
+   "position": "sage",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XIX, Chap. XXV, para. 239",
+   "quote": "he would plant the people, and forthwith they would be established; he would lead them on, and forthwith they would follow him",
+   "stance": "Tsze-kung holds that a sage given rule would establish, lead and harmonize the people almost at once.",
+   "position": "by-virtue",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XX, Chap. I, para. 241",
+   "quote": "If you in the myriad regions commit offences, these offences must rest on my person.",
+   "stance": "The ancient sage kings, as T'ang speaks, hold that the ruler answers to Heaven for the people's offences while his own are not to be laid on them.",
+   "position": "divine",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Book XX, Chap. II, para. 243",
+   "quote": "beneficent without great expenditure; when he lays tasks on the people without their repining; when he pursues what he desires without being covetous",
+   "stance": "Confucius teaches that good government honours five excellences joining benefit to the people with restraint and dignity in the ruler.",
+   "position": "common-good",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Book XX, Chap. II, para. 244",
+   "quote": "To put the people to death without having instructed them;-- this is called cruelty.",
+   "stance": "Confucius condemns as cruelty and oppression any punishing or demanding of the people without first instructing and warning them.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "ritual",
+   "where": "Book XX, Chap. III, para. 245",
+   "quote": "Without an acquaintance with the rules of Propriety, it is impossible for the character to be established.",
+   "stance": "Confucius holds that knowledge of ritual propriety is necessary to establish one's character.",
+   "position": "order",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Book XX, Chap. III, para. 245",
+   "quote": "Without knowing the force of words, it is impossible to know men.",
+   "stance": "Confucius holds that understanding the force of words is the condition of understanding people.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  }
+ ]
+}

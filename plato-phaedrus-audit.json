@@ -1,0 +1,273 @@
+{
+ "entries": [
+  {
+   "idea": "beauty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    35
+   ]
+  },
+  {
+   "idea": "definition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    48,
+    51
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    15,
+    36
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    52,
+    53,
+    51
+   ]
+  },
+  {
+   "idea": "form",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    23
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    20
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    68,
+    69,
+    70
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    16,
+    28,
+    50
+   ]
+  },
+  {
+   "idea": "medicine",
+   "verdict": "unsettled",
+   "problem": "The notes confirm the simple-or-complex method and the parallel with rhetoric, but do not show the appeal to Hippocrates or the claim about the whole.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    59,
+    60
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    27,
+    65
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    18,
+    50
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    44,
+    47,
+    56,
+    61,
+    71
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    24,
+    34,
+    36,
+    38
+   ]
+  },
+  {
+   "idea": "technology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    65,
+    66
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "truth",
+   "weight": 3,
+   "stance": "Only one who knows the truth can handle probability well.",
+   "note": "Teachers of rhetoric say courts care only for what is probable. Socrates answers Tisias that the probable persuades by resembling truth, so the knower of truth finds resemblances best. He also tells Phaedrus to weigh a saying's truth, not its speaker.",
+   "positions": [],
+   "where": "259e-262c; 272d-273e; 275b-c",
+   "evidence": [
+    47,
+    62,
+    63,
+    67
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "Temperance is reasoned opinion ruling over the desire for pleasure.",
+   "note": "Lysias' non-lover boasts of being his own master. Socrates' first speech defines temperance as reasoned opinion ruling desire. His second speech gives self-mastery to lovers: those who enslave the vicious part of the soul live in happiness and harmony.",
+   "positions": [
+    "self-mastery"
+   ],
+   "where": "230e-234c; 237d-238a; 256a-b",
+   "evidence": [
+    7,
+    15,
+    38
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 2,
+   "stance": "Serious teaching writes justice and goodness in the learner's soul.",
+   "note": "The inspired lover imitates his god and leads the beloved toward the same nature. Later Socrates says only principles of justice and goodness taught orally, and written in the soul, are complete. Written works merely remind.",
+   "positions": [
+    "turning"
+   ],
+   "where": "252e-253b; 276e-278b",
+   "evidence": [
+    33,
+    70,
+    73
+   ]
+  },
+  {
+   "idea": "philosophy",
+   "weight": 2,
+   "stance": "Wisdom belongs to God; humans can only love it.",
+   "note": "Socrates says no one can speak properly on anything without philosophy. He credits Pericles' eloquence partly to inquiry learned from Anaxagoras. Writers who know the truth and can defend their work deserve the name lovers of wisdom, not wise.",
+   "positions": [],
+   "where": "261a; 269e-270a; 278d",
+   "evidence": [
+    45,
+    58,
+    74
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 2,
+   "stance": "A discourse should be composed like a living creature.",
+   "note": "Criticizing Lysias' speech, Socrates says a discourse needs a body, head and feet that fit one another and the whole. Tragedy likewise requires fitting arrangement. Those who know only the preliminary devices mistake them for the art itself.",
+   "positions": [
+    "techne"
+   ],
+   "where": "264c; 268c-269c",
+   "evidence": [
+    49,
+    55,
+    56
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Calculating self-interest is a poor substitute for inspired love.",
+   "note": "Lysias' speech praises the non-lover, who gives favors with his own interest in view and never regrets them. Socrates' second speech rejects this worldly prudence. It breeds vulgar qualities that the crowd praises and harms the soul after death.",
+   "positions": [
+    "self-interest",
+    "lower"
+   ],
+   "where": "230e-234c; 256e-257a",
+   "evidence": [
+    6,
+    40
+   ]
+  }
+ ]
+}

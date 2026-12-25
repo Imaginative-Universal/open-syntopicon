@@ -1,0 +1,690 @@
+{
+ "parts": 3,
+ "read": [
+  1,
+  2,
+  3
+ ],
+ "notes": [
+  {
+   "idea": "religion",
+   "where": "Job 1, para 11",
+   "quote": "Then Satan answered the LORD, and said, Doth Job fear God for nought?",
+   "stance": "Satan charges that Job's piety is bought by God's protection and prosperity and would turn to cursing if these were withdrawn.",
+   "position": "piety",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Job 1, para 23",
+   "quote": "the LORD gave, and the LORD hath taken away; blessed be the name of the LORD.",
+   "stance": "Job, stripped of children and property, accepts both gift and loss as the LORD's doing and blesses him.",
+   "position": "accept",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Job 2, para 27",
+   "quote": "still he holdeth fast his integrity, although thou movedst me against him, to destroy him without cause.",
+   "stance": "The LORD himself declares that the blameless Job has been afflicted without cause, at Satan's instigation.",
+   "position": "innocent",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Job 2, para 34",
+   "quote": "What? shall we receive good at the hand of God, and shall we not receive evil?",
+   "stance": "Job answers his wife that evil as well as good is to be received from God's hand without cursing him.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Job 3, para 56",
+   "quote": "The small and great are there; and the servant is free from his master.",
+   "stance": "Job, wishing he had died at birth, pictures the grave as a rest where kings, prisoners, small and great are alike.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Job 3, para 57",
+   "quote": "Wherefore is light given to him that is in misery, and life unto the bitter in soul;",
+   "stance": "Job asks why life is given at all to those so wretched that they long for death.",
+   "position": "meaning",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Job 4, para 70",
+   "quote": "who ever perished, being innocent? or where were the righteous cut off?",
+   "stance": "Eliphaz holds that the innocent are never destroyed and that those who sow wickedness reap it, so suffering points to guilt.",
+   "position": "divine",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Job 5, para 101",
+   "quote": "happy is the man whom God correcteth: therefore despise not thou the chastening of the Almighty",
+   "stance": "Eliphaz teaches that affliction is God's correction, which wounds in order to heal and should be welcomed.",
+   "position": "learning",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Job 6, para 125",
+   "quote": "To him that is afflicted pity should be shewed from his friend; but he forsaketh the fear",
+   "stance": "Job holds that a friend owes pity to the afflicted, and reproaches his friends for failing him like a brook that dries up.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Job 7, para 158",
+   "quote": "What is man, that thou shouldest magnify him? and that thou shouldest set thine heart upon him?",
+   "stance": "Job bitterly asks why so slight a creature should receive God's relentless attention and testing.",
+   "position": "wretched-great",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Job 8, para 170",
+   "quote": "enquire, I pray thee, of the former age, and prepare thyself to the search of their fathers",
+   "stance": "Bildad appeals to the inherited wisdom of the fathers, since one short lifetime knows nothing.",
+   "position": "tradition",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Job 9, para 196",
+   "quote": "Behold, he taketh away, who can hinder him? who will say unto him, What doest thou?",
+   "stance": "Job holds that God's overwhelming power over earth and heavens puts him beyond any human challenge or accounting.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Job 9, para 206",
+   "quote": "This is one thing, therefore I said it, He destroyeth the perfect and the wicked.",
+   "stance": "Job denies that God distinguishes innocent from guilty in calamity, and says the earth is given over to the wicked.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Job 9, paras 216-217",
+   "quote": "Neither is there any daysman betwixt us, that might lay his hand upon us both.",
+   "stance": "Job laments that no arbiter stands between him and God, so he cannot get a fair hearing against one who is not a man.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Job 10, para 227",
+   "quote": "Thine hands have made me and fashioned me together round about; yet thou dost destroy me.",
+   "stance": "Job protests to God that it is incomprehensible for a maker to destroy the work he fashioned with such care.",
+   "position": "theodicy",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Job 11, para 248",
+   "quote": "Canst thou by searching find out God? canst thou find out the Almighty unto perfection?",
+   "stance": "Zophar holds that God's wisdom exceeds all human searching, while God sees human iniquity fully.",
+   "position": "limits",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Job 12, para 267",
+   "quote": "The tabernacles of robbers prosper, and they that provoke God are secure;",
+   "stance": "Job counters his friends with the observed fact that robbers prosper while the just man is mocked.",
+   "position": "problem",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Job 12, paras 268-270",
+   "quote": "ask now the beasts, and they shall teach thee; and the fowls of the air",
+   "stance": "Job says even beasts, birds, earth and fish show that the LORD's hand has wrought all this and holds every life.",
+   "position": "order",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Job 13, para 293",
+   "quote": "Will ye speak wickedly for God? and talk deceitfully for him?",
+   "stance": "Job rebukes his friends for defending God with falsehood and partiality, which God himself would reprove.",
+   "position": "parrhesia",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Job 13, para 301",
+   "quote": "Though he slay me, yet will I trust in him: but I will maintain mine own ways",
+   "stance": "Job joins trust in God with insistence on defending his own conduct to God's face.",
+   "position": "faith",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Job 14, paras 324-328",
+   "quote": "So man lieth down, and riseth not: till the heavens be no more, they shall not awake",
+   "stance": "Job says that a felled tree may sprout again but a dead man does not rise, though he longs to be remembered and asks whether he might live again.",
+   "position": "denied",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Job 15, paras 350-352",
+   "quote": "What is man, that he should be clean? and he which is born of a woman,",
+   "stance": "Eliphaz holds that no one born of woman can be righteous before a God in whose sight even the heavens are unclean.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Job 15, 356",
+   "quote": "The wicked man travaileth with pain all his days, and the number of years is hidden to the oppressor.",
+   "stance": "Eliphaz holds that the wicked are punished within this life by constant dread, want and final ruin.",
+   "position": "inner",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Job 16, 383",
+   "quote": "I was at ease, but he hath broken me asunder: he hath also taken me by my neck, and shaken me to pieces",
+   "stance": "Job says his affliction is God's violent assault on him, although there is no injustice in his hands.",
+   "position": "innocent",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Job 16, 392",
+   "quote": "O that one might plead for a man with God, as a man pleadeth for his neighbour!",
+   "stance": "Job longs for an advocate to argue a human's case with God, trusting that he has a witness in heaven.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Job 17, 406-408",
+   "quote": "If I wait, the grave is mine house: I have made my bed in the darkness.",
+   "stance": "Job faces the grave as his only home and asks where any hope could then remain.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Job 18, 414",
+   "quote": "Yea, the light of the wicked shall be put out, and the spark of his fire shall not shine.",
+   "stance": "Bildad insists that the wicked are inevitably trapped, destroyed and left without name or descendants.",
+   "position": "divine",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "alienation",
+   "where": "Job 19, 443-449",
+   "quote": "They that dwell in mine house, and my maids, count me for a stranger: I am an alien in their sight.",
+   "stance": "Job says God has estranged him from kin, friends, servants and wife, so that he is a stranger in his own house.",
+   "position": "exile",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Job 19, 455-457",
+   "quote": "And though after my skin worms destroy this body, yet in my flesh shall I see God:",
+   "stance": "Job affirms that his redeemer lives and that he himself will see God even after his body is destroyed.",
+   "position": "resurrection",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Job 20, 464-465",
+   "quote": "That the triumphing of the wicked is short, and the joy of the hypocrite but for a moment?",
+   "stance": "Zophar holds it an ancient truth that the prosperity of the wicked is brief and God takes back their ill-gotten goods.",
+   "position": "retribution",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Job 21, 495-501",
+   "quote": "Wherefore do the wicked live, become old, yea, are mighty in power?",
+   "stance": "Job rebuts his friends by observing that the wicked often prosper securely, raise families and die without trouble.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Job 21, 511-514",
+   "quote": "They shall lie down alike in the dust, and the worms shall cover them.",
+   "stance": "Job observes that one dies at ease and another in bitterness, and death levels them without regard to desert.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Job 22, 524-525",
+   "quote": "Is it any pleasure to the Almighty, that thou art righteous? or is it gain to him",
+   "stance": "Eliphaz argues that God is self-sufficient and gains nothing from human righteousness.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Job 22, 543-550",
+   "quote": "Acquaint now thyself with him, and be at peace: thereby good shall come unto thee.",
+   "stance": "Eliphaz urges Job to return to God and his law, promising restored wealth and answered prayer.",
+   "position": "piety",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Job 23, 560-567",
+   "quote": "Behold, I go forward, but he is not there; and backward, but I cannot perceive him:",
+   "stance": "Job says God cannot be found or turned from his purpose, though he knows Job's way and would try him as gold.",
+   "position": "hidden",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Job 24, 581",
+   "quote": "Men groan from out of the city, and the soul of the wounded crieth out: yet God layeth not folly to them.",
+   "stance": "Job protests that the poor are robbed and oppressed while God does not charge the oppressors.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Job 25, 598-600",
+   "quote": "How then can man be justified with God? or how can he be clean that is born of a woman?",
+   "stance": "Bildad holds that no human born of woman can be pure before God, before whom even the stars are unclean.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Job 26, 607-614",
+   "quote": "He stretcheth out the north over the empty place, and hangeth the earth upon nothing.",
+   "stance": "Job describes God's power ordering the cosmos, of which humans hear only a small portion and cannot understand.",
+   "position": "ordered",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Job 27, 619-620",
+   "quote": "My righteousness I hold fast, and will not let it go: my heart shall not reproach me",
+   "stance": "Job refuses to concede his friends' case and holds to his integrity until death.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Job 28, 638-648",
+   "quote": "He cutteth out rivers among the rocks; and his eye seeth every precious thing.",
+   "stance": "Job's discourse marvels at human mining, which uncovers hidden things no bird or beast can reach.",
+   "position": "mastery",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Job 28, 649-656",
+   "quote": "But where shall wisdom be found? and where is the place of understanding?",
+   "stance": "Job's discourse holds that wisdom cannot be found among the living or bought with any treasure; God alone knows its place.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Job 28, 665",
+   "quote": "Behold, the fear of the LORD, that is wisdom; and to depart from evil is understanding.",
+   "stance": "The answer given to humanity is that its wisdom lies in reverence for God and turning from evil.",
+   "position": "fear-lord",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Job 29, 673-690",
+   "quote": "The young men saw me, and hid themselves: and the aged arose, and stood up.",
+   "stance": "Job recalls the public esteem he enjoyed, which he grounds in his justice to the helpless.",
+   "position": "prize",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Job 29, 677-682",
+   "quote": "I was eyes to the blind, and feet was I to the lame.",
+   "stance": "Job presents righteousness as actively rescuing the poor, orphan, widow and disabled and breaking the power of the wicked.",
+   "position": "station",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Job 30, 710-712",
+   "quote": "I cry unto thee, and thou dost not hear me: I stand up, and thou regardest me not.",
+   "stance": "Job directly accuses God of ignoring his cry and becoming cruel to him.",
+   "position": "theodicy",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Job 31, 722-728",
+   "quote": "I made a covenant with mine eyes; why then should I think upon a maid?",
+   "stance": "Job swears that he has governed even his eyes and heart against lust and deceit.",
+   "position": "self-mastery",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Job, chapter 31, paragraph 736",
+   "quote": "Did not he that made me in the womb make him? and did not one fashion us in the womb?",
+   "stance": "Job holds that he owes his servants a fair hearing because one God formed master and servant alike in the womb.",
+   "position": "before-god",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Job, chapter 31, paragraph 737",
+   "quote": "If I have withheld the poor from their desire, or have caused the eyes of the widow to fail;",
+   "stance": "Job's oath of innocence treats care for the poor, widow, orphan and stranger as binding obligations for which God will call him to account.",
+   "position": "divine",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Job, chapter 31, paragraph 745",
+   "quote": "If I have made gold my hope, or have said to the fine gold, Thou art my confidence;",
+   "stance": "Job counts trusting or rejoicing in his great wealth as an iniquity that would deny the God above.",
+   "position": "corrupting",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Job, chapter 31, paragraph 750",
+   "quote": "If I rejoice at the destruction of him that hated me, or lifted up myself when evil found him:",
+   "stance": "Job holds that integrity forbids even gloating over an enemy's ruin or wishing a curse on him.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Job, chapter 32, paragraph 769",
+   "quote": "But there is a spirit in man: and the inspiration of the Almighty giveth them understanding.",
+   "stance": "Elihu argues that understanding comes from God's breath rather than from age, so a young man may correct his elders.",
+   "position": "gift",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Job, chapter 33, paragraphs 795-796",
+   "quote": "God is greater than man. Why dost thou strive against him? for he giveth not account of any of his matters.",
+   "stance": "Elihu tells Job that God surpasses man and owes him no account of his dealings.",
+   "position": "hidden",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Job, chapter 33, paragraph 802",
+   "quote": "He is chastened also with pain upon his bed, and the multitude of his bones with strong pain:",
+   "stance": "Elihu holds that God speaks through dreams and pain to turn a man from pride and save his life from the pit.",
+   "position": "learning",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "angel",
+   "where": "Job, chapter 33, paragraph 806",
+   "quote": "If there be a messenger with him, an interpreter, one among a thousand, to shew unto man his uprightness:",
+   "stance": "Elihu allows that a mediating messenger may interpret for the sufferer and win his deliverance through a ransom.",
+   "position": "messengers",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Job, chapter 34, paragraphs 826-828",
+   "quote": "far be it from God, that he should do wickedness; and from the Almighty, that he should commit iniquity.",
+   "stance": "Elihu insists that God cannot pervert judgment and repays each person according to his deeds.",
+   "position": "divine",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Job, chapter 35, paragraphs 859-861",
+   "quote": "If thou be righteous, what givest thou him? or what receiveth he of thine hand?",
+   "stance": "Elihu argues that God is neither harmed by human sin nor enriched by righteousness, which affect only other people.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Job, chapter 36, paragraphs 877-884",
+   "quote": "He delivereth the poor in his affliction, and openeth their ears in oppression.",
+   "stance": "Elihu teaches that affliction is God's discipline, bringing prosperity to those who heed it and death to those who do not.",
+   "position": "learning",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Job, chapter 37, paragraphs 925-926",
+   "quote": "Touching the Almighty, we cannot find him out: he is excellent in power, and in judgment",
+   "stance": "Elihu concludes from the wonders of weather that God's works and nature exceed human comprehension, so people should fear him.",
+   "position": "limits",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Job, chapter 38, paragraphs 930-937",
+   "quote": "Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding.",
+   "stance": "The LORD presents the world as a measured structure that he built and bounded, whose founding no human witnessed.",
+   "position": "ordered",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Job, chapter 38, paragraphs 944-959",
+   "quote": "Hast thou perceived the breadth of the earth? declare if thou knowest it all.",
+   "stance": "The LORD's questions show Job that the depths, the light, the weather and the laws of heaven lie beyond human knowledge and control.",
+   "position": "limits",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Job, chapter 38, paragraphs 952-953",
+   "quote": "To cause it to rain on the earth, where no man is; on the wilderness, wherein there is no man;",
+   "stance": "The LORD declares that he sends rain and tends wild places and creatures apart from any human use.",
+   "position": "order",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Job, chapter 39, paragraphs 972-997",
+   "quote": "Who hath sent out the wild ass free? or who hath loosed the bands of the wild ass?",
+   "stance": "The LORD displays wild creatures as having their own freedom, strength and ways, provided by him and not subject to human mastery.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Job, chapter 40, paragraphs 1008-1014",
+   "quote": "Then will I also confess unto thee that thine own right hand can save thee.",
+   "stance": "The LORD says man lacks the power to abase the proud or save himself, and may not condemn God to justify himself.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Job, chapter 41, paragraphs 1031-1032",
+   "quote": "Who hath prevented me, that I should repay him? whatsoever is under the whole heaven is mine.",
+   "stance": "The LORD argues from untameable Leviathan that no one can stand before its maker, who is indebted to nobody.",
+   "position": "sovereign",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Job, chapter 42, paragraph 1060",
+   "quote": "I have heard of thee by the hearing of the ear: but now mine eye seeth thee.",
+   "stance": "Job says that direct encounter with God surpasses what he had known by report.",
+   "position": "lived",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Job, chapter 42, paragraphs 1057-1058",
+   "quote": "therefore have I uttered that I understood not; things too wonderful for me, which I knew not.",
+   "stance": "Job acknowledges God's unlimited power and confesses that he spoke of things beyond his understanding.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Job, chapter 42, paragraph 1062",
+   "quote": "ye have not spoken of me the thing that is right, as my servant Job hath.",
+   "stance": "The LORD judges that Job's protests spoke rightly of him while the friends' defence of him did not.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Job, chapter 42, paragraph 1070",
+   "quote": "and their father gave them inheritance among their brethren.",
+   "stance": "The narrator records that Job gave his daughters an inheritance alongside their brothers.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  }
+ ]
+}

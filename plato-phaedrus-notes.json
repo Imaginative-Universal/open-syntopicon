@@ -1,0 +1,773 @@
+{
+ "parts": 6,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "notes": [
+  {
+   "idea": "sign",
+   "where": "Phaedrus, 116",
+   "quote": "I quite acknowledge that these allegories are very nice, but he is not to be envied who has to invent them",
+   "stance": "Socrates declines to explain myths such as that of Boreas rationally, because reducing every marvel to probability is laborious and leads on without end.",
+   "position": "allegory",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Phaedrus, 116",
+   "quote": "I must first know myself, as the Delphian inscription says; to be curious about that which is not my concern",
+   "stance": "Socrates holds that self-knowledge comes before all other inquiry, and that prying into other matters while ignorant of oneself is ridiculous.",
+   "position": "know",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Phaedrus, 116",
+   "quote": "am I a monster more complicated and swollen with passion than the serpent Typho, or a creature of a gentler and simpler sort",
+   "stance": "Socrates poses as an open question whether his own nature is monstrous and passionate or simple, with a share in a diviner destiny.",
+   "position": "wretched-great",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Phaedrus, 120",
+   "quote": "I am a lover of knowledge, and the men who dwell in the city are my teachers, and not the trees or the country.",
+   "stance": "Socrates says that he learns from conversation with people in the city, not from the natural world.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Phaedrus, 121",
+   "quote": "a man be right in trusting himself to one who is afflicted with a malady which no experienced person would attempt to cure",
+   "stance": "In Lysias' speech, read by Phaedrus, erotic love is a sickness that robs the lover of his right mind, so the non-lover should be favoured.",
+   "position": "madness",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Phaedrus, 121",
+   "quote": "they confer their benefits according to the measure of their ability, in the way which is most conducive to their own interest.",
+   "stance": "Lysias' speech commends the calculating non-lover, who gives favours with an eye to his own interest and never has cause to repent them.",
+   "position": "self-interest",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Phaedrus, 122",
+   "quote": "not merely regard present enjoyment, but also future advantage, being not mastered by love, but my own master",
+   "stance": "Lysias' non-lover claims that self-mastery, weighing future good over present pleasure and restraining anger, makes him the better companion.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Phaedrus, 123",
+   "quote": "nor should we ever have loyal friends, for our love of them arises not from passion, but from other associations.",
+   "stance": "Lysias' speech argues that firm friendship and family affection do not need erotic passion, so a non-lover can be a lasting friend.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Phaedrus, 131",
+   "quote": "he appeared to me ostentatiously to exult in showing how well he could say the same thing in two or three ways.",
+   "stance": "Socrates separates the polish of a speech's language from the worth of its content and faults Lysias for repetitious display.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Phaedrus, 135",
+   "quote": "who am well aware that I know nothing, and therefore I can only infer that I have been filled through the ears",
+   "stance": "Socrates professes that he knows nothing, so whatever he can say on love must have been poured into him from others.",
+   "position": "ignorance",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Phaedrus, 137",
+   "quote": "the only merit is in the arrangement of them, for there can be none in the invention",
+   "stance": "Socrates holds that a speaker earns credit for merely arranging unavoidable commonplaces, and for invention only when he goes beyond them.",
+   "position": "art",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Phaedrus, 153",
+   "quote": "Come, O ye Muses, melodious, as ye are called",
+   "stance": "Socrates, veiled and compelled to speak, invokes the Muses to help him compose his rival speech.",
+   "position": "inspired",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Phaedrus, paragraph 155",
+   "quote": "let us first of all agree in defining the nature and power of love, and then, keeping our eyes upon the definition",
+   "stance": "Socrates, speaking as a disguised lover, holds that inquiry must begin by agreeing on a definition, or the parties will contradict themselves.",
+   "position": "socratic",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Phaedrus, paragraph 156",
+   "quote": "one is the natural desire of pleasure, the other is an acquired opinion which aspires after the best",
+   "stance": "Socrates' first speech holds that two ruling principles, appetite and reasoned opinion, contend in each person, and appetite should not prevail.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Phaedrus, paragraph 156",
+   "quote": "When opinion by the help of reason leads us to the best, the conquering principle is called temperance",
+   "stance": "Socrates' first speech defines temperance as the rule of reasoned opinion and excess as the misrule of irrational desire.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Phaedrus, paragraph 163",
+   "quote": "the lover will not brook any superiority or equality on the part of his beloved; he is always employed in reducing him to inferiority",
+   "stance": "Socrates' first speech argues that the appetite-driven lover harms the beloved's mind, body and property by keeping him weak, ignorant and dependent.",
+   "position": "madness",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Phaedrus, paragraph 195",
+   "quote": "prophecy is a madness, and the prophetess at Delphi and the priestesses at Dodona when out of their senses have conferred great benefits",
+   "stance": "Socrates, recanting, holds that inspired prophecy is a divine madness that does more good than sober sense.",
+   "position": "oracle",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Phaedrus, paragraph 196",
+   "quote": "the sane man disappears and is nowhere when he enters into rivalry with the madman",
+   "stance": "Socrates holds that true poetry comes from possession by the Muses, and that skill alone without their madness fails.",
+   "position": "inspired",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Phaedrus, paragraph 198",
+   "quote": "The soul through all her being is immortal, for that which is ever in motion is immortal",
+   "stance": "Socrates argues that the soul is self-moving, the source of all motion, and therefore unbegotten and indestructible.",
+   "position": "immortal",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "change",
+   "where": "Phaedrus, paragraph 198",
+   "quote": "Only the self-moving, never leaving self, never ceases to move, and is the fountain and beginning of motion",
+   "stance": "Socrates holds that all motion must originate in an unbegotten self-mover, without which the heavens and creation would stand still.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Phaedrus, paragraph 199",
+   "quote": "let the figure be composite--a pair of winged horses and a charioteer",
+   "stance": "Socrates pictures the soul as a charioteer driving a noble and an ignoble horse, so that human self-rule is hard.",
+   "position": "tripartite",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Phaedrus, paragraph 200",
+   "quote": "There abides the very being with which true knowledge is concerned; the colourless, formless, intangible essence, visible only to mind",
+   "stance": "Socrates holds that true being lies beyond the heavens, changeless and intangible, grasped only by mind.",
+   "position": "permanence",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Phaedrus, paragraph 200",
+   "quote": "not in the form of generation or of relation, which men call existence, but knowledge absolute in existence absolute",
+   "stance": "Socrates holds that real knowledge is the soul's beholding of unchanging realities, which nourishes its highest part.",
+   "position": "forms",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Phaedrus, paragraph 201",
+   "quote": "there is a law of Destiny, that the soul which attains any vision of truth in company with a god is preserved",
+   "stance": "Socrates tells of a law of Destiny that ranks a fallen soul's first human life by how much truth it has seen.",
+   "position": "decree",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Phaedrus, paragraph 202",
+   "quote": "at the end of the first thousand years the good souls and also the evil souls both come to draw lots",
+   "stance": "Socrates tells that souls are judged, rewarded or punished, and reborn through long cycles until their wings regrow.",
+   "position": "rebirth",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "universal",
+   "where": "Phaedrus, paragraph 202",
+   "quote": "a man must have intelligence of universals, and be able to proceed from the many particulars of sense to one conception",
+   "stance": "Socrates holds that being human requires gathering many sense particulars into one universal, which is recollection of realities once seen.",
+   "position": "real",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Phaedrus, paragraph 202",
+   "quote": "this is the recollection of those things which our soul once saw while following God",
+   "stance": "Socrates holds that understanding is recollection of true being seen before birth, which the philosopher practises best.",
+   "position": "forms",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Phaedrus, paragraph 203",
+   "quote": "when he sees the beauty of earth, is transported with the recollection of the true beauty",
+   "stance": "Socrates holds that love is the noblest divine madness, in which earthly beauty awakens the soul's memory of true beauty and lifts it upward.",
+   "position": "eros",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Phaedrus, paragraph 203",
+   "quote": "now that we are imprisoned in the body, like an oyster in his shell",
+   "stance": "Socrates holds that the once pure soul is now entombed and imprisoned in the body.",
+   "position": "immortal",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Phaedrus, paragraph 204",
+   "quote": "this is the privilege of beauty, that being the loveliest she is also the most palpable to sight",
+   "stance": "Socrates holds that beauty alone among the ideas shines clearly to sight, and so can lead the recently initiated soul back toward the real.",
+   "position": "ascent",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "pleasure",
+   "where": "Phaedrus, paragraph 204",
+   "quote": "he is given over to pleasure, and like a brutish beast he rushes on to enjoy and beget",
+   "stance": "Socrates holds that the corrupted soul responds to beauty with brutish pursuit of pleasure instead of reverence.",
+   "position": "suspect",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Socrates' second speech, ¶207",
+   "quote": "Every one chooses his love from the ranks of beauty according to his character, and this he makes his god",
+   "stance": "Socrates holds that lovers choose a beloved resembling their own god and try to shape the beloved, without envy, into that god's likeness.",
+   "position": "eros",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Socrates' second speech, ¶207",
+   "quote": "seek a love who is to be made like him whom they serve, and when they have found him, they themselves imitate their god",
+   "stance": "Socrates presents the inspired lover as an educator who imitates his god and leads the beloved into the same manner and nature.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Socrates' second speech, ¶208",
+   "quote": "I divided each soul into three--two horses and a charioteer; and one of the horses was good and the other bad",
+   "stance": "Socrates pictures the soul as three-part: a charioteer, an obedient horse ruled by shame, and an unruly horse driven by appetite.",
+   "position": "tripartite",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Socrates' second speech, ¶208",
+   "quote": "his memory is carried to the true beauty, whom he beholds in company with Modesty like an image placed upon a holy pedestal",
+   "stance": "Socrates holds that the sight of the beloved's beauty recalls true Beauty to the soul and inspires reverent restraint.",
+   "position": "ascent",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Socrates' second speech, ¶208",
+   "quote": "he is tamed and humbled, and follows the will of the charioteer, and when he sees the beautiful one he is ready to die of fear",
+   "stance": "Socrates holds that unruly appetite must be forcibly and repeatedly mastered by reason until the lover approaches the beloved in modesty.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Socrates' second speech, ¶209",
+   "quote": "the lover is his mirror in whom he is beholding himself, but he is not aware of this",
+   "stance": "Socrates describes love returning from lover to beloved, who feels an answering love he does not understand and takes for friendship.",
+   "position": "eros",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Socrates' second speech, ¶209",
+   "quote": "masters of themselves and orderly--enslaving the vicious and emancipating the virtuous elements of the soul",
+   "stance": "Socrates holds that lovers whose better elements rule live happily and in harmony, winning the greatest blessing open to humans.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Socrates' second speech, ¶209",
+   "quote": "those who have once begun the heavenward pilgrimage may not go down again to darkness and the journey beneath the earth",
+   "stance": "Socrates holds that after death even lovers who lapsed, though unwinged, live in light and in time regain their wings together.",
+   "position": "soul",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Socrates' second speech, ¶210",
+   "quote": "the attachment of the non-lover, which is alloyed with a worldly prudence and has worldly and niggardly ways",
+   "stance": "Socrates holds that the non-lover's calculating prudence breeds vulgar qualities the crowd praises and harms the soul long after death.",
+   "position": "lower",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Discussion of speech-writing, ¶225",
+   "quote": "of attaining an immortality or authorship in a state, is he not thought by posterity, when they see his compositions",
+   "stance": "Socrates remarks that lawgivers win a godlike immortality through their written compositions, so statesmen cannot really despise writing.",
+   "position": "fame",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Myth of the grasshoppers, ¶237",
+   "quote": "singing always, never thought of eating and drinking, until at last in their forgetfulness they died",
+   "stance": "Socrates tells that the grasshoppers were people so ravished by song that they died, and now report to the Muses who honours them, philosophers included.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Discussion of rhetoric, ¶251",
+   "quote": "having studied the notions of the multitude, falsely persuades them not about 'the shadow of an ass,'",
+   "stance": "Socrates warns that an orator ignorant of good and evil who persuades an equally ignorant city will reap the reverse of good.",
+   "position": "flattery",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Discussion of rhetoric, ¶253",
+   "quote": "mere knowledge of the truth will not give you the art of persuasion",
+   "stance": "Socrates, voicing Rhetoric in her own defence, says knowing the truth must come first but does not by itself confer persuasion.",
+   "position": "art",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Discussion of rhetoric, ¶257",
+   "quote": "he will never be able to speak about anything as he ought to speak unless he have a knowledge of philosophy",
+   "stance": "Socrates maintains that no one can speak properly on any subject without philosophy.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "same-other",
+   "where": "Discussion of deception, ¶279",
+   "quote": "He, then, who would deceive others, and not be deceived, must exactly know the real likenesses and differences of things",
+   "stance": "Socrates argues that deception works through small resemblances, so mastering or avoiding it requires knowing real likenesses and differences.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Discussion of deception, ¶287",
+   "quote": "who being ignorant of the truth aims at appearances, will only attain an art of rhetoric which is ridiculous",
+   "stance": "Socrates argues that a genuine art of speaking depends on knowing the truth, not merely on pursuing appearances.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Analysis of Lysias' speech, ¶301",
+   "quote": "when any one speaks of justice and goodness we part company and are at odds with one another and with ourselves",
+   "stance": "Socrates distinguishes agreed terms from disputed ones like justice and goodness, where deception is easier and rhetoric more powerful.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Analysis of Lysias' speech, ¶323",
+   "quote": "every discourse ought to be a living creature, having a body of its own and a head and feet",
+   "stance": "Socrates holds that a well-made discourse has organic unity, with beginning, middle and end fitted to one another and the whole.",
+   "position": "techne",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Review of the two speeches, ¶337",
+   "quote": "the other was a divine release of the soul from the yoke of custom and convention",
+   "stance": "Socrates distinguishes a madness from human infirmity from a divine madness that frees the soul from convention, with love its best kind.",
+   "position": null,
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "The two principles, ¶345",
+   "quote": "the speaker should define his several notions and so make his meaning clear",
+   "stance": "Socrates holds that gathering scattered particulars into one defined idea gives a discourse clarity and consistency, even if the definition may err.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "The two principles, ¶347",
+   "quote": "division into species according to the natural formation, where the joint is, not breaking any part as a bad carver might",
+   "stance": "Socrates sets out dialectic as collecting particulars into one idea and dividing it again at its natural joints.",
+   "position": "division",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "one-many",
+   "where": "The two principles, ¶349",
+   "quote": "if I find any man who is able to see 'a One and Many' in nature, him I follow",
+   "stance": "Socrates reveres those who can see the one and the many in nature and calls them dialecticians.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Survey of the rhetoric handbooks, ¶357",
+   "quote": "Tisias and Gorgias, who are not ignorant that probability is superior to truth",
+   "stance": "Socrates ironically surveys the handbook rhetoricians, who prize probability over truth and make small things seem great.",
+   "position": "sophistry",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Phaedrus, 376",
+   "quote": "tragedy is anything but the arranging of these elements in a manner which will be suitable to one another and to the whole.",
+   "stance": "Phaedrus holds that tragedy is not a stock of speech effects but their fitting arrangement into a whole.",
+   "position": "tragedy",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Phaedrus, 381",
+   "quote": "consequently suppose that they have found the art in the preliminary conditions of it",
+   "stance": "Socrates, voicing Pericles and Adrastus, says that knowing an art's preliminary devices is not having the art, which lies in using them effectively and composing a whole.",
+   "position": "techne",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Phaedrus, 383",
+   "quote": "partly given by nature, but may also be assisted by art. If you have the natural power and add to it knowledge and practice",
+   "stance": "Socrates holds that the finished orator needs natural gift, knowledge and practice together, and falls short if any is lacking.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Phaedrus, 387",
+   "quote": "He was thus imbued with the higher philosophy, and attained the knowledge of Mind and the negative of Mind",
+   "stance": "Socrates holds that Pericles excelled as a speaker because philosophical inquiry into nature, learned from Anaxagoras, informed his natural gifts.",
+   "position": "eloquence",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Phaedrus, 391",
+   "quote": "medicine has to define the nature of the body and rhetoric of the soul--if we would proceed, not empirically but scientifically",
+   "stance": "Socrates makes medicine the model of a true art, which must know the nature of what it treats in order to produce health, as rhetoric must for conviction or virtue.",
+   "position": "art",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Phaedrus, 397",
+   "quote": "whether that which we wish to learn and to teach is a simple or multiform thing",
+   "stance": "Socrates holds that to know any nature one must ask whether it is simple or manifold, distinguish its forms, and find each one's power to act and be acted on.",
+   "position": "division",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Phaedrus, 413",
+   "quote": "Oratory is the art of enchanting the soul, and therefore he who would be an orator has to learn the differences of human souls",
+   "stance": "Socrates holds that true rhetoric must classify souls and speeches, match them to one another, and know the right moment for each.",
+   "position": "true",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Phaedrus, 421",
+   "quote": "he who would be a skilful rhetorician has no need of truth--for that in courts of law men literally care nothing about truth",
+   "stance": "Socrates states the case of the rhetoric teachers, which he goes on to reject: persuasion rests on probability, and the orator may say good-bye to truth.",
+   "position": "sophistry",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Phaedrus, 429",
+   "quote": "he who knew the truth would always know best how to discover the resemblances of the truth",
+   "stance": "Socrates answers Tisias that the probable persuades by its likeness to truth, so only one who knows the truth can handle probability well.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Phaedrus, 429",
+   "quote": "a man of sense should not try to please his fellow-servants (at least this should not be his first object) but his good and noble masters",
+   "stance": "Socrates holds that the labour of learning true speech should be undertaken first to please God rather than other men.",
+   "position": "divine",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Phaedrus, 441",
+   "quote": "this discovery of yours will create forgetfulness in the learners' souls, because they will not use their memories",
+   "stance": "In Socrates' tale, King Thamus judges that writing weakens memory by making people rely on external marks, giving only a semblance of wisdom.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Phaedrus, 441",
+   "quote": "the parent or inventor of an art is not always the best judge of the utility or inutility of his own inventions",
+   "stance": "Thamus, in Socrates' tale, holds that an invention such as letters may harm the very power its maker claims it will aid.",
+   "position": "weakens",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Phaedrus, 443",
+   "quote": "you seem to consider not whether a thing is or is not true, but who the speaker is",
+   "stance": "Socrates rebukes Phaedrus, insisting that a saying should be weighed by its truth and not by its source.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Phaedrus, 447",
+   "quote": "if you want to know anything and put a question to one of them, the speaker always gives one unvarying answer",
+   "stance": "Socrates holds that written words, like paintings, cannot answer questions, choose their readers or defend themselves.",
+   "position": "writing",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Phaedrus, 451",
+   "quote": "I mean an intelligent word graven in the soul of the learner, which can defend itself",
+   "stance": "Socrates holds that the living word in the learner's soul is far superior to writing, which Phaedrus calls no more than its image.",
+   "position": "writing",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Phaedrus, 461",
+   "quote": "the dialectician, who, finding a congenial soul, by the help of science sows and plants therein words",
+   "stance": "Socrates holds that the noblest serious pursuit is dialectic with a fitting soul, planting fruitful words that pass on to others and bring happiness.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "definition",
+   "where": "Phaedrus, 467",
+   "quote": "is able to define them as they are, and having defined them again to divide them until they can be no longer divided",
+   "stance": "Socrates sums up that no one can speak by art without knowing the truth, defining and dividing his subject, and adapting speech to the soul.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Phaedrus, 471",
+   "quote": "proposes laws and so becomes the author of a political treatise, fancying that there is any great certainty and clearness in his performance",
+   "stance": "Socrates holds that a lawgiver who thinks his writing certain while ignorant of justice and good is disgraced, whatever applause he wins.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Phaedrus, 473",
+   "quote": "principles of justice and goodness and nobility taught and communicated orally for the sake of instruction and graven in the soul",
+   "stance": "Socrates holds that only oral teaching of justice and goodness, written in the soul, is serious and complete, while writing merely reminds.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wisdom",
+   "where": "Phaedrus, 477",
+   "quote": "Wise, I may not call them; for that is a great name which belongs to God alone,--lovers of wisdom",
+   "stance": "Socrates holds that wisdom belongs to God alone, and that humans who know the truth and can defend it are fittingly called lovers of wisdom.",
+   "position": "ignorance",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "beauty",
+   "where": "Phaedrus, 491",
+   "quote": "give me beauty in the inward soul; and may the outward and inward man be at one.",
+   "stance": "Socrates prays for beauty of soul and harmony between inner and outer self.",
+   "position": "good",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Phaedrus, 491",
+   "quote": "May I reckon the wise to be the wealthy, and may I have such a quantity of gold as a temperate man",
+   "stance": "Socrates prays to count wisdom as true wealth and to have only as much gold as a temperate person can bear.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  }
+ ]
+}

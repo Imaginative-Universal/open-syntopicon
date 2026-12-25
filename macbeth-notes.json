@@ -1,0 +1,640 @@
+{
+ "parts": 3,
+ "read": [
+  1,
+  2,
+  3
+ ],
+ "notes": [
+  {
+   "idea": "good",
+   "where": "Act I, Scene I, par. 20",
+   "quote": "Fair is foul, and foul is fair: Hover through the fog and filthy air.",
+   "stance": "The witches announce a world in which good and evil, fair and foul, are inverted and hard to tell apart.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Act I, Scene III, par. 93",
+   "quote": "The instruments of darkness tell us truths; Win us with honest trifles, to betray's In deepest consequence.",
+   "stance": "Banquo warns that demonic powers may foretell truly in small things in order to lure people to ruin.",
+   "position": "oracle",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Act I, Scene III, par. 94",
+   "quote": "This supernatural soliciting Cannot be ill; cannot be good:--if ill, Why hath it given me earnest of success",
+   "stance": "Macbeth cannot decide whether the prophecy is good or evil, since it begins in truth yet prompts a thought of murder that horrifies him.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "chance",
+   "where": "Act I, Scene III, par. 96",
+   "quote": "If chance will have me king, why, chance may crown me Without my stir.",
+   "stance": "Macbeth briefly entertains leaving the promised crown to fortune instead of acting to get it.",
+   "position": "fortune",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Act I, Scene IV, par. 108",
+   "quote": "There's no art To find the mind's construction in the face: He was a gentleman on whom I built",
+   "stance": "Duncan holds that no skill can read a person's mind from outward appearance, having trusted a traitor completely.",
+   "position": "limits",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Act I, Scene IV, par. 111",
+   "quote": "our duties Are to your throne and state, children and servants; Which do but what they should",
+   "stance": "Macbeth professes that subjects owe the king loyal service as children and servants do, and that performing it is its own reward.",
+   "position": "station",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Act I, Scene V, par. 124",
+   "quote": "It is too full o' the milk of human kindness To catch the nearest way",
+   "stance": "Lady Macbeth treats her husband's kindness and wish to act holily as weaknesses that hinder his ambition.",
+   "position": "revalued",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "gender",
+   "where": "Act I, Scene V, par. 132",
+   "quote": "Come, you spirits That tend on mortal thoughts, unsex me here; And fill me, from the crown to the toe",
+   "stance": "Lady Macbeth assumes that womanhood carries pity and remorse, and calls on spirits to strip it from her so she can be cruel.",
+   "position": "transgressive",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Act I, Scene VII, par. 156",
+   "quote": "we but teach Bloody instructions, which being taught, return To plague the inventor: this even-handed justice",
+   "stance": "Macbeth reasons that even in this life violence recoils on its author, as justice returns the poisoned cup to his own lips.",
+   "position": "retribution",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Act I, Scene VII, par. 156",
+   "quote": "I have no spur To prick the sides of my intent, but only Vaulting ambition, which o'erleaps itself",
+   "stance": "Macbeth admits that against all his reasons of kinship, hospitality and Duncan's virtue only self-overreaching ambition drives him.",
+   "position": "restless",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Act I, Scene VII, par. 164",
+   "quote": "I dare do all that may become a man; Who dares do more is none.",
+   "stance": "Macbeth holds that humanity has proper limits, and that daring beyond them makes one cease to be a man.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Act I, Scene VII, par. 165",
+   "quote": "When you durst do it, then you were a man; And, to be more than what you were",
+   "stance": "Lady Macbeth equates manly courage with daring to carry out what one desired and swore, even murder.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Act II, Scene I, par. 194",
+   "quote": "art thou but A dagger of the mind, a false creation, Proceeding from the heat-oppressed brain?",
+   "stance": "Macbeth suspects the dagger is a delusion of an overheated brain, imagination projecting the bloody business onto his eyes.",
+   "position": "deceiver",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Act II, Scene II, par. 218",
+   "quote": "I had most need of blessing, and \"Amen\" Stuck in my throat.",
+   "stance": "Macbeth finds that the murder has cut him off from prayer and blessing when he most needs them.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Act II, Scene II, par. 222",
+   "quote": "\"Glamis hath murder'd sleep, and therefore Cawdor Shall sleep no more,--Macbeth shall sleep no more!\"",
+   "stance": "Macbeth hears that by killing a sleeper he has forfeited rest, so that guilt itself punishes him at once.",
+   "position": "inner",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "sin",
+   "where": "Act II, Scene II, par. 227",
+   "quote": "Will all great Neptune's ocean wash this blood Clean from my hand?",
+   "stance": "Macbeth feels his blood-guilt as a stain that no water can remove and that would instead redden the seas.",
+   "position": "pollution",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Act II, Scene II, par. 230",
+   "quote": "To know my deed, 'twere best not know myself.",
+   "stance": "Macbeth finds he cannot face what he has done and remain conscious of who he is.",
+   "position": "divided",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Act II, Scene III, par. 233",
+   "quote": "here's an equivocator, that could swear in both the scales against either scale, who committed treason enough for God's sake",
+   "stance": "The Porter, playing gatekeeper of hell, damns the equivocator whose double-meaning oaths cannot deceive heaven.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Act II, Scene III, par. 262",
+   "quote": "Most sacrilegious murder hath broke ope The Lord's anointed temple, and stole thence The life o' the building.",
+   "stance": "Macduff takes the killing of the king to be sacrilege, since the monarch is God's anointed.",
+   "position": "divine-right",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Act II, Scene III, par. 277",
+   "quote": "for, from this instant There's nothing serious in mortality: All is but toys",
+   "stance": "Macbeth, feigning grief yet speaking more truly than he shows, says that after this death mortal life holds nothing of worth.",
+   "position": "vanity",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Act II, Scene III, par. 286",
+   "quote": "Who can be wise, amaz'd, temperate, and furious, Loyal and neutral, in a moment? No man",
+   "stance": "Macbeth, to excuse killing the grooms, argues that violent loyal love naturally outruns deliberating reason.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Act II, Scene I, par. 294",
+   "quote": "In the great hand of God I stand; and thence, Against the undivulg'd pretense I fight",
+   "stance": "Banquo places himself under God's protection and on that footing vows to oppose the hidden treason.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Act II, Scene II, pars. 307-309",
+   "quote": "Thou seest, the heavens, as troubled with man's act, Threaten his bloody stage",
+   "stance": "Ross and the Old Man hold that the murder of a king has thrown the natural order into darkness and unnatural violence among birds and horses.",
+   "position": "order",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Act II, Scene II, par. 319",
+   "quote": "Thriftless ambition, that wilt ravin up Thine own life's means!",
+   "stance": "Ross, believing the princes guilty, condemns ambition as an appetite that devours the very source of its own life.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Act III, Scene I, par. 355",
+   "quote": "Rather than so, come, fate, into the list, And champion me to the utterance!",
+   "stance": "Macbeth, having trusted the prophecy that crowned him, challenges fate to combat rather than let its promise to Banquo's heirs come true.",
+   "position": "defied",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Act III, Scene I, par. 365",
+   "quote": "Ay, in the catalogue ye go for men; As hounds, and greyhounds, mongrels, spaniels, curs",
+   "stance": "Macbeth goads the murderers by arguing that the name of man, like that of dog, covers unequal ranks, and that one's deeds must prove one's place.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Act III, Scene II, par. 386",
+   "quote": "Naught's had, all's spent, Where our desire is got without content",
+   "stance": "Lady Macbeth finds that a desire gained by destruction brings no contentment, only a doubtful joy worse than the victim's lot.",
+   "position": "elusive",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Act III, Scene II, par. 389",
+   "quote": "better be with the dead, Whom we, to gain our peace, have sent to peace",
+   "stance": "Macbeth finds that the torment of a guilty, fearful mind is worse than the death he inflicted.",
+   "position": "inner",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Act III, Scene II, par. 389",
+   "quote": "Duncan is in his grave; After life's fitful fever he sleeps well",
+   "stance": "Macbeth envies the dead Duncan, seeing life as a fever and death as rest beyond any further harm.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Act III, Scene II, par. 397",
+   "quote": "Things bad begun make strong themselves by ill",
+   "stance": "Macbeth holds that evil once begun must secure itself through further evil.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Act III, Scene IV, pars. 457-474",
+   "quote": "What man dare, I dare: Approach thou like the rugged Russian bear",
+   "stance": "Lady Macbeth taunts that fear unmans her husband, and Macbeth answers that he would face any natural danger but is undone by a supernatural one.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "memory",
+   "where": "Act III, Scene IV, par. 459",
+   "quote": "This is the very painting of your fear: This is the air-drawn dagger",
+   "stance": "Lady Macbeth holds that the apparition is only an image painted by his fear, like the dagger before it.",
+   "position": "deceiver",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Act III, Scene IV, par. 482",
+   "quote": "It will have blood; they say, blood will have blood",
+   "stance": "Macbeth believes shed blood demands blood, and that even stones, trees and birds conspire to expose a murderer.",
+   "position": "retribution",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Act III, Scene IV, pars. 486-488",
+   "quote": "My strange and self-abuse Is the initiate fear that wants hard use",
+   "stance": "Macbeth supposes that his horrors are a beginner's fear which further practice in crime will harden away.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Act III, Scene V, par. 493",
+   "quote": "And you all know, security Is mortals' chiefest enemy.",
+   "stance": "Hecate plans to ruin Macbeth by giving him overconfidence that will lift his hopes above wisdom, grace and fear.",
+   "position": "folly",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Act III, Scene VI, par. 502",
+   "quote": "Give to our tables meat, sleep to our nights; Free from our feasts and banquets bloody knives",
+   "stance": "A Lord holds that under the tyrant ordinary food, sleep, safety and honest allegiance are lost, and that war aided by heaven may restore them.",
+   "position": "resist",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Act IV, Scene I, par. 529",
+   "quote": "Even till destruction sicken,--answer me To what I ask you.",
+   "stance": "Macbeth demands to know his future from the witches even at the price of the ruin of the church, the earth and the seeds of nature.",
+   "position": "forbidden",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Act IV, Scene I, pars. 547-555",
+   "quote": "Be bloody, bold, and resolute; laugh to scorn The power of man, for none of woman born",
+   "stance": "The apparitions give riddling assurances which Macbeth takes at face value as guarantees that nothing possible can overthrow him.",
+   "position": "oracle",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Act IV, Scene I, par. 578",
+   "quote": "from this moment The very firstlings of my heart shall be The firstlings of my hand.",
+   "stance": "Macbeth resolves to act on every impulse at once, without deliberation, lest delay let the purpose escape or cool.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Act IV, Scene II, par. 586",
+   "quote": "He wants the natural touch; for the poor wren, The most diminutive of birds, will fight",
+   "stance": "Lady Macduff holds that a husband and father who flees and leaves his family lacks natural love, which even the smallest creature shows.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Act IV, Scene II, par. 587",
+   "quote": "But cruel are the times, when we are traitors, And do not know ourselves",
+   "stance": "Ross says that in cruel times people are made traitors without knowing it and drift on rumour and nameless fear.",
+   "position": "fear",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Act IV, Scene II, par. 619",
+   "quote": "where to do harm Is often laudable; to do good sometime Accounted dangerous folly",
+   "stance": "Lady Macduff reflects that innocence is no defence in a world where harm is often praised and goodness counted folly.",
+   "position": "problem",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Act IV, Scene III, 633",
+   "quote": "Let us rather Hold fast the mortal sword, and, like good men, Bestride our down-fall'n birthdom",
+   "stance": "Macduff holds that good men owe their stricken country armed defence rather than private weeping.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "good",
+   "where": "Act IV, Scene III, 636",
+   "quote": "Though all things foul would wear the brows of grace, Yet grace must still look so.",
+   "stance": "Malcolm argues that evil's imitation of goodness does not discredit goodness, though it makes a good appearance no proof of innocence.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Act IV, Scene III, 644",
+   "quote": "there's no bottom, none, In my voluptuousness: your wives, your daughters, Your matrons, and your maids, could not fill up",
+   "stance": "Malcolm, feigning vice to test Macduff, portrays a ruler's lust as bottomless and able to override every restraint.",
+   "position": "restless",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Act IV, Scene III, 645",
+   "quote": "Boundless intemperance In nature is a tyranny; it hath been The untimely emptying of the happy throne",
+   "stance": "Macduff holds that unbounded appetite is itself a tyranny that has toppled many kings, though he is ready to tolerate discreet indulgence.",
+   "position": "excess",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Act IV, Scene III, 647",
+   "quote": "This avarice Sticks deeper; grows with more pernicious root Than summer-seeming lust; and it hath been The sword of our slain kings",
+   "stance": "Macduff judges greed for wealth a deeper and more lasting vice in a king than lust.",
+   "position": "corrupting",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "monarchy",
+   "where": "Act IV, Scene III, 648",
+   "quote": "the king-becoming graces, As justice, verity, temperance, stableness, Bounty, perseverance, mercy, lowliness, Devotion, patience, courage, fortitude",
+   "stance": "Malcolm names the virtues proper to a king, and Macduff answers that a man wholly lacking them is unfit to govern or even to live.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Act IV, Scene III, 660",
+   "quote": "The mere despair of surgery, he cures; Hanging a golden stamp about their necks, Put on with holy prayers",
+   "stance": "Malcolm reports that the saintly English king heals by heaven's gift what medical art cannot, a sign of the grace proper to true kingship.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Act IV, Scene III, 668",
+   "quote": "Where sighs, and groans, and shrieks, that rent the air, Are made, not mark'd; where violent sorrow seems A modern ecstasy",
+   "stance": "Ross describes a Scotland under tyranny where suffering has become so common that it goes unregarded.",
+   "position": "historical",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Act IV, Scene III, 688",
+   "quote": "Give sorrow words: the grief that does not speak Whispers the o'er-fraught heart, and bids it break.",
+   "stance": "Malcolm counsels that grief must be voiced, since unspoken sorrow breaks the burdened heart.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "Act IV, Scene III, 696",
+   "quote": "I shall do so; But I must also feel it as a man",
+   "stance": "Macduff answers Malcolm's call to fight grief manfully by insisting that manhood includes feeling the loss, before it is turned to anger.",
+   "position": "trained",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "unconscious",
+   "where": "Act V, Scene I, 737",
+   "quote": "unnatural deeds Do breed unnatural troubles: infected minds To their deaf pillows will discharge their secrets.",
+   "stance": "The Doctor holds that a guilty mind betrays its hidden deeds in sleep, a sickness needing a divine more than a physician.",
+   "position": "repressed",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Act V, Scene I, 725",
+   "quote": "Here's the smell of the blood still: all the perfumes of Arabia will not sweeten this little hand.",
+   "stance": "Lady Macbeth's sleepwalking shows that blood-guilt cannot be washed away and torments the doer from within.",
+   "position": "inner",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Act V, Scene II, 748",
+   "quote": "Those he commands move only in command, Nothing in love: now does he feel his title Hang loose about him",
+   "stance": "Angus holds that a usurper obeyed without love finds his secret crimes clinging to him and his title ill-fitting.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Act V, Scene III, 765",
+   "quote": "And that which should accompany old age, As honour, love, obedience, troops of friends, I must not look to have",
+   "stance": "Macbeth recognizes that his crimes have forfeited the goods that make a life worth living into age, leaving only curses and lip-service.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Act V, Scene III, 774",
+   "quote": "Canst thou not minister to a mind diseas'd; Pluck from the memory a rooted sorrow",
+   "stance": "Macbeth asks for a drug to cure a troubled mind, and the Doctor replies that there the patient must minister to himself.",
+   "position": "soul",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Act V, Scene V, 806",
+   "quote": "Life's but a walking shadow; a poor player, That struts and frets his hour upon the stage, And then is heard no more",
+   "stance": "Macbeth, on hearing of his wife's death, declares life a brief, noisy and meaningless show ending in dust.",
+   "position": "vanity",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "time",
+   "where": "Act V, Scene V, 806",
+   "quote": "To-morrow, and to-morrow, and to-morrow, Creeps in this petty pace from day to day, To the last syllable of recorded time",
+   "stance": "Macbeth experiences time as an empty creeping succession that only leads fools to death.",
+   "position": "lived",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prophecy",
+   "where": "Act V, Scene VIII, 855",
+   "quote": "be these juggling fiends no more believ'd, That palter with us in a double sense",
+   "stance": "Macbeth concludes that demonic prophecy deceives by equivocation, keeping its word literally while betraying the hopes it raised.",
+   "position": "oracle",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Act V, Scene VIII, 857",
+   "quote": "Yet I will try the last. Before my body I throw my warlike shield",
+   "stance": "Macbeth, stripped of his charm, chooses to fight to the end rather than yield to public humiliation.",
+   "position": "endurance",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Act V, Scene VIII, 868",
+   "quote": "Why then, God's soldier be he! Had I as many sons as I have hairs, I would not wish them to a fairer death",
+   "stance": "Siward holds that his son's death with wounds in front is so honourable that it needs no further mourning, though Malcolm disagrees.",
+   "position": "glory",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Act V, Scene I, 720",
+   "quote": "What need we fear who knows it, when none can call our power to account?",
+   "stance": "Lady Macbeth, reliving the murder in sleep, voices the belief that supreme power puts crime beyond accounting, while her torment belies it.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  }
+ ]
+}

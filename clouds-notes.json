@@ -1,0 +1,530 @@
+{
+ "parts": 3,
+ "read": [
+  1,
+  2,
+  3
+ ],
+ "notes": [
+  {
+   "idea": "family",
+   "where": "Opening scene, 25",
+   "quote": "Then I, a rustic, married a niece of Megacles, the son of Megacles, from the city, haughty, luxurious, and Coesyrafied.",
+   "stance": "Strepsiades presents his marriage as a mismatch of rustic thrift and urban aristocratic luxury, the source of his son's extravagance and his own ruin.",
+   "position": "marriage",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Opening scene, 40",
+   "quote": "Reform your habits as quickly as possible, and go and learn what I advise.",
+   "stance": "Strepsiades looks to new schooling to remake his son, not for virtue's sake but to rescue the family from debt.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Opening scene, 54",
+   "quote": "they say that the one of these two causes, the worse, prevails, though it speaks on the unjust side.",
+   "stance": "Strepsiades values the new teaching because it can make the unjust argument win and so free him from paying what he owes.",
+   "position": "sophistry",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Opening scene, 49",
+   "quote": "They are rogues; I know them. You mean the quacks, the pale-faced wretches, the bare-footed fellows",
+   "stance": "Phidippides dismisses Socrates and his circle as charlatans whose way of life he holds in contempt.",
+   "position": "mocked",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "At the thinking-shop, 76",
+   "quote": "He said the intestine of the gnat was narrow and that the wind went forcibly through it",
+   "stance": "Through the Disciple's reverent report, the play ridicules natural inquiry as ingenious attention to trifles such as gnats and fleas.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "At the thinking-shop, 108",
+   "quote": "You tell me a clever notion; for the contrivance is democratic and useful.",
+   "stance": "Strepsiades prizes geometry only as a practical means of parcelling out land, comically supposing the whole earth is to be allotted.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Socrates in the basket, 132",
+   "quote": "For the earth forcibly attracts to itself the meditative moisture. Water-cresses also suffer the very same thing.",
+   "stance": "Socrates holds that thought is a subtle physical stuff that must mingle with kindred air and be kept from the earth's pull.",
+   "position": "embodied",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Socrates in the basket, 139",
+   "quote": "By what gods will you swear? For, in the first place, gods are not a current coin with us.",
+   "stance": "Socrates rejects the city's gods as something not accepted among his school, likening them to a currency.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Entry of the Chorus, 165",
+   "quote": "great divinities to idle men; who supply us with thought and argument, and intelligence and humbug, and circumlocution",
+   "stance": "Socrates names the Clouds as patrons of idle thinkers, the source of argument and imposture alike.",
+   "position": "mocked",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Entry of the Chorus, 178",
+   "quote": "They feed idle people who do nothing, because such men celebrate them in verse.",
+   "stance": "Socrates lumps lofty lyric poets with sophists and quacks as idlers who live by airy words about clouds.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Socrates and Strepsiades, 198",
+   "quote": "What Jupiter? Do not trifle. There is no Jupiter.",
+   "stance": "Socrates denies that Zeus exists and recognizes the Clouds alone as divine, replacing him with natural forces.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Socrates and Strepsiades, 204",
+   "quote": "being necessarily precipitated when full of rain, then they fall heavily upon each other and burst and clap.",
+   "stance": "Socrates explains rain and thunder by the necessary collisions of full clouds driven by an aethereal Vortex, with no divine agent.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Socrates and Strepsiades, 214",
+   "quote": "if his manner is to smite the perjured, does he not blast Simon, and Cleonymus, and Theorus?",
+   "stance": "Socrates argues that lightning cannot be divine punishment, since notorious perjurers escape while temples and oaks are struck.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Chorus to Strepsiades, 218",
+   "quote": "and you refrain from wine, and gymnastics, and the other follies, and consider this the highest excellence",
+   "stance": "The Chorus demands hardship and abstinence from the would-be wise man, all in order to win by battling with the tongue.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Chorus and Strepsiades, 225",
+   "quote": "I do not desire these, but only to pervert the right for my own advantage, and to evade my creditors.",
+   "stance": "Strepsiades openly asks for skill to twist justice for private gain, and the Clouds agree to grant it.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Chorus and Strepsiades, 227",
+   "quote": "appear to men to be bold, glib of tongue, audacious, impudent, shameless, a fabricator of falsehoods",
+   "stance": "Strepsiades says he will gladly bear a name for shamelessness and fraud if only he escapes his debts.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Parabasis, 261",
+   "quote": "nor does she shout iou, iou; but has come relying on herself and her verses.",
+   "stance": "The poet, speaking through the Chorus, claims that good comedy rests on fresh invention and verse rather than cheap buffoonery and repetition.",
+   "position": "comic",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "democracy",
+   "where": "Parabasis, 263",
+   "quote": "For they say that ill counsel is in this city; that the gods, however, turn all these your mismanagements",
+   "stance": "The Chorus rebukes the Athenians for electing Cleon despite every warning and urges them to convict him for bribery and theft.",
+   "position": "mob",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Parabasis, 265",
+   "quote": "And then, when you ought to be sacrificing, you are inflicting tortures and litigating.",
+   "stance": "The Chorus, relaying the Moon's complaint, charges that Athens has confused the calendar and so cheats the gods of their due feasts.",
+   "position": "piety",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Clouds, 288-302",
+   "quote": "You must learn one thing more about names, what are masculine and what of them are feminine.",
+   "stance": "Socrates holds that ordinary names are faulty and should be remade so their grammatical form matches the sex of what they name, to Strepsiades' comic confusion.",
+   "position": "rectify",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Clouds, 347-349",
+   "quote": "having given your mind play with subtilty, revolve your affairs by little and little, rightly distinguishing and examining.",
+   "stance": "Socrates teaches a method of subtle, piecemeal examination, dropping a puzzle and returning to it, which Strepsiades turns to evading debts.",
+   "position": "method",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Clouds, 402-404",
+   "quote": "There is no Jupiter, O Phidippides! Phid. Who then? Strep. Vortex reigns, having expelled Jupiter.",
+   "stance": "Strepsiades, repeating Socrates' teaching, tells his son that Zeus does not exist and that a cosmic Vortex rules in his place.",
+   "position": "death",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Clouds, 434",
+   "quote": "see that he learns those two causes; the better, whatever it may be; and the worse",
+   "stance": "Strepsiades wants his naturally clever son schooled above all in the unjust argument, so that education serves to defeat just claims.",
+   "position": "corruption",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Clouds, 452-456",
+   "quote": "But I will overturn them by contradicting them; for I deny that justice even exists at all.",
+   "stance": "The Unjust Cause denies that justice exists, arguing that if it lived with the gods Zeus would have perished for binding his father.",
+   "position": "unmasked",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Clouds, 486-488",
+   "quote": "I will, therefore, describe the ancient system of education, how it was ordered, when I flourished",
+   "stance": "The Just Cause holds that the old discipline of music, gymnastics, silence and modesty formed sound bodies and characters, including the men of Marathon.",
+   "position": "habituation",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Clouds, 486",
+   "quote": "to turn any quavers, like these difficult turns the present artists make after the manner of Phrynis",
+   "stance": "The Just Cause condemns musical innovation as banishing the Muses and upholds the harmony handed down by the fathers.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Clouds, 486",
+   "quote": "when I flourished in the advocacy of justice, and temperance was the fashion.",
+   "stance": "The Just Cause praises an age of strict bodily restraint in dress, eating, sexual conduct and manners.",
+   "position": "self-mastery",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Clouds, 488",
+   "quote": "not to contradict your father in anything; nor by calling him Iapetus, to reproach him with the ills of age",
+   "stance": "The Just Cause holds that a son owes his parents deference and good treatment in return for his nurture.",
+   "position": "filial",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Clouds, 490",
+   "quote": "this deceiver will persuade you to consider everything that is base to be honourable, and what is honourable to be base",
+   "stance": "The Just Cause warns that the new teaching inverts moral values and ruins body and character together.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Clouds, 492",
+   "quote": "this art is worth more than ten thousand staters, that one should choose the worse cause, and nevertheless be victorious.",
+   "stance": "The Unjust Cause boasts of first inventing how to argue against law and justice and win with the weaker side.",
+   "position": "sophistry",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "temperance",
+   "where": "Clouds, 502",
+   "quote": "what is life worth to you if you be deprived of these enjoyments?",
+   "stance": "The Unjust Cause rejects modesty as a deprivation and urges indulging one's natural desires, with argument as cover and nothing thought disgraceful.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Clouds, 502",
+   "quote": "how could you, who are a mortal, have greater power than a god?",
+   "stance": "The Unjust Cause argues that an adulterer is excused because even Zeus is overcome by love and women.",
+   "position": "many-gods",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Clouds, 514-519",
+   "quote": "Ye blackguards, by the gods, receive my cloak, for I desert to you.",
+   "stance": "The Just Cause concedes defeat and deserts on finding that advocates, poets, orators and most of the audience are debauched.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Clouds, 552-564",
+   "quote": "For they do not, I think, rightly understand what the law means.",
+   "stance": "Phidippides argues from Solon's supposed intention, against established practice, that the law on the Old and New day voids his father's creditors' deposits.",
+   "position": "spirit-letter",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Clouds, 577-586",
+   "quote": "I like your gods amazingly; and Jupiter, sworn by, is ridiculous to the knowing ones.",
+   "stance": "Strepsiades, now instructed, mocks oaths by the gods and will readily swear falsely to escape his debt.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Clouds, 620-626",
+   "quote": "does this become no way greater, though the rivers flow into it, while you seek to increase your money?",
+   "stance": "Strepsiades argues sophistically that money should not grow by interest since the sea does not grow despite its rivers.",
+   "position": "usury",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Clouds, 637",
+   "quote": "he will certainly meet with something today, which will perhaps cause this sophist to suddenly receive some misfortune",
+   "stance": "The Chorus foretells that love of evil courses will recoil on Strepsiades through the very skill in unjust argument that he sought for his son.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Clouds, 649-653",
+   "quote": "I will demonstrate it, and will overcome you in argument.",
+   "stance": "Phidippides claims he can prove father-beating just and can win with either the better or the worse Cause, showing persuasion detached from right.",
+   "position": "sophistry",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Clouds, 654",
+   "quote": "Marry, I did get you taught to speak against justice, by Jupiter, my friend",
+   "stance": "Strepsiades finds that the schooling he sought for his son, to argue against justice, has now been turned against himself.",
+   "position": "corruption",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "poetry",
+   "where": "Clouds, 658-661",
+   "quote": "Were you not therefore justly beaten, who do not praise Euripides, the wisest of poets?",
+   "stance": "Father and son come to blows as Strepsiades upholds Simonides and Aeschylus while Phidippides scorns them for Euripides, whose incest tale the father finds shameful.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Clouds, 664",
+   "quote": "Who, O shameless fellow, reared you, understanding all your wishes, when you lisped what you meant?",
+   "stance": "Strepsiades argues that a father's patient care in rearing a child makes the son's violence against him monstrous.",
+   "position": "filial",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Clouds, 666",
+   "quote": "How pleasant it is to be acquainted with new and clever things, and to be able to despise the established laws!",
+   "stance": "Phidippides exults that his new subtlety lets him hold established law and custom in contempt.",
+   "position": "nomos-physis",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Clouds, 669-670",
+   "quote": "is it not just that I also should be well inclined toward you in the same way, and beat you",
+   "stance": "Phidippides turns his father's defence of beating as loving correction back on him, arguing that the old, as second children, deserve it more.",
+   "position": "discipline",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Clouds, 671-672",
+   "quote": "Was it not then a man like you and me, who first proposed this law, and by speaking persuaded the ancients?",
+   "stance": "Phidippides argues that law is merely a human proposal won by persuasion, so a new one permitting sons to beat fathers may equally be made.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Clouds, 672-674",
+   "quote": "Observe the cocks and these other animals, how they punish their fathers; and yet, in what do they differ from us",
+   "stance": "Phidippides takes animal behaviour as a warrant for humans, and Strepsiades mocks him by asking why he does not also eat dung and perch.",
+   "position": "continuity",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Clouds, 679",
+   "quote": "To me, indeed, O comrades, he seems to speak justly; and I think we ought to concede to them what is fitting.",
+   "stance": "Strepsiades is briefly argued into accepting that sons may beat fathers, showing how clever argument can overpower sound conviction.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Clouds, 684-687",
+   "quote": "I will beat my mother, just as I have you.",
+   "stance": "Phidippides' offer to justify beating his mother is the point at which Strepsiades utterly rejects the new argument and its teachers.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Clouds, 688-690",
+   "quote": "until we precipitate him into misfortune, so that he may learn to fear the gods.",
+   "stance": "The Clouds declare that Strepsiades caused his own trouble and that they lead lovers of wickedness into misfortune so they learn piety.",
+   "position": "learning",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Clouds, 691",
+   "quote": "But it is just; for I ought not to have withheld the money which I borrowed.",
+   "stance": "Strepsiades admits that his suffering is deserved because he tried to cheat his creditors.",
+   "position": "due",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Clouds, 694-697",
+   "quote": "There is not, no; for Vortex reigns having expelled Jupiter.",
+   "stance": "Phidippides denies Zeus in favour of a physical Vortex, and Strepsiades now sees he was deluded in taking an earthen vessel for a god.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Clouds, 700",
+   "quote": "How mad, then, I was when I ejected the gods on account of Socrates!",
+   "stance": "Strepsiades repents of casting off the gods for Socrates and begs Hermes' pardon.",
+   "position": "piety",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Clouds, 707-715",
+   "quote": "I am walking on air, and speculating about the sun.",
+   "stance": "Strepsiades burns the thinking-shop, throwing Socrates' own words back at him, as deserved punishment for impiety and prying into the heavens.",
+   "position": "mocked",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  }
+ ]
+}
