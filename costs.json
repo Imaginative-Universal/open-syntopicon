@@ -142,5 +142,38 @@
    "output": 128565
   },
   "dollars": 3.5387
+ },
+ {
+  "stage": "read",
+  "model": "claude-sonnet-5-6",
+  "batch": "msgbatch_01XTve8jvw35CMXvekMCGSa4",
+  "answered": 878,
+  "failed": {
+   "quran__21": "schema_enforcement_failed",
+   "crime-punishment__27": "schema_enforcement_failed",
+   "karamazov__20": "schema_enforcement_failed",
+   "proust__19": "schema_enforcement_failed"
+  },
+  "tokens": {
+   "input": 10750790,
+   "cache_write": 18061,
+   "cache_read": 15911741,
+   "output": 2224285
+  },
+  "dollars": 23.486
+ },
+ {
+  "stage": "edit",
+  "model": "claude-opus-5-6",
+  "batch": "msgbatch_011kmAsweb8fRusRpQqsddif",
+  "answered": 19,
+  "failed": {},
+  "tokens": {
+   "input": 1241188,
+   "cache_write": 19315,
+   "cache_read": 347670,
+   "output": 77051
+  },
+  "dollars": 3.3707
  }
 ]

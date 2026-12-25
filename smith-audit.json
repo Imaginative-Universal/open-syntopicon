@@ -1,0 +1,354 @@
+{
+ "entries": [
+  {
+   "idea": "alienation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    703,
+    704,
+    705
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    277,
+    276,
+    281,
+    597
+   ]
+  },
+  {
+   "idea": "education",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    681,
+    683,
+    703,
+    706
+   ]
+  },
+  {
+   "idea": "empire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    532,
+    537,
+    539,
+    547,
+    550,
+    552,
+    852
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    608,
+    631,
+    645
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    75,
+    76
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    7,
+    8,
+    17,
+    28,
+    36
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    607
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "idea": "oligarchy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    133,
+    223,
+    224
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    313,
+    319,
+    320,
+    610,
+    632,
+    634
+   ]
+  },
+  {
+   "idea": "prudence",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    382,
+    384
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    715
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    79,
+    326,
+    327
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    614,
+    616,
+    619,
+    626
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    363,
+    368,
+    555,
+    579
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "opposition",
+   "weight": 3,
+   "stance": "Masters and workmen have opposed interests over wages.",
+   "note": "Workmen want to get as much as possible and masters to give as little. Masters are fewer, can hold out longer and combine quietly. Parliament forbids combinations to raise wages but has no act against combinations to lower them.",
+   "positions": [
+    "class"
+   ],
+   "where": "I.viii",
+   "evidence": [
+    64,
+    65,
+    66,
+    67
+   ]
+  },
+  {
+   "idea": "history",
+   "weight": 3,
+   "stance": "Commerce ended feudal disorder without anyone intending it.",
+   "note": "Foreign commerce did what feudal law could not. Great proprietors spent their surplus on trinkets and dismissed their retainers. Merchants sought only profit. Neither foresaw the result, which was regular government and the liberty and security of individuals in the country.",
+   "positions": [
+    "material"
+   ],
+   "where": "III.iv",
+   "evidence": [
+    343,
+    347,
+    348,
+    354,
+    357
+   ]
+  },
+  {
+   "idea": "power",
+   "weight": 2,
+   "stance": "Whoever feeds dependents commands them.",
+   "note": "A great proprietor with nothing to buy uses his surplus to maintain a thousand men, who must obey him. The medieval clergy held the same kind of influence. Both lost it once manufactures let them spend their revenue on themselves.",
+   "positions": [
+    "positional"
+   ],
+   "where": "III.iv; V.i (expense of justice; institutions for all ages)",
+   "evidence": [
+    344,
+    349,
+    633,
+    722,
+    726,
+    727
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Prices tend toward a natural level when left free.",
+   "note": "The natural price just pays ordinary rent, wages and profit. Market prices continually gravitate toward it as landlords, labourers and employers add or withdraw resources. Monopolies, corporation privileges and apprenticeship statutes can hold prices above it for ages.",
+   "positions": [
+    "order"
+   ],
+   "where": "I.vii",
+   "evidence": [
+    52,
+    54,
+    55,
+    56,
+    57
+   ]
+  },
+  {
+   "idea": "state",
+   "weight": 2,
+   "stance": "Perpetual public debt weakens every state that adopts it.",
+   "note": "Governments that save nothing in peace must borrow in war, then raid the sinking fund to avoid new taxes. Lending to the state draws capital from productive labour. The Italian republics, Spain, France and Holland show the weakening that follows.",
+   "positions": [],
+   "where": "V.iii",
+   "evidence": [
+    831,
+    834,
+    840,
+    841,
+    846
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "Law helps industry by securing its fruits, not directing it.",
+   "note": "Smith credits British prosperity to legal security in the fruits of one's labour, and England's greatness partly to secure farm leases. He compares the cruel laws protecting merchants' and manufacturers' monopolies to Draco's. Bans on exporting bullion fail against demand.",
+   "positions": [
+    "instrument"
+   ],
+   "where": "III.ii; IV.i; IV.v; IV.viii",
+   "evidence": [
+    329,
+    366,
+    434,
+    465,
+    570
+   ]
+  },
+  {
+   "idea": "opinion",
+   "weight": 2,
+   "stance": "Interested traders teach the public false doctrines about trade.",
+   "note": "The balance of trade doctrine was spread by merchants and manufacturers whose sophistry confounded common sense. They persuade others that their private interest is the general one. Popular fear of corn dealers is equally groundless, and Smith compares it to fear of witchcraft.",
+   "positions": [
+    "ideology"
+   ],
+   "where": "I.x; IV.iii; IV.v",
+   "evidence": [
+    131,
+    417,
+    441,
+    456,
+    572
+   ]
+  },
+  {
+   "idea": "chance",
+   "weight": 1,
+   "stance": "People overrate their luck and underrate their risk.",
+   "note": "Lotteries show that people overvalue the chance of gain, since buying more tickets makes loss more certain. The same confidence draws men into the law, hazardous trades and soldiering. Mining for gold and silver is the worst lottery of all.",
+   "positions": [
+    "probability"
+   ],
+   "where": "I.x; IV.vii",
+   "evidence": [
+    105,
+    108,
+    109,
+    111,
+    113,
+    485
+   ]
+  }
+ ]
+}

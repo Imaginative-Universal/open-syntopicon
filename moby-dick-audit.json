@@ -1,0 +1,339 @@
+{
+ "entries": [
+  {
+   "idea": "animal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    118,
+    122,
+    123,
+    124,
+    125,
+    302,
+    328
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    142,
+    145,
+    164,
+    165,
+    170,
+    507
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    9,
+    106,
+    108,
+    282,
+    284
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    200,
+    201,
+    480,
+    491
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    146,
+    147,
+    277,
+    387,
+    443,
+    445,
+    510
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    119,
+    121,
+    127,
+    235,
+    237,
+    304,
+    328
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    99,
+    100,
+    101,
+    364,
+    365
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    174,
+    181,
+    182,
+    244,
+    510
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    50,
+    54,
+    61,
+    78,
+    82
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    273,
+    304,
+    376,
+    377,
+    379,
+    382
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    37,
+    38,
+    76,
+    148,
+    509
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    128,
+    141,
+    196,
+    447,
+    449,
+    451,
+    468
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    360,
+    362,
+    363,
+    456,
+    458,
+    465
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "self",
+   "weight": 3,
+   "stance": "The self is ungraspable, divided, and easily lost.",
+   "note": "Ishmael reads Narcissus as chasing a phantom no one can grasp. The dreaming look-out loses his identity in the sea. Ahab asserts his personality against the fire, yet later asks whether it is he or God who lifts his arm.",
+   "positions": [
+    "divided",
+    "inward"
+   ],
+   "where": "ch. 1; ch. 35; ch. 44; ch. 119; ch. 132",
+   "evidence": [
+    4,
+    138,
+    139,
+    189,
+    444,
+    479
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 3,
+   "stance": "It is madness to locate all evil in one creature.",
+   "note": "Ahab sees inscrutable malice in Moby Dick and treats him as all evil made assailable. Dr. Bunger calls the supposed malice awkwardness. Starbuck says in the last chase that the whale does not seek Ahab; Ahab madly seeks him.",
+   "positions": [
+    "problem"
+   ],
+   "where": "ch. 36; ch. 41; ch. 100; ch. 135",
+   "evidence": [
+    147,
+    164,
+    384,
+    502
+   ]
+  },
+  {
+   "idea": "will",
+   "weight": 3,
+   "stance": "A fixed will masters others and then its owner.",
+   "note": "Ahab says his purpose runs on iron rails and claims Starbuck's will as his own. Ishmael sees that purpose become an independent being. In The Symphony Ahab feels a hidden master driving him against his natural longings.",
+   "positions": [
+    "power",
+    "denied"
+   ],
+   "where": "ch. 36; ch. 37; ch. 44; ch. 132",
+   "evidence": [
+    149,
+    154,
+    188,
+    467,
+    478
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 2,
+   "stance": "Fellowship heals a heart turned against the world.",
+   "note": "Ishmael says Queequeg's friendship redeemed the wolfish world for him. Squeezing sperm with his shipmates, he feels free of malice and wants all people to share kindness. He then places happiness in the wife, the heart and the fireside.",
+   "positions": [
+    "friendship",
+    "compassion"
+   ],
+   "where": "ch. 10; ch. 94",
+   "evidence": [
+    49,
+    364,
+    365,
+    366
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 2,
+   "stance": "Woe can teach truth, but it can become madness.",
+   "note": "In The Try-Works Ishmael calls a man with more joy than sorrow untrue or undeveloped. He also warns against gazing too long into the fire. Ahab holds that grief outreaches joy, and finds his greatness in his grief at death.",
+   "positions": [
+    "learning",
+    "meaning"
+   ],
+   "where": "ch. 96; ch. 106; ch. 135",
+   "evidence": [
+    371,
+    372,
+    400,
+    506
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "Obedience to a captain can conflict with saving lives.",
+   "note": "Starbuck says he came to hunt whales, not his commander's vengeance. He obeys while inwardly rebelling. With a musket at hand, he weighs killing Ahab to save the crew, then puts it back. Ahab refuses Gardiner's plea to seek his lost son.",
+   "positions": [
+    "conflict",
+    "station"
+   ],
+   "where": "ch. 36; ch. 38; ch. 123; ch. 128",
+   "evidence": [
+    143,
+    155,
+    449,
+    451,
+    463
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "weight": 2,
+   "stance": "Riddling prophecies mislead the man who trusts them.",
+   "note": "The Parsee foretells two hearses and says only hemp can kill Ahab. Ahab takes this as a pledge of safety. On the third day he sees the Parsee lashed to the whale and recognizes the first hearse.",
+   "positions": [
+    "oracle",
+    "fulfilled"
+   ],
+   "where": "ch. 19; ch. 117; ch. 134; ch. 135",
+   "evidence": [
+    88,
+    433,
+    434,
+    493,
+    500
+   ]
+  },
+  {
+   "idea": "life-death",
+   "weight": 2,
+   "stance": "Everyone lives in mortal peril, and death interweaves with life.",
+   "note": "In The Line Ishmael says all are born with halters round their necks but notice only at death's sudden turn. He sees vines growing over a whale's skeleton as life and death joined. A coffin keeps him afloat at the end.",
+   "positions": [
+    "mortality"
+   ],
+   "where": "ch. 49; ch. 60; ch. 102; Epilogue",
+   "evidence": [
+    210,
+    251,
+    389,
+    512
+   ]
+  }
+ ]
+}

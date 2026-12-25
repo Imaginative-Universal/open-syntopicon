@@ -1,0 +1,432 @@
+{
+ "entries": [
+  {
+   "idea": "aristocracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    661,
+    349,
+    355,
+    356
+   ]
+  },
+  {
+   "idea": "citizen",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    659,
+    664,
+    665,
+    666,
+    678
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    382,
+    410,
+    413
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    4,
+    8,
+    9,
+    75,
+    556
+   ]
+  },
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    253,
+    697,
+    698,
+    699,
+    700,
+    701
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    71,
+    655,
+    656,
+    658
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    772,
+    774,
+    775,
+    786,
+    787,
+    791
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    108,
+    111,
+    112,
+    866,
+    875
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    7,
+    644,
+    647,
+    649,
+    919
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    728,
+    729,
+    730,
+    732,
+    733
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    129,
+    132,
+    358,
+    363,
+    364
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    55,
+    81,
+    312,
+    665,
+    667
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    338,
+    339,
+    340,
+    567
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    634,
+    637,
+    638,
+    639
+   ]
+  },
+  {
+   "idea": "prudence",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    307,
+    685,
+    686,
+    687
+   ]
+  },
+  {
+   "idea": "race",
+   "verdict": "partly",
+   "problem": "The stance says only one race is free, but Tocqueville portrays the Indian as living in an extreme, lawless independence, set against the servitude of the enslaved.",
+   "stance": "White Americans enslave one race and destroy another by law.",
+   "note": "Europeans treat other races as man treats animals. Black Americans are enslaved, and prejudice persists where slavery ends. The Indian keeps a lawless independence but is driven west and destroyed through legal forms. Tocqueville describes this respect for legality with deliberate irony.",
+   "evidence": [
+    427,
+    431,
+    438,
+    454,
+    462
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    558,
+    559
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    59,
+    393,
+    395,
+    398,
+    562,
+    581
+   ]
+  },
+  {
+   "idea": "slavery",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    458,
+    462,
+    464,
+    465,
+    468,
+    469
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    703,
+    894,
+    896,
+    897
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "power",
+   "weight": 3,
+   "stance": "No one, not even a majority, should hold unlimited power.",
+   "note": "A majority can abuse power against a minority as one man can against another. In America a wronged person finds the majority in the legislature, the jury and the troops. Lawyers, courts, local administration and associations act as checks.",
+   "positions": [
+    "checked",
+    "corrupts"
+   ],
+   "where": "I.i.5; I.ii.4; I.ii.7-8; II.iv.7",
+   "evidence": [
+    91,
+    244,
+    331,
+    333,
+    334,
+    343,
+    347,
+    356,
+    903
+   ]
+  },
+  {
+   "idea": "constitution",
+   "weight": 3,
+   "stance": "Divided sovereignty protects freedom, but only mores sustain a constitution.",
+   "note": "The federal Constitution divides sovereignty between Union and States and lets the Union act directly on citizens. The Supreme Court keeps the balance. Mexico copied the letter of this law but not its spirit, which shows that forms depend on mores.",
+   "positions": [
+    "separation",
+    "written"
+   ],
+   "where": "I.i.6; I.i.8; I.ii.9",
+   "evidence": [
+    130,
+    180,
+    183,
+    188,
+    199,
+    212,
+    413
+   ]
+  },
+  {
+   "idea": "revolution",
+   "weight": 2,
+   "stance": "Settled equality makes great revolutions rare.",
+   "note": "Most great revolutions were made to consolidate or destroy inequality. Where many hold modest property, people love change but dread revolutions. The passage to equality is different. It prolongs class hatred, loosens morals and, as in France, leaves centralized power stronger.",
+   "positions": [
+    "betrayed"
+   ],
+   "where": "I.i.5; II.ii.3; II.iii.11; II.iii.21; II.iv.4-5",
+   "evidence": [
+    126,
+    662,
+    782,
+    825,
+    827,
+    829,
+    877,
+    892
+   ]
+  },
+  {
+   "idea": "education",
+   "weight": 2,
+   "stance": "Practice in self-government teaches citizens what books alone cannot.",
+   "note": "The first duty of leaders is to educate democracy. The jury is a free public school, and township office trains citizens on a small scale. American girls are taught early about the world's dangers and learn to trust their own will.",
+   "positions": [
+    "experience"
+   ],
+   "where": "Introduction; I.i.5; I.ii.8-9; II.iii.9",
+   "evidence": [
+    8,
+    89,
+    364,
+    405,
+    406,
+    772
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 2,
+   "stance": "Democratic nations love peace, but their armies want war.",
+   "note": "Equality and property quench warlike passions among citizens. Soldiers hungry for promotion still long for war. A long war endangers freedom because it concentrates power in the administration. The remedy for a restless army lies in an educated, orderly and free nation.",
+   "positions": [],
+   "where": "II.iii.22-26; II.iv.4",
+   "evidence": [
+    840,
+    842,
+    844,
+    846,
+    849,
+    879
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 2,
+   "stance": "Democracy loosens social ties but tightens natural ones.",
+   "note": "Equal division of inheritance breaks the tie between family pride and the land. The father loses his aristocratic authority, and sons become independent as they near manhood. Affection and confidence replace formal rule, and brothers are joined by sympathy rather than interest.",
+   "positions": [
+    "inheritance",
+    "love"
+   ],
+   "where": "I.i.3; II.iii.8",
+   "evidence": [
+    66,
+    763,
+    765,
+    767,
+    768,
+    770
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Where ranks vanish, money becomes the chief distinction.",
+   "note": "Love of physical comfort is a middle-class passion that spreads through the whole democratic nation. Fortunes rarely last two generations. The danger is not open corruption but a decent materialism that weakens the soul and distracts citizens from remaining their own masters.",
+   "positions": [
+    "status",
+    "corrupting"
+   ],
+   "where": "I.i.3; II.ii.10-11; II.ii.14; II.iii.17",
+   "evidence": [
+    67,
+    692,
+    694,
+    705,
+    801
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Honor springs from inequality and fades as ranks disappear.",
+   "note": "Honor is a peculiar rule of praise and blame fitted to one class or people. Feudal nobles prized military courage and scorned labor. Americans honor commercial daring and condemn idleness. If all peoples became alike, honor would give way to universal morality.",
+   "positions": [],
+   "where": "II.iii.18",
+   "evidence": [
+    804,
+    807,
+    808,
+    811,
+    813,
+    814,
+    816
+   ]
+  }
+ ]
+}

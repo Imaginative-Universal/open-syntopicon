@@ -1,0 +1,310 @@
+{
+ "entries": [
+  {
+   "idea": "animal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    592,
+    594,
+    598,
+    614,
+    615
+   ]
+  },
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    224,
+    226,
+    311,
+    314,
+    402,
+    404,
+    420,
+    422
+   ]
+  },
+  {
+   "idea": "change",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    48,
+    236,
+    600,
+    605,
+    607
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    123,
+    249,
+    399,
+    488
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "partly",
+   "problem": "Minerva tears up the tapestry but does not destroy Arachne, since she pities the hanged girl and lets her live under a lasting, hereditary penalty.",
+   "stance": "The gods are lustful, jealous and quick to punish mortals.",
+   "note": "Jupiter rapes Io and Callisto, and Juno torments the victims. Actaeon is torn by his hounds for an accidental sight of Diana. Arachne weaves the gods' crimes faultlessly. Minerva tears the web, then keeps the hanged Arachne alive under a hereditary punishment.",
+   "evidence": [
+    50,
+    58,
+    86,
+    90,
+    114,
+    119,
+    121,
+    225,
+    226,
+    227
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    634,
+    635,
+    636,
+    637,
+    640
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    41,
+    43,
+    130,
+    257,
+    342,
+    381,
+    428,
+    475,
+    476
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    125,
+    126,
+    130,
+    131,
+    132
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    601,
+    602,
+    603,
+    611,
+    613
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    3,
+    4,
+    5,
+    10,
+    14,
+    29,
+    31
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "punishment",
+   "weight": 3,
+   "stance": "Gods punish slights and crimes, often beyond what is deserved.",
+   "note": "Jupiter drowns a corrupt humanity after Lycaon's crime. Apollo and Diana kill Niobe's children for her boast. Marsyas is flayed though he repents. Erisicthon starves for felling Ceres' oak. Opinion divides on whether Diana was too severe with Actaeon.",
+   "positions": [
+    "divine",
+    "retribution"
+   ],
+   "where": "Met. 1.163-312; 3.253-255; 6.146-400; 8.738-878",
+   "evidence": [
+    22,
+    25,
+    120,
+    233,
+    241,
+    346
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 3,
+   "stance": "Grief, rage and jealousy overpower reason and destroy people.",
+   "note": "Medea cannot master her frenzy by reason. Procne's grief turns wholly to revenge. Jealousy of a mere name leads Procris to her death. Wrath and grief drive Ajax to suicide. Hecuba, struck dumb by sorrow, rises in fury against her son's murderer.",
+   "positions": [
+    "tragic"
+   ],
+   "where": "Met. 6.581-674; 7.9-73; 7.796-862; 13.382-398; 13.533-575",
+   "evidence": [
+    250,
+    257,
+    298,
+    519,
+    530,
+    531
+   ]
+  },
+  {
+   "idea": "alienation",
+   "weight": 3,
+   "stance": "A human mind can be trapped in a foreign body.",
+   "note": "Io is frightened by her own lowing. Callisto keeps her understanding as a bear and is cut off from home and father. Actaeon cannot tell his hounds who he is. Scylla flees the monsters that have become part of her body.",
+   "positions": [
+    "metamorphosis"
+   ],
+   "where": "Met. 1.635-650; 2.476-495; 3.198-252; 14.59-67",
+   "evidence": [
+    53,
+    89,
+    117,
+    118,
+    119,
+    556
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 2,
+   "stance": "Mortals who overstep human limits come to ruin.",
+   "note": "The Sun warns Phaethon that he asks for something beyond a mortal's lot, and the ride destroys him. Icarus leaves the middle course and falls. Arachne refuses to yield to Minerva. Ancaeus boasts that he can defy Diana and is gored.",
+   "positions": [
+    "limits"
+   ],
+   "where": "Met. 2.31-328; 6.1-145; 8.183-235; 8.391-402",
+   "evidence": [
+    63,
+    72,
+    221,
+    312,
+    313,
+    322
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "The decrees of the Fates bind even the gods.",
+   "note": "Jupiter admits that the Fates govern him too. Their law limits Proserpine's return. Apollo cannot die for Hyacinthus. When Venus tries to save Caesar, Jupiter tells her that the decrees are engraved in adamant and that no goddess can alter them.",
+   "positions": [
+    "decree"
+   ],
+   "where": "Met. 5.530-532; 9.418-438; 10.202-203; 15.779-815",
+   "evidence": [
+    211,
+    379,
+    414,
+    630,
+    631
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "One act can be both dutiful and criminal.",
+   "note": "Althaea is torn between her dead brothers and her son, and burns the brand that holds his life. Procne calls tenderness toward Itys a crime. The daughters of Pelias harm their father out of devotion. Agamemnon the king prevails over Agamemnon the father.",
+   "positions": [
+    "conflict",
+    "filial"
+   ],
+   "where": "Met. 6.619-635; 7.297-349; 8.445-532; 12.24-38",
+   "evidence": [
+    252,
+    271,
+    326,
+    327,
+    330,
+    377,
+    480
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "Honor the gods, for they reward piety and avenge neglect.",
+   "note": "Baucis and Philemon welcome disguised gods whom a thousand houses refused, and are spared. Pentheus mocks the rites of Bacchus and is torn apart by his family. Hippomenes forgets to thank Venus and is ruined. Yet prayers fail during the plague at Aegina.",
+   "positions": [
+    "piety"
+   ],
+   "where": "Met. 3.511-733; 7.587-603; 8.611-724; 10.681-704",
+   "evidence": [
+    133,
+    135,
+    143,
+    144,
+    282,
+    340,
+    341,
+    343,
+    439
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "weight": 2,
+   "stance": "Augustus rules the earth as Jupiter rules heaven.",
+   "note": "Book 1 compares Augustus among his subjects to Jupiter among the gods. Book 15 repeats the comparison and says Caesar had to become a god so that his heir would have a divine father. Cippus, by contrast, chooses exile over kingship in Rome.",
+   "positions": [
+    "divine-right"
+   ],
+   "where": "Met. 1.199-205; 15.565-621; 15.745-870",
+   "evidence": [
+    23,
+    621,
+    623,
+    629,
+    632,
+    639
+   ]
+  }
+ ]
+}

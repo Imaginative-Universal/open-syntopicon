@@ -1,0 +1,354 @@
+{
+ "entries": [
+  {
+   "idea": "aristocracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    63,
+    343,
+    405,
+    408,
+    409
+   ]
+  },
+  {
+   "idea": "constitution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    292,
+    295,
+    298,
+    299,
+    300,
+    311,
+    312
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    58,
+    60,
+    62,
+    77
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    313,
+    415
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    462,
+    464,
+    465,
+    466,
+    482
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    318
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    313,
+    338,
+    339,
+    454
+   ]
+  },
+  {
+   "idea": "one-many",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    10,
+    84,
+    235,
+    236,
+    237
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    305,
+    306
+   ]
+  },
+  {
+   "idea": "opposition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    51,
+    52,
+    54,
+    58
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    299,
+    312,
+    314
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    64,
+    66,
+    77,
+    316
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    26,
+    27,
+    29,
+    40,
+    44
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    53,
+    55
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "tyranny",
+   "weight": 3,
+   "stance": "Weak government and flattered crowds breed tyrants.",
+   "note": "Hamilton warns that most destroyers of republics began as demagogues. The Dutch case shows that a defective constitution invites usurpation in emergencies. Madison adds that an elected legislature holding all powers is as despotic as one ruler, citing Jefferson on Virginia's 173 despots.",
+   "positions": [
+    "techniques",
+    "resist"
+   ],
+   "where": "Federalist Nos. 1, 20, 28, 47-48, 84",
+   "evidence": [
+    6,
+    115,
+    168,
+    292,
+    301,
+    303,
+    505
+   ]
+  },
+  {
+   "idea": "experience",
+   "weight": 3,
+   "stance": "Experience is a surer political guide than theory.",
+   "note": "Hamilton appeals to experience against the claim that commerce brings peace. The failure of the Dutch confederacy is read as experience giving a clear answer. The last paper quotes Hume: only trial and time can perfect the laws of a large state.",
+   "positions": [
+    "practical",
+    "experiment"
+   ],
+   "where": "Federalist Nos. 6, 18, 20, 52, 82, 85",
+   "evidence": [
+    29,
+    31,
+    105,
+    114,
+    117,
+    323,
+    489,
+    524
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 3,
+   "stance": "Justice requires that no one judge his own cause.",
+   "note": "Madison calls justice the end of government. Legislators are parties to the causes they decide, so the strongest faction may prevail. Hamilton applies the same rule to courts, sending disputes where State judges would be biased to federal tribunals. He also defends pardons as mercy.",
+   "positions": [
+    "fairness",
+    "mercy"
+   ],
+   "where": "Federalist Nos. 10, 51, 74, 78, 80",
+   "evidence": [
+    56,
+    318,
+    444,
+    470,
+    479
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 2,
+   "stance": "Government should regulate passion, and reason should control government.",
+   "note": "Madison opposes frequent appeals to the people because passion would judge. Large assemblies are especially prone to sudden impulses. Athens shows a people harmed by its own passions, which a senate might have checked. Hamilton adds that government must also attract passions to its support.",
+   "positions": [
+    "disturbance"
+   ],
+   "where": "Federalist Nos. 16, 49-50, 58, 62-63",
+   "evidence": [
+    95,
+    307,
+    309,
+    352,
+    370,
+    380
+   ]
+  },
+  {
+   "idea": "revolution",
+   "weight": 2,
+   "stance": "The people may resist betrayal but should prefer lawful change.",
+   "note": "If representatives betray the people, an original right of self-defence remains above all forms of government. Madison defends the convention's informal proposals by the right to alter government. Yet Hamilton makes a change of men the natural cure for bad administration under popular constitutions.",
+   "positions": [
+    "right",
+    "conservative"
+   ],
+   "where": "Federalist Nos. 21, 28, 40, 46, 78",
+   "evidence": [
+    122,
+    166,
+    240,
+    289,
+    469
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Statesmen must choose the greater good, not the perfect one.",
+   "note": "Madison says the Constitution need only be less imperfect than the Confederation. Every useful power carries some risk of abuse. Jay and Hamilton stress timing in negotiation and pardons. The final paper calls it imprudent to risk ratifications already won for a better plan.",
+   "positions": [
+    "statecraft",
+    "timing"
+   ],
+   "where": "Federalist Nos. 38, 41, 62, 64, 74, 85",
+   "evidence": [
+    227,
+    244,
+    245,
+    368,
+    389,
+    445,
+    525
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "weight": 2,
+   "stance": "An elected, accountable president is not a king.",
+   "note": "Hamilton compares the President with the British king point by point. The President serves four years and can be impeached, removed and prosecuted. The king is hereditary and inviolable. Hamilton still grants that a hereditary monarch is harder for foreign powers to bribe.",
+   "positions": [
+    "limited"
+   ],
+   "where": "Federalist Nos. 22, 67, 69, 70, 75",
+   "evidence": [
+    131,
+    402,
+    411,
+    412,
+    413,
+    423,
+    448
+   ]
+  },
+  {
+   "idea": "slavery",
+   "weight": 2,
+   "stance": "The slave trade is barbarous, yet the Constitution compromises with slavery.",
+   "note": "Madison condemns the slave trade and welcomes its possible end after twenty years. In No. 54 he voices a Southern advocate who defends the three-fifths count. The advocate calls slaves both persons and property, and concedes that laws took away their rights.",
+   "positions": [
+    "conventional"
+   ],
+   "where": "Federalist Nos. 38, 42, 43, 54",
+   "evidence": [
+    228,
+    257,
+    266,
+    328,
+    329,
+    330
+   ]
+  }
+ ]
+}

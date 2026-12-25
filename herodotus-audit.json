@@ -1,0 +1,354 @@
+{
+ "entries": [
+  {
+   "idea": "constitution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    283,
+    287,
+    288,
+    289,
+    290,
+    291,
+    513
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    86,
+    156,
+    257
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    463,
+    470,
+    483
+   ]
+  },
+  {
+   "idea": "empire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    125,
+    247,
+    251,
+    571,
+    592,
+    817,
+    818
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    26,
+    57,
+    225
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    260,
+    578,
+    599
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    17,
+    20,
+    21,
+    49
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    185,
+    200,
+    647
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    10,
+    11,
+    58,
+    197,
+    534
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    470,
+    620,
+    621,
+    633
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    28,
+    30,
+    59,
+    640,
+    641,
+    702
+   ]
+  },
+  {
+   "idea": "race",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    86,
+    166,
+    189,
+    223,
+    257,
+    459
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "partly",
+   "problem": "Otanes says good things breed insolence but envy is inborn, and it is Thrasybulus, not Periander, who lops the ears of grain.",
+   "stance": "Unaccountable rule corrupts even the best man.",
+   "note": "Otanes says a monarch answers to no one. Plenty breeds insolence in him, and envy is inborn. He overturns customs, forces women and kills without trial. Thrasybulus lops the tallest ears of grain, and Periander learns to destroy eminent citizens.",
+   "evidence": [
+    283,
+    284,
+    285,
+    286,
+    480
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    52,
+    550,
+    597,
+    677,
+    722
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "prudence",
+   "weight": 3,
+   "stance": "Good counsel foresees danger, and cunning often succeeds where force fails.",
+   "note": "Artabanus says counsel is sound if well deliberated, even when fortune defeats it. Themistocles turns silver revenue into ships and tricks his allies into fighting at Salamis. Zopyrus takes Babylon by deception after force has failed. Xerxes praises Artemisia's advice and ignores it.",
+   "positions": [
+    "phronesis",
+    "cunning",
+    "statecraft"
+   ],
+   "where": "3.150-160; 7.10; 7.49; 7.144; 8.68-69; 8.75",
+   "evidence": [
+    328,
+    577,
+    602,
+    642,
+    713,
+    714,
+    716
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 3,
+   "stance": "Men will die for lasting fame and to escape disgrace.",
+   "note": "Leonidas stays at Thermopylae because leaving would be dishonourable and staying would win great fame. Aristodemus survives and is shunned at Sparta as a coward. Tigranes marvels that Greeks compete for honour and not money. After Salamis each commander votes himself the first prize.",
+   "positions": [
+    "glory",
+    "prize",
+    "shame"
+   ],
+   "where": "7.220; 7.231; 8.26; 8.123-124; 9.71",
+   "evidence": [
+    674,
+    681,
+    696,
+    744,
+    791
+   ]
+  },
+  {
+   "idea": "chance",
+   "weight": 2,
+   "stance": "Human fortune turns, and prosperity never stays in one place.",
+   "note": "Herodotus will describe small and great cities alike, because great ones become small and small ones great. Croesus tells Cyrus that human affairs are a revolving wheel. Artabanus warns Xerxes that, without harbours for his fleet, accidents will rule men.",
+   "positions": [
+    "fortune"
+   ],
+   "where": "1.5; 1.32; 1.207; 7.49",
+   "evidence": [
+    5,
+    20,
+    126,
+    600
+   ]
+  },
+  {
+   "idea": "courage",
+   "weight": 2,
+   "stance": "Valour is acquired through law and discipline, not numbers.",
+   "note": "Demaratus says Greek valour comes from intelligence and law. The Athenians at Marathon are the first Greeks to charge at a run and face the Medes. At Thermopylae the Greeks fight knowing they will die, while Persian officers drive their troops with whips.",
+   "positions": [
+    "battlefield",
+    "endurance"
+   ],
+   "where": "6.112; 7.102-104; 7.210-226; 9.71",
+   "evidence": [
+    550,
+    618,
+    622,
+    671,
+    677,
+    678,
+    679
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "Sacred things must be respected, whichever people they belong to.",
+   "note": "Cambyses stabs the Apis calf and later dies of a wound in the same part of his body. The oracle at Branchidae condemns even asking whether to surrender a suppliant. Herodotus knows certain Egyptian mysteries but keeps silent about them.",
+   "positions": [
+    "piety"
+   ],
+   "where": "1.157-160; 2.170-171; 3.27-29; 3.64; 8.129",
+   "evidence": [
+    99,
+    229,
+    252,
+    271,
+    746
+   ]
+  },
+  {
+   "idea": "ritual",
+   "weight": 2,
+   "stance": "Each people has its own rites for gods and dead.",
+   "note": "Egyptians embalm their dead in grades set by cost. Scythians strangle servants to bury with their kings. Spartan households must mourn a dead king. At Plataea the Spartans wait under arrow fire until the sacrifices turn favourable.",
+   "positions": [
+    "order",
+    "sacrifice",
+    "burial"
+   ],
+   "where": "2.39; 2.85-86; 4.60-72; 6.58; 9.61-62",
+   "evidence": [
+    159,
+    182,
+    356,
+    361,
+    520,
+    785
+   ]
+  },
+  {
+   "idea": "nature",
+   "weight": 2,
+   "stance": "Land and climate shape peoples, and nature keeps a balance.",
+   "note": "Cyrus warns that soft lands breed soft men. Scythian plains and rivers make a nomad defence possible. Herodotus says distant lands receive the rarest goods and Greece the best seasons. Timid animals breed abundantly, while fierce ones bear few young.",
+   "positions": [
+    "order"
+   ],
+   "where": "2.25; 2.35; 3.106-109; 4.47; 9.122",
+   "evidence": [
+    151,
+    156,
+    297,
+    298,
+    352,
+    817
+   ]
+  },
+  {
+   "idea": "gender",
+   "weight": 2,
+   "stance": "Women's roles vary by people, and some women outdo men.",
+   "note": "In Egypt women trade in the market while men weave at home. The Amazons refuse women's work among the Scythians. Artemisia commands ships at Salamis, and Xerxes says his men have become women and his women men. Persians still use womanliness as an insult.",
+   "positions": [
+    "hierarchy",
+    "equal-capacity",
+    "transgressive"
+   ],
+   "where": "2.35; 4.114-116; 7.99; 8.68; 8.88; 9.107",
+   "evidence": [
+    157,
+    380,
+    382,
+    616,
+    713,
+    724,
+    809
+   ]
+  }
+ ]
+}

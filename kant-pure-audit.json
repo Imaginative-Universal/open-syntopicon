@@ -1,0 +1,449 @@
+{
+ "entries": [
+  {
+   "idea": "being",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    78,
+    236,
+    237,
+    256,
+    257,
+    375
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    110,
+    185,
+    188,
+    190,
+    406,
+    567
+   ]
+  },
+  {
+   "idea": "dialectic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    87,
+    88,
+    91,
+    262,
+    291,
+    294,
+    329
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    34,
+    36,
+    37,
+    112,
+    159
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    440,
+    445,
+    447,
+    448,
+    459,
+    471,
+    546
+   ]
+  },
+  {
+   "idea": "idea",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    286,
+    291,
+    388,
+    474,
+    494,
+    503
+   ]
+  },
+  {
+   "idea": "immortality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    313,
+    580,
+    583,
+    584,
+    598,
+    599,
+    600
+   ]
+  },
+  {
+   "idea": "judgment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    43,
+    44,
+    45,
+    46,
+    80,
+    155
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    20,
+    28,
+    64,
+    70,
+    81
+   ]
+  },
+  {
+   "idea": "logic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    83,
+    84,
+    96,
+    101,
+    102
+   ]
+  },
+  {
+   "idea": "mathematics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    44,
+    164,
+    518,
+    520,
+    532,
+    604
+   ]
+  },
+  {
+   "idea": "metaphysics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    4,
+    15,
+    23,
+    32,
+    46
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    82,
+    94,
+    96,
+    99,
+    116,
+    135,
+    138
+   ]
+  },
+  {
+   "idea": "necessity",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    27,
+    344,
+    345,
+    403,
+    405,
+    417,
+    418
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    21,
+    271,
+    332,
+    333,
+    344,
+    345,
+    355,
+    382
+   ]
+  },
+  {
+   "idea": "science",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    14,
+    16,
+    22
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    117,
+    118,
+    297,
+    300,
+    301,
+    305,
+    310
+   ]
+  },
+  {
+   "idea": "space",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    59,
+    60,
+    62,
+    71
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    65,
+    67,
+    71,
+    77,
+    377
+   ]
+  },
+  {
+   "idea": "world",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    319,
+    332,
+    333,
+    337,
+    338,
+    385,
+    393,
+    399,
+    571
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "philosophy",
+   "weight": 3,
+   "stance": "Philosophy's first task is to set reason's limits.",
+   "note": "Kant calls critique a tribunal and a discipline. It prevents error and does not extend knowledge. Reason passes from dogmatism through Hume's scepticism to criticism. No finished philosophy exists to be learned. One can only learn to philosophize, testing each principle.",
+   "positions": [
+    "critique"
+   ],
+   "where": "A11-12/B25-26; A738-769/B766-797; A795/B823; A837-840/B865-868",
+   "evidence": [
+    52,
+    517,
+    527,
+    543,
+    550,
+    573,
+    605,
+    623
+   ]
+  },
+  {
+   "idea": "sense",
+   "weight": 3,
+   "stance": "Sensibility gives objects and has its own a priori forms.",
+   "note": "Sensibility receives objects and understanding thinks them. Neither can do the other's work. Kant faults Leibniz for treating sense as confused thought and Locke for deriving all concepts from sense. The senses never err, because they do not judge.",
+   "positions": [
+    "intuition"
+   ],
+   "where": "A19-22/B33-36; A50-52/B74-76; A260-289/B316-346; A293/B350",
+   "evidence": [
+    55,
+    56,
+    72,
+    82,
+    238,
+    246,
+    259
+   ]
+  },
+  {
+   "idea": "will",
+   "weight": 3,
+   "stance": "The human will can act on reason against sensuous impulse.",
+   "note": "Animal will is compelled by sensuous impulses. Human will is affected by them but can follow motives given by reason. Experience shows this practical freedom. We blame an offender despite his upbringing, because reason could have determined his conduct otherwise.",
+   "positions": [
+    "free"
+   ],
+   "where": "A533-534/B561-562; A554-555/B582-583; A801-803/B829-831",
+   "evidence": [
+    402,
+    414,
+    415,
+    578,
+    579
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "Moral obligation comes from reason, not nature or divine command.",
+   "note": "The word ought expresses a necessity that nature cannot present. Kant assumes pure moral laws that command without regard to happiness. Actions do not bind us because God commands them. We regard them as divine commands because they bind us inwardly.",
+   "positions": [
+    "law-within"
+   ],
+   "where": "A547-548/B575-576; A806-819/B834-847",
+   "evidence": [
+    408,
+    581,
+    589
+   ]
+  },
+  {
+   "idea": "happiness",
+   "weight": 2,
+   "stance": "Morality teaches how to deserve happiness, not how to get it.",
+   "note": "Happiness is the satisfaction of all desires. Prudence advises how to gain it. The moral law says how to deserve it. The complete good joins happiness with worthiness, and Kant assumes God and a future life to connect them.",
+   "positions": [
+    "not-end"
+   ],
+   "where": "Canon of Pure Reason, A800/B828; A804-814/B832-842",
+   "evidence": [
+    577,
+    580,
+    583,
+    584,
+    585
+   ]
+  },
+  {
+   "idea": "opinion",
+   "weight": 2,
+   "stance": "Opinion, belief and knowledge differ in the sufficiency of their grounds.",
+   "note": "The Canon ranks opinion, belief and knowledge by their grounds. Opinion is insufficient both subjectively and objectively. Belief is sufficient only subjectively. Pure mathematics and morals admit no opinion. A bet tests how firmly someone holds a judgment.",
+   "positions": [
+    "vs-knowledge"
+   ],
+   "where": "Canon of Pure Reason, Section III, A820-831/B848-859",
+   "evidence": [
+    561,
+    593,
+    594,
+    595
+   ]
+  },
+  {
+   "idea": "memory",
+   "weight": 2,
+   "stance": "Imagination joins sense to concepts and makes cognition possible.",
+   "note": "Imagination represents an object without its presence. Kant calls it a blind but indispensable function of the soul. Its productive form supplies schemata, rules for constructing images. No single image could match the concept of a triangle in general.",
+   "positions": [
+    "image"
+   ],
+   "where": "A78/B103; B151-152; A137-147/B176-187",
+   "evidence": [
+    98,
+    130,
+    146,
+    147
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "Truth is agreement with the object, without a universal material test.",
+   "note": "Truth is agreement of a cognition with its object. Kant denies any universal test of its content. Logical consistency is only a negative condition. Truth and error lie in judgments, not in intuited objects. Beyond possible experience no criterion remains.",
+   "positions": [
+    "correspondence"
+   ],
+   "where": "A57-60/B82-84; A293/B350; A750-751/B778-779; A820/B848",
+   "evidence": [
+    85,
+    86,
+    260,
+    542,
+    591
+   ]
+  }
+ ]
+}

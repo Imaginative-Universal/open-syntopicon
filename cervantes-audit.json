@@ -1,0 +1,330 @@
+{
+ "entries": [
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    80,
+    89,
+    94,
+    97,
+    98
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    723,
+    724,
+    743,
+    744,
+    788,
+    801,
+    816,
+    822,
+    856
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "partly",
+   "problem": "The maxim is spoken to the servant Andrés about his master, not to the master, and the closing sentence about proverbs and jokes is too vague to show anything about fame.",
+   "stance": "Fame is won by deeds, not by birth.",
+   "note": "The hidalgo turns knight to win eternal fame. He tells the servant Andrés that everyone is the son of his works. He later calls desire for fame a powerful motive. Defeated, he says he lost his honor but can still keep his word.",
+   "evidence": [
+    16,
+    28,
+    29,
+    499,
+    885
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    164,
+    166,
+    168,
+    823,
+    824
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    193,
+    195,
+    505,
+    512,
+    669
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    22,
+    110,
+    120,
+    616,
+    629
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    40,
+    46,
+    406,
+    407,
+    408,
+    462,
+    463,
+    653,
+    937
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    70,
+    71,
+    74,
+    136,
+    453
+   ]
+  },
+  {
+   "idea": "truth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    51,
+    52,
+    148,
+    190,
+    383,
+    385,
+    925,
+    926
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    322,
+    323,
+    325,
+    326,
+    328
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    247,
+    324,
+    566,
+    731,
+    833,
+    839,
+    935
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "self",
+   "weight": 3,
+   "stance": "A man can name himself anew and become that name.",
+   "note": "The hidalgo renames himself, his horse and a farm girl. Told he is only Señor Quixada, he answers that he knows who he is. In Part Two he disowns an impostor from a false sequel. Dying, he reclaims the name Alonso Quixano.",
+   "positions": [
+    "know",
+    "narrative"
+   ],
+   "where": "I.1; I.5; II.42; II.72; II.74",
+   "evidence": [
+    17,
+    37,
+    724,
+    917,
+    926
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 3,
+   "stance": "A knight is bound to help all who suffer.",
+   "note": "Don Quixote says his calling obliges him to aid the weak and redress wrongs. He helps men in chains without asking what they deserve. He puts his pledged word before his wish to see Dulcinea. A chaplain replies that his duty lies at home.",
+   "positions": [
+    "station",
+    "conflict"
+   ],
+   "where": "I.13; I.22; I.30-31; II.31-32",
+   "evidence": [
+    82,
+    166,
+    240,
+    251,
+    660
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 3,
+   "stance": "Fiction is better the more it resembles truth.",
+   "note": "The canon says invention pleases more when it looks probable. Don Quixote calls plays a mirror of human life. Yet at Master Pedro's puppet show he takes pasteboard Moors for real ones and destroys them to rescue the fleeing lovers.",
+   "positions": [
+    "imitation",
+    "moral"
+   ],
+   "where": "I.Preface; I.47-48; II.12; II.26",
+   "evidence": [
+    11,
+    407,
+    413,
+    523,
+    633,
+    635
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 3,
+   "stance": "Righting wrongs can harm; judges should lean toward mercy.",
+   "note": "Don Quixote stops the flogging of Andrés, who is beaten worse once he leaves and later blames him for meddling. He advises Sancho to give rich and poor equal justice. Governor Sancho chooses mercy when the bridge case balances exactly.",
+   "positions": [
+    "mercy",
+    "denied",
+    "fairness"
+   ],
+   "where": "I.4; I.31; II.42; II.51",
+   "evidence": [
+    27,
+    30,
+    256,
+    727,
+    728,
+    778,
+    779
+   ]
+  },
+  {
+   "idea": "aristocracy",
+   "weight": 2,
+   "stance": "Virtue makes true nobility; blood alone does not.",
+   "note": "Dorothea, a farmer's daughter, tells Don Fernando that nobility consists in virtue and that he lacks it if he breaks his pledge. Don Quixote tells Sancho that blood is inherited but virtue acquired. Yet he still insists on distance between master and man.",
+   "positions": [
+    "natural",
+    "birth"
+   ],
+   "where": "I.20; I.36; II.6; II.32; II.42",
+   "evidence": [
+    145,
+    310,
+    487,
+    670,
+    725
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "People learn what to want from books and others.",
+   "note": "Don Quixote copies the love penance of Amadis as a painter copies masters. Cardenio's praise of Luscinda kindles Fernando's desire for her. Anselmo has everything, yet craves to test his wife. The test ends in three deaths.",
+   "positions": [
+    "mimetic",
+    "restless"
+   ],
+   "where": "I.24-26; I.33-35",
+   "evidence": [
+    183,
+    188,
+    200,
+    264,
+    281,
+    303,
+    305
+   ]
+  },
+  {
+   "idea": "courage",
+   "weight": 2,
+   "stance": "Valor lies between cowardice and rashness, but nearer rashness.",
+   "note": "After challenging a lion, Don Quixote defines valor as a mean and calls rashness the lesser fault. Don Diego thinks such daring closer to madness. Sancho says that whoever seeks danger perishes in it. Later the knight defends his own flight as prudence.",
+   "positions": [
+    "mean",
+    "questioned"
+   ],
+   "where": "I.20; II.4; II.17; II.28",
+   "evidence": [
+    140,
+    474,
+    562,
+    564,
+    565,
+    568,
+    642
+   ]
+  },
+  {
+   "idea": "history",
+   "weight": 2,
+   "stance": "History must be true, yet fable easily passes for it.",
+   "note": "The narrator demands exact, impartial historians while presenting a fiction credited to the Arab author Cide Hamete. Don Quixote treats King Arthur and Hector as equally historical. The canon grants that the Cid lived but doubts the deeds told of him.",
+   "positions": [
+    "exemplary",
+    "particular"
+   ],
+   "where": "I.9; I.13; I.49; II.3",
+   "evidence": [
+    60,
+    61,
+    83,
+    422,
+    423,
+    467,
+    470
+   ]
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "entries": [
+  {
+   "idea": "art",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    4,
+    15,
+    16,
+    61,
+    114
+   ]
+  },
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    37,
+    53,
+    54
+   ]
+  },
+  {
+   "idea": "chance",
+   "verdict": "unsettled",
+   "problem": "The notes support art over chance in medicine, but they do not show the denial of spontaneity, and one passage grants that a kind of dropsy needs good fortune.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    15,
+    111
+   ]
+  },
+  {
+   "idea": "custom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    43,
+    47,
+    55,
+    56,
+    58
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "unsettled",
+   "problem": "The notes do not cover the Oath, and show only the related aim of doing good or no harm.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    113
+   ]
+  },
+  {
+   "idea": "element",
+   "verdict": "unsettled",
+   "problem": "The notes do not cover Nature of Man, and the passages from Ancient Medicine speak of many powers in the body, not four humors.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    21
+   ]
+  },
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    20,
+    124,
+    125,
+    132
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    4,
+    17,
+    20
+   ]
+  },
+  {
+   "idea": "medicine",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    94,
+    113,
+    114,
+    117
+   ]
+  },
+  {
+   "idea": "mind",
+   "verdict": "unsettled",
+   "problem": "The notes do not show the brain as the source of thought and feeling, and only link derangement to black bile and one death to an affection of the brain.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    102,
+    141
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    34,
+    53,
+    58,
+    109
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "unsettled",
+   "problem": "The notes show that no disease is more divine than another, but not the attack on magicians and purifiers or the charge that sacredness hides ignorance.",
+   "stance": null,
+   "note": null,
+   "evidence": [
+    53,
+    54,
+    62
+   ]
+  },
+  {
+   "idea": "sign",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    59,
+    64,
+    66,
+    67,
+    71,
+    104,
+    116
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "habit",
+   "weight": 3,
+   "stance": "The body tolerates best what it is used to.",
+   "note": "A faulty diet kept steadily is safer than a sudden change to another. Some people fall ill if they alter their number of daily meals even once. A body rested long against its usage does not regain its strength at once.",
+   "positions": [
+    "second-nature"
+   ],
+   "where": "Regimen in Acute Diseases 9-12, 18; Appendix 18; Ancient Medicine 10",
+   "evidence": [
+    14,
+    85,
+    87,
+    92,
+    98,
+    107
+   ]
+  },
+  {
+   "idea": "change",
+   "weight": 2,
+   "stance": "Great sudden changes harm the body, but change rouses minds.",
+   "note": "Regimen in Acute Diseases argues from diet, exercise and rest that great changes hurt in either direction. Starving a patient suddenly is therefore wrong. Airs, Waters, Places adds that varied seasons wake the understanding, while uniform ones leave people sluggish.",
+   "positions": [],
+   "where": "Regimen in Acute Diseases 8-12; Airs, Waters, Places 11, 16, 23",
+   "evidence": [
+    39,
+    46,
+    55,
+    83,
+    86,
+    93
+   ]
+  },
+  {
+   "idea": "liberty",
+   "weight": 2,
+   "stance": "People who rule themselves fight bravely for their own gain.",
+   "note": "Subjects of kings avoid seeming warlike, since they bear the dangers and their masters take the profit. Greeks or barbarians in Asia who live independently are the most warlike. They keep the rewards of their own labor and valor.",
+   "positions": [
+    "self-rule"
+   ],
+   "where": "Airs, Waters, Places 16, 23",
+   "evidence": [
+    47,
+    49,
+    56
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "Sure knowledge of human nature comes through medicine, not speculation.",
+   "note": "Ancient Medicine 20 leaves accounts of man's origin to philosophers such as Empedocles. The physician learns what man is in relation to food and drink. Knowledge also has limits: some skull fissures are too fine to be found in time.",
+   "positions": [
+    "senses",
+    "limits"
+   ],
+   "where": "Ancient Medicine 1, 20; Injuries of the Head 4, 14",
+   "evidence": [
+    2,
+    25,
+    26,
+    27,
+    143,
+    149
+   ]
+  },
+  {
+   "idea": "progress",
+   "weight": 2,
+   "stance": "Medicine advances by building on what was already found.",
+   "note": "Early humans ate raw, strong food like the animals and suffered for it. Need drove them to boil, roast and mix, and that discovery was already medicine. Able inquirers who know past findings will discover more by starting from them.",
+   "positions": [
+    "knowledge"
+   ],
+   "where": "Ancient Medicine 2-3, 12",
+   "evidence": [
+    4,
+    6,
+    7,
+    9,
+    16
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "The right remedy at the wrong time does harm.",
+   "note": "Barley ptisan can be deadly if given before pain is resolved or the bowels are cleared. Food should be kept away from a fever's flare. Drugs and cautery should wait during the great changes of season. The physician judges when, how and to whom.",
+   "positions": [
+    "timing"
+   ],
+   "where": "Regimen in Acute Diseases 5-6 and Appendix 22; Airs, Waters, Places 11; Epidemics 3.16",
+   "evidence": [
+    39,
+    81,
+    82,
+    101,
+    110,
+    135
+   ]
+  },
+  {
+   "idea": "induction",
+   "weight": 2,
+   "stance": "Gather many particulars, find what is common, then predict.",
+   "note": "Epidemics 1 judges a disease from the patient, habits, season, country and symptoms together. Epidemics 3 tells the physician to learn what is common across seasons and diseases. Prognostics says its signs have held true in Libya, Delos and Scythia.",
+   "positions": [
+    "to-universal",
+    "converging"
+   ],
+   "where": "Epidemics 1, Section 3; Epidemics 3.16; Prognostics 15, 25",
+   "evidence": [
+    67,
+    72,
+    119,
+    134
+   ]
+  },
+  {
+   "idea": "courage",
+   "weight": 2,
+   "stance": "Climate and institutions make peoples brave or timid.",
+   "note": "A mild, abundant land where pleasure rules cannot breed courage or endurance. Europeans are braver than Asians because their seasons change more sharply. Institutions also count: despotism unmakes a naturally brave man, and good institutions can instill courage where nature does not.",
+   "positions": [],
+   "where": "Airs, Waters, Places 12, 16, 23-24",
+   "evidence": [
+    41,
+    48,
+    55,
+    56,
+    57
+   ]
+  }
+ ]
+}

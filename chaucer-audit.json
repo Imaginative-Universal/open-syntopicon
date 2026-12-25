@@ -1,0 +1,291 @@
+{
+ "entries": [
+  {
+   "idea": "experience",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    141,
+    142,
+    144,
+    146,
+    157,
+    158,
+    159
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    65,
+    74,
+    76,
+    77
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    146,
+    150,
+    156,
+    161,
+    168
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    163,
+    164,
+    165
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    71,
+    72,
+    300
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    202,
+    211,
+    226,
+    258,
+    259,
+    266,
+    274
+   ]
+  },
+  {
+   "idea": "memory",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    373,
+    374,
+    375,
+    378,
+    379,
+    381
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    26,
+    84,
+    472
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    9,
+    10,
+    17,
+    18,
+    24
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    292,
+    294,
+    301,
+    302
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "sin",
+   "weight": 3,
+   "stance": "Pride is the root of sin, and penitence the cure.",
+   "note": "The Parson closes the tale-telling with a treatise on penitence. Pride is the root from which the other chief sins grow. Sin becomes actual when a person consents to temptation. Confession must be whole, plain and voluntary, and no penitent need despair.",
+   "positions": [
+    "pride",
+    "repentance",
+    "disorder"
+   ],
+   "where": "Parson's Tale",
+   "evidence": [
+    441,
+    448,
+    449,
+    451,
+    462,
+    463,
+    469
+   ]
+  },
+  {
+   "idea": "chance",
+   "weight": 3,
+   "stance": "Fortune's wheel turns, and no one should trust her favor.",
+   "note": "The Monk tells of the mighty brought low, among them Zenobia, Pompey and Caesar, and warns against trusting Fortune. A widow in the Knight's Tale blames her false wheel. The Nun's Priest turns the theme to comedy when a captured cock outwits the fox.",
+   "positions": [
+    "fortune"
+   ],
+   "where": "Knight's Tale, opening; Monk's Tale; Nun's Priest's Tale",
+   "evidence": [
+    28,
+    349,
+    359,
+    365,
+    385
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "Virtue shows in deeds, and vice often borrows its look.",
+   "note": "The Summoner's friar professes abstinence while ordering capon liver and roast pig's head. May swears by her honor while signalling her lover. Against such shows stand Griselda's steady patience and the Franklin's characters, whose generous acts call forth others.",
+   "positions": [
+    "hypocrisy"
+   ],
+   "where": "Summoner's Tale; Merchant's Tale; Clerk's Tale; Franklin's Tale",
+   "evidence": [
+    180,
+    186,
+    211,
+    239,
+    276,
+    279,
+    280
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 2,
+   "stance": "Everyone should be constant in adversity, as Griselda was.",
+   "note": "Griselda endures her husband's needless trials without malice. The Clerk says wives should not copy her, since that would be unbearable, but all people should be constant in adversity. Constance, falsely accused and cast adrift, measures her woe against Mary's.",
+   "positions": [
+    "innocent",
+    "meaning"
+   ],
+   "where": "Clerk's Tale, Pars Sexta; Man of Law's Tale",
+   "evidence": [
+    127,
+    134,
+    135,
+    202,
+    211,
+    212
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 2,
+   "stance": "God governs for good ends that people cannot see.",
+   "note": "Palamon asks why the gods torment the innocent. Dorigen asks why a wise God made the deadly black rocks. The Man of Law answers that God's ends are dark to human wit, and the Clerk that adversity is sent for our exercise.",
+   "positions": [
+    "theodicy",
+    "hidden"
+   ],
+   "where": "Knight's Tale, Part One; Man of Law's Tale; Clerk's Tale, Pars Sexta; Franklin's Tale",
+   "evidence": [
+    37,
+    124,
+    133,
+    213,
+    263
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Take counsel, act without haste, and guard your tongue.",
+   "note": "Dame Prudence tells Meliboeus to gather true friends and work by counsel before seeking revenge. The Manciple draws a warier lesson from the crow's fate: keep your tongue. In the Miller's Tale, Nicholas quotes Solomon on counsel to dupe a carpenter.",
+   "positions": [
+    "timing",
+    "self-interest",
+    "cunning"
+   ],
+   "where": "Tale of Meliboeus; Manciple's Tale; Miller's Tale",
+   "evidence": [
+    93,
+    328,
+    330,
+    437
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Lords should temper judgment with mercy, though many seek repayment.",
+   "note": "Theseus, moved by weeping women, spares Palamon and Arcite, saying a lord must show mercy to the repentant. Meliboeus gives up vengeance and forgives his enemies. The Reeve prefers repayment: his cheating miller is cheated in turn.",
+   "positions": [
+    "mercy",
+    "retribution"
+   ],
+   "where": "Knight's Tale, Part Two; Reeve's Prologue and Tale; Tale of Meliboeus",
+   "evidence": [
+    50,
+    51,
+    101,
+    109,
+    335,
+    345
+   ]
+  },
+  {
+   "idea": "truth",
+   "weight": 2,
+   "stance": "Keeping one's word is the highest thing.",
+   "note": "Arviragus weeps but sends Dorigen to keep her rash promise, calling truth the highest thing one may keep. Aurelius then releases her. In the Canon's Yeoman's Tale a swindling canon also swears to keep truth, and uses that trust to cheat a priest.",
+   "positions": [],
+   "where": "Franklin's Tale; Canon's Yeoman's Tale",
+   "evidence": [
+    274,
+    276,
+    418,
+    419
+   ]
+  }
+ ]
+}

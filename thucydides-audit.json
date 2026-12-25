@@ -1,0 +1,350 @@
+{
+ "entries": [
+  {
+   "idea": "cause",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    42,
+    50,
+    64,
+    74
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    116,
+    117,
+    150,
+    189,
+    389
+   ]
+  },
+  {
+   "idea": "empire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    145,
+    146,
+    190,
+    385,
+    480
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    113,
+    149,
+    150,
+    547
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    17,
+    18,
+    332
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    50,
+    51,
+    126,
+    147
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "partly",
+   "problem": "The claim that appeals to right succeed nowhere is too absolute, since Brasidas's just conduct wins cities, and the Plataeans die chiefly because Sparta wants to please Thebes.",
+   "stance": "Cities plead justice but usually decide by interest.",
+   "note": "Cleon demands death for Mytilene as just punishment. Diodotus saves it by arguing from advantage. Sparta executes the Plataeans mainly to please Thebes. The Athenians at Melos limit justice to equals. Yet Brasidas's just and moderate conduct wins cities from Athens.",
+   "evidence": [
+    195,
+    198,
+    205,
+    215,
+    281,
+    361
+   ]
+  },
+  {
+   "idea": "medicine",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    129,
+    133,
+    135
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    199,
+    217,
+    222
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    52,
+    361,
+    368,
+    373
+   ]
+  },
+  {
+   "idea": "prudence",
+   "verdict": "partly",
+   "problem": "Pylos was not luck instead of design, because the storm only forced through a plan Demosthenes had already urged, and his tactics then won the island.",
+   "stance": "Foresight is the statesman's virtue, and chance its limit.",
+   "note": "Themistocles judged sudden crises and foresaw the future by native ability. Pericles advised holding the sea and seeking no new conquests. Yet he warned that events can defy plans. At Pylos a storm carried through the plan Demosthenes had urged in vain.",
+   "evidence": [
+    89,
+    90,
+    95,
+    97,
+    240,
+    257,
+    259
+   ]
+  },
+  {
+   "idea": "revolution",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    218,
+    219,
+    220,
+    221,
+    224
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    192,
+    196,
+    197
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    216,
+    454,
+    484
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "liberty",
+   "weight": 3,
+   "stance": "Cities want independence more than any constitution imposed on them.",
+   "note": "Pericles calls yielding to an equal's command slavery. Brasidas promises to free the Greeks from Athens. The Melians refuse to surrender their ancient freedom. Phrynichus says the allies want independence, not a change of regime, and Thucydides confirms it when oligarchies revolt.",
+   "positions": [
+    "self-rule",
+    "non-interference"
+   ],
+   "where": "1.140-141; 2.37; 4.85-87; 5.100-112; 8.48; 8.64",
+   "evidence": [
+    91,
+    117,
+    282,
+    364,
+    372,
+    511,
+    519
+   ]
+  },
+  {
+   "idea": "chance",
+   "weight": 3,
+   "stance": "War passes into chance, which no planner can command.",
+   "note": "Athenian envoys warn Sparta that a long war becomes an affair of chances. A squall drives the fleet into Pylos. The defeated Spartans then warn Athens that fortune will not stay. Hermocrates concedes that he cannot command it, and Nicias tries to limit his dependence on it.",
+   "positions": [
+    "fortune",
+    "accident",
+    "mastery"
+   ],
+   "where": "1.78; 1.140; 4.3; 4.17-18; 4.62-64; 6.23",
+   "evidence": [
+    56,
+    90,
+    240,
+    246,
+    273,
+    275,
+    388
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 3,
+   "stance": "Hope and greed drive cities past safety into ruin.",
+   "note": "The Corinthians call the Athenians people who take no rest and give none. Diodotus says hope and greed overpower visible dangers. After Pylos Athens refuses peace and grasps at more. Later all fall in love with the Sicilian expedition, and Nicias's warnings only inflame them.",
+   "positions": [
+    "restless"
+   ],
+   "where": "1.70; 3.45; 4.17-21; 4.41; 5.103; 6.24",
+   "evidence": [
+    45,
+    200,
+    251,
+    263,
+    365,
+    389
+   ]
+  },
+  {
+   "idea": "courage",
+   "weight": 2,
+   "stance": "Courage rests on knowledge, practice and character, and each side disputes which.",
+   "note": "Pericles says the bravest know hardship and pleasure clearly and still face danger. Phormio traces confidence to experience in one's own element. Peloponnesian commanders answer that skill is useless without valor. At Mantinea the Spartans are outdone in skill but prevail by courage.",
+   "positions": [
+    "knowledge",
+    "battlefield"
+   ],
+   "where": "2.40; 2.62; 2.87-89; 5.72; 6.72",
+   "evidence": [
+    120,
+    144,
+    161,
+    164,
+    357,
+    422
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "Law restrains people only while fear and order hold.",
+   "note": "Pericles praises obedience to magistrates and to unwritten laws upheld by shame. In the plague no fear of gods or law restrains anyone. At Corcyra passion masters law. Thucydides warns that avengers destroy the common laws that they may later need for their own protection.",
+   "positions": [
+    "rule-of-law"
+   ],
+   "where": "1.77; 2.37; 2.53; 3.37; 3.84",
+   "evidence": [
+    54,
+    118,
+    133,
+    191,
+    222,
+    223
+   ]
+  },
+  {
+   "idea": "oligarchy",
+   "weight": 2,
+   "stance": "Oligarchs claim to serve the city but protect their own power.",
+   "note": "Athenagoras says oligarchy shares danger with the many and keeps the profit. The Four Hundred hide behind a promised Five Thousand. Private rivalry then divides them. Their leaders would sooner call in the enemy than fall victim to a restored democracy.",
+   "positions": [
+    "wealth-rule",
+    "decay",
+    "party"
+   ],
+   "where": "6.38-39; 8.65-66; 8.89-92",
+   "evidence": [
+    404,
+    522,
+    539,
+    541,
+    542
+   ]
+  },
+  {
+   "idea": "emotion",
+   "weight": 2,
+   "stance": "Fear, anger and pity shape decisions more than calculation does.",
+   "note": "Spartan fear of Athens brings on the war. Anger at ravaged land turns the Athenians against Pericles. Cleon calls pity fatal to empire. Euphemus says fear makes Athens hold its empire. At Syracuse the watching army sways bodily with hope and terror.",
+   "positions": [
+    "judgment",
+    "bodily"
+   ],
+   "where": "1.88; 2.21-22; 2.89; 3.40; 6.83; 7.71",
+   "evidence": [
+    64,
+    112,
+    163,
+    194,
+    430,
+    477
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "weight": 2,
+   "stance": "Tyrants seek safety, and fear makes their rule harsh.",
+   "note": "Early tyrants looked to personal safety and achieved little. Thucydides corrects popular belief about the Pisistratids, whose rule was mostly mild. Harmodius and Aristogiton acted from a love affair, not public principle. After their attack Hippias grew fearful and put many citizens to death.",
+   "positions": [
+    "fear",
+    "techniques"
+   ],
+   "where": "1.13; 1.17; 6.53-59; 8.66",
+   "evidence": [
+    10,
+    12,
+    410,
+    411,
+    414,
+    415,
+    521
+   ]
+  }
+ ]
+}

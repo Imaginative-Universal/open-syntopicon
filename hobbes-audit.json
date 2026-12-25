@@ -1,0 +1,407 @@
+{
+ "entries": [
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    48,
+    49,
+    53,
+    56
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    113,
+    114,
+    148,
+    149
+   ]
+  },
+  {
+   "idea": "good",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    50,
+    153,
+    308,
+    615
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    168,
+    169,
+    172,
+    173,
+    202,
+    313
+   ]
+  },
+  {
+   "idea": "happiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    61,
+    90,
+    91
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    121,
+    138,
+    140,
+    141
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    32,
+    34,
+    37
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    124,
+    125,
+    155,
+    252
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    123,
+    204,
+    206,
+    207,
+    209,
+    214
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    4
+   ]
+  },
+  {
+   "idea": "metaphysics",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    601,
+    603,
+    606,
+    607
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    113,
+    116,
+    118,
+    120
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    81,
+    92
+   ]
+  },
+  {
+   "idea": "punishment",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    147,
+    296,
+    297,
+    303
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    55,
+    100,
+    102,
+    317,
+    356
+   ]
+  },
+  {
+   "idea": "sense",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    7,
+    8,
+    9,
+    570
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    159,
+    166
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    115,
+    122,
+    237
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    42,
+    58,
+    59,
+    205,
+    207
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "duty",
+   "weight": 3,
+   "stance": "Subjects owe obedience as long as the sovereign protects them.",
+   "note": "Obligation arises from a man's own act of giving up right. It lasts only while the sovereign can protect. No law can oblige a man to abandon his preservation. Private conscience gives no exemption, since the law is the public conscience.",
+   "positions": [],
+   "where": "Lev. ch. 14; ch. 21; ch. 27; ch. 29; Review and Conclusion",
+   "evidence": [
+    126,
+    218,
+    292,
+    309,
+    642
+   ]
+  },
+  {
+   "idea": "science",
+   "weight": 3,
+   "stance": "Science is knowledge of consequences, reasoned from definitions.",
+   "note": "Science starts from definitions of names and proceeds by method to conclusions. Experience yields only prudence, which is never certain. Making and maintaining commonwealths has certain rules, like arithmetic and geometry, so past practice cannot refute what reason shows.",
+   "positions": [
+    "demonstrative"
+   ],
+   "where": "Lev. ch. 4-5; ch. 7; ch. 9; ch. 20",
+   "evidence": [
+    20,
+    35,
+    44,
+    45,
+    64,
+    80,
+    203
+   ]
+  },
+  {
+   "idea": "matter",
+   "weight": 3,
+   "stance": "Whatever exists is body; incorporeal substance is a contradiction.",
+   "note": "Substance and body mean the same thing. Every part of the universe is body, and what is not body is no part of it. Spirits and angels, where real, are subtle bodies. Calling a spirit incorporeal is only a term of honour.",
+   "positions": [],
+   "where": "Lev. ch. 34; ch. 45; ch. 46",
+   "evidence": [
+    377,
+    381,
+    385,
+    575,
+    604
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "weight": 2,
+   "stance": "Monarchy best joins the ruler's private interest to the public's.",
+   "note": "Monarchy, aristocracy and democracy hold equal power but differ in fitness to secure peace. A monarch's riches and honour arise from his people's. Assemblies are swayed by orators. Elective or limited kings are not sovereigns, and tyranny is only monarchy disliked.",
+   "positions": [
+    "best",
+    "absolute"
+   ],
+   "where": "Lev. ch. 18; ch. 19; ch. 20",
+   "evidence": [
+    169,
+    183,
+    184,
+    185,
+    187,
+    189
+   ]
+  },
+  {
+   "idea": "prophecy",
+   "weight": 2,
+   "stance": "No private claim of revelation binds others or excuses disobedience.",
+   "note": "To say God spoke in a dream is only to say one dreamed it. A true prophet needs both a miracle and the established doctrine. Miracles have ceased, so subjects must test prophets by the doctrine their sovereign commands.",
+   "positions": [
+    "prophet",
+    "natural"
+   ],
+   "where": "Lev. ch. 32; ch. 36; ch. 40",
+   "evidence": [
+    362,
+    363,
+    364,
+    408,
+    438,
+    442
+   ]
+  },
+  {
+   "idea": "immortality",
+   "weight": 2,
+   "stance": "Immortality comes by resurrection and grace, not by nature.",
+   "note": "In Scripture, soul means life or the living creature, not a separable substance. Adam's sin lost eternal life, and Christ restores it to the faithful at the resurrection. The condemned die a second death. Purgatory therefore has no foundation.",
+   "positions": [
+    "resurrection"
+   ],
+   "where": "Lev. ch. 38; ch. 44",
+   "evidence": [
+    421,
+    422,
+    423,
+    427,
+    554,
+    555,
+    565
+   ]
+  },
+  {
+   "idea": "god",
+   "weight": 2,
+   "stance": "We can know that God is, not what he is.",
+   "note": "Tracing causes backward leads to one first cause, called God, of whom we have no idea. Attributes such as infinite express honour, not his nature. His natural right to rule and afflict men, as with Job, rests on irresistible power.",
+   "positions": [
+    "hidden"
+   ],
+   "where": "Lev. ch. 3; ch. 11; ch. 31; ch. 34; ch. 46",
+   "evidence": [
+    27,
+    98,
+    99,
+    349,
+    350,
+    354,
+    380,
+    610
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Honour consists only in the opinion of power.",
+   "note": "A man's worth is his price, what others would give for the use of his power. Honour follows power whether an action is just or unjust. Men fight over signs of contempt, so the sovereign must fix titles and public rank.",
+   "positions": [],
+   "where": "Lev. ch. 10; ch. 13; ch. 18",
+   "evidence": [
+    84,
+    85,
+    117,
+    176,
+    179,
+    580
+   ]
+  }
+ ]
+}

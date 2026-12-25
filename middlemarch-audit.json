@@ -1,0 +1,352 @@
+{
+ "entries": [
+  {
+   "idea": "duty",
+   "verdict": "partly",
+   "problem": "The events are right, but the stance says a dreaded claim binds as duty, while the book says only pity binds Dorothea and shows both women refusing wrongful claims.",
+   "stance": "Pity may bind us, but conscience limits others' claims.",
+   "note": "Casaubon asks Dorothea for a blind promise to follow his wishes after death. Only pity moves her to consent, and he dies first. She later refuses his task. Mary Garth will not burn Featherstone's will, whatever the dying man wants.",
+   "evidence": [
+    278,
+    424,
+    427,
+    428,
+    429,
+    483
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    185,
+    186,
+    217,
+    555,
+    704,
+    707,
+    711,
+    715
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    22,
+    86,
+    241,
+    320,
+    747,
+    748
+   ]
+  },
+  {
+   "idea": "history",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    120,
+    749,
+    750
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    17,
+    174,
+    175,
+    194,
+    425
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "partly",
+   "problem": "Lydgate does not leave his trade; he gives up his research aims and becomes an outwardly successful doctor who counts himself a failure.",
+   "stance": "Good work done well is a kind of worship.",
+   "note": "Caleb Garth reveres business, meaning skilled work on land and buildings, as others revere religion. He stops working for Bulstrode after hearing Raffles's story. Fred Vincy steadies himself in Caleb's trade. Lydgate prospers as a doctor but abandons his first aims.",
+   "evidence": [
+    218,
+    219,
+    355,
+    493,
+    504,
+    617,
+    741,
+    744
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    65,
+    101,
+    145,
+    173,
+    520,
+    577,
+    583,
+    584,
+    736,
+    741
+   ]
+  },
+  {
+   "idea": "medicine",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    105,
+    107,
+    126,
+    129,
+    394,
+    400,
+    401,
+    522,
+    744
+   ]
+  },
+  {
+   "idea": "opinion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    121,
+    135,
+    643,
+    644,
+    647,
+    684,
+    748
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    154,
+    344,
+    345,
+    441,
+    442,
+    554
+   ]
+  },
+  {
+   "idea": "unconscious",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    112,
+    232,
+    550,
+    552,
+    553,
+    613,
+    621,
+    640
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    271,
+    282,
+    289,
+    430,
+    522,
+    523,
+    662,
+    725
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "family",
+   "weight": 3,
+   "stance": "Marriage begins a shared life that is won or lost.",
+   "note": "The Finale calls marriage a great beginning, not an ending. Mrs. Bulstrode stays beside her disgraced husband without reproach. The Lydgates drift apart under debt and silence. Dorothea tells Rosamond that no other tie is so near.",
+   "positions": [
+    "marriage",
+    "inheritance"
+   ],
+   "where": "ch. 42; ch. 58; ch. 74-75; ch. 81; Finale",
+   "evidence": [
+    423,
+    534,
+    669,
+    672,
+    677,
+    713,
+    740
+   ]
+  },
+  {
+   "idea": "self",
+   "weight": 3,
+   "stance": "Character is a living process, changed by deeds and circumstance.",
+   "note": "The narrator calls character a process and an unfolding, with Lydgate still in the making. Farebrother says it is not cut in marble and may become diseased. Dorothea answers that it may be healed. Bulstrode finds his past still part of him.",
+   "positions": [
+    "social",
+    "divided"
+   ],
+   "where": "ch. 15; ch. 61; ch. 68; ch. 70 epigraph; ch. 72",
+   "evidence": [
+    131,
+    133,
+    544,
+    545,
+    614,
+    627,
+    655
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 3,
+   "stance": "Doctrine corrupts morality unless fellow-feeling checks it.",
+   "note": "Bulstrode's doctrine lets him excuse his gains. The narrator answers that only habitual sympathy with individual people keeps any doctrine safe. Farebrother pleads Fred's cause with Mary against his own hopes, and later confesses his temptation to let Fred fail.",
+   "positions": [
+    "sentiment",
+    "hypocrisy"
+   ],
+   "where": "ch. 52; ch. 61; ch. 66; ch. 82",
+   "evidence": [
+    463,
+    553,
+    555,
+    600,
+    602,
+    719
+   ]
+  },
+  {
+   "idea": "will",
+   "weight": 2,
+   "stance": "Resolve usually gives way by small, unnoticed steps.",
+   "note": "Lydgate resolves to avoid Rosamond and is engaged within half an hour of seeing her tears. Ladislaw keeps putting off his departure. The narrator says ruin comes more often from small yieldings to circumstance than from one momentous bargain.",
+   "positions": [
+    "weakness"
+   ],
+   "where": "ch. 18; ch. 27; ch. 31; ch. 60; ch. 79; ch. 82",
+   "evidence": [
+    163,
+    239,
+    269,
+    537,
+    700,
+    701,
+    717
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "Circumstance defeats us partly through our own weakness.",
+   "note": "The narrator watches separate lives slowly converge and act on one another. An epigraph says we forge our own fetters while the world brings the iron. Of Lydgate's concessions to Rosamond, she says greater people would find circumstance less strong.",
+   "positions": [
+    "character"
+   ],
+   "where": "ch. 4 epigraph; ch. 11; ch. 58",
+   "evidence": [
+    27,
+    84,
+    521
+   ]
+  },
+  {
+   "idea": "suffering",
+   "weight": 2,
+   "stance": "Common sorrow is tragic, and pain can become compassion.",
+   "note": "Dorothea weeps in Rome, and the narrator says such frequent sorrow is still tragedy, though we are too dull to feel it. After believing Ladislaw lost, she accepts grief as a companion and goes to help Rosamond.",
+   "positions": [
+    "learning",
+    "compassion"
+   ],
+   "where": "ch. 20; ch. 76; ch. 78; ch. 80-81",
+   "evidence": [
+    171,
+    172,
+    680,
+    699,
+    704,
+    711
+   ]
+  },
+  {
+   "idea": "progress",
+   "weight": 2,
+   "stance": "Improvement is real but slow, uneven and often oversold.",
+   "note": "Lydgate trusts better medical methods but doubts that a political measure can cure society. Caleb Garth calls the railway a good thing. The laborer Timothy Cooper replies that no change has helped the poor man. The Finale finds early reform hopes much checked.",
+   "positions": [
+    "knowledge",
+    "doubted"
+   ],
+   "where": "ch. 13; ch. 45-46; ch. 56; Finale",
+   "evidence": [
+    106,
+    406,
+    413,
+    499,
+    500,
+    501,
+    751
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Those who hold property owe redress to those it wrongs.",
+   "note": "Dorothea says landlords deserve scourging for the sties their tenants live in. She holds that Ladislaw is owed income because his family was wrongly disinherited. Casaubon tells her the matter is beyond her scope, and his codicil later blocks her from repaying it.",
+   "positions": [
+    "due",
+    "fairness"
+   ],
+   "where": "ch. 3; ch. 37; ch. 39; ch. 46; ch. 50",
+   "evidence": [
+    26,
+    325,
+    326,
+    330,
+    340,
+    414,
+    440
+   ]
+  }
+ ]
+}

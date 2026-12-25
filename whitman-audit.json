@@ -1,0 +1,281 @@
+{
+ "entries": [
+  {
+   "idea": "animal",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    29,
+    30,
+    49
+   ]
+  },
+  {
+   "idea": "democracy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    38,
+    93,
+    260,
+    285
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    33,
+    38,
+    47,
+    60,
+    163
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    40,
+    57,
+    70,
+    71,
+    284
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    27,
+    72,
+    74
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    129,
+    131,
+    257,
+    258,
+    349
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19,
+    23,
+    32,
+    73,
+    74,
+    111
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    11,
+    24,
+    70,
+    76,
+    79
+   ]
+  },
+  {
+   "idea": "suffering",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    51,
+    52,
+    232
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "love",
+   "weight": 3,
+   "stance": "The love of comrades will hold a free people together.",
+   "note": "Calamus offers manly attachment as the bond of democracy. The poet dreams of an invincible city of friends. In Drum-Taps a prophetic voice says affection, not lawyers, paper or arms, will unite the states. Song of Myself calls love a kelson of creation.",
+   "positions": [
+    "friendship",
+    "cosmic",
+    "compassion"
+   ],
+   "where": "Song of Myself §5; For You, O Democracy; The Base of All Metaphysics; I Dream'd in a Dream; Over the Carnage Rose Prophetic a Voice",
+   "evidence": [
+    25,
+    93,
+    96,
+    98,
+    100,
+    235,
+    236
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 3,
+   "stance": "War rouses a people, then leaves its dead and maimed.",
+   "note": "Early Drum-Taps poems welcome the rush to arms and let drums break into church and school. Later ones show a mother's grief and the wound-dresser's hospital rounds. In Reconciliation the poet calls his dead enemy a man as divine as himself.",
+   "positions": [
+    "glory",
+    "tragedy",
+    "inner"
+   ],
+   "where": "Drum-Taps: First O Songs for a Prelude; Beat! Beat! Drums!; Come Up from the Fields Father; The Wound-Dresser; Reconciliation; also Song of Myself §36",
+   "evidence": [
+    55,
+    212,
+    214,
+    225,
+    232,
+    239,
+    266
+   ]
+  },
+  {
+   "idea": "immortality",
+   "weight": 3,
+   "stance": "Every identity lasts, and this life prepares a permanent one.",
+   "note": "Book XXIX swears there is nothing but immortality and says transient life forms identity for the permanent. Starting from Paumanok says the real body eludes the corpse-cleaners. So Long! adds survival through songs. Good-Bye My Fancy leaves the outcome open but hopeful.",
+   "positions": [
+    "soul",
+    "fame",
+    "postulate"
+   ],
+   "where": "Starting from Paumanok §13; Book XXIX §8-9; Assurances; So Long!; Continuities; Good-Bye My Fancy!",
+   "evidence": [
+    10,
+    321,
+    323,
+    327,
+    365,
+    375,
+    395
+   ]
+  },
+  {
+   "idea": "liberty",
+   "weight": 3,
+   "stance": "Resist much, obey little, and be your own master.",
+   "note": "The poet warns the States that unquestioning obedience ends in slavery. On the open road he declares himself loosed from limits. The poems on Europe's failed uprisings say the graves of those killed for freedom bear its seed, and liberty is last to leave.",
+   "positions": [
+    "inner",
+    "self-rule"
+   ],
+   "where": "To the States; Song of the Open Road §5; A Song of Joys; Europe; To a Foil'd European Revolutionaire",
+   "evidence": [
+    6,
+    112,
+    140,
+    201,
+    273
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 3,
+   "stance": "Many lives and lands form one identity without losing difference.",
+   "note": "After the catalogue of trades and lives in Song of Myself, the poet says all tend inward to him and he outward to them. Book X makes America's diverse regions one identity. On the Beach at Night Alone finds a vast similitude interlocking everything.",
+   "positions": [
+    "e-pluribus",
+    "whole"
+   ],
+   "where": "Song of Myself §15; Book X; On the Beach at Night Alone; From Paumanok Starting I Fly Like a Bird",
+   "evidence": [
+    31,
+    133,
+    198,
+    215
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 3,
+   "stance": "Sex and appetite are sacred and need no shame.",
+   "note": "Song of Myself declares belief in the flesh and the appetites. A Woman Waits for Me says sex contains bodies, souls and meanings. Spontaneous Me cites unashamed birds and animals. In Out of the Cradle, unsatisfied love becomes the source of the poet's song.",
+   "positions": [
+    "lack"
+   ],
+   "where": "Song of Myself §24; A Woman Waits for Me; Spontaneous Me; Native Moments; Out of the Cradle Endlessly Rocking",
+   "evidence": [
+    39,
+    83,
+    84,
+    88,
+    192
+   ]
+  },
+  {
+   "idea": "good",
+   "weight": 2,
+   "stance": "Evil is real in us but finally serves the good.",
+   "note": "The poet refuses to be the poet of goodness only and confesses common vices in Crossing Brooklyn Ferry. Song of the Universal says only the good is universal. Roaming in Thought sees evil merging and dying. Song at Sunset finds no imperfection anywhere.",
+   "positions": [
+    "beyond"
+   ],
+   "where": "Starting from Paumanok §7; Song of Myself §22; Crossing Brooklyn Ferry §6; Song of the Universal §2; Roaming in Thought; Song at Sunset",
+   "evidence": [
+    13,
+    36,
+    125,
+    178,
+    208,
+    359
+   ]
+  },
+  {
+   "idea": "gender",
+   "weight": 2,
+   "stance": "It is as great to be a woman as a man.",
+   "note": "The opening poem sings the female equally with the male. Song of the Broad-Axe has women take places in public assemblies the same as men. The poet still prizes motherhood above all, and Unfolded out of the Folds derives man's greatness from woman.",
+   "positions": [
+    "equal-capacity",
+    "complement"
+   ],
+   "where": "One's-Self I Sing; Song of Myself §21; I Sing the Body Electric §5; A Woman Waits for Me; Song of the Broad-Axe §5, §11; Unfolded out of the Folds",
+   "evidence": [
+    2,
+    35,
+    81,
+    82,
+    146,
+    151,
+    288
+   ]
+  }
+ ]
+}
