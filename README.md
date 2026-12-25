@@ -13,6 +13,7 @@ data/                 the index, as plain text you can edit
   lexicon.txt         one line per term: id | term in its own script | transliteration | lang | ideas | gloss
   canons.json         the reading lists
   treatments/*.json   the entries: what a book says on an idea (see data/BRIEF.md for the format)
+  gutenberg.txt       which Project Gutenberg ebook holds each book, and what is missing from it
   arcs/*.json         optional short accounts of how each idea developed: [{ idea, turns: [{ text, works: [ids] }] }]
   BRIEF.md            the instructions the entries were written to
   ARCS.md             the instructions the per-idea accounts were written to
@@ -22,6 +23,7 @@ scripts/
   check-batch.mjs     checks one treatments file
   check-arcs.mjs      checks one arcs file
   reference.mjs       regenerates data/reference.md
+  check-gutenberg.mjs compares gutenberg.txt with Gutenberg's catalog
 site/                 the website: index.html, css/, js/, data/ (generated)
 ```
 
@@ -42,6 +44,8 @@ three typefaces from Google Fonts; everything else is in `site/`.
 
 - **Add a book.** Add a line to `data/works.txt`, then add its entries to a file in
   `data/treatments/`. Check them with `node scripts/check-batch.mjs data/treatments/<file>.json <work-id>`.
+- **Link a free text.** Add the ebook number to `data/gutenberg.txt`. A book without a line there
+  gets no Gutenberg link.
 - **Add a reading list.** Add a record to `data/canons.json` and put its id in the lists column of
   each book it includes.
 - **Add an idea or a position.** Add it to `data/ideas.txt`. A leading `+` marks an idea that is not

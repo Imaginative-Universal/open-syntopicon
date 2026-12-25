@@ -61,7 +61,7 @@ export const yearOf = (w) => year(w.year, w.circa);
 export const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
 
 const NUMBER_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
-/** Small numbers as words, for headings set in the display face, whose old-style 0 and 1 read as letters. */
+/** Small numbers as words, for headings set in the display face, where a lone digit reads as a figure in a table. */
 export const spell = (n) => NUMBER_WORDS[n] ?? n.toLocaleString();
 export const Spell = (n) => { const w = spell(n); return w[0].toUpperCase() + w.slice(1); };
 export const spelled = (n, one, many = one + 's') => `${Spell(n)} ${n === 1 ? one : many}`;
@@ -90,6 +90,13 @@ export const KINDS = {
   sci: 'Mathematics and natural science',
   phil: 'Philosophy and theology',
 };
+
+/** The outline of a book's mark, by kind, about as large to the eye as a circle of radius r. */
+export function markPath(kind, r) {
+  if (kind === 'soc') { const a = r * 0.88; return `M${-a},${-a}H${a}V${a}H${-a}Z`; }
+  if (kind === 'sci') { const a = r * 1.18; return `M0,${-a}L${a * 0.98},${a * 0.76}H${-a * 0.98}Z`; }
+  return `M${-r},0A${r},${r} 0 1 1 ${r},0A${r},${r} 0 1 1 ${-r},0Z`;
+}
 
 export const LINK_VERB = { develops: 'develops', transforms: 'transforms', rejects: 'rejects', parallels: 'parallels' };
 export const LINK_GLOSS = {

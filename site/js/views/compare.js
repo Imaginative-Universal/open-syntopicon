@@ -133,11 +133,11 @@ function results(live) {
     rows.length + single ? h('div.overlap', { role: 'img', 'aria-label': `${inAll} ideas in all, ${rows.length - inAll} in some, ${single} in only one` },
       h('span.all', { style: { flex: String(inAll) } }), h('span.some', { style: { flex: String(rows.length - inAll) } }), h('span', { style: { flex: String(single) } })) : null,
     rows.length + single ? h('div.legend',
-      h('span.key', h('i.sw', { style: { background: 'var(--ink)' } }), n === 2 ? `${inAll} in both` : `${inAll} in all ${n}`),
-      n > 2 ? h('span.key', h('i.sw', { style: { background: 'var(--ink-3)' } }), `${rows.length - inAll} in some`) : null,
-      h('span.key', h('i.sw', { style: { background: 'var(--rule)' } }), `${single} in only one`)) : null);
+      h('span.key', h('i.sw.t-all'), n === 2 ? `${inAll} in both` : `${inAll} in all ${n}`),
+      n > 2 ? h('span.key', h('i.sw.t-some'), `${rows.length - inAll} in some`) : null,
+      h('span.key', h('i.sw.t-one'), `${single} in only one`)) : null);
 
-  const table = h('section.cmp-table', { style: { '--n': String(n) } },
+  const table = h('section.cmp-table.sheet', { style: { '--n': String(n) } },
     h('div.cmp-head', h('h4', 'Idea'),
       live.map((w) => h('div.wk',
         h('a.title-i', { href: `#work-${w.id}` }, workLabel(w)),

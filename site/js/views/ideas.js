@@ -19,7 +19,7 @@ export function mount(root, param) {
 // ---------- the index of ideas ----------
 
 function index(root) {
-  const body = h('div');
+  const body = h('div.sheet');
   const search = h('input', { type: 'search', id: 'idea-filter', placeholder: 'Justice, dao, Geist…', value: ui.q, autocomplete: 'off' });
   search.addEventListener('input', () => { ui.q = search.value; draw(); });
   const seg = h('div.seg', { role: 'group', 'aria-label': 'Order' });
@@ -92,9 +92,9 @@ function trace(root, id) {
   view.append(h('section.trace-head',
     h('div.trace-nav',
       h('a', { href: '#ideas' }, 'All ideas'),
-      prev ? h('a', { href: `#idea-${prev.id}`, title: 'Previous idea' }, `‹ ${prev.name}`) : null,
+      prev ? h('a', { href: `#idea-${prev.id}`, title: 'Previous idea' }, `Previous: ${prev.name}`) : null,
       jump,
-      next ? h('a', { href: `#idea-${next.id}`, title: 'Next idea' }, `${next.name} ›`) : null),
+      next ? h('a', { href: `#idea-${next.id}`, title: 'Next idea' }, `Next: ${next.name}`) : null),
     h('h1', idea.name),
     h('p.gloss', idea.gloss),
     h('p.muted', entries.length
@@ -105,19 +105,19 @@ function trace(root, id) {
 
   // the words for it
   const terms = termsOfIdea(id).sort((a, b) => langRank(a.lang) - langRank(b.lang) || a.translit.localeCompare(b.translit));
-  if (terms.length) {
-    view.append(h('section', { style: { display: 'grid', gap: '0.5rem' } },
-      h('h4', 'Terms for this idea in the original languages'),
-      h('div.chain', terms.map((t) => h('a.link', { href: `#term-${t.id}`, title: t.gloss },
+  const account = h('div.account');
+  const words = terms.length ? h('section.words.sheet',
+      h('h2', 'Terms for this idea in the original languages'),
+      terms.map((t) => h('a', { href: `#term-${t.id}`, title: t.gloss },
         h('span.native', { lang: t.lang, dir: 'auto' }, t.term),
-        h('span.translit', t.translit || '\u00a0'),
-        h('span.lang', langName(t.lang)))))));
-  }
+        h('span.translit', t.translit),
+        h('span.lang', langName(t.lang))))) : null;
 
   if (!entries.length) {
+    if (words) account.append(words);
     view.append(h('div.empty',
       h('h2', 'No book in the current canon takes this up'),
-      h('p', `The whole index has ${plural((db.byIdea.get(id) ?? []).length, 'entry', 'entries')} under ${idea.name}. Switch more reading lists on in the bar above to see them.`)));
+      h('p', `The whole index has ${plural((db.byIdea.get(id) ?? []).length, 'entry', 'entries')} under ${idea.name}. Switch more reading lists on in the bar above to see them.`)), account);
     return () => {};
   }
 
@@ -127,15 +127,16 @@ function trace(root, id) {
   const turns = allTurns.filter((t) => !t.works.length || t.works.some((w) => live.has(w)));
   if (turns.length) {
     const hidden = allTurns.length - turns.length;
-    view.append(h('section.arc',
+    account.append(h('section.arc',
       h('h2', 'How the argument developed'),
       turns.map((t) => {
         const cited = t.works.filter((w) => live.has(w));
-        return h('p', t.text, cited.length ? h('span.small.muted', ' ', cited.map((w, i) => [i ? ', ' : '',
+        return h('p', t.text, cited.length ? h('span.cites', cited.map((w, i) => [i ? ', ' : '',
           h('a', { href: `#work-${w}`, onclick: (e) => { if (db.entry.has(`${w}|${id}`)) { e.preventDefault(); goTo(w); } } }, cite(db.work.get(w)))])) : null);
       }),
-      hidden ? h('p.small.muted', { style: { 'font-size': 'var(--step--1)' } }, `${hidden === 1 ? 'One stage is' : `${hidden} stages are`} hidden because the books ${hidden === 1 ? 'it cites' : 'they cite'} are outside the current canon.`) : null));
+      hidden ? h('p.small.muted', `${hidden === 1 ? 'One stage is' : `${hidden} stages are`} hidden because the books ${hidden === 1 ? 'it cites' : 'they cite'} are outside the current canon.`) : null));
   }
+  if (words) account.append(words);
 
   // strands
   const lanes = idea.strands.map((st) => {
@@ -152,10 +153,10 @@ function trace(root, id) {
   for (const l of links) { if (!answered.has(l.to)) answered.set(l.to, []); answered.get(l.to).push(l); }
 
   const chartBox = h('div.strand-chart');
-  const listBox = h('div', { style: { display: 'grid', gap: '1rem' } });
+  const listBox = h('div.stack.wide');
   const typesUsed = ['develops', 'transforms', 'rejects', 'parallels'].filter((t) => links.some((l) => l.anchored && l.type === t));
 
-  view.append(h('section.figure',
+  view.append(h('section.figure.sheet',
     h('div.figure-head',
       h('h2', 'Positions through time'),
       h('p', 'Each row is a position on the idea and each dot is a book that holds it. A row that runs for centuries is a tradition. Select a row’s name to see only the books on that row.')),
@@ -164,7 +165,7 @@ function trace(root, id) {
       typesUsed.map((t) => h('span.key', h('i.linekey.' + t), `${LINK_VERB[t]}: ${LINK_GLOSS[t]}`)),
       h('span.key', h('span.weight', { 'aria-hidden': 'true' }, h('i.on'), h('i.on'), h('i.on')), 'Larger dots where the idea is central to the book'))));
 
-  view.append(insights(idea, entries, lanes, links, yr));
+  view.append(account, insights(idea, entries, lanes, links, yr));
   view.append(listBox);
 
   function goTo(workId) {
@@ -180,14 +181,14 @@ function trace(root, id) {
   // ----- the chart -----
   function drawChart() {
     const W = Math.max(560, Math.floor(chartBox.clientWidth) || 960);
-    const labelW = W < 760 ? 176 : 262, x0 = labelW + 18, x1 = W - 44;
+    const labelW = W < 760 ? 176 : 290, x0 = labelW + 18, x1 = W - 44;
     const works = [...new Set(entries.map((t) => t.work))].map((w) => db.work.get(w));
     const axis = timeAxis(works, (w) => w.year, x0, x1, 0.62);
     const X = (workId) => axis.x(db.work.get(workId));
     const arcs = links.filter((l) => l.anchored);
-    const top = 6, bandH = arcs.length ? 84 : 4, laneH = 27;
+    const top = 6, bandH = arcs.length ? 84 : 4, laneH = 28;
     const lanesTop = top + bandH + 12, axisY = lanesTop + lanes.length * laneH + 4, H = axisY + 30;
-    const maxChars = Math.floor(labelW / 6.4);
+    const maxChars = Math.floor(labelW / 6.7);
     const clip = (str) => (str.length > maxChars ? str.slice(0, maxChars - 1).trimEnd() + '…' : str);
 
     const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img',
@@ -199,7 +200,7 @@ function trace(root, id) {
     };
     const rest = () => {
       tip.hide();
-      for (const d of dots) { d.el.classList.remove('hot'); d.el.classList.toggle('dim', !!ui.strand && d.strand !== ui.strand); }
+      for (const d of dots) { d.el.classList.toggle('hot', d.strand === ui.strand); d.el.classList.toggle('dim', !!ui.strand && d.strand !== ui.strand); }
       for (const a of arcEls) a.el.classList.toggle('dim', !!ui.strand);
     };
 
@@ -208,7 +209,7 @@ function trace(root, id) {
       svg.append(s('line.gridline', { x1: t.x, x2: t.x, y1: lanesTop - 4, y2: axisY }),
         s('text', { x: t.x, y: axisY + 20, 'text-anchor': 'middle', class: 'strand-count' }, year(t.y)));
     }
-    svg.append(s('line.lane', { x1: x0 - 8, x2: x1 + 8, y1: axisY, y2: axisY, style: 'stroke: var(--rule)' }));
+    svg.append(s('line.lane', { x1: x0 - 8, x2: x1 + 8, y1: axisY, y2: axisY, class: 'base' }));
     for (const w of works) svg.append(s('line.tickmark', { x1: axis.x(w), x2: axis.x(w), y1: axisY, y2: axisY + 5 }));
 
     // replies
@@ -235,18 +236,18 @@ function trace(root, id) {
     }
 
     // lanes
-    svg.append(s('text.band-label', { x: x1 + 16, y: lanesTop - 6 }, 'books'));
+    svg.append(s('text.band-label', { x: W, y: lanesTop - 6, 'text-anchor': 'end' }, 'books'));
     lanes.forEach((lane, i) => {
       const y = lanesTop + i * laneH + laneH / 2;
       const on = ui.strand === lane.st.id;
       const label = s('text.strand-label', { x: labelW, y: y + 4, 'text-anchor': 'end', tabindex: 0, role: 'button', 'aria-pressed': String(on),
-        style: `cursor: pointer; ${on ? 'font-weight: 700;' : ''}` }, s('title', `${lane.st.label}. Select to follow this position alone.`), clip(lane.st.label));
+        style: `cursor: pointer` }, s('title', `${lane.st.label}. Select to follow this position alone.`), clip(lane.st.label));
       label.addEventListener('click', () => setStrand(lane.st.id));
       label.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setStrand(lane.st.id); } });
       svg.append(label,
         s('line.lane', { x1: x0 - 8, x2: x1 + 8, y1: y, y2: y }),
         s('text.strand-count', { x: x1 + 16, y: y + 4 }, lane.items.length));
-      if (lane.items.length > 1) svg.append(s('line.span', { x1: X(lane.first.work), x2: X(lane.last.work), y1: y, y2: y, style: ui.strand && !on ? 'opacity: 0.15' : null }));
+      if (lane.items.length > 1) svg.append(s('line.span', { class: on ? 'on' : null, x1: X(lane.first.work), x2: X(lane.last.work), y1: y, y2: y, style: ui.strand && !on ? 'opacity: 0.15' : null }));
       for (const t of lane.items) {
         const w = db.work.get(t.work), cx = axis.x(w);
         const el = s('circle.sdot', { cx, cy: y, r: [0, 3.6, 4.8, 6.2][t.weight] });
@@ -278,7 +279,7 @@ function trace(root, id) {
   function drawList() {
     const lane = ui.strand && lanes.find((l) => l.st.id === ui.strand);
     const shown = lane ? lane.items : entries;
-    const head = h('div', { style: { display: 'grid', gap: '0.3rem' } },
+    const head = h('div.stack',
       h('h2', lane ? `One tradition: ${lane.st.label}` : 'Entries, book by book'),
       lane
         ? h('p.muted', `${plural(shown.length, 'book')} over ${lane.span ? `${lane.span.toLocaleString()} years` : 'a single moment'}. `,
@@ -287,7 +288,7 @@ function trace(root, id) {
     const eras = ERAS.map((era) => {
       const mine = shown.filter((t) => eraOf(yr(t)) === era);
       return mine.length ? h('section.era',
-        h('h2', era.name, h('span.small.muted', { style: { 'font-style': 'normal', 'font-family': 'var(--font-body)' } }, `  ${plural(mine.length, 'book')}`)),
+        h('h2', era.name, ' ', h('span.count', plural(mine.length, 'book'))),
         mine.map((t) => entryCard(t, { headedBy: 'work', answeredBy: answered.get(t.work) ?? [] }))) : null;
     });
     listBox.replaceChildren(head, ...eras.filter(Boolean));

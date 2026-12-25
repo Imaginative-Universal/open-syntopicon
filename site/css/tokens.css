@@ -1,0 +1,60 @@
+/* Every color, face and step the site uses. Light first, then the dark values, once for
+   readers whose system asks for dark and once for an explicit choice. */
+:root {
+  color-scheme: light;
+
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px;
+  --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+
+  --text-xs: 0.8125rem; --text-sm: 0.9rem; --text-md: 1.0625rem; --text-lg: 1.22rem;
+  --text-xl: 1.46rem; --text-2xl: 1.76rem; --text-3xl: 2.1rem; --text-4xl: 2.6rem;
+
+  --font-display: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  /* Gentium carries the prose because it also carries polytonic Greek and the
+     transliteration accents; the names after it cover the scripts it lacks. */
+  --font-body: "Gentium Book Plus", "Gentium Plus", "Noto Serif", "Noto Serif Hebrew", "Noto Naskh Arabic", "Noto Serif Devanagari",
+    "Songti SC", "Noto Serif CJK SC", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+  --font-figure: "IBM Plex Mono", ui-monospace, monospace;
+
+  --radius: 2px; --rule-hair: 1px; --rule-bar: 2px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-micro: 120ms; --dur-flash: 1200ms;
+  --container: 1520px; --gutter: 32px; --bar: 3rem;
+  --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-tray: 400; --z-tooltip: 600;
+
+  --color-paper: oklch(86% 0.012 245); --color-paper-2: oklch(82% 0.013 245); --color-paper-3: oklch(77% 0.014 245);
+  --color-sheet: oklch(95% 0.007 245); --color-sheet-2: oklch(91% 0.010 245);
+  --color-ink: oklch(17% 0.020 245); --color-ink-2: oklch(27% 0.019 245); --color-muted: oklch(39% 0.017 245);
+  --color-rule: oklch(74% 0.013 240); --color-rule-2: oklch(32% 0.018 240);
+  --color-accent: oklch(45% 0.180 350); --color-accent-2: oklch(37% 0.160 350); --color-accent-ink: oklch(97% 0.006 245);
+  --color-focus: oklch(46% 0.190 350);
+  --color-against: oklch(47% 0.170 258);
+  --color-mark: oklch(24% 0.022 245); --color-mark-2: oklch(56% 0.028 245); --color-tie: oklch(60% 0.020 245);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-paper: oklch(16% 0.014 245); --color-paper-2: oklch(21% 0.016 245); --color-paper-3: oklch(26% 0.017 245);
+    --color-sheet: oklch(20% 0.016 245); --color-sheet-2: oklch(25% 0.017 245);
+    --color-ink: oklch(94% 0.007 245); --color-ink-2: oklch(87% 0.009 245); --color-muted: oklch(73% 0.013 245);
+    --color-rule: oklch(34% 0.016 240); --color-rule-2: oklch(70% 0.014 240);
+    --color-accent: oklch(72% 0.150 350); --color-accent-2: oklch(79% 0.120 350); --color-accent-ink: oklch(17% 0.020 245);
+    --color-focus: oklch(76% 0.150 350);
+    --color-against: oklch(70% 0.130 258);
+    --color-mark: oklch(90% 0.010 245); --color-mark-2: oklch(62% 0.026 245); --color-tie: oklch(50% 0.018 245);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper: oklch(16% 0.014 245); --color-paper-2: oklch(21% 0.016 245); --color-paper-3: oklch(26% 0.017 245);
+  --color-sheet: oklch(20% 0.016 245); --color-sheet-2: oklch(25% 0.017 245);
+  --color-ink: oklch(94% 0.007 245); --color-ink-2: oklch(87% 0.009 245); --color-muted: oklch(73% 0.013 245);
+  --color-rule: oklch(34% 0.016 240); --color-rule-2: oklch(70% 0.014 240);
+  --color-accent: oklch(72% 0.150 350); --color-accent-2: oklch(79% 0.120 350); --color-accent-ink: oklch(17% 0.020 245);
+  --color-focus: oklch(76% 0.150 350);
+  --color-against: oklch(70% 0.130 258);
+  --color-mark: oklch(90% 0.010 245); --color-mark-2: oklch(62% 0.026 245); --color-tie: oklch(50% 0.018 245);
+}
+@media (max-width: 60rem) { :root { --gutter: 20px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; } }

@@ -11,14 +11,41 @@ export function specimen(termId, link = true) {
     t.translit ? h('span.translit', t.translit) : null);
 }
 
+/** The editions on Project Gutenberg, matched book by book in data/gutenberg.txt. */
+export const editionsOf = (w) => (w.gutenberg?.editions ?? []).map((e) => ({ label: e.label, url: `https://www.gutenberg.org/ebooks/${e.id}` }));
+
+/** Searches of other libraries, for a book Gutenberg lacks or a reader who wants another translation. */
+const NO_AUTHOR = /anonymous|bible|testament|canon|scripture|school|^paul$/i;
+export function librarySearches(w) {
+  const plain = (x) => x.normalize('NFD').replace(/\p{M}/gu, '').replace(/[ʿʾ]/g, '');
+  const title = plain(w.title).split(/[:,]/)[0].replace(/^(The|A|An) /, '');
+  const name = authorShort(w), scripture = /bible|testament|^paul$/i.test(name);
+  const known = w.author.match(/\((Avicenna|Averroes)\)/)?.[1];
+  const surname = plain(name).split(/ and |, /)[0].replace(/ Jr\.$/, '').match(/^(Murasaki|Sima)\b|(Du )?[^ -]+$/)[0];
+  const author = scripture ? 'Bible' : NO_AUTHOR.test(name) ? '' : known ?? surname;
+  const last = title.includes(author) ? '' : author;  // Mencius by Mencius needs the name once
+  const q = encodeURIComponent(`${title} ${last}`.trim());
+  return [{ label: 'Internet Archive', url: `https://archive.org/search?query=${q}` },
+    { label: 'Open Library', url: `https://openlibrary.org/search?q=${q}` }];
+}
+export const outLink = (l, text = l.label) => h('a', { href: l.url, target: '_blank', rel: 'noopener noreferrer' }, text);
+
+/** The line after a passage reference: where to open the book, or nothing if Gutenberg lacks it. */
+function readIt(w) {
+  const all = editionsOf(w);
+  if (!all.length) return null;
+  if (all.length === 1) return [' ', outLink(all[0], w.gutenberg.note ? 'Read part of it on Project Gutenberg' : 'Read it on Project Gutenberg')];
+  return [' On Project Gutenberg: ', all.map((e, i) => [i ? ', ' : '', outLink(e)])];
+}
+
 export const weightDots = (n) => h('span.weight', { title: ['', 'A passage people cite', 'A substantial treatment', 'An organizing theme of the book'][n], role: 'img', 'aria-label': `Weight ${n} of 3` },
   [1, 2, 3].map((i) => h('i' + (i <= n ? '.on' : ''))));
 
 export function replyLine(verbType, target, note, { incoming = false } = {}) {
   const by = byline(target);
-  return h('p.reply',
-    h('span.verb', h('i.linekey.' + verbType), incoming ? `${LINK_VERB[verbType]} it` : LINK_VERB[verbType]),
-    h('span', h('a.title-i', { href: `#work-${target.id}` }, workLabel(target)), by ? ` (${by}). ` : '. ', note));
+  const Verb = LINK_VERB[verbType][0].toUpperCase() + LINK_VERB[verbType].slice(1);
+  return h('p.reply', h('i.linekey.' + verbType),
+    h('span', incoming ? null : [h('span.verb', Verb), ' '], h('a.title-i', { href: `#work-${target.id}` }, workLabel(target)), by ? ` (${by})` : '', incoming ? [' ', h('span.verb', `${LINK_VERB[verbType]} it`)] : null, '. ', note));
 }
 
 /**
@@ -39,11 +66,11 @@ export function entryCard(t, { headedBy = 'work', answeredBy = [] } = {}) {
       h('p.note', t.note),
       t.strands.length ? h('div.tags', t.strands.map((st) => h('span.tag', idea.strand.get(st)?.label ?? st))) : null,
       t.terms.length ? h('div.specimens', t.terms.map((x) => specimen(x))) : null,
-      t.loci ? h('p.loci', t.loci) : null,
-      out.length || answeredBy.length ? h('div.replies',
-        out.map((l) => replyLine(l.type, db.work.get(l.to), l.note)),
-        answeredBy.map((a) => replyLine(a.type, db.work.get(a.from), a.note, { incoming: true }))) : null,
+      t.loci ? h('p.loci', t.loci, headedBy === 'work' ? readIt(w) : null) : null,
       headedBy === 'work' ? h('div.entry-actions',
         h('button.btn.quiet.tiny', { type: 'button', 'aria-pressed': String(picked), onclick: () => togglePick(w.id) },
-          picked ? 'In the comparison' : 'Add to comparison')) : null));
+          picked ? 'In the comparison' : 'Add to comparison')) : null),
+    out.length || answeredBy.length ? h('div.replies',
+      out.map((l) => replyLine(l.type, db.work.get(l.to), l.note)),
+      answeredBy.map((a) => replyLine(a.type, db.work.get(a.from), a.note, { incoming: true }))) : null);
 }

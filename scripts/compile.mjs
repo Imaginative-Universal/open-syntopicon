@@ -2,7 +2,7 @@
 // Usage: node scripts/compile.mjs
 import { writeFileSync, readFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, DATA, LANGS, readIdeas, readWorks, readLexicon, readBatches, checkBatch } from './lib.mjs';
+import { ROOT, DATA, LANGS, readIdeas, readWorks, readGutenberg, readLexicon, readBatches, checkBatch } from './lib.mjs';
 
 const OUT = join(ROOT, 'site', 'data');
 mkdirSync(OUT, { recursive: true });
@@ -17,6 +17,9 @@ const ideaById = new Map(ideas.map((i) => [i.id, i]));
 const workById = new Map(works.map((w) => [w.id, w]));
 const termById = new Map(lexicon.map((t) => [t.id, t]));
 const warnings = [];
+
+const gutenberg = readGutenberg();
+for (const id of gutenberg.keys()) if (!workById.has(id)) warnings.push(`gutenberg.txt: no work ${id}`);
 
 // 1. Fold in what the batches declare.
 for (const b of batches) {
@@ -93,7 +96,7 @@ for (const t of treatments) perWork.set(t.work, (perWork.get(t.work) ?? 0) + 1);
 const perLine = (rows) => '[\n' + rows.map((r) => JSON.stringify(r)).join(',\n') + '\n]\n';
 const write = (name, rows) => writeFileSync(join(OUT, name), perLine(rows));
 
-write('works.json', works.map((w) => ({ ...w, blurb: w.blurb ?? '' })));
+write('works.json', works.map((w) => ({ ...w, blurb: w.blurb ?? '', ...(gutenberg.has(w.id) ? { gutenberg: gutenberg.get(w.id) } : {}) })));
 write('ideas.json', ideas);
 write('lexicon.json', lexicon);
 write('canons.json', canons);

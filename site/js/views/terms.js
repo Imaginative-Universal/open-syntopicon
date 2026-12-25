@@ -37,11 +37,11 @@ export function mount(root, param) {
       h('div.head',
         h('span.native', { lang: t.lang, dir: 'auto' }, t.term),
         t.translit ? h('span.translit', t.translit) : null),
-      h('p.gloss', t.gloss),
+      h('div.defn', h('p.gloss', t.gloss),
       h('p.where', h('span', 'Filed under'),
         t.ideas.map((i) => db.idea.get(i)).filter(Boolean).map((i) => h('a', { href: `#idea-${i.id}` }, i.name))),
-      kin.length ? h('p.where', h('span', 'Compare'), kin.slice(0, 6).map((o) => specimen(o.id))) : null,
-      used.length
+      kin.length ? h('p.where', h('span', 'Compare'), kin.slice(0, 6).map((o) => specimen(o.id))) : null),
+      h('div.uses', used.length
         ? h('details', target === t ? { open: true } : null,
           h('summary', `Used in ${plural(used.length, 'entry', 'entries')} in ${plural(new Set(used.map((e) => e.work)).size, 'book')}`),
           h('ul', used.map((e) => {
@@ -49,7 +49,7 @@ export function mount(root, param) {
             return h('li', h('a.title-i', { href: `#work-${w.id}` }, workLabel(w)), ' on ',
               h('a', { href: `#idea-${idea.id}` }, idea.name), `: ${e.stance}`);
           })))
-        : h('p.small.muted', 'No book in the current canon is indexed with this word.'));
+        : h('p.small.muted', 'No book in the current canon is indexed with this word.')));
   }
 
   function draw() {
@@ -63,8 +63,8 @@ export function mount(root, param) {
     }
     const groups = LANG_ORDER.filter((l) => list.some((t) => t.lang === l)).map((l) => {
       const mine = list.filter((t) => t.lang === l).sort((a, b) => (a.translit || a.term).localeCompare(b.translit || b.term));
-      return h('section.lang-group',
-        h('h2', langName(l), h('span.small.muted', { style: { 'font-style': 'normal', 'font-family': 'var(--font-body)' } }, `  ${plural(mine.length, 'word')}`)),
+      return h('section.lang-group.sheet',
+        h('h2', langName(l), ' ', h('span.count', plural(mine.length, 'word'))),
         h('div.term-grid', mine.map(card)));
     });
     body.replaceChildren(...groups);

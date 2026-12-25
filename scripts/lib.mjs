@@ -48,6 +48,19 @@ export function readWorks() {
   });
 }
 
+/** Editions on Project Gutenberg, by work id. */
+export function readGutenberg() {
+  return new Map(lines('gutenberg.txt').map((line) => {
+    const [id, numbers, note] = cells(line);
+    const editions = numbers.split(',').map((x) => {
+      const [n, label] = x.split('=').map((y) => y.trim());
+      if (!/^\d+$/.test(n)) throw new Error(`gutenberg.txt: bad number "${n}" for ${id}`);
+      return { id: Number(n), ...(label ? { label } : {}) };
+    });
+    return [id, { editions, ...(note ? { note } : {}) }];
+  }));
+}
+
 export function readLexicon() {
   return lines('lexicon.txt').map((line) => {
     const [id, term, translit, lang, ideas, gloss] = cells(line);

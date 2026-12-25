@@ -49,19 +49,26 @@ function drawCanonBar() {
   const counts = new Map(db.canons.map((c) => [c.id, 0]));
   for (const w of db.works) for (const c of w.canons) counts.set(c, (counts.get(c) ?? 0) + 1);
   const edits = handEdits();
+  const total = () => [h('strong', activeWorks().length), ` of ${db.works.length} books`];
+  const actions = () => [
+    edits ? h('span', `${plural(edits, 'book')} changed by hand, `, h('button.linkish', { type: 'button', onclick: clearHandEdits }, 'undo')) : null,
+    h('button.linkish', { type: 'button', onclick: () => setCanons(db.canons.map((c) => c.id)) }, 'All lists'),
+    h('button.linkish', { type: 'button', onclick: () => setCanons(['g1']) }, 'Only 1952'),
+    h('a', { href: '#books' }, 'Choose book by book'),
+  ];
+  fill($('#canon-actions'), actions());
+  // On a narrow screen the lists fold behind one line; `open` survives a redraw.
+  const toggle = h('button.canon-toggle', { type: 'button', 'aria-expanded': String(bar.classList.contains('open')), 'aria-controls': 'canon-lists',
+    onclick: () => toggle.setAttribute('aria-expanded', String(bar.classList.toggle('open'))) }, h('b', total()), h('span', 'Reading lists'));
   bar.replaceChildren(
-    h('span.canonbar-label', { id: 'canon-label' }, 'Reading lists'),
-    h('div.canon-lists', { role: 'group', 'aria-labelledby': 'canon-label' },
+    toggle,
+    h('p.canon-count', total()),
+    h('div.canon-lists', { role: 'group', id: 'canon-lists', 'aria-label': 'Reading lists' },
       db.canons.map((c) => h('button.list-chip', {
         type: 'button', 'aria-pressed': String(state.canons.has(c.id)), title: `${c.long}. ${c.note}`,
         onclick: () => toggleCanon(c.id),
       }, c.name, h('span.n', counts.get(c.id))))),
-    h('div.canon-meta',
-      h('span.canon-count', h('strong', activeWorks().length), ` of ${db.works.length} books included`),
-      edits ? h('span', `${plural(edits, 'book')} changed by hand `, h('button.linkish', { type: 'button', onclick: clearHandEdits }, 'undo')) : null,
-      h('button.linkish', { type: 'button', onclick: () => setCanons(db.canons.map((c) => c.id)) }, 'All lists'),
-      h('button.linkish', { type: 'button', onclick: () => setCanons(['g1']) }, 'Only 1952'),
-      h('a', { href: '#books' }, 'Choose book by book')),
+    h('div.canon-actions', actions()),
   );
 }
 

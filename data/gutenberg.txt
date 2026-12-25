@@ -1,0 +1,141 @@
+# English texts on Project Gutenberg, by ebook number (https://www.gutenberg.org/ebooks/<number>).
+# work id | number, or number=label for each volume | what is missing or different, if anything
+# Each was matched by hand against Gutenberg's catalog of December 2026. A book that is absent
+# here had no English text of its own in that catalog. Check numbers with scripts/check-gutenberg.mjs.
+gilgamesh | 11000 | Older Babylonian fragments, not the later standard version.
+iliad | 2199
+odyssey | 1727
+upanishads | 3283 | A selection of the Upanishads.
+genesis | 8001
+oresteia | 8604
+analects | 3330
+job | 8018
+antigone | 31
+medea | 35451
+herodotus | 2707=Volume 1, 2456=Volume 2
+oedipus | 31
+clouds | 2562
+bacchae | 35173
+thucydides | 7142
+hippocrates | 72583 | The first of two volumes.
+sunzi | 132
+plato-apology | 1656
+plato-meno | 1643
+plato-gorgias | 1672
+plato-phaedo | 1658
+plato-symposium | 1600
+plato-republic | 1497
+plato-phaedrus | 1636
+plato-timaeus | 1572
+daodejing | 216
+aristotle-organon | 2412 | The Categories only.
+aristotle-poetics | 1974
+aristotle-ethics | 8438
+aristotle-politics | 6762
+euclid | 21076 | Books I to VI only.
+mencius | 10056 | Part of an anthology, and may be abridged.
+zhuangzi | 59709
+buddha | 2017 | The Dhammapada only.
+ecclesiastes | 8021
+gita | 2388
+lucretius | 785
+cicero | 47001
+aeneid | 228
+ovid | 21765=Books I to VII, 26073=Books VIII to XV
+romans | 8045
+matthew | 8040
+john | 8043
+plutarch | 674
+epictetus | 10661=Selected Discourses with the Handbook, 45109=Handbook | The Discourses are a selection.
+tacitus | 7959 | The first six books only.
+marcus | 2680
+plotinus | 42930=Volume 1, 42931=Volume 2, 42932=Volume 3, 42933=Volume 4 | Arranged by date of writing, not in the usual order.
+augustine-confessions | 3296
+augustine-city | 45304=Volume 1, 45305=Volume 2
+boethius | 14328
+quran | 2800
+shankara | 16295 | The first part only.
+murasaki | 66057 | Arthur Waley’s translation, which may not be complete here.
+ghazali | 58977
+ibn-tufayl | 16831
+averroes | 65708 | Printed with other works by Averroes.
+maimonides | 73584
+rumi | 61724 | The first of six books.
+aquinas | 17611=Part I, 17897=Part I-II, 18755=Part II-II, 19950=Part III
+dante | 1004
+chaucer | 2383
+erasmus | 9371
+machiavelli | 1232
+more | 2130
+luther | 1911
+calvin | 45001=Volume 1, 64392=Volume 2
+montaigne | 3600
+hamlet | 1524
+cervantes | 996
+lear | 1532
+macbeth | 1533
+tempest | 1540
+bacon | 45988
+harvey | 67065
+descartes-discourse | 59
+descartes-meditations | 70091
+hobbes | 3207
+milton | 26
+pascal | 18269
+spinoza | 3800
+newton | 76404
+locke-treatise | 7370
+locke-essay | 10615=Volume 1, 10616=Volume 2
+berkeley | 4723
+swift | 829
+hume | 9662
+rousseau-inequality | 11136
+voltaire | 19942
+rousseau-contract | 46333
+smith | 3300
+declaration | 16780
+gibbon | 731=Volume 1, 732=Volume 2, 733=Volume 3, 734=Volume 4, 735=Volume 5, 736=Volume 6
+kant-pure | 4280
+kant-groundwork | 5682
+federalist | 1404
+burke | 15679 | In volume 3 of his collected works.
+wollstonecraft | 3420
+wordsworth | 12383 | In volume 3 of his poetical works.
+faust | 14591 | Part One only.
+austen | 1342
+frankenstein | 84
+schopenhauer | 38427=Volume 1, 40097=Volume 2, 40868=Volume 3
+clausewitz | 1946
+tocqueville | 815=Volume 1, 816=Volume 2
+emerson | 2944=First Series, 2945=Second Series
+kierkegaard | 60333 | Excerpts, in a volume of selections.
+douglass | 23
+manifesto | 61
+moby-dick | 2701
+whitman | 1322
+darwin | 1228
+mill-liberty | 34901
+mill-utilitarianism | 11224
+lincoln | 4=Gettysburg Address, 8=Second Inaugural
+dickinson | 12242
+crime-punishment | 2554
+war-and-peace | 2600
+middlemarch | 145
+dolls-house | 2542
+karamazov | 28054
+huck-finn | 76
+nietzsche-bge | 4363
+nietzsche-genealogy | 52319
+james-psychology | 57628=Volume 1, 57634=Volume 2
+heart-of-darkness | 219
+freud-dreams | 66048
+du-bois | 408
+james-pragmatism | 5116
+gandhi | 40461
+proust | 7178
+kafka | 5200
+einstein | 30155
+dewey | 852
+waste-land | 1321
+ulysses | 4300
+freud-civilization | 78221

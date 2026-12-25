@@ -1,13 +1,14 @@
-// The map: every book in the canon as a dot, joined to the books it shares ideas with
-// or directly answers.
+// The map: the books of the canon and the ideas that join them, as a turning cloud of words,
+// as a flat map of books, or along a line of time.
 
 /* global d3 */
-import { h, s, fill, tip, yearOf, plural, listing, KINDS, timeAxis, yearTicks, reducedMotion, debounce, LINK_GLOSS } from '../util.js';
+import { h, s, fill, tip, markPath, yearOf, plural, listing, KINDS, timeAxis, yearTicks, reducedMotion, debounce, LINK_GLOSS } from '../util.js';
 import { db, state, activeWorks, affinities, replies, repliesFrom, repliesTo, kinOf, pairOf, entriesOfWork, entriesOfIdea,
   ideaCount, togglePick, setPick, dominantType, workLabel, authorShort, langName } from '../store.js';
+import { createCloud } from './cloud.js';
 
 // What the reader has set, kept while they move between views.
-const ui = { layout: 'affinity', connect: 'shared', k: 3, kr: 2, lens: '', focus: null, edge: null };
+const ui = { layout: 'cloud', words: 'english', connect: 'shared', k: 3, kr: 2, lens: '', focus: null, edge: null };
 const lastPos = new Map();
 const LANES = ['lit', 'phil', 'soc', 'sci'];
 
@@ -15,9 +16,14 @@ export function mount(root) {
   const works = activeWorks();
   const view = h('div.view');
   root.append(view);
-  view.append(h('section.lede',
-    h('h1', 'How the books connect through the ideas they share'),
-    h('p', 'Each dot is a book, colored by kind and sized by how many ideas it takes up. Lines join books that treat the same ideas.')));
+  const intro = h('p');
+  const drawIntro = () => {
+    intro.textContent = ui.layout === 'cloud'
+      ? 'Each word is an idea, larger when more books treat it. Each mark is a book, floating among its ideas. Choose either one to see what it is joined to.'
+      : 'Each mark is a book. Its shape shows the kind of book and its size how many ideas it takes up. Lines join books that treat the same ideas.';
+  };
+  drawIntro();
+  view.append(h('section.lede', h('h1', 'How the books connect through the ideas they share'), intro));
 
   if (!works.length) {
     view.append(h('div.empty', h('h2', 'No books included'), h('p', 'Turn on a reading list in the bar above to see the map.')));
@@ -32,7 +38,7 @@ export function mount(root) {
     h('div.seg', { role: 'group', 'aria-label': label }, options.map(([value, text]) =>
       h('button', { type: 'button', 'aria-pressed': String(ui[key] === value), onclick: () => { ui[key] = value; ui.edge = null; redrawAll(); } }, text))));
 
-  const lensSelect = h('select', { id: 'lens', onchange: (e) => { ui.lens = e.target.value; ui.edge = null; layout(true); drawControls(); drawPanel(); } },
+  const lensSelect = h('select', { id: 'lens', onchange: (e) => { ui.lens = e.target.value; ui.edge = null; if (cloud) ui.focus = null; layout(true); if (ui.lens) cloud?.show('idea', ui.lens); drawControls(); drawPanel(); } },
     h('option', { value: '' }, 'All ideas'),
     [...db.ideas].sort((a, b) => a.name.localeCompare(b.name)).filter((i) => ideaCount(i.id) > 0)
       .map((i) => h('option', { value: i.id, selected: ui.lens === i.id }, `${i.name} (${ideaCount(i.id)})`)));
@@ -41,13 +47,13 @@ export function mount(root) {
     [...works].sort((a, b) => a.title.localeCompare(b.title)).map((w) => h('option', { value: w.id }, `${w.title} (${authorShort(w)})`)));
 
   const controls = h('div.controls');
-  view.append(controls);
   function drawControls() {
     lensSelect.value = ui.lens;
     fill(controls,
-      seg('Arrange', 'layout', [['affinity', 'By affinity'], ['time', 'In time']]),
-      seg('Join books that', 'connect', [['shared', 'Share ideas'], ['replies', 'Answer each other']]),
-      ui.connect === 'shared'
+      seg('Arrange', 'layout', [['cloud', 'Cloud'], ['affinity', 'By affinity'], ['time', 'In time']]),
+      ui.layout === 'cloud' ? seg('Words in', 'words', [['english', 'English'], ['native', 'Original languages']]) : null,
+      ui.layout === 'cloud' ? null : seg('Join books that', 'connect', [['shared', 'Share ideas'], ['replies', 'Answer each other']]),
+      ui.layout === 'cloud' ? null : ui.connect === 'shared'
         ? h('label.ctl', h('span', `Lines per book: ${ui.k}`),
           h('input', { type: 'range', id: 'links-per-book', min: 1, max: 6, step: 1, value: ui.k,
             oninput: (e) => { ui.k = +e.target.value; e.target.previousSibling.textContent = `Lines per book: ${ui.k}`; }, onchange: () => layout(true) }))
@@ -60,23 +66,26 @@ export function mount(root) {
   }
 
   const legend = h('div.legend');
-  view.append(legend);
   function drawLegend() {
     fill(legend,
       Object.entries(KINDS).map(([k, name]) => h('span.key', h('i.sw.' + k), name)),
-      ui.connect === 'replies' ? Object.keys(LINK_GLOSS).map((t) => h('span.key', h('i.linekey.' + t), `${t}: ${LINK_GLOSS[t]}`)) : null);
+      ui.connect === 'replies' && ui.layout !== 'cloud' ? Object.keys(LINK_GLOSS).map((t) => h('span.key', h('i.linekey.' + t), `${t}: ${LINK_GLOSS[t]}`)) : null);
   }
 
   // ---------- chart ----------
   const svgEl = s('svg', { role: 'img', 'aria-label': `Map of ${works.length} books joined by the ideas they share. The Books view lists the same books as a table.` });
   const note = h('p.chart-note');
-  const chartEl = h('div.chart', svgEl,
-    h('div.zoomers',
-      h('button', { type: 'button', 'aria-label': 'Zoom in', onclick: () => zoomBy(1.4) }, '+'),
-      h('button', { type: 'button', 'aria-label': 'Zoom out', onclick: () => zoomBy(1 / 1.4) }, '−'),
-      h('button', { type: 'button', 'aria-label': 'Fit the map to the frame', onclick: () => fit(true) }, '⤢')));
+  const canvas = h('canvas', { tabindex: 0, role: 'img', 'aria-label': `Cloud of ${db.ideas.filter((i) => ideaCount(i.id)).length} ideas and ${works.length} books. Arrow keys turn it, plus and minus zoom. The Ideas and Books views list the same things as text.` });
+  let cloud = null;
+  const pause = h('button', { type: 'button', onclick: () => { cloud.pause(!cloud.paused); drawPause(); } });
+  const drawPause = () => { pause.textContent = cloud?.paused ? 'Resume' : 'Pause'; pause.hidden = !cloud || cloud.still; };
+  const chartEl = h('div.chart', svgEl, canvas,
+    h('div.zoomers', pause,
+      h('button', { type: 'button', 'aria-label': 'Zoom in', onclick: () => (cloud ? cloud.zoomBy(1.4) : zoomBy(1.4)) }, '+'),
+      h('button', { type: 'button', 'aria-label': 'Zoom out', onclick: () => (cloud ? cloud.zoomBy(1 / 1.4) : zoomBy(1 / 1.4)) }, '−'),
+      h('button', { type: 'button', 'aria-label': 'Fit the map to the frame', onclick: () => (cloud ? cloud.fit() : fit(true)) }, 'Fit')));
   const panel = h('aside.panel', { 'aria-live': 'polite' });
-  view.append(h('div.sky', chartEl, panel), note);
+  view.append(h('div.sky.sheet', controls, chartEl, panel, h('div.chart-foot', legend, note)));
 
   const svg = d3.select(svgEl);
   const defs = svg.append('defs');
@@ -92,7 +101,7 @@ export function mount(root) {
 
   const nodes = works.map((w) => {
     const n = entriesOfWork(w.id).length, p = lastPos.get(w.id);
-    return { id: w.id, w, n, r: (3 + Math.sqrt(n) * 1.5) * (innerWidth < 620 ? 0.6 : 1), x: p?.x, y: p?.y };
+    return { id: w.id, w, n, r: (2 + Math.sqrt(n) * 1.25) * (innerWidth < 620 ? 0.65 : 1), x: p?.x, y: p?.y };
   });
   const nodeById = new Map(nodes.map((n) => [n.id, n]));
   const rank = new Map([...nodes].sort((a, b) => b.n - a.n).map((n, i) => [n.id, i]));
@@ -101,6 +110,18 @@ export function mount(root) {
   const zoom = d3.zoom().scaleExtent([0.35, 8]).on('zoom', (e) => { t = e.transform; place(false); });
   svg.call(zoom).on('dblclick.zoom', null);
   svg.on('click', (e) => { if (e.target === svgEl) { ui.focus = null; ui.edge = null; refresh(); drawPanel(); } });
+
+  const cloudWiring = {
+    selected: () => ({ idea: ui.lens, work: ui.focus, pair: ui.edge, words: ui.words }),
+    picked: (id) => state.pick.includes(id),
+    on: {
+      idea(id) { ui.lens = id; ui.focus = ui.edge = null; cloud.show('idea', id); drawControls(); drawPanel(); },
+      work(id, add) { if (add) { togglePick(id); return; } ui.focus = id; ui.edge = null; cloud.show('work', id); drawPanel(); },
+      clear() { ui.lens = ''; ui.focus = ui.edge = null; cloud.refresh(); drawControls(); drawPanel(); },
+      tip: (e, n) => tip.show(e, n.type === 'work' ? nodeTip(n) : ideaTip(n.idea)),
+      untip: () => tip.hide(),
+    },
+  };
 
   function buildEdges() {
     const lit = ui.lens ? new Set(entriesOfIdea(ui.lens).map((x) => x.work)) : null;
@@ -144,6 +165,15 @@ export function mount(root) {
 
   function layout(animate) {
     size = { w: chartEl.clientWidth || 800, h: chartEl.clientHeight || 600 };
+    svgEl.toggleAttribute('hidden', ui.layout === 'cloud');
+    canvas.hidden = ui.layout !== 'cloud';
+    if (ui.layout === 'cloud') {
+      if (cloud) cloud.refresh(); else cloud = createCloud(chartEl, canvas, cloudWiring);
+      drawPause();
+      note.textContent = 'Drag to turn, scroll or pinch to zoom.';
+      return;
+    }
+    if (cloud) { cloud.destroy(); cloud = null; drawPause(); }
     svg.attr('viewBox', `0 0 ${size.w} ${size.h}`);
     edges = buildEdges();
     const sim = d3.forceSimulation(nodes).stop();
@@ -175,15 +205,33 @@ export function mount(root) {
         n.y = Math.max(c - half + 22 + n.r, Math.min(c + half - 6 - n.r, n.y));
       }
     }
+    if (!lanes) spread();
     for (const n of nodes) lastPos.set(n.id, { x: n.x, y: n.y });
     join();
-    if (ui.layout === 'time') { t = d3.zoomIdentity; svg.call(zoom.transform, t); } else fit(false);
+    t = d3.zoomIdentity; svg.call(zoom.transform, t);  // both layouts are already sized to the frame
     place(animate && !reducedMotion());
     refresh();
     note.textContent = ui.layout === 'time'
       ? 'Time runs left to right. Crowded centuries are given extra room, so the axis is not to scale.'
       : ui.lens ? `Lines join books that hold the same position on ${db.idea.get(ui.lens).name}.`
       : ui.connect === 'replies' ? 'Arrows run from the later book to the one it answers.' : 'Drag to move, scroll to zoom.';
+  }
+
+  // The simulation settles into a small round cluster whatever the frame. Stretch it to the
+  // frame, rank and distance mixed so that a few outlying books do not leave the middle crowded.
+  function spread() {
+    const box = { x: [22, size.w - (size.w > 700 ? 96 : 30)], y: [size.w > 700 ? 26 : 58, size.h - 20] };
+    for (const dim of ['x', 'y']) {
+      const by = [...nodes].sort((a, b) => a[dim] - b[dim]), lo = by[0][dim], span = by.at(-1)[dim] - lo || 1, [a, b] = box[dim];
+      const at = by.map((n, i) => 0.5 * ((n[dim] - lo) / span) + 0.5 * (by.length > 1 ? i / (by.length - 1) : 0.5));
+      by.forEach((n, i) => { n[dim] = a + at[i] * (b - a); n.vx = 0; n.vy = 0; });
+    }
+    const home = new Map(nodes.map((n) => [n.id, [n.x, n.y]]));
+    const settle = d3.forceSimulation(nodes).stop()
+      .force('x', d3.forceX((d) => home.get(d.id)[0]).strength(0.12)).force('y', d3.forceY((d) => home.get(d.id)[1]).strength(0.12))
+      .force('collide', d3.forceCollide((d) => d.r + 4).iterations(3));
+    for (let i = 0; i < 80; i++) settle.tick();
+    for (const n of nodes) { n.x = Math.max(box.x[0], Math.min(box.x[1], n.x)); n.y = Math.max(box.y[0], Math.min(box.y[1], n.y)); }
   }
 
   function join() {
@@ -208,14 +256,14 @@ export function mount(root) {
     nodeG.selectAll('g.node').data(nodes, (d) => d.id).join((enter) => {
       const g = enter.append('g').attr('class', 'node');
       g.append('circle').attr('class', 'ring');
-      g.append('circle').attr('class', (d) => `dot ${d.w.kind}`);
+      g.append('path').attr('class', (d) => `dot ${d.w.kind}`);
       g.append('circle').attr('class', 'hit');
       return g;
     })
       .each(function (d) {
         const g = d3.select(this);
-        g.select('.dot').attr('r', d.r);
-        g.select('.ring').attr('r', d.r + 3.5);
+        g.select('.dot').attr('d', markPath(d.w.kind, d.r));
+        g.select('.ring').attr('r', d.r + 4);
         g.select('.hit').attr('r', Math.max(d.r + 5, 12));
       })
       .on('pointerenter', (e, d) => { hover = { node: d.id }; refresh(); tip.show(e, nodeTip(d)); })
@@ -288,6 +336,7 @@ export function mount(root) {
   }
 
   function refresh() {
+    if (cloud) { cloud.refresh(); return; }
     const set = hot(), lit = ui.lens ? new Set(entriesOfIdea(ui.lens).map((x) => x.work)) : null;
     const centre = hover?.node ?? (hover ? null : ui.focus);
     const pair = hover?.edge ? [hover.edge.source, hover.edge.target] : hover ? null : ui.edge;
@@ -295,7 +344,9 @@ export function mount(root) {
       .classed('dim', (d) => (lit && !lit.has(d.id)) || (set.size > 0 && !set.has(d.id)))
       .classed('focus', (d) => d.id === ui.focus || (ui.edge?.includes(d.id) ?? false))
       .classed('picked', (d) => state.pick.includes(d.id));
-    edgeG.selectAll('g.e').select('path.edge').classed('dim', (d) => {
+    edgeG.selectAll('g.e').select('path.edge')
+      .classed('on', (d) => d.kind !== 'reply' && (centre ? d.source === centre || d.target === centre : !!pair && pair.includes(d.source) && pair.includes(d.target)))
+      .classed('dim', (d) => {
       if (centre) return d.source !== centre && d.target !== centre;
       if (pair) return !(pair.includes(d.source) && pair.includes(d.target));
       return false;
@@ -306,10 +357,10 @@ export function mount(root) {
   // Names are placed greedily, most-indexed books first, and a name is skipped if it would
   // collide with one already placed. Books in the lit set are always named.
   const byRank = [...nodes].sort((a, b) => rank.get(a.id) - rank.get(b.id));
-  const labelW = (d) => workLabel(d.w).length * 6.2 + 6;
+  const labelW = (d) => workLabel(d.w).length * 6.4 + 6;
   function labels() {
     const set = hot(), lit = ui.lens ? new Set(entriesOfIdea(ui.lens).map((x) => x.work)) : null;
-    const budget = (lit ? 70 : 56) * t.k * t.k * (size.w / 900);
+    const budget = (lit ? 80 : 74) * t.k * t.k * (size.w / 900);
     const dots = nodes.map((d) => ({ id: d.id, x: sx(d) - d.r * 0.8, y: sy(d) - d.r * 0.8, w: d.r * 1.6, h: d.r * 1.6 }));
     const placed = [], side = new Map();
     const hits = (b, q) => b.x < q.x + q.w && q.x < b.x + b.w && b.y < q.y + q.h && q.y < b.y + b.h;
@@ -337,18 +388,18 @@ export function mount(root) {
   }
 
   function fit(animate) {
-    const xs = nodes.map((n) => n.x), ys = nodes.map((n) => n.y);
-    const x0 = Math.min(...xs) - 24, x1 = Math.max(...xs) + 110, y0 = Math.min(...ys) - 24, y1 = Math.max(...ys) + 24;
-    const k = Math.min(1.5, size.w / (x1 - x0), size.h / (y1 - y0));
-    const next = d3.zoomIdentity.translate(size.w / 2 - k * (x0 + x1) / 2, size.h / 2 - k * (y0 + y1) / 2).scale(k);
+    const next = d3.zoomIdentity;
     if (animate && !reducedMotion()) svg.transition().duration(500).call(zoom.transform, next);
     else svg.call(zoom.transform, next);
   }
   const zoomBy = (f) => (reducedMotion() ? svg.call(zoom.scaleBy, f) : svg.transition().duration(250).call(zoom.scaleBy, f));
   function center(id) {
+    if (cloud) { cloud.show('work', id); return; }
     const n = nodeById.get(id); if (!n) return;
     const k = Math.max(t.k, 1.3);
-    const next = d3.zoomIdentity.translate(size.w / 2 - k * n.x, size.h / 2 - k * n.y).scale(k);
+    // centered on the book, but never past the edge of the map
+    const at = (len, v) => Math.max(len - k * len, Math.min(0, len / 2 - k * v));
+    const next = d3.zoomIdentity.translate(at(size.w, n.x), at(size.h, n.y)).scale(k);
     if (reducedMotion()) svg.call(zoom.transform, next); else svg.transition().duration(500).call(zoom.transform, next);
   }
 
@@ -361,6 +412,11 @@ export function mount(root) {
       h('p.dimmer', `${authorShort(d.w)}, ${yearOf(d.w)}`),
       entry ? h('p', entry.stance) : h('p.dimmer', d.n ? `${plural(d.n, 'idea')} indexed${kin.length ? `. Closest to ${listing(kin)}.` : '.'}` : 'Not yet indexed.'),
     ];
+  }
+  function ideaTip(idea) {
+    const terms = db.lexicon.filter((t) => t.ideas.includes(idea.id) && t.lang !== 'eng').slice(0, 3);
+    return [h('p', h('strong', idea.name)), h('p.dimmer', idea.gloss),
+      h('p.dimmer', `${plural(ideaCount(idea.id), 'book')}${terms.length ? `. ${terms.map((t) => (t.translit ? `${t.term} (${t.translit})` : t.term)).join(', ')}` : ''}`)];
   }
   function edgeTip(d) {
     const a = db.work.get(d.source), b = db.work.get(d.target);
@@ -377,7 +433,7 @@ export function mount(root) {
   }
 
   // ---------- side panel ----------
-  const focusOn = (id) => { ui.focus = id; ui.edge = null; refresh(); drawPanel(); };
+  const focusOn = (id) => { ui.focus = id; ui.edge = null; refresh(); cloud?.show('work', id); drawPanel(); };
   const workButton = (w) => h('button.linkish', { type: 'button', onclick: () => focusOn(w.id) }, h('span.title-i', workLabel(w)));
 
   function drawPanel() {
@@ -455,8 +511,8 @@ export function mount(root) {
     const most = [...answered].sort((a, b) => b[1] - a[1]).slice(0, 6);
     return [
       h('h2', 'How to read the map'),
-      h('p', 'Books that treat the same ideas are placed close together. A rare idea counts for more than a common one, and holding the same position counts for more than treating the same idea.'),
-      h('p.meta', 'Select a dot for a book, a line for a pair. Shift-click or double-click a dot to add it to a comparison.'),
+      h('p', ui.layout === 'cloud' ? 'A book sits closest to the ideas most central to it, so books that treat the same ideas gather around the same words. Words at the back are fainter. Turn the cloud to bring them forward.' : 'Books that treat the same ideas are placed close together. A rare idea counts for more than a common one, and holding the same position counts for more than treating the same idea.'),
+      h('p.meta', ui.layout === 'cloud' ? 'Shift-click a mark to add the book to a comparison. A pair below shows only the ideas the two share.' : 'Select a mark for a book, a line for a pair. Shift-click or double-click a mark to add it to a comparison.'),
       top.length ? [h('h4', 'Closest pairs in this canon'),
         h('ul.kin', top.map((p) => h('li',
           h('button.linkish', { type: 'button', onclick: () => { ui.edge = [p.a, p.b]; ui.focus = null; refresh(); drawPanel(); } },
@@ -467,11 +523,11 @@ export function mount(root) {
     ].flat();
   }
 
-  function redrawAll() { drawControls(); drawLegend(); layout(true); drawPanel(); }
+  function redrawAll() { drawIntro(); drawControls(); drawLegend(); layout(true); drawPanel(); }
 
   drawControls(); drawLegend(); layout(false); drawPanel();
-  const ro = new ResizeObserver(debounce(() => { if (chartEl.clientWidth && Math.abs(chartEl.clientWidth - size.w) > 8) layout(false); }, 200));
+  const ro = new ResizeObserver(debounce(() => { if (cloud) { cloud.resize(); return; } if (chartEl.clientWidth && Math.abs(chartEl.clientWidth - size.w) > 8) layout(false); }, 200));
   ro.observe(chartEl);
 
-  return Object.assign(() => { ro.disconnect(); tip.hide(); }, { onPick() { refresh(); drawPanel(); } });
+  return Object.assign(() => { ro.disconnect(); cloud?.destroy(); tip.hide(); }, { onPick() { refresh(); drawPanel(); } });
 }

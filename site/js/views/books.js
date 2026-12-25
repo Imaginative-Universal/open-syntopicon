@@ -4,7 +4,7 @@
 import { h, fold, yearOf, plural, spell, KINDS, LINK_VERB } from '../util.js';
 import { db, state, isActive, byLists, setWorkActive, togglePick, setPick, entriesOfWork, entriesOfIdea, kinOf, repliesFrom, repliesTo,
   langName, workLabel, authorShort, byline, activeIds } from '../store.js';
-import { entryCard } from '../parts.js';
+import { entryCard, editionsOf, librarySearches, outLink } from '../parts.js';
 
 const ui = { q: '', kind: 'all', show: 'all', sort: 'year', dir: 1, focus: null };
 
@@ -28,7 +28,7 @@ const SORTS = {
 };
 
 function table(root) {
-  const wrap = h('div.table-wrap');
+  const wrap = h('div.sheet');
   const count = h('p.small.muted');
   const search = h('input', { type: 'search', id: 'book-filter', placeholder: 'Title, author, language or place', value: ui.q, autocomplete: 'off' });
   search.addEventListener('input', () => { ui.q = search.value; draw(); });
@@ -105,6 +105,7 @@ function page(root, id) {
   const on = isActive(w);
   const entries = [...entriesOfWork(id)].sort((a, b) => b.weight - a.weight || db.idea.get(a.idea).name.localeCompare(db.idea.get(b.idea).name));
 
+  const editions = editionsOf(w);
   const actions = h('div.panel-actions');
   const drawActions = () => {
     const picked = state.pick.includes(id);
@@ -115,18 +116,23 @@ function page(root, id) {
   };
   drawActions();
 
-  view.append(h('section.work-head',
+  view.append(h('section.work-head', h('div.work-main',
     h('p.small', h('a', { href: '#books' }, 'All books')),
     h('h1', w.title),
     h('p.by', w.author),
-    h('p.facts',
-      h('span', yearOf(w)), h('span', `${langName(w.lang)}, ${w.place}`),
-      h('span.key', h('i.sw.' + w.kind), KINDS[w.kind]),
-      h('span.badges', w.canons.map((c) => h('span.badge', { title: db.canon.get(c)?.long }, db.canon.get(c)?.name ?? c)))),
-    w.blurb ? h('p', { style: { 'font-size': '1.12rem' } }, w.blurb) : null,
+    w.blurb ? h('p', w.blurb) : null,
     w.note ? h('p.small.muted', w.note) : null,
     on ? null : h('p.small', h('strong', 'Outside the current canon. '), 'Its entries are below, but it is left out of the map, the comparisons and the idea pages until you add it.'),
-    actions));
+    actions),
+    h('dl.facts.sheet', [['Written', yearOf(w)], ['Language', langName(w.lang)], ['Place', w.place],
+      ['Kind', h('span.key', h('i.sw.' + w.kind), KINDS[w.kind])],
+      ['Lists', w.canons.map((c) => db.canon.get(c)?.name ?? c).join(', ')],
+      ['Read it', [
+        editions.length
+          ? [h('div.reads', editions.length === 1 ? outLink(editions[0], 'Project Gutenberg') : [h('span', 'Project Gutenberg:'), editions.map((e) => outLink(e))]),
+            h('p.small.muted', `${w.gutenberg.note ? `${w.gutenberg.note} ` : ''}Free in English. An older translation may number passages differently.`)]
+          : h('p.small.muted', w.year > 1930 ? 'Not on Project Gutenberg. It is probably still under copyright.' : 'Project Gutenberg has no English text of it.'),
+        h('div.reads.others', h('span', editions.length ? 'Other editions, search:' : 'Search for a copy:'), librarySearches(w).map((l) => outLink(l)))]]].map(([k, v]) => h('div', h('dt', k), h('dd', v))))));
 
   if (!entries.length) {
     view.append(h('div.empty', h('h2', 'Not yet indexed'), h('p', 'This book is listed but no entries have been written for it.')));
@@ -139,7 +145,7 @@ function page(root, id) {
   const inc = repliesTo(id).sort((a, b) => db.work.get(a.from).year - db.work.get(b.from).year);
   const replyItem = (other, links) => h('li',
     h('span', h('a.title-i', { href: `#work-${other.id}` }, workLabel(other)), h('span.small.muted', ` ${byline(other)}`),
-      h('span.small', { style: { display: 'block' } }, [...new Set(links.map((l) => `${LINK_VERB[l.type]} on ${db.idea.get(l.idea).name}`))].join('; '))),
+      h('span.sub', [...new Set(links.map((l) => `${LINK_VERB[l.type]} on ${db.idea.get(l.idea).name}`))].join('; '))),
     h('span.n', yearOf(other)));
   view.append(h('section.work-cols',
     h('div.work-col', h('h3', 'Closest books'),
@@ -147,7 +153,7 @@ function page(root, id) {
         const o = db.work.get(other);
         return h('li',
           h('span', h('a.title-i', { href: `#work-${o.id}` }, workLabel(o)), h('span.small.muted', ` ${byline(o)}`),
-            h('span.small', { style: { display: 'block' } }, pair.shared.slice(0, 3).map((x) => db.idea.get(x.idea).name).join(', '),
+            h('span.sub', pair.shared.slice(0, 3).map((x) => db.idea.get(x.idea).name).join(', '),
               pair.shared.length > 3 ? ` and ${pair.shared.length - 3} more` : '')),
           h('button.linkish.small', { type: 'button', onclick: () => { setPick([id, o.id]); location.hash = 'compare'; } }, 'compare'));
       })) : h('p.muted', on ? 'No other book in the current canon shares an idea with it.' : 'Add the book to the canon to see which books are closest to it.')),
@@ -164,7 +170,7 @@ function page(root, id) {
     for (const e of entriesOfIdea(t.idea)) for (const l of e.links) if (l.to === id && live.has(e.work)) list.push({ from: e.work, type: l.type, note: l.note });
     return list;
   };
-  view.append(h('section', { style: { display: 'grid', gap: '0.2rem' } },
+  view.append(h('section.stack',
     h('h2', `What it says, under ${spell(entries.length)} ${entries.length === 1 ? 'idea' : 'ideas'}`),
     h('p.muted', 'The ideas most central to the book come first. Each entry states a position and names passages where you can start reading. The passages have not been checked against the text.'),
     h('div', entries.map((t) => entryCard(t, { headedBy: 'idea', answeredBy: answeredBy(t) })))));
