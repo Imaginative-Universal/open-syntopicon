@@ -1,0 +1,30 @@
+{
+ "entries": [
+  {
+   "idea": "logic",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "misfiled": []
+  },
+  {
+   "idea": "relation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "misfiled": [
+    "category"
+   ]
+  },
+  {
+   "idea": "universal",
+   "verdict": "partly",
+   "problem": "The stance overreaches, since each proof covers only figures of the stated kind, such as right-angled triangles, and Book VI, Proposition 31 is stated for similar rectilineal figures, not all similar figures.",
+   "stance": "A proof on one figure holds for all its kind.",
+   "note": "Proposition 32 of Book I proves the angle sum for every triangle from one lettered figure. Proposition 47 relates the squares on the sides of any right-angled triangle. Book VI extends that result from squares to all similar rectilineal figures described on the sides.",
+   "misfiled": []
+  }
+ ]
+}

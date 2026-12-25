@@ -311,5 +311,33 @@
    "output": 6669
   },
   "dollars": 0.242
+ },
+ {
+  "stage": "second1",
+  "model": "claude-opus-5-6",
+  "batch": "msgbatch_017d9fQymBammCwjiJfSF47L",
+  "answered": 80,
+  "failed": {},
+  "tokens": {
+   "input": 1973982,
+   "cache_write": 927,
+   "cache_read": 73233,
+   "output": 141732
+  },
+  "dollars": 5.3822
+ },
+ {
+  "stage": "second2",
+  "model": "claude-opus-5-6",
+  "batch": "msgbatch_01BrYXSxzuYcfAQ2J6gBw9a7",
+  "answered": 79,
+  "failed": {},
+  "tokens": {
+   "input": 1911397,
+   "cache_write": 0,
+   "cache_read": 73233,
+   "output": 148037
+  },
+  "dollars": 5.3178
  }
 ]
