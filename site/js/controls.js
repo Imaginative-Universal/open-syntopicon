@@ -42,9 +42,10 @@ let made = 0;
 /**
  * A dropdown. Each option is { value, text, note, count }: `note` is set beside the text and
  * searched with it, `count` stands at the right. With `search` the list can be narrowed by
- * typing; without it, typing a letter jumps to the next option that starts with it.
+ * typing; without it, typing a letter jumps to the next option that starts with it. Choosing the
+ * selected option again goes back to `none`, the first option unless another value is given.
  */
-export function dropdown({ id = `dd-${++made}`, label, options, value = '', search = null, onchange }) {
+export function dropdown({ id = `dd-${++made}`, label, options, value = '', search = null, none = options[0].value, onchange }) {
   const listId = `${id}-list`;
   const text = h('span.dd-text');
   const button = h('button.dd-button', { type: 'button', id, 'aria-haspopup': 'listbox', 'aria-expanded': 'false', 'aria-controls': listId }, text);
@@ -64,7 +65,8 @@ export function dropdown({ id = `dd-${++made}`, label, options, value = '', sear
     button.classList.toggle('set', o !== options[0]);
   }
   function draw() {
-    list.replaceChildren(...(shown.length ? shown.map((o, i) => h('li', { role: 'option', id: `${listId}-${i}`, 'data-value': o.value, 'aria-selected': String(o.value === value) },
+    list.replaceChildren(...(shown.length ? shown.map((o, i) => h('li', { role: 'option', id: `${listId}-${i}`, 'data-value': o.value, 'aria-selected': String(o.value === value),
+      title: o.value === value && value !== none ? 'Choose again to clear' : null },
       h('span.dd-name', o.text, o.note ? h('span.dd-note', o.note) : null), o.count == null ? null : h('span.dd-count', o.count)))
       : [h('li.dd-none', { role: 'presentation' }, 'Nothing matches')]));
     mark(at);
@@ -106,8 +108,9 @@ export function dropdown({ id = `dd-${++made}`, label, options, value = '', sear
   }
   const outside = (e) => { if (!root.contains(e.target)) close(false); };
   function choose(o) {
-    const changed = o.value !== value;
-    value = o.value;
+    const next = o.value === value ? none : o.value;
+    const changed = next !== value;
+    value = next;
     label_();
     close(true);
     if (changed) onchange?.(value);

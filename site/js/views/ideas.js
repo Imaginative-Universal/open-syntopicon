@@ -84,8 +84,8 @@ function trace(root, id) {
   // header
   const sorted = (idea.adler ? [...db.ideas] : [...db.all.ideas]).sort((a, b) => a.name.localeCompare(b.name));
   const at = sorted.indexOf(idea), prev = sorted[at - 1], next = sorted[at + 1];
-  const jump = dropdown({ id: 'idea-jump', label: 'Go to another idea', search: 'Type an idea', value: id,
-    options: sorted.map((i) => ({ value: i.id, text: i.name, count: ideaCount(i.id) })), onchange: (v) => { location.hash = `idea-${v}`; } });
+  const jump = dropdown({ id: 'idea-jump', label: 'Go to another idea', search: 'Type an idea', value: id, none: '',
+    options: sorted.map((i) => ({ value: i.id, text: i.name, count: ideaCount(i.id) })), onchange: (v) => { location.hash = v ? `idea-${v}` : 'ideas'; } });
   const first = entries[0] && db.work.get(entries[0].work), last = entries.at(-1) && db.work.get(entries.at(-1).work);
   view.append(h('section.trace-head',
     h('div.trace-nav',
