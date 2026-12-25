@@ -1,0 +1,791 @@
+{
+ "parts": 4,
+ "read": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "notes": [
+  {
+   "idea": "reasoning",
+   "where": "Part I, [7]",
+   "quote": "the power of judging aright and of distinguishing truth from error, which is properly what is called good sense or reason, is by nature equal in all men",
+   "stance": "Descartes holds that reason is naturally equal in everyone, and opinions differ because people direct their thoughts along different paths.",
+   "position": null,
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part I, [8]",
+   "quote": "the reason or sense, inasmuch as it is that alone which constitutes us men, and distinguishes us from the brutes",
+   "stance": "Descartes holds that reason alone makes us human and is found complete in each individual.",
+   "position": "rational",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part I, [12]",
+   "quote": "I had advanced no farther in all my attempts at learning, than the discovery at every turn of my own ignorance",
+   "stance": "Descartes reports that the whole course of school learning left him in doubt and error rather than with the clear knowledge promised.",
+   "position": "skeptic",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Part I, [16]",
+   "quote": "I was especially delighted with the mathematics, on account of the certitude and evidence of their reasonings",
+   "stance": "Descartes values mathematics for its certainty and is surprised that nothing loftier than mechanical arts had been built on so firm a base.",
+   "position": "demonstration",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part I, [16]",
+   "quote": "they give us no adequate criterion of virtue, and frequently that which they designate with so fine a name is but apathy, or pride",
+   "stance": "Descartes judges the ancient moralists' praise of virtue magnificent but without foundation or criterion.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "theology",
+   "where": "Part I, [17]",
+   "quote": "the revealed truths which lead to heaven are above our comprehension, I did not presume to subject them to the impotency of my reason",
+   "stance": "Descartes holds that revealed truths exceed reason and that examining them would need special help from heaven.",
+   "position": "sacred",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Part I, [18]",
+   "quote": "there is not a single matter within its sphere which is not still in dispute, and nothing, therefore, which is above doubt",
+   "stance": "Descartes finds that centuries of philosophy have settled nothing, so he treats the merely probable as nearly false.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Part I, [20]",
+   "quote": "I should find much more truth in the reasonings of each individual with reference to the affairs in which he is personally interested",
+   "stance": "Descartes left book study for the world, expecting more truth from practical reasoning tested by consequences than from idle speculation.",
+   "position": "practical",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Part I, [21]",
+   "quote": "I learned to entertain too decided a belief in regard to nothing of the truth of which I had been persuaded merely by example and custom",
+   "stance": "Descartes learned from the diversity of manners to distrust beliefs resting only on example and custom, which can darken natural reason.",
+   "position": "critique",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Part II, [23]",
+   "quote": "there is seldom so much perfection in works composed of many separate parts, upon which different hands had been employed, as in those completed by a single master",
+   "stance": "Descartes holds that buildings, laws and sciences designed by one mind on a single plan surpass those accumulated piecemeal by many.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Part II, [24]",
+   "quote": "it would indeed be preposterous for a private individual to think of reforming a state by fundamentally changing it throughout, and overturning it",
+   "stance": "Descartes rejects overturning states, since their defects are usually more tolerable than the change needed to remove them, and limits his demolition to his own opinions.",
+   "position": "conservative",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Part II, [24]",
+   "quote": "custom has without doubt materially smoothed their inconveniences, and has even managed to steer altogether clear of, or insensibly corrected a number",
+   "stance": "Descartes holds that in public institutions custom softens and corrects defects better than deliberate foresight could.",
+   "position": "tradition",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Part II, [26]",
+   "quote": "a plurality of suffrages is no guarantee of truth where it is at all of difficult discovery",
+   "stance": "Descartes holds that opinions rest more on custom than knowledge and that majority agreement does not establish difficult truths, so he must use his own reason.",
+   "position": "vs-knowledge",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "logic",
+   "where": "Part II, [28]",
+   "quote": "its syllogisms and the majority of its other precepts are of avail--rather in the communication of what we already know",
+   "stance": "Descartes holds that syllogistic logic serves to communicate what is known rather than to discover the unknown, and replaces its many precepts with four rules.",
+   "position": "new-method",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Part II, [29]",
+   "quote": "never to accept anything for true which I did not clearly know to be such; that is to say, carefully to avoid precipitancy and prejudice",
+   "stance": "Descartes sets out a method of four rules: accept only the clear and distinct, divide difficulties, proceed from simple to complex, and review completely.",
+   "position": "method",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part II, [33]",
+   "quote": "all things, to the knowledge of which man is competent, are mutually connected in the same way",
+   "stance": "Descartes conjectures that everything humanly knowable is linked like geometrical demonstrations and so is within reach if the right order is kept.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "mathematics",
+   "where": "Part II, [33]",
+   "quote": "they all agree in considering only the various relations or proportions subsisting among those objects",
+   "stance": "Descartes holds that the mathematical sciences share a study of proportions, best treated in general form through lines and brief symbols.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Part II, [35]",
+   "quote": "observing that the knowledge of such is dependent on principles borrowed from philosophy, in which I found nothing certain",
+   "stance": "Descartes holds that the sciences depend on philosophical principles, which must first be made certain by the method.",
+   "position": "hierarchy",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Part III, [38]",
+   "quote": "to obey the laws and customs of my country, adhering firmly to the faith in which, by the grace of God, I had been educated",
+   "stance": "Descartes adopts as a provisional moral rule obedience to his country's laws, customs and faith while his own opinions are under examination.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Part III, [37]",
+   "quote": "so that I might not remain irresolute in my actions, while my reason compelled me to suspend my judgement",
+   "stance": "Descartes holds that action cannot wait on theoretical certainty, so one needs a provisional morality, following the moderate practice of the judicious.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Part III, [38]",
+   "quote": "the act of mind by which a thing is believed is different from that by which we know that we believe it",
+   "stance": "Descartes holds that many do not know what they really believe, so practice reveals belief better than speech.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Part III, par. 39",
+   "quote": "when it is not in our power to determine what is true, we ought to act according to what is most probable",
+   "stance": "Descartes holds that action cannot wait for certainty, so one should choose the most probable course and then follow it as firmly as if it were certain.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "Part III, par. 40",
+   "quote": "except our own thoughts, there is nothing absolutely in our power",
+   "stance": "Descartes adopts the maxim that only our thoughts are fully ours to command, so what lies beyond our best external efforts is to be treated as impossible.",
+   "position": "assent",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Part III, par. 40",
+   "quote": "to conquer myself rather than fortune, and change my desires rather than the order of the world",
+   "stance": "Descartes holds that contentment comes from disciplining desire to what is attainable, since the will seeks only what the understanding presents as possible.",
+   "position": "appetite",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Part III, par. 40",
+   "quote": "rise superior to the influence of fortune, and, amid suffering and poverty, enjoy a happiness which their gods might have envied",
+   "stance": "Descartes credits ancient philosophers with a happiness beyond fortune's reach, won by limiting desire to their own thoughts.",
+   "position": "virtue-suffices",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Part III, par. 41",
+   "quote": "all that is necessary to right action is right judgment, and to the best action the most correct judgment",
+   "stance": "Descartes argues that cultivating correct judgment suffices to acquire all the virtues, since we seek or shun only what the understanding represents as good or bad.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part III, par. 42",
+   "quote": "my design was singly to find ground of assurance, and cast aside the loose earth and sand",
+   "stance": "Descartes distinguishes his doubt from scepticism: he doubts in order to reach a secure foundation, not to remain uncertain.",
+   "position": "certainty",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Part IV, par. 45",
+   "quote": "it was absolutely necessary that I, who thus thought, should be somewhat",
+   "stance": "Descartes finds that even universal doubt cannot shake the existence of the thinking I, and takes 'I think, therefore I am' as philosophy's first principle.",
+   "position": "cogito",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sense",
+   "where": "Part IV, par. 45",
+   "quote": "seeing that our senses sometimes deceive us, I was willing to suppose that there existed nothing really such as they presented to us",
+   "stance": "Descartes provisionally rejects the testimony of the senses because they sometimes deceive and waking thoughts can also occur in dreams.",
+   "position": "deceive",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Part IV, par. 46",
+   "quote": "I was a substance whose whole essence or nature consists only in thinking",
+   "stance": "Descartes concludes that the self is a thinking substance needing no place or material thing, wholly distinct from the body and better known than it.",
+   "position": "thinking-thing",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Part IV, par. 47",
+   "quote": "all the things which we very clearly and distinctly conceive are true",
+   "stance": "Descartes takes clear and distinct conception as the general rule of truth, while admitting difficulty in telling what is distinctly conceived.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part IV, par. 48",
+   "quote": "it had been placed in me by a nature which was in reality more perfect than mine",
+   "stance": "Descartes argues that his idea of a more perfect nature cannot come from nothing or from his imperfect self, so God exists and placed it in him.",
+   "position": "proofs",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Part IV, par. 49",
+   "quote": "the existence of the Being was comprised in the idea in the same way that the equality of its three angles",
+   "stance": "Descartes argues that existence belongs to the idea of a Perfect Being as necessarily as geometric properties belong to a triangle, whose own existence they do not imply.",
+   "position": "essence-existence",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "Part IV, par. 50",
+   "quote": "there is nothing in the understanding which was not previously in the senses, in which however it is certain that the ideas of God",
+   "stance": "Descartes rejects the scholastic maxim that all understanding starts in sense, since the ideas of God and soul were never there and cannot be imagined.",
+   "position": "innate",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part IV, par. 51",
+   "quote": "is certain only because God is or exists and because he is a Perfect Being",
+   "stance": "Descartes holds that even the rule of clear and distinct ideas is guaranteed only by the existence of a perfect, non-deceiving God.",
+   "position": "certainty",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Part IV, par. 52",
+   "quote": "we ought never to allow ourselves to be persuaded of the truth of anything unless on the evidence of our reason",
+   "stance": "Descartes makes reason, not imagination or the senses, the sole judge of truth, whether we are awake or asleep.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Part V, par. 54",
+   "quote": "certain laws established in nature by God in such a manner, and of which he has impressed on our minds such notions",
+   "stance": "Descartes holds that God set laws in nature, imprinted notions of them on our minds, and that everything in the world observes them.",
+   "position": "order",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part V, par. 55",
+   "quote": "to speak only of what would happen in a new world, if God were now to create somewhere in the imaginary spaces matter",
+   "stance": "Descartes explains nature by supposing a new world of chaotic matter left to God's laws, which also lets him avoid disputes with the learned.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "world",
+   "where": "Part V, par. 55",
+   "quote": "things purely material might, in course of time, have become such as we observe them at present",
+   "stance": "Descartes suggests, while granting God likely created the world complete, that natural laws could have formed it gradually from chaos, which makes its nature easier to understand.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Part V, par. 55",
+   "quote": "the action by which he now sustains it is the same with that by which he originally created it",
+   "stance": "Descartes, citing the theologians, holds that God's conservation of the world is the same action as its creation.",
+   "position": "creator",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Part V, par. 56",
+   "quote": "kindling in the heart one of those fires without light, such as I had already described",
+   "stance": "Descartes explains the body's vital functions by a physical heat in the heart, with no vegetative or sensitive soul.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Part V, par. 56",
+   "quote": "functions in which the animals void of reason may be said wholly to resemble us",
+   "stance": "Descartes holds that animals share our bodily functions that need no thought, while thought, from a rational soul, belongs to humans alone.",
+   "position": "difference",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part V, par. 58",
+   "quote": "the motion which I have now explained follows as necessarily from the very arrangement of the parts",
+   "stance": "Descartes explains the heart's motion entirely by the arrangement of its parts and its heat, as necessarily as a clock's motion follows from its weights and wheels.",
+   "position": "mechanism",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Part V, par. 59",
+   "quote": "there are many small passages at the extremities of the arteries, through which the blood received by them from the heart passes",
+   "stance": "Descartes endorses the English physician's circulation of the blood, establishing it by ligature, the venous valves and the bleeding of a cut artery.",
+   "position": "experiment",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mechanics",
+   "where": "Part V, par. 60",
+   "quote": "according to the rules of mechanics which are the same with those of nature",
+   "stance": "Descartes holds that the rules of mechanics are the rules of nature, and uses them to explain how the animal spirits reach the brain.",
+   "position": "world-machine",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "Part V, par. 60",
+   "quote": "Such persons will look upon this body as a machine made by the hands of God, which is incomparably better arranged",
+   "stance": "Descartes treats the living body as a God-made machine whose movements, apart from the will, can be explained like those of automata.",
+   "position": "mechanism",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Part V, par. 60",
+   "quote": "we could have no means of knowing that they were in any respect of a different nature from these animals",
+   "stance": "Descartes argues that a machine exactly resembling an irrational animal in organs and form could not be told apart from the real creature.",
+   "position": "machine",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Part V, par. 60",
+   "quote": "they could never use words or other signs arranged in such a manner as is competent to us in order to declare our thoughts",
+   "stance": "Descartes holds that arranging signs to reply appositely and declare thoughts marks a real human from any machine or beast, which mere utterance or expression of passions does not.",
+   "position": "signs",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "mind",
+   "where": "Part V, par. 60",
+   "quote": "for while reason is an universal instrument that is alike available on every occasion, these organs, on the contrary, need a particular arrangement",
+   "stance": "Descartes argues that no machine could practically have organs enough to match the universal adaptability of human reason.",
+   "position": "machine",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Part V, par. 60",
+   "quote": "this proves not only that the brutes have less reason than man, but that they have none at all",
+   "stance": "Descartes concludes from animals' lack of speech that they have no reason at all and that their souls differ wholly in nature from ours.",
+   "position": "difference",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "soul",
+   "where": "Part V, par. 61",
+   "quote": "it could by no means be educed from the power of matter, as the other things of which I had spoken",
+   "stance": "Descartes holds that the reasonable soul cannot arise from matter but must be expressly created and is wholly independent of the body in nature.",
+   "position": "immortal",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Part V, par. 61",
+   "quote": "it is necessary for it to be joined and united more closely to the body, in order to have sensations and appetites",
+   "stance": "Descartes holds that a real man is not a soul piloting a body like a ship but a close union of the two, from which sensation and appetite come.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "immortality",
+   "where": "Part V, par. 61",
+   "quote": "the soul is of a nature wholly independent of the body, and that consequently it is not liable to die with the latter",
+   "stance": "Descartes infers the soul's immortality from its independence of the body, and warns that likening it to animal souls leads weak minds from virtue.",
+   "position": "soul",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Part VI, par. 63",
+   "quote": "this led me to fear lest among my own doctrines likewise some one might be found in which I had departed from the truth",
+   "stance": "Descartes abandons publishing his physics after authorities he defers to condemned another's physical doctrine.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Part VI, par. 64",
+   "quote": "without sinning grievously against the law by which we are bound to promote, as far as in us lies, the general good of mankind",
+   "stance": "Descartes holds that he was bound by the duty to further the general good not to conceal useful discoveries in physics.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Part VI, par. 64",
+   "quote": "we might also apply them in the same way to all the uses to which they are adapted, and thus render ourselves the lords and possessors of nature",
+   "stance": "Descartes proposes replacing school speculation with a practical philosophy that would make humans masters of nature.",
+   "position": "mastered",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Part VI, par. 64",
+   "quote": "if any means can ever be found to render men wiser and more ingenious than hitherto, I believe that it is in medicine",
+   "stance": "Descartes ranks health as the first good and expects medicine, given the mind's dependence on bodily organs, to make men wiser and free them from many ills.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Part VI, par. 64",
+   "quote": "by the last beginning where those before them had left off, and thus connecting the lives and labours of many",
+   "stance": "Descartes holds that knowledge can advance far if successive inquirers share experiments and build on one another's work.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "principle",
+   "where": "Part VI, par. 65",
+   "quote": "without educing them from any other source than from certain germs of truths naturally existing in our minds",
+   "stance": "Descartes says he sought the first causes of all things from God and innate seeds of truth, then deduced the commonest effects from them.",
+   "position": "first",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part VI, par. 65",
+   "quote": "again seeking certain experiments, which may be such that their result is not the same",
+   "stance": "Descartes holds that since an effect can be deduced from his principles in several ways, experiments with differing outcomes must decide among the explanations.",
+   "position": "test",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part VI, par. 66",
+   "quote": "the little I have hitherto learned is almost nothing in comparison with that of which I am ignorant",
+   "stance": "Descartes admits his vast ignorance but expects knowledge to grow like wealth or conquest once firm principles are secured and false opinions avoided.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Part VI, par. 67",
+   "quote": "I have never observed that any truth before unknown has been brought to light by the disputations that are practised in the schools",
+   "stance": "Descartes rejects scholastic disputation as a way of discovery, since disputants seek victory with plausibilities rather than weighing reasons.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Part VI, par. 68",
+   "quote": "one cannot so well seize a thing and make it one's own, when it has been learned from another, as when one has himself discovered it",
+   "stance": "Descartes holds that what one discovers for oneself is grasped better than what is learned from another.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "philosophy",
+   "where": "Part VI, par. 68",
+   "quote": "the obscurity of the distinctions and principles of which they make use enables them to speak of all things with as much confidence",
+   "stance": "Descartes attacks the followers of Aristotle, whose obscure principles let them discuss anything and evade refutation, unlike his own simple and evident ones.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Part VI, par. 68",
+   "quote": "In this respect they are like the ivy which never strives to rise above the tree that sustains it",
+   "stance": "Descartes argues that devotion to an ancient authority stops disciples from surpassing their master and even makes them sink below where study began.",
+   "position": "knowledge",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Part VI, par. 68",
+   "quote": "seeking the truth itself which unfolds itself but slowly and that only in some departments, while it obliges us",
+   "stance": "Descartes contrasts the easy appearance of truth with truth itself, won slowly in some fields only, with ignorance confessed elsewhere.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Part VI, par. 68",
+   "quote": "the habit which they will acquire, by seeking first what is easy, and then passing onward slowly and step by step to the more difficult",
+   "stance": "Descartes holds that the habit of discovering truths in order benefits a learner more than being handed them ready-made.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Part VI, par. 69",
+   "quote": "because those who made them have wished to see in them only such facts as they deemed conformable to their principles",
+   "stance": "Descartes holds that others' experiments are often useless or false because observers see what fits their principles, so discovery needs controlled, directed experiments.",
+   "position": "experimental",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Part VI, par. 69",
+   "quote": "I do not see that they could do aught else for him beyond contributing to defray the expenses of the experiments",
+   "stance": "Descartes says the public can best aid a capable discoverer by paying for experiments and protecting his leisure from interruption.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Part VI, par. 70",
+   "quote": "I am averse from it in so far as I deem it hostile to repose which I hold in greater account than aught else",
+   "stance": "Descartes ranks tranquillity above glory, though he still wishes to avoid being ill spoken of.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "Part VI, par. 70",
+   "quote": "I am yet unwilling to be found so far wanting in the duty I owe to myself",
+   "stance": "Descartes gives a duty to himself, not to be reproached by posterity for neglecting to seek help, as a reason to publish.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "dialectic",
+   "where": "Part VI, par. 71",
+   "quote": "I request all who may have any objections to make to them, to take the trouble of forwarding these to my publisher",
+   "stance": "Descartes invites objections to be printed with his replies so that readers can better judge where the truth lies.",
+   "position": "disputation",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "Part VI, par. 72",
+   "quote": "the causes from which I deduce them do not serve so much to establish their reality as to explain their existence",
+   "stance": "Descartes denies circularity: his hypothesized causes explain effects known by experience, while the effects establish the reality of the causes.",
+   "position": "suppose",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "cause",
+   "where": "Part VI, par. 72",
+   "quote": "as the last are demonstrated by the first which are their causes, the first are in their turn demonstrated by the last",
+   "stance": "Descartes holds that in physics causes and effects support one another, causes explaining effects and effects proving causes.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "Part VI, par. 72",
+   "quote": "neither because they had nor because they had not been held by others, but solely because reason has convinced me of their truth",
+   "stance": "Descartes accepts opinions on the authority of reason alone, regardless of their novelty or antiquity.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Part VI, par. 73",
+   "quote": "those who make use of their unprejudiced natural reason will be better judges of my opinions than those who give heed",
+   "stance": "Descartes writes in French rather than Latin to reach readers who judge by natural reason and not only by the ancients.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "Part VI, par. 74",
+   "quote": "some knowledge of Nature, which shall be of such a kind as to enable us therefrom to deduce rules in medicine of greater certainty",
+   "stance": "Descartes resolves to devote his life to a knowledge of nature from which surer rules of medicine can be deduced.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "science",
+   "where": "Part VI, par. 74",
+   "quote": "my inclination is so much opposed to all other pursuits, especially to such as cannot be useful to some without being hurtful to others",
+   "stance": "Descartes commits himself to inquiry that benefits people without harming others, rejecting pursuits that help some at others' cost.",
+   "position": "utility",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  }
+ ]
+}

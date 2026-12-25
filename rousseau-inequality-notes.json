@@ -1,0 +1,841 @@
+{
+ "parts": 5,
+ "read": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "notes": [
+  {
+   "idea": "equality",
+   "where": "A Discourse, paragraph 13",
+   "quote": "one which I call natural, or physical inequality, because it is established by nature",
+   "stance": "Rousseau separates natural inequality of body and mind from moral or political inequality, which rests on convention and common consent.",
+   "position": "origin",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "A Discourse, paragraph 14",
+   "quote": "if strength of body or of mind, wisdom or virtue are always to be found in individuals, in the same proportion with power, or riches",
+   "stance": "Rousseau dismisses as fit only for slaves the question whether those who command or are rich are naturally better than others.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "A Discourse, paragraph 16",
+   "quote": "All of them, in fine, constantly harping on wants, avidity, oppression, desires and pride, have transferred to the state of nature ideas",
+   "stance": "Rousseau holds that earlier philosophers never reached the state of nature because they read social traits back into it.",
+   "position": "state",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "A Discourse, paragraph 17",
+   "quote": "are not to be taken for historical truths, but merely as hypothetical and conditional reasonings, fitter to illustrate the nature of things",
+   "stance": "Rousseau sets facts aside and offers his account of origins as conditional reasoning that illuminates the nature of things, not as history.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "A Discourse, paragraph 18",
+   "quote": "this sentiment ought to be considered, as the panegyric of your first parents, the condemnation of your contemporaries",
+   "stance": "Rousseau tells humanity that its history will make it wish to go back, which condemns the present and bodes ill for posterity.",
+   "position": "decline",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "First Part, paragraph 21",
+   "quote": "I see an animal less strong than some, and less active than others, but, upon the whole, the most advantageously organized",
+   "stance": "Stripped of acquired faculties, natural man is an animal, well organized and with needs that are easily satisfied.",
+   "position": "animal",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "First Part, paragraph 24",
+   "quote": "we may thank our industry for the loss of that strength and agility, which necessity obliges him to acquire",
+   "stance": "Rousseau holds that tools and machines have cost civilized people the bodily powers the savage keeps always at his disposal.",
+   "position": "weakens",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "First Part, paragraph 25",
+   "quote": "no animal naturally makes war upon man, except in the case of self-defence or extreme hunger",
+   "stance": "Against Hobbes's picture of aggressive man, and also the view that he is always trembling, Rousseau holds that savage man learns not to dread beasts, which do not naturally war on him.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "medicine",
+   "where": "First Part, paragraph 27",
+   "quote": "most of our ills are of our own making, and that we might have avoided them all by adhering to the simple, uniform and solitary way of life",
+   "stance": "Rousseau holds that disease comes mostly from social life and its inequalities, more than medicine can remedy.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "First Part, paragraph 27",
+   "quote": "I dare almost affirm that a state of reflection is a state against nature, and that the man who meditates is a depraved animal",
+   "stance": "Rousseau ventures that reflection is contrary to nature and a sign of depravity if nature meant us always to be healthy.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "First Part, paragraph 29",
+   "quote": "In proportion as he becomes sociable and a slave to others, he becomes weak, fearful, mean-spirited",
+   "stance": "Rousseau argues that sociability and domestication degrade man as they degrade tamed beasts.",
+   "position": "historical",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "First Part, paragraph 33",
+   "quote": "nature alone operates in all the operations of the beast, whereas man, as a free agent, has a share in his",
+   "stance": "Rousseau treats the beast as an ingenious machine ruled by instinct and distinguishes man by free agency.",
+   "position": "difference",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "will",
+   "where": "First Part, paragraph 34",
+   "quote": "in the power of willing, or rather of choosing, and in the consciousness of this power, nothing can be discovered but acts, that are purely spiritual",
+   "stance": "Rousseau holds that man is free to resist or obey nature, and that this conscious freedom cannot be explained mechanically and shows the soul's spirituality.",
+   "position": "free",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "First Part, paragraph 35",
+   "quote": "this is the faculty of improvement; a faculty which, as circumstances offer, successively unfolds all the other faculties",
+   "stance": "Rousseau names perfectibility, in both individual and species, as the indisputable difference between man and beast.",
+   "position": "self-making",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "First Part, paragraph 35",
+   "quote": "that this distinctive and almost unlimited faculty is the source of all man's misfortunes",
+   "stance": "Rousseau suggests that the power of improvement draws man from peace and innocence, breeds vices as well as virtues, and makes him a tyrant over himself and nature.",
+   "position": "corrupts",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "First Part, paragraph 37",
+   "quote": "It is by the activity of our passions, that our reason improves: we covet knowledge merely because we covet enjoyment",
+   "stance": "Rousseau holds that passions and understanding develop each other, and that reason is driven by fear and desire.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "life-death",
+   "where": "First Part, paragraph 37",
+   "quote": "the knowledge of death, and of its terrors, is one of the first acquisitions made by man",
+   "stance": "The savage fears pain and hunger but not death, since knowing death comes only with leaving the animal state.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "First Part, paragraph 37",
+   "quote": "his desires never extend beyond his physical wants; he knows no goods but food, a female, and rest",
+   "stance": "Rousseau holds that natural man's desires are confined to physical needs, and wider desires arise only with knowledge.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "First Part, paragraph 39",
+   "quote": "His soul, which nothing disturbs, gives itself up entirely to the consciousness of its actual existence, without any thought",
+   "stance": "Rousseau depicts the savage as undisturbed, absorbed in present existence without foresight or curiosity.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "First Part, paragraph 40",
+   "quote": "how could this situation engage men to cultivate the earth, as long as it was not parcelled out among them",
+   "stance": "Rousseau argues that agriculture presupposes divided property and so could not arise while the state of nature lasted.",
+   "position": "property",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "First Part, ¶41",
+   "quote": "What progress could mankind make in the forests, scattered up and down among the other animals?",
+   "stance": "Rousseau argues that isolated savages could not pass on discoveries, so even an enlightened individual would bring the species no advance.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "First Part, ¶43",
+   "quote": "there is no conceiving the necessity of this invention, nor the possibility of it, if it was not indispensable.",
+   "stance": "Rousseau holds that in the solitary state of nature there was no need for language, so its origin cannot be explained by assuming society already existed.",
+   "position": "origin",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "First Part, ¶43",
+   "quote": "males and females united without any premeditated design, as chance, occasion, or desire brought them together",
+   "stance": "Rousseau denies that the enduring family is natural: unions were casual and children left their mothers once able to feed themselves.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "First Part, ¶45",
+   "quote": "The first language of man, the most universal and most energetic of all languages, in short, the only language",
+   "stance": "Rousseau holds that the first language was the instinctive cry of nature, followed by gestures and imitative sounds, and only later by instituted articulate signs.",
+   "position": "origin",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "First Part, ¶45",
+   "quote": "speech therefore appears to have been exceedingly requisite to establish the use of speech.",
+   "stance": "Rousseau argues that agreeing on conventional words seems to presuppose speech, a circle that makes its origin hard to conceive.",
+   "position": "origin",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "idea",
+   "where": "First Part, ¶48",
+   "quote": "Every general idea is purely intellectual; let the imagination tamper ever so little with it, it immediately becomes a particular idea.",
+   "stance": "Rousseau holds that general ideas cannot be imagined as images and can be grasped only through words and propositions.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "First Part, ¶48",
+   "quote": "This is one of the reasons, why mere animals cannot form such ideas, nor ever acquire the perfectibility",
+   "stance": "Rousseau holds that animals, lacking speech, cannot form general ideas or attain the perfectibility that depends on them.",
+   "position": "difference",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "First Part, ¶50",
+   "quote": "the almost demonstrated impossibility of languages owing their birth and establishment to means that were merely human",
+   "stance": "Rousseau declares it nearly demonstrated that language could not arise by merely human means, leaving open whether society or language came first.",
+   "position": "origin",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "First Part, ¶51",
+   "quote": "what kind of misery can be that of a free being, whose heart enjoys perfect peace, and body perfect health?",
+   "stance": "Rousseau argues that the savage was not miserable and that real misery belongs rather to civil life, where many complain of existence.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "First Part, ¶53",
+   "quote": "let us beware concluding with Hobbes, that man, as having no idea of goodness, must be naturally bad",
+   "stance": "Rousseau rejects Hobbes: savages are not bad, since calm passions and ignorance of vice keep them from doing harm.",
+   "position": "good-by-nature",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "emotion",
+   "where": "First Part, ¶53",
+   "quote": "I mean that of pity, a disposition suitable to creatures weak as we are, and liable to so many evils",
+   "stance": "Rousseau holds pity to be a natural virtue prior to all reflection, shared even by beasts, that tempers self-love.",
+   "position": "moral-sentiment",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "First Part, ¶54",
+   "quote": "from this quality alone flow all the social virtues, which he would dispute mankind the possession of.",
+   "stance": "Rousseau argues against Mandeville that generosity, clemency, humanity and friendship are all forms of pity.",
+   "position": "sentiment",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "reasoning",
+   "where": "First Part, ¶54",
+   "quote": "It is reason that engenders self-love, and reflection that strengthens it; it is reason that makes man shrink into himself",
+   "stance": "Rousseau charges that reason and philosophy breed self-love and stifle the natural identification with sufferers.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "First Part, ¶54",
+   "quote": "commiseration must be so much the more energetic, the more intimately the animal, that beholds any kind of distress, identifies himself",
+   "stance": "Rousseau holds that compassion rests on identifying with the sufferer, which was far more complete in the state of nature.",
+   "position": "compassion",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "duty",
+   "where": "First Part, ¶55",
+   "quote": "Consult your own happiness with as little prejudice as you can to that of others.",
+   "stance": "Rousseau holds that pity inspires a maxim of natural goodness, less perfect but more useful than the reasoned Golden Rule.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "First Part, ¶58",
+   "quote": "we would do well to look back a little further and examine, if these evils did not spring up with the laws themselves",
+   "stance": "Rousseau suggests that the disorders laws are meant to restrain may have arisen together with the laws, which then fail to curb them.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "First Part, ¶59",
+   "quote": "the moral part of love is a factitious sentiment, engendered by society, and cried up by the women",
+   "stance": "Rousseau distinguishes physical desire, which is natural, from exclusive preference, which society creates and women promote to gain sway over men.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "First Part, ¶60",
+   "quote": "yield to these impulses without choice and with more pleasure than fury; and whose desires never outlive their necessity",
+   "stance": "Rousseau holds that natural desire is limited and calm because savages lack the imagination and preferences that inflame it.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "First Part, ¶63",
+   "quote": "an equal stranger to war and every social connection, without standing in any shape in need of his fellows",
+   "stance": "Rousseau concludes that natural man knew no war, needing no one and wishing to harm no one.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "First Part, ¶63",
+   "quote": "there was neither education nor improvement; generations succeeded generations to no purpose",
+   "stance": "Rousseau holds that without speech or education each savage generation began from the same point and the species stayed in childhood.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "First Part, ¶65",
+   "quote": "how much the difference between man and man in the state of nature must be less than in the state of society",
+   "stance": "Rousseau holds that natural differences are slight and that habit, education and social institutions greatly increase them.",
+   "position": "origin",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "First Part, ¶67",
+   "quote": "it is impossible for one man to enslave another, without having first reduced him to a condition in which he can not live without",
+   "stance": "Rousseau argues that servitude arises only from mutual dependence, so in the state of nature the law of the strongest is powerless.",
+   "position": "conventional",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "hypothesis",
+   "where": "First Part, ¶69",
+   "quote": "my choice of these I shall assign can be grounded on nothing but mere conjecture",
+   "stance": "Rousseau defends conjecture about unrecorded origins as the only available means to truth when it is the most probable account drawn from the nature of things.",
+   "position": "suppose",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "First Part, ¶70",
+   "quote": "the business of philosophy, when history is silent, to point out similar facts which may answer the same purpose",
+   "stance": "Rousseau holds that history should link known facts with intermediate ones, and philosophy should supply analogous facts where history is silent.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Second Part, ¶72",
+   "quote": "the fruits of the earth belong equally to us all, and the earth itself to nobody!",
+   "stance": "Rousseau presents the first enclosure as the founding imposture of civil society and the source of crimes, wars and misery.",
+   "position": "inequality",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "animal",
+   "where": "Second Part, ¶77",
+   "quote": "the first look he gave into himself produced the first emotion of pride in him",
+   "stance": "Rousseau holds that early man's awareness of his superiority over animals bred pride and prepared him to claim rank over other men.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "language",
+   "where": "Second Part, ¶81",
+   "quote": "Inarticulate exclamations, a great many gestures, and some imitative sounds, must have been for a long time the universal language of mankind",
+   "stance": "Rousseau conjectures that speech began as cries, gestures and imitations, and only later became rude particular languages with conventional sounds.",
+   "position": "origin",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Second Part, ¶83",
+   "quote": "the habit of living together gave birth to the sweetest sentiments the human species is acquainted with, conjugal and paternal love",
+   "stance": "Rousseau holds that shared shelter made the family a little society bound only by affection and liberty, giving rise to conjugal and paternal love.",
+   "position": "love",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "desire",
+   "where": "Second Part, ¶84",
+   "quote": "these conveniences having through use lost almost all their aptness to please, and even degenerated into real wants",
+   "stance": "Rousseau argues that new comforts turn into needs whose loss pains more than their possession pleases.",
+   "position": "restless",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Second Part, ¶86",
+   "quote": "Jealousy kindles with love; discord triumphs; and the gentlest of passions requires sacrifices of human blood to appease it.",
+   "stance": "Rousseau holds that love born of social comparison and preference brings jealousy and violence with it.",
+   "position": "madness",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Second Part, ¶87",
+   "quote": "public esteem acquires a value. He who sings or dances best; the handsomest, the strongest",
+   "stance": "Rousseau holds that the wish to be esteemed was the first step toward both inequality and vice, breeding vanity, contempt, envy and shame.",
+   "position": "vanity",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Second Part, ¶88",
+   "quote": "nothing can be more gentle than he in his primitive state, when placed by nature at an equal distance from the stupidity of brutes",
+   "stance": "Rousseau denies that man is naturally cruel; primitive man is gentle and restrained by compassion, and cruelty comes with social esteem and revenge.",
+   "position": "good-by-nature",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Second Part, ¶89",
+   "quote": "must have been the happiest and most durable epoch",
+   "stance": "Rousseau holds that the middle stage of savage society, between primitive indolence and restless self-love, was the best and happiest for humanity.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "progress",
+   "where": "Second Part, ¶89",
+   "quote": "all ulterior improvements have been so many steps, in appearance towards the perfection of individuals, but in fact towards the decrepitness of the species.",
+   "stance": "Rousseau holds that later improvements seem to perfect individuals but actually decay the species.",
+   "position": "corrupts",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Second Part, ¶90",
+   "quote": "from the moment one man began to stand in need of another's assistance",
+   "stance": "Rousseau holds that dependence on others' work and surplus ended equality, introduced property and made toil necessary, with slavery and misery following.",
+   "position": "division",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "technology",
+   "where": "Second Part, ¶91",
+   "quote": "with the philosopher it is iron and corn, which have civilized men, and ruined mankind",
+   "stance": "Rousseau argues that metallurgy and agriculture produced the great revolution that both civilized men and ruined humanity.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Second Part, ¶95",
+   "quote": "to property once acknowledged, the first rules of justice: for to secure every man his own, every man must have something",
+   "stance": "Rousseau holds that rules of justice arose only after property was acknowledged, to secure to each what is his.",
+   "position": "contract",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Second Part, ¶95",
+   "quote": "what can a man add but his labour to things which he has not made, in order to acquire a property in them?",
+   "stance": "Rousseau holds that property can originate only in labour, with continued possession of tilled land turning into ownership.",
+   "position": "property",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Second Part, ¶96",
+   "quote": "It is thus that natural inequality insensibly unfolds itself with that arising from a variety of combinations",
+   "stance": "Rousseau argues that once arts and exchange exist, differences in talent and circumstance turn into lasting inequalities of condition.",
+   "position": "origin",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "being",
+   "where": "Second Part, ¶98",
+   "quote": "To be and to appear became two very different things, and from this distinction sprang pomp and knavery",
+   "stance": "Rousseau holds that social competition forced people to seem what they were not, splitting being from appearance and breeding vice.",
+   "position": "appearance",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Second Part, ¶98",
+   "quote": "especially to his fellows, whose slave in some sense he became even by becoming their master",
+   "stance": "Rousseau holds that multiplied wants destroyed natural independence, making both rich and poor, masters included, dependent on others.",
+   "position": null,
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Second Part, ¶99",
+   "quote": "And hence began to flow, according to the different characters of each, domination and slavery, or violence and rapine.",
+   "stance": "Rousseau traces domination and slavery to land scarcity and property, which forced the dispossessed to take subsistence from the rich.",
+   "position": "conventional",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Second Part, ¶100",
+   "quote": "Infant society became a scene of the most horrible warfare",
+   "stance": "Rousseau holds that war arose from broken equality and property, as the title of the strongest clashed with that of the first occupier.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Second Part, ¶102",
+   "quote": "you should have had the express and unanimous consent of mankind to appropriate to yourself of their common",
+   "stance": "Rousseau has an imagined objector deny that labour gives title to more than subsistence without everyone's consent, while others are in want.",
+   "position": "inequality",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "state",
+   "where": "Second Part, ¶103-105",
+   "quote": "All offered their necks to the yoke in hopes of securing their liberty",
+   "stance": "Rousseau argues that political society was founded by a pact the rich proposed to turn their attackers into defenders, deceiving the poor.",
+   "position": "class",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Second Part, ¶105",
+   "quote": "the origin of society and of the laws, which increased the fetters of the weak, and the strength of the rich",
+   "stance": "Rousseau holds that the first laws destroyed natural liberty and turned usurpation into irrevocable right for the benefit of a few.",
+   "position": "instrument",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Second Part, ¶105",
+   "quote": "but in some great souls, who consider themselves as citizens of the world",
+   "stance": "Rousseau says natural compassion fades between societies and survives only in great souls who embrace the whole human race.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "war",
+   "where": "Second Part, ¶106",
+   "quote": "more murders were committed in a single action, and more horrible disorders at the taking of a single town",
+   "stance": "Rousseau holds that war between political bodies, born of dividing mankind into societies, is far deadlier than anything in the state of nature.",
+   "position": "folly",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Second Part, ¶107",
+   "quote": "the right of conquest being in fact no right at all, it could not serve as a foundation",
+   "stance": "Rousseau rejects conquest as a source of political right, since conqueror and conquered remain at war until the chief is freely chosen.",
+   "position": "consent",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Second Part, ¶109",
+   "quote": "that people gave themselves chiefs to defend their liberty and not be enslaved by them",
+   "stance": "Rousseau maintains as a fundamental maxim of political law that peoples took rulers to protect their liberty, never to be enslaved.",
+   "position": "consent",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Second Part, ¶111",
+   "quote": "I feel that it belongs not to slaves to argue concerning liberty.",
+   "stance": "Rousseau argues that man's natural disposition to freedom is shown by free and savage peoples' sacrifices, not by the submission of the enslaved.",
+   "position": "natural-right",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Second Part, ¶112",
+   "quote": "by the law of nature the father continues master of his child no longer than the child stands in need",
+   "stance": "Rousseau denies that despotism derives from paternal authority, which is gentle, temporary and serves the child.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Second Part, ¶114",
+   "quote": "such are the essential gifts of nature, such as life and liberty",
+   "stance": "Rousseau argues against Pufendorf that liberty, unlike property, is a gift of nature that one can hardly have a right to give away.",
+   "position": "natural-right",
+   "weight": 3,
+   "part": 4,
+   "found": false
+  },
+  {
+   "idea": "slavery",
+   "where": "Second Part, ¶114",
+   "quote": "the child of a slave comes a slave into the world, have in other words decided, that a man does not come",
+   "stance": "Rousseau holds that parents cannot alienate their children's liberty, so hereditary slavery does violence to nature.",
+   "position": "abolition",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "constitution",
+   "where": "Second Part, ¶116-117",
+   "quote": "the essence of the state did not consist in the magistrates but in the laws",
+   "stance": "Rousseau, following common opinion, treats the founding of the state as a contract of fundamental laws binding people and magistrates, which if broken restores natural liberty.",
+   "position": "written",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Second Part, ¶118",
+   "quote": "it is the means of saving more blood than fanaticism has been the cause of spilling",
+   "stance": "Rousseau argues that religion is needed to give sovereign authority a sacred character and so keep public peace.",
+   "position": "civil",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "government",
+   "where": "Second Part, ¶119",
+   "quote": "The various forms of government owe their origin to the various degrees of inequality between the members",
+   "stance": "Rousseau holds that monarchy, aristocracy or democracy arose according to how unequal the founders were, with those staying under law happier than those who took masters.",
+   "position": "forms",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Second Part, ¶121",
+   "quote": "the establishment of laws and of the right of property was the first term of it; the institution of magistrates the second",
+   "stance": "Rousseau traces inequality through three stages, from rich and poor to powerful and weak to master and slave, until revolution dissolves or restores government.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Second Part, ¶121",
+   "quote": "and the third and last the changing of legal into arbitrary power",
+   "stance": "Rousseau holds that inequality advances by institutions: property, then magistracy, then arbitrary power with its division into master and slave.",
+   "position": "origin",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Second Part, ¶123",
+   "quote": "It is no easy matter to make him obey, who does not wish to command",
+   "stance": "Rousseau argues that people are oppressed only so far as they ambitiously wish to dominate others and therefore accept fetters.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Second Part, ¶124",
+   "quote": "to this fury of distinguishing ourselves which seldom or never gives us a moment's respite, that we owe both the best and the worst",
+   "stance": "Rousseau holds that the universal craving for reputation produces rivalry and enmity, and both human virtues and vices.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Second Part, ¶124",
+   "quote": "they would cease to be happy the minute the people ceased to be miserable.",
+   "stance": "Rousseau claims the happiness of the rich and powerful is comparative and depends on others' deprivation.",
+   "position": "elusive",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Second Part, ¶128",
+   "quote": "the people would no longer have chiefs or laws, but only tyrants",
+   "stance": "Rousseau foresees despotism growing from disorder to trample laws and people, leaving blind obedience as the only virtue.",
+   "position": "worst",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  }
+ ]
+}

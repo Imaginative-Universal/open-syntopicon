@@ -1,0 +1,313 @@
+{
+ "entries": [
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    10,
+    23
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    22,
+    25,
+    28,
+    29
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    33,
+    35
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    12
+   ]
+  },
+  {
+   "idea": "law",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    15,
+    36,
+    37
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    12,
+    21,
+    23,
+    24
+   ]
+  },
+  {
+   "idea": "liberty",
+   "verdict": "unsettled",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    19
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    13,
+    19
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    32,
+    36,
+    37
+   ]
+  },
+  {
+   "idea": "religion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    9,
+    10,
+    23
+   ]
+  },
+  {
+   "idea": "sin",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    12,
+    15
+   ]
+  },
+  {
+   "idea": "theology",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    3
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    16,
+    17
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "god",
+   "weight": 3,
+   "stance": "God shows mercy as he wills, beyond our searching.",
+   "note": "God's power is seen in created things. Charged with injustice, Paul answers that the potter has power over the clay. God shuts all up in unbelief so that he may have mercy on all. His judgments remain unsearchable.",
+   "positions": [
+    "theodicy",
+    "hidden",
+    "love"
+   ],
+   "where": "Rom. 1.20; 9.14-24; 11.32-36",
+   "evidence": [
+    2,
+    22,
+    28,
+    29
+   ]
+  },
+  {
+   "idea": "self",
+   "weight": 2,
+   "stance": "I am divided between my mind and my members.",
+   "note": "In chapter 7 the speaker delights inwardly in God's law. He finds another law in his members, at war with the law of his mind. He wants the good and does the evil he rejects.",
+   "positions": [
+    "divided"
+   ],
+   "where": "Rom. 7.14-25",
+   "evidence": [
+    16,
+    17
+   ]
+  },
+  {
+   "idea": "man",
+   "weight": 2,
+   "stance": "People live either by the flesh or by the Spirit.",
+   "note": "Chapter 8 sets two ways of living against each other. To be carnally minded is death. To be spiritually minded is life and peace. Believers are to live by God's Spirit, who dwells in them.",
+   "positions": [
+    "fallen"
+   ],
+   "where": "Rom. 8.1-14",
+   "evidence": [
+    18
+   ]
+  },
+  {
+   "idea": "judgment",
+   "weight": 2,
+   "stance": "God will judge everyone, so do not judge one another.",
+   "note": "God repays Jew and Gentile alike according to their deeds. Chapter 14 applies this to quarrels among believers. All will stand before the judgment seat of Christ and give account, so none should condemn another.",
+   "positions": [
+    "last"
+   ],
+   "where": "Rom. 2.5-11; 14.10-13",
+   "evidence": [
+    5,
+    41
+   ]
+  },
+  {
+   "idea": "ritual",
+   "weight": 2,
+   "stance": "Baptism joins us to Christ's death; outward circumcision secures nothing.",
+   "note": "Paul says believers are buried with Christ by baptism so that they may walk in a new life. Circumcision of the body does not secure belonging to God. True circumcision is of the heart, in the spirit.",
+   "positions": [
+    "sacrament"
+   ],
+   "where": "Rom. 2.25-29; 6.3-5",
+   "evidence": [
+    7,
+    13
+   ]
+  },
+  {
+   "idea": "duty",
+   "weight": 2,
+   "stance": "The strong ought to bear the weaknesses of the weak.",
+   "note": "Paul holds that no food is unclean in itself. Yet the strong must limit their own freedom for the good of the weak and not please themselves. Whoever eats against his own conviction sins.",
+   "positions": [],
+   "where": "Rom. 14.14-15.2",
+   "evidence": [
+    42,
+    43
+   ]
+  },
+  {
+   "idea": "custom",
+   "weight": 2,
+   "stance": "Believers may differ over food and holy days.",
+   "note": "One person ranks one day above another, and another treats every day alike. Paul lets each be fully persuaded in his own mind. Differences over days and food give no ground for condemning others.",
+   "positions": [],
+   "where": "Rom. 14.1-13",
+   "evidence": [
+    39,
+    41
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Leave vengeance to God and answer evil with good.",
+   "note": "Paul forbids believers to avenge themselves, citing the scripture that vengeance belongs to God. They are to overcome evil with good. In chapter 13 the civil ruler, ordained by God, punishes those who do evil.",
+   "positions": [
+    "divine"
+   ],
+   "where": "Rom. 12.19-21; 13.1-6",
+   "evidence": [
+    32,
+    33
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 1,
+   "stance": "Though many, we are one body in Christ.",
+   "note": "Paul compares the community of believers to a body. Its members are many and have different offices, yet they form one body in Christ. Each belongs to the others as a member.",
+   "positions": [
+    "participation"
+   ],
+   "where": "Rom. 12.4-5",
+   "evidence": [
+    31
+   ]
+  },
+  {
+   "idea": "world",
+   "weight": 1,
+   "stance": "The whole creation groans, waiting to be delivered.",
+   "note": "In chapter 8 corruption extends beyond human beings to all creation. The whole creation groans and labors in pain until now. It awaits deliverance together with the children of God.",
+   "positions": [
+    "fallen"
+   ],
+   "where": "Rom. 8.19-23",
+   "evidence": [
+    19
+   ]
+  },
+  {
+   "idea": "revolution",
+   "weight": 1,
+   "stance": "Whoever resists the ruling power resists God's ordinance.",
+   "note": "Paul says the existing powers are ordained by God. Resistance to them is therefore resistance to God's own ordinance, and those who resist will receive damnation. He requires obedience for the sake of conscience.",
+   "positions": [
+    "conservative"
+   ],
+   "where": "Rom. 13.1-5",
+   "evidence": [
+    33,
+    34
+   ]
+  }
+ ]
+}

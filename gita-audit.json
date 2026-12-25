@@ -1,0 +1,447 @@
+{
+ "entries": [
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    19,
+    36,
+    62
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    11,
+    17,
+    27,
+    68,
+    72,
+    74,
+    75
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    21,
+    24,
+    29,
+    43
+   ]
+  },
+  {
+   "idea": "god",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    20,
+    34,
+    45,
+    46,
+    57,
+    80
+   ]
+  },
+  {
+   "idea": "knowledge",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    56,
+    70
+   ]
+  },
+  {
+   "idea": "liberation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    14,
+    26,
+    42,
+    52,
+    53,
+    75,
+    76,
+    78,
+    82
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    41,
+    42,
+    43,
+    54,
+    77
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    55,
+    59,
+    66
+   ]
+  },
+  {
+   "idea": "ritual",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    10,
+    16,
+    22,
+    41,
+    67
+   ]
+  },
+  {
+   "idea": "soul",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    7,
+    55
+   ]
+  },
+  {
+   "idea": "temperance",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    29,
+    30,
+    31,
+    61
+   ]
+  },
+  {
+   "idea": "time",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    39,
+    48,
+    49
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    4,
+    8,
+    9,
+    50,
+    69
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    79,
+    80,
+    81,
+    82
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "immortality",
+   "weight": 3,
+   "stance": "The spirit outlasts the body and is born again.",
+   "note": "Krishna tells Arjuna the spirit was never born and changes bodies like worn clothes. The quality dominant at death shapes the next birth. One who fails in yoga is reborn in a good home and resumes the striving.",
+   "positions": [
+    "soul",
+    "rebirth"
+   ],
+   "where": "Chapters II, VI, XIV, XVIII",
+   "evidence": [
+    5,
+    7,
+    33,
+    60,
+    84
+   ]
+  },
+  {
+   "idea": "self",
+   "weight": 2,
+   "stance": "The self is its own friend or its own foe.",
+   "note": "Krishna says a person must raise the self by the soul, since an unruled self becomes an enemy. The fool, cheated by self, thinks he is the doer. In truth, actions arise from the qualities of nature.",
+   "positions": [
+    "divided",
+    "true-self"
+   ],
+   "where": "Chapters III, VI, XIII",
+   "evidence": [
+    18,
+    28,
+    55
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "The warriors' deaths are already decreed by God.",
+   "note": "In the vision Krishna says the warriors fall by him, and Arjuna is only his instrument. Later he warns that Arjuna's resolve not to fight is vain. His own nature will drive him to the task against his will.",
+   "positions": [
+    "providence",
+    "character"
+   ],
+   "where": "Chapters XI, XVIII",
+   "evidence": [
+    50,
+    79,
+    80
+   ]
+  },
+  {
+   "idea": "religion",
+   "weight": 2,
+   "stance": "Refuge in the Lord surpasses scripture and rites.",
+   "note": "Krishna rejects those who extol the letter of the Vedas for heaven and power. He grants faith even to worshippers of lesser gods, though their reward passes. Finally he tells Arjuna to let go of rites and take refuge in him alone.",
+   "positions": [
+    "inner",
+    "tolerance"
+   ],
+   "where": "Chapters II, VII, XVII, XVIII",
+   "evidence": [
+    10,
+    35,
+    66,
+    82
+   ]
+  },
+  {
+   "idea": "one-many",
+   "weight": 2,
+   "stance": "The many beings issue from One and return to it.",
+   "note": "In sacrifice the offering, the fire and the eater are all Brahm. Separate living things come from One and blend into it again. Yet Krishna says things exist in him as air moves in space, while he remains apart.",
+   "positions": [
+    "monism",
+    "emanation"
+   ],
+   "where": "Chapters IV, IX, XIII, XVIII",
+   "evidence": [
+    22,
+    40,
+    58,
+    70
+   ]
+  },
+  {
+   "idea": "pleasure",
+   "weight": 2,
+   "stance": "Sense pleasures end in grief; the spirit's pleasure lasts.",
+   "note": "Krishna says the joys of sense begin, end and breed grief. He ranks pleasures by quality. The best is bitter at first and then sweet, sense pleasure turns bitter, and the lowest is sloth. The sage takes joy and grief alike.",
+   "positions": [
+    "suspect",
+    "ranked",
+    "indifferent"
+   ],
+   "where": "Chapters V, XIV, XVIII",
+   "evidence": [
+    25,
+    61,
+    71
+   ]
+  },
+  {
+   "idea": "world",
+   "weight": 2,
+   "stance": "The world comes from God and returns to him repeatedly.",
+   "note": "All living things rise at Brahma's dawn and expire at his nightfall, again and again. Krishna says he makes and unmakes the universe. He condemns those who claim the world has no law, order or lord and exists only for lust.",
+   "positions": [
+    "ordered"
+   ],
+   "where": "Chapters VII, VIII, XVI",
+   "evidence": [
+    34,
+    39,
+    63
+   ]
+  },
+  {
+   "idea": "mind",
+   "weight": 2,
+   "stance": "The wavering mind can be stilled by practice.",
+   "note": "Krishna compares the yogi's mind, shut off from the senses, to a lamp sheltered from wind. Arjuna doubts that the heart can be tamed. Krishna admits it is hard and wavering, but says habitual self-command can restrain it.",
+   "positions": [
+    "empty"
+   ],
+   "where": "Chapter VI",
+   "evidence": [
+    31,
+    32
+   ]
+  },
+  {
+   "idea": "labor",
+   "weight": 2,
+   "stance": "One's allotted work, done as worship, leads to perfection.",
+   "note": "Krishna says the work of the four orders follows the qualities inborn in each. Whoever does his allotted work with diligence and contentment, as worship of the Source of all, reaches perfection. Work without desire for results does not bind.",
+   "positions": [
+    "calling"
+   ],
+   "where": "Chapter XVIII",
+   "evidence": [
+    72,
+    73,
+    75
+   ]
+  },
+  {
+   "idea": "beauty",
+   "weight": 2,
+   "stance": "The divine form is splendid and terrifying at once.",
+   "note": "Granted divine sight, Arjuna sees Krishna's cosmic form. He adores and quakes at its splendour. He is glad to have seen the marvel, but fear mingles with joy, and he asks for the gentle human shape again.",
+   "positions": [
+    "sublime"
+   ],
+   "where": "Chapter XI",
+   "evidence": [
+    46,
+    47,
+    51
+   ]
+  },
+  {
+   "idea": "sin",
+   "weight": 1,
+   "stance": "Desire drives people to sin; God frees them from it.",
+   "note": "Krishna names passion as the force that pushes people into evil against their will. For a warrior, abandoning a known duty is also sin. At the end he promises to free from all sins whoever takes refuge in him alone.",
+   "positions": [
+    "grace"
+   ],
+   "where": "Chapters II, III, XVIII",
+   "evidence": [
+    8,
+    19,
+    83
+   ]
+  },
+  {
+   "idea": "family",
+   "weight": 1,
+   "stance": "Killing kin destroys the household and its piety.",
+   "note": "Arjuna argues that when houses are overthrown their inherited rites perish. Impiety enters, women are corrupted and castes mix. The ancestors, deprived of funeral cakes and water, fall from their place of peace.",
+   "positions": [
+    "household"
+   ],
+   "where": "Chapter I",
+   "evidence": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "idea": "eternity",
+   "weight": 1,
+   "stance": "An unchanging life abides beyond all cosmic cycles.",
+   "note": "Beyond the days and nights of Brahma, in which living things rise and expire, Krishna describes another Life. It escapes sight and does not change. Those who reach it do not return to birth.",
+   "positions": [
+    "timeless"
+   ],
+   "where": "Chapters VIII, XV",
+   "evidence": [
+    38,
+    39,
+    62
+   ]
+  },
+  {
+   "idea": "life-death",
+   "weight": 1,
+   "stance": "The last thought at death decides where one goes.",
+   "note": "Krishna teaches that a person goes to whatever he meditates on when putting off the flesh. Arjuna should therefore keep Krishna in mind and fight. The quality that prevails at death likewise fixes the next destination or birth.",
+   "positions": [],
+   "where": "Chapters VIII, XIV",
+   "evidence": [
+    37,
+    60
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "weight": 1,
+   "stance": "True wisdom is a way of living, humble and detached.",
+   "note": "Krishna defines wisdom by conduct as well as insight. He lists humility, harmlessness, detachment, an even mind and devotion. To these he adds the resolute effort to perceive the supreme Soul and to understand what is gained by reaching it.",
+   "positions": [
+    "practical"
+   ],
+   "where": "Chapter XIII",
+   "evidence": [
+    56
+   ]
+  },
+  {
+   "idea": "being",
+   "weight": 1,
+   "stance": "What truly is can never cease to be.",
+   "note": "Consoling Arjuna, Krishna says that what is cannot cease and what is not will not exist. The wise distinguish the abiding essence from passing accident. This supports his teaching that the spirit cannot slay or be slain.",
+   "positions": [
+    "permanence"
+   ],
+   "where": "Chapter II",
+   "evidence": [
+    5,
+    6
+   ]
+  }
+ ]
+}

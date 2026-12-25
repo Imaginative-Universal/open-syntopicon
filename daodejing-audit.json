@@ -1,0 +1,348 @@
+{
+ "entries": [
+  {
+   "idea": "desire",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    8,
+    24,
+    29
+   ]
+  },
+  {
+   "idea": "emptiness",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    7
+   ]
+  },
+  {
+   "idea": "government",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    33,
+    34,
+    47
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    32
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    16
+   ]
+  },
+  {
+   "idea": "one-many",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23
+   ]
+  },
+  {
+   "idea": "opposition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    2,
+    35
+   ]
+  },
+  {
+   "idea": "power",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    6,
+    21,
+    42,
+    48,
+    50
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    51,
+    52
+   ]
+  },
+  {
+   "idea": "virtue",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    13,
+    14,
+    22
+   ]
+  },
+  {
+   "idea": "war",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    19,
+    44
+   ]
+  },
+  {
+   "idea": "way",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    15,
+    16,
+    26
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    13,
+    25,
+    26,
+    45
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "knowledge",
+   "weight": 2,
+   "stance": "The farther one goes out, the less one knows.",
+   "note": "The Way of Heaven is seen without looking out of the window. To know and think one does not know is highest. False conceit of knowledge is a disease. The ancient adepts kept the people simple, since much knowledge makes them hard to govern.",
+   "positions": [
+    "direct",
+    "ignorance"
+   ],
+   "where": "ch. 47; ch. 65; ch. 71",
+   "evidence": [
+    25,
+    41,
+    45
+   ]
+  },
+  {
+   "idea": "life-death",
+   "weight": 2,
+   "stance": "Softness belongs to life, and stiffness belongs to death.",
+   "note": "Some people aim to live, but their excessive efforts carry them toward death. One skilled in managing life has no place for death to enter. Firmness and strength accompany death, while softness and weakness accompany life.",
+   "positions": [],
+   "where": "ch. 50; ch. 76",
+   "evidence": [
+    27,
+    48
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "The more laws are displayed, the more thieves appear.",
+   "note": "Chapter 57 argues that multiplying prohibitions makes the people poorer and that displaying legislation increases robbers. A sage is cited for the alternative. He does nothing on purpose and keeps still, and the people transform and correct themselves.",
+   "positions": [],
+   "where": "ch. 57",
+   "evidence": [
+    33,
+    34
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 2,
+   "stance": "For ruling people and serving heaven, nothing equals moderation.",
+   "note": "Chapter 59 says moderation restores one's original state, stores up the Way's virtue and fits one to rule. Chapter 67 names economy among three prized things and makes it the source of liberality. Chapter 46 says contentment alone gives lasting sufficiency.",
+   "positions": [],
+   "where": "ch. 46; ch. 59; ch. 67",
+   "evidence": [
+    24,
+    36,
+    43
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Act before trouble appears and order things before disorder begins.",
+   "note": "Chapter 64 advises meeting difficulties while they are still small and easy. Action should come before a thing has shown itself. One should be as careful at the end of an undertaking as at its start.",
+   "positions": [
+    "timing"
+   ],
+   "where": "ch. 64",
+   "evidence": [
+    40
+   ]
+  },
+  {
+   "idea": "wealth",
+   "weight": 2,
+   "stance": "Heaven takes from excess to supply want, but men do not.",
+   "note": "Chapter 77 contrasts the Way of Heaven, which reduces surplus and fills lack, with the human way, which takes from the poor to enrich the rich. Chapter 75 blames famine on the taxes that superiors consume.",
+   "positions": [],
+   "where": "ch. 75; ch. 77",
+   "evidence": [
+    47,
+    49
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Death does not deter people who do not fear it.",
+   "note": "Chapter 74 argues that the death penalty fails when people do not fear dying. There is always One who presides over the infliction of death. A ruler who takes over that executioner's office injures himself.",
+   "positions": [],
+   "where": "ch. 74",
+   "evidence": [
+    46
+   ]
+  },
+  {
+   "idea": "technology",
+   "weight": 2,
+   "stance": "Let people have tools and boats but not use them.",
+   "note": "In the small state of chapter 80, labor-multiplying abilities go unused. Boats and carriages stand idle, and weapons are not employed. The people return to knotted cords in place of writing and are content with their simple life.",
+   "positions": [
+    "simplicity"
+   ],
+   "where": "ch. 80",
+   "evidence": [
+    51,
+    52
+   ]
+  },
+  {
+   "idea": "ritual",
+   "weight": 2,
+   "stance": "Ritual is thinned-out good faith and the start of disorder.",
+   "note": "Chapter 38 treats ceremonial propriety as a weakened form of loyalty and good faith. It marks where disorder begins. Chapter 18 makes a related claim: benevolence and righteousness came into vogue only when the great Way ceased to be observed.",
+   "positions": [
+    "empty"
+   ],
+   "where": "ch. 18; ch. 38",
+   "evidence": [
+    12,
+    22
+   ]
+  },
+  {
+   "idea": "progress",
+   "weight": 2,
+   "stance": "Praised morality appears only after the Way is lost.",
+   "note": "Chapter 18 says benevolence and righteousness came into vogue when the great Way was no longer observed. Praised virtues and cleverness are thus signs of decline. Chapter 19 says giving up sageness and wisdom would benefit the people a hundredfold.",
+   "positions": [
+    "decline"
+   ],
+   "where": "ch. 18; ch. 19; ch. 38",
+   "evidence": [
+    12,
+    13,
+    22
+   ]
+  },
+  {
+   "idea": "change",
+   "weight": 2,
+   "stance": "All things flourish and then return to their root.",
+   "note": "Chapter 16 watches all things go through their activity and then return to their original state. This return to the root is stillness, and it is their unchanging rule. Chapter 58 adds that misery and happiness turn into each other without a knowable end.",
+   "positions": [],
+   "where": "ch. 16; ch. 58",
+   "evidence": [
+    11,
+    35
+   ]
+  },
+  {
+   "idea": "gender",
+   "weight": 1,
+   "stance": "Know the male strength, yet keep to the female weakness.",
+   "note": "Chapter 28 says that whoever knows his male strength but maintains female weakness draws all to himself, as many streams flow into one channel. Chapter 52 calls on one who knows the Way as mother to guard the mother's qualities.",
+   "positions": [
+    "complement"
+   ],
+   "where": "ch. 28; ch. 52",
+   "evidence": [
+    17,
+    28
+   ]
+  },
+  {
+   "idea": "form",
+   "weight": 1,
+   "stance": "The Way is the form of the formless.",
+   "note": "Chapter 14 calls the Way the form of the formless and the semblance of the invisible. It cannot be perceived or named. Chapter 25 describes something undefined and complete, still and formless, that existed before heaven and earth.",
+   "positions": [
+    "formless"
+   ],
+   "where": "ch. 14; ch. 25",
+   "evidence": [
+    10,
+    15
+   ]
+  },
+  {
+   "idea": "self",
+   "weight": 1,
+   "stance": "Knowing and overcoming oneself ranks above knowing and overcoming others.",
+   "note": "Chapter 33 ranks self-knowledge above knowledge of other men, and self-mastery above mastery of others. Chapter 13 traces liability to great calamity to having a body that one calls oneself. Chapter 22 says the sage shines because he avoids self-display.",
+   "positions": [
+    "know"
+   ],
+   "where": "ch. 13; ch. 22; ch. 33",
+   "evidence": [
+    9,
+    14,
+    20
+   ]
+  }
+ ]
+}

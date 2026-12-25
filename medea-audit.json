@@ -1,0 +1,257 @@
+{
+ "entries": [
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    35,
+    36,
+    43
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    2,
+    23,
+    24,
+    28,
+    49
+   ]
+  },
+  {
+   "idea": "gender",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    5,
+    6,
+    14,
+    24
+   ]
+  },
+  {
+   "idea": "honor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    29,
+    36,
+    50
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    18,
+    19,
+    28,
+    30,
+    41,
+    49,
+    54
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    26,
+    46
+   ]
+  },
+  {
+   "idea": "race",
+   "verdict": "partly",
+   "problem": "The note ends by saying Medea has no refuge, but she finds one before carrying out her revenge.",
+   "stance": "The Greek claims his foreign wife gained by leaving home.",
+   "note": "Jason tells Medea she gained by coming to Greece, with its justice and settled law. After the murders he says no Greek woman would have imagined such a deed. Medea calls herself a cityless foreign bride, though she later secures a refuge.",
+   "evidence": [
+    7,
+    21,
+    28,
+    47
+   ]
+  },
+  {
+   "idea": "rhetoric",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    25,
+    31,
+    32
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "partly",
+   "problem": "The lines on knowing and doing are not Medea's last words before the killing, since she speaks again before entering the house, and the closing remark concerns later debate rather than the play.",
+   "stance": "One can see the worse course and still take it.",
+   "note": "Medea renounces the murder, then forces herself back to it. She sees clearly that the deed is evil, yet anger overpowers her deliberation. Before entering the house she again hardens her heart and puts off grief until afterwards.",
+   "evidence": [
+    35,
+    36,
+    42,
+    43
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "alienation",
+   "weight": 2,
+   "stance": "To lose one's city is worse than death.",
+   "note": "Medea tells the women of Corinth that she is cityless, a foreign bride cast aside by the man who won her overseas. The Chorus later sings that exile from the father's home is the weariest road, worse than death.",
+   "positions": [
+    "exile"
+   ],
+   "where": "Medea's first speech to the women of Corinth; choral ode after the quarrel with Jason",
+   "evidence": [
+    7,
+    8,
+    27
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 2,
+   "stance": "Oaths stand under old laws that the gods guard.",
+   "note": "Medea asks Jason whether the old gods are dead and new laws made, since he has broken his oath. Jason praises Greek law that does not bend to the strong. The Chorus Leader invokes human laws against killing the children.",
+   "positions": [
+    "divine",
+    "rule-of-law"
+   ],
+   "where": "First quarrel of Medea and Jason; Chorus Leader's plea after Medea reveals her plan",
+   "evidence": [
+    15,
+    19,
+    21,
+    30
+   ]
+  },
+  {
+   "idea": "prudence",
+   "weight": 2,
+   "stance": "Quiet cunning is more dangerous than open rage.",
+   "note": "Creon says a hot-tempered enemy is easier to watch than a cold, silent one, yet he grants Medea a day. She later feigns submission to Jason and sends poisoned gifts, citing the saying that gold persuades even the gods.",
+   "positions": [
+    "cunning"
+   ],
+   "where": "Creon scene; Medea's feigned reconciliation with Jason",
+   "evidence": [
+    10,
+    11,
+    13,
+    31,
+    32
+   ]
+  },
+  {
+   "idea": "fate",
+   "weight": 2,
+   "stance": "Zeus sends dooms that no one hopes for or fears.",
+   "note": "Medea says the gods and her own evil mind have willed what is coming. The old Attendant advises that mortals must endure what fortune brings. The closing Chorus says that Zeus dispenses strange dooms and that expected things do not happen.",
+   "positions": [
+    "decree"
+   ],
+   "where": "Medea's scene with the Attendant; closing Chorus",
+   "evidence": [
+    33,
+    34,
+    56
+   ]
+  },
+  {
+   "idea": "wisdom",
+   "weight": 2,
+   "stance": "Unusual wisdom brings its owner envy and suspicion.",
+   "note": "Medea tells Creon that fools take new knowledge for vanity, and that children should not be raised wiser than others. The Chorus later claims that some women, though not all, have a Muse and seek wisdom.",
+   "positions": [],
+   "where": "Medea's plea to Creon; choral passage after Medea's great monologue",
+   "evidence": [
+    9,
+    37,
+    38
+   ]
+  },
+  {
+   "idea": "temperance",
+   "weight": 1,
+   "stance": "A moderate life is safer than greatness.",
+   "note": "The Nurse fears the violent, shifting moods of the great and prefers an equal way of life, since the great fall most deeply. The Chorus likewise prays for gentle love and asks to be spared its violent form.",
+   "positions": [
+    "mean"
+   ],
+   "where": "Nurse's speech in the prologue; choral ode on love",
+   "evidence": [
+    3,
+    26
+   ]
+  },
+  {
+   "idea": "happiness",
+   "weight": 1,
+   "stance": "Mortals may be fortunate, but none is happy.",
+   "note": "After reporting the disaster at the palace, the Messenger concludes that fortune gives some people more than others but makes no one happy. The Chorus says the childless are nearer to felicity, because children bring care and the dread of loss.",
+   "positions": [
+    "elusive",
+    "fortune"
+   ],
+   "where": "Choral passage on childlessness; end of the Messenger's speech",
+   "evidence": [
+    39,
+    40
+   ]
+  },
+  {
+   "idea": "poetry",
+   "weight": 1,
+   "stance": "Poets have slandered women and left grief unhealed.",
+   "note": "A woman of the Chorus complains that old poets made music for feasts but none to ease sorrow. The Chorus later says men's songs defamed women, and that women given the lyre would have told of men's wrongs.",
+   "positions": [],
+   "where": "Parodos; first stasimon",
+   "evidence": [
+    4,
+    14
+   ]
+  },
+  {
+   "idea": "sin",
+   "weight": 1,
+   "stance": "Shedding kindred blood brings divine wrath and lasting stain.",
+   "note": "Before the children's cries, the Chorus warns that kindred blood strikes back at the killer and draws God's wrath. From the chariot, Medea ordains a yearly rite at Corinth to purge the stain of the children's blood.",
+   "positions": [
+    "pollution"
+   ],
+   "where": "Choral ode before the children's cries; Medea's final speech from the chariot",
+   "evidence": [
+    44,
+    45,
+    52
+   ]
+  }
+ ]
+}

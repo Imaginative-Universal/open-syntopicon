@@ -1,0 +1,352 @@
+{
+ "entries": [
+  {
+   "idea": "being",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    21,
+    41,
+    42,
+    46
+   ]
+  },
+  {
+   "idea": "duty",
+   "verdict": "partly",
+   "problem": "The entry sets the sparing of the praying king under hesitating conscience, but Hamlet spares him so that revenge will damn him, and he later says conscience requires the killing.",
+   "stance": "A father's murder binds the son to avenge him.",
+   "note": "The Ghost commands revenge and Hamlet accepts, cursing the task. He doubts the Ghost and delays. He spares the praying king only to damn him later. By the last act he calls the killing perfect conscience. Laertes puts vengeance above conscience and salvation.",
+   "evidence": [
+    17,
+    20,
+    23,
+    42,
+    58,
+    71,
+    77,
+    90
+   ]
+  },
+  {
+   "idea": "fate",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    89,
+    94
+   ]
+  },
+  {
+   "idea": "justice",
+   "verdict": "partly",
+   "problem": "The claim that each stroke kills the wrong people is false, since Laertes says that he and the King are justly killed by their own treachery.",
+   "stance": "Earthly justice fails, and revenge catches guilty and innocent alike.",
+   "note": "Claudius admits that crime can buy out the law on earth, but not above. Laertes would cut Hamlet's throat in church. Polonius dies by Hamlet's hand. Dying, Laertes says that he and the King are justly destroyed by their own treachery.",
+   "evidence": [
+    17,
+    57,
+    66,
+    80,
+    97,
+    101
+   ]
+  },
+  {
+   "idea": "life-death",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    43,
+    44,
+    68,
+    84,
+    85,
+    86
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    32,
+    70
+   ]
+  },
+  {
+   "idea": "monarchy",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    55,
+    56
+   ]
+  },
+  {
+   "idea": "poetry",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    41,
+    49
+   ]
+  },
+  {
+   "idea": "self",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    4,
+    40,
+    54,
+    95
+   ]
+  },
+  {
+   "idea": "will",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    45,
+    71
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "emotion",
+   "weight": 3,
+   "stance": "The best man is not passion's slave.",
+   "note": "Claudius calls Hamlet's long grief unmanly. Hamlet marvels that a player weeps for a fiction while he, with real cause, does nothing. He praises Horatio for blending passion and judgment, and charges that his mother's reason serves her desire.",
+   "positions": [
+    "disturbance",
+    "trained"
+   ],
+   "where": "1.2; 2.2; 3.2; 3.4",
+   "evidence": [
+    5,
+    39,
+    50,
+    62
+   ]
+  },
+  {
+   "idea": "sin",
+   "weight": 2,
+   "stance": "No pardon comes while the sinner keeps the gains.",
+   "note": "Claudius tries to pray but sees that he cannot be forgiven while he keeps the crown and queen. The Ghost laments dying without sacrament or reckoning. Hamlet urges his mother to confess, repent and avoid what is to come.",
+   "positions": [
+    "repentance"
+   ],
+   "where": "1.5; 3.3; 3.4",
+   "evidence": [
+    18,
+    56,
+    59,
+    64
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 2,
+   "stance": "Honor drives men to fight, even over a straw.",
+   "note": "Fortinbras risks an army for a worthless patch of ground, and Hamlet feels reproached, though he calls the prize a fantasy of fame. Laertes holds back reconciliation on terms of honor. Dying, Hamlet asks Horatio to clear his wounded name.",
+   "positions": [
+    "glory"
+   ],
+   "where": "4.4; 5.2",
+   "evidence": [
+    69,
+    72,
+    96,
+    99
+   ]
+  },
+  {
+   "idea": "world",
+   "weight": 2,
+   "stance": "To the grieving Hamlet, the world is stale and rank.",
+   "note": "In his first soliloquy Hamlet finds the world weary, flat and unprofitable, an unweeded garden held by rank things. He later tells Rosencrantz and Guildenstern that the goodly earth seems a sterile promontory and the majestic sky pestilent.",
+   "positions": [
+    "fallen"
+   ],
+   "where": "1.2; 2.2",
+   "evidence": [
+    6,
+    33
+   ]
+  },
+  {
+   "idea": "immortality",
+   "weight": 2,
+   "stance": "What follows death is unknown, and the dread restrains us.",
+   "note": "Hamlet follows the Ghost without fear because his soul is immortal. In the soliloquy he calls death an undiscovered country from which no traveller returns. Dread of it makes people bear present ills. The Ghost itself reports purging fires.",
+   "positions": [
+    "soul"
+   ],
+   "where": "1.4; 1.5; 3.1",
+   "evidence": [
+    14,
+    16,
+    43,
+    44
+   ]
+  },
+  {
+   "idea": "punishment",
+   "weight": 2,
+   "stance": "Wrongdoing is answered by purging fire, guilt and revenge.",
+   "note": "The Ghost suffers fires until its sins are purged. Hamlet delays killing Claudius at prayer because he wants him damned. Gertrude finds that guilt betrays itself through fear. At the end Laertes and Hamlet exchange forgiveness.",
+   "positions": [
+    "divine",
+    "retribution",
+    "inner"
+   ],
+   "where": "1.5; 3.3; 4.5; 5.2",
+   "evidence": [
+    16,
+    58,
+    73,
+    98
+   ]
+  },
+  {
+   "idea": "memory",
+   "weight": 2,
+   "stance": "The dead ask to be remembered, but the living forget.",
+   "note": "Hamlet vows to wipe his memory of all books and records so that the Ghost's command alone remains. He jokes bitterly that a great man must build churches to be remembered half a year. Dying, he asks Horatio to tell his story.",
+   "positions": [
+    "storehouse"
+   ],
+   "where": "1.5; 3.2; 5.2",
+   "evidence": [
+    20,
+    51,
+    99
+   ]
+  },
+  {
+   "idea": "art",
+   "weight": 2,
+   "stance": "Acting should show the age its true form.",
+   "note": "Hamlet tells the players to avoid exaggeration, because acting exists to show virtue, vice and the age their own shape. He calls players the brief chronicles of the time and warns Polonius to use them well.",
+   "positions": [
+    "imitation"
+   ],
+   "where": "2.2; 3.2",
+   "evidence": [
+    37,
+    49
+   ]
+  },
+  {
+   "idea": "habit",
+   "weight": 2,
+   "stance": "Habit hardens us to evil or trains us in good.",
+   "note": "Hamlet fears that custom has hardened his mother's heart against feeling. He then tells her that abstinence grows easier with each repetition, since use can almost change nature. In the graveyard, custom lets the gravedigger sing at his work.",
+   "positions": [
+    "virtue",
+    "deadening"
+   ],
+   "where": "3.4; 5.1",
+   "evidence": [
+    61,
+    65,
+    83
+   ]
+  },
+  {
+   "idea": "chance",
+   "weight": 1,
+   "stance": "Plots misfire and fall on those who made them.",
+   "note": "The First Player's speech denounces Fortune as a strumpet for Priam's fall. The Player King says our thoughts are ours but not their ends. Horatio sums up the deaths as accidental judgments, casual slaughters and mistaken purposes.",
+   "positions": [
+    "fortune"
+   ],
+   "where": "2.2; 3.2; 5.2",
+   "evidence": [
+    36,
+    53,
+    101
+   ]
+  },
+  {
+   "idea": "mind",
+   "weight": 1,
+   "stance": "Without judgment a person is divided from herself.",
+   "note": "Ophelia laments that Hamlet's sovereign reason is overthrown, like sweet bells out of tune. When she goes mad herself, Claudius says that people without judgment are pictures or beasts. Hamlet later pleads that his madness, not he, wronged Laertes.",
+   "positions": [
+    "intellect"
+   ],
+   "where": "3.1; 4.5; 5.2",
+   "evidence": [
+    63,
+    74,
+    95
+   ]
+  },
+  {
+   "idea": "love",
+   "weight": 1,
+   "stance": "Love is violent, doubted by others and changed by fortune.",
+   "note": "Polonius warns Ophelia that vows spring from hot blood, then blames love's violence for Hamlet's madness. The Player King says love shifts with fortune. At Ophelia's grave Hamlet claims that he loved her more than forty thousand brothers could.",
+   "positions": [
+    "madness"
+   ],
+   "where": "1.3; 2.1; 3.2; 5.1",
+   "evidence": [
+    11,
+    25,
+    52,
+    88
+   ]
+  },
+  {
+   "idea": "ritual",
+   "weight": 1,
+   "stance": "The dead are owed their rites, and withholding them wrongs them.",
+   "note": "Laertes protests that Polonius was buried without noble rite or ceremony. At Ophelia's grave the priest refuses full service because her death was doubtful, and Laertes calls him churlish. The gravediggers complain that rank buys Christian burial.",
+   "positions": [
+    "burial"
+   ],
+   "where": "4.5; 5.1",
+   "evidence": [
+    78,
+    81,
+    87
+   ]
+  },
+  {
+   "idea": "gender",
+   "weight": 1,
+   "stance": "Hamlet turns his mother's remarriage into a charge against women.",
+   "note": "Gertrude remarries within a month or so, and Hamlet names frailty woman. He later tells Ophelia that beauty will corrupt chastity sooner than chastity can make beauty honest. Over Yorick's skull he mocks a lady's paint.",
+   "positions": [],
+   "where": "1.2; 3.1; 5.1",
+   "evidence": [
+    7,
+    47,
+    85
+   ]
+  }
+ ]
+}

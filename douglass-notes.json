@@ -1,0 +1,1134 @@
+{
+ "parts": 7,
+ "read": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "notes": [
+  {
+   "idea": "man",
+   "where": "Preface (Garrison), 28",
+   "quote": "by the law of the land, by the voice of the people, by the terms of the slave code, he was only a piece of property",
+   "stance": "Garrison sets Douglass's godlike nature and intellect against the law that counts him as mere chattel, treating that reduction as an outrage.",
+   "position": "image",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Preface (Garrison), 29",
+   "quote": "whether they would ever allow him to be carried back into slavery,--law or no law, constitution or no constitution.",
+   "stance": "Garrison appeals to his audience to protect a fugitive whatever the law or Constitution require.",
+   "position": "natural",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Preface (Garrison), 32",
+   "quote": "Admitting this to have been an extraordinary case of mental deterioration, it proves at least that the white slave can sink as low",
+   "stance": "Garrison, citing O'Connell, holds that slavery brutalizes any human being, so the slave's degradation shows no racial inferiority.",
+   "position": "abolition",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Preface (Garrison), 31",
+   "quote": "cease to talk of the natural inferiority of those who require nothing but time and opportunity to attain to the highest point of human excellence.",
+   "stance": "Garrison denies that Black people are naturally inferior, holding that they lack only time and opportunity.",
+   "position": "one-blood",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Preface (Garrison), 34",
+   "quote": "against that crime of crimes,--making man the property of his fellow-man!",
+   "stance": "Garrison condemns property in human beings as the supreme crime, one that defaces the divine image and should be overthrown at once.",
+   "position": "abolition",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Preface (Garrison), 35",
+   "quote": "when absolute power is assumed over life and liberty, it will not be wielded with destructive sway!",
+   "stance": "Garrison argues that cruelty necessarily follows from absolute power over persons and is not an accidental abuse of slavery.",
+   "position": "corrupts",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Preface (Garrison), 36",
+   "quote": "there is no legal protection in fact, whatever there may be in form, for the slave population",
+   "stance": "Garrison holds that barring Black testimony leaves slaves without real legal protection and masters free to be cruel with impunity.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "history",
+   "where": "Letter from Wendell Phillips, 44",
+   "quote": "We have been left long enough to gather the character of slavery from the involuntary evidence of the masters.",
+   "stance": "Phillips welcomes the oppressed writing their own history, instead of leaving slavery to be known through the masters' evidence.",
+   "position": "memory",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Letter from Wendell Phillips, 45",
+   "quote": "Experience is a keen teacher; and long before you had mastered your A B C",
+   "stance": "Phillips says experience taught Douglass, before he could read, that slavery's worst harm is the death it brings on the soul rather than hunger or lashes.",
+   "position": "practical",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Letter from Wendell Phillips, 50",
+   "quote": "the fearless efforts of those who, trampling the laws and Constitution of the country under their feet",
+   "stance": "Phillips praises those who break the law and Constitution to shelter fugitives, and hopes their illegal sympathy will become statute.",
+   "position": "unjust",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter I, 57",
+   "quote": "it is the wish of most masters within my knowledge to keep their slaves thus ignorant.",
+   "stance": "Douglass holds that masters deliberately deny slaves knowledge even of their own age, treating inquiry as a sign of a restless spirit.",
+   "position": null,
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter I, 59",
+   "quote": "to hinder the development of the child's affection toward its mother, and to blunt and destroy the natural affection of the mother",
+   "stance": "Douglass holds that the early separation of slave children from their mothers destroys natural affection, as his own response to his mother's death showed.",
+   "position": "severed",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter I, 61",
+   "quote": "slaveholders have ordained, and by law established, that the children of slave women shall in all cases follow the condition of their mothers",
+   "stance": "Douglass charges that slaveholders made slave status hereditary through the mother so that their lust would be profitable, making them both masters and fathers.",
+   "position": "conventional",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter I, 62",
+   "quote": "The master is frequently compelled to sell this class of his slaves, out of deference to the feelings of his white wife",
+   "stance": "Douglass shows that slavery so perverts kinship that selling one's own child can be the humane course for a master-father.",
+   "position": "severed",
+   "weight": 2,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter I, 63",
+   "quote": "If the lineal descendants of Ham are alone to be scripturally enslaved, it is certain that slavery at the south must soon become unscriptural",
+   "stance": "Douglass turns the curse-of-Ham defence of slavery against itself, since masters are fathering slaves of mixed descent.",
+   "position": null,
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "habit",
+   "where": "Chapter I, 64",
+   "quote": "He was a cruel man, hardened by a long life of slaveholding. He would at times seem to take great pleasure in whipping",
+   "stance": "Douglass holds that long practice of slaveholding hardened his master into a cruelty that took pleasure in whipping.",
+   "position": "second-nature",
+   "weight": 1,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter I, 64",
+   "quote": "It was the blood-stained gate, the entrance to the hell of slavery, through which I was about to pass.",
+   "stance": "Douglass presents the whipping of his aunt, witnessed as a child, as his initiation into slavery, a hell in which he would be witness and sufferer.",
+   "position": "abolition",
+   "weight": 3,
+   "part": 1,
+   "found": true
+  },
+  {
+   "idea": "punishment",
+   "where": "Chapter I, 66",
+   "quote": "Had he been a man of pure morals himself, he might have been thought interested in protecting the innocence of my aunt",
+   "stance": "Douglass holds that the master's savage whipping of Aunt Hester came from his own lust and jealousy, not from any moral concern to correct her.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter II, 71",
+   "quote": "They find less difficulty from the want of beds, than from the want of time to sleep",
+   "stance": "Douglass shows enslaved field labor consuming even the hours of rest, with the whip enforcing the start of each day for every age and sex.",
+   "position": "alienated",
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "art",
+   "where": "Chapter II, 77",
+   "quote": "the mere hearing of those songs would do more to impress some minds with the horrible character of slavery",
+   "stance": "Douglass holds that the slaves' songs can convey the horror of slavery more forcefully than volumes of philosophy.",
+   "position": "expression",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter II, 78",
+   "quote": "I was myself within the circle; so that I neither saw nor heard as those without might see and hear.",
+   "stance": "Douglass says that living inside an experience can hide its meaning, which he grasped fully only after standing outside it.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter II, 78",
+   "quote": "To those songs I trace my first glimmering conception of the dehumanizing character of slavery.",
+   "stance": "Douglass judges slavery soul-killing and dehumanizing, a conviction first awakened in him by the slaves' songs of anguish.",
+   "position": "abolition",
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "sign",
+   "where": "Chapter II, 79",
+   "quote": "Slaves sing most when they are most unhappy. The songs of the slave represent the sorrows of his heart",
+   "stance": "Douglass rejects the northern reading of slave singing as a sign of contentment, holding that it expresses and relieves sorrow.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapter III, 83",
+   "quote": "They never knew when they were safe from punishment. They were frequently whipped when least deserving",
+   "stance": "Douglass shows the slaveholder's rule as wholly arbitrary, punishing by mood and allowing the slave no word of reply.",
+   "position": "fear",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Chapter III, 85",
+   "quote": "This is the penalty of telling the truth, of telling the simple truth, in answer to a series of plain questions.",
+   "stance": "Douglass shows that under slavery an honest answer about one's master can be punished by sale and lifelong separation from family.",
+   "position": "parrhesia",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "opinion",
+   "where": "Chapter III, 86",
+   "quote": "They suppress the truth rather than take the consequences of telling it, and in so doing prove themselves a part of the human family.",
+   "stance": "Douglass argues that slaves' professed contentment is prudent concealment, a very human response to danger, and no evidence of their real views.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Chapter III, 86",
+   "quote": "It was considered as being bad enough to be a slave; but to be a poor man's slave was deemed a disgrace indeed!",
+   "stance": "Douglass observes that slaves, sharing common human prejudices, took their masters' wealth and greatness as their own measure of standing.",
+   "position": null,
+   "weight": 1,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Chapter IV, 89",
+   "quote": "To be accused was to be convicted, and to be convicted was to be punished",
+   "stance": "Douglass shows that the overseer's order denies the slave any defence, so that the authority of the accuser outweighs innocence.",
+   "position": "denied",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapter IV, 92",
+   "quote": "if one slave refused to be corrected, and escaped with his life, the other slaves would soon copy the example",
+   "stance": "Mr. Gore defends shooting Demby as necessary terror to keep all slaves subject, and his superiors accept the defence.",
+   "position": "techniques",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter IV, 93",
+   "quote": "killing a slave, or any colored person, in Talbot county, Maryland, is not treated as a crime, either by the courts or the community.",
+   "stance": "Douglass charges that law and public feeling alike leave the lives of slaves and colored people unprotected, so murderers go unpunished.",
+   "position": null,
+   "weight": 3,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Chapter IV, 97",
+   "quote": "it was worth a half-cent to kill a \"nigger,\" and a half-cent to bury one.",
+   "stance": "Douglass shows that even white children learned to hold Black life as almost worthless.",
+   "position": "dehumanize",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter V, 101",
+   "quote": "The children were then called, like so many pigs, and like so many pigs they would come and devour the mush",
+   "stance": "Douglass shows slavery reducing children to the condition of animals, fed from a trough and left to compete by strength.",
+   "position": null,
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter V, 104",
+   "quote": "the early separation of us from our mother had well nigh blotted the fact of our relationship from our memories",
+   "stance": "Douglass holds that slavery's early separations destroyed the ties of home and kinship that ordinarily bind children.",
+   "position": "severed",
+   "weight": 2,
+   "part": 2,
+   "found": true
+  },
+  {
+   "idea": "fate",
+   "where": "Chapter V, ¶109",
+   "quote": "I have ever regarded it as the first plain manifestation of that kind providence which has ever since attended me",
+   "stance": "Douglass reads his being chosen to go to Baltimore as God's providence opening the way to his freedom.",
+   "position": "providence",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter V, ¶110",
+   "quote": "I prefer to be true to myself, even at the hazard of incurring the ridicule of others, rather than to be false",
+   "stance": "Douglass holds that fidelity to his own conviction matters more than escaping the charge of superstition or egotism.",
+   "position": "authentic",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter VI, ¶113",
+   "quote": "The fatal poison of irresponsible power was already in her hands, and soon commenced its infernal work.",
+   "stance": "Douglass holds that unchecked power over another person corrupts even a kind heart into cruelty.",
+   "position": "corrupts",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter VI, ¶114",
+   "quote": "From that moment, I understood the pathway from slavery to freedom. It was just what I wanted",
+   "stance": "Hearing Auld forbid his reading lessons, Douglass concludes that learning unfits a person for slavery and is the road to freedom.",
+   "position": "emancipation",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter VI, ¶114",
+   "quote": "I now understood what had been to me a most perplexing difficulty--to wit, the white man's power to enslave the black man.",
+   "stance": "Douglass sees that the masters' power rests on keeping the enslaved ignorant, so that knowledge is a means of breaking it.",
+   "position": "power",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Chapter VI, ¶115",
+   "quote": "There is a vestige of decency, a sense of shame, that does much to curb and check those outbreaks of atrocious cruelty",
+   "stance": "Douglass holds that fear of neighbours' disapproval restrains city slaveholders in a way plantation masters are not restrained.",
+   "position": "shame",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter VII, ¶118",
+   "quote": "Slavery proved as injurious to her as it did to me. When I went there, she was a pious, warm, and tender-hearted woman.",
+   "stance": "Douglass argues that slavery degrades the slaveholder as well as the slave, turning tenderness into ferocity.",
+   "position": "abolition",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter VII, ¶120",
+   "quote": "\"You will be free as soon as you are twenty-one, _but I am a slave for life!_ Have not I as good a right to be free as you have?\"",
+   "stance": "The young Douglass claims from his white playmates a right to freedom equal to their own.",
+   "position": "natural-right",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Chapter VII, ¶122",
+   "quote": "The moral which I gained from the dialogue was the power of truth over the conscience of even a slaveholder.",
+   "stance": "Douglass finds that eloquent argument can win over a conscience and gives him words to denounce slavery and vindicate human rights.",
+   "position": "political",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "knowledge",
+   "where": "Chapter VII, ¶122",
+   "quote": "I would at times feel that learning to read had been a curse rather than a blessing. It had given me a view of my wretched condition",
+   "stance": "Douglass reports that knowledge without a remedy brought such torment that he envied the ignorance of others and of beasts.",
+   "position": "forbidden",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter VII, ¶122",
+   "quote": "The silver trump of freedom had roused my soul to eternal wakefulness. Freedom now appeared, to disappear no more forever.",
+   "stance": "Douglass holds that once awakened, the longing for freedom cannot be put to sleep and colours everything perceived.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter VII, ¶122",
+   "quote": "I could regard them in no other light than a band of successful robbers, who had left their homes, and gone to Africa",
+   "stance": "Douglass judges slaveholding to be nothing but theft of persons, resting on force and carrying no right.",
+   "position": "conventional",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter VIII, ¶127",
+   "quote": "There were horses and men, cattle and women, pigs and children, all holding the same rank in the scale of being",
+   "stance": "Douglass shows that slavery ranks human beings as livestock and so brutalizes both slave and slaveholder.",
+   "position": "abolition",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter VIII, ¶128",
+   "quote": "A single word from the white men was enough--against all our wishes, prayers, and entreaties--to sunder forever the dearest friends, dearest kindred",
+   "stance": "Douglass holds that slavery leaves the strongest human ties at the mercy of property division.",
+   "position": "severed",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter VIII, ¶133",
+   "quote": "my poor old grandmother, the devoted mother of twelve children, is left all alone, in yonder little hut",
+   "stance": "Douglass indicts slavery for scattering his grandmother's descendants and denying her the care children owe an ageing parent.",
+   "position": "severed",
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Chapter VIII, ¶133",
+   "quote": "Will not a righteous God visit for these things?",
+   "stance": "Douglass appeals to divine justice against the ingratitude and cruelty done to his grandmother.",
+   "position": "divine",
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Chapter IX, ¶138",
+   "quote": "and yet that mistress and her husband would kneel every morning, and pray that God would bless them in basket and store!",
+   "stance": "Douglass exposes the Aulds' daily piety as a cover for starving the people they enslave while food rots.",
+   "position": "hypocrisy",
+   "weight": 2,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter IX, ¶139",
+   "quote": "He was a slaveholder without the ability to hold slaves. He found himself incapable of managing his slaves either by force, fear, or fraud.",
+   "stance": "Douglass holds that mastery needs force, firmness or deceit, and that a master lacking them earns contempt instead of reverence.",
+   "position": null,
+   "weight": 1,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter IX, ¶139",
+   "quote": "after his conversion, he found religious sanction and support for his slaveholding cruelty. He made the greatest pretensions to piety.",
+   "stance": "Douglass argues that slaveholder religion, far from softening Auld, made him crueller by sanctifying his cruelty.",
+   "position": null,
+   "weight": 3,
+   "part": 3,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter IX, 140",
+   "quote": "came upon us with sticks and other missiles, drove us off, and forbade us to meet again.",
+   "stance": "Douglass shows pious white church leaders violently suppressing a Sabbath school that would have taught slaves to read the New Testament.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter IX, 141",
+   "quote": "I have said my master found religious sanction for his cruelty.",
+   "stance": "Douglass charges that his converted master used Scripture to justify whipping a lame young woman until she bled.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Chapter IX, 142",
+   "quote": "Master Thomas was one of the many pious slaveholders who hold slaves for the very charitable purpose of taking care of them.",
+   "stance": "Douglass ironically exposes the claim of charitable slaveholding as a mask for cruelty, since his master turned a helpless girl out to starve.",
+   "position": "hypocrisy",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter X, 147",
+   "quote": "His work went on in his absence almost as well as in his presence; and he had the faculty of making us feel that he was ever present",
+   "stance": "Douglass shows that Covey ruled his slaves through stealth and surprise, making them feel constantly watched even when he was away.",
+   "position": "disciplinary",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "unconscious",
+   "where": "Chapter X, 148",
+   "quote": "I do verily believe that he sometimes deceived himself into the solemn belief, that he was a sincere worshipper",
+   "stance": "Douglass holds that Covey, a practiced deceiver, came to deceive even himself about the sincerity of his piety.",
+   "position": "self-deception",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter X, 148",
+   "quote": "he bought her, as he said, for _a breeder_.",
+   "stance": "Douglass shows slavery turning a woman's body into a means of breeding, with the children counted as additions to the owner's wealth.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter X, 149",
+   "quote": "the dark night of slavery closed in upon me; and behold a man transformed into a brute!",
+   "stance": "Douglass holds that relentless labor and whipping can break body, mind and spirit, crushing even the wish to read and reducing a man to a brute.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter X, 149",
+   "quote": "Work, work, work, was scarcely more the order of the day than of the night.",
+   "stance": "Douglass presents forced, unending field labor as the discipline by which Covey tamed and broke him.",
+   "position": "alienated",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "suffering",
+   "where": "Chapter X, 150",
+   "quote": "I was sometimes prompted to take my life, and that of Covey, but was prevented by a combination of hope and fear.",
+   "stance": "Douglass testifies that the suffering inflicted by slavery drove him to stupor and thoughts of suicide and killing, with hope only flickering.",
+   "position": "historical",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter X, 152",
+   "quote": "You are loosed from your moorings, and are free; I am fast in my chains, and am a slave!",
+   "stance": "Douglass, addressing the ships on the Chesapeake, longs for freedom and resolves to risk death by escaping rather than live and die a slave.",
+   "position": "emancipation",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter X, 152",
+   "quote": "O God, save me! God, deliver me! Let me be free! Is there any God? Why am I a slave?",
+   "stance": "The young Douglass moves between pleading with God and doubting God's existence in the face of his bondage.",
+   "position": "theodicy",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Chapter X, 154",
+   "quote": "You have seen how a man was made a slave; you shall see how a slave was made a man.",
+   "stance": "Douglass holds that manhood can be unmade by slavery and won back by one's own resistance.",
+   "position": "self-making",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Chapter X, 155",
+   "quote": "from whence came the spirit I don't know--I resolved to fight; and, suiting my action to the resolution, I seized Covey hard by the throat",
+   "stance": "Douglass recounts his sudden resolve to resist Covey by force, and how that resistance made the slave-breaker's courage fail.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter X, 156",
+   "quote": "however long I might remain a slave in form, the day had passed forever when I could be a slave in fact.",
+   "stance": "Douglass holds that forcible resistance ended his slavery in fact, though he remained legally a slave, because a man willing to die cannot be fully mastered.",
+   "position": "master-slave",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter X, 156",
+   "quote": "It was a glorious resurrection, from the tomb of slavery, to the heaven of freedom. My long-crushed spirit rose",
+   "stance": "Douglass presents his victory over Covey as an inward rebirth that restored self-confidence, manhood and the determination to be free.",
+   "position": "emancipation",
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "honor",
+   "where": "Chapter X, 158",
+   "quote": "That reputation was at stake; and had he sent me--a boy about sixteen years old--to the public whipping-post, his reputation would have been lost",
+   "stance": "Douglass explains that Covey left his resistance unpunished to protect his profitable reputation as a slave-breaker.",
+   "position": null,
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Chapter X, 160",
+   "quote": "These holidays serve as conductors, or safety-valves, to carry off the rebellious spirit of enslaved humanity.",
+   "stance": "Douglass argues that holidays are a device for preventing insurrection, without which slaves would be driven to desperate revolt.",
+   "position": null,
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "custom",
+   "where": "Chapter X, 161",
+   "quote": "They are professedly a custom established by the benevolence of the slaveholders; but I undertake to say, it is the result of selfishness",
+   "stance": "Douglass unmasks the apparently benevolent custom of holidays as a selfish fraud that serves the slaveholders' safety.",
+   "position": "critique",
+   "weight": 1,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter X, 161",
+   "quote": "cheats him with a dose of vicious dissipation, artfully labelled with the name of liberty.",
+   "stance": "Douglass argues that masters disgust slaves with freedom by passing off drunken excess as liberty, so that slavery seems little worse.",
+   "position": "licence",
+   "weight": 2,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter X, 163",
+   "quote": "the religion of the south is a mere covering for the most horrid crimes,--a justifier of the most appalling barbarity",
+   "stance": "Douglass asserts that Southern religion shelters and sanctifies slavery's crimes, and that religious slaveholders are the cruelest of all.",
+   "position": null,
+   "weight": 3,
+   "part": 4,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Chapter X, 164",
+   "quote": "there was not a man any where round, who made higher professions of religion, or was more active in revivals",
+   "stance": "Douglass sets Rev. Hopkins's loud piety against his systematic whipping, exposing slaveholding religion as no check on cruelty and as compatible with it.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Chapter X, 164",
+   "quote": "He did this to alarm their fears, and strike terror into those who escaped.",
+   "stance": "Douglass shows a slaveholder ruling by terror, whipping in advance and finding any look or word a pretext for the lash.",
+   "position": "fear",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "education",
+   "where": "Chapter X, 168",
+   "quote": "they had much rather see us engaged in those degrading sports, than to see us behaving like intellectual, moral, and accountable beings",
+   "stance": "Douglass holds that slaveholders suppress slaves' learning because literacy shows them as rational and moral beings, preferring them degraded.",
+   "position": "emancipation",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "god",
+   "where": "Chapter X, 169",
+   "quote": "Does a righteous God govern the universe? and for what does he hold the thunders in his right hand",
+   "stance": "Douglass, overwhelmed by his pupils' continued bondage, is almost ready to question divine justice for leaving the oppressor unsmitten.",
+   "position": "theodicy",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Chapter X, 170",
+   "quote": "We were linked and interlinked with each other. I loved them with a love stronger than any thing I have experienced since.",
+   "stance": "Douglass affirms, against those who deny it, that slaves bound by shared hardship loved and trusted one another enough to die for each other.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter X, 171",
+   "quote": "I therefore resolved that 1835 should not pass without witnessing an attempt, on my part, to secure my liberty.",
+   "stance": "Douglass presents approaching manhood as rousing him to seek freedom and to share that resolve with his fellow slaves, since submitting without an effort would show a want of manhood.",
+   "position": "emancipation",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "courage",
+   "where": "Chapter X, 173",
+   "quote": "With us it was a doubtful liberty at most, and almost certain death if we failed.",
+   "stance": "Douglass holds that the slaves' resolve to flee surpassed Patrick Henry's, and that he would prefer death to hopeless bondage.",
+   "position": "moral",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter X, 184",
+   "quote": "\"Shoot me, shoot me!\" said Henry; \"you can't kill me but once. Shoot, shoot,--and be damned!",
+   "stance": "Henry Harris defies armed constables and refuses to be bound, preferring death to submission.",
+   "position": "emancipation",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Chapter X, 186",
+   "quote": "Our greatest concern was about separation. We dreaded that more than any thing this side of death.",
+   "stance": "Douglass says the captured friends feared being parted from one another more than being sold, a bond slavery could break at will.",
+   "position": "severed",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter X, 187",
+   "quote": "they one by one went into an examination of us, with intent to ascertain our value",
+   "stance": "Douglass depicts the slave trade as fiendish, traders taunting and appraising jailed human beings as merchandise.",
+   "position": "abolition",
+   "weight": 1,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Chapter X, 192",
+   "quote": "if free colored carpenters were encouraged, they would soon take the trade into their own hands, and poor white men would be thrown out",
+   "stance": "Douglass reports that white workers' fear of job competition turned a mixed shipyard into one of racial exclusion and violence.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "law",
+   "where": "Chapter X, 193",
+   "quote": "If I had been killed in the presence of a thousand colored people, their testimony combined would have been insufficient",
+   "stance": "Douglass shows that the law, by barring Black testimony, leaves Black people without redress even against murder.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Chapter X, 193",
+   "quote": "He could issue no warrant on my word.",
+   "stance": "Douglass shows justice refused to a Black victim of an open assault, with no white witness willing to testify.",
+   "position": "denied",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter X, 194",
+   "quote": "whenever my condition was improved, instead of its increasing my contentment, it only increased my desire to be free",
+   "stance": "Douglass holds that relief from the worst hardship does not reconcile a slave to bondage but awakens a stronger desire for freedom.",
+   "position": "emancipation",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter X, 194",
+   "quote": "to make a contented slave, it is necessary to make a thoughtless one. It is necessary to darken his moral and mental vision",
+   "stance": "Douglass argues that slavery can be accepted only if the slave's reason is destroyed and he ceases to be a man.",
+   "position": "abolition",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter X, 195",
+   "quote": "I contracted for it; I earned it; it was paid to me; it was rightfully my own",
+   "stance": "Douglass holds that earning gives rightful ownership, so his master's taking of his wages rests on force alone.",
+   "position": "property",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Chapter X, 195",
+   "quote": "solely because he had the power to compel me to give it up. The right of the grim-visaged pirate",
+   "stance": "Douglass argues that the master's claim is mere compulsion, no more a right than a pirate's.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "prudence",
+   "where": "Chapter XI, 198",
+   "quote": "I would keep the merciless slaveholder profoundly ignorant of the means of flight adopted by the slave.",
+   "stance": "Douglass holds that publicizing escape routes arms the master, so those who aid fugitives should use secrecy and cunning for the sake of slaves still in bondage.",
+   "position": "cunning",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter XI, 199",
+   "quote": "I could see no reason why I should, at the end of each week, pour the reward of my toil into the purse of my master.",
+   "stance": "Douglass holds that the worker is entitled to the whole of his wages, and that a master who takes them is a kind of robber.",
+   "position": "alienated",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter XI, 199",
+   "quote": "He seemed to see fully the pressing necessity of setting aside my intellectual nature, in order to contentment in slavery.",
+   "stance": "Douglass concludes that a slave can be kept content only by suppressing thought and foresight, which his master urged and which he could not do.",
+   "position": null,
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Chapter XI, 200",
+   "quote": "He received all the benefits of slaveholding without its evils; while I endured all the evils of a slave",
+   "stance": "Douglass argues that hiring his own time served the master, loading the slave with a freeman's cares while leaving him still a slave.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter XI, 200",
+   "quote": "It was a step towards freedom to be allowed to bear the responsibilities of a freeman, and I was determined to hold on upon it.",
+   "stance": "Douglass values even a hard bargain because bearing a free person's responsibilities is itself a step toward freedom.",
+   "position": "emancipation",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "love",
+   "where": "Chapter XI, 201",
+   "quote": "thousands would escape from slavery, who now remain, but for the strong cords of affection that bind them to their friends.",
+   "stance": "Douglass holds that love of friends is so powerful that it keeps many in slavery, and it was the hardest thing to overcome in his own flight.",
+   "position": "friendship",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "alienation",
+   "where": "Chapter XI, 202",
+   "quote": "in the midst of houses, yet having no home,--among fellow-men, yet feeling as if in the midst of wild beasts",
+   "stance": "Douglass presents the fugitive in a free state as a homeless stranger, hunted and unable to trust anyone, even among his own people.",
+   "position": "exile",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "experience",
+   "where": "Chapter XI, 202",
+   "quote": "to understand it, one must needs experience it, or imagine himself in similar circumstances.",
+   "stance": "Douglass holds that the fugitive's plight can be understood and sympathized with only by living it or imaginatively placing oneself in it.",
+   "position": "lived",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "self",
+   "where": "Chapter XI, 211",
+   "quote": "I must hold on to that, to preserve a sense of my identity.",
+   "stance": "Douglass, changing his surname as he passes into freedom, insists on keeping his first name as the thread of his identity.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "wealth",
+   "where": "Chapter XI, 212-214",
+   "quote": "I had somehow imbibed the opinion that, in the absence of slaves, there could be no wealth, and very little refinement.",
+   "stance": "Douglass finds in New Bedford that free society produces more wealth and refinement, and less poverty, than slaveholding society, refuting what slavery had taught him.",
+   "position": "nations",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter XI, 213",
+   "quote": "the deep interest which he felt in what he was doing, as well as a sense of his own dignity as a man.",
+   "stance": "Douglass contrasts the quiet, earnest and self-respecting work of free laborers with the whipping, oaths and songs of labor in Baltimore.",
+   "position": "dignity",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "labor",
+   "where": "Chapter XI, 215",
+   "quote": "It was the first work, the reward of which was to be entirely my own.",
+   "stance": "Douglass experiences even dirty, hard work as rapture and a new existence once he is its master and keeps its reward.",
+   "position": "dignity",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "race",
+   "where": "Chapter XI, 215",
+   "quote": "such was the strength of prejudice against color, among the white calkers, that they refused to work with me",
+   "stance": "Douglass shows that color prejudice persists in the free North and shuts him out of his own trade.",
+   "position": null,
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "rhetoric",
+   "where": "Chapter XI, 218",
+   "quote": "The paper became my meat and my drink. My soul was set all on fire.",
+   "stance": "Douglass testifies that the Liberator's denunciations and exposures of slavery stirred him profoundly and drew him into the anti-slavery cause.",
+   "position": "political",
+   "weight": 1,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "liberty",
+   "where": "Chapter XI, 219",
+   "quote": "I spoke but a few moments, when I felt a degree of freedom, and said what I desired with considerable ease.",
+   "stance": "Douglass, still feeling himself a slave before white listeners, finds a further freedom in speaking publicly for his people.",
+   "position": "emancipation",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Appendix, 221",
+   "quote": "between the Christianity of this land, and the Christianity of Christ, I recognize the widest possible difference",
+   "stance": "Douglass rejects slaveholding religion as a fraud while affirming the pure and impartial Christianity of Christ, so that loving one requires hating the other.",
+   "position": null,
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Appendix, 221",
+   "quote": "We see the thief preaching against theft, and the adulterer against adultery.",
+   "stance": "Douglass charges that slaveholders' piety is a mask under which theft, violence and sexual abuse are practiced by ministers and church members.",
+   "position": "hypocrisy",
+   "weight": 3,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "family",
+   "where": "Appendix, 221",
+   "quote": "The warm defender of the sacredness of the family relation is the same that scatters whole families",
+   "stance": "Douglass indicts professed defenders of marriage and family for breaking slave families apart and exposing them to sexual abuse.",
+   "position": "severed",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Appendix, 227",
+   "quote": "They attend with Pharisaical strictness to the outward forms of religion, and at the same time neglect the weightier matters",
+   "stance": "Douglass, using Christ's words against the Pharisees, condemns American churches for keeping outward observance while neglecting justice, mercy and faith.",
+   "position": "inner",
+   "weight": 2,
+   "part": 6,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Appendix, parody hymn, [236]",
+   "quote": "Who roar, and scold, and whip, and sting, And to their slaves and mammon cling, In guilty conscience union.",
+   "stance": "Douglass, through a parody hymn, exposes slaveholding saints as hypocrites who sing God's praise while whipping slaves and clinging to money.",
+   "position": "hypocrisy",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "religion",
+   "where": "Appendix, parody hymn, [241]",
+   "quote": "He tied old Nanny to an oak, And drew the blood at every stroke, And prayed for heavenly union.",
+   "stance": "The parody hymn Douglass presents indicts slaveholding preachers, whose pious talk of Christ's mercy sits beside flogging and theft, making their worship a mockery.",
+   "position": null,
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "slavery",
+   "where": "Appendix, closing paragraph, [244]",
+   "quote": "hastening the glad day of deliverance to the millions of my brethren in bonds",
+   "stance": "Douglass pledges his book and himself to exposing the American slave system and hastening the deliverance of the millions it holds.",
+   "position": "abolition",
+   "weight": 2,
+   "part": 7,
+   "found": true
+  },
+  {
+   "idea": "truth",
+   "where": "Appendix, closing paragraph, [244]",
+   "quote": "faithfully relying upon the power of truth, love, and justice, for success in my humble efforts",
+   "stance": "Douglass holds that truth, joined with love and justice, has the power to advance the cause against slavery, and he relies on it in bearing witness.",
+   "position": null,
+   "weight": 1,
+   "part": 7,
+   "found": true
+  }
+ ]
+}
