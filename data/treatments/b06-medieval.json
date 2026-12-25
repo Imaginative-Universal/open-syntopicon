@@ -3814,6 +3814,109 @@
           "terms": [],
           "loci": "Nun's Priest's Tale",
           "links": []
+        },
+        {
+          "idea": "sin",
+          "weight": 3,
+          "stance": "Pride is the root of sin, and penitence the cure.",
+          "note": "The Parson closes the tale-telling with a treatise on penitence. Pride is the root from which the other chief sins grow. Sin becomes actual when a person consents to temptation. Confession must be whole, plain and voluntary, and no penitent need despair.",
+          "strands": [
+            "pride",
+            "repentance",
+            "disorder"
+          ],
+          "terms": [],
+          "loci": "Parson's Tale",
+          "links": []
+        },
+        {
+          "idea": "chance",
+          "weight": 3,
+          "stance": "Fortune's wheel turns, and no one should trust her favor.",
+          "note": "The Monk tells of the mighty brought low, among them Zenobia, Pompey and Caesar, and warns against trusting Fortune. A widow in the Knight's Tale blames her false wheel. The Nun's Priest turns the theme to comedy when a captured cock outwits the fox.",
+          "strands": [
+            "fortune"
+          ],
+          "terms": [],
+          "loci": "Knight's Tale, opening; Monk's Tale; Nun's Priest's Tale",
+          "links": []
+        },
+        {
+          "idea": "virtue",
+          "weight": 2,
+          "stance": "Virtue shows in deeds, and vice often borrows its look.",
+          "note": "The Summoner's friar professes abstinence while ordering capon liver and roast pig's head. May swears by her honor while signalling her lover. Against such shows stand Griselda's steady patience and the Franklin's characters, whose generous acts call forth others.",
+          "strands": [
+            "hypocrisy"
+          ],
+          "terms": [],
+          "loci": "Summoner's Tale; Merchant's Tale; Clerk's Tale; Franklin's Tale",
+          "links": []
+        },
+        {
+          "idea": "suffering",
+          "weight": 2,
+          "stance": "Everyone should be constant in adversity, as Griselda was.",
+          "note": "Griselda endures her husband's needless trials without malice. The Clerk says wives should not copy her, since that would be unbearable, but all people should be constant in adversity. Constance, falsely accused and cast adrift, measures her woe against Mary's.",
+          "strands": [
+            "innocent",
+            "meaning"
+          ],
+          "terms": [],
+          "loci": "Clerk's Tale, Pars Sexta; Man of Law's Tale",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "God governs for good ends that people cannot see.",
+          "note": "Palamon asks why the gods torment the innocent. Dorigen asks why a wise God made the deadly black rocks. The Man of Law answers that God's ends are dark to human wit, and the Clerk that adversity is sent for our exercise.",
+          "strands": [
+            "theodicy",
+            "hidden"
+          ],
+          "terms": [],
+          "loci": "Knight's Tale, Part One; Man of Law's Tale; Clerk's Tale, Pars Sexta",
+          "links": []
+        },
+        {
+          "idea": "prudence",
+          "weight": 2,
+          "stance": "Take counsel, act without haste, and guard your tongue.",
+          "note": "Dame Prudence tells Meliboeus to gather true friends and work by counsel before seeking revenge. The Manciple draws a warier lesson from the crow's fate: keep your tongue. In the Miller's Tale, Nicholas quotes Solomon on counsel to dupe a carpenter.",
+          "strands": [
+            "timing",
+            "self-interest",
+            "cunning"
+          ],
+          "terms": [],
+          "loci": "Tale of Meliboeus; Manciple's Tale; Miller's Tale",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Lords should temper judgment with mercy, though many seek repayment.",
+          "note": "Theseus, moved by weeping women, spares Palamon and Arcite, saying a lord must show mercy to the repentant. Meliboeus gives up vengeance and forgives his enemies. The Reeve prefers repayment: his cheating miller is cheated in turn.",
+          "strands": [
+            "mercy",
+            "retribution"
+          ],
+          "terms": [],
+          "loci": "Knight's Tale, Part Two; Reeve's Prologue and Tale; Tale of Meliboeus",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Keeping one's word is the highest thing.",
+          "note": "Arviragus weeps but sends Dorigen to keep her rash promise, calling truth the highest thing one may keep. Aurelius then releases her. In the Canon's Yeoman's Tale a swindling canon also swears to keep truth, and uses that trust to cheat a priest.",
+          "strands": [
+            "troth"
+          ],
+          "terms": [],
+          "loci": "Franklin's Tale; Canon's Yeoman's Tale",
+          "links": []
         }
       ]
     },
@@ -6447,6 +6550,11 @@
       "idea": "induction",
       "id": "converging",
       "label": "Many signs converge"
+    },
+    {
+      "idea": "truth",
+      "id": "troth",
+      "label": "Keeping one's word"
     }
   ]
 }

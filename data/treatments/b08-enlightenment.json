@@ -2127,6 +2127,102 @@
           "terms": [],
           "loci": "V.i (institutions for all ages)",
           "links": []
+        },
+        {
+          "idea": "opposition",
+          "weight": 2,
+          "stance": "Masters and workmen have opposed interests over wages.",
+          "note": "Workmen want to get as much as possible and masters to give as little. Masters are fewer, can hold out longer and combine quietly. Parliament forbids combinations to raise wages but has no act against combinations to lower them.",
+          "strands": [
+            "class"
+          ],
+          "terms": [],
+          "loci": "I.viii",
+          "links": []
+        },
+        {
+          "idea": "history",
+          "weight": 2,
+          "stance": "Commerce ended feudal disorder without anyone intending it.",
+          "note": "Foreign commerce did what feudal law could not. Great proprietors spent their surplus on trinkets and dismissed their retainers. Merchants sought only profit. Neither foresaw the result, which was regular government and the liberty and security of individuals in the country.",
+          "strands": [
+            "material"
+          ],
+          "terms": [],
+          "loci": "III.iv",
+          "links": []
+        },
+        {
+          "idea": "power",
+          "weight": 2,
+          "stance": "Whoever feeds dependents commands them.",
+          "note": "A great proprietor with nothing to buy uses his surplus to maintain a thousand men, who must obey him. The medieval clergy held the same kind of influence. Both lost it once manufactures let them spend their revenue on themselves.",
+          "strands": [
+            "positional"
+          ],
+          "terms": [],
+          "loci": "III.iv; V.i (expense of justice; institutions for all ages)",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Prices tend toward a natural level when left free.",
+          "note": "The natural price just pays ordinary rent, wages and profit. Market prices continually gravitate toward it as landlords, labourers and employers add or withdraw resources. Monopolies, corporation privileges and apprenticeship statutes can hold prices above it for ages.",
+          "strands": [
+            "order"
+          ],
+          "terms": [],
+          "loci": "I.vii",
+          "links": []
+        },
+        {
+          "idea": "state",
+          "weight": 2,
+          "stance": "Perpetual public debt weakens every state that adopts it.",
+          "note": "Governments that save nothing in peace must borrow in war, then raid the sinking fund to avoid new taxes. Lending to the state draws capital from productive labour. The Italian republics, Spain, France and Holland show the weakening that follows.",
+          "strands": [
+            "debt"
+          ],
+          "terms": [],
+          "loci": "V.iii",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Law helps industry by securing its fruits, not directing it.",
+          "note": "Smith credits British prosperity to legal security in the fruits of one's labour, and England's greatness partly to secure farm leases. He compares the cruel laws protecting merchants' and manufacturers' monopolies to Draco's. Bans on exporting bullion fail against demand.",
+          "strands": [
+            "instrument"
+          ],
+          "terms": [],
+          "loci": "III.ii; IV.i; IV.v; IV.viii",
+          "links": []
+        },
+        {
+          "idea": "opinion",
+          "weight": 2,
+          "stance": "Interested traders teach the public false doctrines about trade.",
+          "note": "The balance of trade doctrine was spread by merchants and manufacturers whose sophistry confounded common sense. They persuade others that their private interest is the general one. Popular fear of corn dealers is equally groundless, and Smith compares it to fear of witchcraft.",
+          "strands": [
+            "ideology"
+          ],
+          "terms": [],
+          "loci": "I.x; IV.iii; IV.v",
+          "links": []
+        },
+        {
+          "idea": "chance",
+          "weight": 1,
+          "stance": "People overrate their luck and underrate their risk.",
+          "note": "Lotteries show that people overvalue the chance of gain, since buying more tickets makes loss more certain. The same confidence draws men into the law, hazardous trades and soldiering. Mining for gold and silver is the worst lottery of all.",
+          "strands": [
+            "probability"
+          ],
+          "terms": [],
+          "loci": "I.x; IV.vii",
+          "links": []
         }
       ]
     },
@@ -2879,6 +2975,102 @@
               "note": "As Copernicus set the spectator in motion, objects are made to conform to the knower."
             }
           ]
+        },
+        {
+          "idea": "philosophy",
+          "weight": 2,
+          "stance": "Philosophy's first task is to set reason's limits.",
+          "note": "Kant calls critique a tribunal and a discipline. It prevents error and does not extend knowledge. Reason passes from dogmatism through Hume's scepticism to criticism. No finished philosophy exists to be learned. One can only learn to philosophize, testing each principle.",
+          "strands": [
+            "critique"
+          ],
+          "terms": [],
+          "loci": "A11-12/B25-26; A738-769/B766-797; A795/B823; A837-840/B865-868",
+          "links": []
+        },
+        {
+          "idea": "sense",
+          "weight": 2,
+          "stance": "Sensibility gives objects and has its own a priori forms.",
+          "note": "Sensibility receives objects and understanding thinks them. Neither can do the other's work. Kant faults Leibniz for treating sense as confused thought and Locke for deriving all concepts from sense. The senses never err, because they do not judge.",
+          "strands": [
+            "intuition"
+          ],
+          "terms": [],
+          "loci": "A19-22/B33-36; A50-52/B74-76; A260-289/B316-346; A293/B350",
+          "links": []
+        },
+        {
+          "idea": "will",
+          "weight": 2,
+          "stance": "The human will can act on reason against sensuous impulse.",
+          "note": "Animal will is compelled by sensuous impulses. Human will is affected by them but can follow motives given by reason. Experience shows this practical freedom. We blame an offender despite his upbringing, because reason could have determined his conduct otherwise.",
+          "strands": [
+            "free"
+          ],
+          "terms": [],
+          "loci": "A533-534/B561-562; A554-555/B582-583; A801-803/B829-831",
+          "links": []
+        },
+        {
+          "idea": "duty",
+          "weight": 2,
+          "stance": "Moral obligation comes from reason, not nature or divine command.",
+          "note": "The word ought expresses a necessity that nature cannot present. Kant assumes pure moral laws that command without regard to happiness. Actions do not bind us because God commands them. We regard them as divine commands because they bind us inwardly.",
+          "strands": [
+            "law-within"
+          ],
+          "terms": [],
+          "loci": "A547-548/B575-576; A806-819/B834-847",
+          "links": []
+        },
+        {
+          "idea": "happiness",
+          "weight": 2,
+          "stance": "Morality teaches how to deserve happiness, not get it.",
+          "note": "Happiness is the satisfaction of all desires. Prudence advises how to gain it. The moral law says how to deserve it. The complete good joins happiness with worthiness, and Kant assumes God and a future life to connect them.",
+          "strands": [
+            "not-end"
+          ],
+          "terms": [],
+          "loci": "Canon of Pure Reason, A800/B828; A804-814/B832-842",
+          "links": []
+        },
+        {
+          "idea": "opinion",
+          "weight": 2,
+          "stance": "Opinion, belief and knowledge differ in their grounds.",
+          "note": "The Canon ranks opinion, belief and knowledge by their grounds. Opinion is insufficient both subjectively and objectively. Belief is sufficient only subjectively. Pure mathematics and morals admit no opinion. A bet tests how firmly someone holds a judgment.",
+          "strands": [
+            "vs-knowledge"
+          ],
+          "terms": [],
+          "loci": "Canon of Pure Reason, Section III, A820-831/B848-859",
+          "links": []
+        },
+        {
+          "idea": "memory",
+          "weight": 2,
+          "stance": "Imagination joins sense to concepts and makes cognition possible.",
+          "note": "Imagination represents an object without its presence. Kant calls it a blind but indispensable function of the soul. Its productive form supplies schemata, rules for constructing images. No single image could match the concept of a triangle in general.",
+          "strands": [
+            "image"
+          ],
+          "terms": [],
+          "loci": "A78/B103; B151-152; A137-147/B176-187",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Truth is agreement with the object, without a universal test.",
+          "note": "Truth is agreement of a cognition with its object. Kant denies any universal test of its content. Logical consistency is only a negative condition. Truth and error lie in judgments, not in intuited objects. Beyond possible experience no criterion remains.",
+          "strands": [
+            "correspondence"
+          ],
+          "terms": [],
+          "loci": "A57-60/B82-84; A293/B350; A750-751/B778-779; A820/B848",
+          "links": []
         }
       ]
     },
@@ -3574,6 +3766,107 @@
           ],
           "terms": [],
           "loci": "Federalist No. 9",
+          "links": []
+        },
+        {
+          "idea": "tyranny",
+          "weight": 2,
+          "stance": "Weak government and flattered crowds breed tyrants.",
+          "note": "Hamilton warns that most destroyers of republics began as demagogues. The Dutch case shows that a defective constitution invites usurpation in emergencies. Madison adds that an elected legislature holding all powers is as despotic as one ruler, citing Jefferson on Virginia's 173 despots.",
+          "strands": [
+            "techniques",
+            "resist"
+          ],
+          "terms": [],
+          "loci": "Federalist Nos. 1, 20, 28, 47-48, 84",
+          "links": []
+        },
+        {
+          "idea": "experience",
+          "weight": 2,
+          "stance": "Experience is a surer political guide than theory.",
+          "note": "Hamilton appeals to experience against the claim that commerce brings peace. The failure of the Dutch confederacy is read as experience giving a clear answer. The last paper quotes Hume: only trial and time can perfect the laws of a large state.",
+          "strands": [
+            "practical",
+            "experiment"
+          ],
+          "terms": [],
+          "loci": "Federalist Nos. 6, 18, 20, 52, 82, 85",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Justice requires that no one judge his own cause.",
+          "note": "Madison calls justice the end of government. Legislators are parties to the causes they decide, so the strongest faction may prevail. Hamilton applies the same rule to courts, sending disputes where State judges would be biased to federal tribunals. He also defends pardons as mercy.",
+          "strands": [
+            "fairness",
+            "mercy"
+          ],
+          "terms": [],
+          "loci": "Federalist Nos. 10, 51, 74, 78, 80",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Government should regulate passion, and reason should control government.",
+          "note": "Madison opposes frequent appeals to the people because passion would judge. Large assemblies are especially prone to sudden impulses. Athens shows a people harmed by its own passions, which a senate might have checked. Hamilton adds that government must also attract passions to its support.",
+          "strands": [
+            "disturbance"
+          ],
+          "terms": [],
+          "loci": "Federalist Nos. 16, 49-50, 58, 62-63",
+          "links": []
+        },
+        {
+          "idea": "revolution",
+          "weight": 2,
+          "stance": "The people may resist betrayal but should prefer lawful change.",
+          "note": "If representatives betray the people, an original right of self-defence remains above all forms of government. Madison defends the convention's informal proposals by the right to alter government. Yet Hamilton makes a change of men the natural cure for bad administration under popular constitutions.",
+          "strands": [
+            "right",
+            "conservative"
+          ],
+          "terms": [],
+          "loci": "Federalist Nos. 21, 28, 40, 46, 78",
+          "links": []
+        },
+        {
+          "idea": "prudence",
+          "weight": 2,
+          "stance": "Statesmen must choose the greater good, not the perfect one.",
+          "note": "Madison says the Constitution need only be less imperfect than the Confederation. Every useful power carries some risk of abuse. Jay and Hamilton stress timing in negotiation and pardons. The final paper calls it imprudent to risk ratifications already won for a better plan.",
+          "strands": [
+            "statecraft",
+            "timing"
+          ],
+          "terms": [],
+          "loci": "Federalist Nos. 38, 41, 62, 64, 74, 85",
+          "links": []
+        },
+        {
+          "idea": "monarchy",
+          "weight": 2,
+          "stance": "An elected, accountable president is not a king.",
+          "note": "Hamilton compares the President with the British king point by point. The President serves four years and can be impeached, removed and prosecuted. The king is hereditary and inviolable. Hamilton still grants that a hereditary monarch is harder for foreign powers to bribe.",
+          "strands": [
+            "limited"
+          ],
+          "terms": [],
+          "loci": "Federalist Nos. 22, 67, 69, 70, 75",
+          "links": []
+        },
+        {
+          "idea": "slavery",
+          "weight": 2,
+          "stance": "The slave trade is barbarous, yet the Constitution compromises.",
+          "note": "Madison condemns the slave trade and welcomes its possible end after twenty years. In No. 54 he voices a Southern advocate who defends the three-fifths count. The advocate calls slaves both persons and property, and concedes that laws took away their rights.",
+          "strands": [
+            "conventional"
+          ],
+          "terms": [],
+          "loci": "Federalist Nos. 38, 42, 43, 54",
           "links": []
         }
       ]
@@ -6291,8 +6584,8 @@
         {
           "idea": "race",
           "weight": 2,
-          "stance": "Three races share the soil, and only one is free.",
-          "note": "Oppression has taken from the descendants of Africans nearly all the privileges of humanity. The Indians are driven west with scrupulous regard for legal forms, so that no people was ever destroyed with more respect for the laws of humanity. The irony is deliberate.",
+          "stance": "White Americans enslave one race and destroy another by law.",
+          "note": "Europeans treat other races as man treats animals. Black Americans are enslaved, and prejudice persists where slavery ends. The Indian keeps a lawless independence but is driven west and destroyed through legal forms. Tocqueville describes this respect for legality with deliberate irony.",
           "strands": [
             "dehumanize",
             "colonial"
@@ -6384,6 +6677,106 @@
           ],
           "terms": [],
           "loci": "II.i.17-18",
+          "links": []
+        },
+        {
+          "idea": "power",
+          "weight": 2,
+          "stance": "No one, not even a majority, should hold unlimited power.",
+          "note": "A majority can abuse power against a minority as one man can against another. In America a wronged person finds the majority in the legislature, the jury and the troops. Lawyers, courts, local administration and associations act as checks.",
+          "strands": [
+            "checked",
+            "corrupts"
+          ],
+          "terms": [],
+          "loci": "I.i.5; I.ii.4; I.ii.7-8; II.iv.7",
+          "links": []
+        },
+        {
+          "idea": "constitution",
+          "weight": 2,
+          "stance": "Divided sovereignty protects freedom, but only mores sustain a constitution.",
+          "note": "The federal Constitution divides sovereignty between Union and States and lets the Union act directly on citizens. The Supreme Court keeps the balance. Mexico copied the letter of this law but not its spirit, which shows that forms depend on mores.",
+          "strands": [
+            "separation",
+            "written"
+          ],
+          "terms": [],
+          "loci": "I.i.6; I.i.8; I.ii.9",
+          "links": []
+        },
+        {
+          "idea": "revolution",
+          "weight": 2,
+          "stance": "Settled equality makes great revolutions rare.",
+          "note": "Most great revolutions were made to consolidate or destroy inequality. Where many hold modest property, people love change but dread revolutions. The passage to equality is different. It prolongs class hatred, loosens morals and, as in France, leaves centralized power stronger.",
+          "strands": [
+            "betrayed"
+          ],
+          "terms": [],
+          "loci": "I.i.5; II.ii.3; II.iii.11; II.iii.21; II.iv.4-5",
+          "links": []
+        },
+        {
+          "idea": "education",
+          "weight": 2,
+          "stance": "Practice in self-government teaches citizens what books alone cannot.",
+          "note": "The first duty of leaders is to educate democracy. The jury is a free public school, and township office trains citizens on a small scale. American girls are taught early about the world's dangers and learn to trust their own will.",
+          "strands": [
+            "experience"
+          ],
+          "terms": [],
+          "loci": "Introduction; I.i.5; I.ii.8-9; II.iii.9",
+          "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 2,
+          "stance": "Democratic nations love peace, but their armies want war.",
+          "note": "Equality and property quench warlike passions among citizens. Soldiers hungry for promotion still long for war. A long war endangers freedom because it concentrates power in the administration. The remedy for a restless army lies in an educated, orderly and free nation.",
+          "strands": [
+            "armies"
+          ],
+          "terms": [],
+          "loci": "II.iii.22-26; II.iv.4",
+          "links": []
+        },
+        {
+          "idea": "family",
+          "weight": 2,
+          "stance": "Democracy loosens social ties but tightens natural ones.",
+          "note": "Equal division of inheritance breaks the tie between family pride and the land. The father loses his aristocratic authority, and sons become independent as they near manhood. Affection and confidence replace formal rule, and brothers are joined by sympathy rather than interest.",
+          "strands": [
+            "inheritance",
+            "love"
+          ],
+          "terms": [],
+          "loci": "I.i.3; II.iii.8",
+          "links": []
+        },
+        {
+          "idea": "wealth",
+          "weight": 2,
+          "stance": "Where ranks vanish, money becomes the chief distinction.",
+          "note": "Love of physical comfort is a middle-class passion that spreads through the whole democratic nation. Fortunes rarely last two generations. The danger is not open corruption but a decent materialism that weakens the soul and distracts citizens from remaining their own masters.",
+          "strands": [
+            "status",
+            "corrupting"
+          ],
+          "terms": [],
+          "loci": "I.i.3; II.ii.10-11; II.ii.14; II.iii.17",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Honor springs from inequality and fades as ranks disappear.",
+          "note": "Honor is a peculiar rule of praise and blame fitted to one class or people. Feudal nobles prized military courage and scorned labor. Americans honor commercial daring and condemn idleness. If all peoples became alike, honor would give way to universal morality.",
+          "strands": [
+            "class"
+          ],
+          "terms": [],
+          "loci": "II.iii.18",
           "links": []
         }
       ]
@@ -7158,6 +7551,21 @@
       "idea": "will",
       "id": "contest",
       "label": "A contest of wills"
+    },
+    {
+      "idea": "state",
+      "id": "debt",
+      "label": "The state weakened by public debt"
+    },
+    {
+      "idea": "war",
+      "id": "armies",
+      "label": "Peaceful peoples and warlike armies"
+    },
+    {
+      "idea": "honor",
+      "id": "class",
+      "label": "Honor as the code of a class"
     }
   ]
 }

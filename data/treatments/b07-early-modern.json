@@ -665,8 +665,8 @@
         {
           "idea": "honor",
           "weight": 2,
-          "stance": "Each man is the child of his works.",
-          "note": "The knight seeks eternal name and fame through deeds, not lineage. He tells Andrés's master that each man is the child of his works. Sancho's proverbs and the Duke's cruel jokes test what that fame is worth.",
+          "stance": "Fame is won by deeds, not by birth.",
+          "note": "The hidalgo turns knight to win eternal fame. He tells the servant Andrés that everyone is the son of his works. He later calls desire for fame a powerful motive. Defeated, he says he lost his honor but can still keep his word.",
           "strands": [
             "glory",
             "prize"
@@ -754,6 +754,111 @@
           ],
           "terms": [],
           "loci": "I.12-14",
+          "links": []
+        },
+        {
+          "idea": "self",
+          "weight": 3,
+          "stance": "A man can name himself anew and become that name.",
+          "note": "The hidalgo renames himself, his horse and a farm girl. Told he is only Señor Quixada, he answers that he knows who he is. In Part Two he disowns an impostor from a false sequel. Dying, he reclaims the name Alonso Quixano.",
+          "strands": [
+            "know",
+            "narrative"
+          ],
+          "terms": [],
+          "loci": "I.1; I.5; II.42; II.72; II.74",
+          "links": []
+        },
+        {
+          "idea": "duty",
+          "weight": 2,
+          "stance": "A knight is bound to help all who suffer.",
+          "note": "Don Quixote says his calling obliges him to aid the weak and redress wrongs. He helps men in chains without asking what they deserve. He puts his pledged word before his wish to see Dulcinea. A chaplain replies that his duty lies at home.",
+          "strands": [
+            "station",
+            "conflict"
+          ],
+          "terms": [],
+          "loci": "I.13; I.22; I.30-31; II.31-32",
+          "links": []
+        },
+        {
+          "idea": "art",
+          "weight": 2,
+          "stance": "Fiction is better the more it resembles truth.",
+          "note": "The canon says invention pleases more when it looks probable. Don Quixote calls plays a mirror of human life. Yet at Master Pedro's puppet show he takes pasteboard Moors for real ones and destroys them to rescue the fleeing lovers.",
+          "strands": [
+            "imitation",
+            "moral"
+          ],
+          "terms": [],
+          "loci": "I.Preface; I.47-48; II.12; II.26",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Righting wrongs can harm; judges should lean toward mercy.",
+          "note": "Don Quixote stops the flogging of Andrés, who is beaten worse once he leaves and later blames him for meddling. He advises Sancho to give rich and poor equal justice. Governor Sancho chooses mercy when the bridge case balances exactly.",
+          "strands": [
+            "mercy",
+            "denied",
+            "fairness"
+          ],
+          "terms": [],
+          "loci": "I.4; I.31; II.42; II.51",
+          "links": []
+        },
+        {
+          "idea": "aristocracy",
+          "weight": 2,
+          "stance": "Virtue makes true nobility; blood alone does not.",
+          "note": "Dorothea, a farmer's daughter, tells Don Fernando that nobility consists in virtue and that he lacks it if he breaks his pledge. Don Quixote tells Sancho that blood is inherited but virtue acquired. Yet he still insists on distance between master and man.",
+          "strands": [
+            "natural",
+            "birth"
+          ],
+          "terms": [],
+          "loci": "I.20; I.36; II.6; II.32; II.42",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "People learn what to want from books and others.",
+          "note": "Don Quixote copies the love penance of Amadis as a painter copies masters. Cardenio's praise of Luscinda kindles Fernando's desire for her. Anselmo has everything, yet craves to test his wife. The test ends in three deaths.",
+          "strands": [
+            "mimetic",
+            "restless"
+          ],
+          "terms": [],
+          "loci": "I.24-26; I.33-35",
+          "links": []
+        },
+        {
+          "idea": "courage",
+          "weight": 2,
+          "stance": "Valor lies between cowardice and rashness, but nearer rashness.",
+          "note": "After challenging a lion, Don Quixote defines valor as a mean and calls rashness the lesser fault. Don Diego thinks such daring closer to madness. Sancho says that whoever seeks danger perishes in it. Later the knight defends his own flight as prudence.",
+          "strands": [
+            "mean",
+            "questioned"
+          ],
+          "terms": [],
+          "loci": "I.20; II.4; II.17; II.28",
+          "links": []
+        },
+        {
+          "idea": "history",
+          "weight": 2,
+          "stance": "History must be true, yet fable easily passes for it.",
+          "note": "The narrator demands exact, impartial historians while presenting a fiction credited to the Arab author Cide Hamete. Don Quixote treats King Arthur and Hector as equally historical. The canon grants that the Cid lived but doubts the deeds told of him.",
+          "strands": [
+            "exemplary",
+            "particular"
+          ],
+          "terms": [],
+          "loci": "I.9; I.13; I.49; II.3",
           "links": []
         }
       ]
@@ -3185,6 +3290,104 @@
           "terms": [],
           "loci": "Lev. ch. 5; ch. 6; ch. 21",
           "links": []
+        },
+        {
+          "idea": "duty",
+          "weight": 2,
+          "stance": "Subjects owe obedience as long as the sovereign protects them.",
+          "note": "Obligation arises from a man's own act of giving up right. It lasts only while the sovereign can protect. No law can oblige a man to abandon his preservation. Private conscience gives no exemption, since the law is the public conscience.",
+          "strands": [
+            "protection"
+          ],
+          "terms": [],
+          "loci": "Lev. ch. 14; ch. 21; ch. 27; ch. 29; Review and Conclusion",
+          "links": []
+        },
+        {
+          "idea": "science",
+          "weight": 2,
+          "stance": "Science is knowledge of consequences, reasoned from definitions.",
+          "note": "Science starts from definitions of names and proceeds by method to conclusions. Experience yields only prudence, which is never certain. Making and maintaining commonwealths has certain rules, like arithmetic and geometry, so past practice cannot refute what reason shows.",
+          "strands": [
+            "demonstrative"
+          ],
+          "terms": [],
+          "loci": "Lev. ch. 4-5; ch. 7; ch. 9; ch. 20",
+          "links": []
+        },
+        {
+          "idea": "matter",
+          "weight": 2,
+          "stance": "Whatever exists is body; incorporeal substance is a contradiction.",
+          "note": "Substance and body mean the same thing. Every part of the universe is body, and what is not body is no part of it. Spirits and angels, where real, are subtle bodies. Calling a spirit incorporeal is only a term of honour.",
+          "strands": [
+            "all"
+          ],
+          "terms": [],
+          "loci": "Lev. ch. 34; ch. 45; ch. 46",
+          "links": []
+        },
+        {
+          "idea": "monarchy",
+          "weight": 2,
+          "stance": "Monarchy best joins the ruler's private interest to the public's.",
+          "note": "Monarchy, aristocracy and democracy hold equal power but differ in fitness to secure peace. A monarch's riches and honour arise from his people's. Assemblies are swayed by orators. Elective or limited kings are not sovereigns, and tyranny is only monarchy disliked.",
+          "strands": [
+            "best",
+            "absolute"
+          ],
+          "terms": [],
+          "loci": "Lev. ch. 18; ch. 19; ch. 20",
+          "links": []
+        },
+        {
+          "idea": "prophecy",
+          "weight": 2,
+          "stance": "No private claim of revelation binds others or excuses disobedience.",
+          "note": "To say God spoke in a dream is only to say one dreamed it. A true prophet needs both a miracle and the established doctrine. Miracles have ceased, so subjects must test prophets by the doctrine their sovereign commands.",
+          "strands": [
+            "prophet",
+            "natural"
+          ],
+          "terms": [],
+          "loci": "Lev. ch. 32; ch. 36; ch. 40",
+          "links": []
+        },
+        {
+          "idea": "immortality",
+          "weight": 2,
+          "stance": "Immortality comes by resurrection and grace, not by nature.",
+          "note": "In Scripture, soul means life or the living creature, not a separable substance. Adam's sin lost eternal life, and Christ restores it to the faithful at the resurrection. The condemned die a second death. Purgatory therefore has no foundation.",
+          "strands": [
+            "resurrection"
+          ],
+          "terms": [],
+          "loci": "Lev. ch. 38; ch. 44",
+          "links": []
+        },
+        {
+          "idea": "god",
+          "weight": 2,
+          "stance": "We can know that God is, not what he is.",
+          "note": "Tracing causes backward leads to one first cause, called God, of whom we have no idea. Attributes such as infinite express honour, not his nature. His natural right to rule and afflict men, as with Job, rests on irresistible power.",
+          "strands": [
+            "hidden"
+          ],
+          "terms": [],
+          "loci": "Lev. ch. 3; ch. 11; ch. 31; ch. 34; ch. 46",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Honour consists only in the opinion of power.",
+          "note": "A man's worth is his price, what others would give for the use of his power. Honour follows power whether an action is just or unjust. Men fight over signs of contempt, so the sovereign must fix titles and public rank.",
+          "strands": [
+            "power"
+          ],
+          "terms": [],
+          "loci": "Lev. ch. 10; ch. 13; ch. 18",
+          "links": []
         }
       ]
     },
@@ -5326,6 +5529,108 @@
               "note": "A void is conceivable: space is not the place bounded by a surrounding body."
             }
           ]
+        },
+        {
+          "idea": "reasoning",
+          "weight": 2,
+          "stance": "Reason finds intermediate ideas that connect others.",
+          "note": "Demonstration links two ideas through intermediate ones, and each step must be seen intuitively. Reason also finds probable connexions. Syllogism only arranges proofs already known. People reason rightly without it, because the mind has a native faculty to perceive coherence.",
+          "strands": [
+            "demonstration",
+            "discursive"
+          ],
+          "terms": [],
+          "loci": "Essay IV.ii.2-7; IV.xvii.2-18",
+          "links": []
+        },
+        {
+          "idea": "truth",
+          "weight": 2,
+          "stance": "Truth joins signs as the things signified agree.",
+          "note": "Truth belongs properly to propositions, mental or verbal, not to bare ideas. Knowledge is real only so far as ideas conform to things. Identical propositions are certainly true but trifling, since they affirm a word of itself and teach nothing.",
+          "strands": [
+            "correspondence"
+          ],
+          "terms": [],
+          "loci": "Essay II.xxxii; IV.iv.3; IV.v; IV.viii",
+          "links": []
+        },
+        {
+          "idea": "sense",
+          "weight": 2,
+          "stance": "The senses give real knowledge of things outside us.",
+          "note": "The senses first furnish the mind with ideas. They alone show that other bodies exist, and only while those bodies affect us. This assurance is less certain than intuition or demonstration, yet it deserves the name of knowledge. Locke answers the dream sceptic with it.",
+          "strands": [
+            "origin",
+            "qualities"
+          ],
+          "terms": [],
+          "loci": "Essay II.i.3; IV.ii.14; IV.xi.1-9",
+          "links": []
+        },
+        {
+          "idea": "custom",
+          "weight": 2,
+          "stance": "Custom makes acquired opinions pass for innate truths.",
+          "note": "Nations feel remorse over opposite things, so moral rules are not innate. Doctrines from a nurse grow into sacred principles. Custom also joins unrelated ideas until they seem inseparable, and this association feeds the disputes of sects.",
+          "strands": [
+            "relativity",
+            "critique"
+          ],
+          "terms": [],
+          "loci": "Essay I.iii.9-26; II.xxxiii; IV.xx.9",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Law requires a lawmaker who can reward and punish.",
+          "note": "Actions are judged by divine law, civil law and the law of opinion or fashion. God's law is the true measure of right. Fear of disgrace governs most people more strongly. The law of nature is not innate but knowable by our faculties.",
+          "strands": [
+            "command",
+            "natural",
+            "divine"
+          ],
+          "terms": [],
+          "loci": "Essay I.iii.12-13; II.xxviii.5-12",
+          "links": []
+        },
+        {
+          "idea": "soul",
+          "weight": 2,
+          "stance": "Thinking is the soul's action, not its essence.",
+          "note": "Locke denies that the soul always thinks, since sound sleep shows no conscious thought. He finds an immaterial soul probable but not provable. God might have given thought to matter. Morality and religion are secure without proof of immateriality.",
+          "strands": [
+            "thinking-thing"
+          ],
+          "terms": [],
+          "loci": "Essay II.i.10-19; II.xix.4; II.xxvii.25; IV.iii.6",
+          "links": []
+        },
+        {
+          "idea": "mathematics",
+          "weight": 2,
+          "stance": "Mathematics models demonstration, and morality can follow it.",
+          "note": "Mathematicians reach certainty by chains of intermediate ideas, helped by diagrams that fix their ideas. Demonstration is not confined to quantity. Moral ideas are also made by the mind, so their real essences can be known and morality can be demonstrated.",
+          "strands": [
+            "demonstration"
+          ],
+          "terms": [],
+          "loci": "Essay III.xi.16; IV.ii.9-10; IV.iii.18-20; IV.iv.6-7; IV.xii.7-8",
+          "links": []
+        },
+        {
+          "idea": "time",
+          "weight": 2,
+          "stance": "We get duration from the succession of our ideas.",
+          "note": "Reflection on the train of ideas in our minds gives the idea of duration. Time is duration marked by measures. Any regular periodic appearance could serve as well as the sun. Duration itself flows uniformly, but no measure can be proved equal.",
+          "strands": [
+            "lived",
+            "absolute"
+          ],
+          "terms": [],
+          "loci": "Essay II.xiv",
+          "links": []
         }
       ]
     },
@@ -6559,6 +6864,21 @@
       "idea": "pleasure",
       "id": "perfection",
       "label": "Pleasure as a passage to greater perfection"
+    },
+    {
+      "idea": "duty",
+      "id": "protection",
+      "label": "Obedience in return for protection"
+    },
+    {
+      "idea": "matter",
+      "id": "all",
+      "label": "Whatever exists is body"
+    },
+    {
+      "idea": "honor",
+      "id": "power",
+      "label": "Honor as the opinion of power"
     }
   ]
 }

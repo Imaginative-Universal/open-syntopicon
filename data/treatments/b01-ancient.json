@@ -3147,7 +3147,7 @@
           "idea": "tyranny",
           "weight": 2,
           "stance": "Unaccountable rule corrupts even the best man.",
-          "note": "Otanes says a monarch may do what he likes and answer to no one, so good fortune breeds insolence and envy in him. He overturns ancestral customs, forces women and kills without trial. Periander learns to rule by lopping the tallest ears of grain.",
+          "note": "Otanes says a monarch answers to no one. Plenty breeds insolence in him, and envy is inborn. He overturns customs, forces women and kills without trial. Thrasybulus lops the tallest ears of grain, and Periander learns to destroy eminent citizens.",
           "strands": [
             "hybris",
             "techniques"
@@ -3262,6 +3262,111 @@
           ],
           "terms": [],
           "loci": "1.46-55; 1.91; 7.140-143",
+          "links": []
+        },
+        {
+          "idea": "prudence",
+          "weight": 2,
+          "stance": "Counsel foresees danger, and cunning succeeds where force fails.",
+          "note": "Artabanus says counsel is sound if well deliberated, even when fortune defeats it. Themistocles turns silver revenue into ships and tricks his allies into fighting at Salamis. Zopyrus takes Babylon by deception after force has failed. Xerxes praises Artemisia's advice and ignores it.",
+          "strands": [
+            "phronesis",
+            "cunning",
+            "statecraft"
+          ],
+          "terms": [],
+          "loci": "3.150-160; 7.10; 7.49; 7.144; 8.68-69; 8.75",
+          "links": []
+        },
+        {
+          "idea": "honor",
+          "weight": 2,
+          "stance": "Men will die for lasting fame and to escape disgrace.",
+          "note": "Leonidas stays at Thermopylae because leaving would be dishonourable and staying would win great fame. Aristodemus survives and is shunned at Sparta as a coward. Tigranes marvels that Greeks compete for honour and not money. After Salamis each commander votes himself the first prize.",
+          "strands": [
+            "glory",
+            "prize",
+            "shame"
+          ],
+          "terms": [],
+          "loci": "7.220; 7.231; 8.26; 8.123-124; 9.71",
+          "links": []
+        },
+        {
+          "idea": "chance",
+          "weight": 2,
+          "stance": "Human fortune turns, and prosperity never stays in one place.",
+          "note": "Herodotus will describe small and great cities alike, because great ones become small and small ones great. Croesus tells Cyrus that human affairs are a revolving wheel. Artabanus warns Xerxes that, without harbours for his fleet, accidents will rule men.",
+          "strands": [
+            "fortune"
+          ],
+          "terms": [],
+          "loci": "1.5; 1.32; 1.207; 7.49",
+          "links": []
+        },
+        {
+          "idea": "courage",
+          "weight": 2,
+          "stance": "Valour is acquired through law and discipline, not numbers.",
+          "note": "Demaratus says Greek valour comes from intelligence and law. The Athenians at Marathon are the first Greeks to charge at a run and face the Medes. At Thermopylae the Greeks fight knowing they will die, while Persian officers drive their troops with whips.",
+          "strands": [
+            "battlefield",
+            "endurance"
+          ],
+          "terms": [],
+          "loci": "6.112; 7.102-104; 7.210-226; 9.71",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "Sacred things must be respected, whichever people they belong to.",
+          "note": "Cambyses stabs the Apis calf and later dies of a wound in the same part of his body. The oracle at Branchidae condemns even asking whether to surrender a suppliant. Herodotus knows certain Egyptian mysteries but keeps silent about them.",
+          "strands": [
+            "piety"
+          ],
+          "terms": [],
+          "loci": "1.157-160; 2.170-171; 3.27-29; 3.64; 8.129",
+          "links": []
+        },
+        {
+          "idea": "ritual",
+          "weight": 2,
+          "stance": "Each people has its own rites for gods and dead.",
+          "note": "Egyptians embalm their dead in grades set by cost. Scythians strangle servants to bury with their kings. Spartan households must mourn a dead king. At Plataea the Spartans wait under arrow fire until the sacrifices turn favourable.",
+          "strands": [
+            "order",
+            "sacrifice",
+            "burial"
+          ],
+          "terms": [],
+          "loci": "2.39; 2.85-86; 4.60-72; 6.58; 9.61-62",
+          "links": []
+        },
+        {
+          "idea": "nature",
+          "weight": 2,
+          "stance": "Land and climate shape peoples, and nature keeps a balance.",
+          "note": "Cyrus warns that soft lands breed soft men. Scythian plains and rivers make a nomad defence possible. Herodotus says distant lands receive the rarest goods and Greece the best seasons. Timid animals breed abundantly, while fierce ones bear few young.",
+          "strands": [
+            "order"
+          ],
+          "terms": [],
+          "loci": "2.25; 2.35; 3.106-109; 4.47; 9.122",
+          "links": []
+        },
+        {
+          "idea": "gender",
+          "weight": 2,
+          "stance": "Women's roles vary by people, and some women outdo men.",
+          "note": "In Egypt women trade in the market while men weave at home. The Amazons refuse women's work among the Scythians. Artemisia commands ships at Salamis, and Xerxes says his men have become women and his women men. Persians still use womanliness as an insult.",
+          "strands": [
+            "hierarchy",
+            "equal-capacity",
+            "transgressive"
+          ],
+          "terms": [],
+          "loci": "2.35; 4.114-116; 7.99; 8.68; 8.88; 9.107",
           "links": []
         }
       ]
@@ -3404,8 +3509,8 @@
         {
           "idea": "justice",
           "weight": 2,
-          "stance": "Justice holds only between equals, and cities decide by interest.",
-          "note": "Cleon demands death for all Mytilene as just punishment. Diodotus saves the city by arguing only from Athenian advantage. The Plataeans plead their past services and are executed because they have been of no use to Sparta. Appeals to right succeed nowhere.",
+          "stance": "Cities plead justice but usually decide by interest.",
+          "note": "Cleon demands death for Mytilene as just punishment. Diodotus saves it by arguing from advantage. Sparta executes the Plataeans mainly to please Thebes. The Athenians at Melos limit justice to equals. Yet Brasidas's just and moderate conduct wins cities from Athens.",
           "strands": [
             "stronger"
           ],
@@ -3466,7 +3571,7 @@
           "idea": "prudence",
           "weight": 2,
           "stance": "Foresight is the statesman's virtue, and chance its limit.",
-          "note": "Themistocles could judge the future from the fewest signs and improvise what was needed. Pericles foresaw what the war required. Yet he warns that events move as senselessly as plans, and the plague came beyond all expectation. Luck, not design, gave Athens Pylos.",
+          "note": "Themistocles judged sudden crises and foresaw the future by native ability. Pericles advised holding the sea and seeking no new conquests. Yet he warned that events can defy plans. At Pylos a storm carried through the plan Demosthenes had urged in vain.",
           "strands": [
             "statecraft"
           ],
@@ -3508,6 +3613,110 @@
               "note": "Follows Hippocratic practice: symptoms and course noted for the sake of prognosis, without divine causes."
             }
           ]
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "Cities want independence more than any constitution imposed on them.",
+          "note": "Pericles calls yielding to an equal's command slavery. Brasidas promises to free the Greeks from Athens. The Melians refuse to surrender their ancient freedom. Phrynichus says the allies want independence, not a change of regime, and Thucydides confirms it when oligarchies revolt.",
+          "strands": [
+            "self-rule",
+            "non-interference"
+          ],
+          "terms": [],
+          "loci": "1.140-141; 2.37; 4.85-87; 5.100-112; 8.48; 8.64",
+          "links": []
+        },
+        {
+          "idea": "chance",
+          "weight": 2,
+          "stance": "War passes into chance, which no planner can command.",
+          "note": "Athenian envoys warn Sparta that a long war becomes an affair of chances. A squall drives the fleet into Pylos. The defeated Spartans then warn Athens that fortune will not stay. Hermocrates concedes that he cannot command it, and Nicias tries to limit his dependence on it.",
+          "strands": [
+            "fortune",
+            "accident",
+            "mastery"
+          ],
+          "terms": [],
+          "loci": "1.78; 1.140; 4.3; 4.17-18; 4.62-64; 6.23",
+          "links": []
+        },
+        {
+          "idea": "desire",
+          "weight": 2,
+          "stance": "Hope and greed drive cities past safety into ruin.",
+          "note": "The Corinthians call the Athenians people who take no rest and give none. Diodotus says hope and greed overpower visible dangers. After Pylos Athens refuses peace and grasps at more. Later all fall in love with the Sicilian expedition, and Nicias's warnings only inflame them.",
+          "strands": [
+            "restless"
+          ],
+          "terms": [],
+          "loci": "1.70; 3.45; 4.17-21; 4.41; 5.103; 6.24",
+          "links": []
+        },
+        {
+          "idea": "courage",
+          "weight": 2,
+          "stance": "Courage rests on knowledge, practice or character, as speakers disagree.",
+          "note": "Pericles says the bravest know hardship and pleasure clearly and still face danger. Phormio traces confidence to experience in one's own element. Peloponnesian commanders answer that skill is useless without valor. At Mantinea the Spartans are outdone in skill but prevail by courage.",
+          "strands": [
+            "knowledge",
+            "battlefield"
+          ],
+          "terms": [],
+          "loci": "2.40; 2.62; 2.87-89; 5.72; 6.72",
+          "links": []
+        },
+        {
+          "idea": "law",
+          "weight": 2,
+          "stance": "Law restrains people only while fear and order hold.",
+          "note": "Pericles praises obedience to magistrates and to unwritten laws upheld by shame. In the plague no fear of gods or law restrains anyone. At Corcyra passion masters law. Thucydides warns that avengers destroy the common laws that they may later need for their own protection.",
+          "strands": [
+            "rule-of-law"
+          ],
+          "terms": [],
+          "loci": "1.77; 2.37; 2.53; 3.37; 3.84",
+          "links": []
+        },
+        {
+          "idea": "oligarchy",
+          "weight": 2,
+          "stance": "Oligarchs claim to serve the city but protect themselves.",
+          "note": "Athenagoras says oligarchy shares danger with the many and keeps the profit. The Four Hundred hide behind a promised Five Thousand. Private rivalry then divides them. Their leaders would sooner call in the enemy than fall victim to a restored democracy.",
+          "strands": [
+            "wealth-rule",
+            "decay",
+            "party"
+          ],
+          "terms": [],
+          "loci": "6.38-39; 8.65-66; 8.89-92",
+          "links": []
+        },
+        {
+          "idea": "emotion",
+          "weight": 2,
+          "stance": "Fear, anger and pity shape decisions more than calculation does.",
+          "note": "Spartan fear of Athens brings on the war. Anger at ravaged land turns the Athenians against Pericles. Cleon calls pity fatal to empire. Euphemus says fear makes Athens hold its empire. At Syracuse the watching army sways bodily with hope and terror.",
+          "strands": [
+            "judgment",
+            "bodily"
+          ],
+          "terms": [],
+          "loci": "1.88; 2.21-22; 2.89; 3.40; 6.83; 7.71",
+          "links": []
+        },
+        {
+          "idea": "tyranny",
+          "weight": 2,
+          "stance": "Tyrants seek safety, and fear makes their rule harsh.",
+          "note": "Early tyrants looked to personal safety and achieved little. Thucydides corrects popular belief about the Pisistratids, whose rule was mostly mild. Harmodius and Aristogiton acted from a love affair, not public principle. After their attack Hippias grew fearful and put many citizens to death.",
+          "strands": [
+            "fear",
+            "techniques"
+          ],
+          "terms": [],
+          "loci": "1.13; 1.17; 6.53-59; 8.66",
+          "links": []
         }
       ]
     },
@@ -3709,6 +3918,104 @@
             "techne"
           ],
           "loci": "The Art 4-6; Ancient Medicine 1, 12",
+          "links": []
+        },
+        {
+          "idea": "habit",
+          "weight": 3,
+          "stance": "The body tolerates best what it is used to.",
+          "note": "A faulty diet kept steadily is safer than a sudden change to another. Some people fall ill if they alter their number of daily meals even once. A body rested long against its usage does not regain its strength at once.",
+          "strands": [
+            "second-nature"
+          ],
+          "terms": [],
+          "loci": "Regimen in Acute Diseases 9-12, 18; Appendix 18; Ancient Medicine 10",
+          "links": []
+        },
+        {
+          "idea": "change",
+          "weight": 2,
+          "stance": "Great sudden changes harm the body, but change rouses minds.",
+          "note": "Regimen in Acute Diseases argues from diet, exercise and rest that great changes hurt in either direction. Starving a patient suddenly is therefore wrong. Airs, Waters, Places adds that varied seasons wake the understanding, while uniform ones leave people sluggish.",
+          "strands": [
+            "sudden"
+          ],
+          "terms": [],
+          "loci": "Regimen in Acute Diseases 8-12; Airs, Waters, Places 11, 16, 23",
+          "links": []
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "People who rule themselves fight bravely for their own gain.",
+          "note": "Subjects of kings avoid seeming warlike, since they bear the dangers and their masters take the profit. Greeks or barbarians in Asia who live independently are the most warlike. They keep the rewards of their own labor and valor.",
+          "strands": [
+            "self-rule"
+          ],
+          "terms": [],
+          "loci": "Airs, Waters, Places 16, 23",
+          "links": []
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "Sure knowledge of human nature comes through medicine, not speculation.",
+          "note": "Ancient Medicine 20 leaves accounts of man's origin to philosophers such as Empedocles. The physician learns what man is in relation to food and drink. Knowledge also has limits: some skull fissures are too fine to be found in time.",
+          "strands": [
+            "senses",
+            "limits"
+          ],
+          "terms": [],
+          "loci": "Ancient Medicine 1, 20; Injuries of the Head 4, 14",
+          "links": []
+        },
+        {
+          "idea": "progress",
+          "weight": 2,
+          "stance": "Medicine advances by building on what was already found.",
+          "note": "Early humans ate raw, strong food like the animals and suffered for it. Need drove them to boil, roast and mix, and that discovery was already medicine. Able inquirers who know past findings will discover more by starting from them.",
+          "strands": [
+            "knowledge"
+          ],
+          "terms": [],
+          "loci": "Ancient Medicine 2-3, 12",
+          "links": []
+        },
+        {
+          "idea": "prudence",
+          "weight": 2,
+          "stance": "The right remedy at the wrong time does harm.",
+          "note": "Barley ptisan can be deadly if given before pain is resolved or the bowels are cleared. Food should be kept away from a fever's flare. Drugs and cautery should wait during the great changes of season. The physician judges when, how and to whom.",
+          "strands": [
+            "timing"
+          ],
+          "terms": [],
+          "loci": "Regimen in Acute Diseases 5-6 and Appendix 22; Airs, Waters, Places 11",
+          "links": []
+        },
+        {
+          "idea": "induction",
+          "weight": 2,
+          "stance": "Gather many particulars, find what is common, then predict.",
+          "note": "Epidemics 1 judges a disease from the patient, habits, season, country and symptoms together. Epidemics 3 tells the physician to learn what is common across seasons and diseases. Prognostics says its signs have held true in Libya, Delos and Scythia.",
+          "strands": [
+            "to-universal",
+            "converging"
+          ],
+          "terms": [],
+          "loci": "Epidemics 1, Section 3; Epidemics 3.16; Prognostics 15, 25",
+          "links": []
+        },
+        {
+          "idea": "courage",
+          "weight": 2,
+          "stance": "Climate and institutions make peoples brave or timid.",
+          "note": "A mild, abundant land where pleasure rules cannot breed courage or endurance. Europeans are braver than Asians because their seasons change more sharply. Institutions also count: despotism unmakes a naturally brave man, and good institutions can instill courage where nature does not.",
+          "strands": [
+            "climate"
+          ],
+          "terms": [],
+          "loci": "Airs, Waters, Places 12, 16, 23-24",
           "links": []
         }
       ]
@@ -4290,6 +4597,16 @@
       "idea": "desire",
       "id": "home",
       "label": "Longing for home"
+    },
+    {
+      "idea": "change",
+      "id": "sudden",
+      "label": "Sudden change does harm"
+    },
+    {
+      "idea": "courage",
+      "id": "climate",
+      "label": "Climate and institutions make peoples brave"
     }
   ]
 }
