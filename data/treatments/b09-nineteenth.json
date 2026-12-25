@@ -3642,7 +3642,7 @@
      "idea": "prudence",
      "weight": 2,
      "stance": "Patience and time are the strongest warriors.",
-     "note": "Kutuzov dozes through councils, reads novels and gives few orders. He knows that battles are not decided by dispositions and will neither obstruct anything useful nor allow anything harmful. He alone holds that Borodino was a victory and that Moscow must be given up.",
+     "note": "Kutuzov knows that no commander can direct a battle, so he watches the army's spirit. He gives battle at Borodino, then orders the retreat past Moscow that his army already knows is unavoidable. Afterwards he restrains generals eager for useless attacks.",
      "strands": [
       "statecraft",
       "timing"
@@ -3723,7 +3723,7 @@
      "idea": "love",
      "weight": 2,
      "stance": "Love is life, and love is God.",
-     "note": "Andrei, lying beside the man who wronged him, feels love for his enemy and forgives Natasha. Princess Marya practises a patient Christian love throughout. Natasha nurses Andrei and later marries Pierre. Love is what binds a person to the whole.",
+     "note": "Beside the maimed Anatole, Andrei feels love for his enemy. Later, feverish, he understands Natasha's suffering and his own cruelty. Loving everyone detaches him from earthly life. Loving her binds him to it again. Caring for her mother later revives Natasha.",
      "strands": [
       "charity",
       "marriage"
@@ -3773,6 +3773,108 @@
      ],
      "terms": [],
      "loci": "Vol. II pt. 3 ch. 1-3",
+     "links": []
+    },
+    {
+     "idea": "cause",
+     "weight": 3,
+     "stance": "No single cause produces an event; seek laws instead.",
+     "note": "The narrator asks why an apple falls and answers that nothing alone is the cause. The war of 1812 and the burning of Moscow arise from countless coinciding conditions. The second Epilogue tells historians to set causes aside and look for laws.",
+     "strands": [
+      "historical",
+      "set-aside"
+     ],
+     "terms": [],
+     "loci": "Vol. III pt. 1 ch. 1; Vol. III pt. 3 ch. 1, 26; Vol. IV pt. 2 ch. 1",
+     "links": []
+    },
+    {
+     "idea": "liberty",
+     "weight": 2,
+     "stance": "Inner freedom does not depend on outward conditions.",
+     "note": "A French sentry stops Pierre, and he laughs that anyone could imprison his immortal soul. As a captive he finds a freedom his wealth never gave him. Rostov, by contrast, finds peace when regimental rules spare him from choosing.",
+     "strands": [
+      "inner",
+      "burden"
+     ],
+     "terms": [],
+     "loci": "Vol. II pt. 2 ch. 15; Vol. IV pt. 2 ch. 12, 14; Vol. IV pt. 4 ch. 12",
+     "links": []
+    },
+    {
+     "idea": "good",
+     "weight": 2,
+     "stance": "No greatness exists without simplicity, goodness and truth.",
+     "note": "After his duel Pierre cannot tell good from bad. Andrei tells him the only evils are remorse and illness, and Pierre answers that one must live for others. The narrator later condemns historians who excuse Napoleon's acts by calling him great.",
+     "strands": [
+      "simplicity"
+     ],
+     "terms": [],
+     "loci": "Vol. II pt. 2 ch. 1, 11; Vol. IV pt. 3 ch. 18",
+     "links": []
+    },
+    {
+     "idea": "truth",
+     "weight": 2,
+     "stance": "Even honest men falsify what happened in battle.",
+     "note": "Rostov means to describe Schöngrabern truthfully but slides into the heroic charge his listeners expect. Commanders at Bagration's table report deeds they only wished to do. Officers let known lies pass because they add to the glory of the army.",
+     "strands": [
+      "lie"
+     ],
+     "terms": [],
+     "loci": "Vol. I pt. 2 ch. 21; Vol. I pt. 3 ch. 7; Vol. III pt. 1 ch. 12",
+     "links": []
+    },
+    {
+     "idea": "courage",
+     "weight": 2,
+     "stance": "Real courage is quiet, unnoticed and mixed with fear.",
+     "note": "Timid Captain Tushin holds his battery, absorbed in the work, and is nearly blamed for it. Rostov runs from the French in his first battle. Later decorated for a charge, he wonders whether heroism means only that others are more afraid.",
+     "strands": [
+      "endurance",
+      "questioned"
+     ],
+     "terms": [],
+     "loci": "Vol. I pt. 2 ch. 19-21; Vol. III pt. 1 ch. 14-15; Vol. III pt. 2 ch. 31",
+     "links": []
+    },
+    {
+     "idea": "duty",
+     "weight": 2,
+     "stance": "Obedience, conscience and family make rival claims.",
+     "note": "Troubled at Tilsit, Nikolai insists that soldiers must obey without judging. In the Epilogue he would attack even Pierre if ordered. Pierre answers that decent men must resist bad government. Marya holds that duties to one's children come nearer.",
+     "strands": [
+      "station",
+      "conscience",
+      "conflict"
+     ],
+     "terms": [],
+     "loci": "Vol. II pt. 2 ch. 21; Epilogue pt. 1 ch. 14-15",
+     "links": []
+    },
+    {
+     "idea": "slavery",
+     "weight": 2,
+     "stance": "Serfdom harms masters and survives their good intentions.",
+     "note": "Pierre orders relief for his serfs, but his stewards stage gratitude while labor increases. Andrei actually frees three hundred, though he pities the masters' corrupted souls more than the serfs. A courteous neighbor has traded three serf families for a dog.",
+     "strands": [
+      "abolition"
+     ],
+     "terms": [],
+     "loci": "Vol. II pt. 2 ch. 10-11; Vol. II pt. 3 ch. 1; Vol. II pt. 4 ch. 6",
+     "links": []
+    },
+    {
+     "idea": "gender",
+     "weight": 2,
+     "stance": "A woman's fulfilment lies in husband and children.",
+     "note": "In the Epilogue Natasha gives up singing, society and charm for her family. The narrator defends her and says debates on women's rights concern only those who miss the purpose of marriage. Pierre in turn gives up his outside freedoms.",
+     "strands": [
+      "marriage",
+      "complement"
+     ],
+     "terms": [],
+     "loci": "Vol. IV pt. 4 ch. 17; Epilogue pt. 1 ch. 10",
      "links": []
     }
    ]
@@ -6482,6 +6584,11 @@
    "idea": "relation",
    "id": "felt",
    "label": "Relations felt directly in experience"
+  },
+  {
+   "idea": "good",
+   "id": "simplicity",
+   "label": "No greatness without goodness"
   }
  ]
 }

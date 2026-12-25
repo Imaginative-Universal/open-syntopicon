@@ -2658,7 +2658,7 @@
           "idea": "virtue",
           "weight": 3,
           "stance": "Four cardinal virtues are completed by faith, hope and charity.",
-          "note": "Virtue is a good habit of acting. The moral virtues observe a mean set by reason and are bound together through prudence. Three theological virtues, infused by God, direct us to an end beyond nature. The Second Part is ordered around these seven.",
+          "note": "Virtue is a good operative habit. Moral virtues keep reason's mean and are joined through prudence. God infuses faith, hope and charity, which direct us beyond nature. The second half of the Second Part takes up these seven in turn.",
           "strands": [
             "mean",
             "theological",
@@ -2897,8 +2897,8 @@
         {
           "idea": "dialectic",
           "weight": 2,
-          "stance": "A question is settled by answering the best objections.",
-          "note": "Every article has one form. It states a question, lists objections, sets an authority against them, gives a reasoned answer and replies to each objection in turn. The Prologue says the aim is to teach beginners in an orderly way without repetition.",
+          "stance": "Disputation answers objections, but proof needs principles both sides share.",
+          "note": "Articles set objections against a contrary argument, then give an answer and replies. Someone who denies every revealed principle cannot be shown the faith by argument. His objections can still be answered. The Prologue promises beginners brevity and order.",
           "strands": [
             "disputation"
           ],
@@ -2949,6 +2949,115 @@
               "note": "Knowledge of the highest causes is kept, and a wisdom given by grace is set above it."
             }
           ]
+        },
+        {
+          "idea": "knowledge",
+          "weight": 2,
+          "stance": "Things are known according to the mode of the knower.",
+          "note": "Knowing is having the form of another thing. Human knowledge starts in the senses and reaches God only through his effects. No created mind can comprehend him. Faith is firmer than opinion but lacks the sight that science has.",
+          "strands": [
+            "senses",
+            "limits",
+            "revelation"
+          ],
+          "terms": [],
+          "loci": "ST I q.12; q.14 a.1; q.84-86; II-II q.1-2",
+          "links": []
+        },
+        {
+          "idea": "religion",
+          "weight": 2,
+          "stance": "Faith assents to God's word; religion gives him due worship.",
+          "note": "In faith the will, moved by grace, commands assent to what is unseen. Religion is a separate moral virtue that pays God honor. Pagans and Jews must not be forced to believe. Obstinate heretics may be handed over for execution.",
+          "strands": [
+            "faith",
+            "piety",
+            "tolerance"
+          ],
+          "terms": [],
+          "loci": "ST II-II q.1-11; q.81-100",
+          "links": []
+        },
+        {
+          "idea": "man",
+          "weight": 2,
+          "stance": "Man is God's image through intellect and free will.",
+          "note": "The image lies in the mind, not the body, and belongs to both sexes. It is imperfect and tends toward its exemplar. Man stands between angels and beasts. He is social by nature and master of his own acts.",
+          "strands": [
+            "image",
+            "rational",
+            "political"
+          ],
+          "terms": [],
+          "loci": "ST I q.75-77; q.93; q.96 a.4; I-II Prologue",
+          "links": []
+        },
+        {
+          "idea": "necessity",
+          "weight": 2,
+          "stance": "God's certain knowledge and will leave some things truly contingent.",
+          "note": "God wills some effects to happen necessarily and others contingently, and prepares causes to suit each. What he foresees is necessary only as present to his knowledge. Absolute necessity differs from necessity on a supposition, so free choice remains.",
+          "strands": [
+            "contingent",
+            "freedom",
+            "hypothetical"
+          ],
+          "terms": [],
+          "loci": "ST I q.14 a.13; q.19 a.3 and a.8; q.22 a.4; q.23 a.6; III q.46 a.1-2",
+          "links": []
+        },
+        {
+          "idea": "government",
+          "weight": 2,
+          "stance": "Rule exists for the common good of those ruled.",
+          "note": "Some would have governed others even without sin, because social life needs direction. The best polity mixes kingship, aristocracy and popular choice of rulers. A tyrant seeks his private good. Overthrowing him is not sedition unless it does greater harm.",
+          "strands": [
+            "common-good",
+            "limited",
+            "forms"
+          ],
+          "terms": [],
+          "loci": "ST I q.96 a.4; I-II q.90 a.3; q.105 a.1; II-II q.42 a.2; q.104 a.6",
+          "links": []
+        },
+        {
+          "idea": "sign",
+          "weight": 2,
+          "stance": "In Scripture, things as well as words carry meaning.",
+          "note": "God can signify by things, so allegorical, moral and anagogical senses rest on the literal one. Metaphor belongs to the literal sense. The Old Law's sacrifices, tabernacle and Paschal Lamb had reasons in their own time and also prefigured Christ.",
+          "strands": [
+            "scripture",
+            "allegory"
+          ],
+          "terms": [],
+          "loci": "ST I q.1 a.9-10; I-II q.101-104; III q.73 a.6",
+          "links": []
+        },
+        {
+          "idea": "suffering",
+          "weight": 2,
+          "stance": "Christ's suffering, freely borne from charity, makes satisfaction for sin.",
+          "note": "God could have saved humanity in another way, but the Passion fitted both justice and mercy. Christ's pain was the greatest in this life. His satisfaction reaches others because head and members form one mystical person. Sacraments apply its power.",
+          "strands": [
+            "redemptive"
+          ],
+          "terms": [],
+          "loci": "ST III q.14-15; q.46-49; q.62 a.5",
+          "links": []
+        },
+        {
+          "idea": "punishment",
+          "weight": 2,
+          "stance": "Punishment restores the order of justice that sin has disturbed.",
+          "note": "Whoever indulges his will too far must suffer something against it. Penalties in this life are chiefly medicinal and also deter others. Public authority may execute those dangerous to the community. Sins that destroy charity incur eternal punishment.",
+          "strands": [
+            "retribution",
+            "cure",
+            "deterrence"
+          ],
+          "terms": [],
+          "loci": "ST I-II q.87; II-II q.64 a.2-3; q.66 a.6; q.108; III q.86 a.4",
+          "links": []
         }
       ]
     },

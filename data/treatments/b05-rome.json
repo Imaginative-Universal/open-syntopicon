@@ -2480,7 +2480,7 @@
           "idea": "virtue",
           "weight": 3,
           "stance": "Seeing virtue in action makes us want to act.",
-          "note": "A statue pleases without making us sculptors, but a virtuous deed implants the impulse to do likewise. Each pair ends with a formal comparison of merits and faults. Bad lives, such as Demetrius and Antony, are included as cautions.",
+          "note": "A statue pleases without making us sculptors, but a virtuous deed stirs the impulse to do likewise. Many pairs end with a formal comparison of merits and faults. Bad lives, such as Demetrius and Antony, are included as cautions.",
           "strands": [
             "teachable"
           ],
@@ -2680,12 +2680,121 @@
           "idea": "same-other",
           "weight": 1,
           "stance": "Like set beside like shows what each is.",
-          "note": "Each Greek is matched with a Roman of similar fortune or temper: Theseus with Romulus, Alexander with Caesar, Demosthenes with Cicero. A closing comparison then lists where they differ. The method treats Greek and Roman virtue as one measure.",
+          "note": "Most lives pair a Greek with a Roman of similar fortune or temper, as Theseus with Romulus and Demosthenes with Cicero. Many pairs close with a comparison of differences. Phocion's Life says virtues of one name still differ between persons.",
           "strands": [
             "analogy"
           ],
           "terms": [],
           "loci": "Thes. 1-2; Dem. 3; Comp. Dem. et Cic.",
+          "links": []
+        },
+        {
+          "idea": "government",
+          "weight": 3,
+          "stance": "Rulers govern best by example, skill and goodwill.",
+          "note": "Numa's visible virtue leads Romans to virtue without force. Pericles steers Athens like a pilot who ignores frightened passengers. Phocion's Life says safe statecraft blends concession with authority. Agis's Life warns that leaders who follow applause become the multitude's underlings.",
+          "strands": [
+            "by-virtue",
+            "art",
+            "common-good"
+          ],
+          "terms": [],
+          "loci": "Numa; Pericles; Phocion, opening; Agis, opening; Aratus",
+          "links": []
+        },
+        {
+          "idea": "prudence",
+          "weight": 3,
+          "stance": "Knowing when to wait and when to strike decides outcomes.",
+          "note": "Fabius refuses battle and lets Hannibal's strength waste away. Lucullus beats two kings, one by haste and one by delay. Nicias keeps delaying when he should act. Pompey yields to his officers' taunts and offers battle against his own judgment.",
+          "strands": [
+            "timing",
+            "statecraft",
+            "cunning"
+          ],
+          "terms": [],
+          "loci": "Fabius; Lucullus; Nicias; Pompey; Caesar; Comparison of Pompey and Agesilaus",
+          "links": []
+        },
+        {
+          "idea": "courage",
+          "weight": 2,
+          "stance": "True courage fears disgrace more than danger and obeys reason.",
+          "note": "Pelopidas's Life separates prizing valor from holding life cheap. Cleomenes's Life calls bravery a fear of blame. Fabius bears the name of coward to keep his country safe. Marius, undaunted in battle, turns timid before the people.",
+          "strands": [
+            "mean",
+            "moral",
+            "battlefield"
+          ],
+          "terms": [],
+          "loci": "Pelopidas, opening; Cleomenes; Fabius; Marius",
+          "links": []
+        },
+        {
+          "idea": "justice",
+          "weight": 2,
+          "stance": "Justice is the most divine virtue and draws most envy.",
+          "note": "Aristides insists that even an enemy be heard, and he calls a plan to burn the Greek arsenal useful but unjust. Plutarch ranks justice above power and immortality. Brennus claims instead that ancient law gives the weak's goods to the strong.",
+          "strands": [
+            "fairness",
+            "stronger"
+          ],
+          "terms": [],
+          "loci": "Aristides; Camillus; Cato the Younger; Agesilaus",
+          "links": []
+        },
+        {
+          "idea": "war",
+          "weight": 2,
+          "stance": "War among kindred ruins even those who win it.",
+          "note": "Flamininus's Life says that, apart from the Persian wars, Greece fought to enslave herself. Agesilaus mourns the Greek dead after a Spartan victory. Otho dies to end a war of Romans against Romans. Camillus holds that good men keep laws even in war.",
+          "strands": [
+            "tragedy",
+            "just"
+          ],
+          "terms": [],
+          "loci": "Flamininus; Agesilaus; Otho; Camillus; Cato the Younger",
+          "links": []
+        },
+        {
+          "idea": "temperance",
+          "weight": 2,
+          "stance": "Governing oneself is more kingly than conquering enemies.",
+          "note": "Alexander keeps away from Darius's captive women, thinking self-rule more royal than victory. Pericles is praised for mastering envy and passion while holding immense power. Cleomenes teaches Sparta by his frugal life. Antony's drinking and extravagance discredit his authority.",
+          "strands": [
+            "self-mastery",
+            "excess"
+          ],
+          "terms": [],
+          "loci": "Alexander; Pericles, end; Cleomenes; Antony; Lucullus",
+          "links": []
+        },
+        {
+          "idea": "liberty",
+          "weight": 2,
+          "stance": "Freedom is worth dying for, yet hard to use.",
+          "note": "Cato refuses to owe his life to Caesar and argues that only the good man is free. Brutus rejects even a gentle master. Flamininus has Greek self-rule proclaimed. The Syracusans, long under despotism, stumble when they try to act as free men.",
+          "strands": [
+            "self-rule",
+            "inner",
+            "licence"
+          ],
+          "terms": [],
+          "loci": "Cato the Younger, end; Brutus; Flamininus; Dion; Timoleon",
+          "links": []
+        },
+        {
+          "idea": "rhetoric",
+          "weight": 2,
+          "stance": "Speech governs souls and cities, for good or ruin.",
+          "note": "Pericles shows oratory to be the government of souls through hope and fear. Demosthenes moves Thebes to choose honor over safety. Antony's funeral speech turns the crowd against Caesar's killers. Phocion's Life says a trusted man's nod outweighs a thousand arguments.",
+          "strands": [
+            "true",
+            "political",
+            "flattery"
+          ],
+          "terms": [],
+          "loci": "Pericles; Demosthenes; Cicero; Antony; Brutus; Phocion; Caius Gracchus",
           "links": []
         }
       ]
