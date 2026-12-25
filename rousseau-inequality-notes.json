@@ -4,7 +4,8 @@
   1,
   2,
   3,
-  4
+  4,
+  5
  ],
  "notes": [
   {
@@ -835,6 +836,116 @@
    "position": "worst",
    "weight": 3,
    "part": 4,
+   "found": true
+  },
+  {
+   "idea": "tyranny",
+   "where": "Second Part, 129",
+   "quote": "the subjects having no longer any law but that of their master, nor the master any other law but his passions",
+   "stance": "Rousseau holds that despotism is the last term of inequality, where lawless mastery erases all notions of good and justice and makes subjects equal in being nothing.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "revolution",
+   "where": "Second Part, 129",
+   "quote": "The insurrection, which ends in the death or despotism of a sultan, is as juridical an act as any",
+   "stance": "Rousseau argues that since despotism dissolves the contract of government, slaves who can expel the despot do him no wrong.",
+   "position": "right",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "power",
+   "where": "Second Part, 129",
+   "quote": "Force alone upheld him, force alone overturns him. Thus all things take place and succeed in their natural order",
+   "stance": "Rousseau holds that a despot's mastery rests only on superior strength and lasts no longer than that strength does.",
+   "position": "might",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "nature",
+   "where": "Second Part, 129",
+   "quote": "the first was the state of nature in its purity, and the last the consequence of excessive corruption",
+   "stance": "Rousseau says despotism returns society to a new state of nature ruled by the strongest, unlike the pure original one.",
+   "position": "state",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "man",
+   "where": "Second Part, 130",
+   "quote": "original man vanishing by degrees, society no longer offers to our inspection but an assemblage of artificial men and factitious passions",
+   "stance": "Rousseau holds that human passions, and as it were human nature, are slowly transformed by social relations into something artificial.",
+   "position": "historical",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "happiness",
+   "where": "Second Part, 130",
+   "quote": "what constitutes the supreme happiness of the one would reduce the other to despair",
+   "stance": "Rousseau contrasts the savage, content with repose and liberty, with the civilised citizen who toils restlessly and never attains such peace.",
+   "position": null,
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "recognition",
+   "where": "Second Part, 130",
+   "quote": "the savage lives within himself, whereas the citizen, constantly beside himself, knows only how to live in the opinion of others",
+   "stance": "Rousseau finds the source of civil man's difference in his dependence on others' regard even for the sense of his own existence.",
+   "position": null,
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "virtue",
+   "where": "Second Part, 130",
+   "quote": "we have nothing to show for ourselves but a deceitful and frivolous exterior, honour without virtue, reason without wisdom",
+   "stance": "Rousseau charges that in society, where all is reduced to appearances, virtue and morality become art and mummery.",
+   "position": "hypocrisy",
+   "weight": 2,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "alienation",
+   "where": "Second Part, 130",
+   "quote": "it is merely the spirit of society, and the inequality which society engenders, that thus change and transform all our natural inclinations",
+   "stance": "Rousseau concludes that estrangement from natural inclinations is not man's original condition but the work of society and its inequality.",
+   "position": "society",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "equality",
+   "where": "Second Part, 131",
+   "quote": "there is scarce any inequality among men in a state of nature, all that which we now behold owes its force",
+   "stance": "Rousseau concludes that present inequality grows from the development of human faculties and is made permanent and lawful by property and laws.",
+   "position": "origin",
+   "weight": 3,
+   "part": 5,
+   "found": true
+  },
+  {
+   "idea": "justice",
+   "where": "Second Part, 131",
+   "quote": "moral inequality, authorised by any right that is merely positive, clashes with natural right",
+   "stance": "Rousseau holds that inequality sanctioned only by positive law violates natural right when it is out of proportion to physical inequality, as when few glut while multitudes starve.",
+   "position": "natural",
+   "weight": 3,
+   "part": 5,
    "found": true
   }
  ]

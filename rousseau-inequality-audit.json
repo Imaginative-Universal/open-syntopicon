@@ -1,0 +1,494 @@
+{
+ "entries": [
+  {
+   "idea": "alienation",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    60,
+    90,
+    92
+   ]
+  },
+  {
+   "idea": "animal",
+   "verdict": "partly",
+   "problem": "The entry presents only continuity and kinship, while the notes show Rousseau separating man from beast by free agency, general ideas and perfectibility.",
+   "stance": "Beasts follow instinct. Man chooses and can improve himself.",
+   "note": "Rousseau treats the beast as an ingenious machine run by nature alone, while man acts as a free agent. Animals lack speech, so they cannot form general ideas or acquire perfectibility. Yet beasts show pity, and natural man lives as an animal among them.",
+   "evidence": [
+    6,
+    12,
+    14,
+    27,
+    31
+   ]
+  },
+  {
+   "idea": "emotion",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    31,
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "idea": "equality",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    1,
+    41,
+    59,
+    78,
+    79,
+    93
+   ]
+  },
+  {
+   "idea": "family",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    23,
+    48
+   ]
+  },
+  {
+   "idea": "labor",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    55,
+    56,
+    58
+   ]
+  },
+  {
+   "idea": "language",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    22,
+    24,
+    25,
+    26,
+    28
+   ]
+  },
+  {
+   "idea": "love",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    30,
+    31,
+    33,
+    51
+   ]
+  },
+  {
+   "idea": "man",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    12,
+    14,
+    15,
+    30,
+    52
+   ]
+  },
+  {
+   "idea": "nature",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    3,
+    4,
+    19,
+    22,
+    39
+   ]
+  },
+  {
+   "idea": "progress",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    15,
+    53,
+    54,
+    56
+   ]
+  },
+  {
+   "idea": "recognition",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    51,
+    90
+   ]
+  },
+  {
+   "idea": "state",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    65,
+    66
+   ]
+  },
+  {
+   "idea": "tyranny",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    83,
+    84,
+    86,
+    87
+   ]
+  },
+  {
+   "idea": "wealth",
+   "verdict": "supported",
+   "problem": null,
+   "stance": null,
+   "note": null,
+   "evidence": [
+    45,
+    55,
+    62,
+    64
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "idea": "liberty",
+   "weight": 3,
+   "stance": "Men are born free, and dependence makes them slaves.",
+   "note": "Multiplied wants make rich and poor depend on each other, so even the master is in some sense a slave. The sacrifices of free and savage peoples show man's natural disposition to liberty. The submission of the enslaved proves nothing against it.",
+   "positions": [
+    "natural-right"
+   ],
+   "where": "Part II",
+   "evidence": [
+    61,
+    70,
+    71,
+    74
+   ]
+  },
+  {
+   "idea": "government",
+   "weight": 3,
+   "stance": "Peoples took chiefs to protect their liberty, not lose it.",
+   "note": "Rousseau rejects conquest and paternal authority as sources of political right. Conqueror and conquered remain at war until the chief is freely chosen. Monarchy, aristocracy and democracy arose from the different degrees of inequality among those who founded each state.",
+   "positions": [
+    "consent",
+    "forms"
+   ],
+   "where": "Part II",
+   "evidence": [
+    69,
+    70,
+    72,
+    77
+   ]
+  },
+  {
+   "idea": "law",
+   "weight": 3,
+   "stance": "The first laws bound the weak and strengthened the rich.",
+   "note": "The first laws destroyed natural liberty and turned usurpation into an irrevocable right for the benefit of a few. Rousseau had already asked in Part I whether the disorders that laws are meant to restrain arose together with the laws themselves.",
+   "positions": [
+    "instrument"
+   ],
+   "where": "Part I; Part II",
+   "evidence": [
+    36,
+    65,
+    66,
+    93
+   ]
+  },
+  {
+   "idea": "honor",
+   "weight": 3,
+   "stance": "The craving for esteem breeds rivalry, vice and some virtue.",
+   "note": "Once the best singer, dancer or the handsomest is noticed, public esteem acquires a value. Vanity, contempt, envy and shame follow. In later society the fury to distinguish oneself allows no rest and produces both the best and the worst in men.",
+   "positions": [
+    "vanity"
+   ],
+   "where": "Part II",
+   "evidence": [
+    51,
+    81
+   ]
+  },
+  {
+   "idea": "happiness",
+   "weight": 3,
+   "stance": "The savage was happier than the restless citizen.",
+   "note": "The savage has a peaceful heart, a healthy body and no thought beyond present existence. The middle stage of early society was the happiest epoch. The civilized citizen toils without rest, and the rich enjoy their advantages only because others lack them.",
+   "positions": [
+    "elusive"
+   ],
+   "where": "Part I; Part II",
+   "evidence": [
+    19,
+    29,
+    53,
+    82,
+    89
+   ]
+  },
+  {
+   "idea": "hypothesis",
+   "weight": 2,
+   "stance": "Conjecture can explain origins that no record preserves.",
+   "note": "Rousseau sets facts aside and offers his inquiry as hypothetical and conditional reasoning, not historical truth. At the end of Part I he defends conjecture as a means to truth when it is the most probable account drawn from the nature of things.",
+   "positions": [
+    "suppose"
+   ],
+   "where": "Exordium; end of Part I",
+   "evidence": [
+    4,
+    43,
+    44
+   ]
+  },
+  {
+   "idea": "desire",
+   "weight": 2,
+   "stance": "Natural desires are few. Society multiplies them into needs.",
+   "note": "The savage wants only food, a female and rest, and his desires end when the need is met. In settled life new comforts soon stop pleasing and become real wants. Losing them then hurts more than having them pleased.",
+   "positions": [
+    "restless"
+   ],
+   "where": "Part I; Part II",
+   "evidence": [
+    18,
+    38,
+    49
+   ]
+  },
+  {
+   "idea": "slavery",
+   "weight": 2,
+   "stance": "Servitude comes from dependence and institutions, never from nature.",
+   "note": "No one can enslave another without first making him unable to live without a master, so servitude has no hold in the state of nature. Property brings domination. Parents cannot give away their children's liberty, so hereditary slavery does violence to nature.",
+   "positions": [
+    "conventional",
+    "abolition"
+   ],
+   "where": "Part I; Part II",
+   "evidence": [
+    42,
+    62,
+    74
+   ]
+  },
+  {
+   "idea": "justice",
+   "weight": 2,
+   "stance": "Rules of justice followed property, yet natural right judges inequality.",
+   "note": "The first rules of justice arose once property was acknowledged, to secure to each his own. The conclusion appeals to natural right. Inequality resting only on positive law violates it when out of proportion to physical inequality, as when few glut while multitudes starve.",
+   "positions": [
+    "contract",
+    "natural"
+   ],
+   "where": "Part II, on property and the conclusion",
+   "evidence": [
+    57,
+    94
+   ]
+  },
+  {
+   "idea": "war",
+   "weight": 2,
+   "stance": "War springs from property and states, not from natural man.",
+   "note": "Against Hobbes, Rousseau holds that solitary man needed no one and wished no one harm. War began when the claims of the strongest and the first occupier clashed. Wars between political bodies then killed more in one action than the state of nature had.",
+   "positions": [
+    "folly"
+   ],
+   "where": "Part I; Part II",
+   "evidence": [
+    8,
+    39,
+    63,
+    68
+   ]
+  },
+  {
+   "idea": "technology",
+   "weight": 2,
+   "stance": "Tools weakened men, and iron and corn ruined mankind.",
+   "note": "The savage keeps strength and agility that civilized people have lost by relying on tools and machines. In Part II metallurgy and agriculture produce the great revolution. For the philosopher, iron and corn civilized men and ruined the human race.",
+   "positions": [
+    "weakens"
+   ],
+   "where": "Part I; Part II",
+   "evidence": [
+    7,
+    56
+   ]
+  },
+  {
+   "idea": "reasoning",
+   "weight": 2,
+   "stance": "Reason grows from passion and cuts men off from pity.",
+   "note": "The passions drive reason, since men seek knowledge because they seek enjoyment. Rousseau ventures that reflection is a state against nature and the man who meditates a depraved animal. Reason engenders self-love and weakens the natural identification with those who suffer.",
+   "positions": [],
+   "where": "Part I",
+   "evidence": [
+    10,
+    16,
+    33
+   ]
+  },
+  {
+   "idea": "virtue",
+   "weight": 2,
+   "stance": "Social virtues flow from pity. Society often leaves only their show.",
+   "note": "Against Mandeville, Rousseau derives generosity, clemency, humanity and friendship from pity. By the end of Part II, civil society has reduced morality to appearances. Men have honor without virtue, reason without wisdom and a deceitful exterior.",
+   "positions": [
+    "sentiment",
+    "hypocrisy"
+   ],
+   "where": "Part I; end of Part II",
+   "evidence": [
+    31,
+    32,
+    91
+   ]
+  },
+  {
+   "idea": "being",
+   "weight": 2,
+   "stance": "Society made being and appearing two different things.",
+   "note": "Once rank depended on property, talents and esteem, men had to seem what they were not. Rousseau says that to be and to appear became very different things. Pomp and knavery sprang from the distinction, and social life was reduced to appearances.",
+   "positions": [
+    "appearance"
+   ],
+   "where": "Part II",
+   "evidence": [
+    60,
+    91
+   ]
+  },
+  {
+   "idea": "revolution",
+   "weight": 2,
+   "stance": "Subjects who overthrow a despot do him no wrong.",
+   "note": "Inequality passes from rich and poor to powerful and weak, then to master and slave, until revolutions dissolve or restore the government. Despotism dissolves the contract of government. The insurrection that kills or deposes a sultan is therefore as lawful as his own acts.",
+   "positions": [
+    "right"
+   ],
+   "where": "Part II, on the last stage of inequality",
+   "evidence": [
+    78,
+    85,
+    86
+   ]
+  },
+  {
+   "idea": "power",
+   "weight": 2,
+   "stance": "Force lasts only as long as strength and creates no right.",
+   "note": "Rousseau dismisses as fit for slaves the question whether rulers are naturally better than others. Citizens accept fetters because they hope to dominate in turn. The despot is upheld by force alone, and force alone overturns him.",
+   "positions": [
+    "might"
+   ],
+   "where": "Exordium; Part II",
+   "evidence": [
+    2,
+    69,
+    80,
+    86
+   ]
+  },
+  {
+   "idea": "will",
+   "weight": 2,
+   "stance": "Man is free to obey or resist nature.",
+   "note": "Nature alone directs the beast, but man takes part in his own actions as a free agent. Rousseau finds in the power of choosing, and in the consciousness of that power, purely spiritual acts that mechanical laws cannot explain.",
+   "positions": [
+    "free"
+   ],
+   "where": "Part I",
+   "evidence": [
+    12,
+    13
+   ]
+  },
+  {
+   "idea": "medicine",
+   "weight": 1,
+   "stance": "Most illnesses come from social life, not from nature.",
+   "note": "Rousseau holds that most human ills are of our own making. Men could have avoided them by keeping to the simple, uniform and solitary life nature prescribed. Social life and its inequalities bring more diseases than medicine can remedy.",
+   "positions": [],
+   "where": "Part I",
+   "evidence": [
+    9
+   ]
+  },
+  {
+   "idea": "constitution",
+   "weight": 1,
+   "stance": "Fundamental laws bind people and magistrates alike.",
+   "note": "Following common opinion, Rousseau treats the founding of the state as a contract between a people and its chiefs. Its fundamental laws bind both sides. The essence of the state lies in the laws, and if they are destroyed natural liberty returns.",
+   "positions": [
+    "written"
+   ],
+   "where": "Part II",
+   "evidence": [
+    75
+   ]
+  },
+  {
+   "idea": "idea",
+   "weight": 1,
+   "stance": "General ideas need words and cannot be pictured.",
+   "note": "In the discussion of language, Rousseau says every general idea is purely intellectual. Once imagination touches it, it becomes a particular idea. Only words and propositions let the mind grasp it, so animals without speech cannot form such ideas.",
+   "positions": [],
+   "where": "Part I, on the origin of language",
+   "evidence": [
+    26,
+    27
+   ]
+  }
+ ]
+}
